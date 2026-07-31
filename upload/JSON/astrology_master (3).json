@@ -1,0 +1,964 @@
+{
+  "astrology_master": {
+    "meta": {
+      "sources": [
+        "Venus in the Houses – Interpretations (astrowin.org / astrolibrary.org)",
+        "Table of Ruling Planets – Astrology Library (astrolibrary.org, Copyright 2017)",
+        "Synastry Overlays: Venus in 1st–12th Houses – By Corinne Lane (astrolibrary.org)",
+        "Synastry Overlays: Sun in 1st–7th Houses – By Corinne Lane (astrolibrary.org)",
+        "Synastry Overlays: Sun in 8th–12th Houses – By Corinne Lane (astrolibrary.org)",
+        "Chiron in Aries – By Corinne Lane (astrolibrary.org, Updated April 18, 2018)",
+        "Before Determining Compatibility – Individual Capacity to Relate (astrolibrary.org)",
+        "Compatibility in Love Relationships (astrolibrary.org)",
+        "Synastry: Art and Science – Elements, House Overlays, Inter-aspects (astrolibrary.org)",
+        "House Overlays – Deeper into the 3 Parts of Synastry (astrolibrary.org)",
+        "Synastry Aspects – Deeper into the 3 Parts of Synastry (astrolibrary.org)",
+        "Siddhantika.com – Synastry: Love & Sexual Relationships – Full Site (siddhantika.com/synastry-love-sex-relationships)",
+        "Siddhantika.com – Overview of Synastry (siddhantika.com/synastry/relationship-astrology-overview)",
+        "Siddhantika.com – Intra-Aspects Interpretations (various subpages)",
+        "Siddhantika.com – Composite Charts Introduction & Aspects (siddhantika.com/synastry/composite-charts-*)",
+        "Siddhantika.com – Sun/Moon Midpoints (siddhantika.com/synastry/sun-moon-midpoints)"
+      ],
+      "status": "in_progress",
+      "reference_urls": {
+        "venus_transits": "https://astrolibrary.org/transits/category/venus-transits/",
+        "siddhantika_synastry_hub": "http://www.siddhantika.com/synastry-love-sex-relationships",
+        "siddhantika_synastry_overview": "http://www.siddhantika.com/synastry/relationship-astrology-overview",
+        "siddhantika_composite_aspects": "http://www.siddhantika.com/synastry/composite-charts-aspects",
+        "siddhantika_composite_intro": "http://www.siddhantika.com/synastry/composite-charts-introduction",
+        "siddhantika_composite_asteroids": "http://www.siddhantika.com/synastry/composite-charts-asteroids-eros",
+        "siddhantika_sun_moon_midpoints": "http://www.siddhantika.com/synastry/sun-moon-midpoints"
+      }
+    },
+
+    "zodiac_signs": {
+      "Aries":       { "planetary_ruler": "Mars",    "co_ruler": null,     "traditional_ruler": "Mars",    "element": "Fire",  "polarity": "Yang" },
+      "Taurus":      { "planetary_ruler": "Venus",   "co_ruler": null,     "traditional_ruler": "Venus",   "element": "Earth", "polarity": "Yin" },
+      "Gemini":      { "planetary_ruler": "Mercury", "co_ruler": null,     "traditional_ruler": "Mercury", "element": "Air",   "polarity": "Yang" },
+      "Cancer":      { "planetary_ruler": "Moon",    "co_ruler": null,     "traditional_ruler": "Moon",    "element": "Water", "polarity": "Yin" },
+      "Leo":         { "planetary_ruler": "Sun",     "co_ruler": null,     "traditional_ruler": "Sun",     "element": "Fire",  "polarity": "Yang" },
+      "Virgo":       { "planetary_ruler": "Mercury", "co_ruler": null,     "traditional_ruler": "Mercury", "element": "Earth", "polarity": "Yin" },
+      "Libra":       { "planetary_ruler": "Venus",   "co_ruler": null,     "traditional_ruler": "Venus",   "element": "Air",   "polarity": "Yang" },
+      "Scorpio":     { "planetary_ruler": "Pluto",   "co_ruler": "Mars",   "traditional_ruler": "Mars",    "element": "Water", "polarity": "Yin", "notes": "Pluto considered valid modern ruler despite dwarf planet reclassification" },
+      "Sagittarius": { "planetary_ruler": "Jupiter", "co_ruler": null,     "traditional_ruler": "Jupiter", "element": "Fire",  "polarity": "Yang" },
+      "Capricorn":   { "planetary_ruler": "Saturn",  "co_ruler": null,     "traditional_ruler": "Saturn",  "element": "Earth", "polarity": "Yin" },
+      "Aquarius":    { "planetary_ruler": "Uranus",  "co_ruler": "Saturn", "traditional_ruler": "Saturn",  "element": "Air",   "polarity": "Yang" },
+      "Pisces":      { "planetary_ruler": "Neptune", "co_ruler": "Jupiter","traditional_ruler": "Jupiter", "element": "Water", "polarity": "Yin" }
+    },
+
+    "elements": {
+      "overview": "The four elements — Fire, Earth, Air, Water — represent distinct energy frequencies or 'love languages.' Fire and Air are yang; Earth and Water are yin. Yin and Yang elements can pair but require substantially more effort and communication.",
+      "polarity_groups": {
+        "Yang": { "elements": ["Fire", "Air"], "compatible_with": ["Fire", "Air"] },
+        "Yin":  { "elements": ["Earth", "Water"], "compatible_with": ["Earth", "Water"] }
+      },
+      "Fire":  { "polarity": "Yang", "compatible_with": ["Fire","Air"],   "love_language": "Physical energy and sexual vitality", "how_they_express_love": "Needs active shared experience; loves from the inside out; can seem self-centered because consumed internally by love", "needs_in_relationship": ["Adventure","Physical activity","Passion","Sexual energy","Freedom to express love intensely"], "potential_misunderstanding": "May ignore partner's external cues, making partner feel unseen even when Fire Venus is deeply in love", "signs": ["Aries","Leo","Sagittarius"] },
+      "Earth": { "polarity": "Yin",  "compatible_with": ["Earth","Water"], "love_language": "Stability, physical presence, and sensual mastery", "how_they_express_love": "Physical presence, reliability, material provision; faithful and sensual; practical emotional communication", "needs_in_relationship": ["Physical proximity","Reliability","Practicality","Sensuality","No emotional drama"], "potential_misunderstanding": "Partners needing emotional depth or verbal declarations will feel unfulfilled", "signs": ["Taurus","Virgo","Capricorn"] },
+      "Air":   { "polarity": "Yang", "compatible_with": ["Air","Fire"],   "love_language": "Intellectual companionship and communication", "how_they_express_love": "Needs conversation, shared ideas, companionship; even deep love can feel like friendship", "needs_in_relationship": ["Stimulating conversation","Shared interests","Intellectual freedom","Non-smothering presence"], "potential_misunderstanding": "Light friendly love style can be misread as disinterest or lack of commitment", "signs": ["Gemini","Libra","Aquarius"] },
+      "Water": { "polarity": "Yin",  "compatible_with": ["Water","Earth"], "love_language": "Emotional depth and soul-level bonding", "how_they_express_love": "Needs soul-merging connection; shows love by caring deeply about well-being and feelings; physical touch alone insufficient", "needs_in_relationship": ["Emotional intimacy","Soul-level bonding","Felt care","Sensitivity","Deep trust"], "potential_misunderstanding": "Partners expressing love through action, practicality, or intellect will feel mismatched", "signs": ["Cancer","Scorpio","Pisces"] }
+    },
+
+    "compatibility_framework": {
+      "overview": "True compatibility is the absence of friction — the situation in which both partners can be themselves without irritating each other. It is a matter of smooth energy flow. Compatible couples need no extras; incompatible couples irritate each other simply by being themselves.",
+      "key_distinction": {
+        "initial_attraction_vs_compatibility": "Attraction never guarantees compatibility. True compatibility is only revealed in ordinary daily life — romantic dates produce an illusion of compatibility because both partners are performing.",
+        "incompatible_couples": "A mismatch of energies, not a character flaw. Creates tension, stress, and unhappiness. Requires constant planned effort to maintain.",
+        "compatible_couples": "Natural energies flow together; create ease, happiness, and genuine mutual acceptance without special effort."
+      },
+      "individual_capacity_assessment": {
+        "four_assessment_questions": [
+          { "question": "Do you play well with males?", "indicator": "Sun aspects", "interpretations": { "good_aspects": "At ease with males; comfortable with society's expected role", "unaspected": "Males will not play a significant role in life", "hard_aspects": "Relating to males is stressful and anxious" } },
+          { "question": "Do you play well with females?", "indicator": "Moon aspects", "interpretations": { "harmonious_aspects": "Relates easily and happily to females", "minimal_aspects": "Interaction with females is generally routine or obligatory", "hard_aspects": "Finds female qualities irritating or demanding" } },
+          { "question": "Can you be happy in love and sex?", "indicator": "Venus and Mars aspects", "interpretations": { "venus_good_aspects": "Happy capacity to give love; finds beauty and value in others", "venus_hard_aspects": "Limited ability to express love or commit", "mars_well_aspected": "Communicates sexual needs openly and gracefully", "mars_badly_aspected": "Stressful or discordant sexual style" } },
+          { "question": "How well do life goals, limitations, and unconscious needs match up?", "indicator": "Houses of Moon, Venus, Saturn, Neptune", "sub_questions": [
+            { "question": "What is 'The Good Life'?", "indicator": "Houses of Moon and Venus", "examples": { "5th": "Pleasure and thrill-seeking", "4th": "Home life", "7th": "One-to-one relationship", "11th": "Community groups", "12th": "Solitude", "10th": "Public worldly success", "6th": "Job well done" } },
+            { "question": "Where are you frustrated or limited?", "indicator": "House of Saturn", "description": "Most frustrating area of life; ambivalence; built-in limitations; carries into relationship" },
+            { "question": "Where do you fall for illusions?", "indicator": "House of Neptune", "description": "Forever just out of reach; perpetual longing; most inspired but most prone to delusion" }
+          ]}
+        ],
+        "timing_assessment": {
+          "indicator": "Saturn's transiting house",
+          "relationship_ready_houses": [
+            { "house": "4th", "themes": "Home and Family" },
+            { "house": "5th", "themes": "Pleasure, Romance, Children" },
+            { "house": "7th", "themes": "Marriage" },
+            { "house": "8th", "themes": "Partner's finances, psychological issues, sex" },
+            { "house": "10th", "themes": "Partnering for identity or public recognition" }
+          ]
+        }
+      },
+      "love_language_assessment": {
+        "primary_indicator": "Element of Venus sign",
+        "comprehensive_indicator": "Elements of Moon, Venus, Mars signs and cusps of 5th, 7th, 8th houses. Give Venus element an extra point. Tie goes to Venus sign element."
+      }
+    },
+
+    "synastry": {
+      "definition": "The art and science of comparing two birth charts to ascertain the energy flow between two individuals. Reveals the level of compatibility — not fate. Shows whether two people can be themselves and blend harmoniously, or whether being themselves causes the grinding of mismatched gears.",
+      "siddhantika_definition": "An illuminating and fascinating astrological study of how individuals interact with each other, get attracted to each other, and form a relationship. Everybody is born with a Natal Chart — a snapshot of the heavens imprinted on the individual, forming their energies. When two people form companionship, the energies of their individual Natal Charts form special relationships (astrological aspects). The resulting interplay, however complex, forms a unique set of energies unravelled in Synastry.",
+      "important_caution": "Do not rush synastry. Comparing only 1–2 aspects and assuming the whole relationship is mapped out is a common and serious mistake. A real relationship is always at stake. 99% of the time you will not be objective about your own relationship synastry without experience.",
+      "scientific_basis": "All aspects, house cusps, planets, points, and angles are calculated mathematically. Energy increases as it approaches and decreases as it departs — flexible orbs are appropriate.",
+
+      "three_components": {
+        "1_element_compatibility": {
+          "description": "The dominant element in each chart must flow smoothly with the other. Compatible Sun-sign elements are the ideal starting point. Also check Moon, Rising, and Venus sign elements. Incompatible elements are like transmission gears grinding. Long-term relationship with incompatible elemental energy can be detrimental to health.",
+          "compatibility_matrix": { "Fire": ["Fire","Air"], "Air": ["Air","Fire"], "Earth": ["Earth","Water"], "Water": ["Water","Earth"] },
+          "yin_yang_note": "Yang (Fire, Air) and Yin (Earth, Water) don't naturally see eye to eye. Communication requires substantially more effort across the divide."
+        },
+        "2_house_overlays": {
+          "description": "How each person perceives the other, what they expect, and which areas of life each affects in the other. One chart is laid over the other aligned by zodiac degree. The planet person perceives the house person through that house's environment, forms expectations, acts on them, evoking a response.",
+          "analogy": "Like entering someone's actual home for the first time — you immediately perceive and form expectations based on the surrounding environment.",
+          "key_insights": [
+            "Reveals how someone really sees you — are they intimidated, mesmerized, or indifferent?",
+            "Does not describe personality compatibility — describes perception and expectation.",
+            "Wrong perceptions and lofty expectations from overlays are a major source of separations and divorces.",
+            "Partners who discuss their overlays can reach common understanding and prevent conflict.",
+            "Explains why certain relationships never get off the ground — some overlays create negative perceptions from the start.",
+            "Must be read in both directions for the full picture."
+          ],
+          "method": "Align both charts by zodiac degree. Note which houses each person's planets occupy in the partner's chart. Interpret both directions. Synthesize."
+        },
+        "3_synastry_aspects": {
+          "description": "Inter-aspects formed between planets and angles of one chart to those of the second chart. The nitty-gritty of the relationship — actual dynamic energy flow.",
+          "harmonic_aspects": { "types": ["Conjunction (usually)", "Trine", "Sextile"], "effect": "Planets blend with pleasing results", "example": "Man's Moon conjunct woman's Venus → tender, emotional, sweet interaction" },
+          "challenging_aspects": { "types": ["Square", "Opposition", "Some Conjunctions"], "effect": "Discordant, irritating, unpleasant results", "example": "Man's Moon square woman's Venus → her Venus emotionally irritates him rather than arousing tenderness" },
+          "reading_the_whole_picture": "Always a mixture of harmonious and challenging aspects. Goal is for positive to outweigh negative. If negative dominates, friction outweighs attraction.",
+          "sign_context_note": "The sign and house placements of each planet must be considered. Sun conjunct Saturn in Scorpio plays out differently than in Sagittarius.",
+          "relationship_significators": "Pay special attention to the planet ruling the 7th house for each individual — its inter-aspects carry special significance in committed relationships."
+        }
+      },
+
+      "karmic_connections": {
+        "description": "Connections that seem fated and karmic often include one or more of the following interplays between the charts.",
+        "indicators": [
+          "Conjunctions to the Vertex — especially personal planets or the Ascendant/Descendant",
+          "Conjunctions to the IC (cusp of the 4th house)",
+          "Conjunctions to the South Node",
+          "Conjunctions to the progressed Vertex or Descendant"
+        ]
+      },
+
+      "attraction_indicators": {
+        "description": "Romantic attraction is often indicated when the Ascendant of one person conjuncts or opposes another person's Sun, Moon, Venus, or Mars.",
+        "yin_yang_principle": "Most potent for attraction are interplays between personal planets that are yin and yang (feminine and masculine), as these arouse the most intrigue.",
+        "planet_polarities": {
+          "Yang": ["Sun", "Mars", "Ascendant"],
+          "Yin":  ["Moon", "Venus"],
+          "Neutral": ["Mercury"]
+        },
+        "yin_yang_interplays": [
+          { "pair": "Sun – Moon",      "polarity_match": "Yang–Yin",  "notes": "Classic romantic pairing; strong sense of belonging" },
+          { "pair": "Sun – Venus",     "polarity_match": "Yang–Yin",  "notes": "Least sexual/romantic of the yin-yang pairs; generally inspires strong affection" },
+          { "pair": "Moon – Mars",     "polarity_match": "Yin–Yang",  "notes": "High romantic and sexual charge" },
+          { "pair": "Moon – Ascendant","polarity_match": "Yin–Yang",  "notes": "Personal, instinctive attraction" },
+          { "pair": "Venus – Mars",    "polarity_match": "Yin–Yang",  "notes": "Most intensely sexual and romantic pairing" },
+          { "pair": "Venus – Ascendant","polarity_match": "Yin–Yang", "notes": "Strong physical and romantic attraction" }
+        ],
+        "note": "Yang–yang and yin–yin interplays also contribute to attraction but are generally less intriguing and romantic than yin–yang pairs."
+      },
+
+      "special_techniques": {
+        "parallels_and_contra_parallels": {
+          "description": "Parallels and contra-parallels in declination should be considered in synastry analysis.",
+          "parallels": "Likened to conjunctions. Easy, natural, and spontaneous connections between the two energies. The interplay is easier than the conjunction; the affinity is spontaneous.",
+          "contra_parallels": "Likened to oppositions.",
+          "reinforcement_rule": "When planets already form an aspect AND are also parallel, the parallel reinforces that aspect.",
+          "saturn_parallels": "Saturn parallels to personal planets are a little easier than Saturn conjunctions in synastry — the Saturn person is less inclined to criticism or control; the stabilizing influence of Saturn is more prominent.",
+          "yin_yang_parallels": "When planets involved are yin and yang (Sun-Moon, Moon-Mars, Venus-Mars, etc.) parallels produce wonderful connections."
+        },
+        "solstice_points_antiscia": {
+          "description": "Some astrologers use Solstice Points (Antiscia) in synastry — the Antiscion degrees of one person's planets and points compared to the other person's natal positions.",
+          "examples": [
+            "Woman's solstice Venus exactly conjunct man's Descendant → both felt they fell in love at first sight (no other ASC-DSC connections in regular synastry)",
+            "Man's Venus-Moon conjunction squaring partner's Saturn → antiscion degrees of Venus-Moon tightly conjunct her Sun/Moon midpoint",
+            "Two married couples with no Sun-Moon interaspects nor Sun/Moon midpoint contacts: solstice Venus and solstice Mars made tight conjunctions to Sun/Moon midpoints",
+            "Tight solstice Vertex conjunction to the Moon",
+            "Exact solstice North Node conjunct Venus in synastry",
+            "Man's solstice Sun tightly conjunct woman's Moon → proposal of marriage within first two weeks of meeting; they did marry"
+          ]
+        },
+        "sun_moon_midpoint": {
+          "description": "The Sun/Moon midpoint is a highly sensitive point in synastry. Inherent in its symbolism is the desire for companionship.",
+          "contacts_to_look_for": "Hard aspects (conjunction, opposition, square, semi-square, sesquiquadrate) between each person's Sun/Moon midpoint and the Sun or Moon of their partner are strong indicators of belonging together.",
+          "checking_order": "First check soft and hard aspects between the Sun in one chart and the Moon in another. Then check hard aspects between each person's Sun/Moon midpoint and the Sun or Moon of their partner.",
+          "note": "Sun/Moon midpoint contacts do not necessarily reveal the quality of a relationship — they point to a strong sense of belonging together.",
+          "personal_example_activations": [
+            "Progressed Mercury = Natal Sun/Moon (at time of meeting and marriage)",
+            "Transiting Pluto = Natal Sun/Moon",
+            "Transiting Uranus = Natal Sun/Moon",
+            "Transiting Saturn = Natal Sun/Moon",
+            "Progressed Mars = Natal Sun/Moon (at onset of challenges to marriage)",
+            "Uranus progressed to exact square of natal Sun/Moon (at separation)"
+          ],
+          "note_on_fading_relationships": "When a progressed Sun/Moon midpoint moves beyond a natal Moon (out of range), connections without strong permanent natal connections can fizzle."
+        },
+        "venus_mars_midpoint": "Another midpoint to consider in relationship analysis alongside Sun/Moon."
+      },
+
+      "intra_aspects": {
+        "description": "Interpretations of planetary inter-aspects between two charts. The planet person is the one whose planet is listed first; the other person owns that point or planet in their chart.",
+        "source": "siddhantika.com — full subpages at siddhantika.com/synastry/{aspect-name}-aspects",
+        "note_on_sign_context": "Always consider the sign and house context. The same aspect in different signs will manifest differently.",
+
+        "Sun_Conjunct_Descendant": {
+          "url": "http://www.siddhantika.com/synastry/sun-conjunct-descendant-aspects",
+          "description": "When the Sun in one person's chart conjuncts another person's Descendant.",
+          "interpretation": "The attraction is fascinating. The Sun person mirrors many of the traits the Descendant person lacks and unconsciously seeks in order to fill a balancing act within themselves. This represents a powerful connection that is difficult to break. There is a feeling of being 'meant to be together'. However, although it is a binding tie, it is not always an easy one. If either person is immature or defensive, there can be frequent arguments about who is 'right'. Each person is magnetically drawn to the other and takes an active interest and role in one another's lives.",
+          "themes": ["magnetic attraction", "mirroring the unconscious", "meant to be", "binding but challenging", "active mutual involvement"],
+          "strength": "Powerful",
+          "ease": "Moderate — requires maturity from both parties"
+        },
+
+        "Sun_North_Node": {
+          "url": "http://www.siddhantika.com/synastry/sun-north-node-aspects",
+          "description": "When the Sun in one chart forms an aspect to another person's North or South Node.",
+          "Sun_conjunct_partners_North_Node": {
+            "theme": "Developing each other's talents and strengths",
+            "interpretation": "One of the most powerful contacts. Instant friendship is probable; hesitance is more likely on the Node person's part, representing a fear of progress. The Sun person expresses qualities the North Node person is intuitively drawn to expressing. The relationship carries an unspoken promise of growth — a feeling of 'going somewhere'. Both are likely to be quite active together, spurring each other on."
+          },
+          "Sun_conjunct_partners_South_Node": {
+            "theme": "Revolutionary personal growth",
+            "interpretation": "This relationship can be revolutionary in terms of personal growth for both parties."
+          }
+        },
+
+        "Sun_Jupiter": {
+          "url": "http://www.siddhantika.com/synastry/sun-jupiter-aspects",
+          "description": "When the Sun in one chart forms an aspect to another person's Jupiter.",
+          "conjunction": {
+            "interpretation": "The partnership is often viewed as a great pleasure. The Jupiter person will ultimately give the Sun person the benefit of the doubt in most everything they do — a large dose of faith and warm good favor. The Sun person responds by pulling up the very best from inside. Even through difficulties, good will is distinctive. This is usually the making of a real friendship.",
+            "warning": "Must guard against overindulgence; may encourage expansiveness in each other to extremes."
+          },
+          "sextile_trine": {
+            "interpretation": "Optimism and enthusiasm is generated. The Jupiter person always gives the Sun person the benefit of the doubt and trusts their good heart. Opens new doors, new avenues of expression, builds self-confidence. Truly fun moments that smooth over differences. Together they can envision wonderful things. Making each other smile is easy. Even if the relationship dissolves, positive memories and mutual respect remain.",
+            "themes": ["optimism", "mutual benefit of the doubt", "fun", "smoothing differences", "positive legacy"]
+          },
+          "overall_themes": ["good will", "benefit of the doubt", "overindulgence risk", "friendship foundation"]
+        },
+
+        "Saturn_North_Node": {
+          "url": "http://www.siddhantika.com/synastry/saturn-north-node-aspects",
+          "description": "When Saturn in one chart forms an aspect to another person's North or South Node.",
+          "Saturn_conjunct_North_Node": "The Saturn person plays the role of teacher. The North Node person has much to learn from the Saturn person, who seems mature or challenges them to take on responsibilities. The relationship may or may not endure depending on other aspects.",
+          "Saturn_conjunct_South_Node": "The relationship can quickly become serious and as such may not get off the ground. If other strong ties exist and the relationship develops, the bond can be very strong and at times quite weighty. There can be a sense of holding each other back from important life lessons, but also a strong feeling of responsibility toward each other.",
+          "trines_sextiles": "Strengthen ties between the two individuals. A sense of responsibility and seriousness remains, but both generally feel they support one another's growth.",
+          "squares": "More difficult; similar to the conjunction with the South Node.",
+          "themes": ["teacher-student dynamic", "karmic weight", "responsibility", "holding back", "serious bond"]
+        },
+
+        "Ascendant_North_Node": {
+          "url": "http://www.siddhantika.com/synastry/ascendant-north-node-aspects",
+          "description": "When the Ascendant in one chart forms an aspect to another person's North Node or South Node.",
+          "conjunction": {
+            "interpretation": "An immediate and powerful connection. The relationship seems 'meant to be' in some way; they may have met under unusual circumstances. This is a highly personal bond — not necessarily romantic by nature, but when it exists between romantic partners, there is a strong attachment that goes beyond physical attraction. Both explore their own personalities through each other. Neither much wants to let go. If separated and then reunited, there would be little 'catching up' — the connection is immediate and familiar.",
+            "key_question": "Was it your destiny to meet?",
+            "themes": ["meant to be", "fated meeting", "immediate personal bond", "self-exploration through the other", "lasting familiarity"]
+          }
+        },
+
+        "Venus_Mars": {
+          "url": "http://www.siddhantika.com/synastry/venus-mars-aspects",
+          "description": "When Venus in one chart forms an aspect to another person's Mars. One of the most significant romantic and sexual aspect pairs in synastry.",
+          "general_theme": "To understand the opposing forces and needs for both harmony and conflict in relationship life. How conflict is handled is both the problem and the solution.",
+          "conjunction": {
+            "interpretation": "The romantic and sexual attraction is almost irresistible. This relationship was probably 'more than just friends' from the start. The intensity of feelings is unlikely to fade over time. Even if they separate, both will always remember each other for the passion. The Mars person epitomizes the sexual energy and body ego that the Venus person finds attractive. The chemistry is such that even if they did not match each other's physical ideal, they would see each other as ideal regardless.",
+            "warning": "Passion is harder to handle in longer relationships; energy can be transmuted into arguments over petty things.",
+            "role_dynamics": "Regardless of gender, Mars person assumes the traditionally masculine sexual role; Venus person assumes the feminine role.",
+            "keywords": ["irresistible", "erotic", "passionate", "lasting memory", "role-defined"]
+          },
+          "opposition": {
+            "interpretation": "Sparked by irresistible sexual attraction and romantic desire. Passion and desire will always remain alive.",
+            "warning": "If either is prone to possessiveness or jealousy, even subtle competition with other suitors will cause great discomfort."
+          },
+          "sextile": {
+            "interpretation": "Strong romantic attraction; both instinctively know how to please each other sexually. Both tenderness and passion are present. This aspect must be appreciated and encouraged to be meaningful and active. The Venus person finds the Mars person very attractive; the Mars person thoroughly enjoys the attention.",
+            "themes": ["tender", "passionate", "fulfilling", "requires nurturing"]
+          },
+          "trine": {
+            "interpretation": "Appreciation on both a romantic and sexual nature is a real part of the relationship. An easygoing energy between the two that is long-lasting and positive."
+          },
+          "easier_aspects_general": "Productive way to deal with conflict; healthy debate; others are charmed by how they handle themselves as a couple.",
+          "challenging_aspects_general": "Arguments can go too far and hurt each other. If frustration mounts, address it immediately before negative patterns form. May benefit from professional help."
+        },
+
+        "Venus_Jupiter": {
+          "url": "http://www.siddhantika.com/synastry/venus-jupiter-aspects",
+          "description": "When Venus in one chart forms an aspect to another person's Jupiter.",
+          "general_theme": "To experience good fortune and affection in relationships. Luck comes with this combination — the ability to get what you need when you want it.",
+          "sextile_trine": {
+            "interpretation": "Their energy together exudes goodwill and generosity; others respond positively toward them. Love and affection begets love and affection. Always have what they need; faith is strong. Financially abundant. Tendency to over-care and overspend, but if they have resources to spend, that is their choice. Good humor is abundant; they laugh often and generate inside jokes quickly. Genuine affection freely expressed. Generate happiness together and an optimistic attitude for life.",
+            "warning": "Guard against grandiosity, overspending, or excessive displays of ego.",
+            "themes": ["goodwill", "generosity", "abundance", "laughter", "optimism", "social magnetism"]
+          },
+          "square_opposition": {
+            "interpretation": "Generous and giving but budgeting resources is not their strong suit. Desire for instant gratification crops up regularly. Tendency to risk with high stakes and face large disappointments. Learning to do research and curb impetuousness will save grief. If they exaggerate or make false claims, they gain a bad reputation.",
+            "warning": "Too much of a good thing. Don't take too much for granted; don't promise more than can be given. Take time to discern what truly matters.",
+            "themes": ["excess", "overspending", "too much of a good thing", "exaggeration risk"]
+          }
+        },
+
+        "Mercury_Venus": {
+          "url": "http://www.siddhantika.com/synastry/mercury-venus-aspects",
+          "description": "When Mercury in one chart forms an aspect to another person's Venus.",
+          "flowing_sextile_trine": {
+            "interpretation": "The Venus partner expands Mercury's horizons in leisure and the arts (music, culture, art, literature) and unconsciously attempts to soften Mercury's sensibilities. While Venus sensitizes Mercury's outlook, Mercury stimulates Venus to talk about and give form and structure to these pleasures. Natural mutual sensitivity; often capable of finishing each other's sentences because of this attunement. Encourage each other to express themselves; easy flow of communication. Helps smooth over other problem areas in the relationship.",
+            "themes": ["intellectual harmony", "artistic expansion", "finishing each other's sentences", "smoothing other friction"]
+          },
+          "conjunction": {
+            "interpretation": "Likely to find a lot of common ground and complement each other well; can go either way."
+          },
+          "challenging_square_opposition_quincunx": {
+            "interpretation": "The exciting exchange of ideas may eventually become a source of conflict. Both compete in communications — cutting each other off in excitement to share their own perspectives. One or both may sometimes feel the other is self-centered.",
+            "note": "This is not a highly challenging aspect. The fact that these two planets form any aspect at all is stimulating, suggesting a flow of ideas between the two.",
+            "themes": ["communication competition", "self-centeredness perception", "stimulating but conflictual"]
+          }
+        },
+
+        "Venus_North_South_Node": {
+          "url": "http://www.siddhantika.com/synastry/venus-north-south-node-aspects",
+          "description": "When Venus in one chart forms an aspect to another person's North or South Node.",
+          "Venus_conjunct_sextile_trine_North_Node": {
+            "interpretation": "A strong indication of a binding tie. Easy to cooperate with one another; may even combine talents successfully. A major focus of the relationship is romantic love; feelings for one another were likely instant. There is a true feeling of enjoyment and pleasure with one another.",
+            "themes": ["binding tie", "instant love", "cooperation", "enjoyment"]
+          },
+          "Venus_conjunct_South_Node_or_square_Nodes": {
+            "interpretation": "A feeling of instant affection is likely. A powerful feeling of needing to be together is present, although over time difficulties and challenges arise that could pull them apart. One or both may eventually feel they have 'outgrown' the relationship, or that the other is holding them back. The Venus person may also feel they put most of the effort into the relationship.",
+            "classification": "Sometimes considered an aspect of star-crossed lovers.",
+            "themes": ["instant affection", "powerful need", "eventual growing apart", "imbalanced effort", "star-crossed"]
+          }
+        },
+
+        "Moon_Pluto": {
+          "url": "http://www.siddhantika.com/synastry/moon-pluto-aspects",
+          "description": "When the Moon in one chart forms an aspect to another person's Pluto.",
+          "general_theme": "Managing the deep feelings they arouse in each other. Learning to channel the powerful emotions generated by the partnership.",
+          "sextile_trine": {
+            "interpretation": "A strong, focused bond. Can change anything they train their attention on. Power generated cannot be contained by the relationship alone — likely involved in organizations where committed people gather to make things happen. Analytically inclined; can be problem solvers or a healing force in business or community. Survivors; can regenerate in spite of difficulties.",
+            "themes": ["focused power", "world-changing potential", "healing force", "resilience"]
+          },
+          "square_opposition": {
+            "interpretation": "Must work through power struggles and psychological demons from past experiences. Curbing reactiveness and projection is a key challenge. Intense feelings generate fear of loss, which in turn can produce jealousy, control, and possessiveness — these responses will not get them what they want.",
+            "advice": "If conflicts cannot be easily resolved, seek professional help.",
+            "themes": ["power struggles", "psychological depth", "jealousy", "control", "fear of loss"]
+          }
+        }
+      },
+
+      "site_structure": {
+        "source": "siddhantika.com/synastry-love-sex-relationships",
+        "note": "Site content is dynamically rendered; full content extracted via search. The site aggregates and presents synastry interpretations across the following sections and subpages.",
+        "main_sections": [
+          {
+            "section": "Overview of Synastry",
+            "url": "http://www.siddhantika.com/synastry/relationship-astrology-overview",
+            "topics": ["Synastry definition", "Karmic connections", "Attraction indicators", "Yin-Yang interplays", "Parallels and contra-parallels", "Solstice points/Antiscia", "Midpoints in synastry", "Sun/Moon midpoint", "Progressed synastry"]
+          },
+          {
+            "section": "Intra-Aspect Interpretations",
+            "subpages": [
+              "sun-sun-aspects", "sun-moon-aspects", "sun-mercury-aspects", "sun-venus-aspects",
+              "sun-mars-aspects", "sun-jupiter-aspects", "sun-saturn-aspects", "sun-uranus-aspects",
+              "sun-neptune-aspects", "sun-pluto-aspects", "sun-conjunct-descendant-aspects",
+              "sun-north-node-aspects", "sun-part-of-fortune-aspects",
+              "moon-moon-aspects", "moon-mercury-aspects", "moon-venus-aspects", "moon-mars-aspects",
+              "moon-jupiter-aspects", "moon-saturn-aspects", "moon-uranus-aspects",
+              "moon-neptune-aspects", "moon-pluto-aspects",
+              "mercury-venus-aspects",
+              "venus-mars-aspects", "venus-jupiter-aspects", "venus-saturn-aspects",
+              "venus-pluto-aspects", "venus-north-south-node-aspects",
+              "saturn-north-node-aspects", "ascendant-north-node-aspects"
+            ]
+          },
+          {
+            "section": "Composite Charts",
+            "subpages": [
+              "composite-charts-introduction",
+              "composite-charts-aspects",
+              "composite-charts-asteroids-eros"
+            ],
+            "composite_aspect_list": [
+              "Sun–Moon", "Sun–Mercury", "Sun–Venus", "Sun–Mars", "Sun–Jupiter", "Sun–Saturn",
+              "Sun–Uranus", "Sun–Neptune", "Sun–Pluto",
+              "Moon–Mercury", "Moon–Venus", "Moon–Mars", "Moon–Jupiter"
+            ]
+          },
+          {
+            "section": "Planets, Elements & Houses",
+            "subpages": [
+              "venus-in-synastry", "saturn-in-synastry", "other-planets-in-synastry",
+              "mercury-in-elements", "mars-in-elements", "sun-moon-midpoints",
+              "sun-in-houses", "transposed-houses"
+            ]
+          }
+        ]
+      },
+
+      "composite_charts": {
+        "definition": "A chart of the relationship itself, derived by taking the mathematical midpoint between each person's planets and points. Reveals the specific dynamics of that relationship.",
+        "comparison_to_davison": "Davison Relationship Charts have 'time and space' reality — drawn for real points in time and space, including retrogrades and eclipses. Composite charts are mathematically derived midpoints and do not contain these phenomena.",
+        "how_to_read": {
+          "general": "Read houses and planets in composite chart similar to a natal chart, but keep in mind it is the chart of a couple, not an individual.",
+          "who_is_who": "Usually there is no 'who' in the composite chart. However, individuals do sometimes tune into certain composite vibrations — particularly if their natal planets are conjunct composite planets.",
+          "example_tuning": [
+            "If a man's Sun and Mercury are within 1–2 degrees of the composite Venus, he may naturally act out the composite Venus aspects.",
+            "If a woman has Mars in Capricorn natally and the composite chart includes Mars conjunct Saturn, she may play out that composite aspect."
+          ]
+        },
+        "comparing_natal_to_composite": {
+          "description": "Comparing individual natal charts to the composite chart reveals how the relationship impacts each individual.",
+          "example": "If one person has Saturn in the 8th house natally and the composite chart has a heavily-posited 8th house, the relationship may be attractive at first but eventually feel overwhelming and draining."
+        },
+        "progressed_composite": {
+          "method": "First progress the individual natal charts to a specific date, then make a composite of those progressed charts.",
+          "uses": "Progressed composite Moon often coincides with relationship issues — activating composite conflicts when it touches them.",
+          "examples": [
+            "Break-ups occurred when progressed composite Moon set off a composite Sun opposition Saturn",
+            "Break-ups occurred when progressed composite Moon set off a composite Sun square Mars"
+          ]
+        },
+        "example_interpretation": {
+          "configuration": "Venus trine Mars AND Sun square Mars in same composite chart",
+          "meaning": "Venus trine Mars suggests easy flow of creativity and non-competitive nature. Sun square Mars suggests real disruptions and clashes. Both potentials exist simultaneously and are expressed more overtly in specific situations and circumstances. House placements add further context.",
+          "house_example": "Composite Sun square Mars with Mars in 11th house and Sun in 8th: the clash of two powerful yang planets is contextualized by the contrast between social/communal (11th) and deeply personal/sexual/psychological (8th) experience."
+        },
+        "asteroid_overlays": {
+          "url": "http://www.siddhantika.com/synastry/composite-charts-asteroids-eros",
+          "asteroids_and_meanings": {
+            "Eros":   "Mutual passions, erotic connections, and obsessions in the relationship. A troublesome Eros can indicate a need for constant attention and feedback; the lusty connection may produce conflicts.",
+            "Psyche": "Intuitive connections",
+            "Juno":   "Me-you relationship power dynamics",
+            "Ceres":  "Nurturing connections",
+            "Vesta":  "Dedication and commitment"
+          },
+          "reading_method": "Read asteroids much like other planets — in terms of the aspects they make to each other, as well as their placement by house."
+        }
+      }
+    },
+
+    "planets": {
+      "Venus": {
+        "house_of_exaltation": null,
+        "house_strength_increased_in": ["2nd House", "7th House"],
+        "general_themes": ["relationships", "harmony", "beauty", "luxury", "pleasure", "art", "music", "love", "values", "capacity to give love", "aesthetic sense"],
+        "rules_signs": ["Taurus", "Libra"],
+        "compatibility_role": "Venus sign element is the primary indicator of love language. Venus aspects indicate capacity to give love, develop trust, and commit.",
+        "polarity": "Yin",
+        "transits_reference_url": "https://astrolibrary.org/transits/category/venus-transits/",
+
+        "in_houses": {
+          "1st":  { "summary": "Friendly, charming, magnetic personality", "traits": ["charming","magnetic","attractive","people-pleasing","appreciation of beauty and luxury"], "warnings": ["can be selfish","may tell people what they want to hear","risk of being spoiled or self-centered"] },
+          "2nd":  { "summary": "Attracts money and possessions; spends freely", "traits": ["attracts wealth","appreciates artistic and musical possessions","enjoys luxury","hidden talents beneficial to others"], "warnings": ["spends money as fast as earned","must not fear hard work"], "notes": "Money may come through a partner. Venus influence increased in this house." },
+          "3rd":  { "summary": "Artistic and creative in speech and writing", "traits": ["artistic expression","love of travel","harmonious surroundings","easy relations with neighbors and siblings"], "warnings": ["avoids confrontations; may suppress honest communication to keep peace"] },
+          "4th":  { "summary": "Desires a beautiful, luxurious home; loves family", "traits": ["artistic nature","welcoming host","love of family and children","talent for entertaining at home"], "warnings": ["tendency to add weight in later life"] },
+          "5th":  { "summary": "Affectionate, creative, attractive; loves pleasure and performance", "traits": ["affectionate","creative","talent in drama/art/music","love of performing","enjoys entertaining","good with children"], "warnings": ["possibly too attractive for own good","over-indulgence must be watched"] },
+          "6th":  { "summary": "Diplomatic; promotes harmonious work environments", "traits": ["diplomatic","well-liked by coworkers","desire to improve working conditions","peacemaker in workplace"], "warnings": ["health risks from self-indulgence and rich/sweet foods","excess sugar and starch should be avoided"] },
+          "7th":  { "summary": "Charming and sociable; seeks harmonious, comfortable partnerships", "traits": ["charming","sociable","harmonious partnerships","deep appreciation of relationships","seeks attractive and financially stable spouse"], "warnings": ["desire for peace at all costs can be detrimental","may over-emphasize sensual side of life","expects too much from others","imperfections blown out of proportion"], "notes": "Venus influence increased in this house." },
+          "8th":  { "summary": "Enjoys physical comforts possibly through partner's efforts; possible inheritance", "traits": ["enjoys prosperity","may inherit money","attracted to healing, psychic, and metaphysical subjects","possible interest in magic"], "warnings": ["lack of self-discipline","tendency toward laziness","preoccupation with sex","risk of indulging lower nature"] },
+          "9th":  { "summary": "Love of travel, foreign cultures, philosophy, and higher learning", "traits": ["love of travel","benefits from travel","appreciates foreign art/music/beauty","promotes cross-cultural understanding","fair in legal dealings","love of religion, ceremony, philosophy, law"], "warnings": ["may move far from birthplace"] },
+          "10th": { "summary": "Pleasant and popular in career; financially comfortable", "traits": ["pleasant disposition","popular in career","loving and friendly public persona","optimistic attitude","favorable for public speaking and singing"], "warnings": ["others doing nice things can lead to laziness if abused"] },
+          "11th": { "summary": "Sociable, tactful, and friendly with many helpful friends", "traits": ["sociable","tactful","many helpful friends","puts people at ease","enjoys cultural and group pursuits","desires relaxation with congenial companions"], "warnings": ["friends may encourage over-indulgence","can be taken advantage of due to desire to please friends"] },
+          "12th": { "summary": "Loves solitude; secret pleasures and relationships; compassionate", "traits": ["love of solitude","strong sense of compassion","willingness to serve others","interest in psychic/occult subjects","indifferent to social success","seeks deeper meaning of life"], "warnings": ["clandestine relationships possible","self-indulgence through drink/drugs/sex risks self-undoing","seldom reveals innermost feelings","susceptible to sob stories"] }
+        },
+
+        "synastry_overlays": {
+          "description": "How one person's Venus falling in a specific house of their partner's natal chart affects the relationship dynamic.",
+          "author": "Corinne Lane", "source": "astrolibrary.org",
+          "1st_house":  { "summary": "Strong physical attraction; Venus captivated by house person's appearance", "venus_person_experience": "Greatly attracted to partner's qualities and appearance; wants to show them off", "house_person_experience": "Feels beautiful and flattered; may eventually tire of surface-level admiration", "relationship_tone": "Flattering and appearance-focused", "romantic_potential": "Moderate – attraction real but may lack depth over time", "warnings": ["Venus person may focus too much on how house person reflects on them","House person may feel like a trophy"] },
+          "2nd_house":  { "summary": "Self-interested dynamic; both hold back emotionally", "venus_person_experience": "Too focused on what can be gained; unlikely to go the extra mile", "house_person_experience": "Senses self-interest; cautious about emotional involvement", "relationship_tone": "Guarded and transactional", "romantic_potential": "Low", "warnings": ["Not well-suited for romantic relationships","Both hold back, creating emotional distance"] },
+          "3rd_house":  { "summary": "Carefree, comfortable, and communicative connection", "venus_person_experience": "Feels carefree; finds house person easily approachable", "house_person_experience": "Appreciates Venus person's realness and warmth; feels understood", "relationship_tone": "Light-hearted, pleasant, and trusting", "romantic_potential": "Moderate – adds understanding and sensitivity", "warnings": ["More suited to friendship without supportive aspects"] },
+          "4th_house":  { "summary": "Deep magnetism complicated by self-protection and tension", "venus_person_experience": "Strongly attracted but feels need to self-protect; hesitant to give fully", "house_person_experience": "Senses hesitancy; may interpret as insufficient love", "relationship_tone": "Deep and magnetic but uncertain and tense", "romantic_potential": "Variable – harmonious aspects elsewhere can stabilize", "warnings": ["Self-protection reads as emotional unavailability","Water-house energy can drown love"] },
+          "5th_house":  { "summary": "The most romantic Venus overlay; idealized adoration and mutual joy", "venus_person_experience": "Sees house person as embodiment of beauty and perfection; forgives all faults", "house_person_experience": "Feels placed on a pedestal; beautiful, appreciated, happy; love is aroused", "relationship_tone": "Exciting, stimulating, deeply romantic; perception of beauty does not fade", "romantic_potential": "Very high", "warnings": ["Illusion of perfection is an illusion","House person with low self-image may take advantage"] },
+          "6th_house":  { "summary": "Little romantic chemistry; relationship out of duty or obligation", "venus_person_experience": "Does not feel much in common; not particularly drawn", "house_person_experience": "Senses Venus person is not into them", "relationship_tone": "Obligatory or service-oriented", "romantic_potential": "Low", "warnings": ["Romance unlikely without strong supporting aspects"] },
+          "7th_house":  { "summary": "Powerful romantic and marriage overlay; complementary and naturally intimate", "venus_person_experience": "Sees house person as ideal partner type; drawn to please them", "house_person_experience": "Feels comfortable, satisfied, well-met; no need to compromise", "relationship_tone": "Natural, intimate, complementary; surprisingly fast intimacy", "romantic_potential": "Very high – one of the strongest overlays for marriage", "warnings": ["If not reciprocally attracted, house person may feel space invaded","Check where house person's Venus falls"] },
+          "8th_house":  { "summary": "Deeply sexual, transformative, and emotionally intense overlay", "venus_person_experience": "Captivated and subjugated; willingly gives in to house person's impulses", "house_person_experience": "Feels empowered and aroused; the beast within is awakened", "relationship_tone": "Highly sexual, subconscious, emotionally deep", "romantic_potential": "Intense and transformative", "warnings": ["Transformation process can be painfully disruptive","Power dynamics may become unbalanced"] },
+          "9th_house":  { "summary": "Harmonious, expansive, philosophically aligned connection", "venus_person_experience": "Senses shared interests and pleasures; positive and friendly approach", "house_person_experience": "Open and accepting; sees a future; learns to expand views on pleasure", "relationship_tone": "Harmonious, satisfying, and positive", "romantic_potential": "Moderate-to-good – good foundation for a future", "warnings": ["Lacks emotional depth on its own"] },
+          "10th_house": { "summary": "Productive, goal-oriented partnership; work before play", "venus_person_experience": "Sees house person as someone who can help attain goals and improve status", "house_person_experience": "Sees Venus person as creatively talented and visionary", "relationship_tone": "Productive and work-focused", "romantic_potential": "Low-to-moderate", "warnings": ["Both may want to be 'the boss'","May prioritize productivity over emotional connection"] },
+          "11th_house": { "summary": "Warm, accepting friendship energy that can evolve into romantic love", "venus_person_experience": "Immediately likes and accepts house person; interested in their hopes and dreams", "house_person_experience": "Feels accepted as they are; comfortable sharing inner thoughts", "relationship_tone": "Light, friendly, accepting, and relaxed", "romantic_potential": "Moderate-to-good – open atmosphere allows romantic love to grow", "warnings": ["Attraction may remain platonic without other romantic synastry support"] },
+          "12th_house": { "summary": "Mystical, ephemeral, confusing overlay marked by insecurity and illusion", "venus_person_experience": "Deeply moved in inexplicable ways; becomes unusually needy; tries to hold on even when confused", "house_person_experience": "Senses false advertising; cannot fully understand Venus person; feels like a dream that may not last", "relationship_tone": "Mysterious, otherworldly, and insecure; ephemeral", "romantic_potential": "Unpredictable – mystical while it lasts but carries inherent impermanence", "warnings": ["Both may feel persistent anxiety about the relationship ending","Enjoy without forcing permanence"] }
+        }
+      },
+
+      "Sun": {
+        "general_themes": ["identity", "vitality", "ego", "life force", "self-expression", "consciousness", "authority"],
+        "rules_signs": ["Leo"],
+        "polarity": "Yang",
+        "compatibility_role": "Sun sign element is foundational for elemental synastry. Sun aspects indicate comfort with males and authority figures.",
+
+        "synastry_overlays": {
+          "description": "How one person's Sun falling in a specific house of their partner's natal chart shapes the relationship dynamic.",
+          "author": "Corinne Lane", "source": "astrolibrary.org",
+          "1st_house":  { "summary": "Familiar, comfortable, mutually affirming; natural self-esteem boost", "sun_person_experience": "Likes house person's style and approach; feels on same page; can be themselves; drops guard", "house_person_experience": "Feels invigorated and lit up by Sun person's presence", "relationship_tone": "Comfortable, positive, and mutually affirming", "romantic_potential": "High – common marriage overlay", "warnings": [] },
+          "2nd_house":  { "summary": "Sun person values house person as an asset, not necessarily romantically", "sun_person_experience": "Sees something of value; may view house person as means to achieve goals", "house_person_experience": "Senses they are wanted for something specific; may feel used or needed", "relationship_tone": "Practical and goal-oriented", "romantic_potential": "Moderate – marriage possible but more practical", "warnings": ["House person may feel used"] },
+          "3rd_house":  { "summary": "Mentally stimulating, comfortable, communicative partnership", "sun_person_experience": "Sees house person as having great common sense and brilliant thinking", "house_person_experience": "Feels mentally stimulated and energized; may experience elevated heart rate", "relationship_tone": "Easy, comfortable conversation", "romantic_potential": "Moderate – not primarily romantic but adds positive charge", "warnings": ["Sun person may view house person as predictable"] },
+          "4th_house":  { "summary": "Deep instinctive familiarity; powerful marriage indicator", "sun_person_experience": "Feels mysterious sense of history; deeply bonded and protective", "house_person_experience": "Trusts Sun person deeply; feels profound security regardless of circumstances", "relationship_tone": "Deeply bonded, familiar, secure; strong desire to live together", "romantic_potential": "Very high – one of the strongest overlays for marriage", "warnings": [] },
+          "5th_house":  { "summary": "The 'WOW' overlay; pure joy, adoration, and romantic delight", "sun_person_experience": "Sees house person as source of pleasure and beauty; wears rose-colored glasses", "house_person_experience": "Enjoys being adored; feels great love for Sun person in return", "relationship_tone": "Exciting, romantic, and joyful; real love present", "romantic_potential": "Very high – genuine romantic love", "warnings": ["Does not by itself ensure long-term commitment","Sun person likely overlooks house person's flaws"] },
+          "6th_house":  { "summary": "Productive and service-oriented; boss/assistant dynamic", "sun_person_experience": "Tends to fall into subordinate or helper role", "house_person_experience": "May feel inclined to micro-manage; appreciates Sun person's helpfulness", "relationship_tone": "Work-focused and organized; household runs smoothly", "romantic_potential": "Moderate – best for work but can function in marriage", "warnings": ["Sun person must be comfortable with subordinate dynamic","Roles can be reversed"] },
+          "7th_house":  { "summary": "Profound sense of completion and unity; love/hate yin-yang dynamic", "sun_person_experience": "Feels deeply moved and completed; no one else would fit as well", "house_person_experience": "Shares same sense of completion; equally moved and drawn", "relationship_tone": "United as one; complementary opposites; intense love/hate dynamic", "romantic_potential": "Very high for committed relationships – requires mutual full commitment", "warnings": ["Individual personalities can be lost in the merger","Rebellion and extreme behaviors emerge when individuality feels threatened","Without commitment, creates high stress"] },
+          "8th_house":  { "summary": "Intense, psychologically unsettling, transformative bond; not for the faint of heart", "sun_person_experience": "Captivated but psychologically unsettled; cannot leave; house person awakens something deep", "house_person_experience": "Will not let go under almost any circumstances; emotionally dependent", "relationship_tone": "Dark, bewitching, deeply transformative; drawn like moths to flame", "romantic_potential": "Intense and potentially life-altering", "warnings": ["Both initially feel afraid and yet bewitched","Emotional dependence can become scary","Not everyone will enjoy or survive this"] },
+          "9th_house":  { "summary": "Shared worldview and philosophies; mutual intellectual expansion", "sun_person_experience": "Shares similar views; feels mentally stimulated and culturally expanded", "house_person_experience": "Mutual teaching and learning; feels philosophically aligned", "relationship_tone": "Intellectually stimulating, culturally enriching, enduring friendship", "romantic_potential": "Good – strong friendship is a great base for marriage", "warnings": ["Not deeply emotional on its own"] },
+          "10th_house": { "summary": "Sun person sees house person as authority figure worthy of deep respect", "sun_person_experience": "Views house person as great leader and authority; defers to their judgment", "house_person_experience": "Enjoys the respect received; leadership skills may be boosted if not naturally authoritative", "relationship_tone": "Respectful and admiring; may be work-related", "romantic_potential": "Moderate", "warnings": ["Sun person may defer excessively","House person must merit the admiration for this to be healthy"] },
+          "11th_house": { "summary": "Easygoing, non-judgmental friendship; 'no strings attached' energy", "sun_person_experience": "Sees house person as someone to hang out with; no-strings-attached approach", "house_person_experience": "Feels accepted and free to be themselves; freely shares problems and dreams", "relationship_tone": "Friendly, relaxed, non-judgmental; good sounding boards for each other", "romantic_potential": "Moderate – even in marriage, treat each other as friends", "warnings": ["May remain at friendship level without deeper synastry support"] },
+          "12th_house": { "summary": "Mysterious, confusing overlay; fascination mixed with fundamental misunderstanding", "sun_person_experience": "Sees house person as exotic, other-worldly; attracted against better judgment; cannot read them", "house_person_experience": "Also struggles to understand Sun person; foggy barrier pervades; misunderstandings go both ways", "relationship_tone": "Mysterious, unclear; each seems to speak a different language", "romantic_potential": "Variable – marriage possible but requires great patience", "warnings": ["Persistent mutual misunderstanding is the defining feature","Both must cultivate extraordinary patience"] }
+        }
+      },
+
+      "Moon": {
+        "general_themes": ["emotions", "instincts", "subconscious", "nurturing", "habits", "inner world", "emotional fulfillment"],
+        "polarity": "Yin",
+        "compatibility_role": "Moon aspects indicate ease or difficulty relating to females and emotional energies. Moon house placement shows area of life providing deepest emotional fulfillment — critical to life goal compatibility assessment."
+      },
+
+      "Mars": {
+        "general_themes": ["action", "desire", "sex drive", "assertiveness", "pursuit of wants"],
+        "polarity": "Yang",
+        "compatibility_role": "Mars aspects indicate quality and style of sexual communication. Well-aspected Mars communicates sexual needs openly; badly-aspected Mars creates discordant sexual style."
+      },
+
+      "Saturn": {
+        "general_themes": ["limitation", "responsibility", "discipline", "structure", "life lessons", "timing"],
+        "compatibility_role": "Saturn's natal house is the most frustrating area of life — ambivalence, built-in limitations, struggle. Whatever frustrates the individual carries into the relationship. Saturn's transiting house is the relationship time-clock.",
+        "in_synastry": {
+          "general_notes": "Saturn contacts in synastry tend to be serious, weighty, and karmic. Saturn person is sometimes more inclined to criticism or control in hard aspects; parallels are easier than conjunctions.",
+          "Saturn_conjunct_North_Node": "Saturn person plays teacher; North Node person has much to learn",
+          "Saturn_conjunct_South_Node": "Quickly serious; may not get off the ground; can hold each other back from life lessons",
+          "Saturn_trine_sextile_Nodes": "Strengthen ties; sense of responsibility; feel they support each other's growth",
+          "Saturn_square_Nodes": "More difficult; similar to conjunction with South Node"
+        }
+      },
+
+      "Neptune": {
+        "general_themes": ["illusion", "dreams", "spirituality", "dissolution", "idealism", "fantasy", "deception"],
+        "compatibility_role": "Neptune's natal house is forever just out of reach — perpetual longing, big dreams, limited fulfillment. Most inspired area of the chart but most prone to delusion. Partners should be cautious about expectations in each other's Neptune house."
+      },
+
+      "Mercury": {
+        "general_themes": ["communication", "intellect", "rationality", "nervous system", "information processing"],
+        "polarity": "Neutral (unisex)",
+        "compatibility_role": "Mercury is the neutral personal planet — excluded from yin-yang polarity calculations for attraction. Mercury inter-aspects affect communication style, mental compatibility, and mutual understanding."
+      },
+
+      "Jupiter": {
+        "general_themes": ["expansion", "abundance", "optimism", "philosophy", "higher learning", "faith", "generosity"],
+        "in_synastry": "Jupiter inter-aspects generally add good will, benefit of the doubt, optimism, and fun to a relationship. Risk of overindulgence and excess."
+      },
+
+      "Pluto": {
+        "general_themes": ["transformation", "power", "obsession", "death and rebirth", "the underworld", "deep psychology"],
+        "in_synastry": "Pluto inter-aspects add intensity, depth, and transformative power. Can generate jealousy, control, possessiveness in challenging aspects. Powerful but not always comfortable."
+      },
+
+      "Uranus": {
+        "general_themes": ["rebellion", "liberation", "change", "eccentricity", "originality", "sudden disruption"],
+        "in_synastry": "Uranus inter-aspects add excitement, unpredictability, and freedom needs. Can destabilize relationships but also electrify them."
+      }
+    },
+
+    "points_and_angles": {
+      "Ascendant": {
+        "definition": "The eastern horizon at the moment of birth; the mask or persona presented to the world; considered a yang energy in synastry polarity calculations.",
+        "polarity": "Yang",
+        "in_synastry": "Ascendant conjunct/opposite another's personal planet (Sun, Moon, Venus, Mars) is a strong attraction indicator. Ascendant conjunct North/South Node indicates an immediate, fated-feeling connection."
+      },
+      "Descendant": {
+        "definition": "The western angle of the chart (cusp of 7th house); represents what we seek in a partner and in others; the projection of our own unconscious traits.",
+        "in_synastry": "Sun conjunct Descendant: Sun person mirrors traits the Descendant person unconsciously lacks and seeks. Powerful, binding, difficult to break."
+      },
+      "Vertex": {
+        "definition": "A sensitive point in the chart associated with fated encounters and significant meetings.",
+        "in_synastry_karmic": "Conjunctions to the Vertex — especially from personal planets or the Ascendant/Descendant — are indicators of karmic or fated connections. Also relevant: progressed Vertex or Descendant."
+      },
+      "IC": {
+        "definition": "Imum Coeli — the cusp of the 4th house; the deepest, most private part of the chart; roots, family, home, ancestral patterns.",
+        "in_synastry_karmic": "Conjunctions to the IC are indicators of karmic or fated connections."
+      },
+      "North_Node": {
+        "definition": "The North Node of the Moon — the direction of growth, evolution, and destiny in this lifetime.",
+        "in_synastry": "Contacts to the North Node feel fated and growth-oriented. Venus, Sun, and Ascendant contacts to the North Node are binding and forward-moving."
+      },
+      "South_Node": {
+        "definition": "The South Node of the Moon — past life karma, comfort zone, what we bring in from previous experience.",
+        "in_synastry": "Contacts to the South Node feel instantly familiar but can lead to stagnation or star-crossed dynamics. Venus conjunct South Node is the classic star-crossed lovers aspect."
+      },
+      "Part_of_Fortune": {
+        "definition": "An Arabic Part or Lot calculated from the Sun, Moon, and Ascendant positions. Associated with worldly success and fortunate circumstances.",
+        "in_synastry": "Sun–Part of Fortune inter-aspects noted as a relevant synastry consideration (subpage available at siddhantika.com)."
+      }
+    },
+
+    "asteroids_and_minor_bodies": {
+      "Chiron": {
+        "general_themes": ["wounds", "healing", "resilience", "teaching through pain", "regeneration"],
+        "description": "Chiron represents the wounds we carry — both physical and psychological — and the healing journey they initiate.",
+        "strength_indicators": ["Angular house placement (1st, 4th, 7th, 10th)", "Conjunct the Ascendant", "Aspecting a personal planet"],
+        "in_signs": {
+          "Aries": {
+            "summary": "Wound of identity and self; heals with remarkable resilience and speed",
+            "key_traits": ["Deep personal injuries, physical and psychological","Highly resilient; shakes off pain and moves forward quickly","Others feel their pain more than they themselves do","Tells others to 'suck it up'; toughened by experience","Does not need to repeat painful experiences to learn","Radiates healing energy to those around them","In Aries, Chiron does not merely heal but regenerates and revives"],
+            "generational_context": [
+              { "years": "1918–1927", "era": "Roaring Twenties", "context": "Cultural conflict, Great Depression, learned quickly to get up and carry on" },
+              { "years": "1968–1977", "era": "Post-Vietnam / Cultural Revolution", "context": "Vietnam era protests, mothers entering workforce, television-supervised children, breaking from tradition" },
+              { "years": "2018–2027", "era": "Contemporary Cultural Conflict", "context": "Chiron re-entered Aries April 2018; widespread cultural conflict; expected to develop tough, resilient character" }
+            ],
+            "notable_examples": [{ "name": "Nancy Kerrigan", "placement": "Chiron conjunct Ascendant in Aries (orb: 3°14')", "notes": "Attacked with a baton in 1994; recovered and delivered two best performances of her life within seven weeks" }],
+            "famous_quote": "Tough times never last, but tough people do."
+          }
+        }
+      }
+    },
+
+    "notes": {
+      "modern_vs_traditional_rulers": "Traditional rulers had Mars, Jupiter, and Saturn each ruling two signs. Modern astrology assigns Uranus (Aquarius), Neptune (Pisces), and Pluto (Scorpio) as primary rulers, with traditional rulers as co-rulers.",
+      "pluto_note": "Pluto remains a valid astrological ruler for Scorpio despite its reclassification as a dwarf planet.",
+      "compatibility_philosophy": "Compatibility is the absence of friction, not the presence of attraction. True compatibility is revealed in ordinary daily life. Compatible couples can be themselves without irritating each other. Incompatibility is a mismatch of energies, not a character flaw.",
+      "house_overlay_philosophy": "House Overlays are the secret to knowing how someone really sees you. Wrong perceptions and lofty expectations rooted in overlays are a significant source of relationship problems, separations, and divorces.",
+      "synastry_aspects_philosophy": "There is always a mixture of harmonious and challenging aspects between any two charts. Perfect synastry does not exist. The goal is for positive aspects to be stronger than negative aspects overall.",
+      "siddhantika_site_note": "The siddhantika.com synastry section is dynamically rendered (JavaScript-dependent). Content was extracted via search and mirrors comprehensive synastry interpretations covering the full range of inter-aspect combinations, composite chart theory, and special techniques."
+    }
+  },
+
+  "tumblr_synastry_community": {
+    "meta": {
+      "source": "Tumblr community astrology blogs — search: synastry aspects (tumblr.com/search/synastry%20aspects)",
+      "note": "Community-sourced observations, opinions, and interpretations from popular astrology Tumblr accounts. Authors include @lunarticxenia, @elysiansparadise, @celestial-martian, @scarlettsabetlondongirl, @hestianworld, @houseofleo33, @starastrologyy, @blacksunscorpio, @velmiraa, @foreversandalways, @cosmoss-express, @astro-synastry-blog, @moontrinemars, and others.",
+      "disclaimer": "Community observations — should be synthesized with formal source material rather than taken as absolute."
+    },
+
+    "general_principles": {
+      "aspect_balance_rule": "Always look at all aspects together before focusing on negatives. Bad aspects can be neutralized by good ones (e.g. Moon square Venus + Moon trine Venus as a double whammy partially cancel each other out). Goldie Hawn and Kurt Russell have many negative aspects but enough positives to balance.",
+      "trine_warning": "Trines are great but can be lazy. Too many trines makes the relationship go stale and fizzle. Ideally look for sextiles, conjunctions, a few trines, and a few oppositions to keep things alive.",
+      "hard_aspects_value": "Oppositions and squares bring tension, but tension is part of growth. The moon cycle is brought to manifestation via squares and oppositions. Hard aspects spur action and growth in ways trines rarely do.",
+      "conjunctions_note": "Conjunctions are not inherently positive — ancient astrologers did not consider the conjunction an aspect. It is a blending of energy; the quality depends entirely on the planets involved. Someone's planet conjunct your angles is not necessarily good, just loud.",
+      "synastry_vs_fate": "Synastry cannot determine if you're going to marry someone — it is about the energy between two people. Composite and Davison charts are more useful for determining marriage.",
+      "no_perfect_synastry": "There is no perfect synastry. Synastry informs a dynamic but does not make a statement about longevity, success, or health of a relationship.",
+      "double_whammies": "Double whammies (same inter-aspect in both directions) are significantly stronger than single inter-aspects.",
+      "house_ruler_synastry": "Having someone's personal planet aspect your house rulers — especially rulers of the 5th, 7th, and 8th houses — can override the standard interpretation of an aspect. House ruler synastry is one of the most potent indicators.",
+      "physical_vs_emotional_attraction": "Moon indicates emotional attraction. Physical attraction is indicated by aspects to Ascendants, Venus, Mars, and Eros. House overlays of 1st, 5th, 7th, and 8th point to physical or romantic attraction.",
+      "8th_house_synastry_nuance": "8th house synastry is not always scary or toxic — it can be deeply intimate and transforming when handled well. Creates intense attachment especially involving Venus or Moon. Plutonian people feel it more intensely than Saturnian types.",
+      "12th_house_synastry_nuance": "Hard at the beginning due to sensing the other is not fully honest. Once trust builds it can be beautiful — you know each other deeply, know which topics to avoid, can sense emotional vulnerabilities, feel like they can read your mind.",
+      "7th_house_overlay_note": "The 7th house is the house of committed partnerships AND the house of open enemies — a love/hate relationship with people whose planets fall in your 7th is not uncommon.",
+      "saturn_is_glue": "Saturn equals longevity. Easy Saturn aspects favor long-term commitment. Hard Saturn aspects also appear in long-term couples — Saturn still acts as glue. A mix of good and bad Saturn aspects is ideal; all-positive Saturn can make you feel stuck even when it's time to move on.",
+      "lilith_in_synastry": "Lilith conjunctions show up often in long-term relationships. People have a hard time letting go of the Lilith person. Works best when both people have Lilith connections to each other; one-sided Lilith usually turns into one-sided obsession."
+    },
+
+    "positive_synastry_aspects": {
+      "Sun_Moon_harmonious": {
+        "aspects": ["conjunction", "sextile", "trine", "quintile", "biquintile"],
+        "interpretation": "One of the strongest aspects in synastry. A feeling of being understood and safe. Sun person naturally understands the Moon person and vice versa. Moon person feels comforted; Sun person feels they can be vulnerable. Genuinely the clearest sign of a soul connection. Often found in marriage synastry charts. Especially powerful when the woman is Moon and the man is Sun.",
+        "keywords": ["soul connection", "mutual understanding", "safety", "instinctual compatibility", "marriage indicator"]
+      },
+      "Sun_Venus_harmonious": {
+        "aspects": ["conjunction", "sextile", "trine", "quintile", "biquintile"],
+        "interpretation": "Brings warmth and strong romance. Both partners easily express love and do romantic gestures. Venus person typically admires the Sun person and finds them physically attractive. Sun can increase Venus person's self-worth and image. Gift-giving and fun indulgence are common.",
+        "keywords": ["warmth", "romance", "admiration", "self-worth boost", "affection"]
+      },
+      "Sun_ASC_harmonious": {
+        "aspects": ["conjunction", "sextile", "trine"],
+        "interpretation": "Strong attraction indicator. Both are magnetically drawn and feel complete in each other's company. Sun person supports Ascendant person in achieving goals; Sun person's well-being is heightened in their presence.",
+        "keywords": ["magnetic attraction", "completeness", "mutual support"]
+      },
+      "Sun_Jupiter_harmonious": {
+        "aspects": ["conjunction", "sextile", "trine"],
+        "interpretation": "Jupiter person gives Sun person the benefit of the doubt in almost everything. Fun, joyful, playful. Jupiter person expands Sun person's perspective on life. Even through difficulties, goodwill is distinctive. Often the making of a real friendship. Must guard against overindulgence.",
+        "keywords": ["good will", "benefit of the doubt", "expansion", "optimism", "friendship foundation"]
+      },
+      "Venus_Venus_harmonious": {
+        "aspects": ["conjunction", "sextile", "trine"],
+        "interpretation": "Overall compatibility indicator. Both express affection similarly. Do not easily offend each other. Appreciate each other's style, social graces, and financial values. Calming effect on each other. Cooperate easily — goes a long way for long-term compatibility.",
+        "keywords": ["overall compatibility", "ease", "shared values", "cooperative", "calming"]
+      },
+      "Venus_Mars_harmonious": {
+        "aspects": ["conjunction", "sextile", "trine"],
+        "interpretation": "One of the most significant romantic and sexual aspects. Irresistible romantic and physical attraction. Mars is attracted to Venus's beauty and charm; Venus finds Mars irresistibly sexy. Each sees the other as their physical ideal. Sexual chemistry is off the charts and addictive. Lasting attraction. Both instinctively know how to please each other. Mars person takes the traditionally masculine sexual role regardless of gender.",
+        "trine_specific": "Effortless, heart-melting attraction. Very sweet. The chemistry just flows. These two would make excellent dance partners.",
+        "keywords": ["irresistible", "yin meets yang", "lasting physical attraction", "sexual ideal", "addictive chemistry"]
+      },
+      "Moon_Venus_harmonious": {
+        "aspects": ["conjunction", "sextile", "trine"],
+        "interpretation": "Surreal and deeply affectionate. Makes you so forgiving of the other that you do not even get mad at them — which can be a vulnerability if the rest of the synastry is bad.",
+        "keywords": ["deep affection", "forgiveness", "surreal connection", "emotional understanding"]
+      },
+      "Moon_Moon_trine_sextile": {
+        "interpretation": "Emotionally in tune with each other. Safe, secure, and free to be authentically vulnerable. Trusting and confiding.",
+        "keywords": ["emotional attunement", "safety", "vulnerability", "trust"]
+      },
+      "Moon_Moon_opposition": {
+        "interpretation": "Fairly common in marriages and long-lasting relationships. Emotional needs are more similar than they appear. They treat each other with sweetness and delicacy.",
+        "keywords": ["marriage indicator", "complementary emotions", "sweetness", "understanding"]
+      },
+      "Moon_Mars_harmonious": {
+        "interpretation": "High romantic and sexual charge. Classic yin-yang pairing. Instinctive attraction. Considered best when the woman is the Moon person and the man is the Mars person.",
+        "keywords": ["romantic charge", "sexual attraction", "yin-yang", "instinctive"]
+      },
+      "Moon_Mercury_harmonious": {
+        "aspects": ["conjunction", "sextile", "trine", "quintile", "biquintile"],
+        "interpretation": "Very affectionate way of speaking and communicating. Moon understands Mercury on an emotional level. Mercury nurtures Moon's most vulnerable sides. Both find it easy to express feelings. Constantly talking to each other about anything.",
+        "keywords": ["affectionate communication", "emotional understanding", "vulnerability nurtured"]
+      },
+      "Mercury_Mercury_harmonious": {
+        "interpretation": "Communication is key in long-lasting relationships — keeps friendship alive and keeps you interested in each other.",
+        "keywords": ["communication", "mental compatibility", "sustained interest"]
+      },
+      "Mercury_Mars_positive": {
+        "aspects": ["trine", "sextile", "parallel", "quintile", "biquintile"],
+        "interpretation": "Both feel easily happy and motivated when talking with or after talking to each other.",
+        "keywords": ["motivation", "happy communication", "energizing conversations"]
+      },
+      "Mercury_Venus_flowing": {
+        "aspects": ["sextile", "trine"],
+        "interpretation": "Natural mutual sensitivity. Often capable of finishing each other's sentences. Venus expands Mercury's horizons in arts, music, and culture. Mercury stimulates Venus to give form and structure to these pleasures. Smooths over other problem areas in the relationship.",
+        "keywords": ["finishing sentences", "artistic harmony", "smoothing friction", "mutual sensitivity"]
+      },
+      "Jupiter_Rising_harmonious": {
+        "aspects": ["conjunction", "trine", "sextile"],
+        "interpretation": "Jupiter person improves the Rising person's spirits and perception of life. Develops their self-esteem. Encourages independence and authenticity. Will love all sides of the Rising person's personality, even the ones they're ashamed of. Enhanced if Jupiter falls in their 12th but is conjunct Rising.",
+        "keywords": ["spirit lifting", "self-esteem development", "authenticity", "unconditional acceptance"]
+      },
+      "Venus_Chiron_conjunction": {
+        "interpretation": "Healing is a major theme. The Chiron person's wounds are healed by the Venus person. Both heal each other through the relationship. Can be a marriage aspect.",
+        "keywords": ["healing", "wounds healed through love", "marriage potential"]
+      },
+      "Saturn_easy_aspects_longevity": {
+        "interpretation": "Trines and sextiles to Saturn often favor longevity. Venus trine Saturn and Sun trine Saturn in synastry frequently produce long-term relationships.",
+        "keywords": ["longevity", "commitment", "stability", "staying power"]
+      }
+    },
+
+    "red_flags_and_challenging_aspects": {
+      "severity_key": {
+        "three_flags": "Most severe — near dealbreaker without significant counterbalancing aspects",
+        "two_flags": "Serious challenge — requires significant work and maturity",
+        "one_flag": "Difficult — adds friction and challenge but workable"
+      },
+      "Mars_square_Pluto": {
+        "severity": 3,
+        "interpretation": "Intense sexual attraction and emotions, but can become very toxic and/or abusive. Extremely dangerous and volatile. Power struggles. Relationship filled with drama. Tread with caution.",
+        "keywords": ["abuse risk", "power struggle", "volatile", "toxic potential"]
+      },
+      "Mars_square_Mars": {
+        "severity": 3,
+        "interpretation": "Increases possibility of abuse and violence. A lot of fights. Labeled one of the worst synastry aspects.",
+        "keywords": ["violence risk", "fighting", "worst aspects list"]
+      },
+      "Dejanira_conjunct_personal_planets": {
+        "severity": 3,
+        "asteroid": "Dejanira (157)",
+        "aspects_to_watch": ["Sun", "Moon", "Venus", "Mars", "North Node"],
+        "interpretation": "You can become their victim. Relationship can potentially become abusive or toxic. Approach with caution.",
+        "keywords": ["victim", "abuse potential", "toxicity", "caution required"]
+      },
+      "Moon_square_Pluto": {
+        "severity": 1,
+        "interpretation": "Very binding and powerful, but can turn sour fast. Can lead to obsession, stalking, and/or extreme attachment. Can indicate emotional abuse. If developed and worked through, potential for a life-long bond.",
+        "keywords": ["obsession", "stalking risk", "emotional abuse", "binding", "extreme attachment"]
+      },
+      "Moon_square_Moon": {
+        "severity": 2,
+        "interpretation": "Not abusive or dangerous, just hard. Never going to feel on the same page about anything. Struggles with understanding each other and fulfilling emotional needs.",
+        "keywords": ["emotional incompatibility", "never on same page", "unmet emotional needs"]
+      },
+      "Moon_square_Saturn": {
+        "severity": 2,
+        "interpretation": "Moon person may struggle with expressing emotions because of Saturn's judgment or criticism. Emotional suppression is a key challenge.",
+        "keywords": ["emotional suppression", "judgment", "criticism"]
+      },
+      "Mars_square_Saturn": {
+        "severity": 1,
+        "interpretation": "Unwillingness to compromise. Mars person can become controlling. Chooses pride over fixing the argument. Mars is like a demanding child, Saturn the strict parent. Better off as friends.",
+        "keywords": ["control", "pride over resolution", "parent-child dynamic"]
+      },
+      "Mars_square_Neptune": {
+        "severity": 2,
+        "interpretation": "Stalker aspect. Mars person can become obsessed with Neptune person. Can become addicted to each other. Hard to leave. Very passive aggressive.",
+        "keywords": ["stalking", "obsession", "addiction", "passive aggression", "hard to leave"]
+      },
+      "Pluto_in_4H_overlay": {
+        "severity": 1,
+        "interpretation": "Can become very controlling and overdependent. Very hard for them to leave, which becomes an issue if the relationship gets toxic.",
+        "keywords": ["control", "overdependence", "hard to leave", "toxic risk"]
+      },
+      "Venus_South_Node_or_square_Nodes": {
+        "interpretation": "A powerful feeling of needing to be together, but over time difficulties arise. One or both may eventually feel they have outgrown the relationship or that the other is holding them back. Venus person may feel they put most of the effort in. Classified as star-crossed lovers.",
+        "keywords": ["star-crossed", "instant affection", "holding back", "imbalanced effort", "growing apart"]
+      }
+    },
+
+    "soulmate_and_marriage_indicators": {
+      "framework_note": "Synastry cannot determine whether two people will marry — that is more the domain of composite and Davison charts. However, certain inter-aspects and overlays are strongly associated with long-term commitment, marriage, and soulmate connection.",
+
+      "strongest_marriage_aspects": [
+        "Sun conjunct/sextile/trine Moon — especially found in married couples' synastry",
+        "Moon/Saturn aspects — especially double whammy; long-lasting and difficult to break",
+        "Venus conjunct Saturn or Saturn on 7th house cusp — Saturn is glue; equals longevity",
+        "Juno conjunct Ascendant, Descendant, or personal planets (Sun, Moon, Venus)",
+        "Vertex conjunct personal planets or Ascendant/Descendant",
+        "Sun/Venus conjunct Descendant",
+        "North Node conjunct IC — comfort, familiarity, recognition at meeting",
+        "Ascendant conjunct North Node — fated, immediate personal bond",
+        "Sun/Moon/Venus/North Node conjunct Saturn (synastry or composite)",
+        "Composite Vertex in 7th house",
+        "Composite Earth Ascendant — indicates longevity",
+        "Composite Libra stellium or ASC",
+        "North Node / Jupiter aspects",
+        "Jupiter aspecting Jupiter (especially conjunction and opposition)",
+        "Positive Chiron/Venus and Chiron/Saturn aspects",
+        "Asteroid Companion (8490) in composite 2nd/10th house — longevity and permanence"
+      ],
+
+      "soulmate_indicators": [
+        "Sun conjunct Asteroid Alma (390) — exact conjunction is major soulmate aspect; Alma = 'soul' in Spanish",
+        "Vertex conjunct Psyche (16) — karmic; people were meant to meet; possible past life connection; love at first sight potential",
+        "Eros–Psyche conjunction — strongly indicates soulmate union; mix of sexual and romantic compatibility",
+        "Asteroid Destinn (6583) conjunct Sun — fated to be in each other's lives",
+        "Moon conjunct IC — soulmate indicator",
+        "Venus conjunct Part of Fortune / Juno / Vertex — match made in heaven",
+        "Neptune conjunct/trine Venus — soulmate indicator",
+        "Neptune trine Chiron — unconditional love",
+        "Pallas conjunct Pluto — strong psychic connection",
+        "7th house ruler conjunct Amor — soulmates",
+        "Pluto conjunct/trine Juno — powerful karmic bond",
+        "ASC/DSC conjunct Vertex",
+        "North Node conjunct Vertex",
+        "Double whammies of Sun-Moon, Venus-Mars — especially powerful when doubled",
+        "Alma conjunct IC — two souls who reunite and recognize each other immediately",
+        "Alma falling in partner's 12th house — 12th house linked to soulmate and past lives",
+        "Squares to Nodes (Venus-Moon-Mars) = Star-crossed lovers",
+        "Conjunctions to South Node = past life connection"
+      ],
+
+      "karmic_connection_signs": [
+        "Just met but feel like you've known each other forever",
+        "Instant, inexplicable familiarity",
+        "The meeting happened under unusual circumstances",
+        "Similar life experiences even though you grew up separately",
+        "A sense that the relationship was meant to happen"
+      ],
+
+      "south_node_past_life_connections": {
+        "description": "South Node contacts indicate karmic past-life connections. Not always positive — sometimes two people meet again to pay karmic debt. Personal planets experience the karma; outer planets (Saturn, Pluto, Neptune) do not.",
+        "planet_archetypes": {
+          "SN_Sun": "Father, child, employer, employee, brother, cousin",
+          "SN_Moon": "Mother, child, wife, sister, family member",
+          "SN_Mercury": "Neighbor, acquaintance, sibling",
+          "SN_Venus": "Lover from past life, affair",
+          "SN_Mars": "Sexual partners",
+          "SN_Jupiter": "Teacher or student",
+          "SN_Saturn": "Authority figure, father, teacher",
+          "SN_Uranus": "Revolutionary who motivated you",
+          "SN_Neptune": "Spiritual teacher or healer",
+          "SN_Pluto": "Controlling figure",
+          "SN_Juno": "Spouse from past life",
+          "SN_ASC": "Possibility of being married in past life; soulmate indication",
+          "SN_DSC": "Soulmate linkage; strong relationship of many lifetimes",
+          "SN_MC": "Possibility of important social status together in past life",
+          "SN_IC": "Family members; marriage partners",
+          "SN_NN": "Family members from past life"
+        }
+      },
+
+      "juno_in_synastry": {
+        "description": "Juno is the Roman goddess of marriage. The planet person represents the Juno person's ideal in many ways.",
+        "key_aspects": [
+          "Juno conjunct Ascendant or Descendant — strong attachment; past life romantic indicator",
+          "Juno conjunct personal planets (Sun, Moon, Venus) — significant romantic bond",
+          "Juno in partner's 12th house — potential past life indicator",
+          "Juno conjunct South Node — sign of a common past",
+          "Juno landing in 7th or 4th house of partner's chart — strong spouse indicator",
+          "Juno aspecting Venus, Saturn, or Moon — even better for long-term marriage indication"
+        ],
+        "example": "If your Juno makes a conjunction to another person's Mercury, the way that person communicates represents your ideal of how a marriage partner should communicate. Juno aspects often create strong attachments."
+      }
+    },
+
+    "asteroid_interpretations": {
+      "Nessus": {
+        "number": 7066,
+        "theme": "The abuser asteroid — shows where we or others can abuse us and in what manner",
+        "interpretation": "Violation can manifest as abuse, obsession, subtle manipulation, slander, or gossip. Every chart has a Nessus and every synastry has an overlay. Without heavy aspects, Nessus still emerges in subtler ways. Prominent Nessus makes an individual who struggles to curb impulses to accommodate others, sometimes to the point of cruelty.",
+        "literary_example": "Heathcliff and Catherine from Wuthering Heights exemplify Nessus synastry. Emily Brontë had Nessus loosely conjunct her Rahu.",
+        "caution": "Pay attention to house and aspect placement as a precaution."
+      },
+      "Dejanira": {
+        "number": 157,
+        "theme": "The victim asteroid — the violated to Nessus's violator",
+        "interpretation": "Can also indicate a victim complex or phobia in the natal chart. Does not make the native's victim status questionable, but can cause the native to let victimhood dictate their identity. Extremely magnetic in synastry. Should be treated with serious caution.",
+        "key_aspects": "Dejanira conjunct Sun, Moon, Venus, Mars, or North Node in synastry — approach with caution; victim dynamic possible."
+      },
+      "Eros": {
+        "number": 433,
+        "theme": "Erotic love, sex, passion, and intimacy",
+        "interpretation": "When someone's personal planets make strong aspects to someone else's Eros, a strong sexual bond and attraction is indicated. The Eros person has a 'crush' on the planet person. Great indicator of sexual chemistry. Troublesome composite Eros can indicate a need for constant attention; the lusty connection may produce conflicts.",
+        "Eros_Psyche_conjunction": "Strongly indicates a soulmate union. Mix of sexual attraction and romantic compatibility."
+      },
+      "Psyche": {
+        "number": 16,
+        "theme": "Soul in Greek — Goddess of the Soul",
+        "interpretation": "Vertex conjunct Psyche: karmic aspect; people were meant to meet; possibly from past lives. Transformative, powerful, possible love at first sight. Eros–Psyche aspects = strong sexual and romantic connection."
+      },
+      "Alma": {
+        "number": 390,
+        "theme": "Soul in Spanish",
+        "interpretation": "Sun conjunct Alma is a major soulmate aspect — Sun person embodies the characteristics of the Alma person's soulmate. Deep, intimate connection. Alma conjunct IC: two souls who reunite and recognize each other immediately — a true soul union. Alma in partner's 12th house: past life soulmate connection."
+      },
+      "Destinn": {
+        "number": 6583,
+        "theme": "Destiny and fate",
+        "interpretation": "Asteroid Destinn conjunct Sun — you are meant to be in each other's lives. This connection is fated."
+      },
+      "Vertex_MC_aspect": {
+        "aspect": "Vertex conjunct MC in synastry",
+        "interpretation": "Both people change their lives for the better through this connection. May show each other new interests. Fated relationship."
+      },
+      "Musa": {
+        "number": 600,
+        "theme": "Muse energy",
+        "interpretation": "The planet person will be the muse of the asteroid person. Can inspire creative output related to the relationship — even in grief after a breakup."
+      },
+      "Sado": {
+        "theme": "Sadomasochistic energy — where power/pain dynamics may be activated",
+        "interpretation": "Shows where dark or pain-inflected sexual fantasies may emerge. Important to note as a precaution. Most significant when aspecting Sun, Mars, Rising, Pluto, Saturn, or Venus, or placed in 12th, 5th, 8th, 1st, or 7th house.",
+        "house_notes": {
+          "7th_or_5th": "Played out in casual partners or committed relationships",
+          "12th": "Idealized or secret craving for dark sexual fantasies; extreme sexual fears"
+        }
+      },
+      "Priapus": {
+        "theme": "Overwhelming need to merge — sexual magnetism and physical desire",
+        "interpretation": "Wherever Priapus falls in synastry is where someone will want to merge with you. Black Moon Lilith conjunct Priapus: near irresistible sexual connection. Touching Mercury: attracted to your mind. Touching MC: attracted to how you present yourself publicly. Watch out when this touches Jupiter.",
+        "BML_Priapus_conjunction": "Two people who cannot stay away from each other sexually."
+      },
+      "Chiron_North_Node_conjunction": {
+        "interpretation": "You share healing experiences and help the Node person find balance and their true path. Double whammy creates a sense of destiny — each helping the other fulfill a key part of soul development."
+      },
+      "Lilith_Venus_or_Mars": {
+        "interpretation": "Amplifies raw, instinctual attraction. Emotionally potent, sexually magnetic, sometimes intense. Moon or Mercury conjunct Lilith: may cause gossip between the two people about others.",
+        "keywords": ["raw attraction", "instinctual", "sexually magnetic", "emotionally potent"]
+      },
+      "Chiron_Mars_conjunction": {
+        "interpretation": "Considered difficult — especially if the man is the Mars person.",
+        "keywords": ["wounding through action", "difficult dynamic"]
+      }
+    },
+
+    "house_overlay_observations": {
+      "1st_house": "Natural resonance and compatibility. Both just 'get' each other. Don't need to over-explain. 'Friends at first sight' energy when Sun is in partner's 1st house.",
+      "5th_house": "Most romantic overlay for Venus. For Sun — pure joy, adoration, and delight.",
+      "7th_house": "House of committed partnerships AND open enemies — love/hate relationships with 7H people are not uncommon.",
+      "8th_house": "Deeply intimate and transforming when handled well. Intense attachment especially with Venus or Moon. Not always scary — can be profoundly intimate. Plutonian people feel it more than Saturnian types.",
+      "12th_house": "Hard at the beginning due to sensing opacity. Once trust builds, deeply beautiful — soul-level knowledge of each other. Vulnerability is exposed. A sense of reading each other's minds. Mars in partner's 12th can trigger old trauma but also provide deep healing. May indicate past life karma or secret affairs.",
+      "Rising_in_12th": "Even more of a mirror relationship than falling in the 7th. Requires patience and dedication. Comfortable showing most personal sides."
+    },
+
+    "unpopular_and_advanced_opinions": [
+      "Too many trines and sextiles are the real synastry red flags — they make a relationship go stale. Oppositions and squares produce growth.",
+      "Conjunctions are not positive aspects — ancient astrologers didn't consider them aspects at all. Quality entirely depends on planets involved.",
+      "There is no perfect synastry. It informs a dynamic, not a statement about longevity, success, or health.",
+      "Synastry alone cannot determine whether you'll marry someone. Composite and Davison charts are more useful for that.",
+      "House ruler synastry (personal planet aspecting your 5th, 7th, or 8th house ruler) trumps almost everything in importance for romantic relationships.",
+      "Hard Saturn aspects also appear in many long-term couples — Saturn is still glue. All-positive Saturn can make you feel stuck when it's time to move on.",
+      "For lasting relationships: positive Saturn aspects AND some challenging ones create the best balance — especially Venus-Saturn.",
+      "For physical attraction, don't rely on Moon overlays alone — that's mostly emotional attraction. Look at Ascendant aspects, Venus, Mars, and Eros.",
+      "The Moon-Moon opposition is fairly common in marriages — it is not the problem aspect many assume.",
+      "Double whammy aspects (same inter-aspect mirrored in both charts) should be weighted significantly more than single aspects."
+    ]
+  }
+}

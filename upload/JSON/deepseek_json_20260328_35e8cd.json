@@ -1,0 +1,257 @@
+{
+  "master_synastry_system": {
+    "version": "2.0",
+    "description": "Complete synastry and relationship analysis system",
+    "scoring_system": {
+      "total_possible_points": 100,
+      "thresholds": {
+        "soulmate": { "min": 100, "max": 100, "label": "Soulmate level - Exceptional compatibility, destined connection" },
+        "highly_compatible": { "min": 89, "max": 99, "label": "Highly compatible - Strong foundation for long-term relationship" },
+        "compatible": { "min": 75, "max": 88, "label": "Compatible - Workable with effort, good potential" },
+        "challenging": { "min": 60, "max": 74, "label": "Challenging - Requires significant compromise and growth" },
+        "difficult": { "min": 45, "max": 59, "label": "Difficult - Major incompatibilities, high effort required" },
+        "incompatible": { "max": 44, "label": "Incompatible - Fundamental misalignment, not recommended" }
+      },
+      "components": [
+        { "name": "romantic_attraction", "max_points": 25, "keywords": ["Venus-Mars aspects", "Sun-Moon aspects", "Ascendant involvement", "5th/8th house overlays"] },
+        { "name": "emotional_compatibility", "max_points": 20, "keywords": ["Moon-Moon aspects", "Moon-Venus aspects", "4th/12th house overlays", "Water sign harmony"] },
+        { "name": "intellectual_connection", "max_points": 15, "keywords": ["Mercury-Mercury aspects", "Sun-Mercury aspects", "3rd/9th house overlays", "Air sign compatibility"] },
+        { "name": "long_term_stability", "max_points": 20, "keywords": ["Saturn aspects (supportive)", "Jupiter aspects", "7th/10th house overlays", "Earth sign grounding"] },
+        { "name": "spiritual_soul_connection", "max_points": 15, "keywords": ["North/South Node connections", "Neptune aspects", "12th house overlays", "Vertex contacts"] },
+        { "name": "growth_potential", "max_points": 5, "keywords": ["Chiron aspects", "Pluto aspects", "Uranus aspects"] }
+      ]
+    },
+    "cross_aspect_synastry": {
+      "aspects": {
+        "Sun": [
+          { "aspect": "conjunct", "points": 3, "keywords": "same core identity, easy understanding, may lack polarity", "orb": 8 },
+          { "aspect": "conjunct Moon", "points": 5, "keywords": "perfect polarity, masculine-feminine balance, natural harmony, marriage indicator", "orb": 8 },
+          { "aspect": "trine Moon", "points": 4, "keywords": "easy emotional flow, natural comfort, supportive", "orb": 6 },
+          { "aspect": "square Moon", "points": -2, "keywords": "emotional friction, different needs, growth through tension", "orb": 6 },
+          { "aspect": "opposite Moon", "points": 3, "keywords": "magnetic attraction, complementary but challenging", "orb": 8 },
+          { "aspect": "conjunct Venus", "points": 5, "keywords": "love, appreciation, attraction, harmony", "orb": 8 },
+          { "aspect": "conjunct Mars", "points": 4, "keywords": "passion, energy, excitement, mutual activation", "orb": 6 },
+          { "aspect": "conjunct Ascendant", "points": 4, "keywords": "illuminates identity, natural visibility together", "orb": 6 }
+        ],
+        "Moon": [
+          { "aspect": "conjunct Moon", "points": 4, "keywords": "shared emotional language, deep understanding, comfort", "orb": 8 },
+          { "aspect": "trine Moon", "points": 5, "keywords": "emotional ease, natural nurturing, compatible needs", "orb": 6 },
+          { "aspect": "square Moon", "points": -3, "keywords": "different emotional needs, domestic friction", "orb": 6 },
+          { "aspect": "conjunct Venus", "points": 5, "keywords": "emotional-romantic bliss, deep affection, tenderness, long-term love", "orb": 6 },
+          { "aspect": "conjunct Mars", "points": 2, "keywords": "emotional passion, sexual chemistry, volatility", "orb": 6 },
+          { "aspect": "conjunct Saturn", "points": -1, "keywords": "emotional restriction or commitment, stabilizing", "orb": 6 }
+        ],
+        "Venus": [
+          { "aspect": "conjunct Venus", "points": 3, "keywords": "shared values, similar love language, aesthetic harmony", "orb": 6 },
+          { "aspect": "conjunct Mars", "points": 5, "keywords": "classic romantic-sexual attraction, magnetic chemistry", "orb": 6 },
+          { "aspect": "trine Mars", "points": 4, "keywords": "harmonious romantic-sexual flow, easy passion", "orb": 6 },
+          { "aspect": "square Mars", "points": 1, "keywords": "intense attraction with friction, passion with conflict", "orb": 6 },
+          { "aspect": "conjunct Jupiter", "points": 4, "keywords": "generosity, expansion in love, joy, abundance", "orb": 6 },
+          { "aspect": "conjunct Saturn", "points": 0, "keywords": "love with responsibility, commitment or restriction", "orb": 6 },
+          { "aspect": "conjunct Ascendant", "points": 4, "keywords": "natural attraction, charm, finds beautiful", "orb": 6 }
+        ],
+        "Mars": [
+          { "aspect": "conjunct Mars", "points": 2, "keywords": "shared drive and energy, competitive or collaborative", "orb": 6 },
+          { "aspect": "trine Mars", "points": 3, "keywords": "harmonious action, good teamwork, compatible drives", "orb": 6 },
+          { "aspect": "square Mars", "points": -2, "keywords": "conflict in action, power struggles, arguments", "orb": 6 },
+          { "aspect": "conjunct Ascendant", "points": 3, "keywords": "energizes, sexual attraction, assertiveness", "orb": 6 }
+        ],
+        "Jupiter": [
+          { "aspect": "conjunct Sun", "points": 4, "keywords": "expands identity, optimism, growth, blessing", "orb": 6 },
+          { "aspect": "conjunct Moon", "points": 4, "keywords": "emotional expansion, abundance, security", "orb": 6 },
+          { "aspect": "conjunct Venus", "points": 4, "keywords": "love expansion, generosity, joy in relationship", "orb": 6 }
+        ],
+        "Saturn": [
+          { "aspect": "conjunct Sun", "points": 0, "keywords": "structure or limits expression, karmic bond or oppressive", "orb": 6 },
+          { "aspect": "conjunct Moon", "points": -1, "keywords": "emotional responsibility or coldness, karmic", "orb": 6 },
+          { "aspect": "conjunct Venus", "points": -1, "keywords": "love with duty, commitment or rejection", "orb": 6 },
+          { "aspect": "trine Sun/Moon/Venus", "points": 3, "keywords": "supportive structure, mature love, stability", "orb": 6 }
+        ],
+        "Uranus": [
+          { "aspect": "conjunct Sun/Moon/Venus", "points": 1, "keywords": "excitement, unpredictability, awakening, instability", "orb": 6 }
+        ],
+        "Neptune": [
+          { "aspect": "conjunct Sun/Moon/Venus", "points": 2, "keywords": "spiritual romance, idealization, illusion or transcendence", "orb": 6 }
+        ],
+        "Pluto": [
+          { "aspect": "conjunct Sun", "points": 2, "keywords": "intense transformation, power dynamics, obsession", "orb": 6 },
+          { "aspect": "conjunct Moon", "points": 2, "keywords": "emotional intensity, deep bonding, power over emotions", "orb": 6 },
+          { "aspect": "conjunct Venus", "points": 3, "keywords": "intense attraction, transformative love, possessiveness", "orb": 6 }
+        ]
+      },
+      "double_whammy_bonus": {
+        "bonus_points": 3,
+        "description": "When both people have the same aspect to each other (e.g., Venus conjunct Mars both ways), indicates reciprocal energy exchange"
+      }
+    },
+    "house_overlay_synastry": {
+      "houses": {
+        "1": { "keywords": "identity, self-image, visibility", "planets": { "Sun": 3, "Moon": 3, "Venus": 4, "Mars": 3, "Jupiter": 3, "Saturn": 1, "Uranus": 1, "Neptune": 2, "Pluto": 2 } },
+        "2": { "keywords": "resources, values, security", "planets": { "Venus": 2, "Jupiter": 3, "Saturn": 1 } },
+        "3": { "keywords": "communication, learning", "planets": { "Mercury": 3, "Sun": 2 } },
+        "4": { "keywords": "home, emotional foundation", "planets": { "Moon": 5, "Venus": 4, "Sun": 3, "Saturn": 2 } },
+        "5": { "keywords": "creativity, romance, children", "planets": { "Sun": 4, "Venus": 5, "Mars": 4, "Jupiter": 3, "Moon": 3 } },
+        "6": { "keywords": "daily routine, service", "planets": { "default": 1 } },
+        "7": { "keywords": "partnership, marriage, ideal partner", "planets": { "Sun": 5, "Moon": 5, "Venus": 5, "Mars": 4, "Jupiter": 4, "Saturn": 3 } },
+        "8": { "keywords": "sexuality, intimacy, transformation", "planets": { "Mars": 4, "Venus": 4, "Pluto": 3, "Moon": 3, "Sun": 3 } },
+        "9": { "keywords": "beliefs, expansion, adventure", "planets": { "Jupiter": 3, "Sun": 2 } },
+        "10": { "keywords": "career, public image", "planets": { "Sun": 3, "Saturn": 2 } },
+        "11": { "keywords": "friends, community, ideals", "planets": { "Venus": 3, "Moon": 2, "Uranus": 2 } },
+        "12": { "keywords": "unconscious, spiritual, hidden", "planets": { "Neptune": 4, "Moon": 3, "Venus": 3, "Sun": 2, "Pluto": 3 } }
+      },
+      "composite_house_emphasis": {
+        "1": "Relationship is about identity and self-discovery",
+        "4": "Relationship is about home and emotional security",
+        "7": "Relationship is about partnership itself, balance",
+        "8": "Relationship is about transformation and deep intimacy",
+        "10": "Relationship is about public achievement and career",
+        "12": "Relationship is about spiritual growth and healing"
+      }
+    },
+    "composite_chart": {
+      "description": "Midpoint of all planetary pairs; the relationship as its own entity",
+      "sun": {
+        "sign_meanings": {
+          "Aries": "Adventure, independence, pioneering together",
+          "Taurus": "Stability, sensory pleasure, building security",
+          "Gemini": "Communication, learning, versatility",
+          "Cancer": "Creating home, emotional nurturing",
+          "Leo": "Creative expression, joy, celebration",
+          "Virgo": "Service, refinement, practical support",
+          "Libra": "Balance, beauty, partnership mastery",
+          "Scorpio": "Transformation, depth, intimacy",
+          "Sagittarius": "Expansion, adventure, meaning",
+          "Capricorn": "Achievement, legacy, responsibility",
+          "Aquarius": "Innovation, friendship, community",
+          "Pisces": "Spiritual union, compassion, transcendence"
+        },
+        "house_meanings": {
+          "1": "Relationship is about identity and self-discovery",
+          "4": "Relationship is about creating home and family",
+          "5": "Relationship is about creativity and joy",
+          "7": "Relationship is about partnership itself",
+          "8": "Relationship is about transformation and intimacy",
+          "10": "Relationship is about public achievement",
+          "12": "Relationship is about spiritual growth"
+        }
+      },
+      "moon": { "description": "Emotional needs and security of the relationship; how the relationship feels" },
+      "venus": { "description": "Love language and affection style of relationship" },
+      "mars": { "description": "How relationship takes action and expresses passion" },
+      "ascendant": { "description": "How relationship presents to world, couple's persona" },
+      "aspects": {
+        "Sun_Moon_harmony": "Aligned purpose and emotional needs = strong relationship",
+        "Venus_Mars_harmony": "Love and passion aligned = sexual-romantic flow",
+        "Sun_Saturn_hard": "Relationship faces obstacles or karmic tests",
+        "Moon_Neptune_harmony": "Spiritual-emotional fusion, compassionate bond"
+      }
+    },
+    "davison_relationship_chart": {
+      "description": "Midpoint of birth times AND birth locations; more fate-based than composite; shows relationship's destiny"
+    },
+    "magi_astrology": {
+      "cinderella_aspects": [
+        { "aspect": "Sun-Venus", "points": 5, "keywords": "romantic love, admiration, harmony" },
+        { "aspect": "Venus-Chiron", "points": 5, "keywords": "healing through love, soulmate indicator" },
+        { "aspect": "Moon-Chiron", "points": 5, "keywords": "emotional healing partnership" }
+      ],
+      "prince_charming_aspects": [
+        { "aspect": "Mars-Jupiter", "points": 5, "keywords": "protection, heroism, abundance in action" },
+        { "aspect": "Sun-Jupiter", "points": 5, "keywords": "confidence, success, expansion together" }
+      ],
+      "romantic_super_linkage": { "points": 8, "condition": "3+ romance planet linkages (Venus, Neptune, Chiron)", "keywords": "soulmate connection, destined romance" },
+      "sexual_linkages": [
+        { "aspect": "Mars-Pluto", "points": 4, "keywords": "intense sexual power, primal attraction" },
+        { "aspect": "Mars-Venus", "points": 4, "keywords": "sexual chemistry, romantic passion" },
+        { "aspect": "Venus-Pluto", "points": 4, "keywords": "obsessive attraction, transformative sexuality" }
+      ],
+      "clash_aspects": [
+        { "aspect": "Saturn-Venus", "points": -3, "keywords": "love restriction, coldness, karmic test" },
+        { "aspect": "Saturn-Mars", "points": -3, "keywords": "action frustration, blocked energy" }
+      ]
+    },
+    "asteroid_synastry": {
+      "juno": [
+        { "aspect": "conjunct Sun", "points": 4, "keywords": "sees as ideal marriage partner" },
+        { "aspect": "conjunct Ascendant", "points": 4, "keywords": "wants to marry, sees as spouse" },
+        { "aspect": "conjunct Juno", "points": 3, "keywords": "shared marriage values, alignment on commitment" }
+      ],
+      "eros_psyche": [
+        { "aspect": "Eros conjunct Psyche", "points": 5, "keywords": "soulmate axis, erotic-soul connection" },
+        { "aspect": "Psyche conjunct Eros", "points": 5, "keywords": "reciprocal soulmate link" }
+      ],
+      "union": [
+        { "aspect": "conjunct Sun/Moon/Venus", "points": 3, "keywords": "desire to merge and unite" }
+      ],
+      "destinn": [
+        { "aspect": "conjunct angles or luminaries", "points": 3, "keywords": "fated connection, soul agreement" }
+      ],
+      "karma": [
+        { "aspect": "conjunct planets", "points": 2, "keywords": "past life bond, karmic connection" }
+      ],
+      "nessus_dejanira_warnings": [
+        { "aspect": "Nessus conjunct personal planets", "points": -5, "keywords": "potential for abuse patterns, power dynamics", "recommendation": "Seek counseling, be cautious" },
+        { "aspect": "Nessus conjunct Dejanira", "points": -8, "keywords": "classic abuse indicator", "recommendation": "High risk relationship, professional support essential" }
+      ]
+    },
+    "nodal_synastry": {
+      "aspects": [
+        { "aspect": "North Node conjunct Sun", "points": 4, "keywords": "helps fulfill soul mission, fated growth" },
+        { "aspect": "North Node conjunct Moon", "points": 4, "keywords": "nurtures soul growth, emotional destiny" },
+        { "aspect": "South Node conjunct planets", "points": 2, "keywords": "past life connection, familiar but may be stagnant" },
+        { "aspect": "NN conjunct SN (axis crossing)", "points": 3, "keywords": "karmic axis, teacher-student dynamic" }
+      ]
+    },
+    "vertex_synastry": {
+      "aspects": [
+        { "aspect": "Vertex conjunct planets or angles", "points": 3, "keywords": "fated encounter, destiny point activated" }
+      ]
+    },
+    "red_flags": {
+      "tier_1_serious_warnings": [
+        "Nessus-Dejanira contacts (abuse potential)",
+        "Multiple harsh Saturn aspects to personal planets (restriction, coldness)",
+        "Multiple Pluto hard aspects without balancing harmony (control, obsession)",
+        "Mars square Mars + other harsh aspects (constant conflict)"
+      ],
+      "tier_2_caution_flags": [
+        "Moon square Moon (emotional incompatibility)",
+        "Venus square Saturn (love feels restricted)",
+        "Multiple 12th house overlays without spiritual alignment (confusion, secrets)",
+        "No easy aspects between personal planets (lack of flow)"
+      ],
+      "tier_3_growth_challenges": [
+        "Sun square Sun (different core identities)",
+        "Uranus conjunct personal planets (instability, unpredictability)",
+        "Neptune hard aspects (illusion, disappointment)"
+      ]
+    },
+    "green_lights": {
+      "tier_1_soulmate_indicators": [
+        "Sun-Moon conjunction or trine (perfect harmony)",
+        "Venus-Mars conjunction (classic romance)",
+        "Multiple Cinderella/Prince Charming linkages",
+        "Eros-Psyche axis activated",
+        "Composite Sun-Moon harmony",
+        "North Node connections"
+      ],
+      "tier_2_strong_compatibility": [
+        "Moon-Moon trine (emotional ease)",
+        "Venus-Venus harmony (shared values)",
+        "Multiple 5th or 7th house overlays",
+        "Jupiter aspects to personal planets (blessing)",
+        "Saturn trines (supportive commitment)"
+      ]
+    },
+    "interpretation_template": {
+      "sections": [
+        { "name": "first_impression", "keywords": ["Sun-ASC overlays", "Venus-Mars chemistry"] },
+        { "name": "emotional_connection", "keywords": ["Moon aspects", "Moon house overlays", "emotional security"] },
+        { "name": "communication", "keywords": ["Mercury aspects", "mental compatibility"] },
+        { "name": "long_term_potential", "keywords": ["Saturn/Jupiter aspects", "7th house", "Juno contacts"] },
+        { "name": "challenges", "keywords": ["hard aspects", "red flags", "growth areas"] },
+        { "name": "soul_purpose", "keywords": ["nodal connections", "12th house", "spiritual growth"] }
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "psychologist": {
+    "planets": ["Neptune", "Chiron", "Pluto"],
+    "signs": ["Pisces", "Scorpio"],
+    "houses": ["12th", "8th"],
+    "aspects": ["Neptune aspects to Mercury or Moon", "Chiron in 12th"],
+    "weight": 9.5,
+    "strength_factors": ["Conjunctions to personal planets", "Angular houses"],
+    "sources": ["web:1", "web:3", "web:5", "web:7"]
+  },
+  "healer": {
+    "planets": ["Chiron", "Neptune", "Pluto"],
+    "signs": ["Pisces", "Virgo"],
+    "houses": ["6th", "12th"],
+    "aspects": ["Chiron-Neptune conjunction", "Neptune in 12th"],
+    "weight": 10.0,
+    "strength_factors": ["Aspects to Ascendant", "Ruler of 6th/12th"],
+    "sources": ["web:1", "web:5", "web:8", "web:14", "web:15"]
+  },
+  "empath": {
+    "planets": ["Neptune", "Moon"],
+    "signs": ["Pisces", "Cancer", "Libra", "Scorpio", "Virgo"],
+    "houses": ["12th", "4th"],
+    "aspects": ["Neptune-Moon aspects", "Pisces stellium"],
+    "weight": 9.8,
+    "strength_factors": ["Water sign emphasis", "12th house cusp"],
+    "sources": ["web:2", "web:5", "web:8"]
+  },
+  "psychic": {
+    "planets": ["Neptune", "Pluto", "Uranus"],
+    "signs": ["Pisces", "Scorpio"],
+    "houses": ["12th", "8th"],
+    "aspects": ["Neptune/Pluto to Sun/Moon/Mercury", "Fixed stars like Sirius"],
+    "weight": 9.7,
+    "strength_factors": ["12th house emphasis", "Kundalini indicators"],
+    "sources": ["web:3", "web:9"]
+  },
+  "mystic": {
+    "planets": ["Neptune", "Pluto"],
+    "signs": ["Pisces"],
+    "houses": ["12th"],
+    "aspects": ["Neptune in Pisces/12th", "Pluto-12th"],
+    "weight": 10.0,
+    "strength_factors": ["Pisces/Neptune dominance", "Mystical fixed stars"],
+    "sources": ["web:5", "web:13"]
+  },
+  "teacher": {
+    "planets": ["Jupiter", "Mercury"],
+    "signs": ["Sagittarius", "Gemini"],
+    "houses": ["9th", "3rd"],
+    "aspects": ["Jupiter in Sagittarius", "Jupiter angular"],
+    "weight": 9.2,
+    "strength_factors": ["Jupiter-Sagittarius rulership", "9th house stellium"],
+    "sources": ["web:11", "web:17"]
+  },
+  "high_level_mystery_school_adept": {
+    "planets": ["Saturn", "Neptune", "Pluto"],
+    "signs": ["Capricorn", "Pisces"],
+    "houses": ["10th", "12th"],
+    "aspects": ["Saturn in Capricorn/10th", "Neptune-Pluto aspects"],
+    "weight": 9.6,
+    "strength_factors": ["Saturn discipline", "Hierarchical initiations"],
+    "sources": ["web:4", "web:10", "web:12", "web:18"]
+  },
+  "karmic_links": {
+    "nodes": ["South Node in healer signs", "Vertex in 12th/8th"],
+    "aspects": ["Nodal axis 6th/12th", "Vertex contacts"],
+    "sources": ["web:6", "web:16"]
+  },
+  "synthesis_methodology": {
+    "weighting": "Orb <5° tight=10, loose=5; House angular +2, succedent +1; Dignity +1.5",
+    "strength_calc": "Sum weights, normalize /10, threshold >8 strong indicator",
+    "delineation": "Cluster 3+ indicators per role for confirmation"
+  }
+}

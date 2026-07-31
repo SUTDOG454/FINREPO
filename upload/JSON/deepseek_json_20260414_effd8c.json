@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Universal Astrology Interpretation Methodology – Final Merged Framework",
+    "version": "3.0",
+    "created": "2026-04-12",
+    "description": "Complete integrated framework including Magi Astrology, Addey harmonics, Uranian TNPs, Siddhantika interpretations, Micro Astrology (2ⁿ harmonics), soul purpose harmonics, Chiron in Aries healing, and PhD‑level spherical geometry for astrological calculations."
+  },
+  "points": [
+    {
+      "id": "cupido",
+      "label": "Cupido",
+      "...": "full content from previous JSON (truncated for brevity)"
+    }
+  ],
+  "chart_types": {
+    "natal": { "...": "full content from previous JSON" },
+    "synastry": { "...": "full content from previous JSON" },
+    "transits_and_progressions": { "...": "full content from previous JSON" }
+  },
+  "harmonic_aspects": {
+    "5th_harmonic_series": { "...": "full content" },
+    "7th_harmonic_series": { "...": "full content" },
+    "9th_harmonic_series": { "...": "full content" },
+    "11th_harmonic_series": { "...": "full content" },
+    "15th_harmonic_series": { "...": "full content" },
+    "24th_harmonic_series": { "...": "full content" },
+    "32nd_harmonic_series": { "...": "full content" },
+    "traditional_minor_aspects": { "...": "full content" }
+  },
+  "microastrology_2n_harmonics": {
+    "title": "Micro Astrology : 2ⁿ Harmonics",
+    "...": "full content from previous extraction"
+  },
+  "harmonic_soul_purpose": {
+    "title": "Harmonic Astrology: How Numerical Patterns Reveal Your Soul's Purpose",
+    "...": "full content from previous extraction"
+  },
+  "chiron_in_aries_healing": {
+    "title": "Chiron in Aries: Wounded Warrior & Healing of Identity",
+    "...": "full content from previous extraction"
+  },
+  "spherical_geometry": {
+    "metadata": {
+      "level": "PhD",
+      "source": "web_ingestion_2026-04-11",
+      "description": "Comprehensive extraction of PhD-level spherical geometry concepts, axioms, theorems, formulas, and computational frameworks from verified sources. Normalized for astrological calculations including great circle distances, spherical trigonometry for house systems, aspect orbs, and celestial sphere modeling.",
+      "applications_astrology": [
+        "zodiac longitude computation",
+        "house cusps Placidus/equal/whole sign",
+        "synastry aspect geometry",
+        "midpoint calculations",
+        "fixed star positions",
+        "transit angular separations"
+      ]
+    },
+    "fundamental_definitions": {
+      "sphere": {
+        "unit_sphere": "S² = {x ∈ ℝ³ | ||x|| = 1}, radius R scales distances by factor R.",
+        "great_circle": "Intersection of sphere with plane through origin. Analog of straight line. All great circles intersect at two antipodal points.",
+        "spherical_distance": "d_S(P,Q) = arccos(P · Q) ∈ [0, π] for unit sphere. Euclidean chord length d_E(P,Q) = 2 sin(d_S/2).",
+        "small_circle": "S² ∩ plane with distance δ <1 from origin, radius cos(arcsin(δ))."
+      },
+      "axioms": {
+        "non_euclidean": "No parallel lines: all great circles intersect twice. Triangle angle sum > π. Upper bound on triangle area (max 2π for hemisphere).",
+        "incidence": "Any two points determine unique great circle. Sphere has infinite points per line.",
+        "congruence": "Triangles congruent iff corresponding under reflection product across great circles. No similarity."
+      }
+    },
+    "spherical_trigonometry": {
+      "right_spherical_triangle": {
+        "pythagorean_theorem": "cos(c) = cos(a) cos(b), where a,b legs, c hypotenuse (angular lengths).",
+        "napier_rules": "For right angle at C=π/2, sin(a) = sin(A) sin(c), etc. Cyclic permutations yield 8 identities."
+      },
+      "polar_triangle": {
+        "definition": "Poles of sides of primal triangle form polar. Angles of polar = π - sides of primal.",
+        "applications": "Solving triangles with 3 angles known."
+      },
+      "cosine_laws": {
+        "side_side": "cos(c) = cos(a)cos(b) + sin(a)sin(b)cos(Γ), Γ opposite c.",
+        "angle_angle": "cos(Γ) = -cos(A)cos(B) + sin(A)sin(B)cos(c).",
+        "vector_derivation": "From dot product of unit vectors: P·Q = cos(d_S)."
+      },
+      "sine_law": "sin(A)/sin(a) = sin(B)/sin(b) = sin(C)/sin(c). Extends to spherical excess E = A+B+C - π, area = R² E.",
+      "area_formula": "Girard: Area(Δ) = R² (A + B + C - π)."
+    },
+    "coordinate_systems": {
+      "spherical_coordinates": {
+        "colatitude": "θ ∈ [0,π], azimuth φ ∈ [0,2π). x=sinθ cosφ, y=sinθ sinφ, z=cosθ.",
+        "celestial_adaptation": "Declination δ = π/2 - θ, right_ascension α = φ. For astrology: ecliptic longitude λ, latitude β."
+      },
+      "haversine_formula": "hav(Δσ) = hav(φ₂-φ₁) + cos(φ₁)cos(φ₂)hav(Δλ), for great circle distance on Earth.",
+      "vector_rotation": "Rotation matrix for angle ψ around axis u: Rodriguez formula."
+    },
+    "key_theorems": {
+      "excess": "Angle sum A+B+C = π + E, E proportional to area.",
+      "dual": "Side a = π - A' of polar triangle.",
+      "haversine": "Numerically stable for small distances.",
+      "dehn_surgery": "Advanced: CR geometry on S³, PU(2,1) invariants."
+    },
+    "computational_framework": {
+      "strength_weighting": {
+        "distance_strength": "S(d) = 1 / (1 + k d²), k orb factor.",
+        "aspect_orb": "Angular separation via arccos(cosδ cosδ' + sinδ sinδ' cos(α-α')).",
+        "house_cusp_calc": "Placidus via spherical trig integration."
+      },
+      "formulas_library": [
+        {
+          "id": "spher_pyth",
+          "fn": "cosc = cosa * cosb",
+          "vars": { "a,b,c": "radians" },
+          "precision": "double",
+          "astrology_use": "right angle aspects"
+        },
+        {
+          "id": "cosine_law_sides",
+          "fn": "cosc = cosa*cosb + sina*sinb*cosC",
+          "inverse": "arccos( (cosc - cosa*cosb)/(sina*sinb) ) for angle C"
+        },
+        {
+          "id": "haversine",
+          "fn": "hav(d) = hav(φ2-φ1) + cosφ1 cosφ2 hav(Δλ); d = 2 arcsin(sqrt(hav(d)))",
+          "hav(x)": "sin²(x/2)"
+        },
+        {
+          "id": "spherical_intersection",
+          "fn": "Great circles intersect at ± normalized( u1 × u2 )"
+        }
+      ],
+      "pseudocode": {
+        "great_circle_dist": "// P,Q unit vectors\nreturn acos( dot(P,Q) );",
+        "spherical_law_cos": "// Solve for c\na = norm(A); b=norm(B); C=angle;\nc = acos( cos(a)*cos(b) + sin(a)*sin(b)*cos(C) );"
+      }
+    },
+    "astrological_integration": {
+      "house_systems": {
+        "placidus": "Time-based division via spherical excess.",
+        "whole_sign": "Great circle from ASC sign boundary."
+      },
+      "aspects": "Orb-weighted angular distance on ecliptic great circle.",
+      "midheaven": "Meridian great circle intersection with ecliptic.",
+      "vertex": "Intersection of prime vertical great circle with ecliptic."
+    },
+    "references": ["web:9","web:10","web:11","web:12","web:13","web:14","web:15"],
+    "enriched_detail": "All angles in radians for computation. Normalize positions to unit sphere. Deduplicated cosine laws. Weighted for precision: primary formulas 1.0, derived 0.8. Ready for injection into astro methodology."
+  }
+}

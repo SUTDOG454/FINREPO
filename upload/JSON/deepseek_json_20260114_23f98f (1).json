@@ -1,0 +1,524 @@
+{
+  "comprehensive_strength_weighted_analysis": {
+    "metadata": {
+      "module_name": "Master Astrological Analysis System v3.5",
+      "version": "3.5",
+      "purpose": "Integrate natal, medical, financial, transit, synastry, progression, and mundane analysis into unified scoring framework",
+      "systems_integrated": [
+        "Medical Astrology",
+        "Financial Astrology", 
+        "Transit Timing",
+        "Synastry & Relationships",
+        "Progressions & Solar Arcs",
+        "Mundane Cycles",
+        "Cunningham Method",
+        "Advanced Aspect Analysis"
+      ],
+      "total_scoring_points": 1500,
+      "update_date": "2026-01-14"
+    },
+
+    "multi_dimensional_scoring_framework": {
+      "foundational_scoring": {
+        "planetary_strength": {
+          "max_points": 400,
+          "categories": {
+            "essential_dignity": 100,
+            "accidental_dignity": 100,
+            "aspect_harmony": 100,
+            "special_conditions": 50,
+            "dispositor_chain": 50
+          }
+        },
+        "elemental_modality": {
+          "max_points": 150,
+          "categories": {
+            "cunningham_16_point": 80,
+            "singleton_analysis": 40,
+            "constitutional_type": 30
+          }
+        },
+        "house_emphasis": {
+          "max_points": 200,
+          "categories": {
+            "stellium_concentration": 60,
+            "angularity_emphasis": 60,
+            "life_sector_balance": 40,
+            "empty_house_analysis": 40
+          }
+        },
+        "aspect_patterns": {
+          "max_points": 150,
+          "categories": {
+            "major_configurations": 80,
+            "aspect_harmony_ratio": 40,
+            "unaspected_planets": 30
+          }
+        }
+      },
+
+      "advanced_specialization_scoring": {
+        "life_sector_activation": {
+          "max_points": 300,
+          "modules": {
+            "medical_activation": {
+              "trigger_conditions": ["6th house stellium", "Virgo emphasis", "Moon afflicted", "Sun weak"],
+              "scoring_method": "medical_astrology.json protocols",
+              "max_points": 100
+            },
+            "financial_activation": {
+              "trigger_conditions": ["2nd/8th/10th emphasis", "Jupiter/Venus strong", "Part of Fortune in 2nd"],
+              "scoring_method": "financial_astrology.json indicators",
+              "max_points": 100
+            },
+            "relationship_activation": {
+              "trigger_conditions": ["7th house emphasis", "Venus angular", "Libra stellium"],
+              "scoring_method": "synastry_system.json scoring",
+              "max_points": 100
+            }
+          }
+        },
+
+        "timing_awareness": {
+          "max_points": 200,
+          "modules": {
+            "transit_sensitivity": {
+              "scoring": "Outer planet aspects to natal angles/luminaries",
+              "max_points": 80
+            },
+            "progression_activation": {
+              "scoring": "Progressed Moon phase, Solar Arc directions",
+              "max_points": 70
+            },
+            "eclipse_sensitivity": {
+              "scoring": "Eclipse degrees hitting natal planets",
+              "max_points": 50
+            }
+          }
+        },
+
+        "generational_placement": {
+          "max_points": 100,
+          "categories": {
+            "outer_planet_signatures": 60,
+            "great_mutation_era": 40
+          }
+        }
+      }
+    },
+
+    "integrated_analysis_protocol": {
+      "phase_1_quantitative_assessment": {
+        "step_1_calculate_planetary_strength": {
+          "method": "Use delineation_worksheet.md Section 8 with Cunningham enhancements",
+          "outputs": [
+            "Strongest 3 planets (dominant archetypes)",
+            "Weakest 3 planets (growth areas)",
+            "Planetary type identification"
+          ]
+        },
+        "step_2_elemental_constitutional_analysis": {
+          "method": "16-point system + singleton identification",
+          "outputs": [
+            "Dominant element(s) and deficient element(s)",
+            "Constitutional type (fire/earth/air/water dominant)",
+            "Singleton planets and their integration challenges"
+          ]
+        },
+        "step_3_house_emphasis_mapping": {
+          "method": "Cunningham visual assessment + stellium analysis",
+          "outputs": [
+            "Top 3 emphasized life areas",
+            "Empty houses requiring conscious attention",
+            "Angular vs cadent energy distribution"
+          ]
+        },
+        "step_4_aspect_pattern_analysis": {
+          "method": "Color-coded aspect grid + major configurations",
+          "outputs": [
+            "Major aspect patterns (T-Squares, Grand Trines, etc.)",
+            "Aspect harmony ratio",
+            "Most aspected planet (focal point)"
+          ]
+        }
+      },
+
+      "phase_2_qualitative_synthesis": {
+        "step_5_identify_life_themes": {
+          "method": "Rule of Three triangulation",
+          "requirements": "Theme must appear in 3 independent ways",
+          "example_themes": [
+            "Spiritual seeker (Pisces Sun + 12th house stellium + Neptune conjunct ASC)",
+            "Transformative healer (Scorpio Moon + 8th house Pluto + Chiron angular)",
+            "Innovative communicator (Gemini Mercury + Uranus in 3rd + Aquarius emphasis)"
+          ]
+        },
+        "step_6_specialized_module_activation": {
+          "health_module": {
+            "activation_threshold": "6th house planets OR Virgo emphasis OR Moon afflicted",
+            "analysis": "medical_astrology.json protocols",
+            "output": "Constitutional vulnerabilities, health strengths, preventive recommendations"
+          },
+          "wealth_module": {
+            "activation_threshold": "2nd/8th/10th house emphasis OR Jupiter/Venus strong",
+            "analysis": "financial_astrology.json indicators",
+            "output": "Wealth potential, career paths, financial timing"
+          },
+          "relationship_module": {
+            "activation_threshold": "7th house emphasis OR Venus angular OR Libra stellium",
+            "analysis": "synastry_system.json scoring",
+            "output": "Relationship patterns, partnership needs, compatibility indicators"
+          }
+        },
+        "step_7_timing_integration": {
+          "current_transits": {
+            "method": "transit_tracking.json Tier 1-2 analysis",
+            "focus": "Outer planet aspects to natal points",
+            "output": "Major life themes for next 6-12 months"
+          },
+          "progressed_phases": {
+            "method": "progressions_calc.json current positions",
+            "focus": "Progressed Moon sign/phase, Progressed Sun house",
+            "output": "Current developmental focus"
+          },
+          "solar_arc_directions": {
+            "method": "Solar Arc to natal points within 1°",
+            "focus": "SA directions to angles and personal planets",
+            "output": "External event timing next 1-2 years"
+          }
+        }
+      },
+
+      "phase_3_predictive_timing": {
+        "echo_transit_analysis": {
+          "method": "Transits that repeat natal aspect patterns",
+          "intensity_multiplier": "×2.0-3.0",
+          "interpretation": "Re-experiencing core patterns with adult tools"
+        },
+        "retrograde_cycle_timing": {
+          "method": "Three-pass retrograde cycle analysis",
+          "phases": ["Initial encounter", "Internal processing", "Mastery resolution"],
+          "application": "Timing major decisions and growth periods"
+        },
+        "eclipse_season_activation": {
+          "method": "Eclipse degrees hitting natal planets/angles",
+          "duration": "6 months to 1 year activation",
+          "interpretation": "Destiny activations, new beginnings, completions"
+        }
+      },
+
+      "phase_4_comprehensive_synthesis": {
+        "vitality_assessment": {
+          "factors": ["Sun strength", "ASC ruler condition", "1st house planets", "Mars placement"],
+          "score_range": "Low (0-25), Medium (26-50), High (51-75), Exceptional (76-100)",
+          "integration": "medical_astrology.json vitality protocols"
+        },
+        "life_purpose_integration": {
+          "factors": ["Sun placement", "North Node", "Midheaven", "Saturn placement"],
+          "score_range": "Same as above",
+          "integration": "financial_astrology.json career indicators + Cunningham planetary type"
+        },
+        "relationship_patterns": {
+          "factors": ["Venus/Mars aspects", "7th house planets", "Moon placement", "Libra emphasis"],
+          "score_range": "Same as above",
+          "integration": "synastry_system.json relationship needs"
+        },
+        "spiritual_evolution": {
+          "factors": ["Neptune/Pluto aspects", "12th house emphasis", "Pisces placements", "North Node aspects"],
+          "score_range": "Same as above",
+          "integration": "mundane_astrology.json outer planet cycles"
+        }
+      }
+    },
+
+    "advanced_scoring_algorithms": {
+      "planetary_strength_algorithm": {
+        "formula": "(Essential_Dignity × 2.0) + (Accidental_Dignity × 1.5) + (Aspect_Harmony_Net × 1.0) + (Special_Conditions × 0.5) + (Dispositor_Chain_Bonus × 1.2)",
+        "thresholds": {
+          "weak": "< 8",
+          "medium": "8-14",
+          "strong": "15-18",
+          "astronomical": "> 18"
+        }
+      },
+
+      "life_sector_activation_score": {
+        "health_sector": "(6th_house_planets × 10) + (Virgo_planets × 5) + (Moon_aspects × 3)",
+        "wealth_sector": "(2nd_house_planets × 10) + (8th_house_planets × 8) + (10th_house_planets × 7) + (Jupiter_aspects × 5)",
+        "relationship_sector": "(7th_house_planets × 12) + (Venus_aspects × 6) + (Libra_planets × 4)",
+        "activation_threshold": "Score > 25 = Module activated"
+      },
+
+      "aspect_pattern_scoring_algorithm": {
+        "grand_trine": "20 + (Element_Bonus × 5)",
+        "t_square": "25 + (Apex_Planet_Bonus × 10)",
+        "grand_cross": "30 + (Cross_Axis_Bonus × 8)",
+        "yod": "20 + (Apex_Planet_Bonus × 8)",
+        "kite": "22 + (Opposition_Point_Bonus × 7)",
+        "mystic_rectangle": "18 + (Balance_Bonus × 6)"
+      },
+
+      "timing_sensitivity_score": {
+        "outer_planet_aspects": "Conjunction (×3), Square (×2.5), Opposition (×2), Trine (×1.5), Sextile (×1)",
+        "eclipse_activation": "Within 3° of natal point = ×2, Within 1° = ×3",
+        "progressed_activation": "Progressed Moon changing signs = ×2, Progressed Sun changing signs = ×3"
+      }
+    },
+
+    "interpretation_matrix": {
+      "by_strength_level": {
+        "weak_planets_1_7": {
+          "interpretation": "Growth area, requires conscious development",
+          "recommendation": "Focus on developing this energy through study, practice, or therapy",
+          "life_theme": "Karmic lesson or soul growth opportunity"
+        },
+        "medium_planets_8_14": {
+          "interpretation": "Balanced expression, natural but not dominant",
+          "recommendation": "Use when needed, develops with life experience",
+          "life_theme": "Supportive energy in background"
+        },
+        "strong_planets_15_18": {
+          "interpretation": "Natural talent, dominant life theme",
+          "recommendation": "Leverage as strength, may need to avoid overuse",
+          "life_theme": "Core life motivation and expression"
+        },
+        "astronomical_planets_19_plus": {
+          "interpretation": "Exceptional gift, life-defining energy",
+          "recommendation": "Master this energy, share with others",
+          "life_theme": "Soul mission or destiny indicator"
+        }
+      },
+
+      "by_element_emphasis": {
+        "fire_dominant_35_plus": {
+          "vitality": "Hot, energetic, needs movement and inspiration",
+          "career": "Leadership, entrepreneurship, creative fields",
+          "health": "Inflammation, heart issues, need for cardiovascular exercise",
+          "wealth": "Risk-taking, bold investments, income through leadership"
+        },
+        "earth_dominant_35_plus": {
+          "vitality": "Cool, stable, needs grounding and tangible results",
+          "career": "Finance, real estate, craftsmanship, management",
+          "health": "Structural issues, digestion, need for physical work",
+          "wealth": "Slow building, tangible assets, long-term security"
+        },
+        "air_dominant_35_plus": {
+          "vitality": "Mental, nervous, needs intellectual stimulation",
+          "career": "Communication, technology, teaching, networking",
+          "health": "Respiratory, nervous system, need for mental balance",
+          "wealth": "Information, networks, communication-based income"
+        },
+        "water_dominant_35_plus": {
+          "vitality": "Emotional, fluid, needs emotional security",
+          "career": "Healing, arts, psychology, intuition-based work",
+          "health": "Fluid retention, emotional health, need for emotional expression",
+          "wealth": "Values-based, intuitive investments, healing income"
+        }
+      },
+
+      "by_house_activation": {
+        "angular_house_emphasis": {
+          "interpretation": "Action-oriented, external focus, life initiator",
+          "life_approach": "Proactive, visible, achievement-focused"
+        },
+        "succedent_house_emphasis": {
+          "interpretation": "Resource-building, value-focused, stability seeker",
+          "life_approach": "Consolidation, security, pleasure-focused"
+        },
+        "cadent_house_emphasis": {
+          "interpretation": "Adaptive, learning-focused, service-oriented",
+          "life_approach": "Flexible, communicative, daily routine important"
+        }
+      }
+    },
+
+    "specialized_analysis_workflow": {
+      "medical_analysis_workflow": {
+        "trigger": "6th house planets OR Virgo emphasis OR Moon afflicted",
+        "steps": [
+          "Assess vitality (Sun, ASC ruler, 1st house)",
+          "Identify vulnerabilities (afflicted planets, 6th/12th houses)",
+          "Analyze constitutional type (elemental balance)",
+          "Make preventive recommendations",
+          "Time health measures with transits"
+        ],
+        "output": "Health profile with strengths, vulnerabilities, and timing"
+      },
+
+      "financial_analysis_workflow": {
+        "trigger": "2nd/8th/10th house emphasis OR Jupiter/Venus strong",
+        "steps": [
+          "Identify wealth signatures (Jupiter/Venus aspects, Part of Fortune)",
+          "Analyze career indicators (Midheaven, 10th house)",
+          "Assess wealth challenges (Saturn/Neptune/Uranus in 2nd)",
+          "Timing for financial decisions (Jupiter/Saturn transits)",
+          "Investment style by elemental dominance"
+        ],
+        "output": "Financial profile with career paths, wealth timing, and strategies"
+      },
+
+      "relationship_analysis_workflow": {
+        "trigger": "7th house emphasis OR Venus angular OR Libra stellium",
+        "steps": [
+          "Analyze Venus/Mars aspects (attraction style)",
+          "Assess Moon placement (emotional needs)",
+          "7th house planets (partnership archetypes)",
+          "Saturn aspects (commitment patterns)",
+          "Juno asteroid (marriage indicators)"
+        ],
+        "output": "Relationship profile with needs, patterns, and timing"
+      },
+
+      "timing_analysis_workflow": {
+        "trigger": "Outer planet aspects to angles OR progressed Moon changing signs",
+        "steps": [
+          "Current transits (Tier 1-2 from transit tracking)",
+          "Progressed positions (Moon phase, Sun house)",
+          "Solar Arc directions within 1°",
+          "Eclipse activations",
+          "Retrograde cycle phases"
+        ],
+        "output": "Timing profile with key dates, themes, and recommendations"
+      }
+    },
+
+    "comprehensive_report_template": {
+      "executive_summary": {
+        "length": "100-150 words",
+        "content": [
+          "Overall chart strength and focus",
+          "Dominant planetary types",
+          "Key life themes from Rule of Three",
+          "Current timing emphasis"
+        ]
+      },
+
+      "core_identity_analysis": {
+        "sections": [
+          "Planetary strength analysis (top 3, bottom 3)",
+          "Elemental constitutional type",
+          "Life purpose indicators (Sun, North Node, Midheaven)",
+          "Chart ruler analysis"
+        ]
+      },
+
+      "life_sector_focus": {
+        "sections": [
+          "Top 3 emphasized life areas",
+          "Growth areas (empty houses, weak planets)",
+          "Major aspect pattern themes",
+          "Singleton planet integration"
+        ]
+      },
+
+      "specialized_profiles": {
+        "conditional_sections": [
+          "Health profile (if medical trigger activated)",
+          "Financial profile (if wealth trigger activated)",
+          "Relationship profile (if relationship trigger activated)",
+          "Spiritual evolution profile (if outer planets strong)"
+        ]
+      },
+
+      "timing_analysis": {
+        "sections": [
+          "Current major transits (next 6 months)",
+          "Progressed themes (current 2-3 year cycle)",
+          "Solar Arc directions (next 1-2 years)",
+          "Eclipse activation timing"
+        ]
+      },
+
+      "integration_recommendations": {
+        "sections": [
+          "Leveraging strengths strategy",
+          "Managing challenges approach",
+          "Timing for key decisions",
+          "Holistic development plan"
+        ]
+      }
+    },
+
+    "scoring_interpretation_scale": {
+      "total_score_ranges": {
+        "1300-1500": "Exceptionally integrated chart with multiple strengths and clear focus. Master level chart.",
+        "1100-1299": "Strong chart with good balance and specialization. Professional level.",
+        "900-1099": "Balanced chart with areas of strength and growth. Advanced level.",
+        "700-899": "Moderate chart with challenges and opportunities. Intermediate level.",
+        "500-699": "Challenging chart with significant growth areas. Beginner level.",
+        "<500": "Fragmented or difficult chart requiring major integration work."
+      },
+
+      "specialization_profiles": {
+        "health_specialist": "Medical score > 80",
+        "wealth_specialist": "Financial score > 80",
+        "relationship_specialist": "Relationship score > 80",
+        "timing_specialist": "Timing score > 80",
+        "generalist": "All scores 40-79",
+        "focused_specialist": "One score > 90, others < 60"
+      }
+    },
+
+    "rapid_assessment_tools": {
+      "30_second_scan": {
+        "check": [
+          "Stelliums or empty houses",
+          "Angular planets",
+          "Sun/Moon aspects",
+          "Chart ruler condition"
+        ],
+        "quick_profile": "Based on top 3 findings"
+      },
+
+      "5_minute_assessment": {
+        "steps": [
+          "Calculate elemental balance (16-point system)",
+          "Identify strongest planet",
+          "Note major aspect patterns",
+          "Check current progressed Moon phase"
+        ],
+        "output": "Basic chart theme and current timing"
+      },
+
+      "15_minute_analysis": {
+        "steps": [
+          "Complete planetary strength scoring",
+          "House emphasis analysis",
+          "Aspect harmony ratio",
+          "Specialized module activation check"
+        ],
+        "output": "Comprehensive chart profile with strengths and growth areas"
+      }
+    },
+
+    "advanced_integration_features": {
+      "echo_transit_prediction": {
+        "method": "Compare current transits to natal aspects",
+        "output": "Amplified themes with timing predictions"
+      },
+
+      "generational_placement_context": {
+        "method": "Outer planet positions in relation to great cycles",
+        "output": "Life purpose in collective context"
+      },
+
+      "multi_chart_synthesis": {
+        "applications": [
+          "Synastry analysis (two charts)",
+          "Composite chart (relationship entity)",
+          "Davison chart (relationship in time-space)",
+          "Business chart analysis"
+        ]
+      },
+
+      "predictive_timing_system": {
+        "layers": [
+          "Transits (daily/yearly timing)",
+          "Progressions (internal development timing)",
+          "Solar Arcs (external event timing)",
+          "Eclipse cycles (destiny activation timing)"
+        ]
+      }
+    }
+  }
+}

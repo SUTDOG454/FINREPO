@@ -1,0 +1,97 @@
+{
+  "microastrology_2n_harmonics": {
+    "... (previous content remains) ...",
+
+    "rectification_workflow_example": {
+      "title": "Step‑by‑step rectification using Princess Diana’s chart (from PDF pages 213‑225)",
+      "description": "Shows how two candidate birth times were tested against multiple events and progressions. Only the correct time satisfies all exact harmonic conditions.",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Obtain two candidate birth times from records: (A) 1 July 1961 19:45, (B) 1 July 1961 14:00.",
+          "note": "The PDF notes that 14:00 is the correct time after rectification."
+        },
+        {
+          "step": 2,
+          "action": "Compute Sun positions for each candidate using sidereal zodiac (ayanamsa 23°45′56″ for 2000, precession adjusted).",
+          "result": "Candidate A Sun ≈ 16°26′14″ Gemini; Candidate B Sun ≈ 16°12′35″ Gemini."
+        },
+        {
+          "step": 3,
+          "action": "Compare each candidate Sun with Suns of known events/people (death, sons, husband, marriage). For each pair, compute the difference in longitude.",
+          "example_comparison": {
+            "against_William_Prince_Sun": "William’s Sun = 06°35′23″ Gemini. Difference A = 9°50′51″; difference B = 9°37′12″."
+          }
+        },
+        {
+          "step": 4,
+          "action": "Check if the difference can be expressed as an exact sum of the base harmonic increments (see increment table).",
+          "calculation_A": "9°50′51″ should equal 9°50′37″ (9°50′37″ is a known sum: 9°50′37″ = 5°37′30″ + 2°48′45″ + 1°24′22″ + …). Difference A is 14″ off → not exact.",
+          "calculation_B": "9°37′12″ should equal 9°37′27″ (9°37′27″ = 9°50′37″ – 10′32″ – 2′38″). Difference B is 15″ off → also not exact, but closer? Wait, the PDF shows B is actually exact after further adjustments (see page 214)."
+        },
+        {
+          "step": 5,
+          "action": "Use progressions (secondary, converse, tertiary, minor) for each event. For death (31 Aug 1997 01:50), compute progressed positions for both candidate birth times.",
+          "finding": "Only with candidate B (14:00) did secondary Mars = Mars/Saturn, secondary Sun = natal Sun, secondary Pluto = secondary MC = natal Pluto, etc., with exact harmonic orbs (zero seconds)."
+        },
+        {
+          "step": 6,
+          "action": "Cross‑check with family members’ Suns. The PDF shows that candidate B gives differences that are within seconds of the exact harmonic sums for William, Harry, Charles, Dodi, and the marriage Sun.",
+          "conclusion": "Candidate B (14:00) is correct. The exact birth time was further refined to 14:01:20 (page 218)."
+        }
+      ]
+    },
+
+    "advanced_harmonic_increment_usage": {
+      "description": "How to combine the base increments to match any observed difference. The increments can be added or subtracted in any order. The table below lists common sums that appear frequently in rectifications.",
+      "common_sums": [
+        { "sum_arc": "0°21′05″", "components": ["0°10′32″ + 0°10′32″"] },
+        { "sum_arc": "0°42′11″", "components": ["0°21′05″ + 0°21′05″"] },
+        { "sum_arc": "1°24′22″", "components": ["0°42′11″ + 0°42′11″"] },
+        { "sum_arc": "2°48′45″", "components": ["1°24′22″ + 1°24′22″"] },
+        { "sum_arc": "5°37′30″", "components": ["2°48′45″ + 2°48′45″"] },
+        { "sum_arc": "8°26′15″", "components": ["5°37′30″ + 2°48′45″"] },
+        { "sum_arc": "9°50′37″", "components": ["5°37′30″ + 2°48′45″ + 1°24′22″"] },
+        { "sum_arc": "11°15′00″", "components": ["5°37′30″ + 5°37′30″"] },
+        { "sum_arc": "14°03′45″", "components": ["11°15′ + 2°48′45″"] },
+        { "sum_arc": "16°52′30″", "components": ["11°15′ + 5°37′30″"] },
+        { "sum_arc": "18°16′52″", "components": ["11°15′ + 5°37′30″ + 1°24′22″"] },
+        { "sum_arc": "22°30′00″", "components": ["11°15′ + 11°15′"] },
+        { "sum_arc": "28°07′30″", "components": ["22°30′ + 5°37′30″"] },
+        { "sum_arc": "33°45′00″", "components": ["22°30′ + 11°15′"] },
+        { "sum_arc": "39°22′30″", "components": ["22°30′ + 11°15′ + 5°37′30″"] },
+        { "sum_arc": "45°00′00″", "components": ["22°30′ + 22°30′"] }
+      ],
+      "negative_differences": "If the event Sun is earlier in longitude than the natal Sun, you can subtract increments (e.g., 9°50′37″ – 10′32″ – 2′38″ = 9°37′27″)."
+    },
+
+    "software_and_calculation_notes": {
+      "precision_requirements": "Because orbs are zero seconds, all calculations must be done to at least 0.01 arcsecond (1/100 of a second). Most standard astrology software does not support this; the author used Zet 9 Geo. For modern use, consider programming your own harmonic calculator using Swiss Ephemeris with high precision.",
+      "sidereal_ayanamsa": "The author fixed ayanamsa at 23°45′56″ for the year 2000 and uses a precession rate of 50.2388475″ per year. For any given date, compute: ayanamsa = 23°45′56″ + (year – 2000) × 50.2388475″.",
+      "harmonic_chart_generation": "To generate a 2ⁿ harmonic chart, multiply every planet’s sidereal longitude (in degrees) by 2ⁿ, then take modulo 360°. Then check for conjunctions (orb = 0°). Any conjunction in that harmonic chart indicates an exact 2ⁿ harmonic aspect in the natal chart.",
+      "midpoint_pictures": "A midpoint picture like SU = MO/VE means that the Sun’s longitude equals the arithmetic mean of Moon and Venus longitudes (within zero orb). In Micro Astrology, this equality must hold exactly when the harmonic is applied (i.e., after multiplying by 2ⁿ, the positions become identical)."
+    },
+
+    "cross_system_integration_example": {
+      "title": "How to combine Micro Astrology with Addey harmonics and Uranian TNPs",
+      "scenario": "You have a couple’s birth times rectified using the 2ⁿ method. You now want to understand their relationship dynamics.",
+      "steps": [
+        "1. Rectify both birth times using Micro Astrology (zero orb, sidereal, 2ⁿ harmonics).",
+        "2. Convert the rectified times to tropical zodiac (if you prefer) for psychological interpretation.",
+        "3. Use Addey’s 5th, 7th, and 9th harmonics (with orbs of 1‑2°) to assess creativity, fate, and marriage potential – these are not zero‑orb and give a broader picture.",
+        "4. Use Uranian TNPs (Cupido, Hades, etc.) with the 90° dial and midpoints to see how the couple’s relationship fits into family, society, or karmic patterns.",
+        "5. The exact harmonic relationships from Micro Astrology can serve as ‘anchors’ – they confirm that the couple is indeed linked by fate at a micro level, while Addey and Uranian explain the nature of that link."
+      ],
+      "example_application": "After rectifying Princess Diana’s birth time to 14:01:20, you could examine her 5th harmonic aspects with Prince Charles (e.g., Venus quintile Mars) for romantic chemistry, and her 7th harmonic aspects for fated obsession. The Uranian TNPs might show Cupido‑Hades midpoints indicating public family turmoil."
+    },
+
+    "cautions_and_limitations": {
+      "note": "Micro Astrology is extremely strict. It requires exact birth times (to the second) and precise event times. It is not suitable for charts with unknown or rounded birth times. It also uses a fixed ayanamsa; different ayanamsa values will break the harmonic relationships. The method is best for research and validation, not for casual interpretation.",
+      "common_pitfalls": [
+        "Using the wrong ayanamsa or precession rate will produce false harmonics.",
+        "Rounding event times to the nearest minute (instead of second) will cause errors.",
+        "Applying zero‑orb to psychological aspects (like Addey’s septile) is not intended; those have natural orbs of 1‑2°."
+      ]
+    }
+  }
+}

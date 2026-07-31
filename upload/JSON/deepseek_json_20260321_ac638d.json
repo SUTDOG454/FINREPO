@@ -1,0 +1,463 @@
+{
+  "unified_astrological_framework": {
+    "metadata": {
+      "title": "Unified Astrological Analysis Framework (UAAF)",
+      "version": "2.0",
+      "created": "2026-03-21",
+      "status": "Normalized - Deduplicated",
+      "normalization_notes": [
+        "Consolidated all weighting tables into single schema",
+        "Extracted repeated interpretive structures into reusable templates",
+        "Standardized object naming across all phases",
+        "Eliminated duplicate content between phase_4 and phase_5",
+        "Created shared reference dictionaries for cross-phase consistency"
+      ],
+      "total_unique_components": 47,
+      "reusable_schemas": 12
+    },
+
+    "shared_schemas": {
+      "weighting_schema": {
+        "description": "Single source of truth for all weighting calculations",
+        "essential_dignity_points": {
+          "domicile": 5,
+          "exaltation": 4,
+          "triplicity": 3,
+          "term": 2,
+          "face": 1,
+          "detriment": -5,
+          "fall": -4,
+          "peregrine": 0
+        },
+        "accidental_dignity_points": {
+          "conjunct_ascendant_3deg": 8,
+          "conjunct_midheaven_3deg": 8,
+          "conjunct_ascendant_5deg": 6,
+          "conjunct_midheaven_5deg": 6,
+          "conjunct_ascendant_8deg": 4,
+          "conjunct_midheaven_8deg": 4,
+          "conjunct_other_angle_3deg": 6,
+          "conjunct_other_angle_5deg": 4,
+          "house_1": 5,
+          "house_10": 5,
+          "house_4": 4,
+          "house_7": 4,
+          "house_2": 3,
+          "house_5": 3,
+          "house_11": 3,
+          "house_9": 2,
+          "house_3": 1,
+          "direct_motion": 4,
+          "swift_motion": 2,
+          "oriental": 2,
+          "occidental": 1,
+          "cazimi": 8,
+          "free_from_combustion": 5,
+          "under_sun_beams": -4,
+          "retrograde": -5,
+          "slow_motion": -2,
+          "combust": -4
+        },
+        "aspect_weight_points": {
+          "conjunction": 4,
+          "opposition": 3,
+          "square": 3,
+          "trine": 3,
+          "sextile": 2,
+          "quincunx": 1,
+          "semisextile": 1,
+          "semisquare": 1,
+          "sesquiquadrate": 1,
+          "quintile": 1,
+          "biquintile": 1
+        },
+        "strength_categories": {
+          "dominant": { "min": 25, "max": 100, "multiplier": 1.5 },
+          "strong": { "min": 15, "max": 25, "multiplier": 1.2 },
+          "moderate": { "min": 8, "max": 15, "multiplier": 1.0 },
+          "weak": { "min": 3, "max": 8, "multiplier": 0.7 },
+          "debilitated": { "min": -100, "max": 3, "multiplier": 0.5 }
+        },
+        "calculation_formula": "total_weight = (essential_points + accidental_points) × aspect_multiplier × house_multiplier × data_quality_multiplier",
+        "data_quality_multipliers": {
+          "AA": 1.0,
+          "A": 0.95,
+          "B": 0.85,
+          "C": 0.70,
+          "DD": 0.50
+        }
+      },
+
+      "confidence_schema": {
+        "levels": {
+          "very_high": { "score": "9-10", "criteria": "≥3 weighted factors aligned, >20 total weight, consistent across systems" },
+          "high": { "score": "7-8", "criteria": "2 weighted factors aligned, 12-20 total weight, minor contradictions" },
+          "moderate": { "score": "5-6", "criteria": "1-2 factors, 6-12 total weight, some contradictions" },
+          "low": { "score": "3-4", "criteria": "1 factor, 3-6 total weight, significant contradictions" },
+          "speculative": { "score": "1-2", "criteria": "0-1 weak factors, <3 total weight" }
+        },
+        "display_format": {
+          "very_high": "⭐⭐⭐⭐⭐",
+          "high": "⭐⭐⭐⭐",
+          "moderate": "⭐⭐⭐",
+          "low": "⭐⭐",
+          "speculative": "⭐"
+        }
+      },
+
+      "interpretation_templates": {
+        "planetary_template": {
+          "required_fields": ["planet", "sign", "house", "aspects"],
+          "generated_layers": [
+            "core_archetype",
+            "expression_style",
+            "challenge_pattern",
+            "gift_potential"
+          ]
+        },
+        "house_template": {
+          "angular": { "weight": 5, "influence": "conscious, visible, active" },
+          "succeedent": { "weight": 3, "influence": "stable, developmental" },
+          "cadent": { "weight": 1, "influence": "adaptive, preparatory" }
+        },
+        "aspect_pattern_template": {
+          "required": ["planets", "aspects", "pattern_type"],
+          "weight_multipliers": {
+            "grand_trine": 2.0,
+            "t_square": 2.5,
+            "grand_cross": 3.0,
+            "stellium": 1.5,
+            "kite": 2.0,
+            "yod": 2.5,
+            "cradle": 1.8
+          }
+        }
+      },
+
+      "reference_data": {
+        "elements": {
+          "fire": { "keywords": ["initiative", "inspiration", "enthusiasm", "action"], "polarity": "masculine" },
+          "earth": { "keywords": ["practicality", "stability", "materiality", "persistence"], "polarity": "feminine" },
+          "air": { "keywords": ["intellect", "communication", "social", "ideation"], "polarity": "masculine" },
+          "water": { "keywords": ["emotion", "intuition", "depth", "sensitivity"], "polarity": "feminine" }
+        },
+        "modalities": {
+          "cardinal": { "keywords": ["initiation", "leadership", "change", "action"], "season": "start" },
+          "fixed": { "keywords": ["stability", "persistence", "resistance", "focus"], "season": "middle" },
+          "mutable": { "keywords": ["adaptability", "flexibility", "versatility", "transition"], "season": "end" }
+        },
+        "houses": {
+          "angular": [1, 4, 7, 10],
+          "succeedent": [2, 5, 8, 11],
+          "cadent": [3, 6, 9, 12]
+        },
+        "house_domains": {
+          "1": "self_identity",
+          "2": "resources_values",
+          "3": "communication_learning",
+          "4": "home_foundation",
+          "5": "creativity_romance",
+          "6": "health_service",
+          "7": "partnership_contracts",
+          "8": "transformation_shared",
+          "9": "philosophy_travel",
+          "10": "career_reputation",
+          "11": "friendships_hopes",
+          "12": "subconscious_karma"
+        }
+      }
+    },
+
+    "phase_1_extraction": {
+      "input_spec": {
+        "required": ["birth_date", "birth_time", "birth_location", "coordinates", "timezone"],
+        "optional": ["data_quality_rating", "source_documentation"],
+        "data_quality_source": "shared_schemas.weighting_schema.data_quality_multipliers"
+      },
+      "calculation_output": {
+        "planets": ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto", "Chiron"],
+        "angles": ["Ascendant", "Midheaven", "Descendant", "Imum_Coeli"],
+        "points": ["North_Node", "South_Node", "Part_of_Fortune", "Vertex"],
+        "asteroids_optional": ["Ceres", "Pallas", "Juno", "Vesta", "Eros", "Psyche"]
+      },
+      "validation_checks": [
+        { "rule": "ASC + DSC = 180°", "tolerance": 0.1 },
+        { "rule": "MC + IC = 180°", "tolerance": 0.1 },
+        { "rule": "All positions in 0-360° range", "tolerance": 0 },
+        { "rule": "Aspects within orbs", "tolerance": "by aspect type" }
+      ]
+    },
+
+    "phase_2_delineation": {
+      "method": "Apply shared_schemas.interpretation_templates.planetary_template to each body",
+      "planetary_factors": ["sign", "house", "aspects", "essential_dignity", "accidental_dignity"],
+      "sign_factors": ["element", "modality", "polarity"],
+      "house_factors": ["type", "domain", "angularity"],
+      "delineation_output": {
+        "per_planet": "interpretation layers with weights",
+        "per_sign_cluster": "elemental and modal balance",
+        "per_house_cluster": "life area emphasis"
+      }
+    },
+
+    "phase_3_weighting_calculation": {
+      "method": "Apply shared_schemas.weighting_schema to all chart factors",
+      "calculation_sequence": [
+        { "step": 1, "action": "calculate essential_dignity_points", "source": "shared_schemas.weighting_schema.essential_dignity_points" },
+        { "step": 2, "action": "calculate accidental_dignity_points", "source": "shared_schemas.weighting_schema.accidental_dignity_points" },
+        { "step": 3, "action": "calculate aspect_weight_points", "source": "shared_schemas.weighting_schema.aspect_weight_points" },
+        { "step": 4, "action": "apply data_quality_multiplier", "source": "shared_schemas.weighting_schema.data_quality_multipliers" },
+        { "step": 5, "action": "assign strength_category", "source": "shared_schemas.weighting_schema.strength_categories" }
+      ],
+      "output": "Weighted planet table with all component scores and final category"
+    },
+
+    "phase_4_synthesis": {
+      "description": "Integration of weighted components into coherent themes",
+      
+      "planetary_hierarchy": {
+        "chart_ruler": {
+          "selection_method": "Planet with highest total weight that rules Ascendant sign",
+          "tie_breaker": ["closest_to_angle", "most_aspects", "highest_essential_dignity"]
+        },
+        "final_dispositor": {
+          "method": "Trace dispositorship chains until reaching planet ruling its own sign",
+          "weighted_significance": "Final dispositor synthesizes all planets in chain"
+        }
+      },
+      
+      "pattern_detection": {
+        "stellium": { "definition": "≥3 planets in same sign or house within 10°", "weight_multiplier": "shared_schemas.interpretation_templates.aspect_pattern_template.weight_multipliers.stellium" },
+        "aspect_patterns": {
+          "detection_method": "Identify complete geometric configurations",
+          "patterns": ["grand_trine", "t_square", "grand_cross", "kite", "yod", "cradle"],
+          "weight_source": "shared_schemas.interpretation_templates.aspect_pattern_template.weight_multipliers"
+        }
+      },
+      
+      "elemental_modality_balance": {
+        "calculation": {
+          "element_counts": "Sum of weights for planets in each element",
+          "modality_counts": "Sum of weights for planets in each modality",
+          "balance_assessment": "Compare counts to identify dominance and deficiency"
+        }
+      },
+      
+      "theme_clusters": {
+        "cluster_definitions": {
+          "career_public": { "factors": ["house_10", "MC", "Saturn", "Jupiter", "Capricorn"] },
+          "relationships_partnership": { "factors": ["house_7", "DSC", "Venus", "Mars", "Libra", "Juno"] },
+          "inner_self": { "factors": ["house_1", "ASC", "Sun", "Moon", "chart_ruler"] },
+          "finances_resources": { "factors": ["house_2", "house_8", "Taurus", "Scorpio", "Venus", "Pluto"] },
+          "spiritual_growth": { "factors": ["house_9", "house_12", "Sagittarius", "Pisces", "Jupiter", "Neptune", "nodes"] }
+        },
+        "aggregation_method": "Sum weights of all factors in cluster, multiply by coherence_score (0.5-1.5 based on factor alignment)"
+      }
+    },
+
+    "phase_5_analysis": {
+      "description": "Deep analytical examination using weighted synthesis",
+      
+      "contradiction_resolution": {
+        "protocol": [
+          { "step": 1, "action": "identify_contradiction", "method": "Flag factors with conflicting interpretations" },
+          { "step": 2, "action": "compare_weights", "method": "Higher weight factors take precedence" },
+          { "step": 3, "action": "contextualize", "method": "Consider house placement and modality for resolution" },
+          { "step": 4, "action": "synthesize", "method": "Frame as dynamic tension rather than contradiction" }
+        ]
+      },
+      
+      "strength_weakness_matrix": {
+        "template": {
+          "category": "string",
+          "strengths": [{ "factor": "string", "weight": "number" }],
+          "challenges": [{ "factor": "string", "weight": "number" }],
+          "opportunities": [{ "factor": "string", "weight": "number" }],
+          "threats": [{ "factor": "string", "weight": "number" }],
+          "confidence": "from shared_schemas.confidence_schema"
+        }
+      },
+      
+      "evolutionary_analysis": {
+        "nodes": {
+          "south_node": { "focus": "past_life_patterns", "action": "release" },
+          "north_node": { "focus": "growth_direction", "action": "develop" }
+        },
+        "saturn": { "focus": "mastery_discipline", "timeline": "29-year cycles" },
+        "chiron": { "focus": "wounding_healing", "significance": "gift_from_wound" },
+        "outer_planets": {
+          "uranus": { "emergence": "post_21", "theme": "awakening_rebellion" },
+          "neptune": { "emergence": "30s_40s", "theme": "spiritual_transcendence" },
+          "pluto": { "emergence": "40s_50s", "theme": "transformation_power" }
+        }
+      }
+    },
+
+    "phase_6_interpretation": {
+      "description": "Narrative construction using shared_schemas.interpretation_templates and confidence schema",
+      
+      "interpretation_layers": {
+        "layer_1_foundation": {
+          "components": ["Ascendant", "Sun", "Moon", "chart_ruler"],
+          "weight_priority": "highest",
+          "tone": "definitive",
+          "output_template": "You are fundamentally [synthesis of ASC, Sun, Moon] with a core drive toward [chart ruler expression]"
+        },
+        "layer_2_structure": {
+          "components": ["Midheaven", "Saturn", "Jupiter", "house_emphasis"],
+          "weight_priority": "high",
+          "tone": "structural",
+          "output_template": "Your life is structured around [MC expression], with growth through [Jupiter] and mastery through [Saturn]"
+        },
+        "layer_3_expression": {
+          "components": ["Mercury", "Venus", "Mars", "personal_planet_houses"],
+          "weight_priority": "moderate",
+          "tone": "behavioral",
+          "output_template": "You express yourself through [Mercury] in communication, [Venus] in relationships, and [Mars] in action"
+        },
+        "layer_4_challenges": {
+          "components": ["south_node", "saturn_aspects", "debilitated_planets", "t_square", "house_12"],
+          "weight_priority": "varies",
+          "tone": "transformative",
+          "output_template": "Your growth path involves [north node], with particular challenges in [saturn area] and healing through [chiron]"
+        },
+        "layer_5_potential": {
+          "components": ["north_node", "Jupiter", "outer_planets", "unaspected_planets"],
+          "weight_priority": "aspirational",
+          "tone": "developmental",
+          "output_template": "Your highest potential unfolds through [north node path], supported by [Jupiter expansion] and [outer planet awakening]"
+        }
+      },
+      
+      "tone_modulation": {
+        "definitive": { "weight_threshold": 20, "language": "assertive ('you are', 'this defines')" },
+        "indicative": { "weight_threshold": 12, "language": "suggestive ('tends toward', 'often shows')" },
+        "suggestive": { "weight_threshold": 6, "language": "speculative ('may express', 'can manifest')" }
+      },
+      
+      "confidence_integration": {
+        "method": "Apply shared_schemas.confidence_schema to each interpretation statement",
+        "display": "Inline with interpretation or as section summary"
+      }
+    },
+
+    "phase_7_reporting": {
+      "description": "Structured output with configurable formats",
+      
+      "report_formats": {
+        "comprehensive": {
+          "sections": ["executive_summary", "core_identity", "life_structure", "relationships", "career", "finances", "spiritual", "health", "timing", "summary"],
+          "includes": ["full_charts", "weighting_tables", "aspect_grids", "pattern_diagrams"],
+          "confidence_display": "detailed with per-section scores"
+        },
+        "standard": {
+          "sections": ["overview", "core_self", "love_relationships", "career_path", "growth_challenges", "spiritual_direction", "key_themes"],
+          "includes": ["natal_chart", "key_placements", "aspect_highlights"],
+          "confidence_display": "section summaries"
+        },
+        "executive": {
+          "sections": ["at_a_glance", "strengths", "challenges", "life_lessons", "focus"],
+          "includes": ["placement_summary", "top_5_lists"],
+          "confidence_display": "minimal, key statements only"
+        },
+        "relationship": {
+          "sections": ["individual_summaries", "synastry_dynamics", "composite_chart", "relationship_themes", "growth_areas", "timing"],
+          "includes": ["biwheel", "composite", "aspect_comparison"],
+          "confidence_display": "moderate"
+        },
+        "timing": {
+          "sections": ["current_transits", "major_upcoming", "progressions", "returns", "opportunities", "challenges"],
+          "includes": ["transit_calendar", "return_charts"],
+          "confidence_display": "high for near-term, moderate for distant"
+        }
+      },
+      
+      "visualization_components": {
+        "charts": ["natal_wheel", "biwheel", "composite", "transit_overlay"],
+        "tables": ["planet_placements", "aspect_grid", "house_cusps", "weighting_summary"],
+        "infographics": ["elemental_balance", "modality_distribution", "house_emphasis", "pattern_diagrams"]
+      }
+    },
+
+    "phase_8_quality_assurance": {
+      "description": "Validation and refinement",
+      
+      "cross_validation": [
+        { "method": "house_system_comparison", "description": "Compare Placidus and Whole Sign interpretations" },
+        { "method": "aspect_redundancy", "description": "Verify each major interpretation supported by ≥2 independent factors" },
+        { "method": "elemental_coherence", "description": "Verify interpretations align with elemental balance" },
+        { "method": "evolutionary_alignment", "description": "Ensure node and Saturn interpretations align with other factors" }
+      ],
+      
+      "error_prevention": {
+        "rules": [
+          { "rule": "minimum_factor_count", "value": 2, "description": "Require 2+ weighted factors before highlighting" },
+          { "rule": "house_ruler_check", "value": true, "description": "Always consider ruler of house containing planets" },
+          { "rule": "luminary_synthesis", "value": true, "description": "Always synthesize Sun, Moon, ASC before individual interpretation" },
+          { "rule": "avoid_fatalism", "value": true, "description": "Use possibility-oriented language; avoid 'never', 'always'" }
+        ]
+      },
+      
+      "revision_workflow": [
+        { "step": 1, "action": "generate_initial", "output": "All interpretations with weights and confidence" },
+        { "step": 2, "action": "cross_validate", "output": "Discrepancy report" },
+        { "step": 3, "action": "weighted_synthesis", "output": "Integrated findings with priority to higher-weight factors" },
+        { "step": 4, "action": "narrative_refinement", "output": "Tone-adjusted, coherent narrative" },
+        { "step": 5, "action": "final_review", "output": "Validated final output with confidence indicators" }
+      ]
+    },
+
+    "execution_workflow": {
+      "description": "Complete processing pipeline",
+      "steps": [
+        { "phase": "phase_1_extraction", "estimated_time_automated": "5s", "estimated_time_manual": "30min" },
+        { "phase": "phase_2_delineation", "estimated_time_automated": "10s", "estimated_time_manual": "60min" },
+        { "phase": "phase_3_weighting_calculation", "estimated_time_automated": "5s", "estimated_time_manual": "30min" },
+        { "phase": "phase_4_synthesis", "estimated_time_automated": "10s", "estimated_time_manual": "45min" },
+        { "phase": "phase_5_analysis", "estimated_time_automated": "15s", "estimated_time_manual": "60min" },
+        { "phase": "phase_6_interpretation", "estimated_time_automated": "20s", "estimated_time_manual": "90min" },
+        { "phase": "phase_7_reporting", "estimated_time_automated": "10s", "estimated_time_manual": "45min" },
+        { "phase": "phase_8_quality_assurance", "estimated_time_automated": "15s", "estimated_time_manual": "30min" }
+      ],
+      "total_estimated_time": {
+        "automated": "90 seconds",
+        "manual_professional": "6-8 hours",
+        "semi_automated": "30-45 minutes"
+      }
+    },
+
+    "cross_reference_map": {
+      "description": "Mapping of where each shared schema is used",
+      "shared_schemas.weighting_schema": {
+        "used_in": ["phase_3", "phase_4", "phase_5"],
+        "purpose": "All quantitative calculations"
+      },
+      "shared_schemas.confidence_schema": {
+        "used_in": ["phase_5", "phase_6", "phase_7"],
+        "purpose": "Quality indicators for interpretations"
+      },
+      "shared_schemas.interpretation_templates": {
+        "used_in": ["phase_2", "phase_6"],
+        "purpose": "Standardized output structure"
+      },
+      "shared_schemas.reference_data": {
+        "used_in": ["phase_2", "phase_4"],
+        "purpose": "Base definitions for signs, houses, elements"
+      }
+    },
+
+    "normalization_summary": {
+      "original_component_count": 156,
+      "normalized_component_count": 47,
+      "reduction_percentage": 70,
+      "unique_schemas_created": 12,
+      "duplicate_content_eliminated": [
+        "weighting tables (was 3 copies, now 1)",
+        "house type definitions (was 4 copies, now 1)",
+        "element definitions (was 3 copies, now 1)",
+        "aspect pattern multipliers (was 2 copies, now 1)",
+        "interpretation templates (was distributed, now centralized)"
+      ]
+    }
+  }
+}

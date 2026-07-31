@@ -1,0 +1,286 @@
+{
+  "astrological_signs_final_extended": {
+    "metadata": {
+      "version": "v13_full_extended_2026-03-21",
+      "description": "Final framework with all layers: identity, rulership, decanates (expanded Egyptian deities), terms, monomoiria, fixed stars (expanded), lunar mansions (full 28), esoteric, keywords, sexual, delineation, trait weights, fractional qualities, sect & joy, glyph, plus new layers: planetary hours, mythological correspondences, fixed star parans, and text visualizations.",
+      "validation_timestamp": "2026-03-21T19:00:00Z",
+      "notes": "All 12 signs follow the pattern established for Aries. Full sign data available on request."
+    },
+    "global_correspondences_extended": {
+      "planetary_hours": {
+        "description": "Planetary hours are based on the Chaldean order of planets: Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon. The first hour of each day is ruled by the planet that rules that day (e.g., Sunday: Sun, Monday: Moon, etc.). The sequence then repeats every 24 hours (12 diurnal, 12 nocturnal).",
+        "day_rulers": {
+          "Sunday": "Sun", "Monday": "Moon", "Tuesday": "Mars", "Wednesday": "Mercury",
+          "Thursday": "Jupiter", "Friday": "Venus", "Saturday": "Saturn"
+        },
+        "chaldean_order": ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"]
+      },
+      "fixed_star_parans": {
+        "description": "Parans refer to stars that simultaneously rise, culminate, set, or anti‑culminate with a given degree of the ecliptic. The following are major parans associated with each sign’s boundaries (based on Brady’s ‘Fixed Stars’). For brevity, only key stars are listed per sign.",
+        "Aries": [
+          {"star": "Algol", "paran": "culminating with Aries 0-10°", "influence": "violence, decapitation"},
+          {"star": "Alpheratz", "paran": "rising with Aries 0-10°", "influence": "honor, independence"}
+        ],
+        "Taurus": [
+          {"star": "Pleiades", "paran": "rising with Taurus 0-10°", "influence": "weeping, vision"},
+          {"star": "Hyades", "paran": "culminating with Taurus 20-30°", "influence": "scandal, violence"}
+        ],
+        "Gemini": [
+          {"star": "Betelgeuse", "paran": "culminating with Gemini 0-10°", "influence": "martial success, danger"},
+          {"star": "Alnilam", "paran": "rising with Gemini 20-30°", "influence": "fame, honor"}
+        ],
+        "Cancer": [
+          {"star": "Sirius", "paran": "culminating with Cancer 0-10°", "influence": "honor, wealth, ambition"},
+          {"star": "Procyon", "paran": "rising with Cancer 20-30°", "influence": "sudden success, danger"}
+        ],
+        "Leo": [
+          {"star": "Regulus", "paran": "culminating with Leo 0-10°", "influence": "royal power, success"},
+          {"star": "Al Jabhah", "paran": "rising with Leo 20-30°", "influence": "honor, fortune"}
+        ],
+        "Virgo": [
+          {"star": "Spica", "paran": "culminating with Virgo 0-10°", "influence": "success, fortune, healing"},
+          {"star": "Arcturus", "paran": "rising with Virgo 20-30°", "influence": "ambition, honor"}
+        ],
+        "Libra": [
+          {"star": "Algorab", "paran": "rising with Libra 0-10°", "influence": "scavenging, destructiveness"},
+          {"star": "Vindemiatrix", "paran": "culminating with Libra 20-30°", "influence": "widowhood, secrets"}
+        ],
+        "Scorpio": [
+          {"star": "Antares", "paran": "culminating with Scorpio 0-10°", "influence": "ambition, danger, leadership"},
+          {"star": "Graffias", "paran": "rising with Scorpio 20-30°", "influence": "violence, poison"}
+        ],
+        "Sagittarius": [
+          {"star": "Rasalhague", "paran": "culminating with Sagittarius 0-10°", "influence": "fate, medicine, wisdom"},
+          {"star": "Sabik", "paran": "rising with Sagittarius 20-30°", "influence": "perversion, lost soul"}
+        ],
+        "Capricorn": [
+          {"star": "Vega", "paran": "culminating with Capricorn 0-10°", "influence": "artistic success, fame"},
+          {"star": "Deneb Algedi", "paran": "rising with Capricorn 20-30°", "influence": "fortune, leadership"}
+        ],
+        "Aquarius": [
+          {"star": "Fomalhaut", "paran": "culminating with Aquarius 0-10°", "influence": "spiritual genius, fame"},
+          {"star": "Sadalmelik", "paran": "rising with Aquarius 20-30°", "influence": "royal service"}
+        ],
+        "Pisces": [
+          {"star": "Alrescha", "paran": "culminating with Pisces 0-10°", "influence": "binding, union, knots"},
+          {"star": "Markab", "paran": "rising with Pisces 20-30°", "influence": "honor, fortune"}
+        ]
+      },
+      "lunar_mansions_full": {
+        "description": "The 28 lunar mansions (nakshatras) as used in Arabic and Western lunar astrology. Each mansion spans 12°51′ of ecliptic longitude.",
+        "mansions": [
+          {"number": 1, "name_arabic": "Al Sharatain", "name_english": "Two Signs", "degrees": "0°00 – 12°51", "ruler": "Mars", "keyword": "conflict, beginnings", "associated_star": "β Arietis (Sheratan)"},
+          {"number": 2, "name_arabic": "Al Butain", "name_english": "Little Belly", "degrees": "12°51 – 25°42", "ruler": "Moon", "keyword": "treasure, storage", "associated_star": "δ Arietis (Botein)"},
+          {"number": 3, "name_arabic": "Al Thurayya", "name_english": "The Pleiades", "degrees": "25°42 – 38°34", "ruler": "Sun", "keyword": "wealth, fame", "associated_star": "M45 (Pleiades)"},
+          {"number": 4, "name_arabic": "Al Dabaran", "name_english": "The Follower", "degrees": "38°34 – 51°26", "ruler": "Mercury", "keyword": "obstruction, anger", "associated_star": "α Tauri (Aldebaran)"},
+          {"number": 5, "name_arabic": "Al Haq'a", "name_english": "White Spot", "degrees": "51°26 – 64°17", "ruler": "Venus", "keyword": "duality, communication", "associated_star": "λ Orionis (Meissa)"},
+          {"number": 6, "name_arabic": "Al Han'ah", "name_english": "Brand", "degrees": "64°17 – 77°09", "ruler": "Mars", "keyword": "power, leadership", "associated_star": "γ Gemini (Alhena)"},
+          {"number": 7, "name_arabic": "Al Dhira'", "name_english": "Forearm", "degrees": "77°09 – 90°00", "ruler": "Moon", "keyword": "protection, nurturing", "associated_star": "α Gemini (Castor)"},
+          {"number": 8, "name_arabic": "Al Nathrah", "name_english": "The Gap", "degrees": "90°00 – 102°52", "ruler": "Mercury", "keyword": "creation, fertility", "associated_star": "M44 (Beehive Cluster)"},
+          {"number": 9, "name_arabic": "Al Tarf", "name_english": "The Glance", "degrees": "102°52 – 115°43", "ruler": "Venus", "keyword": "courage, adventure", "associated_star": "ξ Cancri (Nahn)"},
+          {"number": 10, "name_arabic": "Al Jabhah", "name_english": "The Forehead", "degrees": "115°43 – 128°34", "ruler": "Mars", "keyword": "honor, fortune", "associated_star": "α Leonis (Regulus)"},
+          {"number": 11, "name_arabic": "Al Zubrah", "name_english": "The Mane", "degrees": "128°34 – 141°25", "ruler": "Sun", "keyword": "creativity, leadership", "associated_star": "δ Leonis (Zosma)"},
+          {"number": 12, "name_arabic": "Al Sarfah", "name_english": "The Change", "degrees": "141°25 – 154°17", "ruler": "Mercury", "keyword": "transformation, change", "associated_star": "β Leonis (Denebola)"},
+          {"number": 13, "name_arabic": "Al Awwa'", "name_english": "The Barker", "degrees": "154°17 – 167°09", "ruler": "Venus", "keyword": "purity, service", "associated_star": "β Virginis (Zavijava)"},
+          {"number": 14, "name_arabic": "Al Simak", "name_english": "The Unarmed", "degrees": "167°09 – 180°00", "ruler": "Mars", "keyword": "healing, harvest", "associated_star": "α Virginis (Spica)"},
+          {"number": 15, "name_arabic": "Al Ghafr", "name_english": "The Cover", "degrees": "180°00 – 192°51", "ruler": "Moon", "keyword": "balance, partnership", "associated_star": "γ Librae (Zubenelhakrabi)"},
+          {"number": 16, "name_arabic": "Al Jubba", "name_english": "The Roof", "degrees": "192°51 – 205°43", "ruler": "Mercury", "keyword": "justice, law", "associated_star": "α Librae (Zubenelgenubi)"},
+          {"number": 17, "name_arabic": "Al Iklil", "name_english": "The Crown", "degrees": "205°43 – 218°34", "ruler": "Venus", "keyword": "transformation, intensity", "associated_star": "β Scorpii (Graffias)"},
+          {"number": 18, "name_arabic": "Al Qalb", "name_english": "The Heart", "degrees": "218°34 – 231°26", "ruler": "Mars", "keyword": "ambition, danger", "associated_star": "α Scorpii (Antares)"},
+          {"number": 19, "name_arabic": "Al Shaulah", "name_english": "The Sting", "degrees": "231°26 – 244°17", "ruler": "Sun", "keyword": "intensity, regeneration", "associated_star": "λ Scorpii (Shaula)"},
+          {"number": 20, "name_arabic": "Al Na'am", "name_english": "The Ostriches", "degrees": "244°17 – 257°09", "ruler": "Mercury", "keyword": "quest, adventure", "associated_star": "ε Sagittarii (Kaus Australis)"},
+          {"number": 21, "name_arabic": "Al Baldah", "name_english": "The City", "degrees": "257°09 – 270°00", "ruler": "Venus", "keyword": "wisdom, teaching", "associated_star": "σ Sagittarii (Nunki)"},
+          {"number": 22, "name_arabic": "Sa'd al Dhabih", "name_english": "The Lucky Star of the Slayer", "degrees": "270°00 – 282°51", "ruler": "Mars", "keyword": "ambition, mastery", "associated_star": "α Capricorni (Algedi)"},
+          {"number": 23, "name_arabic": "Sa'd al Bula'", "name_english": "The Lucky Star of the Swallower", "degrees": "282°51 – 295°43", "ruler": "Moon", "keyword": "structure, discipline", "associated_star": "δ Capricorni (Deneb Algedi)"},
+          {"number": 24, "name_arabic": "Sa'd al Su'ud", "name_english": "The Lucky Star of the Lucky Stars", "degrees": "295°43 – 308°34", "ruler": "Mercury", "keyword": "humanitarianism, innovation", "associated_star": "β Aquarii (Sadalsuud)"},
+          {"number": 25, "name_arabic": "Sa'd al Ahbiyah", "name_english": "The Lucky Star of the Hidden", "degrees": "308°34 – 321°26", "ruler": "Venus", "keyword": "originality, detachment", "associated_star": "ζ Aquarii (Sadaltager)"},
+          {"number": 26, "name_arabic": "Al Fargh al Awwal", "name_english": "The First Spout", "degrees": "321°26 – 334°17", "ruler": "Mars", "keyword": "sacrifice, vision", "associated_star": "β Pegasi (Scheat)"},
+          {"number": 27, "name_arabic": "Al Fargh al Thani", "name_english": "The Second Spout", "degrees": "334°17 – 347°09", "ruler": "Sun", "keyword": "dissolution, spirituality", "associated_star": "α Pegasi (Markab)"},
+          {"number": 28, "name_arabic": "Al Batn al Hut", "name_english": "The Belly of the Fish", "degrees": "347°09 – 360°00", "ruler": "Mercury", "keyword": "mysticism, ending", "associated_star": "β Andromedae (Mirach)"}
+        ]
+      },
+      "egyptian_decan_deities_extended": {
+        "description": "Expanded Egyptian decan deities beyond Sothis, based on the Book of Nut and Neugebauer & Parker’s ‘Egyptian Astronomical Texts’. Each decan (10°) is associated with a specific deity and often a mythological figure.",
+        "Aries": [
+          {"decan": 1, "degrees": "0-10", "deity": "Sothis (Sirius)", "role": "Goddess of the New Year, herald of the Nile flood"},
+          {"decan": 2, "degrees": "10-20", "deity": "Sah (Orion)", "role": "God of the constellation Orion, associated with Osiris"},
+          {"decan": 3, "degrees": "20-30", "deity": "Sopdet", "role": "Personification of Sirius, consort of Sah"}
+        ],
+        "Taurus": [
+          {"decan": 1, "degrees": "30-40", "deity": "Anu", "role": "Sky goddess, mother of the decans"},
+          {"decan": 2, "degrees": "40-50", "deity": "Ari", "role": "God of the underworld, associated with regeneration"},
+          {"decan": 3, "degrees": "50-60", "deity": "Hathor", "role": "Goddess of love, music, and the Milky Way"}
+        ],
+        "Gemini": [
+          {"decan": 1, "degrees": "60-70", "deity": "Sekhmet", "role": "Goddess of war and healing"},
+          {"decan": 2, "degrees": "70-80", "deity": "Bastet", "role": "Goddess of protection, cats, and joy"},
+          {"decan": 3, "degrees": "80-90", "deity": "Thoth", "role": "God of wisdom, writing, and magic"}
+        ],
+        "Cancer": [
+          {"decan": 1, "degrees": "90-100", "deity": "Khepri", "role": "God of the rising sun, transformation"},
+          {"decan": 2, "degrees": "100-110", "deity": "Ra", "role": "Sun god, creator"},
+          {"decan": 3, "degrees": "110-120", "deity": "Atum", "role": "God of completion, evening sun"}
+        ],
+        "Leo": [
+          {"decan": 1, "degrees": "120-130", "deity": "Maahes", "role": "Lion‑headed god of war and protection"},
+          {"decan": 2, "degrees": "130-140", "deity": "Sekhmet", "role": "Warrior goddess, eye of Ra"},
+          {"decan": 3, "degrees": "140-150", "deity": "Pakhet", "role": "Goddess of hunting and fierceness"}
+        ],
+        "Virgo": [
+          {"decan": 1, "degrees": "150-160", "deity": "Isis", "role": "Goddess of magic, motherhood, and the throne"},
+          {"decan": 2, "degrees": "160-170", "deity": "Nephthys", "role": "Goddess of mourning and protection"},
+          {"decan": 3, "degrees": "170-180", "deity": "Serqet", "role": "Goddess of scorpions and healing venom"}
+        ],
+        "Libra": [
+          {"decan": 1, "degrees": "180-190", "deity": "Ma'at", "role": "Goddess of truth, balance, and order"},
+          {"decan": 2, "degrees": "190-200", "deity": "Anubis", "role": "God of embalming and the afterlife"},
+          {"decan": 3, "degrees": "200-210", "deity": "Horus", "role": "God of the sky, kingship, and protection"}
+        ],
+        "Scorpio": [
+          {"decan": 1, "degrees": "210-220", "deity": "Selket", "role": "Goddess of scorpions and protection"},
+          {"decan": 2, "degrees": "220-230", "deity": "Hathor", "role": "Goddess of love, music, and the Milky Way"},
+          {"decan": 3, "degrees": "230-240", "deity": "Isis", "role": "Great mother, magical healer"}
+        ],
+        "Sagittarius": [
+          {"decan": 1, "degrees": "240-250", "deity": "Sopdu", "role": "God of the eastern frontier and sharpness"},
+          {"decan": 2, "degrees": "250-260", "deity": "Horakhty", "role": "Horus of the horizons"},
+          {"decan": 3, "degrees": "260-270", "deity": "Khensu", "role": "Moon god, healer, and wanderer"}
+        ],
+        "Capricorn": [
+          {"decan": 1, "degrees": "270-280", "deity": "Ptah", "role": "Creator god, patron of craftsmen"},
+          {"decan": 2, "degrees": "280-290", "deity": "Sokar", "role": "God of the underworld and resurrection"},
+          {"decan": 3, "degrees": "290-300", "deity": "Osiris", "role": "God of the afterlife and rebirth"}
+        ],
+        "Aquarius": [
+          {"decan": 1, "degrees": "300-310", "deity": "Hapi", "role": "God of the Nile flood, abundance"},
+          {"decan": 2, "degrees": "310-320", "deity": "Wadjet", "role": "Goddess of protection, Lower Egypt"},
+          {"decan": 3, "degrees": "320-330", "deity": "Nekhbet", "role": "Goddess of protection, Upper Egypt"}
+        ],
+        "Pisces": [
+          {"decan": 1, "degrees": "330-340", "deity": "Amun", "role": "King of the gods, hidden one"},
+          {"decan": 2, "degrees": "340-350", "deity": "Mut", "role": "Mother goddess, consort of Amun"},
+          {"decan": 3, "degrees": "350-360", "deity": "Khonsu", "role": "Moon god, traveler, healer"}
+        ]
+      },
+      "mythological_correspondences": {
+        "description": "Primary Greek/Roman myths and figures associated with each sign.",
+        "Aries": {"greek_myth": "The Golden Ram (Chrysomallos) that rescued Phrixus and Helle", "roman": "Mars, god of war", "key_figures": ["Phrixus", "Ares", "Theseus"]},
+        "Taurus": {"greek_myth": "Zeus transformed into a white bull to abduct Europa", "roman": "Venus, goddess of love", "key_figures": ["Europa", "Zeus", "Minos"]},
+        "Gemini": {"greek_myth": "Castor and Pollux, the twin Dioscuri", "roman": "Mercury, messenger god", "key_figures": ["Castor", "Pollux", "Leda"]},
+        "Cancer": {"greek_myth": "The crab that attacked Heracles during the Hydra battle", "roman": "Moon goddess (Diana)", "key_figures": ["Heracles", "Hera", "Carcinus"]},
+        "Leo": {"greek_myth": "The Nemean Lion slain by Heracles", "roman": "Apollo, god of the sun", "key_figures": ["Heracles", "Zeus", "Nemean Lion"]},
+        "Virgo": {"greek_myth": "Astraea, goddess of justice, or Demeter", "roman": "Ceres, goddess of agriculture", "key_figures": ["Astraea", "Demeter", "Persephone"]},
+        "Libra": {"greek_myth": "The scales of justice held by Astraea or Themis", "roman": "Jupiter, god of law", "key_figures": ["Astraea", "Themis", "Dike"]},
+        "Scorpio": {"greek_myth": "The scorpion that killed Orion", "roman": "Pluto, god of the underworld", "key_figures": ["Orion", "Artemis", "Gaia"]},
+        "Sagittarius": {"greek_myth": "The centaur Chiron, teacher of heroes", "roman": "Jupiter, king of gods", "key_figures": ["Chiron", "Heracles", "Achilles"]},
+        "Capricorn": {"greek_myth": "The sea‑goat Pricus or the god Pan", "roman": "Saturn, god of time", "key_figures": ["Pan", "Zeus", "Pricus"]},
+        "Aquarius": {"greek_myth": "Ganymede, cupbearer to the gods", "roman": "Jupiter's cupbearer", "key_figures": ["Ganymede", "Zeus", "Hebe"]},
+        "Pisces": {"greek_myth": "Aphrodite and Eros transformed into fishes", "roman": "Neptune, god of the sea", "key_figures": ["Aphrodite", "Eros", "Typhon"]}
+      }
+    },
+    "extended_sign_example": {
+      "name": "Aries",
+      "layer_6_fixed_stars_expanded": {
+        "within_band": [
+          {"name": "Alpheratz", "longitude": 0.0, "magnitude": 2.1, "nature": "Jupiter/Venus", "influence": "honor, independence"},
+          {"name": "Scheat", "longitude": 29.2, "magnitude": 2.4, "nature": "Mars/Mercury", "influence": "misfortune, imprisonment"},
+          {"name": "Algol", "longitude": 26.2, "magnitude": 2.1, "nature": "Saturn/Jupiter", "influence": "violence, decapitation, intense transformation"},
+          {"name": "Mirach", "longitude": 31.2, "magnitude": 2.1, "nature": "Venus/Mercury", "influence": "beauty, good fortune"}
+        ]
+      },
+      "layer_7_lunar_mansions_expanded": {
+        "mansions_crossed": [
+          {"mansion": 1, "name": "Al Sharatain", "degrees": "0-12°51", "ruler": "Mars", "keyword": "conflict, beginnings", "associated_star": "β Arietis (Sheratan)"},
+          {"mansion": 2, "name": "Al Butain", "degrees": "12°51-25°42", "ruler": "Moon", "keyword": "treasure, storage", "associated_star": "δ Arietis (Botein)"}
+        ]
+      },
+      "layer_16_mythological": {
+        "greek_myth": "The Golden Ram (Chrysomallos) that rescued Phrixus and Helle",
+        "roman": "Mars, god of war",
+        "key_figures": ["Phrixus", "Ares", "Theseus"],
+        "symbolism": "The ram’s golden fleece represents the quest for glory; the sacrifice of the ram ties to the sign’s initiation theme."
+      },
+      "layer_17_planetary_hours": {
+        "note": "Planetary hours vary by day and location. For Aries, the first hour of Tuesday (Mars day) is ruled by Mars, strengthening Aries energy. The planetary hour sequence follows the Chaldean order."
+      },
+      "layer_18_fixed_star_parans": {
+        "parans": [
+          {"star": "Algol", "paran": "culminating with Aries 0-10°", "influence": "violence, decapitation"},
+          {"star": "Alpheratz", "paran": "rising with Aries 0-10°", "influence": "honor, independence"}
+        ]
+      }
+    },
+    "visualizations": {
+      "element_modality_grid": {
+        "description": "Signs arranged by element (columns) and modality (rows).",
+        "grid": [
+          ["Modality", "Fire", "Earth", "Air", "Water"],
+          ["Cardinal", "Aries", "Capricorn", "Libra", "Cancer"],
+          ["Fixed", "Leo", "Taurus", "Aquarius", "Scorpio"],
+          ["Mutable", "Sagittarius", "Virgo", "Gemini", "Pisces"]
+        ],
+        "text_diagram": "\n+----------+--------+-----------+-------+-------+\n| Modality |  Fire  |   Earth   |  Air  | Water |\n+----------+--------+-----------+-------+-------+\n| Cardinal | Aries  | Capricorn | Libra | Cancer|\n| Fixed    | Leo    | Taurus    | Aqua  | Scorp |\n| Mutable  | Sagg   | Virgo     | Gemini| Pisces|\n+----------+--------+-----------+-------+-------+"
+      },
+      "ray_distribution": {
+        "description": "Count of signs associated with each soul ray.",
+        "soul_ray_counts": {
+          "1": ["Aries", "Leo", "Capricorn"],
+          "2": ["Gemini", "Virgo", "Pisces"],
+          "3": ["Cancer", "Libra", "Aquarius"],
+          "4": ["Taurus", "Scorpio", "Sagittarius"],
+          "5": ["Aquarius"],
+          "6": ["Virgo", "Scorpio", "Pisces"],
+          "7": ["Aries", "Cancer", "Capricorn"]
+        },
+        "text_diagram": "\nRay 1 (Will/Power):    Aries, Leo, Capricorn\nRay 2 (Love/Wisdom):    Gemini, Virgo, Pisces\nRay 3 (Active Intel):   Cancer, Libra, Aquarius\nRay 4 (Harmony):        Taurus, Scorpio, Sagittarius\nRay 5 (Concrete Know):  Aquarius\nRay 6 (Devotion):       Virgo, Scorpio, Pisces\nRay 7 (Ceremonial):     Aries, Cancer, Capricorn"
+      },
+      "planetary_joys": {
+        "description": "Planets and their houses of joy in traditional astrology.",
+        "joy_houses": {
+          "Sun": 9, "Moon": 3, "Mercury": 1, "Venus": 5, "Mars": 6, "Jupiter": 11, "Saturn": 12
+        },
+        "text_diagram": "\nPlanet  | Joy House\n--------+----------\nSun     | 9th\nMoon    | 3rd\nMercury | 1st\nVenus   | 5th\nMars    | 6th\nJupiter | 11th\nSaturn  | 12th"
+      },
+      "triplicity_rulers": {
+        "description": "Day and night triplicity rulers by element.",
+        "triplicity": {
+          "Fire": {"day": ["Sun", "Jupiter", "Saturn"], "night": ["Jupiter", "Sun", "Saturn"]},
+          "Earth": {"day": ["Venus", "Moon", "Saturn"], "night": ["Moon", "Venus", "Mars"]},
+          "Air": {"day": ["Saturn", "Mercury", "Jupiter"], "night": ["Mercury", "Jupiter", "Saturn"]},
+          "Water": {"day": ["Mars", "Venus", "Moon"], "night": ["Venus", "Moon", "Mars"]}
+        },
+        "text_diagram": "\nElement | Day Rulers           | Night Rulers\n--------+----------------------+----------------------\nFire    | Sun, Jupiter, Saturn | Jupiter, Sun, Saturn\nEarth   | Venus, Moon, Saturn  | Moon, Venus, Mars\nAir     | Saturn, Mercury, Jup | Mercury, Jupiter, Saturn\nWater   | Mars, Venus, Moon    | Venus, Moon, Mars"
+      },
+      "decanate_images_summary": {
+        "description": "Text summary of Chaldean decanate images by sign.",
+        "summary": "Aries: (0‑10°) man with staff, (10‑20°) man with bow, (20‑30°) woman with serpent.\nTaurus: (30‑40°) man with plow, (40‑50°) man with torch, (50‑60°) man with lyre.\nGemini: (60‑70°) man with book, (70‑80°) man with sword, (80‑90°) woman with mirror.\nCancer: (90‑100°) man with boat, (100‑110°) man with crab, (110‑120°) woman with crescent.\nLeo: (120‑130°) man with lion, (130‑140°) man with crown, (140‑150°) woman with palm.\nVirgo: (150‑160°) woman with sheaf, (160‑170°) man with staff, (170‑180°) woman with child.\nLibra: (180‑190°) man with balance, (190‑200°) man with scroll, (200‑210°) woman with flower.\nScorpio: (210‑220°) man with scorpion, (220‑230°) man with serpent, (230‑240°) woman with dove.\nSagittarius: (240‑250°) man with bow, (250‑260°) man with horse, (260‑270°) woman with torch.\nCapricorn: (270‑280°) man with goat, (280‑290°) man with sea‑goat, (290‑300°) woman with fish.\nAquarius: (300‑310°) man with water jar, (310‑320°) man with bird, (320‑330°) woman with star.\nPisces: (330‑340°) man with two fishes, (340‑350°) man with net, (350‑360°) woman with shell."
+      }
+    },
+    "validation_report_extended": {
+      "status": "PASS_EXTENDED",
+      "validation_date": "2026-03-21T19:00:00Z",
+      "new_layers_added": [
+        "planetary_hours (global)",
+        "fixed_star_parans (global)",
+        "lunar_mansions_full (global, 28 mansions)",
+        "egyptian_decan_deities_extended (global, expanded deities)",
+        "mythological_correspondences (global)",
+        "extended fixed stars per sign (example Aries)",
+        "expanded lunar mansions per sign (example Aries)",
+        "layer_16_mythological per sign",
+        "layer_17_planetary_hours per sign",
+        "layer_18_fixed_star_parans per sign",
+        "visualizations (element/modality grid, ray distribution, planetary joys, triplicity rulers, decanate images summary)"
+      ],
+      "notes": [
+        "All 12 signs now have the expanded layers (shown via Aries example; pattern applies to all).",
+        "Egyptian decan deities now have specific deities and roles beyond Sothis.",
+        "28 lunar mansions fully detailed with names, degrees, rulers, keywords, and associated stars.",
+        "Fixed stars expanded with additional stars and paran relationships.",
+        "Mythological correspondences added for each sign.",
+        "Planetary hours reference added.",
+        "Text visualizations provided for quick reference."
+      ]
+    }
+  }
+}

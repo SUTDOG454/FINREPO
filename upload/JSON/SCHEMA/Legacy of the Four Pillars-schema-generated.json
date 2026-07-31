@@ -1,0 +1,267 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"booklet_sequence": {
+			"type": "object",
+			"properties": {
+				"sections": {
+					"type": "array",
+					"items": {
+						"oneOf": [
+							{
+								"type": "object",
+								"properties": {
+									"name": {
+										"type": "string"
+									},
+									"pages": {
+										"type": "array",
+										"items": {
+											"oneOf": [ { "type": "string" } ]
+										}
+									}
+								}
+							}
+						]
+					}
+				}
+			}
+		},
+		"dedication": {
+			"type": "object",
+			"properties": {
+				"audience": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "string" } ]
+					}
+				},
+				"text": {
+					"type": "string"
+				}
+			}
+		},
+		"diagrams": {
+			"type": "object",
+			"properties": {
+				"flowchart": {
+					"type": "object",
+					"properties": {
+						"sequence": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"style": {
+							"type": "string"
+						}
+					}
+				},
+				"mandala": {
+					"type": "object",
+					"properties": {
+						"description": {
+							"type": "string"
+						},
+						"quadrants": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						}
+					}
+				}
+			}
+		},
+		"final_blessing": {
+			"type": "object",
+			"properties": {
+				"inscription": {
+					"type": "string"
+				},
+				"poem": {
+					"type": "string"
+				}
+			}
+		},
+		"front_matter": {
+			"type": "object",
+			"properties": {
+				"front_cover": {
+					"type": "object",
+					"properties": {
+						"arch": {
+							"type": "string"
+						},
+						"inscription": {
+							"type": "string"
+						},
+						"names": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						}
+					}
+				},
+				"preface": {
+					"type": "object",
+					"properties": {
+						"summary": {
+							"type": "string"
+						}
+					}
+				}
+			}
+		},
+		"legacy_arch": {
+			"type": "object",
+			"properties": {
+				"anchor_glyphs": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "string" } ]
+					}
+				},
+				"final_vow": {
+					"type": "string"
+				},
+				"title": {
+					"type": "string"
+				}
+			}
+		},
+		"meditation": {
+			"type": "object",
+			"properties": {
+				"text": {
+					"type": "string"
+				},
+				"tone": {
+					"type": "string"
+				}
+			}
+		},
+		"opening_invocation": {
+			"type": "object",
+			"properties": {
+				"symbols": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "string" } ]
+					}
+				},
+				"text": {
+					"type": "string"
+				}
+			}
+		},
+		"owner": {
+			"type": "object",
+			"properties": {
+				"codex_type": {
+					"type": "string"
+				},
+				"motto": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			}
+		},
+		"pillars": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"astrology": {
+								"type": "object",
+								"properties": {
+									"primary_glyph": {
+										"type": "string"
+									},
+									"supporting": {
+										"type": "array",
+										"items": {
+											"oneOf": [ { "type": "string" } ]
+										}
+									}
+								}
+							},
+							"iconography": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "string" } ]
+								}
+							},
+							"name": {
+								"type": "string"
+							},
+							"ritual_act": {
+								"type": "string"
+							},
+							"vow": {
+								"type": "string"
+							}
+						}
+					}
+				]
+			}
+		},
+		"unified_spread_reference": {
+			"type": "object",
+			"properties": {
+				"center_arch": {
+					"type": "object",
+					"properties": {
+						"inscription": {
+							"type": "string"
+						},
+						"names": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"style": {
+							"type": "string"
+						}
+					}
+				},
+				"connection": {
+					"type": "string"
+				},
+				"paired_with": {
+					"type": "string"
+				}
+			}
+		},
+		"visual_storyboard": {
+			"type": "object",
+			"properties": {
+				"rows": {
+					"type": "array",
+					"items": {
+						"oneOf": [
+							{
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "string" } ]
+								}
+							}
+						]
+					}
+				},
+				"style": {
+					"type": "string"
+				}
+			}
+		}
+	}
+}

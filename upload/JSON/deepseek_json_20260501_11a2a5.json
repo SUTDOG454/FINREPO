@@ -1,0 +1,160 @@
+{
+  "study_integration": {
+    "astroinvestigators_2005": {
+      "meta": {
+        "study_id": "astroinvestigators_2005_marriage_synastry",
+        "title": "The Astro Investigators' Marriage Synastry Research Project",
+        "year": 2005,
+        "lead_researcher": "David Cochrane",
+        "organization": "AstroInvestigators",
+        "document_date": "2005-04-05",
+        "study_type": "large_n_synastry_outcome_study",
+        "statistical_method": "chi_square_with_monte_carlo_rolls",
+        "control_pairs": 2600000,
+        "roll_configurations": [15, 20]
+      },
+      "methodology": {
+        "points_analyzed": [
+          "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn",
+          "Uranus", "Neptune", "Pluto", "North_Node", "Chiron",
+          "Ceres", "Pallas", "Juno", "Vesta", "Vertex", "East_Point"
+        ],
+        "aspects_used": ["conjunction", "sextile", "square", "trine", "opposition"],
+        "orb_degrees": 7.0,
+        "chi_square_thresholds": {
+          "minimal_effect": 2.0,
+          "strong": 5.0,
+          "very_strong": 10.0
+        },
+        "percentile_interpretation": "higher_percentile_indicates_lower_probability_of_chance"
+      },
+      "top_effects": [
+        {
+          "rank": 1,
+          "id": "vertex_nn_husband_vertex_conjunct_wife_north_node",
+          "description": "Husband's Vertex conjunct Wife's North Node",
+          "pairing": {"from": "husband_Vertex", "to": "wife_North_Node"},
+          "aspect": "conjunction",
+          "chi_square": 14.1,
+          "percentile_15_roll": 100.0,
+          "percentile_20_roll": 100.0,
+          "strength_category": "very_strong",
+          "weight_recommendation": 1.0,
+          "interpretation": "Fated encounter and life-direction linkage between partners."
+        },
+        {
+          "rank": 2,
+          "id": "vertex_nn_wife_vertex_opposite_husband_north_node",
+          "description": "Wife's Vertex opposite Husband's North Node",
+          "pairing": {"from": "wife_Vertex", "to": "husband_North_Node"},
+          "aspect": "opposition",
+          "chi_square_15_roll": 9.4,
+          "chi_square_20_roll": 7.8,
+          "percentile_15_roll": 99.8,
+          "percentile_20_roll": 99.5,
+          "strength_category": "strong",
+          "weight_recommendation": 0.85,
+          "interpretation": "Axis-aligning connection that pulls partners into each other's life paths."
+        },
+        {
+          "rank": 3,
+          "id": "ceres_conjunction_ceres",
+          "description": "Wife's Ceres conjunct Husband's Ceres",
+          "pairing": {"from": "wife_Ceres", "to": "husband_Ceres"},
+          "aspect": "conjunction",
+          "chi_square_15_roll": 8.8,
+          "chi_square_20_roll": 12.1,
+          "percentile_15_roll": 99.7,
+          "percentile_20_roll": 99.9,
+          "strength_category": "very_strong",
+          "weight_recommendation": 0.95,
+          "interpretation": "Mutual nurturance and caretaking, robust marriage association."
+        },
+        {
+          "rank": 4,
+          "id": "pof_pluto_wife_pof_husband_pluto",
+          "description": "Wife's Part of Fortune contacting Husband's Pluto (Ptolemaic set)",
+          "pairing": {"from": "wife_Part_of_Fortune", "to": "husband_Pluto"},
+          "aspect_group": "ptolemaic",
+          "chi_square_15_roll": 8.7,
+          "chi_square_20_roll": 11.6,
+          "percentile_15_roll": 99.7,
+          "percentile_20_roll": 99.9,
+          "strength_category": "very_strong",
+          "weight_recommendation": 0.9,
+          "interpretation": "Deep transformative impact on each other's life circumstances and prosperity."
+        },
+        {
+          "rank": 5,
+          "id": "saturn_sextile_north_node",
+          "description": "Saturn sextile North Node",
+          "pairing": {"from": "Saturn", "to": "North_Node"},
+          "aspect": "sextile",
+          "chi_square": 9.5,
+          "strength_category": "strong",
+          "weight_recommendation": 0.8,
+          "interpretation": "Supportive Saturn-Node links stabilize commitments."
+        },
+        {
+          "rank": 6,
+          "id": "node_square_node",
+          "description": "North Node square North Node between partners",
+          "pairing": {"from": "North_Node", "to": "North_Node"},
+          "aspect": "square",
+          "chi_square": 7.3,
+          "strength_category": "strong",
+          "weight_recommendation": 0.75,
+          "interpretation": "Tension between life paths still strongly correlated with marriage."
+        },
+        {
+          "rank": 7,
+          "id": "node_opposition_node",
+          "description": "North Node opposite North Node between partners",
+          "pairing": {"from": "North_Node", "to": "North_Node"},
+          "aspect": "opposition",
+          "chi_square": 7.2,
+          "strength_category": "strong",
+          "weight_recommendation": 0.75,
+          "interpretation": "Complementary karmic directions, strong marriage association."
+        }
+      ],
+      "venus_mars_findings": {
+        "summary": "Venus-Mars synastry present but not dominant; only three combinations exceeded chi-square 2.0",
+        "top_venus_mars": [
+          {
+            "aspect": "Husband Venus sextile Wife Mars",
+            "chi_square": 5.0,
+            "percentile": 97.5,
+            "weight_recommendation": 0.6
+          },
+          {
+            "aspect": "Husband Mars trine Wife Venus",
+            "chi_square": 2.6,
+            "percentile": 89.4,
+            "weight_recommendation": 0.4
+          },
+          {
+            "aspect": "Wife Mars sextile Husband Venus",
+            "chi_square": 2.2,
+            "percentile": 86.3,
+            "weight_recommendation": 0.35
+          }
+        ]
+      },
+      "gender_asymmetry": {
+        "wife_sun_importance": "Wife's Sun has more and stronger marriage-linked aspects than husband's Sun",
+        "strong_partners_to_wife_sun": ["Neptune", "Mercury", "Juno"],
+        "weak_partners_to_wife_sun": ["Mars", "Uranus", "Pallas"]
+      },
+      "replicated_findings": {
+        "sun_venus_synastry": {
+          "2005_odds_against_chance": "1 in 244,000,000,000 (2.44e11)",
+          "2019_replication": "similar magnitude",
+          "combined_odds_against_chance": "sextillions to one",
+          "replication_bonus": 1.5,
+          "interpretation": "Sun-Venus synastry is a robust, replicated marker of romantic attachment and marriage potential."
+        }
+      }
+    }
+  }
+}

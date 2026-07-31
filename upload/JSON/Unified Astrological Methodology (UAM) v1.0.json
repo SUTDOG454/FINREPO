@@ -1,0 +1,214 @@
+{
+  "unified_astrology_engine": {
+    "version": "1.0",
+    "description": "End-to-end delineation, weighting, interpretation, synthesis, and reporting engine integrating Unified Astrology Methodology v6.0 and Synastry Guide v6.1.",
+    
+    "inputs": {
+      "chart_context": {
+        "chart_type": "natal | synastry | composite | transit | solar_return | event | wedding",
+        "traditions": ["western", "vedic", "esoteric", "magi", "uranian"],
+        "reference_datetime_utc": "",
+        "location": { "lat": 0.0, "lon": 0.0, "tz_offset_hours": 0 }
+      },
+
+      "core_positions": {
+        "zodiac_type": "tropical | sidereal",
+        "house_system": "Placidus",
+        "planets": [
+          {
+            "name": "Sun",
+            "lon_deg": 0.0,
+            "lat_deg": 0.0,
+            "sign": "",
+            "house": 0,
+            "speed_deg_per_day": 0.0,
+            "retrograde": false,
+            "declination_deg": 0.0,
+            "out_of_bounds": false
+          }
+        ],
+        "angles": {
+          "ASC": { "lon_deg": 0.0, "sign": "" },
+          "MC":  { "lon_deg": 0.0, "sign": "" },
+          "IC":  { "lon_deg": 0.0, "sign": "" },
+          "DSC": { "lon_deg": 0.0, "sign": "" }
+        },
+        "points": {
+          "north_node": { "lon_deg": 0.0, "sign": "" },
+          "south_node": { "lon_deg": 180.0, "sign": "" },
+          "vertex": { "lon_deg": 0.0, "sign": "" },
+          "lilith": { "lon_deg": 0.0, "sign": "" }
+        }
+      },
+
+      "relationship_context": {
+        "person_a_chart": null,
+        "person_b_chart": null,
+        "first_meeting_chart": null,
+        "wedding_chart": null
+      },
+
+      "fixed_stars": [
+        {
+          "name": "Regulus",
+          "lon_deg": 150.0,
+          "orb_deg": 1.0,
+          "magnitude": 1.4
+        }
+      ]
+    },
+
+    "processing_pipeline": {
+      "step_1_extraction": {
+        "modules": {
+          "aspects": "Detect all major/minor aspects with orb normalization (tightest orb wins).",
+          "dignities": "Compute essential dignity using base scores from document.",
+          "accidental_dignity": "House weighting (angular=4, succedent=2, cadent=1).",
+          "angularity": "Apply angularity weighting and proximity to angles.",
+          "planetary_conditions": "Retrograde, stationary, out-of-bounds, critical degrees.",
+          "patterns": "Grand Trine, T-square, Yod, Stellium, Mystic Rectangle, etc.",
+          "magi_linkages": "Romantic, Cinderella, Heartbreak, Nuclear, Sexual, Enhancement linkages.",
+          "midpoints": "Compute midpoints and mid-degrees (Magi).",
+          "karmic_indicators": "Nodes, Vertex, Chiron, Pluto, Lilith.",
+          "house_overlays": "For synastry: apply house overlay dictionary.",
+          "angular_contacts": "ASC/DSC/MC/IC contacts from synastry guide.",
+          "asteroids": "Juno, Chiron, Midas, etc.",
+          "transit_midpoints": "Match transits to midpoint interpretations from document."
+        }
+      },
+
+      "step_2_scoring": {
+        "planet_strength_engine": {
+          "dimensions": [
+            "Essential Dignity",
+            "House Weight",
+            "Proximity to Angles",
+            "Aspect Strength",
+            "Retrograde/Motion",
+            "Combustion/Cazimi",
+            "Sect/Hayz",
+            "Karmic Indicators",
+            "Midpoint Activation",
+            "Harmonic Patterns"
+          ],
+          "normalization": "min_max_0_1",
+          "output_scale": "0-1_per_planet"
+        },
+
+        "chart_strength_engine": {
+          "aggregation": "average_planet_scores",
+          "global_adjustments": [
+            "all_planets_cadent",
+            "extreme_element_imbalance",
+            "heavy_fixed_star_contacts"
+          ],
+          "output_scale": "0-1_chart"
+        },
+
+        "relationship_score_engine": {
+          "categories": [
+            "Romantic Super Linkages (Magi)",
+            "Cinderella / Soulmate Linkages",
+            "Karmic and Destiny Indicators",
+            "Negative: Heartbreak Clashes",
+            "Negative: Nuclear Clashes"
+          ],
+          "interpretation_bands": {
+            "exceptional": "15+",
+            "strong": "10-14",
+            "moderate": "5-9",
+            "weak": "<5"
+          }
+        }
+      },
+
+      "step_3_synthesis": {
+        "layers": {
+          "personality_core": {
+            "sources": [
+              "Sun/Moon/ASC",
+              "dominant_planet_methods",
+              "element_mode_balance",
+              "hemisphere_quadrant_focus"
+            ],
+            "template": "Personality Profile"
+          },
+          "life_purpose": {
+            "sources": [
+              "Nodes",
+              "nodal_rulers",
+              "karmic_indicators",
+              "fixed_stars"
+            ],
+            "template": "Life Purpose Statement"
+          },
+          "relationship_patterns": {
+            "sources": [
+              "Venus/Mars",
+              "7th house",
+              "Magi linkages",
+              "synastry overlays"
+            ],
+            "template": "Relationship Pattern Analysis"
+          },
+          "timing": {
+            "sources": [
+              "transits",
+              "secondary_progressions",
+              "solar_return",
+              "Cinderella transits",
+              "Heartbreak transits"
+            ]
+          }
+        }
+      },
+
+      "step_4_reporting": {
+        "outputs": {
+          "json_report": {
+            "metadata": {
+              "engine_version": "1.0",
+              "methodology_version": "6.0",
+              "synastry_version": "6.1"
+            },
+            "scores": {
+              "per_planet_strength": [],
+              "chart_strength": 0.0,
+              "relationship_scores": null
+            },
+            "dominant_planets": [],
+            "patterns": {
+              "major_configurations": [],
+              "magi_geometry": [],
+              "midpoints": []
+            },
+            "timing_highlights": [],
+            "sections": [
+              {
+                "id": "personality_profile",
+                "title": "Personality Profile",
+                "filled_text": ""
+              },
+              {
+                "id": "life_purpose",
+                "title": "Life Purpose & Karmic Themes",
+                "filled_text": ""
+              },
+              {
+                "id": "relationships",
+                "title": "Relationship Patterns",
+                "filled_text": ""
+              },
+              {
+                "id": "timing",
+                "title": "Timing & Cycles",
+                "filled_text": ""
+              }
+            ]
+          },
+          "narrative_text": ""
+        }
+      }
+    }
+  }
+}

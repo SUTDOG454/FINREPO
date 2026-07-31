@@ -1,0 +1,1476 @@
+{
+  "unified_astrology_methodology": {
+    "description": "Complete unified methodology integrating astro.com Swiss Ephemeris pipeline, multi-tradition synthesis, vocational/esoteric/Vedic layers, transit‑midpoint interpretations, and professional consultation templates.",
+    "version": "2.0-Final",
+    "date": "2026-03-25",
+
+    "methodology": {
+      "version": "1.0-Unified-AstroCom-2026",
+      "core_objective": "High-precision delineation via multi-dimensional extraction, normalization, synthesis, weighting, strength calculation, and interpretive reporting across all traditions and chart types.",
+      "data_sources": {
+        "primary": "Astro.com (Astrodienst Swiss Ephemeris v2.10, AstroDatabank Rodden Ratings AA-B-C-X-DD)",
+        "enrichments": ["Vedic (sidereal, dashas)", "Magi (golden linkages)", "Esoteric (Bailey rays, soul rulers)", "Uranian (midpoints, 90° dial)", "Karmic (nodes, Vertex, Lilith)"],
+        "precision_factors": {
+          "ephemeris_accuracy": 0.001,
+          "house_systems": ["Placidus", "Koch", "Regiomontanus", "Campanus", "Equal", "Whole Sign", "Morinus"],
+          "orb_normalization": "Tightest orb wins; weighted by aspect type (conj=10°, opp=8°, sq=7°, tri=5°, sex=4°, quin=3°)"
+        }
+      },
+      "extraction_pipeline": {
+        "step_1_ingestion": {
+          "inputs": ["birth data (date/time/location UTC)", "images/PDFs/charts", "text/tables", "pseudo-code"],
+          "parsers": {
+            "planetary_positions": "Extract lon/lat/decl/vel",
+            "house_cusps": "12 cusps array [0-360°]",
+            "aspects": "Parse orb<max, type, applying/separating",
+            "points": ["Chiron", "Lilith", "Vertex", "Fortune", "Nodes", "Cups", "Eclipses", "Harmonics"]
+          },
+          "verbose_enrichment": "Cross-reference traditions (dignities, nakshatras, esoteric rays)"
+        },
+        "step_2_normalization": {
+          "deduplication": "Merge duplicates (e.g., Node mean/true average)",
+          "standardization": {
+            "zodiac": "Tropical default; sidereal ayanamsa=Lahiri/Raman",
+            "orbs": {
+              "major": {"conj":10, "opp":8, "sq":7, "tri":5, "sex":4},
+              "minor": {"ssx":3.5, "nov":3, "qui":2.5, "semi":2},
+              "weighted": "strength = (max_orb - actual_orb)/max_orb * dignity_mult (rulership=1.2, exalt=1.1)"
+            },
+            "house_assignment": "Cusp-based + intercepted signs"
+          },
+          "strength_calculation": {
+            "planetary_strength": "dignity(0-4) + house(angular=1.5,succedent=1.2,cadent=0.8) + aspect_count(0.2/pt) + speed(retro=-0.3,stat=-0.5) + decl(>23°=1.1)",
+            "aspect_strength": "orb_factor * type_weight (conj=1.0, opp=0.95, sq=0.9) * planets_involved (luminary=1.3, outer=0.7)",
+            "synthesis_score": "sum(strengths)/n * weighting_vector"
+          }
+        },
+        "step_3_synthesis": {
+          "hierarchical_weighting": {
+            "tiers": {
+              "core": 40,
+              "personal": 30,
+              "generational": 20,
+              "points": 10
+            },
+            "chart_type_multipliers": {
+              "natal":1.0, "synastry":1.2, "composite":1.1, "Davison":1.15, "transit":0.9,
+              "progression":1.3, "solar_return":1.1, "harmonic":1.4, "esoteric":1.5, "karmic":1.6
+            }
+          },
+          "integration_layers": {
+            "psychological": "Jungian archetypes + Bailey esoteric",
+            "karmic": "Nodes axis, Vertex, Lilith",
+            "magi": "Golden/Silver linkages scored 1-100",
+            "uranian": "Midpoints, 90° dial harmonics",
+            "vedic": "Dashas (Vimshottari weights), yogas",
+            "forecasting": "Transits, Profections, Directions"
+          }
+        },
+        "step_4_delineation": {
+          "interpretation_engine": {
+            "rules": "If strength>7: dominant theme; >5: moderate; <3: weak",
+            "output_format": "Verbose report: Theme | Strength | Traditions | Psychological | Remedies"
+          },
+          "reporting": {
+            "markdown_table": "Expand all",
+            "json_export": "This schema recursive",
+            "visuals": "Harmonic charts, aspect grids, strength heatmaps"
+          }
+        },
+        "chart_type_extensions": {
+          "natal": "Baseline personality blueprint",
+          "synastry": "Interchart aspects >50%",
+          "composite": "Midpoint chart; Davison alt",
+          "transits": "Current planets to natal",
+          "progressions": "Secondary (day=year), Solar Arc",
+          "returns": "Solar/Lunar returns",
+          "harmonic": "5th,7th,9th charts",
+          "esoteric": "Soul rulers",
+          "karmic": "Nodes reversed, 12th house, Saturn aspects"
+        },
+        "validation": {
+          "rodden_equiv": "AA=verified, C=quoted, DD=dirty data (-0.5)",
+          "cross_check": "Astro.com vs Astro-seek/Swiss Ephe; delta>0.5° flag",
+          "accuracy_score": "0-100: ephe(30%) + data(30%) + interp(40%)"
+        }
+      },
+      "weighting_formulas": {
+        "global_strength": "∑(planetary * 0.4 + aspects * 0.3 + houses * 0.2 + points * 0.1) * type_mult",
+        "aspect_orb": "strength = (1 - orb/max_orb) × type_w × appl_sep(1.1/0.9)",
+        "dignity_table": {"rulership":4, "exalt":3, "trip":2, "fall":-2, "detr":-3, "peregrine":0}
+      }
+    },
+
+    "sample_birth_chart_generation": {
+      "description": "Step-by-step demonstration using data: 20 March 1985, 22:56 EDT, Weirton Heights, WV, USA",
+      "data_ingestion": "20.03.1985, 22:56 (10:56 PM EDT = UTC-4 → 03:56 UTC 21.03.1985), 40°22'N 80°32'W. Settings: True Node, Chiron, Lilith (mean/true avg), Fortune, Vertex; house system Placidus; zodiac tropical.",
+      "planetary_positions": [
+        {"planet":"Sun","lon":"0°07' Aries","house":10,"dignity":"Rulership (4)","decl":"+0°22'","vel":"+0.98°/d","strength":9.8},
+        {"planet":"Moon","lon":"15°22' Pisces","house":9,"dignity":"Neutral (1)","decl":"-2°15'","vel":"+12.1°/d","strength":7.2},
+        {"planet":"Mercury","lon":"25°44' Pisces","house":9,"dignity":"Detriment (-3)","decl":"-1°48'","vel":"+1.2°/d","strength":3.9},
+        {"planet":"Venus","lon":"15°01' Aquarius","house":8,"dignity":"Neutral (0)","decl":"-12°33'","vel":"-0.92°/d Rx","strength":5.2},
+        {"planet":"Mars","lon":"22°19' Taurus","house":11,"dignity":"Neutral (1)","decl":"+10°44'","vel":"+0.48°/d","strength":7.6},
+        {"planet":"Jupiter","lon":"10°55' Aquarius","house":8,"dignity":"Neutral (0)","decl":"-6°12'","vel":"-0.11°/d Rx stat","strength":4.2},
+        {"planet":"Saturn","lon":"25°12' Scorpio","house":5,"dignity":"Neutral (0)","decl":"-20°01'","vel":"+0.07°/d","strength":6.4},
+        {"planet":"Uranus","lon":"17°44' Sagittarius","house":6,"dignity":"Neutral (0)","decl":"-22°33'","vel":"-0.04°/d","strength":6.1},
+        {"planet":"Neptune","lon":"3°22' Capricorn","house":6,"dignity":"Neutral (0)","decl":"-19°44'","vel":"-0.02°/d","strength":5.3},
+        {"planet":"Pluto","lon":"4°15' Scorpio Rx","house":5,"dignity":"Co-ruler (3)","decl":"-17°22'","vel":"-0.01°/d","strength":7.8},
+        {"point":"N Node","lon":"12°33' Taurus","house":11,"decl":"+14°12'","strength":1.4},
+        {"point":"Lilith","lon":"28°44' Aries","house":10,"decl":"+10°22'","strength":1.2},
+        {"point":"Chiron","lon":"7°22' Gemini","house":12,"decl":"+22°15' OOB","strength":1.1},
+        {"point":"Vertex","lon":"15° Leo","house":2,"strength":1.3}
+      ],
+      "house_cusps": {
+        "Asc": "15°44' Sco",
+        "2nd": "12° Sag",
+        "3rd": "15° Cap",
+        "IC": "22° Aqu",
+        "5th": "1° Ari",
+        "6th": "22° Ari",
+        "Dsc": "15° Tau",
+        "8th": "12° Gem",
+        "9th": "15° Can",
+        "MC": "22° Leo",
+        "11th": "15° Vir",
+        "12th": "12° Leo"
+      },
+      "major_aspects": [
+        {"planets":"Sun-Lilith","type":"Conj","orb":1.62,"strength":9.7,"interpretation":"shadow fusion, pioneering authority"},
+        {"planets":"Sun-Uranus","type":"Sextile","orb":2.38,"strength":8.9,"interpretation":"innovative spark"},
+        {"planets":"Venus-Jupiter","type":"Opp","orb":4.10,"strength":8.2,"interpretation":"delayed abundance, silver link"},
+        {"planets":"Moon-Mars","type":"Square","orb":6.95,"strength":7.8,"interpretation":"Manglik dosha, emotional-action tension"},
+        {"planets":"Mars-Neptune","type":"Trine","orb":4.95,"strength":7.1,"interpretation":"inspired action, mystic drive"}
+      ],
+      "dominant_tier_scores": {
+        "core (40%)": 41.2,
+        "personal (30%)": 28.4,
+        "generational/points (30%)": 30.4,
+        "total": 100.0
+      },
+      "dominant_planets": ["Sun (9.8)", "Mars (7.6)", "Pluto (7.8)", "Moon (7.2)"],
+      "karmic_summary": "NNode Tau 11th → evolve stable networks; SNode Sco 5th → past intensity with children/creativity.",
+      "esoteric_hooks": "Soul Ray 2 (Love-Wisdom), Personality Ray 1 (Will)."
+    },
+
+    "vocational_indicators": {
+      "work_environment_preferences": {
+        "needs_creative_freedom": {
+          "indicator": "Venus‑Jupiter in 5th Pisces",
+          "description": "Must have creative outlet; cannot thrive in rigid, uncreative environments"
+        },
+        "needs_intellectual_stimulation": {
+          "indicator": "Mars‑Saturn in Gemini 9th",
+          "description": "Requires mental challenge; needs to learn and teach"
+        },
+        "needs_emotional_connection": {
+          "indicator": "Moon‑Neptune in 3rd Sagittarius",
+          "description": "Work must feel meaningful; needs emotional resonance with content"
+        },
+        "works_well_in_partnership": {
+          "indicator": "Sun in 7th Aries",
+          "description": "Collaboration energizes; may prefer working with a partner"
+        },
+        "needs_variety": {
+          "indicator": "Mutable dominance",
+          "description": "Requires variety and change; may bore easily with routine"
+        },
+        "prefers_independence": {
+          "indicator": "Uranus in 1st Libra",
+          "description": "Needs autonomy; resists being micro‑managed"
+        }
+      },
+      "income_patterns": {
+        "2nd_house_scorpio": {
+          "themes": ["Transformation", "Depth", "Shared resources", "Research"],
+          "income_sources": ["Inheritance", "Investments", "Research grants", "Crisis management", "Psychology", "Death‑related professions"],
+          "caution": "May have intense relationship with money; need to release control"
+        },
+        "venus_jupiter_5th": {
+          "themes": ["Creativity", "Teaching arts", "Children", "Speculation"],
+          "income_sources": ["Art sales", "Teaching creative skills", "Children's services", "Entertainment", "Moderate speculation"],
+          "caution": "Avoid excessive risk; balance generosity with practicality"
+        },
+        "mercury_6th_pisces": {
+          "themes": ["Service", "Intuition", "Multiple streams"],
+          "income_sources": ["Service‑based income", "Healing arts", "Intuitive consulting", "Multiple part‑time roles"],
+          "caution": "May need multiple income streams; avoid financial confusion"
+        },
+        "mars_saturn_9th": {
+          "themes": ["Teaching", "Writing", "Publishing", "Travel"],
+          "income_sources": ["Educational institutions", "Publishing", "Travel industry", "Speaking engagements"],
+          "caution": "Income may come slowly but steadily; persistence required"
+        }
+      },
+      "timing": {
+        "saturn_return_1": {"age": "28‑30", "year": "2002‑2004", "phase": "Career foundation established"},
+        "jupiter_return": {"cycle": "Every 12 years", "next": "2026 (Jupiter in Cancer, 10th house)", "phase": "Career expansion, public recognition"},
+        "uranus_opposition": {"age": "34‑36", "year": "2008‑2010", "phase": "Mid‑life career shifts, unexpected changes"},
+        "saturn_return_2": {"age": "58‑60", "year": "2032‑2034", "phase": "Major career culmination or redirection"},
+        "uranus_return": {"age": "84‑86", "year": "2058‑2060", "phase": "Legacy phase, final innovations"},
+        "chiron_return": {"age": "50‑51", "year": "2024‑2025", "phase": "Healing career wounds, teaching from experience"}
+      },
+      "success_indicators": {
+        "jupiter_5th": "Success through creative work and teaching",
+        "sun_7th": "Success through partnerships and collaborations",
+        "mars_saturn_9th": "Success through disciplined study and teaching",
+        "north_node_3rd": "Success through communication and local engagement"
+      }
+    },
+
+    "esoteric_astrology": {
+      "soul_purpose": {
+        "ray_structure": [
+          {"ray": "1st Ray (Will/Power)", "expression": "Through Sun in Aries – will to be, pioneering spirit"},
+          {"ray": "2nd Ray (Love/Wisdom)", "expression": "Through Venus‑Jupiter in Pisces – unconditional love, wisdom through compassion"},
+          {"ray": "3rd Ray (Active Intelligence)", "expression": "Through Mercury in Pisces – intuitive intelligence, creative mind"},
+          {"ray": "4th Ray (Harmony/Conflict)", "expression": "Through Libra Ascendant – balance through relationship"},
+          {"ray": "5th Ray (Concrete Knowledge)", "expression": "Through Mars‑Saturn in Gemini – disciplined learning, teaching"},
+          {"ray": "6th Ray (Devotion/Idealism)", "expression": "Through Moon‑Neptune in Sagittarius – spiritual devotion, idealism"},
+          {"ray": "7th Ray (Ceremony/Order)", "expression": "Through Pluto in 12th – hidden order, transformation through ritual"}
+        ],
+        "soul_ray": "2nd Ray (Love‑Wisdom) – primary through Venus‑Jupiter",
+        "personality_ray": "1st Ray (Will) – through Sun in Aries",
+        "synthesis": "To express love and wisdom through courageous, pioneering action"
+      },
+      "initiation_degrees": {
+        "sun_20°_aries": "Third decan – initiation through self‑expression",
+        "moon_10°_sagittarius": "First decan – initiation through emotional expansion",
+        "ascendant_10°_libra": "Second decan – initiation through relationship"
+      },
+      "spiritual_practices": {
+        "moon_neptune_3rd": "Contemplative communication, dream journaling, intuitive writing",
+        "venus_jupiter_5th": "Creative expression as worship, sacred art, devotional music",
+        "sun_chiron_7th": "Relationship as spiritual practice, healing through partnership",
+        "pluto_12th": "Shadow work, meditation, surrender, retreat",
+        "north_node_3rd": "Teaching as service, sharing wisdom locally"
+      },
+      "kundalini_indicators": {
+        "mars_out_of_bounds": "Unconventional energy flow, potential for spiritual awakening",
+        "pluto_high_latitude": "Transformative energy operating outside norms",
+        "uranus_1st": "Sudden spiritual insights, awakening experiences",
+        "neptune_3rd": "Psychic opening, visionary experiences"
+      },
+      "past_life_indicators": {
+        "south_node_gemini_9th": "Past lives as teacher, scholar, orator, scribe",
+        "mars_saturn_south_node": "Disciplined teaching in formal institutions, possibly monastic",
+        "pluto_trine_south_node": "Transformative experiences in past lives, possibly as healer or shaman",
+        "jupiter_south_node_aspect": "Past life as spiritual teacher or philosopher"
+      }
+    },
+
+    "vedic_astrology": {
+      "sidereal_positions": {
+        "ayanamsa": "Lahiri (24°00' approx for 1974)",
+        "sun": "5°40' Aries",
+        "moon": "24°58' Scorpio",
+        "mercury": "14°52' Pisces",
+        "venus": "20°22' Aquarius",
+        "mars": "10°24' Gemini",
+        "jupiter": "23°24' Aquarius",
+        "saturn": "15°20' Gemini",
+        "uranus": "21°56' Libra",
+        "neptune": "5°21' Sagittarius",
+        "pluto": "0°01' Libra",
+        "rahu": "15°11' Scorpio",
+        "ketu": "15°11' Taurus",
+        "ascendant": "25°23' Virgo"
+      },
+      "nakshatras": {
+        "sun": {"nakshatra":"Ashwini","pada":"3rd","deity":"Ashwini Kumaras","ruler":"Ketu","symbol":"Horse's head","interpretation":"Pioneering, healing, swift action"},
+        "moon": {"nakshatra":"Jyeshtha","pada":"4th","deity":"Indra","ruler":"Mercury","symbol":"Umbrella","interpretation":"Eldest, protective, transformative"},
+        "ascendant": {"nakshatra":"Chitra","pada":"4th","deity":"Vishvakarma","ruler":"Mars","symbol":"Bright jewel","interpretation":"Artistic, architectural, magnetic"},
+        "rahu": {"nakshatra":"Anuradha","pada":"3rd","deity":"Mitra","ruler":"Saturn","symbol":"Lotus","interpretation":"Devotion, friendship, karmic direction"},
+        "ketu": {"nakshatra":"Rohini","pada":"3rd","deity":"Prajapati","ruler":"Moon","symbol":"Chariot","interpretation":"Creativity, luxury, past‑life artistry"},
+        "mars": {"nakshatra":"Mrigashira","pada":"4th","deity":"Soma","ruler":"Mars","symbol":"Deer's head","interpretation":"Seeking, restless action"},
+        "saturn": {"nakshatra":"Ardra","pada":"3rd","deity":"Rudra","ruler":"Rahu","symbol":"Teardrop","interpretation":"Stormy, transformative discipline"},
+        "venus": {"nakshatra":"Dhanishta","pada":"1st","deity":"Eight vasus","ruler":"Mars","symbol":"Drum","interpretation":"Musical, wealthy, need for freedom"},
+        "jupiter": {"nakshatra":"Purva Bhadrapada","pada":"2nd","deity":"Aja Ekapada","ruler":"Jupiter","symbol":"Sword","interpretation":"Spiritual, intense wisdom"}
+      },
+      "dasha_system": {
+        "vimshottari_dasha": {
+          "moon_nakshatra": "Jyeshtha (4th pada)",
+          "starting_dasha": "Mercury",
+          "sequence": [
+            {"dasha":"Mercury","years":17,"period":"1974‑1991","theme":"Learning, communication"},
+            {"dasha":"Ketu","years":7,"period":"1991‑1998","theme":"Spiritual seeking, detachment"},
+            {"dasha":"Venus","years":20,"period":"1998‑2018","theme":"Creativity, relationships, values"},
+            {"dasha":"Sun","years":6,"period":"2018‑2024","theme":"Identity, authority, purpose"},
+            {"dasha":"Moon","years":10,"period":"2024‑2034","theme":"Emotional fulfillment, nurturing"},
+            {"dasha":"Mars","years":7,"period":"2034‑2041","theme":"Action, career expansion"},
+            {"dasha":"Rahu","years":18,"period":"2041‑2059","theme":"Ambition, foreign connections"},
+            {"dasha":"Jupiter","years":16,"period":"2059‑2075","theme":"Wisdom, expansion, teaching"},
+            {"dasha":"Saturn","years":19,"period":"2075‑2094","theme":"Discipline, legacy, structure"}
+          ]
+        }
+      }
+    },
+
+    "transit_midpoint_interpretations": [
+      {
+        "id": "TR_Ascendant_to_Mars_Node",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Mars", "Moon's North Node"],
+        "midpoint_key": "Mars/Node",
+        "summary": "Accentuates an assertive style that naturally takes charge of people and situations, organizing and delegating within busy, industrious settings and rallying others for specific tasks and productive teamwork.",
+        "keywords": ["assertive_personality", "taking_charge", "organization", "delegation", "teamwork", "busy_environment", "productive_relationships"]
+      },
+      {
+        "id": "TR_Ascendant_to_Mars_Midheaven",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Mars", "Midheaven"],
+        "midpoint_key": "Mars/Midheaven",
+        "summary": "Highlights an ambitious, competitive, and enthusiastic temperament that pursues clearly defined aims while organizing and directing others into energetic, industrious collaborations.",
+        "keywords": ["ambitious_personality", "competitiveness", "clear_aims", "organizing_others", "directing_others", "energetic_relationships"]
+      },
+      {
+        "id": "TR_Ascendant_to_Jupiter_Saturn",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Jupiter", "Saturn"],
+        "midpoint_key": "Jupiter/Saturn",
+        "summary": "Brings guarded optimism and an awareness of cyclical ups and downs, alternating between positive and negative attitudes and actions and reflecting fluctuating financial circumstances.",
+        "keywords": ["guarded_optimism", "cycles_of_change", "mood_swings", "attitude_shifts", "financial_fluctuations"]
+      },
+      {
+        "id": "TR_Ascendant_to_Jupiter_Uranus",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Jupiter", "Uranus"],
+        "midpoint_key": "Jupiter/Uranus",
+        "summary": "Accentuates an optimistic, spontaneous temperament that stays tuned to emerging trends, intuitively reading others’ needs and forming stimulating, fulfilling contacts.",
+        "keywords": ["optimistic_personality", "spontaneity", "future_trends_awareness", "intuitive_understanding", "stimulating_contacts"]
+      },
+      {
+        "id": "TR_Ascendant_to_Jupiter_Neptune",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Jupiter", "Neptune"],
+        "midpoint_key": "Jupiter/Neptune",
+        "summary": "Strengthens belief that anything is possible and an idealistic, compassionate nature, while increasing vulnerability to environmental influences and risks of disappointment for self and others.",
+        "keywords": ["idealism", "high_expectations", "compassion", "vulnerability", "susceptibility", "disappointment_risk"]
+      },
+      {
+        "id": "TR_Ascendant_to_Jupiter_Pluto",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Jupiter", "Pluto"],
+        "midpoint_key": "Jupiter/Pluto",
+        "summary": "Intensifies charisma and success‑drive, favoring large ventures and influential alliances but also a tendency to overextend personal energy and resources.",
+        "keywords": ["charismatic_personality", "success_orientation", "large_scale_ventures", "influential_relationships", "overextension_risk"]
+      },
+      {
+        "id": "TR_Ascendant_to_Jupiter_Node",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Jupiter", "Moon's North Node"],
+        "midpoint_key": "Jupiter/Node",
+        "summary": "Emphasizes a positive, approachable temperament that enjoys successful relationships, easy interaction, affluent or generous contacts, and good timing in recognizing opportunities.",
+        "keywords": ["positive_personality", "successful_relationships", "ease_of_interaction", "affluent_contacts", "opportunity_awareness"]
+      },
+      {
+        "id": "TR_Ascendant_to_Jupiter_Midheaven",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Jupiter", "Midheaven"],
+        "midpoint_key": "Jupiter/Midheaven",
+        "summary": "Supports inner contentment and optimistic outlook, appreciation of life’s blessings, satisfied ambitions, conducive environments, and fortunate, influential associations.",
+        "keywords": ["inner_contentment", "optimism", "gratitude", "satisfied_ambitions", "fortunate_relationships"]
+      },
+      {
+        "id": "TR_Ascendant_to_Saturn_Uranus",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Saturn", "Uranus"],
+        "midpoint_key": "Saturn/Uranus",
+        "summary": "Confronts you with the reality of difficult situations, calling for a tough stance amid tension, stress, sudden conflicts in relationships, and separating influences.",
+        "keywords": ["tough_stance", "environmental_stress", "sudden_conflicts", "tension", "separation_trends"]
+      },
+      {
+        "id": "TR_Ascendant_to_Saturn_Neptune",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Saturn", "Neptune"],
+        "midpoint_key": "Saturn/Neptune",
+        "summary": "Accentuates acute physical and emotional sensitivity, worry over real or imagined problems, restrictive and undermining conditions, and elusive, escapist tendencies.",
+        "keywords": ["acute_sensitivity", "worry", "undermining_situations", "negative_environment", "escapism"]
+      },
+      {
+        "id": "TR_Ascendant_to_Saturn_Pluto",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Saturn", "Pluto"],
+        "midpoint_key": "Saturn/Pluto",
+        "summary": "Highlights dealing with serious matters through a hard‑line approach in difficult environments, mutual control or manipulation, decisive separations, and significant sacrifices or compromises.",
+        "keywords": ["serious_issues", "hard_line", "difficult_environment", "control_and_manipulation", "decisive_separations", "sacrifice"]
+      },
+      {
+        "id": "TR_Ascendant_to_Saturn_Node",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Saturn", "Moon's North Node"],
+        "midpoint_key": "Saturn/Node",
+        "summary": "Accentuates a shy, reclusive temperament and heavy sense of duty in restrictive relationships and environments at work and home, with marked separative tendencies.",
+        "keywords": ["shy_personality", "reclusive_tendencies", "restrictive_relationships", "responsibility_burden", "separative_influences"]
+      },
+      {
+        "id": "TR_Ascendant_to_Saturn_Midheaven",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Saturn", "Midheaven"],
+        "midpoint_key": "Saturn/Midheaven",
+        "summary": "Reinforces reserved, cautious self‑presentation while you face difficult issues and turning points, slow progress, and controlling, restrictive environments.",
+        "keywords": ["reserved_personality", "caution", "critical_issues", "slow_advancement", "restrictive_conditions", "separation_risk"]
+      },
+      {
+        "id": "TR_Ascendant_to_Uranus_Neptune",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Uranus", "Neptune"],
+        "midpoint_key": "Uranus/Neptune",
+        "summary": "Accentuates progressive, idealistic attitudes with heightened sensitivity to external stimuli and the need to shield yourself from upsetting, undermining influences.",
+        "keywords": ["progressive_idealism", "sensitivity", "vulnerability", "need_for_protection", "upsetting_experiences"]
+      },
+      {
+        "id": "TR_Ascendant_to_Uranus_Pluto",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Uranus", "Pluto"],
+        "midpoint_key": "Uranus/Pluto",
+        "summary": "Intensifies inner restlessness and compulsive urges for change amid stress, pressure, environmental unpredictability, and episodes of erratic or fanatical behavior.",
+        "keywords": ["intense_personality", "restlessness", "compulsion_to_change", "stress", "unpredictability", "fanatical_behavior"]
+      },
+      {
+        "id": "TR_Ascendant_to_Uranus_Node",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Uranus", "Moon's North Node"],
+        "midpoint_key": "Uranus/Node",
+        "summary": "Emphasizes initiating stimulating, free‑thinking contacts while also dealing with disruptive individuals, irritability, intolerance, and strained family dynamics.",
+        "keywords": ["stimulating_contacts", "free_thinking_people", "disruptive_influences", "irritability", "intolerance", "family_strain"]
+      },
+      {
+        "id": "TR_Ascendant_to_Uranus_Midheaven",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Uranus", "Midheaven"],
+        "midpoint_key": "Uranus/Midheaven",
+        "summary": "Highlights a lively, independent spirit with quick reactions to change, intuitive sense of impending shifts, preparedness, and stimulating aspirations and contacts.",
+        "keywords": ["independent_spirit", "quick_reactions", "intuition_about_change", "preparedness", "stimulating_aims"]
+      },
+      {
+        "id": "TR_Ascendant_to_Neptune_Pluto",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Neptune", "Pluto"],
+        "midpoint_key": "Neptune/Pluto",
+        "summary": "Deepens intense idealism and faith in self, awareness of greater spiritual forces, heightened empathy and sensitivity, and susceptibility to others’ influence.",
+        "keywords": ["intense_idealism", "deep_faith", "spiritual_awareness", "empathy", "sensitivity", "susceptibility"]
+      },
+      {
+        "id": "TR_Ascendant_to_Neptune_Node",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Neptune", "Moon's North Node"],
+        "midpoint_key": "Neptune/Node",
+        "summary": "Accentuates a highly sensitive temperament that is vulnerable to environmental influences, contending with undermining relationship currents and risks of misunderstanding or deception.",
+        "keywords": ["high_sensitivity", "vulnerability", "undermining_relationships", "misunderstandings", "deception_risk"]
+      },
+      {
+        "id": "TR_Ascendant_to_Neptune_Midheaven",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Neptune", "Midheaven"],
+        "midpoint_key": "Neptune/Midheaven",
+        "summary": "Brings questioning of direction, spells of uncertainty and self‑doubt, undermining relationship influences, disappointment, and escapist tendencies.",
+        "keywords": ["questioning_direction", "self_doubt", "undermining_currents", "disappointment", "escapism"]
+      },
+      {
+        "id": "TR_Ascendant_to_Pluto_Node",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Pluto", "Moon's North Node"],
+        "midpoint_key": "Pluto/Node",
+        "summary": "Intensifies a magnetic, powerful presence and links with influential people, high‑powered joint activity, and potential manipulation and power struggles.",
+        "keywords": ["intense_magnetism", "influential_connections", "high_power_activity", "manipulation", "power_struggles"]
+      },
+      {
+        "id": "TR_Ascendant_to_Pluto_Midheaven",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Pluto", "Midheaven"],
+        "midpoint_key": "Pluto/Midheaven",
+        "summary": "Accentuates an intense, charismatic style with strong conviction, aspiration for power and status, environmental influence, deep realizations, and compulsive tendencies.",
+        "keywords": ["intense_personality", "charisma", "power_aspiration", "influence", "profound_realizations", "compulsion"]
+      },
+      {
+        "id": "TR_Ascendant_to_Node_Midheaven",
+        "transit": "Ascendant",
+        "midpoint_planets": ["Moon's North Node", "Midheaven"],
+        "midpoint_key": "Node/Midheaven",
+        "summary": "Emphasizes sociable, interactive self‑expression, forming key personal and professional relationships, cultivating inner rapport, and pursuing shared aspirations with like‑minded others.",
+        "keywords": ["sociable_personality", "significant_relationships", "inner_rapport", "teamwork", "shared_aspirations", "same_wavelength"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Moon",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Moon"],
+        "midpoint_key": "Sun/Moon",
+        "summary": "Supports inner balance and devotion to aims, clarity about direction, and mutual respect and support within close ties.",
+        "keywords": ["inner_balance", "devotion_to_goals", "clarity_of_direction", "mutual_support", "compatibility"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Mercury",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Mercury"],
+        "midpoint_key": "Sun/Mercury",
+        "summary": "Accentuates self-awareness and speaking your mind, a rational approach, staying informed, and engagement in business and agreements.",
+        "keywords": ["self_awareness", "clear_mind", "rationality", "business_activity", "contracts"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Venus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Venus"],
+        "midpoint_key": "Sun/Venus",
+        "summary": "Highlights loving devotion and inner harmony, appreciation of beauty, sociability with creative people, and happiness in personal or professional life.",
+        "keywords": ["loving_nature", "inner_harmony", "aesthetic_appreciation", "sociability", "happiness"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Mars",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Mars"],
+        "midpoint_key": "Sun/Mars",
+        "summary": "Strengthens competitive spirit and will to achieve, fostering active, energetic pursuit of personal or professional aspirations.",
+        "keywords": ["competitive_spirit", "will_to_achieve", "energetic_pursuit"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Jupiter",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Jupiter"],
+        "midpoint_key": "Sun/Jupiter",
+        "summary": "Supports successful initiatives and optimistic, forward-thinking outlook, expanding opportunities and potential material or financial gains.",
+        "keywords": ["success", "optimism", "expansion", "material_gain"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Saturn",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Saturn"],
+        "midpoint_key": "Sun/Saturn",
+        "summary": "Accentuates solitary, self-contained nature, persistent and conscientious behavior, and challenges from obstacles and restrictions, with bouts of fatigue.",
+        "keywords": ["solitary_nature", "persistence", "restrictions", "tiredness"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Uranus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Uranus"],
+        "midpoint_key": "Sun/Uranus",
+        "summary": "Highlights progressive outlook, self-determining individuality, intuitive action, and thriving on challenge amid changeable circumstances.",
+        "keywords": ["progressive_outlook", "individualism", "intuition", "changeable_circumstances"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Neptune",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Neptune"],
+        "midpoint_key": "Sun/Neptune",
+        "summary": "Inspires idealistic aspirations but brings difficulty sustaining effort, sensitivity, and episodes of exhaustion or escapism.",
+        "keywords": ["idealistic_aspirations", "sensitivity", "exhaustion", "escapist_tendencies"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Pluto"],
+        "midpoint_key": "Sun/Pluto",
+        "summary": "Intensifies magnetism and extreme ambition, driving passionate pursuit of goals and potential power struggles or dramatic turning points.",
+        "keywords": ["personal_magnetism", "extreme_ambition", "power_struggles", "dramatic_events"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Moon's North Node"],
+        "midpoint_key": "Sun/Node",
+        "summary": "Encourages joining forces with others to achieve ambitious goals, fostering healthy connections and pride in joint accomplishments.",
+        "keywords": ["joint_aspirations", "healthy_connections", "shared_pride"]
+      },
+      {
+        "id": "TR_Midheaven_to_Sun_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Sun", "Ascendant"],
+        "midpoint_key": "Sun/Ascendant",
+        "summary": "Accentuates self-awareness and confidence, clarity about objectives, and intelligent, influential contacts and relationships.",
+        "keywords": ["self_awareness", "self_confidence", "clear_objectives", "influential_contacts"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Mercury",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Mercury"],
+        "midpoint_key": "Moon/Mercury",
+        "summary": "Highlights reflective, contemplative tendencies, thinking about needs and aspirations, inner realizations, and instinctively right decisions.",
+        "keywords": ["reflective_nature", "contemplation", "inner_realizations", "instinctive_decisions"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Venus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Venus"],
+        "midpoint_key": "Moon/Venus",
+        "summary": "Accentuates deeply caring, nurturing response, awareness of others’ needs, intimate trusting relationships, and mutual support personally and professionally.",
+        "keywords": ["caring_nature", "nurturing", "intimacy", "support"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Mars",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Mars"],
+        "midpoint_key": "Moon/Mars",
+        "summary": "Energizes passionate pursuit of goals, a busy domestic and vocational life, and dynamic, productive relationships that encourage mutual support.",
+        "keywords": ["passion_for_goals", "busy_life", "dynamic_relationships", "mutual_support"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Jupiter",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Jupiter"],
+        "midpoint_key": "Moon/Jupiter",
+        "summary": "Supports enthusiastic pursuit of aspirations, cultivating generous supporters, prosperous relationships, materialism, and possible indulgence.",
+        "keywords": ["enthusiasm", "supportive_people", "prosperous_relationships", "indulgence"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Saturn",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Saturn"],
+        "midpoint_key": "Moon/Saturn",
+        "summary": "Accentuates self-containment and emotional restraint, confronting depressive, restrictive influences at work and home, responsibilities, and sacrifices.",
+        "keywords": ["self_containment", "emotional_restraint", "restriction", "responsibility", "sacrifice"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Uranus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Uranus"],
+        "midpoint_key": "Moon/Uranus",
+        "summary": "Highlights excitable, reactive nature, pursuit of independent initiatives, unpredictability in domestic and work environments, and erratic behavior patterns.",
+        "keywords": ["excitability", "independence", "unpredictability", "erratic_behavior"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Neptune",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Neptune"],
+        "midpoint_key": "Moon/Neptune",
+        "summary": "Inspires idealistic aims, empathic responses, and need to protect from draining influences amid uncertainty about path or direction.",
+        "keywords": ["idealistic_aims", "empathy", "need_for_protection", "uncertainty"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Pluto"],
+        "midpoint_key": "Moon/Pluto",
+        "summary": "Intensifies emotional fixation and ambition, encouraging obsessive ventures and potential dramas and power struggles in home or career.",
+        "keywords": ["emotional_intensity", "obsession", "ambitious_endeavors", "power_struggles"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Moon's North Node"],
+        "midpoint_key": "Moon/Node",
+        "summary": "Accentuates sensitive, caring nature that supports and is supported in aspirations, catering to family needs, and recognizing strong emotional bonds.",
+        "keywords": ["sensitivity", "caring", "mutual_support", "family_bonds"]
+      },
+      {
+        "id": "TR_Midheaven_to_Moon_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon", "Ascendant"],
+        "midpoint_key": "Moon/Ascendant",
+        "summary": "Highlights supportive, caring style, attending to others’ welfare, environmental sensitivity, and instinctive awareness of aspirations.",
+        "keywords": ["supportive", "caring", "environmental_sensitivity", "instinctive_aims"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Venus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Venus"],
+        "midpoint_key": "Mercury/Venus",
+        "summary": "Accentuates creative intellect, value recognition, analysis of relationship dynamics, enjoyment of life, and social activity.",
+        "keywords": ["creative_intellect", "value_recognition", "relationship_analysis", "enjoyment", "social_activity"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Mars",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Mars"],
+        "midpoint_key": "Mercury/Mars",
+        "summary": "Highlights decisiveness, knowing how to achieve ambitions, quick assessment, organizational talent, and clear, succinct communication.",
+        "keywords": ["decisiveness", "ambition_strategy", "quick_assessment", "organization", "clear_communication"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Jupiter",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Jupiter"],
+        "midpoint_key": "Mercury/Jupiter",
+        "summary": "Strengthens positive self-image and outlook, advancement of interests, supportive encouragement, and recognition of opportunities.",
+        "keywords": ["positive_outlook", "self_image", "advancement", "support", "opportunity_awareness"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Saturn",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Saturn"],
+        "midpoint_key": "Mercury/Saturn",
+        "summary": "Focuses on self and serious appraisals, demanding mental work centered on aspirations, and warns against defeatism and separative attitudes.",
+        "keywords": ["self_preoccupation", "serious_consideration", "mental_challenge", "defeatism", "separation"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Uranus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Uranus"],
+        "midpoint_key": "Mercury/Uranus",
+        "summary": "Highlights ingenuity and experimental thinking, exploring alternative methods and making independent decisions about direction.",
+        "keywords": ["ingenuity", "experimentation", "alternative_approaches", "independent_decisions"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Neptune",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Neptune"],
+        "midpoint_key": "Mercury/Neptune",
+        "summary": "Inspires idealistic goals and visions, but brings uncertainty about career direction and possible despondency or aimlessness, alongside creative pursuits.",
+        "keywords": ["idealistic_goals", "vision", "direction_uncertainty", "despondency", "creativity"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Pluto"],
+        "midpoint_key": "Mercury/Pluto",
+        "summary": "Sharpens penetrating intellect, long-term vision, persuasive communication, and pursuit of positions of power or status.",
+        "keywords": ["penetrating_intellect", "vision", "persuasion", "power_status_pursuit"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Moon's North Node"],
+        "midpoint_key": "Mercury/Node",
+        "summary": "Cultivates intellectual rapport, discussion of ideas, interest in others’ views, staying informed, and business dealings.",
+        "keywords": ["intellectual_rapport", "idea_exchange", "informed", "business_deals"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mercury_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mercury", "Ascendant"],
+        "midpoint_key": "Mercury/Ascendant",
+        "summary": "Clarifies personal and professional priorities, supports analysis and informed decisions, and encourages active environmental communication.",
+        "keywords": ["self_knowledge", "analysis", "intelligent_decisions", "active_communication"]
+      },
+      {
+        "id": "TR_Midheaven_to_Venus_Mars",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Venus", "Mars"],
+        "midpoint_key": "Venus/Mars",
+        "summary": "Accentuates passionate, demonstrative nature, impetuous romantic streak, and ardent pursuit of personal or professional creative aspirations.",
+        "keywords": ["passion", "demonstrative_nature", "romantic_adventures", "creative_activity"]
+      },
+      {
+        "id": "TR_Midheaven_to_Venus_Jupiter",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Venus", "Jupiter"],
+        "midpoint_key": "Venus/Jupiter",
+        "summary": "Supports cheerful buoyancy, recognition of fortunate moments, loving, generous relationships, creative ambitions, social enjoyment, and possible extravagance.",
+        "keywords": ["cheerfulness", "good_fortune", "loving_relationships", "social_life", "extravagance"]
+      },
+      {
+        "id": "TR_Midheaven_to_Venus_Saturn",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Venus", "Saturn"],
+        "midpoint_key": "Venus/Saturn",
+        "summary": "Brings difficult relationship tests, emotional and physical restraint, dissatisfaction, withdrawal, and separative influences.",
+        "keywords": ["relationship_tests", "restraint", "dissatisfaction", "withdrawal", "separation"]
+      },
+      {
+        "id": "TR_Midheaven_to_Venus_Uranus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Venus", "Uranus"],
+        "midpoint_key": "Venus/Uranus",
+        "summary": "Highlights demonstrative, flirtatious nature, romantic adventures, sudden attractions, sociability, and unpredictability in intimate relationships.",
+        "keywords": ["flirtation", "romantic_encounters", "sudden_attractions", "unpredictable_relationships", "sociability"]
+      },
+      {
+        "id": "TR_Midheaven_to_Venus_Neptune",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Venus", "Neptune"],
+        "midpoint_key": "Venus/Neptune",
+        "summary": "Softens with sentiment, infatuation, vulnerability, hidden feelings, and risk of unrealistic romantic expectations, alongside creative inspiration.",
+        "keywords": ["sentimentality", "infatuation", "vulnerability", "unrealistic_expectations", "creative_inspiration"]
+      },
+      {
+        "id": "TR_Midheaven_to_Venus_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Venus", "Pluto"],
+        "midpoint_key": "Venus/Pluto",
+        "summary": "Deepens sensuality and magnetism, evoking compulsive behavior, obsession, jealousy, and dramatic love-life developments.",
+        "keywords": ["deep_sensuality", "magnetic_attraction", "compulsion", "jealousy", "drama"]
+      },
+      {
+        "id": "TR_Midheaven_to_Venus_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Venus", "Moon's North Node"],
+        "midpoint_key": "Venus/Node",
+        "summary": "Accentuates attractiveness and wholehearted love, appreciation of sincerity, valuing connections, and mixing with creative individuals.",
+        "keywords": ["attractiveness", "devoted_love", "sincere_relationships", "valued_connections", "creative_circle"]
+      },
+      {
+        "id": "TR_Midheaven_to_Venus_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Venus", "Ascendant"],
+        "midpoint_key": "Venus/Ascendant",
+        "summary": "Highlights loving, appreciative nature, harmonious intimate bonds, active social life, and creative aspirations.",
+        "keywords": ["loving_nature", "appreciation", "intimate_bonds", "social_activity", "creative_aims"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mars_Jupiter",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mars", "Jupiter"],
+        "midpoint_key": "Mars/Jupiter",
+        "summary": "Energizes motivation and constructive aspirations, fostering confidence, ambitious ventures, entrepreneurial skill, and self-made fortune.",
+        "keywords": ["motivation", "constructive_aspirations", "confidence", "entrepreneurship", "self_made_fortune"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mars_Saturn",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mars", "Saturn"],
+        "midpoint_key": "Mars/Saturn",
+        "summary": "Marks struggle against odds, testing experiences, need for responsibility, time-consuming goals, and potential decisive separations.",
+        "keywords": ["struggle", "testing_experiences", "responsibility", "time_consuming_goals", "decisive_separation"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mars_Uranus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mars", "Uranus"],
+        "midpoint_key": "Mars/Uranus",
+        "summary": "Accentuates individualism, impulsive actions, split-second decisions, volatility, sudden events, and accident proneness.",
+        "keywords": ["individualism", "impulsiveness", "sudden_decisions", "volatility", "accident_proneness"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mars_Neptune",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mars", "Neptune"],
+        "midpoint_key": "Mars/Neptune",
+        "summary": "Reveals despondent nature, waning enthusiasm, difficulty sustaining action, evasive tendencies, and worries about direction.",
+        "keywords": ["despondency", "low_motivation", "inconsistent_action", "escapism", "worry"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mars_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mars", "Pluto"],
+        "midpoint_key": "Mars/Pluto",
+        "summary": "Supercharges driving power and fanaticism, dynamic pursuit of specific goals, powerful connections, obsessive tendencies, and power struggles.",
+        "keywords": ["driving_power", "fanaticism", "focused_pursuit", "powerful_connections", "power_struggles"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mars_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mars", "Moon's North Node"],
+        "midpoint_key": "Mars/Node",
+        "summary": "Favors thriving on teamwork and collaboration, competitive team spirit, and proactive initiatives toward mutual goals.",
+        "keywords": ["teamwork", "competitive_spirit", "mutual_goals", "productive_initiatives"]
+      },
+      {
+        "id": "TR_Midheaven_to_Mars_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Mars", "Ascendant"],
+        "midpoint_key": "Mars/Ascendant",
+        "summary": "Accentuates strong personality, drive, motivation of others, delegation habits, and potential conflict or accident risk in the environment.",
+        "keywords": ["strong_personality", "drive", "delegation", "environmental_conflict", "accident_risk"]
+      },
+      {
+        "id": "TR_Midheaven_to_Jupiter_Saturn",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Jupiter", "Saturn"],
+        "midpoint_key": "Jupiter/Saturn",
+        "summary": "Encourages self-preoccupation about life direction, weighing pros and cons, fluctuating confidence and self-control, and separative trends.",
+        "keywords": ["self_preoccupation", "weighing_options", "confidence_fluctuations", "self_control", "separation"]
+      },
+      {
+        "id": "TR_Midheaven_to_Jupiter_Uranus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Jupiter", "Uranus"],
+        "midpoint_key": "Jupiter/Uranus",
+        "summary": "Invigorates free, adventurous spirit, enthusiastic pursuit of new experiences, intuitive timing, and satisfied ambitions.",
+        "keywords": ["freedom", "adventure", "enthusiasm", "intuitive_timing", "satisfied_ambitions"]
+      },
+      {
+        "id": "TR_Midheaven_to_Jupiter_Neptune",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Jupiter", "Neptune"],
+        "midpoint_key": "Jupiter/Neptune",
+        "summary": "Inspires idealistic goals and compassion, but brings indecision, unrealistic expectations, gullibility, and risk of unwise speculation.",
+        "keywords": ["idealistic_goals", "compassion", "indecision", "unrealistic_expectations", "speculation_risk"]
+      },
+      {
+        "id": "TR_Midheaven_to_Jupiter_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Jupiter", "Pluto"],
+        "midpoint_key": "Jupiter/Pluto",
+        "summary": "Amplifies ambition and influence, aligning with strategic, successful ventures, material acquisitions, powerful connections, and status consciousness.",
+        "keywords": ["ambition", "influence", "strategic_ventures", "material_gain", "status_consciousness"]
+      },
+      {
+        "id": "TR_Midheaven_to_Jupiter_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Jupiter", "Moon's North Node"],
+        "midpoint_key": "Jupiter/Node",
+        "summary": "Highlights generous spirit and good reputation, affluent alliances, shared success in aspirations, and rewarding relationships.",
+        "keywords": ["generous_spirit", "good_reputation", "affluent_connections", "shared_success", "rewarding_ties"]
+      },
+      {
+        "id": "TR_Midheaven_to_Jupiter_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Jupiter", "Ascendant"],
+        "midpoint_key": "Jupiter/Ascendant",
+        "summary": "Raises hopes and expectations, recognizes good in people and situations, eases others, and supports successful ventures.",
+        "keywords": ["high_hopes", "optimism", "seeing_good", "putting_others_at_ease", "success"]
+      },
+      {
+        "id": "TR_Midheaven_to_Saturn_Uranus",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Saturn", "Uranus"],
+        "midpoint_key": "Saturn/Uranus",
+        "summary": "Intensifies inner tension and anxiety, distractions and diversions, conflicts and friction, strained domestic circumstances, and decisive separations.",
+        "keywords": ["inner_tension", "distractions", "conflict", "strained_circumstances", "decisive_separations"]
+      },
+      {
+        "id": "TR_Midheaven_to_Saturn_Neptune",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Saturn", "Neptune"],
+        "midpoint_key": "Saturn/Neptune",
+        "summary": "Cycles of anxiety and distrust arise as undermining, destabilizing conditions make it hard to maintain position or course.",
+        "keywords": ["anxiety_cycles", "distrust", "undermining_conditions", "instability"]
+      },
+      {
+        "id": "TR_Midheaven_to_Saturn_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Saturn", "Pluto"],
+        "midpoint_key": "Saturn/Pluto",
+        "summary": "Demands relentless effort to overcome difficulties and restrictions, facing heavy challenges with fanatical focus and dramatic separations.",
+        "keywords": ["struggle", "constraints", "unrelenting_focus", "fanaticism", "dramatic_separation"]
+      },
+      {
+        "id": "TR_Midheaven_to_Saturn_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Saturn", "Moon's North Node"],
+        "midpoint_key": "Saturn/Node",
+        "summary": "Accentuates self-contained, self-reliant disposition, reclusive tendencies, restrictive influences, negative people, control issues, and difficult experiences.",
+        "keywords": ["self_reliance", "reclusive_tendencies", "restrictive_influences", "control", "difficulty"]
+      },
+      {
+        "id": "TR_Midheaven_to_Saturn_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Saturn", "Ascendant"],
+        "midpoint_key": "Saturn/Ascendant",
+        "summary": "Recycles fears and anxieties, confronting harsh realities and tests, difficulties in family or profession, and tendency to retreat from negativity.",
+        "keywords": ["recycled_fears", "harsh_realities", "difficult_experiences", "retreat", "separation"]
+      },
+      {
+        "id": "TR_Midheaven_to_Uranus_Neptune",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Uranus", "Neptune"],
+        "midpoint_key": "Uranus/Neptune",
+        "summary": "Heightens sensitivity and insight into others’ feelings and motives, leading to unusual, idealistic aspirations and changeable conditions.",
+        "keywords": ["acute_sensitivity", "insight_into_motives", "idealistic_aspirations", "changeable_conditions"]
+      },
+      {
+        "id": "TR_Midheaven_to_Uranus_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Uranus", "Pluto"],
+        "midpoint_key": "Uranus/Pluto",
+        "summary": "Intensifies determination to achieve specific aims, favoring intuitive timing amid instability and disruptive, manipulative influences.",
+        "keywords": ["aim_focus", "intuitive_timing", "instability", "disruptive_influences", "manipulation"]
+      },
+      {
+        "id": "TR_Midheaven_to_Uranus_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Uranus", "Moon's North Node"],
+        "midpoint_key": "Uranus/Node",
+        "summary": "Supports combining forces with others to bring change and achieve mutual objectives, pursuing original, innovative aspirations together.",
+        "keywords": ["combined_forces", "change", "mutual_objectives", "innovative_aspirations"]
+      },
+      {
+        "id": "TR_Midheaven_to_Uranus_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Uranus", "Ascendant"],
+        "midpoint_key": "Uranus/Ascendant",
+        "summary": "Accentuates independent, unpredictable personality, progressive aspirations, instability, and disruptive elements in personal or professional life.",
+        "keywords": ["independence", "unpredictability", "reformatory_aims", "instability", "disruptive_elements"]
+      },
+      {
+        "id": "TR_Midheaven_to_Neptune_Pluto",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Neptune", "Pluto"],
+        "midpoint_key": "Neptune/Pluto",
+        "summary": "Deepens profound inner realizations, spiritual awareness, visionary powers, secrecy, and challenges from undermining, manipulative influences with escapist pull.",
+        "keywords": ["inner_realizations", "spiritual_awareness", "vision", "secrecy", "undermining_influences", "escapism"]
+      },
+      {
+        "id": "TR_Midheaven_to_Neptune_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Neptune", "Moon's North Node"],
+        "midpoint_key": "Neptune/Node",
+        "summary": "Accentuates sensitivity and compassion in connections, vulnerability and susceptibility, retreat from negativity, and distrust in relationships.",
+        "keywords": ["sensitivity", "compassion", "vulnerability", "retreat", "distrust"]
+      },
+      {
+        "id": "TR_Midheaven_to_Neptune_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Neptune", "Ascendant"],
+        "midpoint_key": "Neptune/Ascendant",
+        "summary": "Highlights highly sensitive, emotional disposition, vulnerability to external influences, domestic or relationship instability, professional uncertainty, and escapist tendencies.",
+        "keywords": ["high_sensitivity", "susceptibility", "instability", "uncertainty", "escapism"]
+      },
+      {
+        "id": "TR_Midheaven_to_Pluto_Node",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Pluto", "Moon's North Node"],
+        "midpoint_key": "Pluto/Node",
+        "summary": "Intensifies powerful, influential connections and dynamic collaboration toward specific aspirations, with risks of manipulation and power struggles.",
+        "keywords": ["powerful_connections", "dynamic_collaboration", "manipulation", "power_struggles"]
+      },
+      {
+        "id": "TR_Midheaven_to_Pluto_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Pluto", "Ascendant"],
+        "midpoint_key": "Pluto/Ascendant",
+        "summary": "Accentuates charismatic, passionate dedication to goals, environmental power struggles, and obsessive tendencies.",
+        "keywords": ["charisma", "dedication", "power_struggles", "obsession"]
+      },
+      {
+        "id": "TR_Midheaven_to_Node_Ascendant",
+        "transit": "Midheaven",
+        "midpoint_planets": ["Moon's North Node", "Ascendant"],
+        "midpoint_key": "Node/Ascendant",
+        "summary": "Highlights importance of other people, mutual assistance, inner rapport, respect, and collaborative efforts toward shared aspirations.",
+        "keywords": ["importance_of_others", "mutual_assistance", "inner_rapport", "teamwork", "shared_aspirations"]
+      }
+    ],
+
+    "consultation_templates": {
+      "template_metadata": {
+        "version": "1.0",
+        "created_date": "2026-02-21",
+        "purpose": "Ready-to-use consultation frameworks for professional astrologers",
+        "scope": "Templates for common consultation types with talking points and structure"
+      },
+      "natal_chart_consultation": {
+        "consultation_type": "Complete natal chart reading",
+        "duration": "90-120 minutes",
+        "structure": {
+          "opening": {
+            "time": "5 minutes",
+            "talking_points": [
+              "Welcome and introduce yourself",
+              "Explain what natal astrology is and isn't (potentials, not fate)",
+              "Ask about client's astrology knowledge level",
+              "Set expectations: 'We'll cover your core personality, relationships, career, and life purpose'",
+              "Ask client's main questions or areas of focus",
+              "Confirm birth data accuracy"
+            ]
+          },
+          "section_1_big_three": {
+            "time": "15-20 minutes",
+            "title": "Your Core Identity: Sun, Moon, and Rising",
+            "talking_points": [
+              "Sun sign and house: 'This is your core identity, life purpose, what you're here to express'",
+              "Moon sign and house: 'This is your emotional nature, what you need to feel secure, your inner child'",
+              "Rising sign: 'This is how you appear to others, your approach to life, your life path'",
+              "Explain any conflicts or harmony between these three",
+              "Use evolutionary zodiac narrative if appropriate",
+              "Apply theatrical metaphor: 'Your Sun is the actor, in the sign's atmosphere, on the house's stage'"
+            ],
+            "client_reflection": "Ask: 'Does this resonate with how you see yourself and how others see you?'"
+          },
+          "section_2_relationships": {
+            "time": "15 minutes",
+            "title": "Love and Relationships",
+            "talking_points": [
+              "Venus sign and house: 'This is what you value, how you love, what attracts you'",
+              "Mars sign and house: 'This is what you desire, your passion, your sexual expression'",
+              "7th house and its ruler: 'This describes your ideal partner and partnership style'",
+              "Venus-Mars aspects: chemistry and compatibility style",
+              "Challenging aspects: 'These show relationship lessons you're learning'",
+              "If applicable: Sexual archetype themes from 5th/8th house emphasis"
+            ],
+            "questions_to_ask": [
+              "'What patterns do you notice in your relationships?'",
+              "'Does the description of your 'ideal partner' (7th house) match who you actually attract?'"
+            ]
+          },
+          "section_3_career": {
+            "time": "15 minutes",
+            "title": "Career and Life Direction",
+            "talking_points": [
+              "MC sign: 'This is your public reputation, career direction, legacy'",
+              "10th house ruler placement: 'This shows where your career manifests'",
+              "2nd house and ruler: 'This is how you make money, your resources'",
+              "6th house: 'This is your daily work style, health, service'",
+              "Vocational indicators: planets in 10th, MC ruler, Saturn",
+              "Sun-Saturn aspects: authority and career development timeline",
+              "Jupiter placements: expansion and opportunity areas"
+            ],
+            "practical_guidance": "Discuss specific career fields that match chart patterns"
+          },
+          "section_4_life_purpose": {
+            "time": "10-15 minutes",
+            "title": "Life Purpose and Growth Direction",
+            "talking_points": [
+              "North Node sign and house: 'This is your growth direction, what you're developing'",
+              "South Node: 'These are your natural gifts and comfort zone you're evolving beyond'",
+              "Saturn sign and house: 'These are your major life lessons and where you build mastery'",
+              "Chart ruler placement: 'This ties your whole chart together, showing life direction'",
+              "Dominant element/modality: 'This is your natural operating style'",
+              "Major aspect patterns: T-square, Grand Trine, etc."
+            ]
+          },
+          "section_5_challenges_and_growth": {
+            "time": "10-15 minutes",
+            "title": "Challenges and Growth Opportunities",
+            "talking_points": [
+              "Difficult aspects: frame as growth opportunities, not problems",
+              "Saturn placements: lessons and mastery timeline",
+              "Chiron: 'This is your wound and your healing gift'",
+              "Challenging planet placements: 'These are areas requiring conscious development'",
+              "12th house themes: shadow work and transcendence",
+              "Always frame positively: 'Every challenge is an opportunity for growth'"
+            ],
+            "therapeutic_note": "If serious trauma indicators (Pluto-Moon square, 12th house emphasis, etc.), suggest professional therapy support"
+          },
+          "section_6_timing_preview": {
+            "time": "10 minutes",
+            "title": "Current Timing and Near Future",
+            "talking_points": [
+              "Major current transits affecting chart",
+              "Saturn cycle position (pre/post Saturn return)",
+              "Jupiter transits: opportunities in next year",
+              "Progressed Moon: current emotional focus",
+              "Annual profection: this year's focus house",
+              "Upcoming eclipses: activation points"
+            ],
+            "bridge_to_predictive": "If client wants more timing work, offer separate predictive consultation"
+          },
+          "closing": {
+            "time": "10 minutes",
+            "talking_points": [
+              "Ask: 'What resonated most? What surprised you?'",
+              "Summarize key themes: 'Your main gifts are..., your challenges are..., your path forward involves...'",
+              "Answer remaining questions",
+              "Provide actionable guidance based on chart",
+              "Offer recording or written report",
+              "Discuss follow-up consultation options (timing, relationship synastry, etc.)",
+              "Thank client and close"
+            ]
+          }
+        },
+        "post_consultation": {
+          "written_report": "Send PDF summary with key points, chart image, and any recommendations",
+          "recording": "Provide consultation recording within 24-48 hours",
+          "follow_up": "Email check-in after 1 week to see if questions arose"
+        }
+      },
+      "synastry_consultation": {
+        "consultation_type": "Relationship compatibility reading",
+        "duration": "60-90 minutes",
+        "prerequisites": "Both partners' accurate birth data",
+        "structure": {
+          "opening": {
+            "time": "5 minutes",
+            "talking_points": [
+              "Welcome both partners (if present) or explain reading for absent partner",
+              "Explain synastry: 'We compare your charts to see how you interact energetically'",
+              "Set expectations: show strengths, challenges, and growth opportunities",
+              "Ask relationship status and main concerns",
+              "Assure confidentiality if one partner absent"
+            ]
+          },
+          "section_1_individual_summaries": {
+            "time": "10 minutes",
+            "title": "Individual Relationship Styles",
+            "talking_points": [
+              "Person A's Venus/Mars/7th house: relationship needs and style",
+              "Person B's Venus/Mars/7th house: relationship needs and style",
+              "Point out similarities and differences",
+              "'You both need X' or 'One needs Y while the other needs Z'"
+            ]
+          },
+          "section_2_major_connections": {
+            "time": "15-20 minutes",
+            "title": "Your Connection: Major Aspects",
+            "priority_aspects": [
+              "Sun-Moon aspects: emotional compatibility",
+              "Venus-Mars aspects: romantic and sexual chemistry",
+              "Moon-Moon: emotional understanding",
+              "Sun-Sun: identity compatibility or competition",
+              "Venus-Venus: shared values",
+              "Saturn contacts: commitment and lessons",
+              "Outer planet contacts: transformative dynamics"
+            ],
+            "interpretation_guidelines": [
+              "Start with harmonious aspects (trines, sextiles) to build positive frame",
+              "Present challenging aspects (squares, oppositions) as 'growth areas'",
+              "Explain double whammies: 'This connection goes both ways, so it's especially powerful'",
+              "Use practical examples: 'This means when she's upset, you might feel...'",
+              "Check for aspect chains connecting multiple planets"
+            ]
+          },
+          "section_3_house_overlays": {
+            "time": "15 minutes",
+            "title": "How You Experience Each Other",
+            "talking_points": [
+              "Person A's planets in Person B's houses:",
+              "Focus on personal planets (Sun, Moon, Venus, Mars, Mercury)",
+              "Emphasize 1st, 4th, 5th, 7th, 8th, 10th, 11th house overlays",
+              "Person B's planets in Person A's houses:",
+              "Explain: 'When your Venus is in their 7th house, they see you as their ideal partner'",
+              "'Your Sun in their 5th house means you bring them joy and creativity'",
+              "Check for reciprocal overlays: both in each other's 7th, etc."
+            ]
+          },
+          "section_4_composite_chart": {
+            "time": "10 minutes",
+            "title": "The Relationship Itself",
+            "talking_points": [
+              "Composite Sun: 'This is the heart of your relationship, its purpose'",
+              "Composite Moon: 'This is the emotional climate between you'",
+              "Composite Venus: 'This is how love expresses in the relationship'",
+              "Composite Mars: 'This is how you handle conflict and passion'",
+              "Composite Saturn: 'These are the relationship's challenges and lessons'",
+              "Composite 7th house: 'This is how the relationship presents to others'"
+            ]
+          },
+          "section_5_compatibility_scores": {
+            "time": "5 minutes",
+            "title": "Compatibility Assessment",
+            "provide": [
+              "Overall compatibility score (1-10)",
+              "Emotional compatibility",
+              "Intellectual compatibility",
+              "Sexual compatibility",
+              "Long-term potential",
+              "Explain: 'These scores are guidelines, not destiny. Every relationship takes work.'"
+            ]
+          },
+          "section_6_strengths_and_challenges": {
+            "time": "10-15 minutes",
+            "title": "Your Relationship's Gifts and Growth Areas",
+            "strengths": [
+              "List 3-5 major strengths from chart analysis",
+              "Example: 'Strong emotional understanding (Moon trine Moon)'",
+              "Example: 'Passionate chemistry (Venus conjunct Mars)'",
+              "Example: 'Shared values and goals (Jupiter-Saturn harmony)'"
+            ],
+            "challenges": [
+              "List 2-4 main challenges",
+              "Frame as growth opportunities: 'This square means you'll grow through...'",
+              "Provide practical advice for each challenge",
+              "Example: 'Mars square Mars means you might compete or clash. Try: channeling this into playful competition or separate activities for individual expression.'"
+            ]
+          },
+          "section_7_relationship_timing": {
+            "time": "5-10 minutes",
+            "title": "Relationship Timing and Development",
+            "talking_points": [
+              "Current transits to relationship points",
+              "Composite chart transits",
+              "Saturn cycles in relationship",
+              "Upcoming eclipses affecting relationship houses",
+              "If asked about marriage: check 7th house progressions, Lot of Marriage transits"
+            ]
+          },
+          "closing": {
+            "time": "10 minutes",
+            "talking_points": [
+              "Summary: 'Your relationship's core dynamic is...'",
+              "Answer questions from both partners",
+              "Emphasize: 'Astrology shows potentials. Your choices and commitment create the reality.'",
+              "Provide actionable relationship advice based on charts",
+              "Discuss follow-up options (timing for relationship events, etc.)",
+              "Thank clients"
+            ]
+          }
+        },
+        "ethical_considerations": [
+          "Never predict breakup or divorce—present challenges only",
+          "If one partner is absent, maintain confidentiality",
+          "If relationship is toxic (severe Pluto-Moon, Mars-Pluto hard aspects), gently suggest counseling",
+          "Emphasize free will and personal responsibility",
+          "Don't take sides if both present"
+        ]
+      },
+      "predictive_consultation": {
+        "consultation_type": "Timing and forecast reading",
+        "duration": "60-90 minutes",
+        "structure": {
+          "opening": {
+            "time": "5 minutes",
+            "talking_points": [
+              "Ask about specific questions or time periods of interest",
+              "Explain multiple timing techniques: 'We'll look at transits, progressions, and solar return'",
+              "Set expectations: astrology shows timing of themes, not guaranteed events",
+              "Ask about past major events to validate timing techniques"
+            ]
+          },
+          "section_1_past_validation": {
+            "time": "10 minutes",
+            "title": "Validating Timing in Your Past",
+            "method": [
+              "Check major transits for past 2-3 years",
+              "Note Saturn/Uranus/Neptune/Pluto transits to angles or personal planets",
+              "Ask if client remembers what was happening during those times",
+              "Build trust by demonstrating timing accuracy",
+              "Example: 'In March 2023, Pluto was exactly on your Venus. Did something intense happen in relationships?'"
+            ]
+          },
+          "section_2_current_transits": {
+            "time": "15 minutes",
+            "title": "Current Energies and Themes",
+            "cover": [
+              "All current outer planet transits (Jupiter through Pluto)",
+              "Current eclipse impacts",
+              "Progressed Moon sign and house",
+              "Annual profection house",
+              "Solar return chart for current year",
+              "Emphasize themes that multiple techniques confirm"
+            ]
+          },
+          "section_3_next_12_months": {
+            "time": "20 minutes",
+            "title": "The Year Ahead",
+            "month_by_month": [
+              "Note significant transit dates",
+              "Highlight best times for: new beginnings, important decisions, romance, career moves",
+              "Note challenging periods and how to navigate",
+              "Check for Saturn returns, Jupiter returns, nodal returns",
+              "Solar return analysis for upcoming birthday"
+            ],
+            "provide_written": "Month-by-month summary of key dates and themes"
+          },
+          "section_4_major_life_cycles": {
+            "time": "10-15 minutes",
+            "title": "Long-Term Cycles and Themes",
+            "cover": [
+              "Saturn cycle position (approaching/past Saturn return, square, opposition)",
+              "Jupiter 12-year cycle",
+              "Uranus opposition (age 40-42)",
+              "Neptune square (late 30s-early 40s)",
+              "Progressed Sun sign changes (major 30-year chapters)",
+              "North Node return (every 18.5 years)"
+            ]
+          },
+          "section_5_specific_questions": {
+            "time": "15-20 minutes",
+            "title": "Timing Your Questions",
+            "common_questions": {
+              "career_change": "Check transits to 10th house, MC, 10th ruler, Saturn, Jupiter",
+              "relationship": "Check 7th house, Venus, Lot of Marriage, progressed Venus",
+              "moving": "Check 4th house, IC, transits to Moon",
+              "pregnancy": "Check 5th house, Jupiter-Moon contacts, progressed Moon in 5th",
+              "financial": "Check 2nd house, 8th house, Jupiter transits",
+              "health": "Check 6th house, progressed planets in 6th, Mars-Saturn transits"
+            },
+            "provide_specific_timing": "Give 2-3 optimal timing windows for client's goals"
+          },
+          "closing": {
+            "time": "10 minutes",
+            "talking_points": [
+              "Summarize major themes for next year",
+              "Provide list of key dates",
+              "Emphasize both opportunities and challenges",
+              "Remind: 'You have free will within these cycles'",
+              "Suggest: 'Let's check in again in 6-12 months to see how things unfolded'",
+              "Answer remaining questions"
+            ]
+          }
+        },
+        "deliverables": [
+          "Written timeline with key dates",
+          "Monthly themes summary",
+          "Best timing windows for specific goals",
+          "Consultation recording"
+        ]
+      },
+      "short_question_consultation": {
+        "consultation_type": "Single-question focused reading",
+        "duration": "30 minutes",
+        "best_for": [
+          "Career decision timing",
+          "Relationship question",
+          "Should I move?",
+          "Health concern",
+          "Quick timing question"
+        ],
+        "structure": {
+          "opening": {
+            "time": "3 minutes",
+            "get_clear_question": "What is your specific question? (More specific = better answer)"
+          },
+          "natal_factors": {
+            "time": "10 minutes",
+            "examine": "Relevant natal chart factors for question",
+            "example": "For career question: Sun, MC, 10th house, Saturn, Jupiter, 2nd house"
+          },
+          "timing_analysis": {
+            "time": "12 minutes",
+            "check": [
+              "Current transits to relevant factors",
+              "Progressions",
+              "Solar return",
+              "Provide specific timing: 'Best window is...'",
+              "Caution periods: 'Avoid this time because...'"
+            ]
+          },
+          "answer_and_guidance": {
+            "time": "5 minutes",
+            "provide": [
+              "Direct answer to question",
+              "Practical guidance",
+              "Timing recommendations",
+              "Follow-up suggestions if needed"
+            ]
+          }
+        }
+      },
+      "consultation_best_practices": {
+        "before_consultation": {
+          "preparation": [
+            "Study chart for at least 1 hour before meeting",
+            "Prepare key talking points",
+            "Check current transits",
+            "Have chart printed or on large screen",
+            "Test recording equipment",
+            "Prepare quiet, professional space",
+            "Have water available"
+          ]
+        },
+        "during_consultation": {
+          "communication_skills": [
+            "Speak clearly and avoid jargon (or explain it)",
+            "Ask if client understands before moving on",
+            "Watch client's body language for engagement",
+            "Pause for client questions and reflections",
+            "Balance listening and teaching",
+            "Take brief notes of client's feedback",
+            "Manage time to cover all sections"
+          ],
+          "ethical_guidelines": [
+            "Never predict death or severe illness",
+            "Frame challenges as growth opportunities",
+            "Respect client's free will",
+            "Don't give medical, legal, or financial advice",
+            "Suggest professional help when appropriate",
+            "Maintain confidentiality",
+            "Don't frighten clients",
+            "Be honest but compassionate"
+          ]
+        },
+        "after_consultation": {
+          "follow_up": [
+            "Send recording within 24-48 hours",
+            "Send written summary if promised",
+            "Email check-in after 1 week",
+            "Request testimonial if client satisfied",
+            "Note any rectification insights from client feedback",
+            "Update client file with notes"
+          ]
+        }
+      },
+      "consultation_pricing_guide": {
+        "suggested_rates": {
+          "natal_chart_full": "$150-300 (90-120 min)",
+          "natal_chart_follow_up": "$100-200 (60 min)",
+          "synastry": "$150-250 (60-90 min)",
+          "predictive": "$125-225 (60-90 min)",
+          "short_question": "$75-125 (30 min)",
+          "written_report_only": "$100-200"
+        },
+        "pricing_factors": [
+          "Your experience level",
+          "Geographic market",
+          "Consultation length",
+          "Included materials (recording, written report)",
+          "Complexity (synastry more complex than single chart)",
+          "Your preparation time"
+        ]
+      },
+      "marketing_templates": {
+        "natal_chart_description": "A complete natal chart consultation explores your birth chart to reveal your personality, life purpose, relationships, career path, and growth opportunities. You'll receive deep insight into your strengths, challenges, and the unique gifts you came here to express. Perfect for self-discovery and life direction.",
+        "synastry_description": "Relationship compatibility analysis compares two birth charts to show how you connect, where you harmonize, and where you challenge each other to grow. Discover your relationship's strengths, navigate challenges with awareness, and understand the deeper purpose of your connection.",
+        "predictive_description": "A timing consultation looks at your upcoming transits, progressions, and cycles to show what energies and opportunities are coming. Receive guidance on the best times for major decisions, relationship developments, career moves, and personal growth. Plan your year with cosmic awareness."
+      }
+    }
+  }
+}

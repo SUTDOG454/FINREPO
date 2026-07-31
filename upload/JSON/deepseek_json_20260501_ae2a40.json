@@ -1,0 +1,71 @@
+{
+  "orb_validation_rules": {
+    "description": "Strict orb thresholds for synastry aspect validation",
+    "categories": {
+      "sun_moon_midpoint": {
+        "best_orb": 1.0,
+        "strong_orb": 1.5,
+        "preferred_max": 2.0,
+        "absolute_max": 2.5,
+        "decay_function": "exponential",
+        "weight_at_best": 1.0,
+        "weight_at_preferred_max": 0.5,
+        "source": "AstroInvestigators 2005 midpoint guidance"
+      },
+      "moon_vertex": {
+        "best_orb": 1.0,
+        "strong_orb": 1.5,
+        "preferred_max": 2.0,
+        "absolute_max": 3.0,
+        "decay_function": "linear",
+        "weight_at_best": 1.0,
+        "weight_at_preferred_max": 0.6,
+        "source": "AstroInvestigators 2005 + convention"
+      },
+      "north_node_vertex": {
+        "best_orb": 1.0,
+        "strong_orb": 1.5,
+        "preferred_max": 2.5,
+        "secondary_max": 3.5,
+        "absolute_max": 4.0,
+        "decay_function": "step",
+        "weight_at_best": 1.0,
+        "weight_at_preferred_max": 0.7,
+        "weight_at_secondary_max": 0.4,
+        "source": "AstroInvestigators 2005 chi-square 14.1 result"
+      },
+      "vertex_to_angles": {
+        "best_orb": 1.0,
+        "preferred_max": 2.0,
+        "absolute_max": 3.0,
+        "decay_function": "linear",
+        "weight_at_best": 1.0,
+        "weight_at_preferred_max": 0.5,
+        "source": "AstroInvestigators 2005 + Vertex synastry convention"
+      },
+      "harmonic_aspects": {
+        "5th_harmonic": {"best_orb": 1.5, "max_orb": 2.5},
+        "7th_harmonic": {"best_orb": 1.0, "max_orb": 2.0},
+        "9th_harmonic": {"best_orb": 1.0, "max_orb": 2.0},
+        "11th_harmonic": {"best_orb": 0.8, "max_orb": 1.5},
+        "13th_harmonic": {"best_orb": 0.8, "max_orb": 1.5},
+        "24th_harmonic": {"best_orb": 0.5, "max_orb": 1.0},
+        "32nd_harmonic": {"best_orb": 0.3, "max_orb": 0.8},
+        "source": "Harmonic astrological convention + Addey 1976"
+      },
+      "ptolemaic_aspects": {
+        "conjunction": {"best_orb": 3.0, "max_orb": 8.0},
+        "opposition": {"best_orb": 3.0, "max_orb": 8.0},
+        "trine": {"best_orb": 3.0, "max_orb": 8.0},
+        "square": {"best_orb": 3.0, "max_orb": 8.0},
+        "sextile": {"best_orb": 2.0, "max_orb": 6.0},
+        "source": "AstroInvestigators 2005 (7° orb used)"
+      }
+    },
+    "weight_calculation": {
+      "exponential_decay": "weight = exp(-k × orb²) where k = 0.5 for tight orbs",
+      "linear_decay": "weight = 1 - (orb / max_orb)",
+      "step_decay": "weight = tiered thresholds (best/strong/preferred/secondary/absolute)"
+    }
+  }
+}

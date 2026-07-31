@@ -1,0 +1,210 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"IcoMoonType": {
+			"type": "string"
+		},
+		"colorThemes": {
+			"type": "array"
+		},
+		"height": {
+			"type": "integer"
+		},
+		"icons": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"grid": {
+								"type": "integer"
+							},
+							"paths": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "string" } ]
+								}
+							},
+							"tags": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "string" } ]
+								}
+							},
+							"width": {
+								"type": "integer"
+							},
+							"attrs": {
+								"type": "array",
+								"items": {
+									"oneOf": [
+										{
+											"type": "object",
+											"properties": {
+												"fill": {
+													"type": "string"
+												},
+												"opacity": {
+													"type": "number"
+												},
+												"stroke": {
+													"type": "string"
+												},
+												"strokeLinecap": {
+													"type": "string"
+												},
+												"strokeLinejoin": {
+													"type": "string"
+												},
+												"strokeMiterlimit": {
+													"type": "string"
+												},
+												"strokeWidth": {
+													"type": "number"
+												}
+											}
+										}
+									]
+								}
+							},
+							"isMulticolor": {
+								"type": "boolean"
+							},
+							"isMulticolor2": {
+								"type": "boolean"
+							}
+						}
+					}
+				]
+			}
+		},
+		"metadata": {
+			"type": "object",
+			"properties": {
+				"iconsHash": {
+					"type": "integer"
+				},
+				"importSize": {
+					"type": "object",
+					"properties": {
+						"height": {
+							"type": "integer"
+						},
+						"width": {
+							"type": "integer"
+						}
+					}
+				},
+				"name": {
+					"type": "string"
+				}
+			}
+		},
+		"preferences": {
+			"type": "object",
+			"properties": {
+				"fontPref": {
+					"type": "object",
+					"properties": {
+						"embed": {
+							"type": "boolean"
+						},
+						"metadata": {
+							"type": "object",
+							"properties": {
+								"fontFamily": {
+									"type": "string"
+								}
+							}
+						},
+						"metrics": {
+							"type": "object",
+							"properties": {
+								"baseline": {
+									"type": "number"
+								},
+								"emSize": {
+									"type": "integer"
+								},
+								"whitespace": {
+									"type": "integer"
+								}
+							}
+						},
+						"prefix": {
+							"type": "string"
+						}
+					}
+				},
+				"gridSize": {
+					"type": "integer"
+				},
+				"historySize": {
+					"type": "integer"
+				},
+				"imagePref": {
+					"type": "object",
+					"properties": {
+						"bgColor": {
+							"type": "integer"
+						},
+						"classSelector": {
+							"type": "string"
+						},
+						"color": {
+							"type": "integer"
+						},
+						"png": {
+							"type": "boolean"
+						},
+						"prefix": {
+							"type": "string"
+						},
+						"useClassSelector": {
+							"type": "boolean"
+						}
+					}
+				},
+				"showCodes": {
+					"type": "boolean"
+				},
+				"showGlyphs": {
+					"type": "boolean"
+				},
+				"showQuickUse": {
+					"type": "boolean"
+				},
+				"showQuickUse2": {
+					"type": "boolean"
+				},
+				"showSVGs": {
+					"type": "boolean"
+				}
+			}
+		},
+		"prevSize": {
+			"type": "integer"
+		},
+		"selection": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"name": {
+								"type": "string"
+							},
+							"order": {
+								"type": "integer"
+							}
+						}
+					}
+				]
+			}
+		}
+	}
+}

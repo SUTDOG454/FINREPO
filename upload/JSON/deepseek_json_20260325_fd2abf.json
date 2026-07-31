@@ -1,0 +1,141 @@
+{
+  "unified_astrology_methodology": {
+    "description": "Complete unified methodology integrating astro.com Swiss Ephemeris pipeline, multi-tradition synthesis, vocational/esoteric/Vedic layers, transit‑midpoint interpretations, professional consultation templates, and expanded relationship scoring rubric.",
+    "version": "2.1-Final",
+    "date": "2026-03-25",
+    "methodology": { ... },
+    "sample_birth_chart_generation": { ... },
+    "vocational_indicators": { ... },
+    "esoteric_astrology": { ... },
+    "vedic_astrology": { ... },
+    "transit_midpoint_interpretations": [ ... ],
+    "consultation_templates": { ... },
+
+    "relationship_scoring_rubric": {
+      "description": "Quantitative scoring system for assessing synastry strength, soulmate potential, and overall relationship destiny, based on Magi Astrology, traditional synastry, and modern asteroid/karmic insights.",
+      "categories": [
+        {
+          "name": "Romantic Super Linkages (Magi)",
+          "score_range": "0-10",
+          "calculation": "+2 for each linkage (Sun–Venus, Venus–Pluto, Moon–Jupiter, Sun–Mercury) within 1‑3° orb",
+          "interpretation": "Deep mutual attraction, harmonic love, high compatibility; strong support for successful, joyous union and spiritual bond.",
+          "example": "Jimmy’s Sun conjunct Jenny’s Venus (1.5°) → +2"
+        },
+        {
+          "name": "Cinderella / Soulmate Linkages",
+          "score_range": "0-6",
+          "calculation": "+2 for each of: Venus–Neptune, Vertex–Eros, North Node–Lilith, Venus biquintile Moon",
+          "interpretation": "Romantic idealism, soul recognition, transformative love often marked by profound spiritual lessons or destiny.",
+          "example": "Vertex–Eros linkage → +2"
+        },
+        {
+          "name": "Moon–Sun and Venus–Jupiter Harmonies",
+          "score_range": "0-4",
+          "calculation": "+1 for each supportive aspect (trine, sextile, conjunction) between partners’ Moon, Sun, Venus, or Jupiter",
+          "interpretation": "Warm, affectionate, nurturing dynamic conducive to long‑term partnership.",
+          "example": "Moon trine Jupiter → +1"
+        },
+        {
+          "name": "Karmic and Destiny Indicators (Nodes, Vertex, Chiron, Pluto)",
+          "score_range": "0-5",
+          "calculation": "+1 for each major aspect (conjunction, opposition, trine) between Nodes, Vertex, Chiron, Pluto and personal planets",
+          "interpretation": "Soul contracts, past‑life connections, transformative karmic ties for spiritual growth and healing.",
+          "example": "North Node conjunct Pluto → +1"
+        },
+        {
+          "name": "Love Asteroids and Relationship Points",
+          "score_range": "0-3",
+          "calculation": "+1 for significant aspects (conjunction, opposition, sextile) involving Juno, Eros, Psyche, Amor",
+          "interpretation": "Nuanced layers of commitment, passion, spiritual romance, elevating the mundane to the sacred.",
+          "example": "Juno trine Sun → +1"
+        },
+        {
+          "name": "Transformational and Intense Dynamics",
+          "score_range": "0-3",
+          "calculation": "+1 for each supportive major aspect (trine, sextile, conjunction) of Pluto, Uranus, Neptune, Chiron",
+          "interpretation": "Intense emotional and psychological depth; potential for crises and breakthroughs.",
+          "example": "Pluto square Venus (counts only if supportive aspects are considered; otherwise adjust contextually)"
+        },
+        {
+          "name": "Sexual Chemistry and Magnetism",
+          "score_range": "0-3",
+          "calculation": "+1 for each strong sextile, trine, conjunction of Venus–Mars, Venus–Eros, Mars–Lilith",
+          "interpretation": "Essential for physical chemistry; sustains attraction even through challenges.",
+          "example": "Venus sextile Mars → +1"
+        },
+        {
+          "name": "Communication & Mental Connection",
+          "score_range": "0-3",
+          "calculation": "+1 for each favorable Mercury aspect with Venus, Sun, Jupiter, or Moon",
+          "interpretation": "Intellectual rapport and ease of dialogue fortify emotional intimacy.",
+          "example": "Mercury conjunct Venus → +1"
+        },
+        {
+          "name": "Commitment and Stability",
+          "score_range": "0-3",
+          "calculation": "+1 for each enduring positive Saturn aspect to personal or angular planets",
+          "interpretation": "Potential for lasting commitment, responsibility, and maturity.",
+          "example": "Saturn sextile Venus → +1"
+        },
+        {
+          "name": "Declinations, Parallels, Contra‑Parallels",
+          "score_range": "0-2",
+          "calculation": "+1 for each exact parallel or contra‑parallel involving main planets or angles",
+          "interpretation": "Hidden connection on a subtle, energetic level, often below conscious awareness.",
+          "example": "Moon parallel Moon → +1"
+        },
+        {
+          "name": "House Overlay Influence",
+          "score_range": "0-2",
+          "calculation": "+1 for Sun, Moon, Venus, or Mars falling in partner’s 1st, 4th, 5th, 7th, or 10th house",
+          "interpretation": "Highlights areas of life focus and relational investment.",
+          "example": "Venus in partner’s 7th house → +1"
+        },
+        {
+          "name": "Harmonic Aspect Patterns & Angle Activation",
+          "score_range": "0-3",
+          "calculation": "+1 per pattern (kite, yod, stellium) and angle (Asc/MC) activation",
+          "interpretation": "Rare, often fated connections blessed by archetypal forces.",
+          "example": "Yod involving Sun, Moon, Pluto → +1"
+        },
+        {
+          "name": "Dispositor Chains & Final Dispositor Power",
+          "score_range": "0-2",
+          "calculation": "+2 if unbroken planetary disposition chains exist between core planets",
+          "interpretation": "Shared life themes and consolidated energies influencing the relationship destiny."
+        },
+        {
+          "name": "Midpoint Analysis",
+          "score_range": "0-2",
+          "calculation": "+1 for each planet within 1° of partner’s midpoints",
+          "interpretation": "Synthesis, blending of energies, and integration."
+        },
+        {
+          "name": "Negative: Heartbreak Clashes",
+          "score_range": "-3 per occurrence",
+          "calculation": "-3 for each (e.g., Venus square Chiron, Saturn–Sun square)",
+          "interpretation": "Tests, obstacles, deep learning edges; can be neutralized by many positives."
+        },
+        {
+          "name": "Negative: Nuclear Clashes",
+          "score_range": "-3 per occurrence",
+          "calculation": "-3 for each (e.g., Sun–Saturn square, Pluto–Ascendant opposition)",
+          "interpretation": "Disempowering, risk of power struggle; must be compensated by multiple positives."
+        }
+      ],
+      "scoring_interpretation": {
+        "15+": "Exceptionally strong karmic, romantic, and soulmate bond with deep destiny significance. Very likely lifelong union and transformation.",
+        "10-14": "Very compatible and fated; strong soulful connection with occasional challenges.",
+        "5-9": "Moderate compatibility; potential growth through the relationship.",
+        "<5": "Weak or casual connection; may require effort or not destined for longevity."
+      },
+      "application_notes": [
+        "Double‑count aspects that fit multiple categories (e.g., Sun–Venus counts for both Romantic Super Linkage and Cinderella Linkage if applicable).",
+        "Tight orbs (≤3° for major aspects, ≤1° for asteroids/points) are assumed; ultra‑tight (≤1°) may be given extra weight in manual interpretation.",
+        "The presence of at least one Romantic Super Linkage is required for marriage probability according to the Magi system.",
+        "Negatives must be evaluated in context; a high positive score can outweigh them, but they still indicate areas for conscious work.",
+        "The rubric is designed to be used alongside composite chart analysis and timing techniques (transits, progressions) for forecasting."
+      ]
+    }
+  }
+}

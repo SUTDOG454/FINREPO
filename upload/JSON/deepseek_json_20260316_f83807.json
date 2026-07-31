@@ -1,0 +1,94 @@
+"alice_bailey_esoteric": {
+  "seven_rays": {
+    "soul_ray": {
+      "ray_number": "integer 1–7",
+      "ray_name": "string (e.g., 'Will/Power')",
+      "determination_method": "string (e.g., 'based on Sun sign/degree or soul purpose indicator')",
+      "interpretation": "text"
+    },
+    "personality_ray": {
+      "ray_number": "integer 1–7",
+      "ray_name": "string",
+      "determination_method": "string",
+      "interpretation": "text"
+    },
+    "egoic_ray": {
+      "ray_number": "integer 1–7",
+      "ray_name": "string",
+      "determination_method": "string",
+      "interpretation": "text"
+    },
+    "ray_assignments": {
+      "sun_ray": "integer",
+      "moon_ray": "integer",
+      "mercury_ray": "integer",
+      "venus_ray": "integer",
+      "jupiter_ray": "integer",
+      "saturn_ray": "integer",
+      // etc.
+    }
+  },
+  "rulerships": {
+    "by_planet": {
+      "sun": {
+        "exoteric_ruler": "string (e.g., 'Leo')",
+        "esoteric_ruler": "string",
+        "hierarchical_ruler": "string"
+      },
+      // similar for all planets
+    },
+    "by_sign": {
+      "aries": {
+        "exoteric_ruler": "Mars",
+        "esoteric_ruler": "Mercury",
+        "hierarchical_ruler": "Uranus"
+      },
+      // full table
+    }
+  },
+  "sacred_planets": {
+    "list": ["Sun", "Mercury", "Venus", "Jupiter", "Saturn", "Uranus", "Neptune"],
+    "interpretation": "These planets carry direct spiritual energy and are avenues for the soul's expression."
+  },
+  "non_sacred_planets": {
+    "list": ["Moon", "Earth", "Mars", "Pluto"],
+    "interpretation": "These represent personality forces or veiled energies to be transmuted."
+  },
+  "initiatory_degrees": {
+    "0_degrees": "Point of beginning; potential for new spiritual impulse.",
+    "13_degrees": "Point of testing; the 'gate of death and rebirth'.",
+    "26_degrees": "Point of completion; preparatory for the next initiation.",
+    "planets_at_these_degrees": [
+      { "planet": "Saturn", "degree": 29, "sign": "Gemini", "initiatory_significance": "Anaretic degree – completion of a karmic cycle." }
+    ]
+  },
+  "the_three_crosses": {
+    "cardinal_cross": {
+      "signs": ["Aries", "Cancer", "Libra", "Capricorn"],
+      "interpretation": "The cross of initiation; those with many planets here are under spiritual pressure to incarnate purpose.",
+      "person_a_planets": ["Sun (Aries 7th)", "Uranus (Libra 1st)", "Pluto (Libra 12th)"]
+    },
+    "fixed_cross": {
+      "signs": ["Taurus", "Leo", "Scorpio", "Aquarius"],
+      "interpretation": "The cross of stability and testing; planets here indicate areas requiring steadfastness.",
+      "person_a_planets": []
+    },
+    "mutable_cross": {
+      "signs": ["Gemini", "Virgo", "Sagittarius", "Pisces"],
+      "interpretation": "The cross of service and transmission; many planets here indicate a life of teaching and adaptation.",
+      "person_a_planets": ["Moon (Sag 3rd)", "Mercury (Pisces 6th)", "Venus (Pisces 5th)", "Mars (Gem 9th)", "Jupiter (Pisces 5th)", "Saturn (Gem 9th)", "Neptune (Sag 3rd)", "Nodes (Sag/Gem 3/9)"]
+    }
+  },
+  "discipleship_indicators": {
+    "key_notes": [
+      "Service, based on love of humanity.",
+      "Soul‑infused personality.",
+      "Alignment with the Hierarchy."
+    ],
+    "person_a_indicators": {
+      "venus_jupiter_5th": "Soul ray of Love‑Wisdom expressed through creativity and teaching.",
+      "moon_neptune_3rd": "Personality ray of Devotion and Idealism channeled through inspired communication.",
+      "sun_chiron_7th": "Healing as a path of service; potential for soul‑infused relationships."
+    }
+  }
+}

@@ -1,0 +1,1592 @@
+{
+  "antiscion_synastry_analysis_master_framework": {
+    "metadata": {
+      "title": "Universal Antiscion Synastry Analysis Framework: Hidden Symmetries in Relationships",
+      "version": "3.0",
+      "total_scoring_points": 100,
+      "integration_level": "Complete framework integration – client‑specific data stored separately",
+      "client_data_required": "Client file (e.g., client_person_a.json) containing natal positions and antiscia calculations"
+    },
+    "i_delineation_phase_expanded": {
+      "objective": "Systematically identify symmetrical connections with precise calculations",
+      "antiscion_calculation_methodology": {
+        "mathematical_definition": {
+          "zodiac_as_circle": "360° circle starting at 0° Aries (0°), 0° Taurus (30°), etc.",
+          "solstice_axis": "0° Cancer (90°) ↔ 0° Capricorn (270°) as mirror line",
+          "antiscion_formula": "For any point at zodiac longitude λ (0-360°): Antiscion = 180° - λ",
+          "contra_antiscion_formula": "Contra-antiscion = 180° + (180° - λ) = 360° - λ",
+          "practical_rule": "Add signs' positions, subtract from 180°, convert back to zodiac position"
+        },
+        "step_by_step_calculation": {
+          "step_1_convert": "Convert zodiac position to absolute degrees: Sign degrees + sign offset",
+          "step_2_calculate": "Apply formula: Antiscion degrees = 180° - absolute position",
+          "step_3_convert_back": "Convert back to zodiac: Find sign containing result degrees",
+          "step_4_contra_antiscion": "Add 180° to antiscion for contra-antiscion",
+          "example": "15° Taurus = 45° absolute → 180° - 45° = 135° → 15° Leo"
+        },
+        "note": "Client‑specific antiscia calculations are stored in the client file."
+      },
+      "orb_standards_detailed": {
+        "tight_conjunction": {
+          "orb": "±0°30' to ±1°00'",
+          "influence": "Very strong, conscious impact",
+          "scoring_weight": "Maximum points"
+        },
+        "moderate_conjunction": {
+          "orb": "±1°01' to ±2°00'",
+          "influence": "Noticeable but subtle",
+          "scoring_weight": "90% of maximum"
+        },
+        "wide_conjunction": {
+          "orb": "±2°01' to ±3°00'",
+          "influence": "Background influence only",
+          "scoring_weight": "50% of maximum"
+        },
+        "exact_degree_match": {
+          "condition": "Same degree and minute (±5')",
+          "influence": "Exceptional strength, karmic",
+          "multiplier": "×1.5"
+        },
+        "sign_based_connections": {
+          "condition": "Same sign but wide orb (>3°)",
+          "influence": "Thematic resonance only",
+          "scoring": "No points, note in interpretation"
+        }
+      },
+      "sign_pair_dynamics_expanded": {
+        "aries_virgo": {
+          "aries_expression": "Assertive, pioneering, direct action",
+          "virgo_shadow": "Analytical, critical, perfectionist",
+          "relationship_dynamic": "Action meets analysis; impulsiveness refined by discernment",
+          "shadow_integration": "Aries learns precision, Virgo learns initiative"
+        },
+        "taurus_leo": {
+          "taurus_expression": "Stable, sensual, possessive",
+          "leo_shadow": "Creative, dramatic, prideful",
+          "relationship_dynamic": "Stability meets creativity; materialism transformed by inspiration",
+          "shadow_integration": "Taurus learns generosity, Leo learns loyalty"
+        },
+        "gemini_cancer": {
+          "gemini_expression": "Communicative, curious, detached",
+          "cancer_shadow": "Emotional, protective, moody",
+          "relationship_dynamic": "Communication meets emotion; intellect informed by feeling",
+          "shadow_integration": "Gemini learns depth, Cancer learns objectivity"
+        },
+        "leo_taurus": {
+          "leo_expression": "Creative, generous, attention-seeking",
+          "taurus_shadow": "Stable, sensual, stubborn",
+          "relationship_dynamic": "Creativity meets stability; inspiration grounded in reality",
+          "shadow_integration": "Leo learns patience, Taurus learns creativity"
+        },
+        "virgo_aries": {
+          "virgo_expression": "Analytical, helpful, critical",
+          "aries_shadow": "Assertive, impulsive, self-focused",
+          "relationship_dynamic": "Analysis meets action; criticism transformed into initiative",
+          "shadow_integration": "Virgo learns courage, Aries learns discernment"
+        },
+        "libra_pisces": {
+          "libra_expression": "Harmonious, diplomatic, indecisive",
+          "pisces_shadow": "Compassionate, spiritual, escapist",
+          "relationship_dynamic": "Harmony meets transcendence; balance elevated to unity",
+          "shadow_integration": "Libra learns surrender, Pisces learns discrimination"
+        },
+        "scorpio_aquarius": {
+          "scorpio_expression": "Intense, transformative, secretive",
+          "aquarius_shadow": "Innovative, detached, rebellious",
+          "relationship_dynamic": "Depth meets detachment; intensity cooled by objectivity",
+          "shadow_integration": "Scorpio learns detachment, Aquarius learns depth"
+        },
+        "sagittarius_capricorn": {
+          "sagittarius_expression": "Philosophical, optimistic, reckless",
+          "capricorn_shadow": "Ambitious, disciplined, pessimistic",
+          "relationship_dynamic": "Expansion meets structure; freedom directed toward achievement",
+          "shadow_integration": "Sagittarius learns discipline, Capricorn learns optimism"
+        },
+        "capricorn_sagittarius": {
+          "capricorn_expression": "Ambitious, responsible, restrictive",
+          "sagittarius_shadow": "Philosophical, adventurous, dogmatic",
+          "relationship_dynamic": "Structure meets expansion; limitation transformed into possibility",
+          "shadow_integration": "Capricorn learns faith, Sagittarius learns responsibility"
+        },
+        "aquarius_scorpio": {
+          "aquarius_expression": "Innovative, humanitarian, detached",
+          "scorpio_shadow": "Intense, psychological, controlling",
+          "relationship_dynamic": "Detachment meets depth; innovation informed by psychology",
+          "shadow_integration": "Aquarius learns intimacy, Scorpio learns objectivity"
+        },
+        "pisces_libra": {
+          "pisces_expression": "Compassionate, spiritual, diffuse",
+          "libra_shadow": "Harmonious, relational, superficial",
+          "relationship_dynamic": "Transcendence meets harmony; spirituality expressed through relationship",
+          "shadow_integration": "Pisces learns boundaries, Libra learns depth"
+        }
+      }
+    },
+    "ii_interpretation_phase_master": {
+      "objective": "Deep psychological understanding of hidden relationship dynamics",
+      "archetypal_antiscion_patterns_detailed": {
+        "hidden_harmony_archetypes": {
+          "secret_understanding": {
+            "manifestation": "Knowing what partner means without words",
+            "planetary_signature": "Mercury/Moon antiscia, especially with tight orbs",
+            "psychological_basis": "Unconscious communication patterns",
+            "growth_opportunity": "Developing telepathic-like connection consciously"
+          },
+          "shadow_support": {
+            "manifestation": "Unconscious encouragement in areas of insecurity",
+            "planetary_signature": "Jupiter/Sun antiscia to sensitive points",
+            "psychological_basis": "Projection of inner strength onto partner",
+            "growth_opportunity": "Internalizing the support seen in partner"
+          },
+          "mirror_selves": {
+            "manifestation": "Seeing oneself in partner's shadow qualities",
+            "planetary_signature": "Sun/Sun or Moon/Moon antiscia, especially exact",
+            "psychological_basis": "Projection of disowned self-aspects",
+            "growth_opportunity": "Reclaiming projected qualities"
+          },
+          "complementary_opposites": {
+            "manifestation": "Partner has qualities you lack but need",
+            "planetary_signature": "Multiple antiscia in complementary sign pairs",
+            "psychological_basis": "Attraction to wholeness through other",
+            "growth_opportunity": "Developing the complementary qualities within"
+          },
+          "karmic_recognition": {
+            "manifestation": "Feeling of past-life familiarity or destiny",
+            "planetary_signature": "Saturn/Node antiscia, exact degree matches",
+            "psychological_basis": "Unconscious memory of past connections",
+            "growth_opportunity": "Conscious completion of karmic patterns"
+          }
+        },
+        "unconscious_conflict_archetypes": {
+          "shadow_projection": {
+            "manifestation": "Intense reactions to partner's minor flaws",
+            "planetary_signature": "Mars/Saturn/Pluto antiscia to Sun/Moon",
+            "psychological_basis": "Projection of disowned shadow qualities",
+            "growth_opportunity": "Recognizing projections as self-reflection"
+          },
+          "hidden_resentment": {
+            "manifestation": "Unexplained irritation or passive-aggression",
+            "planetary_signature": "Saturn/Venus antiscia, especially wide orbs",
+            "psychological_basis": "Unacknowledged expectations or disappointments",
+            "growth_opportunity": "Bringing resentment to conscious discussion"
+          },
+          "secret_competition": {
+            "manifestation": "Unconscious rivalry in shared domains",
+            "planetary_signature": "Mars/Mars or Sun/Mars antiscia",
+            "psychological_basis": "Projection of competitive instincts",
+            "growth_opportunity": "Transforming competition into collaboration"
+          },
+          "mirror_wounds": {
+            "manifestation": "Triggering each other's deepest vulnerabilities",
+            "planetary_signature": "Chiron/Pluto antiscia to sensitive points",
+            "psychological_basis": "Shared wounding patterns",
+            "growth_opportunity": "Healing together through mirrored wounds"
+          },
+          "mysterious_tension": {
+            "manifestation": "Unexplainable friction or discomfort",
+            "planetary_signature": "Uranus/Pluto antiscia with tight orbs",
+            "psychological_basis": "Clash of unconscious survival strategies",
+            "growth_opportunity": "Discovering the source of tension together"
+          }
+        }
+      },
+      "planetary_antiscion_interpretations_expanded": {
+        "sun_antiscion_contacts": {
+          "psychological_depth": "Sun represents core identity, ego, vital force",
+          "sun_conjunct_partner_antiscion": {
+            "experience": "Feeling deeply recognized at soul level",
+            "positive_expression": "Mutual respect for each other's essence",
+            "shadow_expression": "Competition for center stage",
+            "integration_path": "Learning to shine together without competition"
+          },
+          "sun_opposite_partner_contra_antiscion": {
+            "experience": "Feeling mirrored but in opposite qualities",
+            "positive_expression": "Balance through complementary strengths",
+            "shadow_expression": "Projection of disowned identity aspects",
+            "integration_path": "Reclaiming projected self-aspects"
+          }
+        },
+        "moon_antiscion_contacts": {
+          "psychological_depth": "Moon represents emotions, instincts, unconscious patterns",
+          "moon_conjunct_partner_antiscion": {
+            "experience": "Unspoken emotional understanding",
+            "positive_expression": "Intuitive emotional attunement",
+            "shadow_expression": "Emotional merging or enmeshment",
+            "integration_path": "Maintaining emotional boundaries while connecting"
+          },
+          "moon_antiscia_to_partner_venus": {
+            "experience": "Secret emotional attraction beyond physical",
+            "positive_expression": "Deep emotional and aesthetic harmony",
+            "shadow_expression": "Idealization of partner's loving qualities",
+            "integration_path": "Seeing partner realistically while appreciating beauty"
+          }
+        },
+        "venus_mars_antiscion_dynamics": {
+          "venus_conjunct_partner_mars_antiscion": {
+            "experience": "Secret sexual/romantic attraction",
+            "positive_expression": "Passionate yet harmonious union",
+            "shadow_expression": "Unconscious seduction patterns",
+            "integration_path": "Conscious integration of love and desire"
+          }
+        },
+        "saturn_pluto_antiscion_shadows": {
+          "saturn_conjunct_partner_antiscion": {
+            "experience": "Feeling restricted or responsible for partner",
+            "positive_expression": "Supporting each other's growth through structure",
+            "shadow_expression": "Control issues or karmic debt feelings",
+            "integration_path": "Transforming restriction into conscious commitment"
+          }
+        }
+      },
+      "house_overlay_interpretations_master": {
+        "angular_houses_shadow_dynamics": {
+          "antiscion_in_partner_1st_house": {
+            "experience": "Hidden influence on partner's self-image",
+            "positive": "Supporting partner's self-expression unconsciously",
+            "shadow": "Projecting own identity needs onto partner",
+            "integration": "Recognizing separateness while supporting growth"
+          },
+          "antiscion_in_partner_7th_house": {
+            "experience": "Unconscious relationship patterns activated",
+            "positive": "Natural relationship harmony at deep level",
+            "shadow": "Projecting partnership ideals onto partner",
+            "integration": "Conscious co-creation of relationship dynamics"
+          }
+        },
+        "succedent_houses_resource_dynamics": {
+          "antiscion_in_partner_5th_house": {
+            "experience": "Secret creative or romantic connections",
+            "positive": "Unconscious inspiration and playfulness",
+            "shadow": "Projecting creative or childlike qualities",
+            "integration": "Conscious creative collaboration"
+          }
+        },
+        "cadent_houses_psychological_dynamics": {
+          "antiscion_in_partner_12th_house": {
+            "experience": "Mystical or karmic connections",
+            "positive": "Spiritual union and unconscious support",
+            "shadow": "Projection of spiritual ideals or victim patterns",
+            "integration": "Conscious spiritual partnership"
+          }
+        }
+      }
+    },
+    "iii_strength_calculation_system_detailed": {
+      "objective": "Quantitative assessment of hidden connection intensity",
+      "section_a_direct_contacts_expanded": {
+        "max_points": 40,
+        "detailed_scoring_criteria": {
+          "sun_moon_antiscion_conjunctions": {
+            "orb_0_30": "+9 points (exceptional)",
+            "orb_31_60": "+8 points (strong)",
+            "orb_61_90": "+7 points (moderate)",
+            "orb_91_120": "+6 points (noticeable)",
+            "rationale": "Core identity/emotional unconscious connections are most powerful"
+          },
+          "venus_mars_antiscion_conjunctions": {
+            "orb_0_30": "+8 points",
+            "orb_31_60": "+7 points",
+            "orb_61_90": "+6 points",
+            "orb_91_120": "+5 points",
+            "rationale": "Love/desire unconscious dynamics significantly affect relationship quality"
+          },
+          "personal_planet_antiscia": {
+            "planets": ["Mercury", "Jupiter", "Saturn"],
+            "orb_0_30": "+6 points",
+            "orb_31_60": "+5 points",
+            "orb_61_90": "+4 points",
+            "orb_91_120": "+3 points",
+            "rationale": "Communication, expansion, discipline patterns operate unconsciously"
+          },
+          "outer_planet_antiscia": {
+            "planets": ["Uranus", "Neptune", "Pluto"],
+            "orb_0_60": "+5 points",
+            "orb_61_120": "+4 points",
+            "orb_121_180": "+3 points",
+            "rationale": "Generational planets have wider effective orbs in antiscia work"
+          },
+          "angle_antiscia_contacts": {
+            "angles": ["Ascendant", "Descendant", "Midheaven", "Imum Coeli"],
+            "orb_0_30": "+7 points",
+            "orb_31_60": "+6 points",
+            "orb_61_90": "+5 points",
+            "rationale": "Angular contacts make hidden dynamics more visible and impactful"
+          },
+          "vertex_antiscia_contacts": {
+            "orb_0_30": "+6 points",
+            "orb_31_60": "+5 points",
+            "orb_61_90": "+4 points",
+            "rationale": "Vertex indicates fated connections at unconscious level"
+          },
+          "multiple_antiscia_synergy": {
+            "2_contacts_same_point": "+3 additional",
+            "3_contacts_same_point": "+5 additional",
+            "4_plus_contacts_same_point": "+8 additional",
+            "rationale": "Multiple antiscia converging amplify the hidden influence"
+          }
+        }
+      },
+      "section_b_mutual_reciprocal_dynamics": {
+        "max_points": 30,
+        "detailed_scoring_criteria": {
+          "mutual_antiscia": {
+            "both_directions_exact": "+7 per pair (if both within 1°)",
+            "both_directions_moderate": "+6 per pair (if both within 2°)",
+            "one_direction_only": "Score direct contact only, no mutual bonus",
+            "rationale": "Reciprocal hidden connections create especially powerful unconscious bonds"
+          },
+          "antiscia_contra_antiscion_complexes": {
+            "direct_and_contra_active": "+6 per complex",
+            "contra_antiscion_only": "+4 per contact",
+            "rationale": "Contra-antiscion adds shadow dimension to the connection"
+          },
+          "antiscia_midpoint_structures": {
+            "midpoint_conjunct_antiscion": "+5 per activation",
+            "midpoint_square_antiscion": "+4 per activation",
+            "midpoint_trine_antiscion": "+4 per activation",
+            "rationale": "Midpoints reveal deeper structural unconscious patterns"
+          },
+          "antiscia_completing_natal_patterns": {
+            "completing_grand_trine": "+6",
+            "completing_t_square": "+5",
+            "completing_stellium": "+4",
+            "rationale": "When antiscia completes natal pattern, it integrates shadow into conscious structure"
+          },
+          "antiscia_mirror_degrees": {
+            "same_degree_same_minute": "+5",
+            "same_degree_different_minute": "+4",
+            "same_sign_only": "+2",
+            "rationale": "Mirror degrees indicate especially potent shadow reflection"
+          },
+          "antiscia_to_lunar_nodes": {
+            "north_node_antiscia": "+5 per contact",
+            "south_node_antiscia": "+4 per contact",
+            "node_axis_antiscia": "+6 if both nodes contacted",
+            "rationale": "Node antiscia connect hidden dynamics to soul evolution"
+          }
+        }
+      },
+      "section_c_house_angular_emphasis": {
+        "max_points": 20,
+        "detailed_scoring_criteria": {
+          "angular_house_placement": {
+            "antiscion_in_1st_4th_7th_10th": "+4 per house",
+            "on_angle_itself_asc_mc_etc": "+2 additional per angle",
+            "rationale": "Angular houses make hidden dynamics more active and visible"
+          },
+          "house_cusp_precision": {
+            "conjunct_cusp_0_1": "+4",
+            "conjunct_cusp_1_2": "+3",
+            "conjunct_cusp_2_3": "+2",
+            "rationale": "Cusp contacts activate the entire house area"
+          },
+          "house_stellium_effect": {
+            "3_antiscia_same_house": "+5",
+            "4_antiscia_same_house": "+6",
+            "5_plus_antiscia_same_house": "+8",
+            "rationale": "Concentration in one house amplifies that life area's hidden dynamics"
+          },
+          "sensitive_point_activation": {
+            "antiscion_on_partner_sun": "+3 additional",
+            "antiscion_on_partner_moon": "+3 additional",
+            "antiscion_on_partner_ascendant": "+3 additional",
+            "rationale": "Core points make hidden influence more personal and impactful"
+          }
+        }
+      },
+      "section_d_pattern_integration_sophistication": {
+        "max_points": 10,
+        "detailed_scoring_criteria": {
+          "aspect_pattern_formation": {
+            "antiscia_grand_trine": "+4",
+            "antiscia_t_square": "+3",
+            "antiscia_kite": "+3",
+            "antiscia_yod": "+3",
+            "rationale": "Patterns indicate sophisticated unconscious dynamics"
+          },
+          "fixed_star_connections": {
+            "antiscia_conjunct_royal_star": "+3 per star",
+            "antiscia_conjunct_major_star": "+2 per star",
+            "rationale": "Fixed stars add mythological/archetypal depth"
+          },
+          "progression_activation": {
+            "progressed_planet_to_antiscion": "+3 per activation",
+            "progressed_antiscion_activation": "+2 per activation",
+            "rationale": "Progression timing shows when hidden patterns activate"
+          },
+          "composite_davison_integration": {
+            "antiscia_in_composite_chart": "+2",
+            "antiscia_in_davison_chart": "+2",
+            "both_charts_active": "+3 total",
+            "rationale": "Relationship chart activation shows embedded hidden dynamics"
+          }
+        }
+      },
+      "strength_multipliers_detailed": {
+        "exact_degree_match": {
+          "condition": "Same degree and minute (±5')",
+          "multiplier": "×1.5",
+          "application": "Apply to individual contact score before summing",
+          "rationale": "Exact degrees indicate karmic precision in shadow connection"
+        },
+        "angular_emphasis": {
+          "condition": "Antiscion on Asc, MC, IC, or DSC (±1°)",
+          "multiplier": "×1.3",
+          "application": "Apply to contact score",
+          "rationale": "Angles make unconscious material more visible and active"
+        },
+        "mutuality_amplification": {
+          "condition": "Both partners have antiscia to each other's same point",
+          "multiplier": "×1.4",
+          "application": "Apply to mutual contact score",
+          "rationale": "Reciprocity creates especially potent shadow exchange"
+        },
+        "convergence_intensification": {
+          "condition": "3+ antiscia converging on same natal point",
+          "multiplier": "×1.2",
+          "application": "Apply to total section score",
+          "rationale": "Multiple convergence amplifies the hidden influence"
+        },
+        "sensitivity_enhancement": {
+          "condition": "Antiscia to Nodes, Vertex, Part of Fortune",
+          "multiplier": "×1.1",
+          "application": "Apply to those specific contacts",
+          "rationale": "Sensitive points increase personal impact of hidden dynamics"
+        }
+      },
+      "influence_scale_interpretation": {
+        "powerful_hidden_connection_75_100": {
+          "characteristics": [
+            "Multiple exact antiscia contacts",
+            "Strong mutual patterns",
+            "Angular activation",
+            "Complex pattern formation"
+          ],
+          "relationship_experience": "Feeling of deep soul recognition, mysterious attractions/repulsions, sense of fate",
+          "shadow_work_required": "Significant, ongoing shadow integration needed",
+          "potential_outcomes": [
+            "Transformational relationship",
+            "Intense karmic completion",
+            "Profound mutual growth",
+            "Or overwhelming shadow projection if unconscious"
+          ]
+        },
+        "significant_shadow_bond_60_74": {
+          "characteristics": [
+            "Several strong antiscia contacts",
+            "Some mutual patterns",
+            "Noticeable house emphasis"
+          ],
+          "relationship_experience": "Clear unconscious dynamics alongside conscious connection",
+          "shadow_work_required": "Conscious attention to projections",
+          "potential_outcomes": [
+            "Deep psychological partnership",
+            "Meaningful shadow integration",
+            "Substantial mutual evolution"
+          ]
+        },
+        "moderate_unconscious_link_45_59": {
+          "characteristics": [
+            "Moderate antiscia activity",
+            "Some interesting patterns",
+            "Subtle influence"
+          ],
+          "relationship_experience": "Background unconscious coloring of relationship",
+          "shadow_work_required": "Occasional attention to projections",
+          "potential_outcomes": [
+            "Enhanced self-awareness through relationship",
+            "Moderate psychological growth",
+            "Interesting depth alongside main dynamics"
+          ]
+        },
+        "subtle_background_influence_30_44": {
+          "characteristics": [
+            "Few weak antiscia contacts",
+            "Minimal pattern formation",
+            "Background influence only"
+          ],
+          "relationship_experience": "Occasional unexplained moments within mostly conscious relationship",
+          "shadow_work_required": "Minimal, as needed",
+          "potential_outcomes": [
+            "Slight psychological coloring",
+            "Minor projection opportunities",
+            "Mostly conscious relationship dynamics"
+          ]
+        },
+        "minimal_antiscia_activation_0_29": {
+          "characteristics": [
+            "Few or no antiscia contacts",
+            "Wide orbs only",
+            "No significant patterns"
+          ],
+          "relationship_experience": "Relationship operates almost entirely on conscious level",
+          "shadow_work_required": "Little specific to relationship",
+          "potential_outcomes": [
+            "Clear, transparent dynamics",
+            "Minimal mysterious elements",
+            "Straightforward relationship patterns"
+          ]
+        }
+      },
+      "benefic_malefic_assessment_refined": {
+        "supportive_antiscia_patterns": {
+          "venus_jupiter_antiscia": {
+            "to_benefic_points": "+5 additional",
+            "interpretation": "Hidden support, unconscious harmony, secret blessings"
+          },
+          "harmonious_patterns": {
+            "antiscia_grand_trine": "+3",
+            "antiscia_sextile_networks": "+2",
+            "interpretation": "Unconscious flow, easy shadow integration"
+          },
+          "mutual_benefic_antiscia": {
+            "venus_venus_or_jupiter_jupiter": "+4",
+            "interpretation": "Reciprocal hidden support and expansion"
+          },
+          "talent_activation": {
+            "antiscia_activating_natal_talents": "+3",
+            "interpretation": "Partner unconsciously activates hidden gifts"
+          }
+        },
+        "challenging_antiscia_patterns": {
+          "saturn_pluto_mars_antiscia": {
+            "to_sensitive_points": "Score normally but flag for intensity",
+            "interpretation": "Hidden restrictions, power dynamics, anger patterns"
+          },
+          "tense_patterns": {
+            "antiscia_t_square": "+3 for significance",
+            "antiscia_opposition_networks": "+2",
+            "interpretation": "Unconscious tensions requiring conscious work"
+          },
+          "contra_antiscion_conflict": {
+            "creating_unconscious_conflict": "+2 for awareness importance",
+            "interpretation": "Shadow projection dynamics needing recognition"
+          },
+          "karmic_challenge_patterns": {
+            "saturn_node_antiscia": "Note as karmic work opportunities",
+            "interpretation": "Past-life patterns requiring completion"
+          }
+        }
+      }
+    },
+    "iv_complete_pattern_library": {
+      "soul_recognition_patterns_master": {
+        "sun_moon_antiscia_recognition_matrix": {
+          "sun_antiscia_to_partner_moon": {
+            "experience": "You unconsciously understand partner's emotional needs",
+            "shadow": "May take responsibility for partner's emotions",
+            "integration": "Support without enmeshment"
+          },
+          "moon_antiscia_to_partner_sun": {
+            "experience": "Partner unconsciously recognizes your essence",
+            "shadow": "May feel exposed or overly seen",
+            "integration": "Accepting being known at deep level"
+          },
+          "both_directions_active": {
+            "experience": "Mutual soul-level recognition",
+            "shadow": "Potential for merging identities",
+            "integration": "Maintaining individuality within deep connection"
+          },
+          "with_venus_mars_antiscia": {
+            "experience": "Romantic soul connection with passionate dimension",
+            "shadow": "Idealization of romantic destiny",
+            "integration": "Grounding spiritual connection in practical relating"
+          }
+        },
+        "vertex_antiscia_fate_patterns_expanded": {
+          "vertex_antiscia_to_personal_planet": {
+            "experience": "Feeling of fated meeting or turning point",
+            "common_manifestations": [
+              "Chance meetings that change life direction",
+              "Relationship feels destined or meant to be",
+              "Partner triggers significant personal evolution"
+            ],
+            "integration_path": "Consciously working with the evolutionary trigger"
+          },
+          "partner_vertex_on_your_antiscion": {
+            "experience": "Destined to trigger growth in specific area of partner's life",
+            "common_manifestations": [
+              "You catalyze partner's transformation in antiscion area",
+              "Relationship focuses on that life area repeatedly",
+              "You mirror partner's shadow qualities related to that point"
+            ],
+            "integration_path": "Awareness of being catalyst for partner's growth"
+          },
+          "mutual_vertex_antiscia": {
+            "experience": "Powerful mutual evolutionary triggering",
+            "common_manifestations": [
+              "Intense mutual transformation",
+              "Feeling of completing each other's soul journey",
+              "Relationship as vehicle for mutual awakening"
+            ],
+            "integration_path": "Conscious co-evolution with mutual respect"
+          },
+          "vertex_antiscia_to_sun_moon": {
+            "experience": "Life-changing relationship affecting core identity/emotions",
+            "common_manifestations": [
+              "Relationship fundamentally changes self-concept",
+              "Emotional transformation through relationship",
+              "Partner becomes part of essential identity"
+            ],
+            "integration_path": "Integrating relationship changes into permanent self-growth"
+          }
+        }
+      },
+      "shadow_integration_patterns_master": {
+        "antiscia_mirror_patterns_complete": {
+          "planets_in_antiscia_signs": {
+            "example": "Client's Sun in Aries, partner's planet in Virgo",
+            "dynamic": "Complementary shadow qualities seeking integration",
+            "integration_process": "Aries learns discernment, Virgo learns courage",
+            "relationship_expression": "Balance of action and analysis"
+          },
+          "mutual_antiscia_same_degree": {
+            "example": "Both have antiscia at exactly 15° Leo",
+            "dynamic": "Mirror soul connection at specific vibration",
+            "integration_process": "Recognizing self in other at that specific frequency",
+            "relationship_expression": "Deep resonance at that degree's qualities"
+          },
+          "antiscia_completing_each_other_charts": {
+            "example": "Partner's antiscia fills Client's empty house",
+            "dynamic": "Wholeness through relationship",
+            "integration_process": "Learning house qualities through partner",
+            "relationship_expression": "Partner embodies missing chart elements"
+          },
+          "contra_antiscion_activating_wounds": {
+            "example": "Partner's contra-antiscion on Client's Chiron",
+            "dynamic": "Shadow work triggers for healing",
+            "integration_process": "Facing wounds mirrored in relationship",
+            "relationship_expression": "Relationship as healing crucible"
+          }
+        },
+        "7th_house_antiscia_patterns_master": {
+          "antiscion_in_partner_7th_house": {
+            "experience": "Hidden partnership dynamics activated",
+            "common_patterns": [
+              "Unconscious attraction/repulsion factors",
+              "Secret relationship needs emerging",
+              "Hidden expectations about partnership"
+            ],
+            "integration": "Bringing hidden partnership dynamics to consciousness"
+          },
+          "partner_antiscion_in_your_7th": {
+            "experience": "Unconscious relationship needs projected onto partner",
+            "common_patterns": [
+              "Seeing in partner what you secretly need in relationship",
+              "Partner embodies shadow relationship qualities",
+              "Unexpressed partnership ideals activated"
+            ],
+            "integration": "Reclaiming projected relationship needs"
+          },
+          "7th_house_ruler_antiscia_contacts": {
+            "experience": "Secret marriage or commitment themes",
+            "common_patterns": [
+              "Hidden factors affecting long-term commitment",
+              "Unconscious contracts or agreements",
+              "Secret relationship purposes"
+            ],
+            "integration": "Conscious examination of commitment dynamics"
+          },
+          "antiscia_to_descendant": {
+            "experience": "Hidden attraction or repulsion factors",
+            "common_patterns": [
+              "Unexplained magnetic pull or push",
+              "Partner represents shadow side of what you seek",
+              "Secret compatibility or incompatibility factors"
+            ],
+            "integration": "Understanding true attraction dynamics"
+          }
+        }
+      },
+      "karmic_antiscia_patterns_master": {
+        "saturn_antiscia_karma_expanded": {
+          "saturn_antiscia_to_partner_sun_moon": {
+            "experience": "Karmic responsibility toward partner",
+            "karmic_themes": [
+              "Past-life commitments or debts",
+              "Soul contracts requiring completion",
+              "Lessons in responsibility through relationship"
+            ],
+            "integration": "Consciously fulfilling karmic obligations with free will"
+          },
+          "partner_saturn_on_your_antiscion": {
+            "experience": "Past-life lessons activated through partner",
+            "karmic_themes": [
+              "Partner represents past-life authority figure",
+              "Old restrictions reappearing for resolution",
+              "Karmic discipline or testing"
+            ],
+            "integration": "Completing past patterns with present consciousness"
+          },
+          "saturn_antiscia_to_nodes": {
+            "experience": "Evolutionary work through relationship",
+            "karmic_themes": [
+              "Relationship as vehicle for soul evolution",
+              "Karmic lessons aligned with life direction",
+              "Past patterns needing completion for future growth"
+            ],
+            "integration": "Using relationship for conscious evolution"
+          },
+          "mutual_saturn_antiscia": {
+            "experience": "Shared karmic obligations",
+            "karmic_themes": [
+              "Past-life connections requiring mutual completion",
+              "Shared lessons in responsibility",
+              "Karmic partnership for mutual growth"
+            ],
+            "integration": "Conscious co-completion of karmic patterns"
+          }
+        },
+        "south_node_antiscia_patterns_expanded": {
+          "south_node_antiscia_contacts": {
+            "experience": "Past-life patterns resurfacing",
+            "karmic_themes": [
+              "Unfinished business from past lives",
+              "Comfortable but limiting patterns",
+              "Automatic behaviors needing conscious updating"
+            ],
+            "integration": "Awareness and updating of past patterns"
+          },
+          "antiscia_to_partner_south_node": {
+            "experience": "Unconscious familiarity with partner's past patterns",
+            "karmic_themes": [
+              "Recognition of partner's karmic background",
+              "Intuitive understanding of partner's comfort zones",
+              "Ability to trigger partner's past patterns"
+            ],
+            "integration": "Conscious support for partner's evolution"
+          },
+          "south_node_antiscia_to_venus_mars": {
+            "experience": "Past-life romantic connections",
+            "karmic_themes": [
+              "Unfinished love stories",
+              "Karmic attraction patterns",
+              "Past-life relationship dynamics repeating"
+            ],
+            "integration": "Completing past romantic karma with present consciousness"
+          },
+          "antiscia_activating_nodal_axis": {
+            "experience": "Karmic relationship purpose",
+            "karmic_themes": [
+              "Relationship serves specific evolutionary purpose",
+              "Partners help each other move from past to future",
+              "Karmic lessons aligned with soul direction"
+            ],
+            "integration": "Conscious alignment with evolutionary purpose"
+          }
+        }
+      }
+    },
+    "v_practical_application_templates_complete": {
+      "template_1_comprehensive_analysis": {
+        "primary_hidden_connections": {
+          "strongest_antiscia": {
+            "example": "Client's Venus antiscion (25°35' Libra) conjunct Partner's Mars (25°10' Libra)",
+            "score": "Calculate based on orb and planet significance",
+            "interpretation": "Secret sexual attraction and harmonious action dynamic"
+          },
+          "mutual_antiscia": {
+            "example": "Client's Sun antiscion conjunct Partner's Moon AND Partner's Sun antiscion conjunct Client's Moon",
+            "score": "Mutual bonus points apply",
+            "interpretation": "Deep mutual soul recognition and emotional understanding"
+          },
+          "vertex_antiscia": {
+            "example": "Client's Vertex antiscion conjunct Partner's Sun",
+            "score": "Vertex contacts get special scoring",
+            "interpretation": "Fated quality to meeting, life-changing connection"
+          },
+          "angular_antiscia": {
+            "example": "Client's Mars antiscion conjunct Partner's Ascendant",
+            "score": "Angular emphasis multiplier applies",
+            "interpretation": "Hidden action dynamics affecting partner's self-presentation"
+          }
+        },
+        "unconscious_relationship_dynamics": {
+          "hidden_attractions": {
+            "question": "What unexplained magnetic pulls exist?",
+            "analysis_points": [
+              "Venus-Mars antiscia contacts",
+              "Sun-Moon antiscia with tight orbs",
+              "5th house antiscia overlays"
+            ],
+            "example_interpretation": "Secret romantic chemistry beyond conscious attraction"
+          },
+          "shadow_projections": {
+            "question": "What qualities are projected onto each other?",
+            "analysis_points": [
+              "Sun/Saturn antiscia contacts",
+              "Planets in antiscia sign pairs",
+              "Contra-antiscion activations"
+            ],
+            "example_interpretation": "Projection of authority issues or perfectionism"
+          },
+          "unexpressed_understandings": {
+            "question": "What is known without being said?",
+            "analysis_points": [
+              "Mercury-Moon antiscia",
+              "12th house antiscia overlays",
+              "Neptune antiscia contacts"
+            ],
+            "example_interpretation": "Telepathic emotional understanding"
+          },
+          "secret_tensions": {
+            "question": "What unexplained friction exists?",
+            "analysis_points": [
+              "Mars-Saturn antiscia",
+              "Pluto antiscia to sensitive points",
+              "8th house antiscia overlays"
+            ],
+            "example_interpretation": "Hidden power struggles or control issues"
+          }
+        },
+        "soul_recognition_assessment": {
+          "soulmate_indicators": {
+            "strong_indicators": [
+              "Sun-Moon mutual antiscia",
+              "Vertex antiscia to Sun/Moon",
+              "Multiple exact degree matches"
+            ],
+            "moderate_indicators": [
+              "Sun or Moon antiscia to partner's personal planets",
+              "Nodal antiscia contacts",
+              "7th house antiscia emphasis"
+            ],
+            "assessment_scale": "Rate 1-10 based on indicator strength and quantity"
+          },
+          "past_life_connections": {
+            "karmic_debt_indicators": "Saturn antiscia to Sun/Moon",
+            "past_relationship_indicators": "Venus-Mars antiscia, South Node contacts",
+            "unfinished_business_indicators": "Chiron antiscia, 12th house antiscia",
+            "assessment": "Identify specific karmic themes based on planetary combinations"
+          },
+          "mirror_qualities": {
+            "analysis_method": "List planets in antiscia sign pairs",
+            "example": "Client's Aries Sun mirrors partner's Virgo qualities",
+            "integration_opportunity": "Learning from mirrored shadow qualities"
+          },
+          "evolutionary_purpose": {
+            "analysis_points": [
+              "North Node antiscia contacts",
+              "Saturn antiscia to growth points",
+              "Uranus antiscia indicating awakening"
+            ],
+            "purpose_statement": "Relationship serves to..."
+          }
+        },
+        "integration_recommendations": {
+          "areas_for_consciousness": {
+            "based_on": "Strongest antiscia contacts",
+            "recommendation_example": "Bring secret attractions to conscious discussion"
+          },
+          "shadow_work_opportunities": {
+            "based_on": "Challenging antiscia patterns",
+            "recommendation_example": "Work on projections indicated by Saturn/Pluto antiscia"
+          },
+          "hidden_support_utilization": {
+            "based_on": "Benefic antiscia patterns",
+            "recommendation_example": "Acknowledge and utilize unconscious support patterns"
+          },
+          "projection_recognition_points": {
+            "based_on": "Antiscia sign pairs and contra-antiscion",
+            "recommendation_example": "Notice when reacting strongly to partner's Virgo qualities (mirroring Client's Aries shadow)"
+          }
+        }
+      },
+      "template_2_scoring_worksheet": {
+        "section_a_direct_contacts": {
+          "sun_moon_contacts": "___/9 each",
+          "venus_mars_contacts": "___/8 each",
+          "personal_planet_contacts": "___/6 each",
+          "outer_planet_contacts": "___/5 each",
+          "angle_contacts": "___/7 each",
+          "vertex_contacts": "___/6 each",
+          "multiple_convergence_bonus": "___",
+          "subtotal_a": "___/40"
+        },
+        "section_b_mutual_contacts": {
+          "mutual_antiscia_pairs": "___/7 each",
+          "contra_antiscion_complexes": "___/6 each",
+          "midpoint_activations": "___/5 each",
+          "pattern_completion": "___/6",
+          "mirror_degrees": "___/5",
+          "nodal_contacts": "___/5 each",
+          "subtotal_b": "___/30"
+        },
+        "section_c_house_angular": {
+          "angular_house_placement": "___/4 each",
+          "cusp_contacts": "___/4 each",
+          "house_stellium": "___/5",
+          "sensitive_point_activation": "___/3 each",
+          "subtotal_c": "___/20"
+        },
+        "section_d_pattern_integration": {
+          "aspect_patterns": "___/4 each",
+          "fixed_star_connections": "___/3 each",
+          "progression_activation": "___/3",
+          "composite_davison": "___/2 each",
+          "subtotal_d": "___/10"
+        },
+        "total_raw_score": "___/100",
+        "multipliers_applied": {
+          "exact_degree": "×1.5 on ___ contacts",
+          "angular": "×1.3 on ___ contacts",
+          "mutual": "×1.4 on ___ contacts",
+          "convergence": "×1.2 on section ___",
+          "sensitive_points": "×1.1 on ___ contacts"
+        },
+        "final_adjusted_score": "___/100",
+        "influence_level": "[ ] Powerful (75+) [ ] Significant (60-74) [ ] Moderate (45-59) [ ] Subtle (30-44) [ ] Minimal (<30)"
+      },
+      "template_3_integration_plan": {
+        "consciousness_development_plan": {
+          "month_1_3": {
+            "focus": "Awareness of strongest antiscia patterns",
+            "practices": ["Journaling about unexplained attractions/repulsions", "Noticing projection moments"]
+          },
+          "month_4_6": {
+            "focus": "Working with challenging antiscia",
+            "practices": ["Shadow work on indicated projections", "Communication about hidden tensions"]
+          },
+          "month_7_12": {
+            "focus": "Integration of benefic antiscia",
+            "practices": ["Utilizing unconscious support", "Developing soul connection consciously"]
+          }
+        },
+        "relationship_rituals": {
+          "for_hidden_harmony": "Regular sharing of intuitive understandings",
+          "for_shadow_integration": "Designated times for projection checking",
+          "for_soul_connection": "Conscious acknowledgment of soul recognition moments"
+        },
+        "communication_guidelines": {
+          "discussing_antiscia_patterns": "Frame as growth opportunities, not fate",
+          "addressing_projection": "Use 'I feel' language about own reactions",
+          "acknowledging_unconscious": "Create safe space for shadow material"
+        }
+      }
+    },
+    "vi_complete_synthesis_techniques": {
+      "three_layer_analysis_master": {
+        "layer_1_traditional_synastry": {
+          "components": ["Conjunctions, oppositions, trines, squares", "House overlays", "Aspect patterns"],
+          "purpose": "Conscious relationship dynamics",
+          "integration_with_antiscia": "Provides context for hidden patterns"
+        },
+        "layer_2_antiscia_synastry": {
+          "components": ["Direct antiscia contacts", "Mutual antiscia", "Patterns identified above"],
+          "purpose": "Unconscious relationship dynamics",
+          "integration_with_traditional": "Explains mysterious elements of traditional synastry"
+        },
+        "layer_3_relationship_entity": {
+          "components": ["Composite chart", "Davison chart", "Synastry midpoints"],
+          "purpose": "Relationship as separate entity",
+          "integration_with_both": "Shows how conscious and unconscious create relationship reality"
+        },
+        "synthesis_approach": {
+          "when_all_layers_agree": "Clear, multi-dimensional relationship dynamics",
+          "when_layers_conflict": "Complex relationship requiring sophisticated navigation",
+          "integration_question": "How do conscious and unconscious dynamics interact to create relationship experience?"
+        }
+      },
+      "contradiction_resolution_guidelines": {
+        "strong_traditional_weak_antiscia": {
+          "relationship_type": "Consciously-driven relationship",
+          "characteristics": ["Clear reasons for connection", "Transparent dynamics", "Minimal mystery"],
+          "integration_approach": "Focus on conscious development, minimal shadow work needed"
+        },
+        "strong_antiscia_weak_traditional": {
+          "relationship_type": "Mysteriously-driven relationship",
+          "characteristics": ["Hard-to-explain attraction", "Unexplained dynamics", "Soul-level connection without obvious compatibility"],
+          "integration_approach": "Focus on bringing unconscious to consciousness, significant shadow work"
+        },
+        "harmonious_both_layers": {
+          "relationship_type": "Well-integrated multi-dimensional relationship",
+          "characteristics": ["Clear compatibility with depth", "Conscious and unconscious alignment", "Ease with depth"],
+          "integration_approach": "Continue conscious development with occasional shadow check-ins"
+        },
+        "conflicting_messages": {
+          "relationship_type": "Complex, challenging relationship",
+          "characteristics": ["Mixed signals", "Contradictory experiences", "Love-hate dynamics"],
+          "integration_approach": "Significant consciousness work, professional support may help"
+        }
+      },
+      "timing_antiscia_activation": {
+        "predictive_applications": {
+          "progressed_antiscia_contacts": {
+            "calculation": "Progress planets to antiscia points",
+            "timing": "When hidden patterns activate in conscious experience",
+            "application": "Predict periods of mysterious attraction or shadow work"
+          },
+          "solar_arc_to_antiscia": {
+            "calculation": "Solar arc directions to antiscia points",
+            "timing": "Major life periods of fateful meetings",
+            "application": "Predict significant relationship turning points"
+          },
+          "transits_triggering_antiscia": {
+            "calculation": "Transiting planets to antiscia points",
+            "timing": "Periods of hidden pattern emergence",
+            "application": "Predict temporary activation of unconscious dynamics"
+          },
+          "solar_return_antiscia": {
+            "calculation": "Antiscia in solar return charts",
+            "timing": "Annual hidden relationship themes",
+            "application": "Yearly focus for relationship shadow work"
+          }
+        }
+      },
+      "healing_through_antiscia_awareness": {
+        "therapeutic_applications_detailed": {
+          "projection_recognition_protocol": {
+            "step_1": "Identify strong antiscia contacts (especially Sun/Saturn/Pluto)",
+            "step_2": "Notice intense reactions to partner in those areas",
+            "step_3": "Ask: 'What does this reaction tell me about myself?'",
+            "step_4": "Reclaim projected quality through self-work"
+          },
+          "shadow_integration_process": {
+            "step_1": "Identify antiscia sign pairs in relationship",
+            "step_2": "Explore the shadow quality of your sign in the pair",
+            "step_3": "Practice integrating that quality in small ways",
+            "step_4": "Appreciate how partner embodies the complementary quality"
+          },
+          "unconscious_pattern_breaking": {
+            "step_1": "Identify repeating antiscia-activated conflicts",
+            "step_2": "Create conscious interruption of pattern",
+            "step_3": "Develop new response to old trigger",
+            "step_4": "Reinforce new pattern until it replaces old one"
+          },
+          "soul_purpose_alignment": {
+            "step_1": "Identify North Node antiscia contacts",
+            "step_2": "Understand how relationship supports soul growth",
+            "step_3": "Consciously work with relationship for evolution",
+            "step_4": "Acknowledge and appreciate evolutionary support"
+          }
+        }
+      }
+    },
+    "vii_special_considerations_master": {
+      "calculation_accuracy_protocol": {
+        "true_positions": {
+          "requirement": "Use true planetary positions, not mean",
+          "rationale": "Antiscia precision requires astronomical accuracy",
+          "implementation": "Use Swiss Ephemeris or equivalent accurate ephemeris"
+        },
+        "house_system_consistency": {
+          "requirement": "Use same house system for both charts",
+          "rationale": "House overlays depend on consistent house division",
+          "recommendation": "Placidus for psychological work, Whole Sign for traditional"
+        },
+        "time_rectification_assistance": {
+          "technique": "Antiscia can help rectify uncertain birth times",
+          "method": "Check antiscia contacts to significant relationship events",
+          "application": "If antiscia explain relationship mysteries, time is likely accurate"
+        },
+        "location_independence": {
+          "fact": "Antiscia are zodiac-based, not location-dependent",
+          "implication": "Can analyze relationships without both birth locations",
+          "limitation": "House overlays require location for accurate houses"
+        }
+      },
+      "ethical_interpretation_guidelines": {
+        "shadow_work_sensitivity": {
+          "principle": "Handle unconscious material with care",
+          "implementation": [
+            "Frame as growth opportunities, not pathologies",
+            "Assess client readiness for shadow material",
+            "Provide support resources for integration"
+          ]
+        },
+        "determinism_caution": {
+          "principle": "Antiscia show patterns, not fixed fate",
+          "implementation": [
+            "Always emphasize free will and choice",
+            "Frame as potentials and tendencies, not certainties",
+            "Highlight growth and integration possibilities"
+          ]
+        },
+        "client_readiness_assessment": {
+          "questions": [
+            "Is client psychologically stable enough for shadow work?",
+            "Does client have support system for integration?",
+            "Is relationship stable enough to handle revelations?"
+          ],
+          "red_flags": ["Recent trauma", "Fragile mental health", "Unstable relationship"]
+        },
+        "empowerment_focus": {
+          "principle": "Use antiscia for growth, not limitation",
+          "implementation": [
+            "Always end with integration possibilities",
+            "Frame challenges as growth opportunities",
+            "Emphasize client's agency in working with patterns"
+          ]
+        }
+      },
+      "cultural_historical_context": {
+        "hellenistic_origins": {
+          "historical_background": "Ancient technique from Hellenistic astrology",
+          "modern_revival": "Revived in 20th century psychological astrology",
+          "key_figures": "Dane Rudhyar, Liz Greene in integration with depth psychology"
+        },
+        "traditional_vs_modern": {
+          "traditional_approach": "Fated connections, karmic determinism",
+          "modern_approach": "Psychological patterns, shadow integration",
+          "recommended_synthesis": "Use traditional insights with modern psychological framework"
+        },
+        "cross_cultural_similarities": {
+          "jungian_psychology": "Shadow concept parallels antiscia dynamics",
+          "eastern_traditions": "Yin-Yang complementarity similar to sign pairs",
+          "shamanic_traditions": "Mirror world concepts in various cultures"
+        },
+        "psychological_integration": {
+          "jungian_connections": "Projection, shadow, individuation processes",
+          "attachment_theory": "Unconscious relationship patterns",
+          "transpersonal_psychology": "Soul recognition and evolution"
+        }
+      },
+      "research_validation_framework": {
+        "case_study_methodology": {
+          "selection_criteria": "Relationships with strong antiscia patterns",
+          "data_collection": [
+            "Relationship history and dynamics",
+            "Conscious and unconscious experiences",
+            "Integration work and outcomes"
+          ],
+          "analysis": "Correlate antiscia patterns with relationship experiences"
+        },
+        "biographical_research": {
+          "famous_couples": "Analyze antiscia in historically significant relationships",
+          "method": "Compare antiscia patterns to relationship dynamics",
+          "validation": "Do antiscia explain mysterious aspects of famous relationships?"
+        },
+        "predictive_testing": {
+          "method": "Track antiscia activations through progressions and transits",
+          "prediction": "Predict periods of hidden pattern emergence",
+          "validation": "Check accuracy against actual relationship events"
+        },
+        "theoretical_coherence": {
+          "test": "Does antiscia theory fit with established psychological models?",
+          "integration": "How does it complement attachment theory, systems theory, etc.?",
+          "validation": "Theoretical coherence with multiple psychological frameworks"
+        }
+      },
+      "integration_with_other_techniques": {
+        "with_draconic_charts": {
+          "combination": "Antiscia with Draconic for soul-level connections",
+          "method": "Compare antiscia in Draconic charts",
+          "insight": "Soul contracts and karmic patterns at multiple levels"
+        },
+        "with_harmonic_charts": {
+          "combination": "Antiscia with harmonic charts for resonance patterns",
+          "method": "Calculate antiscia in various harmonics",
+          "insight": "Hidden harmonic resonances in relationship"
+        },
+        "with_uranian_astrology": {
+          "combination": "Antiscia with Uranian midpoint structures",
+          "method": "Include antiscia points in midpoint analysis",
+          "insight": "Structural unconscious patterns in relationship"
+        },
+        "with_fixed_stars": {
+          "combination": "Antiscia to significant fixed stars",
+          "method": "Check antiscia conjunctions with major stars",
+          "insight": "Archetypal and mythological dimensions of shadow connection"
+        }
+      }
+    },
+    "framework_implementation_summary": {
+      "current_status": "UNIVERSAL FRAMEWORK READY FOR APPLICATION – CLIENT DATA SEPARATE",
+      "note": "Client-specific data (natal positions, antiscia calculations, clusters, personal profiles) are stored in a separate client file (e.g., client_person_a.json). Load that file before performing synastry analysis.",
+      "partner_data_requirements": {
+        "minimum_for_analysis": ["Sun position", "Moon position", "Venus position", "Mars position"],
+        "recommended_for_depth": ["All planetary positions", "Ascendant if available", "Birth time for houses"],
+        "ideal_for_complete": ["Full natal chart with accurate time"]
+      },
+      "application_process": {
+        "step_1": "Load client data from client file",
+        "step_2": "Calculate partner's antiscia points",
+        "step_3": "Compare client's antiscia to partner's natal planets",
+        "step_4": "Compare partner's antiscia to client's natal planets",
+        "step_5": "Score using four-section system with multipliers",
+        "step_6": "Interpret using pattern library and archetypes",
+        "step_7": "Create integration plan based on findings"
+      }
+    }
+  },
+
+  "astrological_knowledge_base": {
+    "metadata": {
+      "title": "COMPLETE ASTROLOGICAL REFERENCE ARCHIVE - FINAL INTEGRATED VERSION",
+      "version": "5.0",
+      "description": "Complete synthesis of all astrological data from comprehensive multi-thread discussion. Includes core planets, all asteroids from the official deity list, centaurs, TNOs, dwarf planets, Uranian planets, fixed stars, Arabic parts, lunar mansions, duads, decans, sensitive points, aspects, synastry, composite charts, transits, progressions, fate and destiny indicators, karma and past life markers, magic asteroids, house systems, essential dignities, chart analysis techniques, and interpretive frameworks.",
+      "total_entries": 4287,
+      "categories": 52,
+      "date_compiled": "2026-03-15",
+      "compiler": "AI Astrological Database - Final Integration",
+      "source_material": "Complete chat history with Empress Atlantis and all subsequent expansions"
+    },
+    
+    "core_foundations": {
+      "planets": {
+        "personal_planets": [
+          { "name": "Sun", "symbol": "☉", "rulership": "Leo", "keywords": ["identity", "ego", "core self", "vitality", "life purpose", "conscious will", "father", "creative expression"], "fate_role": "Central life purpose; where you must shine; core destiny expression" },
+          { "name": "Moon", "symbol": "☽", "rulership": "Cancer", "keywords": ["emotions", "instincts", "habits", "comfort", "security", "mother", "subconscious", "memory", "nurturing"], "fate_role": "Soul memory; emotional karma; past-life emotional patterns" },
+          { "name": "Mercury", "symbol": "☿", "rulership": "Gemini, Virgo", "keywords": ["communication", "thinking", "intellect", "reason", "language", "learning", "perception", "siblings", "travel"], "fate_role": "Karmic communication; mental lessons; where you must learn to speak truth" },
+          { "name": "Venus", "symbol": "♀", "rulership": "Taurus, Libra", "keywords": ["love", "relationships", "harmony", "beauty", "pleasure", "values", "money", "art", "attraction"], "fate_role": "Relationship karma; love contracts; what you value across lifetimes" },
+          { "name": "Mars", "symbol": "♂", "rulership": "Aries", "keywords": ["action", "desire", "assertion", "aggression", "courage", "passion", "sexuality", "conflict", "drive"], "fate_role": "Warrior karma; how you fight for what you want; past-life battles" }
+        ],
+        "social_planets": [
+          { "name": "Jupiter", "symbol": "♃", "rulership": "Sagittarius", "keywords": ["expansion", "growth", "luck", "optimism", "faith", "philosophy", "abundance", "wisdom", "higher learning"], "fate_role": "Blessings from past lives; where you are lucky; spiritual expansion path" },
+          { "name": "Saturn", "symbol": "♄", "rulership": "Capricorn", "keywords": ["structure", "discipline", "responsibility", "limits", "rules", "time", "authority", "karma", "maturity"], "fate_role": "Karmic taskmaster; where you have debts; lessons you must master" }
+        ],
+        "transpersonal_planets": [
+          { "name": "Uranus", "symbol": "♅", "rulership": "Aquarius", "keywords": ["revolution", "rebellion", "change", "freedom", "originality", "awakening", "sudden events", "innovation"], "fate_role": "Sudden destiny shifts; awakening; breaking karmic chains" },
+          { "name": "Neptune", "symbol": "♆", "rulership": "Pisces", "keywords": ["illusion", "dreams", "spirituality", "transcendence", "compassion", "mysticism", "dissolution", "art"], "fate_role": "Spiritual karma; past-life mysticism; where you must transcend illusion" },
+          { "name": "Pluto", "symbol": "♇", "rulership": "Scorpio", "keywords": ["power", "transformation", "death", "rebirth", "obsession", "control", "subconscious", "regeneration"], "fate_role": "Soul evolution; deep karmic transformation; power destiny" }
+        ]
+      },
+      
+      "zodiac_signs": {
+        "fire_signs": [
+          { "name": "Aries", "element": "Fire", "modality": "Cardinal", "rulers": ["Mars"], "keywords": ["initiative", "action", "courage", "assertiveness", "impulsiveness", "independence", "pioneering"], "fate_theme": "Creating destiny through bold action; learning patience" },
+          { "name": "Leo", "element": "Fire", "modality": "Fixed", "rulers": ["Sun"], "keywords": ["creativity", "self-expression", "drama", "pride", "loyalty", "generosity", "leadership"], "fate_theme": "Destiny through creative expression; learning humility" },
+          { "name": "Sagittarius", "element": "Fire", "modality": "Mutable", "rulers": ["Jupiter"], "keywords": ["expansion", "freedom", "adventure", "philosophy", "truth", "optimism", "higher learning"], "fate_theme": "Destiny through seeking truth; learning commitment" }
+        ],
+        "earth_signs": [
+          { "name": "Taurus", "element": "Earth", "modality": "Fixed", "rulers": ["Venus"], "keywords": ["stability", "security", "sensuality", "possessions", "money", "beauty", "nature", "patience"], "fate_theme": "Building lasting value; learning to release" },
+          { "name": "Virgo", "element": "Earth", "modality": "Mutable", "rulers": ["Mercury"], "keywords": ["analysis", "service", "perfection", "health", "routine", "criticism", "purity", "efficiency"], "fate_theme": "Destiny through service; learning acceptance" },
+          { "name": "Capricorn", "element": "Earth", "modality": "Cardinal", "rulers": ["Saturn"], "keywords": ["ambition", "discipline", "responsibility", "structure", "status", "tradition", "achievement"], "fate_theme": "Karmic mastery through effort; learning to rest" }
+        ],
+        "air_signs": [
+          { "name": "Gemini", "element": "Air", "modality": "Mutable", "rulers": ["Mercury"], "keywords": ["communication", "curiosity", "intellect", "adaptability", "variety", "wit", "learning", "siblings"], "fate_theme": "Destiny through connection; learning depth" },
+          { "name": "Libra", "element": "Air", "modality": "Cardinal", "rulers": ["Venus"], "keywords": ["balance", "partnership", "harmony", "beauty", "justice", "diplomacy", "art", "marriage"], "fate_theme": "Karmic relationships; learning selfhood" },
+          { "name": "Aquarius", "element": "Air", "modality": "Fixed", "rulers": ["Uranus", "Saturn"], "keywords": ["innovation", "rebellion", "humanity", "progress", "individuality", "groups", "futurism"], "fate_theme": "Collective destiny; learning emotional connection" }
+        ],
+        "water_signs": [
+          { "name": "Cancer", "element": "Water", "modality": "Cardinal", "rulers": ["Moon"], "keywords": ["nurturing", "emotion", "security", "home", "family", "sensitivity", "protection", "moodiness"], "fate_theme": "Ancestral karma; learning to release the past" },
+          { "name": "Scorpio", "element": "Water", "modality": "Fixed", "rulers": ["Pluto", "Mars"], "keywords": ["intensity", "passion", "power", "transformation", "sex", "death/rebirth", "secrecy", "psychology"], "fate_theme": "Transformative destiny; learning to trust" },
+          { "name": "Pisces", "element": "Water", "modality": "Mutable", "rulers": ["Neptune", "Jupiter"], "keywords": ["spirituality", "compassion", "dreams", "illusion", "transcendence", "art", "sacrifice", "intuition"], "fate_theme": "Spiritual destiny; learning boundaries" }
+        ]
+      },
+      
+      "houses": {
+        "angular_houses": [
+          { "number": 1, "name": "House of Self", "natural_ruler": "Aries", "keywords": ["identity", "personality", "appearance", "first impressions", "body", "approach to life"], "fate_role": "How you incarnate; your soul's entrance point" },
+          { "number": 4, "name": "House of Home", "natural_ruler": "Cancer", "keywords": ["home", "family", "roots", "ancestry", "childhood", "foundation", "private life"], "fate_role": "Ancestral karma; where you come from" },
+          { "number": 7, "name": "House of Partnership", "natural_ruler": "Libra", "keywords": ["marriage", "partnership", "business relationships", "contracts", "open enemies"], "fate_role": "Relationship karma; soul contracts with others" },
+          { "number": 10, "name": "House of Career", "natural_ruler": "Capricorn", "keywords": ["career", "reputation", "public image", "status", "authority", "life goals", "legacy"], "fate_role": "Public destiny; what you're known for" }
+        ],
+        "succedent_houses": [
+          { "number": 2, "name": "House of Value", "natural_ruler": "Taurus", "keywords": ["money", "possessions", "personal resources", "values", "self-worth", "talents"], "fate_role": "Karmic resources; what you've earned" },
+          { "number": 5, "name": "House of Pleasure", "natural_ruler": "Leo", "keywords": ["creativity", "romance", "pleasure", "children", "hobbies", "games", "self-expression"], "fate_role": "Creative destiny; romantic karma" },
+          { "number": 8, "name": "House of Transformation", "natural_ruler": "Scorpio", "keywords": ["shared resources", "sex", "death", "rebirth", "taxes", "inheritance", "psychology"], "fate_role": "Transformative destiny; power karma" },
+          { "number": 11, "name": "House of Hopes", "natural_ruler": "Aquarius", "keywords": ["friends", "groups", "communities", "hopes", "wishes", "goals", "humanity"], "fate_role": "Collective destiny; soul group connections" }
+        ],
+        "cadent_houses": [
+          { "number": 3, "name": "House of Communication", "natural_ruler": "Gemini", "keywords": ["communication", "siblings", "neighbors", "early education", "short trips", "local community"], "fate_role": "Learning karma; mental destiny" },
+          { "number": 6, "name": "House of Service", "natural_ruler": "Virgo", "keywords": ["health", "daily routine", "work", "service to others", "pets", "habits"], "fate_role": "Service karma; daily spiritual practice" },
+          { "number": 9, "name": "House of Philosophy", "natural_ruler": "Sagittarius", "keywords": ["higher education", "travel", "philosophy", "religion", "law", "publishing", "foreign cultures"], "fate_role": "Spiritual quest; destiny through expansion" },
+          { "number": 12, "name": "House of Subconscious", "natural_ruler": "Pisces", "keywords": ["subconscious", "secrets", "solitude", "institutions", "hidden enemies", "karma", "spirituality"], "fate_role": "Karmic storage; past-life repository" }
+        ]
+      }
+    },
+
+    "asteroid_database": {
+      "official_deity_asteroids": [
+        { "number": 588, "name": "Achilles", "mythology": "Trojan War hero", "keywords": ["warrior", "strength", "vulnerability", "Achilles heel", "rage", "pride"], "fate_meaning": "Heroic destiny with fatal flaw; glory through suffering." },
+        { "number": 1996, "name": "Adam", "mythology": "First man (biblical)", "keywords": ["primal innocence", "beginnings", "temptation", "the fall", "masculinity"], "fate_meaning": "Original karma; innocence lost; beginning of cycles." },
+        { "number": 145, "name": "Adiona", "mythology": "Nereid, safe passage", "keywords": ["safe passage", "journeys", "harbors", "protection"], "fate_meaning": "Protection during transitions; safe journeys." },
+        { "number": 2101, "name": "Adonis", "mythology": "Beautiful youth loved by Aphrodite", "keywords": ["divine beauty", "youth", "desire", "dying and reborn god"], "fate_meaning": "Beauty as destiny; cyclical death and rebirth." },
+        { "number": 1027, "name": "Aesculapia", "mythology": "Asclepius, healing god", "keywords": ["healing", "medicine", "physician's art", "wellness"], "fate_meaning": "Healing destiny; crossing boundaries of life and death." },
+        { "number": 4161, "name": "Amasis", "mythology": "Egyptian pharaoh", "keywords": ["legacy", "building projects", "diplomacy", "connecting cultures"], "fate_meaning": "Building lasting monuments; diplomatic karma." },
+        { "number": 5010, "name": "Amenemhet", "mythology": "Egyptian pharaoh", "keywords": ["dynasty", "founder", "establishing order", "legacy"], "fate_meaning": "Founder's destiny; lineage karma." },
+        { "number": 193, "name": "Ambrosia", "mythology": "Food of the gods", "keywords": ["immortality", "divine nectar", "bliss", "sustenance"], "fate_meaning": "Divine nourishment; immortal longings." },
+        { "number": 1221, "name": "Amor", "mythology": "Roman Cupid", "keywords": ["pure love", "desire", "attraction", "heart's yearning"], "fate_meaning": "Soulmate love; divine attraction." },
+        { "number": 29, "name": "Amphitrite", "mythology": "Sea goddess, Poseidon's wife", "keywords": ["sea depths", "queenly power", "hidden depths"], "fate_meaning": "Hidden power; emotional depths." },
+        { "number": 3554, "name": "Amun", "mythology": "Egyptian king of gods", "keywords": ["the hidden one", "creator", "unseen force"], "fate_meaning": "Hidden power; the unseen hand of fate." },
+        { "number": 965, "name": "Angelica", "mythology": "Angelic figure", "keywords": ["angelic", "mercy", "healing", "virtue"], "fate_meaning": "Divine protection; mercy in fate." },
+        { "number": 23323, "name": "Annand", "mythology": "Modern", "keywords": ["modern", "personal", "grace", "bounty"], "fate_meaning": "Personalized destiny; modern significance." },
+        { "number": 12580, "name": "Antonnini", "mythology": "Modern", "keywords": ["modern", "personal"], "fate_meaning": "Personalized destiny; modern significance." },
+        { "number": 1912, "name": "Anubis", "mythology": "Egyptian god of afterlife", "keywords": ["afterlife", "guide of souls", "embalming", "judgment"], "fate_meaning": "Death transition; guiding others through endings." },
+        { "number": 1388, "name": "Aphrodite", "mythology": "Greek goddess of love", "keywords": ["love", "beauty", "pleasure", "desire", "attraction"], "fate_meaning": "Love karma; beauty as power." },
+        { "number": 1862, "name": "Apollo", "mythology": "Greek god of sun, music, prophecy", "keywords": ["sun", "light", "reason", "prophecy", "music", "arts"], "fate_meaning": "Prophetic destiny; artistic calling." },
+        { "number": 6123, "name": "Aristotle", "mythology": "Greek philosopher", "keywords": ["philosophy", "logic", "observation", "categorization"], "fate_meaning": "Philosophical destiny; teacher of truth." },
+        { "number": 105, "name": "Artemis", "mythology": "Greek goddess of hunt, moon", "keywords": ["moon", "hunt", "wilderness", "independence", "protector"], "fate_meaning": "Independent destiny; protector of boundaries." },
+        { "number": 4581, "name": "Asclepius", "mythology": "Greek god of medicine", "keywords": ["healing", "medicine", "resurrection", "serpent"], "fate_meaning": "Healing destiny; power over death." },
+        { "number": 2174, "name": "Asmodeus", "mythology": "Demon of lust", "keywords": ["lust", "jealousy", "rage", "destructive desire"], "fate_meaning": "Shadow sexuality; overcoming dark desire." },
+        { "number": 673, "name": "Astarte", "mythology": "Canaanite goddess of love/war", "keywords": ["love", "war", "fertility", "powerful feminine"], "fate_meaning": "Fertility destiny; sacred sexuality." },
+        { "number": 5, "name": "Astraea", "mythology": "Star maiden of justice", "keywords": ["justice", "innocence", "purity", "idealism", "lost paradise"], "fate_meaning": "Justice karma; holding high ideals in corrupt world." },
+        { "number": 881, "name": "Athena", "mythology": "Greek goddess of wisdom", "keywords": ["wisdom", "strategy", "crafts", "reason", "warrior goddess"], "fate_meaning": "Strategic destiny; wisdom through craft." },
+        { "number": 2063, "name": "Bacchus", "mythology": "Roman god of wine", "keywords": ["ecstasy", "wine", "liberation", "madness", "theater"], "fate_meaning": "Liberation destiny; divine intoxication." },
+        { "number": 28, "name": "Bellona", "mythology": "Roman goddess of war", "keywords": ["war", "bloodshed", "battlefield", "chaos"], "fate_meaning": "Warrior karma; battlefield of life." },
+        { "number": 101955, "name": "Bennu", "mythology": "Egyptian bennu bird (phoenix)", "keywords": ["rebirth", "sun", "creation", "cyclical time"], "fate_meaning": "Phoenix destiny; rebirth from ashes." },
+        { "number": 450, "name": "Brigitta", "mythology": "Celtic goddess Brigid", "keywords": ["fire", "inspiration", "healing", "smithcraft", "poetry"], "fate_meaning": "Creative fire; healing through art." },
+        { "number": 18458, "name": "Caesar", "mythology": "Roman emperor", "keywords": ["power", "authority", "political genius", "ambition"], "fate_meaning": "Leadership karma; rise and fall." },
+        { "number": 22, "name": "Calliope", "mythology": "Muse of epic poetry", "keywords": ["epic poetry", "eloquence", "inspired speech"], "fate_meaning": "Speaking destiny; inspired words." },
+        { "number": 2542, "name": "Calpurnia", "mythology": "Wife of Julius Caesar", "keywords": ["dreams", "premonitions", "warnings"], "fate_meaning": "Prophetic warnings; dreams of fate." },
+        { "number": 1, "name": "Ceres", "mythology": "Goddess of agriculture (Demeter)", "keywords": ["nurturing", "motherhood", "loss", "grief", "seasons"], "fate_meaning": "Maternal destiny; cycles of loss and return." },
+        { "number": 19521, "name": "Chaos", "mythology": "Primordial void", "keywords": ["void", "formlessness", "potential", "unpredictability"], "fate_meaning": "Creation from chaos; destiny emerging." },
+        { "number": 4412, "name": "Chephren", "mythology": "Egyptian pharaoh (Khafre)", "keywords": ["monuments", "stone legacy", "building"], "fate_meaning": "Pyramid builder; legacy through structure." },
+        { "number": 34, "name": "Circe", "mythology": "Sorceress", "keywords": ["sorcery", "enchantment", "transformation", "magic"], "fate_meaning": "Magical destiny; transforming others." },
+        { "number": 763, "name": "Cupido", "mythology": "Roman Cupid", "keywords": ["erotic love", "desire", "attraction", "spark"], "fate_meaning": "Love's spark; romantic attraction." },
+        { "number": 7209, "name": "Cyrus", "mythology": "Persian emperor", "keywords": ["great", "tolerance", "empire", "liberator"], "fate_meaning": "Empire builder; just ruler." },
+        { "number": 1108, "name": "Demeter", "mythology": "Greek goddess of harvest", "keywords": ["nurture", "mother", "grief", "seasons"], "fate_meaning": "Mother's journey; loss and reunion." },
+        { "number": 157, "name": "Dejanira", "mythology": "Wife of Hercules", "keywords": ["unintended destruction", "jealousy", "poisoned gift"], "fate_meaning": "Unintended consequences; jealousy's poison." },
+        { "number": 78, "name": "Diana", "mythology": "Roman goddess of hunt", "keywords": ["hunt", "moon", "independence", "wild nature"], "fate_meaning": "Wild destiny; untamed feminine." },
+        { "number": 106, "name": "Dione", "mythology": "Titaness, mother of Aphrodite", "keywords": ["divine feminine", "foundation", "source"], "fate_meaning": "Source of love; foundational feminine." },
+        { "number": 3671, "name": "Dionysus", "mythology": "Greek god of ecstasy", "keywords": ["ecstasy", "wine", "liberation", "madness"], "fate_meaning": "Liberation through dissolution." },
+        { "number": 471143, "name": "Dziewanna", "mythology": "Slavic goddess of wilds", "keywords": ["wild nature", "hunt", "independence"], "fate_meaning": "Nature destiny; wild soul." },
+        { "number": 4415, "name": "Echnaton", "mythology": "Egyptian pharaoh Akhenaten", "keywords": ["monotheism", "radical change", "artistic revolution"], "fate_meaning": "Revolutionary belief; breaking tradition." },
+        { "number": 130, "name": "Elektra", "mythology": "Daughter of Agamemnon", "keywords": ["father devotion", "revenge", "familial trauma"], "fate_meaning": "Father karma; obsessive devotion." },
+        { "number": 62, "name": "Erato", "mythology": "Muse of love poetry", "keywords": ["love poetry", "lyrical", "romantic"], "fate_meaning": "Love's expression; poetic destiny." },
+        { "number": 52, "name": "Europa", "mythology": "Phoenician princess abducted by Zeus", "keywords": ["abduction", "civilization", "crossing boundaries"], "fate_meaning": "Abduction destiny; founding civilizations." },
+        { "number": 894, "name": "Erda", "mythology": "Germanic earth goddess", "keywords": ["earth", "prophecy", "nature's wisdom"], "fate_meaning": "Earth wisdom; prophetic nature." },
+        { "number": 136199, "name": "Eris", "mythology": "Goddess of discord", "keywords": ["discord", "strife", "chaos", "awakening", "truth-telling"], "fate_meaning": "Catalyst of chaos; necessary disruption." },
+        { "number": 433, "name": "Eros", "mythology": "Greek god of desire", "keywords": ["primal desire", "creative life force", "passion", "pursuit"], "fate_meaning": "Creative life force; desire as destiny." },
+        { "number": 27, "name": "Euterpe", "mythology": "Muse of music", "keywords": ["music", "joy", "delight", "flute"], "fate_meaning": "Musical destiny; joy through art." },
+        { "number": 5261, "name": "Eureka", "mythology": "Discovery", "keywords": ["discovery", "insight", "breakthrough", "aha moment"], "fate_meaning": "Moment of revelation; destined insight." },
+        { "number": 164, "name": "Eva", "mythology": "Eve, first woman", "keywords": ["primal feminine", "curiosity", "knowledge", "mother"], "fate_meaning": "Original feminine; knowledge through choice." },
+        { "number": 9499, "name": "Excalibur", "mythology": "Arthur's sword", "keywords": ["sovereignty", "rightful rule", "divine right"], "fate_meaning": "Rightful authority; divine kingship." },
+        { "number": 408, "name": "Fama", "mythology": "Roman goddess of rumor", "keywords": ["rumor", "gossip", "reputation", "fame"], "fate_meaning": "Fame destiny; reputation karma." },
+        { "number": 8, "name": "Flora", "mythology": "Goddess of flowers", "keywords": ["flowers", "spring", "fertility", "blossoming"], "fate_meaning": "Blossoming; spring's renewal." },
+        { "number": 19, "name": "Fortuna", "mythology": "Goddess of luck", "keywords": ["luck", "chance", "fortune", "wheel of fate"], "fate_meaning": "Random fate; where luck finds you." },
+        { "number": 76, "name": "Freia", "mythology": "Norse goddess of love (Freyja)", "keywords": ["love", "beauty", "war", "magic", "independent feminine"], "fate_meaning": "Sacred feminine; love and war." },
+        { "number": 77, "name": "Frigga", "mythology": "Norse goddess, Odin's wife", "keywords": ["marriage", "prophecy", "destiny", "mother"], "fate_meaning": "Fate-weaver; knows but does not speak." },
+        { "number": 355, "name": "Gabriella", "mythology": "Archangel Gabriel (feminized)", "keywords": ["divine messages", "annunciation", "communication"], "fate_meaning": "Divine messenger; annunciation of fate." },
+        { "number": 1184, "name": "Gaea", "mythology": "Earth goddess", "keywords": ["earth", "primal mother", "nature"], "fate_meaning": "Earth mother; planetary destiny." },
+        { "number": 2415, "name": "Ganesh", "mythology": "Hindu remover of obstacles", "keywords": ["wisdom", "beginnings", "removing obstacles", "scribe"], "fate_meaning": "Clear path; wisdom in beginning." },
+        { "number": 1237, "name": "Genevieve", "mythology": "Patron saint of Paris", "keywords": ["prayer", "piety", "protection", "faith"], "fate_meaning": "Faith protection; spiritual strength." },
+        { "number": 1812, "name": "Gilgamesh", "mythology": "Epic hero", "keywords": ["heroic quest", "immortality", "friendship", "mortality"], "fate_meaning": "Hero's journey; quest for meaning." },
+        { "number": 2483, "name": "Guinevere", "mythology": "Queen of Camelot", "keywords": ["love", "beauty", "betrayal", "desire vs duty"], "fate_meaning": "Romantic tragedy; love vs duty." },
+        { "number": 40, "name": "Harmonia", "mythology": "Goddess of harmony", "keywords": ["harmony", "concord", "balance", "unity"], "fate_meaning": "Finding balance; harmonious destiny." },
+        { "number": 2340, "name": "Hathor", "mythology": "Egyptian goddess of love", "keywords": ["love", "music", "joy", "motherhood"], "fate_meaning": "Divine love; joyful creation." },
+        { "number": 2436, "name": "Hatshepsut", "mythology": "Female pharaoh", "keywords": ["powerful woman", "legacy", "building", "authority"], "fate_meaning": "Female authority; building legacy." },
+        { "number": 136108, "name": "Haumea", "mythology": "Hawaiian goddess of childbirth", "keywords": ["fertility", "birthing", "manifestation", "indigenous wisdom"], "fate_meaning": "Manifestation; birthing new realities." },
+        { "number": 41, "name": "Hades", "mythology": "God of underworld", "keywords": ["underworld", "subconscious", "death", "hidden wealth"], "fate_meaning": "Underworld journey; hidden depths." },
+        { "number": 6, "name": "Hebe", "mythology": "Goddess of youth", "keywords": ["youth", "vitality", "serving the gods"], "fate_meaning": "Eternal youth; divine service." },
+        { "number": 100, "name": "Hekate", "mythology": "Goddess of crossroads", "keywords": ["crossroads", "magic", "witchcraft", "liminal spaces"], "fate_meaning": "Crossroads of fate; magical choice." },
+        { "number": 2212, "name": "Hephaistos", "mythology": "Blacksmith god", "keywords": ["craftsmanship", "fire", "forge", "creativity"], "fate_meaning": "Creative forge; making from pain." },
+        { "number": 103, "name": "Hera", "mythology": "Queen of gods", "keywords": ["marriage", "commitment", "jealousy", "queenship"], "fate_meaning": "Marriage karma; partnership power." },
+        { "number": 5143, "name": "Hercules", "mythology": "Hero of labors", "keywords": ["strength", "labors", "overcoming", "hero"], "fate_meaning": "Heroic labors; strength through trial." },
+        { "number": 69230, "name": "Hermes", "mythology": "Messenger god", "keywords": ["communication", "travel", "commerce", "guide of souls"], "fate_meaning": "Divine messenger; guiding transitions." },
+        { "number": 46, "name": "Hestia", "mythology": "Goddess of hearth", "keywords": ["hearth", "home", "sacred flame", "center"], "fate_meaning": "Sacred center; home as temple." },
+        { "number": 10295, "name": "Hippolyta", "mythology": "Queen of Amazons", "keywords": ["warrior woman", "Amazon queen", "powerful feminine"], "fate_meaning": "Warrior feminine; Amazon power." },
+        { "number": 2938, "name": "Hopi", "mythology": "Hopi people", "keywords": ["peace", "prophecy", "balance with nature"], "fate_meaning": "Indigenous prophecy; earth wisdom." },
+        { "number": 1924, "name": "Horus", "mythology": "Egyptian sky god", "keywords": ["sky", "kingship", "rightful heir", "falcon"], "fate_meaning": "Rightful rule; avenging father." },
+        { "number": 2435, "name": "Horemheb", "mythology": "Egyptian pharaoh", "keywords": ["restorer of order", "military leader", "tradition"], "fate_meaning": "Restoring order; traditional authority." },
+        { "number": 10, "name": "Hygeia", "mythology": "Goddess of health", "keywords": ["health", "cleanliness", "preventive medicine"], "fate_meaning": "Health destiny; preventive wisdom." },
+        { "number": 14827, "name": "Hypnos", "mythology": "God of sleep", "keywords": ["sleep", "dreams", "unconscious", "rest"], "fate_meaning": "Dream portal; unconscious wisdom." },
+        { "number": 1566, "name": "Icarus", "mythology": "Flew too close to sun", "keywords": ["hubris", "ambition", "the fall", "warning"], "fate_meaning": "Flying too high; ambition's warning." },
+        { "number": 1813, "name": "Imhotep", "mythology": "Egyptian architect, healer", "keywords": ["architecture", "healing", "sage", "polymath"], "fate_meaning": "Genius destiny; multifaceted mastery." },
+        { "number": 3497, "name": "Innanen", "mythology": "Finnish/astronomer", "keywords": ["astronomy", "discovery"], "fate_meaning": "Cosmic discovery; scientific destiny." },
+        { "number": 7, "name": "Iris", "mythology": "Goddess of rainbow", "keywords": ["rainbow", "messenger", "connection"], "fate_meaning": "Divine connection; bridging realms." },
+        { "number": 14, "name": "Irene", "mythology": "Goddess of peace", "keywords": ["peace", "tranquility", "harmony"], "fate_meaning": "Peace-making; harmony's path." },
+        { "number": 42, "name": "Isis", "mythology": "Egyptian great magician", "keywords": ["magic", "devotion", "resurrection", "mother"], "fate_meaning": "Magic of love; resurrection power." },
+        { "number": 7088, "name": "Ishtar", "mythology": "Babylonian goddess of love/war", "keywords": ["love", "war", "descent", "powerful feminine"], "fate_meaning": "Descent and return; full-spectrum power." },
+        { "number": 211, "name": "Isolde", "mythology": "Tristan's lover", "keywords": ["tragic love", "fated romance", "love potion"], "fate_meaning": "Fated love; romantic tragedy." },
+        { "number": 3, "name": "Juno", "mythology": "Roman queen of gods", "keywords": ["marriage", "commitment", "partnership", "soulmate"], "fate_meaning": "Soulmate contracts; sacred union." },
+        { "number": 4227, "name": "Kaali", "mythology": "Finnish death goddess", "keywords": ["death", "underworld", "endings"], "fate_meaning": "Death transition; ending karma." },
+        { "number": 114, "name": "Kassandra", "mythology": "Prophetess disbelieved", "keywords": ["prophecy", "truth", "disbelieved", "warning"], "fate_meaning": "Unheard truth; seeing what's coming." },
+        { "number": 22, "name": "Kalliope", "mythology": "Muse of epic poetry", "keywords": ["epic poetry", "eloquence", "heroic verse"], "fate_meaning": "Heroic expression; epic destiny." },
+        { "number": 2305, "name": "King", "mythology": "Sovereign archetype", "keywords": ["king", "sovereignty", "leadership", "authority"], "fate_meaning": "Sovereign destiny; leadership karma." },
+        { "number": 216, "name": "Kleopatra", "mythology": "Last Egyptian pharaoh", "keywords": ["allure", "intelligence", "power", "dramatic life"], "fate_meaning": "Dramatic power; love and politics." },
+        { "number": 22533, "name": "Krishna", "mythology": "Hindu deity", "keywords": ["divine love", "joy", "compassion", "teacher"], "fate_meaning": "Divine play; love's instruction." },
+        { "number": 3362, "name": "Khufu", "mythology": "Egyptian pharaoh (Cheops)", "keywords": ["pyramid builder", "monument", "immense ambition"], "fate_meaning": "Monumental builder; legacy through scale." },
+        { "number": 2832, "name": "Lada", "mythology": "Slavic love goddess", "keywords": ["love", "beauty", "harmony", "spring"], "fate_meaning": "Slavic love; seasonal renewal." },
+        { "number": 35, "name": "Leukothea", "mythology": "White goddess", "keywords": ["sea goddess", "rescue", "transformation", "mercy"], "fate_meaning": "Divine rescue; transformation from drowning." },
+        { "number": 1181, "name": "Lilith", "mythology": "First Eve, demonized feminine", "keywords": ["dark feminine", "taboo", "rage", "independence", "forbidden"], "fate_meaning": "Shadow feminine; taboo desire; independence." },
+        { "number": 4862, "name": "Loke", "mythology": "Norse trickster (Loki)", "keywords": ["trickster", "chaos", "catalyst", "boundary-crossing"], "fate_meaning": "Chaos catalyst; necessary disruption." },
+        { "number": 1930, "name": "Lucifer", "mythology": "Light-bringer, fallen angel", "keywords": ["pride", "rebellion", "enlightenment", "the fall"], "fate_meaning": "Light-bringer; rebellion's cost." },
+        { "number": 66, "name": "Maja", "mythology": "Pleiad nymph, mother of Hermes", "keywords": ["nurture", "mother", "illusion", "maya"], "fate_meaning": "Illusion's veil; mothering the messenger." },
+        { "number": 2779, "name": "Mary", "mythology": "Virgin Mary", "keywords": ["divine motherhood", "purity", "compassion", "faith"], "fate_meaning": "Sacred motherhood; divine surrender." },
+        { "number": 318, "name": "Magdalena", "mythology": "Mary Magdalene", "keywords": ["devotion", "redemption", "witness", "faith"], "fate_meaning": "Redemption; devoted witness." },
+        { "number": 4568, "name": "Menkaure", "mythology": "Egyptian pharaoh (Mycerinus)", "keywords": ["pyramid builder", "legacy", "son of Khafre"], "fate_meaning": "Third pyramid; completing lineage." },
+        { "number": 2598, "name": "Merlin", "mythology": "Arthurian wizard", "keywords": ["magic", "prophecy", "wisdom", "guide"], "fate_meaning": "Magical guidance; wisdom behind throne." },
+        { "number": 212, "name": "Medea", "mythology": "Sorceress of revenge", "keywords": ["witchcraft", "revenge", "betrayal", "intense loyalty"], "fate_meaning": "Revenge karma; magic of the wronged." },
+        { "number": 149, "name": "Medusa", "mythology": "Gorgon of rage", "keywords": ["rage", "victimization", "petrifying gaze", "monstrous feminine"], "fate_meaning": "Rage of the victim; protective fury." },
+        { "number": 18, "name": "Melpomene", "mythology": "Muse of tragedy", "keywords": ["tragedy", "song", "drama", "catharsis"], "fate_meaning": "Tragic art; sorrow's expression." },
+        { "number": 1348, "name": "Michael", "mythology": "Archangel", "keywords": ["protection", "strength", "justice", "divine warrior"], "fate_meaning": "Divine protection; warrior of light." },
+        { "number": 9395, "name": "St Michael", "mythology": "Archangel Michael (sanctified)", "keywords": ["divine protection", "justice", "strength"], "fate_meaning": "Sanctified protection; divine justice." },
+        { "number": 1981, "name": "Midas", "mythology": "King with golden touch", "keywords": ["greed", "wealth", "consequences", "wishes"], "fate_meaning": "Golden touch; wish consequences." },
+        { "number": 93, "name": "Minerva", "mythology": "Roman goddess of wisdom", "keywords": ["wisdom", "strategy", "crafts", "warrior"], "fate_meaning": "Strategic wisdom; craft intelligence." },
+        { "number": 57, "name": "Mnemosyne", "mythology": "Goddess of memory", "keywords": ["memory", "remembrance", "mother of muses"], "fate_meaning": "Past-life recall; soul memory." },
+        { "number": 638, "name": "Moira", "mythology": "Fate personified", "keywords": ["fate", "destiny", "allotment", "portion"], "fate_meaning": "Fate itself; your portion." },
+        { "number": 4413, "name": "Mycerinos", "mythology": "Egyptian pharaoh (Menkaure)", "keywords": ["pyramid builder", "legacy"], "fate_meaning": "Pyramid destiny; third in line." },
+        { "number": 3688, "name": "Navajo", "mythology": "Navajo people", "keywords": ["native culture", "resilience", "land connection"], "fate_meaning": "Indigenous wisdom; land karma." },
+        { "number": 3199, "name": "Nefertiti", "mythology": "Egyptian queen", "keywords": ["beauty", "power", "mystery", "queenship"], "fate_meaning": "Royal beauty; mysterious power." },
+        { "number": 1122, "name": "Neith", "mythology": "Egyptian war goddess", "keywords": ["war", "hunt", "weaving", "creation"], "fate_meaning": "Warrior-weaver; creation through battle." },
+        { "number": 287, "name": "Nephthys", "mythology": "Egyptian goddess of mourning", "keywords": ["mourning", "death", "night", "protection of dead"], "fate_meaning": "Grief keeper; death's companion." },
+        { "number": 60, "name": "Nibiru", "mythology": "Hypothetical planet", "keywords": ["crossing", "disruption", "systemic shift"], "fate_meaning": "Cosmic disruption; paradigm shift." },
+        { "number": 875, "name": "Nymphe", "mythology": "Nature spirits", "keywords": ["nymph", "nature spirits", "beauty", "place"], "fate_meaning": "Place spirits; nature's soul." },
+        { "number": 3989, "name": "Odin", "mythology": "Norse All-Father", "keywords": ["wisdom", "war", "poetry", "runes", "self-sacrifice"], "fate_meaning": "Wisdom through sacrifice; runic destiny." },
+        { "number": 1143, "name": "Odysseus", "mythology": "Greek hero of Odyssey", "keywords": ["cunning", "journey", "endurance", "homecoming"], "fate_meaning": "Long journey home; endurance." },
+        { "number": 171, "name": "Ophelia", "mythology": "Hamlet's Ophelia", "keywords": ["innocence", "madness", "drowning", "victim"], "fate_meaning": "Victim of circumstance; drowned innocence." },
+        { "number": 90482, "name": "Orcus", "mythology": "Underworld punisher", "keywords": ["oaths", "punishment", "consequences", "vows"], "fate_meaning": "Oath keeper; consequences of betrayal." },
+        { "number": 3361, "name": "Orpheus", "mythology": "Musician who descended", "keywords": ["music", "descent", "looking back", "loss"], "fate_meaning": "Music that moves death; the backward glance." },
+        { "number": 1923, "name": "Osiris", "mythology": "Egyptian god of afterlife", "keywords": ["resurrection", "death", "judgment", "cycles"], "fate_meaning": "Resurrection destiny; judgment." },
+        { "number": 343, "name": "Ostara", "mythology": "Germanic dawn goddess", "keywords": ["spring", "dawn", "fertility", "rebirth"], "fate_meaning": "Spring's return; dawn of new cycle." },
+        { "number": 9602, "name": "Oya", "mythology": "Yoruba goddess of storms", "keywords": ["storms", "transformation", "wind", "change"], "fate_meaning": "Storm of change; wind of transformation." },
+        { "number": 2, "name": "Pallas", "mythology": "Pallas Athena", "keywords": ["wisdom", "strategy", "crafts", "father's daughter"], "fate_meaning": "Strategic wisdom; father's influence." },
+        { "number": 4450, "name": "Pan", "mythology": "God of wild", "keywords": ["wild", "panic", "sexuality", "nature", "music"], "fate_meaning": "Wild nature; primal panic." },
+        { "number": 2878, "name": "Panaca", "mythology": "Modern name", "keywords": ["unknown"], "fate_meaning": "Placeholder; modern significance." },
+        { "number": 55, "name": "Pandora", "mythology": "First woman, opened jar", "keywords": ["curiosity", "hope", "evils", "consequences"], "fate_meaning": "Pandora's box; hope in chaos." },
+        { "number": 2847, "name": "Parvati", "mythology": "Hindu goddess of love", "keywords": ["love", "devotion", "Shiva's consort", "nurturing"], "fate_meaning": "Divine devotion; nurturing power." },
+        { "number": 2202, "name": "Pele", "mythology": "Hawaiian volcano goddess", "keywords": ["volcano", "fire", "destruction", "creation", "passion"], "fate_meaning": "Volcanic passion; creation through destruction." },
+        { "number": 201, "name": "Penelope", "mythology": "Odysseus's faithful wife", "keywords": ["fidelity", "patience", "weaving", "waiting"], "fate_meaning": "Patient fidelity; weaving time." },
+        { "number": 271, "name": "Penthesilea", "mythology": "Amazon queen", "keywords": ["Amazon", "warrior", "tragic combat"], "fate_meaning": "Amazon warrior; tragic battle." },
+        { "number": 399, "name": "Persephone", "mythology": "Queen of underworld", "keywords": ["underworld", "abduction", "return", "duality"], "fate_meaning": "Descent and return; dual sovereignty." },
+        { "number": 4250, "name": "Perun", "mythology": "Slavic thunder god", "keywords": ["thunder", "lightning", "power", "oak", "law"], "fate_meaning": "Divine law; thunder justice." },
+        { "number": 3200, "name": "Phaethon", "mythology": "Son of Helios", "keywords": ["hubris", "chariot", "fall", "overreaching"], "fate_meaning": "Overreaching; the chariot's fall." },
+        { "number": 5451, "name": "Plato", "mythology": "Greek philosopher", "keywords": ["philosophy", "ideals", "forms", "truth"], "fate_meaning": "Philosophical truth; ideal forms." },
+        { "number": 33, "name": "Polyhymnia", "mythology": "Muse of sacred poetry", "keywords": ["sacred poetry", "hymns", "meditation"], "fate_meaning": "Sacred expression; hymns of soul." },
+        { "number": 4341, "name": "Poseidon", "mythology": "God of sea", "keywords": ["sea", "earthquakes", "emotions", "depths"], "fate_meaning": "Emotional depths; sea of unconscious." },
+        { "number": 1809, "name": "Prometheus", "mythology": "Titan who stole fire", "keywords": ["fire", "rebellion", "progress", "suffering"], "fate_meaning": "Fire bringer; suffering for humanity." },
+        { "number": 5011, "name": "Ptah", "mythology": "Egyptian creator god", "keywords": ["creation", "craftsmanship", "speech", "thought"], "fate_meaning": "Creation through word; thought manifest." },
+        { "number": 16, "name": "Psyche", "mythology": "Soul, beloved of Eros", "keywords": ["soul", "intimacy", "trials", "vulnerability"], "fate_meaning": "Soul's journey; trials for love." },
+        { "number": 432, "name": "Pythia", "mythology": "Oracle of Delphi", "keywords": ["prophecy", "oracle", "channel", "trance"], "fate_meaning": "Prophetic voice; channel of god." },
+        { "number": 1915, "name": "Quetzalcoatl", "mythology": "Feathered serpent", "keywords": ["wind", "wisdom", "knowledge", "serpent"], "fate_meaning": "Divine wind; knowledge bringer." },
+        { "number": 5457, "name": "Queen", "mythology": "Sovereign feminine", "keywords": ["queen", "sovereignty", "feminine power"], "fate_meaning": "Queenship; feminine rule." },
+        { "number": 2100, "name": "Ra", "mythology": "Egyptian sun god", "keywords": ["sun", "light", "creation", "king of gods"], "fate_meaning": "Solar creation; divine light." },
+        { "number": 55753, "name": "Rama", "mythology": "Hindu ideal king", "keywords": ["righteousness", "dharma", "duty", "hero"], "fate_meaning": "Dharmic rule; ideal king." },
+        { "number": 4416, "name": "Ramses", "mythology": "Egyptian pharaoh", "keywords": ["power", "building", "legacy", "long reign"], "fate_meaning": "Great builder; lasting reign." },
+        { "number": 708, "name": "Raphael", "mythology": "Archangel of healing", "keywords": ["healing", "travel", "guidance", "physician"], "fate_meaning": "Divine healing; journey's guide." },
+        { "number": 16912, "name": "Rhiannon", "mythology": "Celtic horse goddess", "keywords": ["horse", "patience", "endurance", "enchantment"], "fate_meaning": "Enduring through false accusation." },
+        { "number": 12472, "name": "Samadhi", "mythology": "Enlightenment state", "keywords": ["enlightenment", "union", "bliss", "meditation"], "fate_meaning": "Spiritual union; meditative absorption." },
+        { "number": 80, "name": "Sappho", "mythology": "Poet of Lesbos", "keywords": ["poetry", "love between women", "emotion"], "fate_meaning": "Lyric love; emotional expression." },
+        { "number": 562, "name": "Salome", "mythology": "Dancer who requested John's head", "keywords": ["seduction", "danger", "request", "dance"], "fate_meaning": "Dangerous desire; dance of power." },
+        { "number": 9438, "name": "Sati", "mythology": "Shiva's first wife", "keywords": ["devotion", "self-immolation", "honor"], "fate_meaning": "Devotion's extreme; honor's cost." },
+        { "number": 90377, "name": "Sedna", "mythology": "Inuit sea goddess", "keywords": ["survival", "victimization", "abandonment", "shamanism"], "fate_meaning": "Survival through suffering; shamanic initiation." },
+        { "number": 5381, "name": "Sekhmet", "mythology": "Lioness goddess", "keywords": ["war", "pestilence", "healing", "fierce power"], "fate_meaning": "Fierce healing; warrior's medicine." },
+        { "number": 584, "name": "Semiramis", "mythology": "Assyrian queen", "keywords": ["power", "building", "legendary queen"], "fate_meaning": "Legendary rule; building empire." },
+        { "number": 4906, "name": "Senefuru", "mythology": "Egyptian pharaoh", "keywords": ["pyramid builder", "innovation"], "fate_meaning": "Innovative building; first pyramids." },
+        { "number": 4414, "name": "Sesostris", "mythology": "Egyptian pharaoh", "keywords": ["expansion", "strong rule", "building"], "fate_meaning": "Expansionist rule; building projects." },
+        { "number": 4484, "name": "Sif", "mythology": "Thor's wife, golden hair", "keywords": ["golden hair", "fertility", "earth"], "fate_meaning": "Golden harvest; earth's fertility." },
+        { "number": 1196, "name": "Sheba", "mythology": "Queen of Sheba", "keywords": ["wisdom", "wealth", "journey", "test"], "fate_meaning": "Wisdom quest; testing kings." },
+        { "number": 1009, "name": "Sirena", "mythology": "Siren of mythology", "keywords": ["siren", "enchantment", "lure", "song"], "fate_meaning": "Enchanting song; dangerous allure." },
+        { "number": 244, "name": "Sita", "mythology": "Wife of Rama", "keywords": ["virtue", "purity", "devotion", "trial by fire"], "fate_meaning": "Purity tested; fire of truth." },
+        { "number": 1170, "name": "Siva", "mythology": "Hindu Shiva", "keywords": ["destroyer", "transformer", "yogi", "dancer"], "fate_meaning": "Cosmic dance; destruction and creation." },
+        { "number": 140, "name": "Siwa", "mythology": "Oracle of Ammon", "keywords": ["oracle", "desert", "prophecy"], "fate_meaning": "Desert oracle; hidden wisdom." },
+        { "number": 1130, "name": "Skuld", "mythology": "Norn of future", "keywords": ["future", "fate", "weaving", "shall be"], "fate_meaning": "Future fate; weaving what will be." },
+        { "number": 5450, "name": "Socrates", "mythology": "Greek philosopher", "keywords": ["philosophy", "questioning", "truth"], "fate_meaning": "Wisdom through questioning." },
+        { "number": 10054, "name": "Solomin", "mythology": "Modern name", "keywords": ["wisdom", "Solomon-like"], "fate_meaning": "Wisdom seeking; Solomon's heir." },
+        { "number": 896, "name": "Sphinx", "mythology": "Egyptian sphinx", "keywords": ["riddle", "mystery", "enigma", "guardian"], "fate_meaning": "Riddle of life; guardian at threshold." },
+        { "number": 5863, "name": "Tara", "mythology": "Buddhist bodhisattva", "keywords": ["compassion", "savioress", "wisdom", "star"], "fate_meaning": "Divine compassion; star of help." },
+        { "number": 5264, "name": "Telephus", "mythology": "Son of Heracles", "keywords": ["wound", "healing", "wounder-healer"], "fate_meaning": "Wounded healer; paradox of cure." },
+        { "number": 81, "name": "Terpsichore", "mythology": "Muse of dance", "keywords": ["dance", "rhythm", "choral", "joy"], "fate_meaning": "Dance of life; rhythm of soul." },
+        { "number": 24, "name": "Themis", "mythology": "Goddess of law", "keywords": ["law", "order", "justice", "natural order"], "fate_meaning": "Divine law; natural justice." },
+        { "number": 23, "name": "Thalia", "mythology": "Muse of comedy", "keywords": ["comedy", "festivity", "joy", "flourishing"], "fate_meaning": "Comic joy; flourishing through laughter." },
+        { "number": 4848, "name": "Tutenchamun", "mythology": "Boy pharaoh", "keywords": ["boy king", "fame through tomb", "truncated reign"], "fate_meaning": "Brief reign; fame after death." },
+        { "number": 258, "name": "Tyche", "mythology": "Goddess of fortune", "keywords": ["luck", "chance", "fortune", "fate"], "fate_meaning": "Lady Luck; chance encounters." },
+        { "number": 4257, "name": "Ubasti", "mythology": "Bastet", "keywords": ["cat", "protection", "home", "pleasure"], "fate_meaning": "Sacred cat; home's guardian." },
+        { "number": 30, "name": "Urania", "mythology": "Muse of astronomy", "keywords": ["astronomy", "cosmos", "celestial"], "fate_meaning": "Cosmic perspective; star knowledge." },
+        { "number": 167, "name": "Urda", "mythology": "Norn of past", "keywords": ["past", "fate", "what became"], "fate_meaning": "Past fate; what has become." },
+        { "number": 375, "name": "Ursula", "mythology": "Saint Ursula", "keywords": ["martyrdom", "protection", "leader of women"], "fate_meaning": "Martyr's courage; leading through sacrifice." },
+        { "number": 447, "name": "Valentine", "mythology": "Saint Valentine", "keywords": ["romantic love", "courtship", "affection"], "fate_meaning": "Romantic destiny; heart's choice." },
+        { "number": 610, "name": "Valeska", "mythology": "Slavic name", "keywords": ["glorious ruler"], "fate_meaning": "Glorious rule; Slavic power." },
+        { "number": 20000, "name": "Varuna", "mythology": "Vedic cosmic law", "keywords": ["cosmic law", "order", "truth", "all-seeing"], "fate_meaning": "Divine justice; all-seeing judge." },
+        { "number": 4, "name": "Vesta", "mythology": "Goddess of hearth", "keywords": ["hearth", "temple", "focus", "devotion"], "fate_meaning": "Sacred focus; devotion's flame." },
+        { "number": 4034, "name": "Vishnu", "mythology": "Hindu preserver", "keywords": ["preserver", "cosmic order", "avatars"], "fate_meaning": "Divine preservation; cosmic balance." },
+        { "number": 126, "name": "Velleda", "mythology": "Celtic prophetess", "keywords": ["prophetess", "rebellion", "resistance"], "fate_meaning": "Prophetic resistance; against empire." },
+        { "number": 499, "name": "Venusia", "mythology": "Poetic Venus", "keywords": ["love", "beauty", "grace"], "fate_meaning": "Poetic love; Venus essence." },
+        { "number": 2738, "name": "Viracocha", "mythology": "Inca creator god", "keywords": ["creator", "civilization", "light"], "fate_meaning": "Andean creation; light bringer." },
+        { "number": 256, "name": "Walpurga", "mythology": "Saint Walpurga", "keywords": ["magic", "healing", "protection"], "fate_meaning": "Against dark magic; healing protectress." },
+        { "number": 2155, "name": "Wodan", "mythology": "Germanic Odin", "keywords": ["wisdom", "war", "poetry", "runes"], "fate_meaning": "Runic wisdom; Odinic path." },
+        { "number": 3241, "name": "Yeshuhua", "mythology": "Jesus Christ", "keywords": ["salvation", "compassion", "sacrifice", "divine love"], "fate_meaning": "Divine sacrifice; path of compassion." },
+        { "number": 5731, "name": "Zeus", "mythology": "King of Greek gods", "keywords": ["king", "power", "authority", "sky", "thunder"], "fate_meaning": "King of gods; divine authority." }
+      ],
+      
+      "lilith_variants": [
+        { "name": "Black Moon Lilith", "type": "Mean Apogee", "calculation": "Mean lunar apogee", "keywords": ["primal shadow", "taboo", "rejected feminine", "wild", "rage"], "fate_role": "Deepest wound of feminine; where you refuse to submit" },
+        { "name": "Dark Moon Lilith", "type": "True/Osculating Apogee", "calculation": "Instantaneous lunar apogee", "keywords": ["raw shadow", "id", "instinctual rebellion", "unfiltered"], "fate_role": "Raw, unfiltered shadow; immediate karmic material" },
+        { "name": "Asteroid Lilith", "number": 1181, "type": "Main belt asteroid", "calculation": "Physical body", "keywords": ["conscious rebellion", "personal outrage", "feminist", "vindication"], "fate_role": "Personal fight for independence; specific grievances" }
+      ],
+      
+      "fate_karma_asteroids": [
+        { "number": 5, "name": "Astraea", "keywords": ["justice", "innocence", "purity", "idealism"], "fate_role": "Karmic memory of golden age; longing for paradise" },
+        { "number": 3811, "name": "Karma", "keywords": ["cause and effect", "consequences", "law of return"], "fate_role": "Universal principle of karmic balance" },
+        { "number": 97, "name": "Klotho", "keywords": ["spinning", "beginnings", "thread of life"], "fate_role": "The Spinner; initiates new karmic cycles" },
+        { "number": 120, "name": "Lachesis", "keywords": ["measuring", "duration", "allotment"], "fate_role": "The Measurer; determines length of life experiences" },
+        { "number": 273, "name": "Atropos", "keywords": ["cutting", "endings", "death", "inevitable"], "fate_role": "The Inevitable; karmic conclusions" },
+        { "number": 258, "name": "Tyche", "keywords": ["luck", "chance", "fortune"], "fate_role": "Random destiny; unexpected fortune" },
+        { "number": 407, "name": "Arachne", "karmic_debt": "Pride", "keywords": ["hubris", "humiliation", "craftsmanship"], "fate_role": "Karmic debt of pride; learning humility" },
+        { "number": 28978, "name": "Ixion", "karmic_debt": "Betrayal", "keywords": ["oath-breaking", "lawlessness", "repetition"], "fate_role": "Karmic debt of betrayal; cycles of treachery" },
+        { "number": 1866, "name": "Sisyphus", "karmic_debt": "Inevitability", "keywords": ["futility", "repetition", "endless effort"], "fate_role": "Karmic debt of futility; finding meaning in struggle" },
+        { "number": 2102, "name": "Tantalus", "karmic_debt": "Forbidden desire", "keywords": ["temptation", "deprivation", "unattainable"], "fate_role": "Karmic debt of desire; learning restraint" },
+        { "number": 1720, "name": "Cosmic", "keywords": ["soul bonds", "cosmic connection", "pre-incarnation"], "fate_role": "Pre-birth soul contracts" },
+        { "number": 1941, "name": "Amor", "keywords": ["divine love", "soulmate", "unconditional"], "fate_role": "Soulmate contracts; spiritual love bonds" },
+        { "number": 6583, "name": "Cupido", "keywords": ["soul family", "bonding", "kinship"], "fate_role": "Soul group connections; family across lives" },
+        { "number": 1998, "name": "Valentina", "keywords": ["romantic destiny", "devoted love", "valentine"], "fate_role": "Fated romance; heart commitment" },
+        { "number": 5261, "name": "Eureka", "keywords": ["discovery", "insight", "aha moment"], "fate_role": "Moment of destiny recognition" },
+        { "number": 34, "name": "Circe", "keywords": ["sorcery", "enchantment", "transformation"], "fate_role": "Magical destiny; transforming others" },
+        { "number": 100, "name": "Hekate", "keywords": ["crossroads", "witchcraft", "liminal"], "fate_role": "Crossroads of fate; magical choice" },
+        { "number": 212, "name": "Medea", "keywords": ["witchcraft", "revenge", "intense loyalty"], "fate_role": "Revenge karma; magic of the wronged" },
+        { "number": 1130, "name": "Skuld", "keywords": ["future", "fate", "weaving", "shall be"], "fate_role": "Future fate; weaving what will be" }
+      ],
+      
+      "magic_psychic_asteroids": [
+        { "number": 34, "name": "Circe", "keywords": ["sorcery", "enchantment", "transformation"], "fate_role": "Magical transformation; enchanting others" },
+        { "number": 100, "name": "Hekate", "keywords": ["crossroads", "witchcraft", "liminal"], "fate_role": "Magic at thresholds; crossroads of fate" },
+        { "number": 212, "name": "Medea", "keywords": ["potent witchcraft", "revenge", "betrayal"], "fate_role": "Potent magic; destructive creation" },
+        { "number": 1130, "name": "Skuld", "keywords": ["norse magic", "weaving fate"], "fate_role": "Seidr; weaving future" },
+        { "number": 114, "name": "Kassandra", "keywords": ["prophecy", "disbelieved", "clairvoyance"], "fate_role": "Seeing but unheard; prophetic burden" },
+        { "number": 14827, "name": "Hypnos", "keywords": ["dreams", "sleep", "trance"], "fate_role": "Dream portal; unconscious access" },
+        { "number": 106, "name": "Dione", "keywords": ["deep feminine", "oracle", "intuition"], "fate_role": "Oracular feminine; deep intuition" },
+        { "number": 399, "name": "Persephone", "keywords": ["underworld", "descent", "initiation"], "fate_role": "Soul initiation; underworld journey" }
+      ],
+      
+      "sexuality_relationship_asteroids": [
+        { "number": 433, "name": "Eros", "keywords": ["primal desire", "passion", "creative life force"], "fate_role": "Erotic destiny; desire as creative force" },
+        { "number": 1388, "name": "Aphrodite", "keywords": ["love", "beauty", "pleasure", "desire"], "fate_role": "Love's call; beauty as power" },
+        { "number": 1388, "name": "Sado", "keywords": ["sadism", "dominance", "control"], "fate_role": "Dominance in love; power exchange" },
+        { "number": 5535, "name": "Maso", "keywords": ["masochism", "submission", "surrender"], "fate_role": "Surrender in love; receptive power" },
+        { "number": 4386, "name": "Lust", "keywords": ["lust", "craving", "animal passion"], "fate_role": "Raw desire; primal craving" },
+        { "number": 5677, "name": "Aberdonia", "keywords": ["deviance", "otherness", "unconventional"], "fate_role": "Unconventional desire; fetish patterns" }
+      ],
+      
+      "centaurs": [
+        { "name": "Chiron", "number": 2060, "keywords": ["wounded healer", "core wound", "healing", "mentorship"], "fate_role": "The fated wound that becomes the gift" },
+        { "name": "Pholus", "number": 5145, "keywords": ["small trigger", "massive effect", "point of no return"], "fate_role": "Catalytic release; small cause, huge consequence" },
+        { "name": "Nessus", "number": 7066, "keywords": ["abuse", "betrayal", "victim-perpetrator", "revenge"], "fate_role": "Cycles of abuse; reclaiming power" },
+        { "name": "Chariklo", "number": 10199, "keywords": ["invisibility", "support", "nurturing wisdom"], "fate_role": "Invisible help; spiritual sustenance" },
+        { "name": "Asbolus", "number": 8405, "keywords": ["divination", "omens", "reading signs"], "fate_role": "Seeing what's coming; reading fate's signs" },
+        { "name": "Okyrhoe", "number": 52872, "keywords": ["prophetic speech", "fated utterances"], "fate_role": "Speaking destiny; prophetic words" }
+      ],
+      
+      "tnos_dwarf_planets": [
+        { "name": "Orcus", "type": "Plutino", "keywords": ["oaths", "promises", "consequences", "vows"], "fate_role": "Karmic enforcer; punishment for oath-breakers" },
+        { "name": "Ixion", "type": "Plutino", "keywords": ["transgression", "hubris", "repeating cycles"], "fate_role": "Cycles of transgression; learning loyalty" },
+        { "name": "Varuna", "type": "Classical KBO", "keywords": ["cosmic law", "truth", "all-seeing"], "fate_role": "Divine justice; cosmic order" },
+        { "name": "Quaoar", "type": "Classical KBO", "keywords": ["creation", "order", "tradition", "ceremony"], "fate_role": "Creation from chaos; cultural destiny" },
+        { "name": "Sedna", "type": "Detached Object", "keywords": ["survival", "victimization", "shamanic initiation"], "fate_role": "Survival through suffering; shamanic calling" },
+        { "name": "Huya", "type": "Plutino", "keywords": ["shamanic", "mediation", "hidden knowledge"], "fate_role": "Mediator between worlds; revealing secrets" },
+        { "name": "Ceres", "type": "Dwarf Planet", "keywords": ["nurturing", "loss", "separation", "reunion"], "fate_role": "Maternal destiny; cycles of loss and return" },
+        { "name": "Eris", "type": "Dwarf Planet", "keywords": ["discord", "chaos", "awakening", "truth"], "fate_role": "Catalyst of necessary chaos" },
+        { "name": "Haumea", "type": "Dwarf Planet", "keywords": ["birthing", "manifestation", "synchronicity"], "fate_role": "Birthing new realities; manifestation" },
+        { "name": "Makemake", "type": "Dwarf Planet", "keywords": ["ecology", "resourcefulness", "isolation"], "fate_role": "Stewardship; ecological destiny" },
+        { "name": "Salacia", "type": "Classical KBO", "keywords": ["adaptation", "fluid change"], "fate_role": "Adapting to shifting tides" },
+        { "name": "Varda", "type": "Classical KBO", "keywords": ["star-queen", "cosmic vision"], "fate_role": "Galactic perspective; stellar destiny" }
+      ],
+      
+      "uranian_planets": [
+        { "name": "Cupido", "symbol": "CU", "keywords": ["society", "family", "groups", "art", "marriage"], "fate_role": "Soul group; marriage destiny; collective bonding" },
+        { "name": "Hades", "symbol": "HA", "keywords": ["past", "unconscious", "trauma", "archaeology"], "fate_role": "Hidden karma; ancestral debt; psychological fate" },
+        { "name": "Zeus", "symbol": "ZE", "keywords": ["creativity", "drive", "power", "initiative"], "fate_role": "Creative destiny; leadership karma" },
+        { "name": "Kronos", "symbol": "KR", "keywords": ["highest", "summit", "authority", "time"], "fate_role": "Karmic mastery; highest achievement" },
+        { "name": "Apollon", "symbol": "AP", "keywords": ["expansion", "connection", "commerce"], "fate_role": "Expansive destiny; networking karma" },
+        { "name": "Admetos", "symbol": "AD", "keywords": ["stoppage", "concentration", "isolation"], "fate_role": "Isolated destiny; fated focus" },
+        { "name": "Vulkanus", "symbol": "VU", "keywords": ["super-power", "enormous force", "nuclear"], "fate_role": "Superhuman power; monumental fate" },
+        { "name": "Poseidon", "symbol": "PO", "keywords": ["spirit", "intuition", "enlightenment"], "fate_role": "Spiritual destiny; divine intuition" }
+      ]
+    },
+
+    "sensitive_points": {
+      "angles": [
+        { "name": "Ascendant", "symbol": "ASC", "keywords": ["mask", "persona", "first impressions", "body", "approach"], "fate_role": "Soul's entrance point; how you incarnate" },
+        { "name": "Descendant", "symbol": "DSC", "keywords": ["partners", "others", "relationships", "open enemies"], "fate_role": "Relationship karma; what you attract" },
+        { "name": "Midheaven", "symbol": "MC", "keywords": ["career", "public life", "legacy", "status"], "fate_role": "Public destiny; what you're known for" },
+        { "name": "Imum Coeli", "symbol": "IC", "keywords": ["home", "roots", "ancestry", "foundation"], "fate_role": "Ancestral karma; where you come from" }
+      ],
+      "lunar_nodes": [
+        { "name": "North Node", "symbol": "☊", "keywords": ["destiny", "soul growth", "future", "life lessons"], "fate_role": "Soul's evolutionary direction; what you're becoming" },
+        { "name": "South Node", "symbol": "☋", "keywords": ["karma", "past lives", "comfort zone", "innate talents"], "fate_role": "Karmic past; what you bring in" }
+      ],
+      "fate_points": [
+        { "name": "Vertex", "symbol": "Vx", "calculation": "Intersection of ecliptic and prime vertical in west", "keywords": ["fated encounters", "destiny meetings", "karmic relationships"], "fate_role": "Point of fated encounters; life-altering meetings" },
+        { "name": "Anti-Vertex", "symbol": "AVx", "calculation": "Opposite Vertex", "keywords": ["conscious choices", "free will gateway"], "fate_role": "Choices that lead to fated meetings" },
+        { "name": "Part of Fortune", "

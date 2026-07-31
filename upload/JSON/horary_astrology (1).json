@@ -1,0 +1,443 @@
+{
+  "horary_astrology_system": {
+    "metadata": {
+      "module_name": "Horary Astrology - Divine Question Answering",
+      "version": "2.0",
+      "purpose": "Answer specific questions using chart of the moment question is asked",
+      "principle": "The cosmos arranges itself to answer sincere questions at the moment of asking"
+    },
+
+    "core_philosophy": {
+      "the_moment_speaks": "The chart cast for the exact moment a clear question is asked contains the answer",
+      "one_question_one_chart": "Each sincere question gets one chart; don't re-ask same question",
+      "radical_vs_nonradical": "Chart must be 'radical' (valid) to be read - has specific criteria",
+      "yes_no_and_beyond": "Can answer yes/no, timing, outcomes, describe situations"
+    },
+
+    "radical_chart_criteria": {
+      "definition": "A 'radical' chart is valid and can be judged; 'nonradical' cannot be read",
+      
+      "valid_radical_indicators": [
+        "Ascendant between 3° and 27° of any sign (chart is readable)",
+        "Moon has at least 3° of movement left in current sign",
+        "Question is sincere and important to querent",
+        "Question is clear and specific",
+        "Astrologer understands the question",
+        "Chart ruler reflects the question thematically"
+      ],
+
+      "nonradical_warning_signs": {
+        "early_degrees": {
+          "ascendant_0_3_degrees": "Too early - situation not yet formed, premature to judge",
+          "interpretation": "Ask again later when situation develops"
+        },
+        "late_degrees": {
+          "ascendant_27_30_degrees": "Too late - situation already decided, answer won't help",
+          "interpretation": "Outcome already set in motion"
+        },
+        "saturn_in_1st_or_7th": {
+          "meaning": "Chart is not radical - astrologer shouldn't judge",
+          "interpretation": "There's a block to answering this question"
+        },
+        "moon_void_of_course": {
+          "meaning": "Nothing will come of the matter",
+          "interpretation": "Situation will not develop; no outcome"
+        },
+        "moon_late_in_sign": {
+          "degrees": "27° to 30°",
+          "meaning": "Too late to affect outcome",
+          "interpretation": "Events already in motion"
+        },
+        "via_combusta": {
+          "degrees": "15° Libra to 15° Scorpio",
+          "meaning": "Afflicted way - situation is troubled",
+          "interpretation": "Proceed with extreme caution if you must judge"
+        }
+      }
+    },
+
+    "house_assignments_by_question": {
+      "personal_questions": {
+        "about_querent": "1st house = querent (person asking)",
+        "querent_body_health": "1st house and Moon",
+        "querent_money": "2nd house",
+        "querent_siblings": "3rd house",
+        "querent_father": "4th house (or 10th in some systems)",
+        "querent_children": "5th house",
+        "querent_job": "6th house",
+        "querent_spouse_partner": "7th house",
+        "querent_death_inheritance": "8th house"
+      },
+
+      "other_people": {
+        "quesited_person": "House based on relationship to querent",
+        "spouse_partner": "7th house",
+        "business_partner": "7th house",
+        "open_enemy": "7th house",
+        "child": "5th house",
+        "sibling": "3rd house",
+        "parent": "4th or 10th house",
+        "friend": "11th house",
+        "secret_enemy": "12th house",
+        "derived_houses": "Count from person's house for their relationships"
+      },
+
+      "situation_questions": {
+        "will_i_get_job": "Querent = 1st, Job = 10th",
+        "will_relationship_work": "Querent = 1st, Partner = 7th",
+        "will_i_buy_house": "Querent = 1st, House = 4th",
+        "will_i_win_lawsuit": "Querent = 1st, Opponent = 7th, Judge = 10th",
+        "will_i_pass_exam": "Querent = 1st, Exam = 9th",
+        "will_business_succeed": "Querent = 1st, Business = 10th, Profit = 11th (2nd from 10th)",
+        "is_person_honest": "Person = 7th (or relevant house)",
+        "will_i_find_lost_object": "Object by nature and house"
+      }
+    },
+
+    "planetary_significators": {
+      "definition": "The planets representing the querent and quesited (thing asked about)",
+      
+      "querent_significators": {
+        "primary": "Ruler of Ascendant",
+        "secondary": "Moon (co-significator of querent in all questions)",
+        "tertiary": "Planet in 1st house (if any)"
+      },
+
+      "quesited_significators": {
+        "primary": "Ruler of the house representing the quesited",
+        "secondary": "Planet in that house (if any)",
+        "natural_ruler": "Natural ruler of the thing asked about"
+      },
+
+      "natural_rulers_by_topic": {
+        "love_romance": "Venus",
+        "marriage": "Venus (women), Sun/Mars (men)",
+        "money_valuables": "Venus, Jupiter, Part of Fortune",
+        "communication_travel": "Mercury",
+        "real_estate_home": "Moon, 4th house ruler",
+        "career_authority": "Sun, Saturn, 10th house ruler",
+        "children": "Jupiter, 5th house ruler",
+        "health": "Ascendant ruler, Moon",
+        "spirituality": "Neptune, Jupiter, 9th/12th house rulers",
+        "legal_matters": "Jupiter, 9th house ruler"
+      }
+    },
+
+    "aspects_and_timing": {
+      "applying_vs_separating": {
+        "applying": {
+          "definition": "Faster planet moving toward exact aspect with slower planet",
+          "meaning": "Event will happen; situation is developing",
+          "orb": "Within 13° for Moon, 5-8° for other planets"
+        },
+        "separating": {
+          "definition": "Faster planet moving away from exact aspect",
+          "meaning": "Event already happened or won't happen; past tense",
+          "interpretation": "Querent may be asking about something that's already resolved"
+        },
+        "critical": "Only APPLYING aspects show future events"
+      },
+
+      "perfection_of_aspect": {
+        "definition": "When significators come to exact aspect",
+        "types": {
+          "direct_perfection": "Significators aspect each other directly - YES",
+          "collection_of_light": "3rd planet receives aspects from both significators then aspects them - YES (mediator helps)",
+          "translation_of_light": "3rd planet recently aspected one significator, now aspects other - YES (messenger connects)",
+          "mutual_reception": "Planets in each other's dignities - YES (help each other despite obstacles)"
+        }
+      },
+
+      "denial_of_perfection": {
+        "prohibition": {
+          "definition": "3rd planet intervenes before significators perfect",
+          "meaning": "NO - obstacle prevents outcome"
+        },
+        "refranation": {
+          "definition": "Planet turns retrograde before perfecting aspect",
+          "meaning": "NO - party changes mind, backs out"
+        },
+        "frustration": {
+          "definition": "Planet about to receive aspect joins another planet first",
+          "meaning": "NO - attention diverted, other opportunity taken"
+        }
+      },
+
+      "timing_methods": {
+        "by_degrees": {
+          "method": "Count degrees until aspect perfects",
+          "units": "Each degree = time unit (hours, days, weeks, months, years)",
+          "determine_unit": "By houses: Angular (days/weeks), Succedent (weeks/months), Cadent (months/years)"
+        },
+        "by_sign_change": {
+          "method": "Event occurs when significator changes sign",
+          "timing": "Count degrees until sign change"
+        },
+        "by_house_change": {
+          "method": "Event occurs when significator changes house",
+          "timing": "Count degrees until house cusp"
+        }
+      }
+    },
+
+    "essential_dignities_in_horary": {
+      "purpose": "Assess condition and power of significators",
+      
+      "strong_planet": {
+        "domicile": "+5 - Planet very strong, has resources",
+        "exaltation": "+4 - Planet honored, functioning at peak",
+        "triplicity": "+3 - Planet has support, comfortable",
+        "term": "+2 - Planet has some control",
+        "face": "+1 - Planet has minimal dignity"
+      },
+
+      "weak_planet": {
+        "detriment": "-5 - Planet very weak, uncomfortable",
+        "fall": "-4 - Planet impaired, struggling",
+        "peregrine": "0 - Planet has no resources, depends on aspects"
+      },
+
+      "interpretation": {
+        "querent_ruler_strong": "Querent has power, resources, confidence",
+        "querent_ruler_weak": "Querent lacks power, feels helpless",
+        "quesited_ruler_strong": "Thing asked about is strong, worthy, attainable",
+        "quesited_ruler_weak": "Thing asked about is weak, unworthy, problematic"
+      }
+    },
+
+    "reception_in_horary": {
+      "definition": "How planets 'see' or 'receive' each other based on dignity",
+      
+      "mutual_reception": {
+        "definition": "Two planets in each other's domiciles or exaltations",
+        "meaning": "Planets help each other overcome obstacles - YES despite difficulties",
+        "example": "Venus in Aries (Mars-ruled), Mars in Taurus (Venus-ruled)"
+      },
+
+      "good_reception": {
+        "definition": "Planet A is in sign ruled by Planet B, and Planet B is well-disposed to A",
+        "meaning": "Quesited favors querent; positive feelings",
+        "example": "Querent's ruler in Taurus, Venus (Taurus ruler) trines querent's ruler"
+      },
+
+      "poor_reception": {
+        "definition": "Planet A in sign of Planet B, but Planet B afflicts A",
+        "meaning": "Quesited dislikes querent; negative feelings despite connection",
+        "example": "Querent's ruler in Scorpio, Mars (Scorpio ruler) squares querent's ruler"
+      },
+
+      "no_reception": {
+        "definition": "Planets have no dignity relationship",
+        "meaning": "Neutral feelings; indifference"
+      }
+    },
+
+    "yes_no_judgment_protocol": {
+      "step_1_check_radicality": {
+        "action": "Verify chart is radical (valid)",
+        "if_nonradical": "Do not judge - inform querent chart cannot be read"
+      },
+
+      "step_2_identify_significators": {
+        "querent": "Ruler of Ascendant + Moon",
+        "quesited": "Ruler of relevant house + natural ruler of topic"
+      },
+
+      "step_3_check_for_perfection": {
+        "yes_indicators": [
+          "Querent and quesited rulers apply to conjunction, trine, or sextile",
+          "Collection of light by benefic",
+          "Translation of light",
+          "Mutual reception with applying aspect",
+          "Part of Fortune conjunct quesited ruler or in quesited house"
+        ],
+        "no_indicators": [
+          "No applying aspects between significators",
+          "Prohibition blocks perfection",
+          "Refranation - planet goes retrograde before perfecting",
+          "Frustration - attention diverted",
+          "Moon Void-of-Course (nothing comes of it)",
+          "Significators in aversion (no aspect possible)"
+        ]
+      },
+
+      "step_4_assess_dignity": {
+        "strong_significators": "Increases likelihood and quality of YES",
+        "weak_significators": "Decreases quality; YES but problematic"
+      },
+
+      "step_5_check_testimony": {
+        "supportive_testimony": [
+          "Benefics (Venus, Jupiter) aspecting significators",
+          "North Node conjunct quesited ruler",
+          "Part of Fortune in quesited house or conjunct ruler"
+        ],
+        "contradictory_testimony": [
+          "Malefics (Mars, Saturn) afflicting significators",
+          "South Node conjunct quesited ruler",
+          "12th house emphasis (hidden obstacles)"
+        ]
+      },
+
+      "step_6_synthesize_judgment": {
+        "clear_yes": "Significators apply to good aspect + strong dignity + good testimony",
+        "yes_with_difficulty": "Significators apply but through collection/translation or with weak dignity",
+        "unclear": "Mixed testimony; refine question",
+        "clear_no": "No applying aspects or denied perfection + afflictions"
+      }
+    },
+
+    "question_type_specifics": {
+      "will_relationship_work": {
+        "querent": "1st house ruler",
+        "partner": "7th house ruler",
+        "yes": "Rulers apply to trine/sextile/conjunction + mutual reception or good reception",
+        "no": "Rulers separate, no aspect, or square/opposition without reception",
+        "timing": "When aspect perfects (count degrees)",
+        "quality_check": {
+          "check_venus": "Is Venus strong and well-aspected? (love quality)",
+          "check_moon": "Is Moon strong and well-aspected? (emotional comfort)",
+          "check_7th_house": "Any malefics in 7th? (obstacles in partnership)"
+        }
+      },
+
+      "will_i_get_job": {
+        "querent": "1st house ruler",
+        "job": "10th house ruler",
+        "yes": "Rulers apply to aspect + job ruler strong + Part of Fortune in 10th or aspecting ruler",
+        "no": "No applying aspects or job ruler severely afflicted",
+        "timing": "When aspect perfects",
+        "salary_check": "2nd from 10th (11th house) - is ruler strong? Good pay if yes"
+      },
+
+      "will_i_buy_house": {
+        "querent": "1st house ruler",
+        "house": "4th house ruler",
+        "seller": "7th house ruler",
+        "yes": "Querent ruler applies to 4th ruler + 4th ruler strong + Moon transfers light",
+        "no": "4th ruler weak or severely afflicted (house has problems)",
+        "price": "Check 2nd house (querent's money) and 8th (seller's money)"
+      },
+
+      "is_person_lying": {
+        "querent": "1st house ruler",
+        "person": "7th house ruler (or relevant house)",
+        "lying_if": [
+          "Mercury (communication) retrograde",
+          "Person's ruler in 12th house (deception)",
+          "Person's ruler in fall/detriment (weak character)",
+          "Neptune afflicting person's ruler (illusion)",
+          "Person's ruler square/opposite Mercury (dishonest communication)"
+        ],
+        "truthful_if": [
+          "Person's ruler strong and direct",
+          "Person's ruler in good aspect to Jupiter (honesty)",
+          "Mercury direct and well-aspected"
+        ]
+      },
+
+      "will_i_win_lawsuit": {
+        "querent": "1st house ruler",
+        "opponent": "7th house ruler",
+        "judge": "10th house ruler",
+        "win_if": [
+          "Querent ruler stronger than opponent ruler",
+          "Judge (10th ruler) aspects querent ruler favorably",
+          "Part of Fortune in 1st house or aspecting querent ruler",
+          "Jupiter aspects querent ruler"
+        ],
+        "lose_if": [
+          "Opponent ruler stronger",
+          "Judge favors opponent (10th ruler aspects 7th ruler favorably)",
+          "Saturn afflicts querent ruler"
+        ]
+      },
+
+      "lost_object_finding": {
+        "object_significator": "Ruler of 2nd house (moveable possessions)",
+        "location_method": {
+          "by_sign": {
+            "fire_signs": "High places, near heat, ceilings, roofs",
+            "earth_signs": "Low places, ground, floors, storage",
+            "air_signs": "Medium height, windows, desks, shelves",
+            "water_signs": "Near water, bathrooms, kitchens, basements"
+          },
+          "by_house": {
+            "1st": "In plain sight, where you often are",
+            "2nd": "With other valuables, wallet, purse",
+            "3rd": "In vehicle, with papers, near communication devices",
+            "4th": "At home, with family, in private space",
+            "6th": "Work area, with tools, where you do tasks",
+            "12th": "Hidden, behind something, lost for good"
+          }
+        },
+        "will_find_if": "Moon or 2nd ruler applies to aspect with Ascendant or ruler",
+        "wont_find_if": "Moon Void-of-Course or 2nd ruler in 12th house combust"
+      }
+    },
+
+    "horary_judgment_examples": {
+      "example_will_relationship_work": {
+        "question": "Will my relationship with John work out?",
+        "chart_time": "2:34 PM, March 10, 2026",
+        "ascendant": "Cancer 15°",
+        "analysis": {
+          "querent_ruler": "Moon (rules Cancer ASC) at Taurus 22°",
+          "partner_ruler": "Saturn (rules Capricorn on 7th cusp) at Pisces 10°",
+          "moon_applying": "Moon will sextile Saturn in 8° (22° to 30° Taurus, then 0° to 10° Pisces equiv)",
+          "actually": "Taurus 22° to Pisces 10° = already past aspect (Moon faster, currently ahead)",
+          "corrected_analysis": "Moon at Taurus 22° is separating from sextile to Saturn Pisces 10° - NO, relationship already past its peak",
+          "judgment": "NO - relationship is on decline, best days behind"
+        }
+      },
+      "example_will_i_get_job": {
+        "question": "Will I get the marketing director position?",
+        "chart_time": "10:15 AM, April 5, 2026",
+        "ascendant": "Gemini 8°",
+        "analysis": {
+          "querent_ruler": "Mercury (rules Gemini) at Aries 18°",
+          "job_ruler": "Jupiter (rules Pisces on MC) at Gemini 5°",
+          "mercury_applying": "Mercury at Aries 18° will sextile Jupiter at Gemini 5° (needs to reach Aries 30° then Taurus 0-5°)",
+          "wait": "Mercury moving forward, will reach sextile in ~17 days",
+          "dignity": "Jupiter in Gemini (neither dignified nor debilitated), Mercury in Aries (okay)",
+          "part_of_fortune": "Leo 12° in 3rd house (not strongly connected)",
+          "judgment": "PROBABLY YES - aspect will perfect, but job may not be ideal quality (Jupiter not strong)"
+        }
+      }
+    },
+
+    "horary_ethics": {
+      "when_to_use": [
+        "Sincere, important questions",
+        "Querent genuinely doesn't know answer",
+        "Decision-making assistance",
+        "Situations where information is unavailable by other means"
+      ],
+      "when_not_to_use": [
+        "Testing the astrologer",
+        "Asking same question repeatedly",
+        "Frivolous or insincere questions",
+        "Questions you already know the answer to",
+        "Attempting to manipulate free will of others"
+      ],
+      "one_chart_rule": "Ask question once; if chart is radical, trust the answer; don't re-ask",
+      "free_will": "Horary shows likely outcome given current trajectory; conscious choice can alter path"
+    },
+
+    "horary_vs_natal": {
+      "horary_advantages": [
+        "Answers specific questions",
+        "No birth time needed",
+        "Quick snapshot of situation",
+        "Can ask about other people/things"
+      ],
+      "natal_advantages": [
+        "Shows lifelong patterns",
+        "Reveals character and potential",
+        "Timing of transits",
+        "Comprehensive life map"
+      ],
+      "use_together": "Horary for specific questions; natal for overall life themes"
+    }
+  }
+}

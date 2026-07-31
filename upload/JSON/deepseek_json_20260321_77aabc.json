@@ -1,0 +1,175 @@
+{
+  "enriched_persistence": {
+    "overview": "Adds professional‑grade features to the data persistence layer: user management, report generation, external integrations, analytics, and full lifecycle management for astrological data.",
+
+    "user_management": {
+      "description": "Multi‑role user system for astrologers, assistants, and clients.",
+      "roles": {
+        "super_admin": "Full system access, manage users, billing.",
+        "astrologer": "Own charts, generate reports, view own clients.",
+        "assistant": "View charts, generate reports (read‑only on client data).",
+        "client": "View own charts and reports (read‑only).",
+        "researcher": "Access anonymized data and aggregates."
+      },
+      "tables": {
+        "users": {
+          "sql": "CREATE TABLE users ( user_id UUID PRIMARY KEY, email TEXT UNIQUE NOT NULL, password_hash TEXT NOT NULL, role TEXT NOT NULL, full_name TEXT, settings JSONB, created_at TIMESTAMPTZ );",
+          "indexes": ["email", "role"]
+        },
+        "user_clients": {
+          "description": "Many‑to‑many relationship between astrologers and clients (a client may have multiple astrologers, but typically one primary).",
+          "sql": "CREATE TABLE user_clients ( user_id UUID REFERENCES users(user_id), client_id UUID REFERENCES clients(client_id), is_primary BOOLEAN DEFAULT false, permissions JSONB, created_at TIMESTAMPTZ, PRIMARY KEY (user_id, client_id) );"
+        }
+      },
+      "authentication": {
+        "method": "JWT with refresh tokens, stored in HTTP‑only cookies.",
+        "password_policy": "Minimum 8 chars, 2 of uppercase/lowercase/digit/special.",
+        "2fa": "Optional TOTP for admin/astrologer roles."
+      }
+    },
+
+    "chart_calculation_service": {
+      "description": "Centralized service to compute natal charts, progressions, transits, returns using Swiss Ephemeris, with caching and versioning.",
+      "caching_strategy": {
+        "redis": "Store computed positions for frequently requested dates to reduce ephemeris calls.",
+        "ttl": "24 hours for transit calculations; indefinite for natal.",
+        "cache_key": "ephemeris:{planet}:{jd}:{flags}"
+      },
+      "versioning": {
+        "ephemeris_version": "Track which Swiss Ephemeris version was used (e.g., 2.10.01).",
+        "framework_version": "Stored with each chart for reproducibility."
+      },
+      "asynchronous_processing": {
+        "queue": "Celery with Redis broker.",
+        "tasks": ["generate_chart", "generate_report", "precompute_transits"]
+      },
+      "api": {
+        "endpoint": "/api/v1/calculate/chart",
+        "request": "{ \"birth_data\": {...}, \"chart_type\": \"natal\" }",
+        "response": "{ \"chart_id\": \"...\", \"data\": {...} }"
+      }
+    },
+
+    "natural_language_generation": {
+      "description": "Automated report writing using templates, planetary condition evaluation, and user‑friendly phrasing.",
+      "templates": {
+        "natal_reading": {
+          "sections": [
+            "Core Identity (Sun)",
+            "Emotional Nature (Moon)",
+            "Communication Style (Mercury)",
+            "Relationships (Venus)",
+            "Drive & Ambition (Mars)",
+            "Expansion & Meaning (Jupiter)",
+            "Structure & Discipline (Saturn)"
+          ],
+          "sentence_patterns": {
+            "planet_in_sign": "{planet} in {sign} gives you {keyword_positive} but also {keyword_shadow}.",
+            "planet_in_house": "This expresses most strongly in areas of life ruled by the {house} house.",
+            "aspect": "When {planet1} {aspect} {planet2}, you experience {interpretation}."
+          }
+        },
+        "transit_forecast": {
+          "template": "From {start_date} to {end_date}, {transiting_planet} {aspect} your natal {natal_planet}, bringing {keywords}."
+        }
+      },
+      "language_models": {
+        "fallback": "Rule‑based generation using keyword lists and aspect interpretations.",
+        "llm_enhancement": "Optionally integrate with GPT‑4 for more fluid text, but with guardrails to maintain astrological accuracy."
+      },
+      "storage": "Reports store both the structured data (JSON) and the generated text (HTML/Markdown) for display."
+    },
+
+    "webhooks_and_notifications": {
+      "description": "Notify astrologers or clients when new predictions become available or when a report is ready.",
+      "events": [
+        "report_generated",
+        "transit_alert (e.g., Saturn return approaching)",
+        "solar_return_ready",
+        "client_consent_updated"
+      ],
+      "delivery_methods": ["email", "webhook (HTTP POST)", "push notification (optional)"],
+      "subscription_table": "CREATE TABLE webhook_subscriptions ( user_id UUID, event_type TEXT, target_url TEXT, active BOOLEAN, secret TEXT );"
+    },
+
+    "analytics_dashboard": {
+      "description": "Real‑time statistics for astrologers to understand client base and report usage.",
+      "metrics": {
+        "client_count": "Total clients per astrologer.",
+        "chart_count": "Total charts per client/astrologer.",
+        "report_generation_rate": "Reports per day/week.",
+        "popular_report_types": "Counts of each report type.",
+        "client_demographics": "Aggregated birth decades, chart patterns, etc. (anonymized)."
+      },
+      "api_endpoints": {
+        "GET /analytics/astrologer/stats": "Returns counts and trends for the authenticated astrologer.",
+        "GET /analytics/global/aggregates": "For super_admin, global usage stats."
+      },
+      "visualization": "Integrate with Chart.js or Superset for interactive dashboards."
+    },
+
+    "external_integrations": {
+      "calendar": {
+        "google_calendar": "Sync appointment slots, send invitations, automatically generate client intake forms."
+      },
+      "payment": {
+        "stripe": "Handle subscriptions and one‑time report fees.",
+        "webhook": "Listen for payment success to generate report."
+      },
+      "email_marketing": {
+        "mailchimp": "Sync client emails for newsletters (opt‑in only)."
+      },
+      "zapier": "Allow no‑code integrations with third‑party apps via webhooks."
+    },
+
+    "machine_learning_pipeline": {
+      "description": "Optional advanced analytics: cluster clients by chart patterns, predict life event timing, etc.",
+      "data_preparation": "Use the anonymized research dataset with features extracted from chart data (e.g., planet positions, aspects, patterns).",
+      "models": {
+        "clustering": "K‑means to group clients by dominant element, modality, or aspect patterns.",
+        "classification": "Predict likelihood of major life events (e.g., career change) based on transits."
+      },
+      "output": "Aggregate insights (e.g., 'Clients with Sun in 10th house are 30% more likely to change careers during Saturn return.')",
+      "privacy": "All models trained on anonymized data; no PII used."
+    },
+
+    "data_lineage_and_audit": {
+      "description": "Track every calculation and transformation for compliance and debugging.",
+      "lineage_table": {
+        "sql": "CREATE TABLE data_lineage ( lineage_id UUID PRIMARY KEY, source_type TEXT, source_id UUID, target_type TEXT, target_id UUID, operation TEXT, timestamp TIMESTAMPTZ, metadata JSONB );"
+      },
+      "examples": [
+        "When a transit forecast is generated, lineage links the original natal chart, the transit calculation job, and the resulting report.",
+        "When a chart is recomputed due to framework update, old version is archived and new version linked."
+      ]
+    },
+
+    "multi_tenancy": {
+      "description": "Support multiple astrologers or practices on a single installation, with data isolation.",
+      "implementation": "Use PostgreSQL schemas per tenant, or add a tenant_id column to all tables.",
+      "benefits": "Centralized maintenance, shared resources, isolated data.",
+      "tenant_table": "CREATE TABLE tenants ( tenant_id UUID PRIMARY KEY, name TEXT, settings JSONB, created_at TIMESTAMPTZ );"
+    },
+
+    "backup_disaster_recovery": {
+      "automated_backup": {
+        "frequency": "Hourly incremental, daily full, weekly archived.",
+        "storage": "AWS S3 with cross‑region replication."
+      },
+      "point_in_time_recovery": "Enable PostgreSQL PITR (WAL archiving).",
+      "disaster_drills": "Quarterly restore tests in isolated environment."
+    },
+
+    "api_versioning": {
+      "strategy": "URL path versioning (/api/v1/...).",
+      "deprecation": "Announce 6 months in advance; maintain old version for 12 months.",
+      "changelog": "Public changelog for API consumers."
+    },
+
+    "cost_optimization": {
+      "cache_hit_ratio": "Monitor Redis cache effectiveness; adjust TTLs.",
+      "database_connection_pool": "Use pgBouncer for connection pooling.",
+      "spot_instances": "Use AWS spot instances for batch processing (e.g., pre‑computing transits)."
+    }
+  }
+}

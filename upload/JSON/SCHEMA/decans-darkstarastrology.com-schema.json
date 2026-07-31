@@ -1,0 +1,107 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"zodiac_signs": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"decans": {
+								"type": "array",
+								"items": {
+									"oneOf": [
+										{
+											"type": "object",
+											"properties": {
+												"decan_number": {
+													"type": "integer"
+												},
+												"degree_range": {
+													"type": "string"
+												},
+												"delineation": {
+													"type": "object",
+													"properties": {
+														"career_vocation": {
+															"type": "string"
+														},
+														"love_relationships": {
+															"type": "string"
+														},
+														"myth_symbolism": {
+															"type": "string"
+														},
+														"personality": {
+															"type": "string"
+														},
+														"shadow_expressions": {
+															"type": "string"
+														},
+														"spiritual_psychological": {
+															"type": "string"
+														},
+														"transit_flavor": {
+															"type": "string"
+														}
+													}
+												},
+												"keywords": {
+													"type": "array",
+													"items": {
+														"oneOf": [ { "type": "string" } ]
+													}
+												},
+												"source": {
+													"type": "object",
+													"properties": {
+														"author": {
+															"type": "string"
+														},
+														"notes": {
+															"type": "string"
+														},
+														"site": {
+															"type": "string"
+														},
+														"url": {
+															"type": "string"
+														}
+													}
+												},
+												"sub_ruler": {
+													"type": "string"
+												},
+												"summary": {
+													"type": "string"
+												}
+											}
+										}
+									]
+								}
+							},
+							"element": {
+								"type": "string"
+							},
+							"modality": {
+								"type": "string"
+							},
+							"ruler": {
+								"type": "string"
+							},
+							"sign_name": {
+								"type": "string"
+							},
+							"sign_number": {
+								"type": "integer"
+							}
+						}
+					}
+				]
+			}
+		}
+	}
+}

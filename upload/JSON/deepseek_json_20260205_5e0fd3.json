@@ -1,0 +1,318 @@
+{
+  "antiscion_synastry_analysis_framework": {
+    "metadata": {
+      "framework_component": "Antiscion Synastry Analysis Rubric",
+      "integration_status": "Framework-ready, requires partner data",
+      "current_availability": "Jimmy's antiscia calculable, partner data needed",
+      "total_possible_points": 100
+    },
+    
+    "i_delineation_phase": {
+      "objective": "Identify symmetrical connections between charts across the solstice axis",
+      "antiscion_calculation_method": {
+        "definition": "Points symmetrically opposite across the Cancer-Capricorn axis (0° Cancer/0° Capricorn)",
+        "formula": "For planet at longitude λ (0° Aries = 0°), antiscion = 180° - λ",
+        "contra_antiscion": "180° + (180° - λ) = 360° - λ",
+        "jimmy_antiscia_ready": "All planetary positions available for calculation"
+      },
+      "key_antiscion_contacts_to_measure": {
+        "direct_antiscia_contacts": "Person A's planet conjunct (±2°) Person B's antiscion point",
+        "mutual_antiscia": "Both persons' antiscia conjunct each other's planets",
+        "antiscia_midpoints": "Midpoints involving antiscia points",
+        "angular_antiscia": "Antiscia contacts involving ASC, MC, IC, DSC",
+        "antiscia_stelliums": "Multiple antiscia points activating same natal area"
+      },
+      "orb_standards": {
+        "exact_antiscion": "Same degree in antiscia sign = strongest connection",
+        "tight_orb": "±1° = strong influence",
+        "moderate_orb": "±2° = noticeable influence",
+        "wide_orb": "±3° = subtle influence",
+        "angular_contacts": "±1° maximum for meaningful connection"
+      },
+      "sign_pair_correspondences": [
+        {"aries": "virgo", "meaning": "Action meets analysis"},
+        {"taurus": "leo", "meaning": "Stability meets creativity"},
+        {"gemini": "cancer", "meaning": "Communication meets emotion"},
+        {"cancer": "gemini", "meaning": "Emotion meets communication"},
+        {"leo": "taurus", "meaning": "Creativity meets stability"},
+        {"virgo": "aries", "meaning": "Analysis meets action"},
+        {"libra": "pisces", "meaning": "Harmony meets transcendence"},
+        {"scorpio": "aquarius", "meaning": "Depth meets detachment"},
+        {"sagittarius": "capricorn", "meaning": "Expansion meets structure"},
+        {"capricorn": "sagittarius", "meaning": "Structure meets expansion"},
+        {"aquarius": "scorpio", "meaning": "Detachment meets depth"},
+        {"pisces": "libra", "meaning": "Transcendence meets harmony"}
+      ]
+    },
+    
+    "ii_interpretation_phase": {
+      "objective": "Understand hidden attractions, unconscious patterns, and shadow connections",
+      "antiscion_relationship_archetypes": {
+        "hidden_harmony_patterns": [
+          "Secret Understanding: Unspoken comprehension between partners",
+          "Shadow Support: Unconscious encouragement and backing",
+          "Mirror Selves: Reflecting each other's hidden qualities",
+          "Complementary Opposites: Balancing through hidden symmetry",
+          "Karmic Recognition: Feeling of past-life familiarity"
+        ],
+        "unconscious_conflict_patterns": [
+          "Shadow Projection: Projecting disowned qualities onto partner",
+          "Hidden Resentment: Unexpressed tensions and grudges",
+          "Secret Competition: Unconscious rivalry or jealousy",
+          "Mirror Wounds: Triggering each other's hidden vulnerabilities",
+          "Mysterious Tension: Unexplainable friction or discomfort"
+        ]
+      },
+      "planetary_antiscion_interpretations": {
+        "sun_antiscion_contacts": {
+          "sun_conjunct_partner_antiscion": "Hidden recognition of each other's essence",
+          "sun_opposite_partner_contra_antiscion": "Shadow projections of identity",
+          "sun_antiscia_to_partner_sun": "Soul-level recognition, past-life connection",
+          "sun_antiscia_to_partner_moon": "Hidden emotional understanding"
+        },
+        "moon_antiscion_contacts": {
+          "moon_conjunct_partner_antiscion": "Unconscious emotional attunement",
+          "moon_antiscia_to_partner_venus": "Secret emotional attraction",
+          "moon_antiscia_to_partner_mars": "Hidden emotional triggers",
+          "moon_antiscia_to_partner_saturn": "Unexpressed emotional restrictions"
+        },
+        "venus_mars_antiscion_contacts": {
+          "venus_conjunct_partner_mars_antiscion": "Secret sexual attraction",
+          "mars_conjunct_partner_venus_antiscion": "Hidden pursuit dynamic",
+          "venus_antiscia_to_partner_venus": "Unexpressed aesthetic harmony",
+          "mars_antiscia_to_partner_mars": "Unconscious competition or energy"
+        }
+      },
+      "jimmy_specific_antiscia_considerations": {
+        "jimmy_sun_antiscia": "20° Aries → 160° = 10° Virgo",
+        "interpretation": "Partners with planets at 10° Virgo will have hidden soul recognition with Jimmy's core identity",
+        "jimmy_venus_antiscia": "4° Pisces → 176° = 26° Virgo",
+        "interpretation": "Partners with planets at 26° Virgo will have secret aesthetic/romantic harmony with Jimmy",
+        "jimmy_moon_antiscia": "10° Sagittarius → 170° = 20° Gemini",
+        "interpretation": "Partners with planets at 20° Gemini will have unconscious emotional attunement with Jimmy"
+      }
+    },
+    
+    "iii_strength_calculation": {
+      "objective": "Measure intensity and influence of hidden connections",
+      "weighted_scoring_system": {
+        "section_a_direct_contacts": {
+          "max_points": 40,
+          "scoring": {
+            "sun_moon_antiscion_conjunctions": "±1°: +8 points each",
+            "venus_mars_antiscion_conjunctions": "±1°: +7 points each",
+            "personal_planet_antiscia": "±1°: +5 each (Mercury, Jupiter, Saturn)",
+            "outer_planet_antiscia": "±2°: +4 each (Uranus, Neptune, Pluto)",
+            "angle_antiscia": "ASC/MC to antiscion = +6 each",
+            "vertex_antiscia": "±1°: +5 points",
+            "multiple_antiscia_to_same_point": "+3 per additional"
+          }
+        },
+        "section_b_mutual_contacts": {
+          "max_points": 30,
+          "scoring": {
+            "mutual_antiscia": "both directions: +6 per pair",
+            "antiscia_contra_antiscion_contacts": "±1°: +5 each",
+            "antiscia_midpoint_activations": "+4 each",
+            "antiscia_completing_natal_pattern": "+5 points",
+            "antiscia_mirror_degrees": "same degree in antiscia signs: +4 points",
+            "antiscia_to_partner_lunar_nodes": "+5 points"
+          }
+        },
+        "section_c_house_angular_strength": {
+          "max_points": 20,
+          "scoring": {
+            "antiscion_in_angular_houses": "1,4,7,10: +4 each",
+            "antiscion_conjunct_house_cusp": "±2°: +3 each",
+            "multiple_antiscia_in_same_house": "+2 per additional",
+            "antiscia_stellium": "3+ points in house: +5 points",
+            "antiscia_on_partner_sun_moon_ascendant": "+4 additional"
+          }
+        },
+        "section_d_pattern_integration": {
+          "max_points": 10,
+          "scoring": {
+            "antiscia_forming_aspect_patterns": "+3 per pattern",
+            "antiscia_with_fixed_stars": "±1°: +2 each",
+            "antiscia_activated_by_progressions": "+3 points",
+            "antiscia_in_composite_chart": "+2 points",
+            "antiscia_in_davison_chart": "+2 points"
+          }
+        }
+      },
+      "strength_multipliers": {
+        "exact_degree_match": "Same degree in antiscia sign = ×1.5",
+        "angular_antiscia": "On Asc, MC, IC, DSC = ×1.3",
+        "mutual_antiscia": "Both directions active = ×1.4",
+        "multiple_contacts_to_same_point": "3+ connections = ×1.2",
+        "antiscia_to_sensitive_points": "Nodes, Vertex, Part of Fortune = ×1.1"
+      },
+      "overall_influence_scale": {
+        "75_plus_points": "POWERFUL HIDDEN CONNECTION - Strong antiscia patterns with significant unconscious influence",
+        "60_74_points": "SIGNIFICANT SHADOW BOND - Clear antiscia themes with noticeable hidden dynamics",
+        "45_59_points": "MODERATE UNCONSCIOUS LINK - Some antiscia patterns affecting relationship subtly",
+        "30_44_points": "SUBTLE BACKGROUND INFLUENCE - Minimal antiscia activity with subtle effects",
+        "under_30_points": "MINIMAL ANTISCIA ACTIVATION - Few or weak antiscia connections"
+      }
+    },
+    
+    "iv_specific_patterns_analysis": {
+      "soul_recognition_patterns": {
+        "sun_moon_antiscia_recognition": {
+          "sun_antiscia_to_partner_moon": "Hidden emotional understanding",
+          "moon_antiscia_to_partner_sun": "Unconscious recognition of essence",
+          "both_directions_active": "Strong soulmate recognition",
+          "with_venus_mars_antiscia": "Romantic soul connection"
+        },
+        "vertex_antiscia_fate_patterns": {
+          "vertex_antiscia_to_partner_personal_planet": "Fated meeting quality",
+          "partner_vertex_on_your_antiscion": "Destined to trigger growth",
+          "mutual_vertex_antiscia": "Powerful karmic connection",
+          "vertex_antiscia_to_sun_moon": "Life-changing relationship"
+        }
+      },
+      "shadow_integration_patterns": {
+        "antiscia_mirror_patterns": {
+          "planets_in_antiscia_signs": "Complementary shadow qualities",
+          "mutual_antiscia_same_degree": "Mirror soul connection",
+          "antiscia_completing_each_other_charts": "Wholeness through relationship",
+          "contra_antiscion_activating_wounds": "Shadow work triggers"
+        },
+        "7th_house_antiscia_patterns": {
+          "antiscion_in_partner_7th_house": "Hidden partnership dynamics",
+          "partner_antiscion_in_your_7th": "Unconscious relationship needs",
+          "7th_house_ruler_antiscia_contacts": "Secret marriage or commitment themes",
+          "antiscia_to_descendant": "Hidden attraction or repulsion factors"
+        }
+      },
+      "karmic_antiscia_patterns": {
+        "saturn_antiscia_karma": {
+          "saturn_antiscia_to_partner_sun_moon": "Karmic responsibility",
+          "partner_saturn_on_your_antiscion": "Past-life lessons",
+          "saturn_antiscia_to_nodes": "Evolutionary work through relationship",
+          "mutual_saturn_antiscia": "Shared karmic obligations"
+        },
+        "south_node_antiscia_patterns": {
+          "south_node_antiscia_contacts": "Past-life patterns resurfacing",
+          "antiscia_to_partner_south_node": "Unconscious familiarity",
+          "south_node_antiscia_to_venus_mars": "Past-life romantic connections",
+          "antiscia_activating_nodal_axis": "Karmic relationship purpose"
+        }
+      }
+    },
+    
+    "v_practical_application_template": {
+      "template_for_use": {
+        "primary_hidden_connections": {
+          "strongest_antiscia": "[Person A's ___ antiscion conjunct Person B's ___]",
+          "mutual_antiscia": "[list mutual connections]",
+          "vertex_antiscia": "[Vertex connections]",
+          "angular_antiscia": "[Angle connections]"
+        },
+        "unconscious_relationship_dynamics": {
+          "hidden_attractions": "[Unexplained magnetic pulls]",
+          "shadow_projections": "[Qualities projected onto each other]",
+          "unexpressed_understandings": "[Things understood without words]",
+          "secret_tensions": "[Unexplained friction points]"
+        },
+        "soul_recognition_assessment": {
+          "soulmate_indicators": "[Antiscia pointing to past-life connections]",
+          "past_life_connections": "[Specific karmic patterns]",
+          "mirror_qualities": "[Reflected shadow qualities]",
+          "evolutionary_purpose": "[Growth opportunities through relationship]"
+        },
+        "integration_recommendations": {
+          "areas_for_consciousness": "[What needs bringing to light]",
+          "shadow_work_opportunities": "[Projections to integrate]",
+          "hidden_support_utilization": "[Unconscious support to acknowledge]",
+          "projection_recognition_points": "[Where projections likely occur]"
+        },
+        "strength_assessment_worksheet": {
+          "direct_contacts": "___/40",
+          "mutual_contacts": "___/30",
+          "house_angular": "___/20",
+          "pattern_integration": "___/10",
+          "total": "___/100",
+          "hidden_influence_level": "[ ] Powerful [ ] Significant [ ] Moderate [ ] Subtle [ ] Minimal"
+        }
+      }
+    },
+    
+    "vi_integration_with_existing_framework": {
+      "how_antiscia_complements_traditional_analysis": {
+        "with_natal_chart_rubric": "Adds hidden dimension to core identity analysis",
+        "with_synastry_analysis": "Reveals unconscious attractions beyond visible aspects",
+        "with_composite_charts": "Shows hidden relationship entity dynamics",
+        "with_timing_techniques": "Predicts activation of shadow patterns"
+      },
+      "three_layer_relationship_analysis": {
+        "layer_1": "Traditional Synastry: Conscious, visible connections",
+        "layer_2": "Antiscia Synastry: Hidden, unconscious connections",
+        "layer_3": "Composite/Davison: Relationship entity itself",
+        "synthesis_approach": "How all layers interact and modify each other"
+      },
+      "jimmy_s_antiscia_signatures_for_relationship_analysis": {
+        "calculated_antiscia_points": {
+          "sun": "20° Aries → 10° Virgo",
+          "moon": "10° Sagittarius → 20° Gemini",
+          "mercury": "28° Pisces → 22° Virgo",
+          "venus": "4° Pisces → 26° Virgo",
+          "mars": "24° Gemini → 6° Cancer",
+          "jupiter": "7° Pisces → 23° Virgo",
+          "saturn": "29° Gemini → 1° Cancer",
+          "uranus": "25° Libra → 5° Taurus",
+          "neptune": "9° Sagittarius → 21° Gemini",
+          "pluto": "5° Libra → 25° Aries",
+          "chiron": "20° Aries → 10° Virgo",
+          "north_node": "21° Sagittarius → 9° Gemini"
+        },
+        "key_relationship_indicators": {
+          "sun_chiron_same_antiscia": "10° Virgo - Partners activate both identity and healing",
+          "moon_neptune_antiscia_convergence": "20-21° Gemini - Emotional/spiritual mirroring",
+          "venus_jupiter_virgo_antiscia": "23-26° Virgo - Romantic/spiritual expansion through service",
+          "mars_saturn_cancer_antiscia": "1-6° Cancer - Action/discipline through emotional security"
+        }
+      }
+    },
+    
+    "vii_ethical_implementation_guidelines": {
+      "calculation_accuracy_requirements": [
+        "Use true planetary positions, not mean",
+        "Maintain house system consistency",
+        "Consider antiscia for birth time rectification",
+        "Note: Antiscia are zodiac-based, not location-dependent"
+      ],
+      "interpretation_ethics": {
+        "shadow_work_sensitivity": "Handle unconscious material with care",
+        "determinism_caution": "Antiscia show patterns, not fixed fate",
+        "client_readiness_assessment": "Evaluate readiness for shadow material",
+        "empowerment_focus": "Use for growth, not limitation"
+      },
+      "therapeutic_applications": [
+        "Projection Recognition: Identifying antiscia projections",
+        "Shadow Integration: Working with mirrored qualities",
+        "Unconscious Pattern Breaking: Bringing antiscia patterns to light",
+        "Soul Purpose Alignment: Using antiscia for evolutionary growth"
+      ]
+    },
+    
+    "framework_readiness_assessment": {
+      "current_status": "ANTISCIA CALCULATION READY - Partner data required",
+      "jimmy_data_completeness": "100% - All planetary positions available",
+      "partner_data_requirements": [
+        "Birth date, time, location",
+        "Planetary positions",
+        "House cusps (if available)",
+        "Angles (ASC, MC if available)"
+      ],
+      "quick_start_guide": [
+        "1. Calculate Jimmy's antiscia points using formula: 180° - longitude",
+        "2. Obtain partner's natal planetary positions",
+        "3. Check for conjunctions between partner's planets and Jimmy's antiscia (±2°)",
+        "4. Check for conjunctions between Jimmy's planets and partner's antiscia",
+        "5. Score according to weighted system",
+        "6. Interpret using archetype patterns"
+      ]
+    }
+  }
+}

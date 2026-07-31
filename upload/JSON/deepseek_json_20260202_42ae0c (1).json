@@ -1,0 +1,660 @@
+{
+  "request": {
+    "id": "req_abc123xyz789",
+    "timestamp": "2024-01-15T10:30:15.123456Z",
+    "method": "GET",
+    "endpoint": "/api/v1/users/12345",
+    "full_url": "https://api.example.com/api/v1/users/12345?include=profile,settings,history&expand=all",
+    "headers": {
+      "accept": "application/json",
+      "accept-encoding": "gzip, deflate, br",
+      "accept-language": "en-US,en;q=0.9",
+      "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+      "cache-control": "no-cache",
+      "connection": "keep-alive",
+      "content-type": "application/json",
+      "cookie": "session=abc123; theme=dark",
+      "host": "api.example.com",
+      "origin": "https://app.example.com",
+      "pragma": "no-cache",
+      "referer": "https://app.example.com/dashboard",
+      "sec-ch-ua": "\"Google Chrome\";v=\"119\", \"Chromium\";v=\"119\", \"Not?A_Brand\";v=\"24\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "sec-fetch-dest": "empty",
+      "sec-fetch-mode": "cors",
+      "sec-fetch-site": "same-site",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+      "x-forwarded-for": "203.0.113.1",
+      "x-forwarded-proto": "https",
+      "x-real-ip": "203.0.113.1",
+      "x-request-id": "req_abc123xyz789",
+      "x-requested-with": "XMLHttpRequest",
+      "x-correlation-id": "corr_456def",
+      "x-api-version": "v1",
+      "x-client-id": "web_app_v2"
+    },
+    "query_parameters": {
+      "include": ["profile", "settings", "history"],
+      "expand": "all",
+      "format": "verbose",
+      "debug": "true",
+      "show_metadata": "true",
+      "show_permissions": "true",
+      "show_audit": "true"
+    },
+    "body": null,
+    "client_info": {
+      "ip_address": "203.0.113.1",
+      "user_agent": {
+        "browser": "Chrome",
+        "version": "119.0.0.0",
+        "os": "macOS 10.15.7",
+        "device": "Desktop",
+        "engine": "Blink",
+        "platform": "Apple Mac"
+      },
+      "geolocation": {
+        "country": "US",
+        "region": "California",
+        "city": "San Francisco",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "timezone": "America/Los_Angeles"
+      },
+      "network": {
+        "asn": "AS15169",
+        "organization": "Google LLC",
+        "isp": "Google Fiber",
+        "proxy": false,
+        "vpn": false,
+        "tor": false
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "status_text": "OK",
+    "headers": {
+      "access-control-allow-credentials": "true",
+      "access-control-allow-origin": "https://app.example.com",
+      "access-control-expose-headers": "X-Request-ID, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset",
+      "cache-control": "private, no-cache, no-store, must-revalidate",
+      "content-encoding": "gzip",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Mon, 15 Jan 2024 10:30:15 GMT",
+      "etag": "W/\"abc123def456\"",
+      "expires": "0",
+      "pragma": "no-cache",
+      "server": "nginx/1.18.0 + Phusion Passenger 6.0.15",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "vary": "Accept-Encoding, Origin",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY",
+      "x-request-id": "req_abc123xyz789",
+      "x-response-time": "45.2ms",
+      "x-correlation-id": "corr_456def",
+      "x-powered-by": "Express",
+      "x-rate-limit-limit": "1000",
+      "x-rate-limit-remaining": "997",
+      "x-rate-limit-reset": "1705318215",
+      "x-api-version": "v1",
+      "x-cache-status": "MISS",
+      "x-cache-key": "user:12345:expand:all",
+      "x-database-queries": "7",
+      "x-redis-hits": "3",
+      "x-redis-misses": "1"
+    },
+    "data": {
+      "user": {
+        "id": 12345,
+        "uuid": "550e8400-e29b-41d4-a716-446655440000",
+        "external_id": "ext_789xyz",
+        "username": "johndoe",
+        "email": "john.doe@example.com",
+        "email_verified": true,
+        "email_verified_at": "2024-01-10T08:15:30Z",
+        "phone": "+1234567890",
+        "phone_verified": true,
+        "phone_verified_at": "2024-01-10T08:20:15Z",
+        "profile": {
+          "first_name": "John",
+          "middle_name": "Michael",
+          "last_name": "Doe",
+          "full_name": "John Michael Doe",
+          "display_name": "John D.",
+          "title": "Senior Developer",
+          "company": "Tech Corp Inc.",
+          "department": "Engineering",
+          "team": "Backend Services",
+          "avatar_url": "https://cdn.example.com/avatars/12345.jpg",
+          "cover_url": "https://cdn.example.com/covers/12345.jpg",
+          "bio": "Senior backend developer with 10+ years experience in distributed systems.",
+          "location": {
+            "address": "123 Main St",
+            "city": "San Francisco",
+            "state": "CA",
+            "country": "United States",
+            "postal_code": "94105",
+            "timezone": "America/Los_Angeles",
+            "locale": "en-US",
+            "coordinates": {
+              "latitude": 37.7749,
+              "longitude": -122.4194
+            }
+          },
+          "social": {
+            "twitter": "@johndoe",
+            "github": "johndoe",
+            "linkedin": "in/johndoe",
+            "website": "https://johndoe.dev"
+          },
+          "preferences": {
+            "theme": "dark",
+            "language": "en",
+            "time_format": "12h",
+            "date_format": "MM/DD/YYYY",
+            "week_start": "sunday",
+            "notifications": {
+              "email": true,
+              "push": true,
+              "sms": false,
+              "desktop": true,
+              "frequency": "realtime"
+            },
+            "privacy": {
+              "profile_visibility": "public",
+              "email_visibility": "private",
+              "online_status": "visible",
+              "activity_status": "friends_only",
+              "search_indexing": true
+            }
+          }
+        },
+        "settings": {
+          "account": {
+            "two_factor_enabled": true,
+            "two_factor_method": "authenticator",
+            "two_factor_enabled_at": "2024-01-10T09:00:00Z",
+            "backup_codes": 8,
+            "recovery_email": "john.backup@example.com",
+            "security_questions": 3,
+            "login_alerts": true,
+            "suspicious_activity_alerts": true,
+            "session_management": {
+              "max_sessions": 10,
+              "auto_logout": 7200,
+              "inactive_timeout": 1800,
+              "session_timeout": 2592000
+            }
+          },
+          "billing": {
+            "plan": "pro",
+            "plan_id": "plan_pro_monthly",
+            "billing_cycle": "monthly",
+            "price": 29.99,
+            "currency": "USD",
+            "next_billing_date": "2024-02-15T00:00:00Z",
+            "payment_method": {
+              "type": "credit_card",
+              "last4": "4242",
+              "brand": "visa",
+              "exp_month": 12,
+              "exp_year": 2025,
+              "country": "US"
+            },
+            "invoices": [
+              {
+                "id": "inv_123",
+                "amount": 29.99,
+                "currency": "USD",
+                "status": "paid",
+                "date": "2024-01-15T00:00:00Z",
+                "pdf_url": "https://billing.example.com/invoices/123.pdf"
+              }
+            ]
+          }
+        },
+        "subscriptions": [
+          {
+            "id": "sub_abc123",
+            "product": "api_access",
+            "plan": "enterprise",
+            "status": "active",
+            "current_period_start": "2024-01-01T00:00:00Z",
+            "current_period_end": "2024-01-31T23:59:59Z",
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "created_at": "2023-12-01T10:00:00Z",
+            "trial_start": null,
+            "trial_end": null,
+            "features": [
+              "api_rate_limit_10000",
+              "priority_support",
+              "custom_domains",
+              "advanced_analytics",
+              "webhooks",
+              "sso"
+            ]
+          }
+        ],
+        "roles": [
+          {
+            "id": 1,
+            "name": "admin",
+            "description": "Administrator with full access",
+            "permissions": [
+              "user.create",
+              "user.read",
+              "user.update",
+              "user.delete",
+              "billing.view",
+              "billing.manage",
+              "settings.manage",
+              "api_keys.manage",
+              "audit_logs.view"
+            ],
+            "inherited_from": null,
+            "assigned_at": "2024-01-01T09:00:00Z",
+            "assigned_by": "system"
+          }
+        ],
+        "permissions": [
+          "dashboard.view",
+          "profile.view",
+          "profile.edit",
+          "settings.view",
+          "settings.edit",
+          "billing.view",
+          "billing.manage",
+          "api_keys.view",
+          "api_keys.create",
+          "api_keys.delete",
+          "audit_logs.view.self",
+          "notifications.view",
+          "notifications.manage"
+        ],
+        "api_keys": [
+          {
+            "id": "key_xyz789",
+            "name": "Production API Key",
+            "prefix": "sk_live_xyz",
+            "last4": "7890",
+            "created_at": "2024-01-05T14:30:00Z",
+            "last_used_at": "2024-01-15T10:15:30Z",
+            "last_used_ip": "203.0.113.1",
+            "rate_limit": 1000,
+            "rate_limit_period": "hour",
+            "permissions": ["read", "write"],
+            "expires_at": "2025-01-05T14:30:00Z",
+            "status": "active"
+          }
+        ],
+        "sessions": [
+          {
+            "id": "sess_abc456",
+            "ip_address": "203.0.113.1",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+            "location": "San Francisco, US",
+            "device": {
+              "type": "desktop",
+              "os": "macOS",
+              "browser": "Chrome",
+              "version": "119.0.0.0"
+            },
+            "created_at": "2024-01-15T10:00:00Z",
+            "last_activity_at": "2024-01-15T10:30:00Z",
+            "expires_at": "2024-01-15T12:00:00Z",
+            "is_current": true,
+            "status": "active"
+          }
+        ],
+        "audit_logs": [
+          {
+            "id": "audit_123",
+            "action": "user.login",
+            "subject_type": "user",
+            "subject_id": 12345,
+            "causer_type": "user",
+            "causer_id": 12345,
+            "description": "User logged in successfully",
+            "properties": {
+              "ip_address": "203.0.113.1",
+              "user_agent": "Mozilla/5.0...",
+              "method": "password",
+              "two_factor": true
+            },
+            "timestamp": "2024-01-15T10:00:00Z",
+            "batch_uuid": "batch_abc123"
+          }
+        ],
+        "statistics": {
+          "login_count": 156,
+          "last_login": "2024-01-15T10:00:00Z",
+          "failed_login_attempts": 3,
+          "password_changed_at": "2024-01-01T00:00:00Z",
+          "account_age_days": 365,
+          "api_calls_today": 1245,
+          "api_calls_total": 456789,
+          "storage_used_mb": 245.5,
+          "storage_limit_mb": 1024,
+          "bandwidth_used_mb": 1250,
+          "bandwidth_limit_mb": 10000
+        },
+        "metadata": {
+          "created_at": "2023-01-15T08:00:00Z",
+          "created_by": "signup_form",
+          "created_ip": "198.51.100.1",
+          "updated_at": "2024-01-15T10:25:00Z",
+          "updated_by": "user_self",
+          "updated_ip": "203.0.113.1",
+          "deleted_at": null,
+          "deleted_by": null,
+          "version": 45,
+          "revision": "rev_abc123def456",
+          "tags": ["active", "pro_user", "early_adopter", "beta_tester"],
+          "custom_fields": {
+            "source": "website_referral",
+            "campaign": "winter_2023",
+            "sales_rep": "rep_jane",
+            "onboarding_completed": true,
+            "nps_score": 9,
+            "customer_tier": "platinum"
+          }
+        }
+      }
+    }
+  },
+  "performance": {
+    "total_processing_time_ms": 45.2,
+    "breakdown": {
+      "authentication": 2.1,
+      "authorization": 1.5,
+      "database": {
+        "total": 28.3,
+        "queries": [
+          {
+            "sql": "SELECT * FROM users WHERE id = ?",
+            "time_ms": 1.2,
+            "rows": 1,
+            "explain": {
+              "select_type": "SIMPLE",
+              "table": "users",
+              "type": "const",
+              "possible_keys": "PRIMARY",
+              "key": "PRIMARY",
+              "key_len": "8",
+              "ref": "const",
+              "rows": 1,
+              "filtered": 100,
+              "extra": null
+            }
+          },
+          {
+            "sql": "SELECT * FROM profiles WHERE user_id = ?",
+            "time_ms": 0.8,
+            "rows": 1
+          }
+        ],
+        "cache_hits": 3,
+        "cache_misses": 1,
+        "redis_time": 5.2
+      },
+      "business_logic": 8.4,
+      "serialization": 4.7,
+      "validation": 0.2
+    },
+    "memory_usage": {
+      "peak_memory_mb": 45.2,
+      "current_memory_mb": 32.1,
+      "memory_limit_mb": 128
+    },
+    "gc_statistics": {
+      "collections": 2,
+      "total_time_ms": 1.5
+    }
+  },
+  "infrastructure": {
+    "server": {
+      "hostname": "api-server-05",
+      "instance_id": "i-0a1b2c3d4e5f6g7h8",
+      "region": "us-west-2",
+      "availability_zone": "us-west-2a",
+      "instance_type": "t3.large",
+      "ip_address": "10.0.1.5",
+      "launch_time": "2024-01-01T00:00:00Z"
+    },
+    "service": {
+      "name": "user-service",
+      "version": "v2.1.5",
+      "commit_hash": "a1b2c3d4e5f6g7h8i9j0",
+      "build_timestamp": "2024-01-14T20:00:00Z",
+      "deployment_id": "deploy_123456",
+      "environment": "production",
+      "pod_name": "user-service-7d5f8c9b6-abc12"
+    },
+    "dependencies": {
+      "database": {
+        "host": "db-cluster-ro.node.us-west-2.rds.amazonaws.com",
+        "port": 3306,
+        "database": "app_production",
+        "connection_id": 456789,
+        "server_version": "8.0.28"
+      },
+      "cache": {
+        "host": "redis-cluster.abc123.0001.usw2.cache.amazonaws.com",
+        "port": 6379,
+        "cluster_mode": true,
+        "node_role": "primary"
+      },
+      "message_queue": {
+        "host": "sqs.us-west-2.amazonaws.com",
+        "queue_name": "user-events-prod"
+      }
+    }
+  },
+  "monitoring": {
+    "metrics": {
+      "request_rate": 125.5,
+      "error_rate": 0.02,
+      "p95_latency_ms": 68.4,
+      "p99_latency_ms": 125.8,
+      "cpu_utilization": 45.2,
+      "memory_utilization": 65.8,
+      "database_connections": 45,
+      "cache_hit_rate": 0.92
+    },
+    "alerts": [],
+    "health": {
+      "status": "healthy",
+      "checks": [
+        {
+          "name": "database",
+          "status": "healthy",
+          "response_time_ms": 12.5
+        },
+        {
+          "name": "cache",
+          "status": "healthy",
+          "response_time_ms": 1.2
+        },
+        {
+          "name": "external_api",
+          "status": "healthy",
+          "response_time_ms": 45.8
+        }
+      ]
+    }
+  },
+  "tracing": {
+    "trace_id": "00-0af7651916cd43dd8448eb211c80319c-b7ad6b7169203331-01",
+    "span_id": "b7ad6b7169203331",
+    "parent_span_id": null,
+    "trace_flags": "01",
+    "is_sampled": true,
+    "spans": [
+      {
+        "name": "http.request",
+        "span_id": "b7ad6b7169203331",
+        "parent_span_id": null,
+        "start_time": "2024-01-15T10:30:15.000000Z",
+        "end_time": "2024-01-15T10:30:15.045200Z",
+        "attributes": {
+          "http.method": "GET",
+          "http.route": "/api/v1/users/:id",
+          "http.status_code": 200
+        }
+      }
+    ]
+  },
+  "security": {
+    "authentication": {
+      "method": "jwt",
+      "token_type": "bearer",
+      "token_issuer": "auth.example.com",
+      "token_audience": "api.example.com",
+      "token_expiry": "2024-01-15T11:30:15Z",
+      "scopes": ["user:read", "user:write", "profile:read"],
+      "claims": {
+        "sub": "12345",
+        "iss": "auth.example.com",
+        "aud": "api.example.com",
+        "exp": 1705318215,
+        "iat": 1705314615,
+        "jti": "jwt_xyz789",
+        "scope": "user:read user:write profile:read",
+        "roles": ["admin", "user"],
+        "permissions": ["dashboard.view", "profile.edit"]
+      }
+    },
+    "authorization": {
+      "required_permissions": ["user:read"],
+      "granted_permissions": ["user:read", "user:write", "profile:read"],
+      "missing_permissions": [],
+      "is_authorized": true,
+      "policy_evaluations": [
+        {
+          "policy_name": "user-access-policy",
+          "decision": "allow",
+          "reason": "User owns the resource"
+        }
+      ]
+    },
+    "audit": {
+      "audited": true,
+      "audit_id": "audit_456",
+      "sensitive_data_masked": true,
+      "pii_redacted": true,
+      "compliance": {
+        "gdpr": {
+          "data_subject_rights_applied": true,
+          "legal_basis": "consent",
+          "purpose_limitation": "account_management"
+        },
+        "ccpa": {
+          "opt_out_applied": false,
+          "do_not_sell": false
+        },
+        "hipaa": {
+          "phi_accessed": false,
+          "authorization_required": false
+        }
+      }
+    }
+  },
+  "extensions": {
+    "experimental_features": {
+      "new_profile_layout": true,
+      "advanced_analytics": false,
+      "ai_suggestions": true
+    },
+    "debug_info": {
+      "query_plans": [
+        {
+          "query": "SELECT * FROM users WHERE id = ?",
+          "plan": "Using index PRIMARY"
+        }
+      ],
+      "cache_keys": [
+        "user:12345:full",
+        "user:12345:profile",
+        "user:12345:settings"
+      ],
+      "loaded_models": ["User", "Profile", "Settings", "Role", "Permission"],
+      "eager_loaded": true,
+      "n_plus_one_queries": 0,
+      "duplicate_queries": 0
+    },
+    "deprecations": [],
+    "warnings": [
+      {
+        "code": "API_DEPRECATION_NOTICE",
+        "message": "This endpoint will be deprecated in version 3.0. Use /api/v2/users/{id} instead.",
+        "deprecation_date": "2024-07-01T00:00:00Z",
+        "sunset_date": "2024-12-31T23:59:59Z",
+        "link": "https://docs.example.com/api/v2/users"
+      }
+    ],
+    "notices": [
+      {
+        "type": "maintenance",
+        "message": "Scheduled maintenance on 2024-01-20 02:00-04:00 UTC",
+        "start_time": "2024-01-20T02:00:00Z",
+        "end_time": "2024-01-20T04:00:00Z",
+        "impact": "minimal"
+      }
+    ]
+  },
+  "links": {
+    "self": "https://api.example.com/api/v1/users/12345?include=profile,settings,history&expand=all",
+    "related": {
+      "profile": "https://api.example.com/api/v1/users/12345/profile",
+      "settings": "https://api.example.com/api/v1/users/12345/settings",
+      "sessions": "https://api.example.com/api/v1/users/12345/sessions",
+      "audit_logs": "https://api.example.com/api/v1/users/12345/audit-logs",
+      "api_keys": "https://api.example.com/api/v1/users/12345/api-keys",
+      "subscriptions": "https://api.example.com/api/v1/users/12345/subscriptions"
+    },
+    "actions": {
+      "update": {
+        "method": "PUT",
+        "href": "https://api.example.com/api/v1/users/12345",
+        "schema": "https://api.example.com/schemas/user-update.json"
+      },
+      "delete": {
+        "method": "DELETE",
+        "href": "https://api.example.com/api/v1/users/12345",
+        "confirmation_required": true
+      },
+      "disable": {
+        "method": "POST",
+        "href": "https://api.example.com/api/v1/users/12345/disable"
+      }
+    },
+    "pagination": null
+  },
+  "meta": {
+    "api_version": "v1",
+    "schema_version": "2024-01-01",
+    "documentation": "https://docs.example.com/api/v1/users#get-user",
+    "terms_of_service": "https://example.com/terms",
+    "privacy_policy": "https://example.com/privacy",
+    "support": "https://support.example.com",
+    "status_page": "https://status.example.com",
+    "rate_limiting": {
+      "limit": 1000,
+      "remaining": 997,
+      "reset": 1705318215,
+      "policy": "https://docs.example.com/rate-limiting"
+    },
+    "cost": {
+      "request_units": 5,
+      "unit_cost_usd": 0.0001,
+      "estimated_cost_usd": 0.0005
+    },
+    "generated_at": "2024-01-15T10:30:15.123456Z",
+    "generation_time_ms": 45.2,
+    "request_id": "req_abc123xyz789",
+    "correlation_id": "corr_456def"
+  }
+}

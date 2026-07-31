@@ -1,0 +1,520 @@
+{
+  "delineation_framework": {
+    "metadata": {
+      "version": "2.0",
+      "description": "Comprehensive astrological delineation framework synthesized from Philip M. Graves' articles on Astrolearn (2002–2023). It integrates traditional and modern techniques with a rational, empirical approach.",
+      "source_articles": [
+        "Natal Astrology 1–4",
+        "Houses and Angles 1–4",
+        "Aspects 1–3",
+        "Rulership and Dignities 1–3",
+        "Zodiac Signs 1–4",
+        "Planetary Influence 1",
+        "Celestial Bodies 1–2",
+        "Asteroids",
+        "Lilith, Chiron and Centaurs",
+        "Lunar Nodes",
+        "Prenatal Eclipses",
+        "Predictive Astrology 1–2",
+        "Relationship Astrology 1–3",
+        "Calculation",
+        "Arabic Parts and Greek Lots 1–2"
+      ]
+    },
+    "core_principles": {
+      "philosophy": {
+        "causality": "Astronomical conditions at birth are real causal agents influencing personality and life events. The simplest explanation (direct causation) is preferred over purely symbolic or acausal models.",
+        "factors": [
+          "Sign placements of all celestial bodies and points",
+          "House placements and cusps",
+          "Aspects (angular relationships)",
+          "Essential and accidental dignities",
+          "Dispositorship connections",
+          "Chart patterns"
+        ],
+        "synthesis": "Read each house systematically (see Houses/Angles 3), weigh all factors, integrate through intuitive synthesis."
+      },
+      "chart_patterns": {
+        "bowl": "All planets within 180°; self‑contained, focused life; leading planet shows focus.",
+        "bucket": "One planet opposite the bowl; singleton indicates an overriding goal.",
+        "bundle": "All within 120°; narrow focus, inhibition.",
+        "locomotive": "Within 240°; ambition, drive; leading planet shows direction.",
+        "seesaw": "Two opposing clusters; conflicting perspectives, indecision.",
+        "splash": "Scattered, no two consecutive empty houses; multiple interests, risk of superficiality.",
+        "splay": "Irregular groups with empty houses; independent, resistant to conformity."
+      }
+    },
+    "houses": {
+      "classifications": {
+        "angular": [1,4,7,10],
+        "succedent": [2,5,8,11],
+        "cadent": [3,6,9,12],
+        "personal": [1,2,3,4,5,6],
+        "social": [7,8,9,10,11,12]
+      },
+      "hemispheres": {
+        "eastern": "Self‑expression, personal will.",
+        "western": "Awareness of others, social involvement.",
+        "northern": "Personal, subjective, inward.",
+        "southern": "Impersonal, social, public."
+      },
+      "reading_steps": [
+        "General significations of the house.",
+        "Sign on cusp – modifies character.",
+        "Position of the house Lord – how and where affairs manifest.",
+        "Mutual reception with Lord’s house – links principles.",
+        "Aspects of Lord to Ascendant – strengthens/weakens.",
+        "Planets in the house – their nature, sign, aspects, dispositors.",
+        "Synthesize with the whole chart."
+      ],
+      "house_meanings": {
+        "1": "Body, appearance, early environment, persona, self‑expression.",
+        "2": "Money, possessions, values, earned income, self‑worth.",
+        "3": "Siblings, communication, short travel, intellect, local environment.",
+        "4": "Home, family, roots, early life, parents (especially father), endings.",
+        "5": "Creativity, romance, children, pleasure, speculation, self‑expression.",
+        "6": "Work, service, health, routines, employees, daily life.",
+        "7": "Partnerships, marriage, open enemies, contracts, public relations.",
+        "8": "Death, transformation, shared resources, sex, inheritance, psychological depth.",
+        "9": "Travel, higher education, philosophy, religion, law, publishing.",
+        "10": "Career, public status, reputation, authority, parent (mother).",
+        "11": "Friends, groups, hopes, humanitarian causes, income from work.",
+        "12": "Subconscious, secrets, institutions, self‑undoing, spirituality, hidden enemies."
+      }
+    },
+    "signs": {
+      "basis": "Tropical zodiac based on equinoxes and solstices; signs are 30° divisions of the ecliptic.",
+      "elements": {
+        "fire": ["Aries","Leo","Sagittarius"],
+        "earth": ["Taurus","Virgo","Capricorn"],
+        "air": ["Gemini","Libra","Aquarius"],
+        "water": ["Cancer","Scorpio","Pisces"]
+      },
+      "modes": {
+        "cardinal": ["Aries","Cancer","Libra","Capricorn"],
+        "fixed": ["Taurus","Leo","Scorpio","Aquarius"],
+        "mutable": ["Gemini","Virgo","Sagittarius","Pisces"]
+      },
+      "decanates": {
+        "first_decan (0°–9°59′)": "Pure expression; interpret with Mars.",
+        "second_decan (10°–19°59′)": "Mental expression; interpret with Mercury.",
+        "third_decan (20°–29°59′)": "Spiritual expression; interpret with Jupiter and Saturn."
+      },
+      "dwads": "2.5° subdivisions adding tertiary sign influences, indicating conditions or means of dealing with placement."
+    },
+    "planets": {
+      "traditional_planets": {
+        "Sun": "Ruler Leo, exaltation Aries, fall Libra, detriment Aquarius. Core identity, vitality, will.",
+        "Moon": "Ruler Cancer, exaltation Taurus, fall Scorpio, detriment Capricorn. Emotions, instincts, habits.",
+        "Mercury": "Ruler Gemini/Virgo, exaltation Aquarius, fall Leo, detriment Sagittarius/Pisces. Mind, communication.",
+        "Venus": "Ruler Taurus/Libra, exaltation Pisces, fall Virgo, detriment Aries/Scorpio. Love, beauty, values.",
+        "Mars": "Ruler Aries/Scorpio, exaltation Capricorn, fall Cancer, detriment Libra/Taurus. Action, energy, assertion.",
+        "Jupiter": "Ruler Sagittarius/Pisces, exaltation Cancer, fall Capricorn, detriment Gemini/Virgo. Expansion, optimism.",
+        "Saturn": "Ruler Capricorn/Aquarius, exaltation Libra, fall Aries, detriment Cancer/Leo. Structure, discipline, limitation."
+      },
+      "modern_planets": {
+        "Uranus": "Ruler Aquarius, exaltation Scorpio, fall Taurus, detriment Leo. Innovation, rebellion, change.",
+        "Neptune": "Ruler Pisces, exaltation Cancer, fall Capricorn, detriment Virgo. Illusion, spirituality, dreams.",
+        "Pluto": "Ruler Scorpio, exaltation Aries, fall Libra, detriment Taurus. Transformation, power, regeneration."
+      },
+      "asteroids": {
+        "Ceres": "Nurturing, motherhood, food, loss, agriculture, unconditional love.",
+        "Pallas": "Wisdom, creative intelligence, strategy, pattern recognition, social justice.",
+        "Vesta": "Dedication, focus, chastity, ritual, service, self‑containment.",
+        "Hygiea": "Health, hygiene, cleanliness.",
+        "Juno": "Marriage, partnership, commitment, jealousy, equality.",
+        "Psyche": "Soul‑mate connection, psychic attunement, psychological wounding.",
+        "Sappho": "Aesthetic sensitivity, deep friendship, same‑sex bonding.",
+        "Eros": "Passion, sexual attraction, vital energy."
+      },
+      "centaurs": {
+        "Chiron": "Wounded healer; bridging Saturn and Uranus. Indicates healing, teaching, confrontation with limitation.",
+        "Pholus": "Partial consciousness, sudden impulses, drug addiction, visionary capacity.",
+        "Nessus": "Deep psychological urges, vengeance, patterns from past, self‑empowerment."
+      },
+      "lunar_nodes": {
+        "North Node": "Growth direction, new karma, fated path, what to develop.",
+        "South Node": "Past life inheritance, ingrained habits, security, what to release."
+      },
+      "other_points": {
+        "Part_of_Fortune": "Lot of Fortune – material well‑being, happiness, natural flow. Calculated: diurnal = Moon – Sun + ASC; nocturnal = Sun – Moon + ASC.",
+        "Vertex": "Fated point; indicates destined role, often activated in relationships and turning points.",
+        "Black_Moon_Lilith": "Apogee of Moon’s orbit (9‑year cycle). Instinctive intelligence, unveiling illusions, unconventional relationships."
+      }
+    },
+    "aspects": {
+      "major_aspects": [
+        {"name":"Conjunction","angle":0,"orb":9,"influence":"Blends energies; powerful unity."},
+        {"name":"Opposition","angle":180,"orb":9,"influence":"Tension, polarity, awareness."},
+        {"name":"Trine","angle":120,"orb":4.5,"influence":"Harmonious flow, ease, talent."},
+        {"name":"Square","angle":90,"orb":6,"influence":"Conflict, struggle, motivation."},
+        {"name":"Sextile","angle":60,"orb":3,"influence":"Opportunity, communication, learning."}
+      ],
+      "minor_aspects": {
+        "Semisextile (30°)": "Tension requiring adjustment; attracts resources but lacks energy.",
+        "Quincunx (150°)": "Unconscious drain; fated crises; need for adjustment.",
+        "Semisquare (45°)": "Frustration, irritations; hidden obstacles.",
+        "Sesquiquadrate (135°)": "Similar to semisquare; tension requiring resolution.",
+        "Quintile (72°)": "Creative insight, specialized focus, artistry.",
+        "Septile (51.4°)": "Inspiration, fusion of form and matter; collective compulsion."
+      },
+      "parallels": {
+        "Parallel": "Same declination within 1°; acts like a conjunction, especially with antiscia.",
+        "Contraparallel": "Equal declination opposite hemispheres; acts like an opposition, especially with contra‑antiscia."
+      },
+      "aspect_patterns": {
+        "Grand Trine": "Three trines; ease, optimism, risk of stagnation.",
+        "Kite": "Grand trine with an opposition; outlet for expression.",
+        "Grand Square": "Two oppositions squaring; inner conflict, motivating.",
+        "T‑Square": "One planet square two that oppose; tension, focus on apex planet.",
+        "Yod": "Two sextiles with a quincunx; fated crises, transformation.",
+        "Stellium": "Five or more planets in one sign; intense focus."
+      },
+      "applying_vs_separating": "Applying aspects are stronger; they are building toward exactness.",
+      "dexter_vs_sinister": "Dexter (anticlockwise) = lower; sinister (clockwise) = upper; adds nuance in ancient astrology."
+    },
+    "dignities": {
+      "essential": [
+        {"type":"Domicile (Rulership)","value":5,"description":"Planet in sign it rules."},
+        {"type":"Exaltation","value":4,"description":"Planet in sign of exaltation."},
+        {"type":"Triplicity","value":3,"description":"Planet in its day/night/participating triplicity."},
+        {"type":"Term (Bounds)","value":2,"description":"Planet within its assigned degree range."},
+        {"type":"Face (Decan)","value":1,"description":"Planet in its assigned decan."}
+      ],
+      "essential_debilities": [
+        {"type":"Detriment","value":-5,"description":"Planet in sign opposite its domicile."},
+        {"type":"Fall","value":-4,"description":"Planet in sign opposite its exaltation."},
+        {"type":"Peregrine","value":-5,"description":"No essential dignity."}
+      ],
+      "triplicity_rulers": {
+        "fire": {"day":"Sun","night":"Jupiter","participating":"Saturn"},
+        "earth": {"day":"Venus","night":"Moon","participating":"Mars"},
+        "air": {"day":"Saturn","night":"Mercury","participating":"Jupiter"},
+        "water": {"day":"Venus","night":"Mars","participating":"Moon"}
+      },
+      "terms": {
+        "description": "Degree‑by‑degree bounds for each planet (Chaldean or Egyptian systems). A planet in its own term gains +2 dignity; planets in terms of benefics are enhanced, malefics debilitated."
+      },
+      "faces": {
+        "description": "Ten‑degree decans ruled by a planet in fixed order (Mars, Sun, Venus, Mercury, Moon, Saturn, Jupiter). Planet in its face gains +1 dignity."
+      },
+      "accidental": {
+        "by_house": {
+          "1st/10th or conjunct ASC/MC": 5,
+          "2nd/5th": 3,
+          "3rd": 1,
+          "4th/7th/11th": 4,
+          "9th": 2,
+          "6th/8th": -2,
+          "12th": -5
+        },
+        "by_aspect": {
+          "Cazimi (within 0°17′ of Sun)": 5,
+          "Combust (½°–8°)": -5,
+          "Under Sunbeams (8°–17°)": -4,
+          "Partile conjunct Jupiter/Venus": 5,
+          "Partile conjunct Mars/Saturn": -5,
+          "Besieged by Jupiter/Venus": 6,
+          "Besieged by Mars/Saturn": -6
+        },
+        "by_motion": {
+          "Direct": 4,
+          "Retrograde": -5,
+          "Swift": 2,
+          "Slow": -2,
+          "Oriental (for Mars, Jupiter, Saturn)": 2,
+          "Occidental (for Mars, Jupiter, Saturn)": -2,
+          "Oriental (for Moon, Mercury, Venus)": -2,
+          "Occidental (for Moon, Mercury, Venus)": 2
+        },
+        "sect_hayz": "A planet is in hayz when it meets all three sect criteria: (1) diurnal in day chart or nocturnal in night chart, (2) on appropriate side of horizon relative to Sun, (3) in masculine/feminine sign accordingly. Hayz gives +1; out of sect (none met) is debilitated."
+      }
+    },
+    "dispositorship": {
+      "definition": "The almuten (most dignified planet) of a sign/degree is the dispositor of any planet or house cusp there.",
+      "mutual_reception": "Two planets each in the other’s domicile/exaltation; they act as a linked pair, energies combined.",
+      "final_dispositor": "The planet in its own domicile reached by following a chain of dispositors; a strong focal point.",
+      "lord_of_nativity": "Usually the Lord of the Ascendant, unless a planet conjunct the Ascendant or more elevated planet qualifies. Indicates major life expression.",
+      "chart_ruler_determination": "Calculate essential and accidental dignity for all planets; the one with the highest total is often considered the chart ruler (Lord of the Geniture)."
+    },
+    "predictive_astrology": {
+      "transits": {
+        "outer_planets": "Jupiter, Saturn, Uranus, Neptune, Pluto – long‑term trends.",
+        "inner_planets": "Mercury, Venus, Mars – short‑term events.",
+        "interpretation": "Consider transiting planet, aspect type, natal point, and context. Hard aspects trigger events; soft aspects offer opportunities."
+      },
+      "secondary_progressions": {
+        "method": "One day after birth = one year of life.",
+        "key": "Progressed Sun (∼1° per year), Moon (∼13° per year), Ascendant (∼1° per year). Progressed aspects indicate inner maturation."
+      },
+      "solar_returns": {
+        "method": "Chart for exact moment Sun returns to natal position.",
+        "interpretation": "Ascendant, Sun’s house, planets on angles, and solar return planets in natal houses show year’s themes."
+      },
+      "profections": {
+        "method": "Each year of life activates a different house, starting with 1st house at birth.",
+        "interpretation": "The profected house shows main life area; its Lord is a key significator for the year."
+      },
+      "prenatal_eclipses": {
+        "method": "Last solar eclipse before birth; used in karmic astrology.",
+        "interpretation": "Sign and house show karmic lessons; accompanying lunar eclipses show instinctual responses; key planet after eclipse indicates past‑life circumstances."
+      }
+    },
+    "relationship_astrology": {
+      "objective_compatibility": {
+        "natal_factors": "Moon, Venus, Mars, Neptune, 5th/7th/8th houses and their dispositors.",
+        "shared_signs": "Count common signs among major factors; more shared signs = better mutual understanding.",
+        "elemental_constitutional_balance": "Compare weighted elemental and modal scores; complementarity can be as important as similarity."
+      },
+      "synastry": {
+        "house_overlays": "Planets of one in the other’s houses show areas of manifestation. Moon, Venus, Sun in 1st, 5th, 7th are favorable.",
+        "interplanetary_aspects": "Tighter orbs (conjunction 6°, opposition 5°, square 4.5°, trine 4°, sextile 2.7°). Venus–Mars, Moon–Venus, Sun–Moon are key. Saturn contacts provide stability or burden; Uranus contacts bring excitement or unpredictability."
+      },
+      "composite_charts": {
+        "method": "Midpoints of each pair of planets and house cusps.",
+        "interpretation": "Represents the relationship as an autonomous entity; aspects and house placements describe its dynamics."
+      },
+      "familiarity": "People are attracted to those whose sign placements resemble parents or siblings, projecting past relational patterns."
+    },
+    "delineation_methodology": {
+      "step_1": "Establish core identity (Ascendant, Sun, Moon, chart ruler).",
+      "step_2": "Assess planetary condition (essential and accidental dignities).",
+      "step_3": "Focus on houses, especially angular and those with stelliums.",
+      "step_4": "Analyse aspect configurations and patterns.",
+      "step_5": "Synthesize overall pattern and elemental/modal balance.",
+      "step_6": "Incorporate additional points (Nodes, Part of Fortune, asteroids).",
+      "step_7": "Lay groundwork for predictive work (transits, progressions)."
+    },
+    "planet_in_house_delineations": {
+      "Sun": {
+        "1": "Strong identity, vitality, self‑confidence; projects authority.",
+        "2": "Money through personal initiative; values self‑worth.",
+        "3": "Intellectual confidence; loves to talk; good teacher/writer.",
+        "4": "Strong home attachment; father prominent; late life recognition.",
+        "5": "Creative, romantic, loves children; may speculate.",
+        "6": "Pride in work; health robust; leadership at work.",
+        "7": "Seeks prominent partner; relationships central.",
+        "8": "Transformation through partnerships; may inherit.",
+        "9": "Travel, education, philosophy; teacher or spiritual leader.",
+        "10": "Career success; public recognition; father influential.",
+        "11": "Leadership in groups; hopes realized through networks.",
+        "12": "Hidden creativity; work behind scenes; need for solitude."
+      },
+      "Moon": {
+        "1": "Emotional, sensitive, changeable; mother influence strong.",
+        "2": "Money tied to emotions; spending fluctuates.",
+        "3": "Talkative; close with siblings; restless.",
+        "4": "Deeply rooted; home central; mother important.",
+        "5": "Romantic, childlike; creative pursuits.",
+        "6": "Work affects emotions; health‑conscious; service.",
+        "7": "Needs partner for security; changeable marriage.",
+        "8": "Intense emotions; psychic; inheritance important.",
+        "9": "Emotional need for travel/philosophy; may live abroad.",
+        "10": "Emotional investment in career; public mood reflected.",
+        "11": "Emotionally involved with friends; social security.",
+        "12": "Private emotions; intuition; mother may have been absent."
+      },
+      "Mercury": {
+        "1": "Quick mind, talkative, curious, nervous.",
+        "2": "Money through communication; values intellectual things.",
+        "3": "Natural communicator; good memory; many siblings.",
+        "4": "Intellectual home; may work from home.",
+        "5": "Creative writing; mental games; romantic letters.",
+        "6": "Work with details; health requires mental stimulation.",
+        "7": "Seeks intellectual partner; good negotiator.",
+        "8": "Interest in psychology, investigation, occult.",
+        "9": "Higher education, travel, publishing.",
+        "10": "Career in media, education; public speaking.",
+        "11": "Intellectual friends; involved in groups for ideas.",
+        "12": "Private thoughts; writing behind scenes; psychic insights."
+      },
+      "Venus": {
+        "1": "Attractive, charming, sociable, loves beauty.",
+        "2": "Money from art, beauty, relationships; spends on luxury.",
+        "3": "Pleasant speech; may write poetry; close with siblings.",
+        "4": "Harmonious home; family relationships loving.",
+        "5": "Romantic, creative, loves children; may gamble.",
+        "6": "Work in art, beauty, service; pleasant workplace.",
+        "7": "Marries for love; attractive partner; harmonious.",
+        "8": "Sexual expression tied to love; may gain through marriage.",
+        "9": "Love of travel; may marry foreigner; artistic education.",
+        "10": "Career in art, fashion; public charm; diplomacy.",
+        "11": "Friendships based on values; social circles artistic.",
+        "12": "Secret love affairs; hidden artistic talent."
+      },
+      "Mars": {
+        "1": "Assertive, energetic, impulsive; red hair possible.",
+        "2": "Earns actively; spends quickly; financial risk.",
+        "3": "Sharp speech, debates; mechanical skills; fast travel.",
+        "4": "Active home; conflicts; DIY projects.",
+        "5": "Passionate romance; competitive sports; impulsive.",
+        "6": "Hard worker; prone to injuries; may work with tools.",
+        "7": "Arguments with partner; passionate marriage.",
+        "8": "Intense sexuality; power struggles; interest in surgery.",
+        "9": "Adventurous travel; accidents; strong opinions.",
+        "10": "Ambitious; rises quickly; conflicts with authority.",
+        "11": "Active in groups; leader; hopes through action.",
+        "12": "Hidden anger; works behind scenes; self‑undoing."
+      },
+      "Jupiter": {
+        "1": "Optimistic, generous, expansive; jovial; luck.",
+        "2": "Financial luck; wealthy; spending on philanthropy.",
+        "3": "Positive communication; good with siblings; travel.",
+        "4": "Large home; inherits property; hospitality.",
+        "5": "Children bring joy; creative success; profitable speculation.",
+        "6": "Good work environment; health good; may supervise.",
+        "7": "Fortunate marriage; favorable legal matters.",
+        "8": "Inheritance; shared resources expand; spiritual transformation.",
+        "9": "Travel, philosophy, higher education favored.",
+        "10": "Career success; public generosity; public office.",
+        "11": "Many friends; social success; humanitarian efforts.",
+        "12": "Hidden beneficence; spiritual guidance; lucky in solitude."
+      },
+      "Saturn": {
+        "1": "Serious, reserved; responsible; may appear older.",
+        "2": "Slow financial growth; frugal; values security.",
+        "3": "Cautious speech; few siblings; slow travel.",
+        "4": "Traditional home; cares for elderly; late life stability.",
+        "5": "Romance delayed; few children; disciplined creativity.",
+        "6": "Hard work; chronic health issues; may work with elderly.",
+        "7": "Marriage later; partner older; relationships require work.",
+        "8": "Inheritance delayed; manages others' money; fears.",
+        "9": "Higher education delayed; limited travel; serious philosophy.",
+        "10": "Slow career rise; reputation for reliability.",
+        "11": "Few loyal friends; social circles serious.",
+        "12": "Private burdens; institutional work; karmic lessons."
+      },
+      "Uranus": {
+        "1": "Independent, eccentric; sudden life changes.",
+        "2": "Erratic finances; sudden gains/losses; values freedom.",
+        "3": "Unusual ideas; argumentative; sudden trips.",
+        "4": "Unstable home; sudden moves; breaks from tradition.",
+        "5": "Sudden romance; unconventional relationships; creative breakthroughs.",
+        "6": "Work changes often; high‑tech; health sudden issues.",
+        "7": "Unusual partnerships; sudden marriages/separations.",
+        "8": "Sudden inheritance; occult interest; transformation through upheaval.",
+        "9": "Unexpected travel; non‑traditional education.",
+        "10": "Career changes abruptly; progressive fields; unique reputation.",
+        "11": "Eccentric friends; reform groups; sudden hopes realization.",
+        "12": "Hidden rebellion; psychic; sudden insights in solitude."
+      },
+      "Neptune": {
+        "1": "Dreamy, elusive; artistic or psychic; vague identity.",
+        "2": "Financial confusion; unrealistic about money; fraud risk.",
+        "3": "Imaginative communication; poetic; idealistic thinking.",
+        "4": "Mysterious home; family secrets; near water.",
+        "5": "Romantic idealism; creative inspiration; artistic children.",
+        "6": "Work in art, healing; vague illnesses; over‑idealistic.",
+        "7": "Idealized partner; deception; spiritual relationship.",
+        "8": "Deception in shared resources; psychic about death.",
+        "9": "Spiritual interests; travel for spiritual reasons.",
+        "10": "Career in arts, film, healing; ambiguous reputation.",
+        "11": "Artistic friends; idealistic social circles.",
+        "12": "Psychic, spiritual retreat; may be drawn to escapism."
+      },
+      "Pluto": {
+        "1": "Intense presence; transformative identity; radical changes.",
+        "2": "Financial transformations; may experience poverty then wealth.",
+        "3": "Intense communication; powerful siblings; transformation through words.",
+        "4": "Power struggles in home; family secrets; deep roots.",
+        "5": "Intense romance; power plays in love; transformative creativity.",
+        "6": "Research, healing work; health crises; need to purge.",
+        "7": "Intense partnerships; power struggles; transformative partner.",
+        "8": "Deep sexuality; inheritance; occult; psychological depth.",
+        "9": "Transformative philosophy; travel to dangerous places; higher education crisis.",
+        "10": "Career with power; rises from ashes; public intensity.",
+        "11": "Powerful friends; groups for transformation; hopes involve death/rebirth.",
+        "12": "Hidden power; healer or manipulator; private transformation."
+      },
+      "North_Node": {
+        "1": "Growth through self‑assertion; developing independence.",
+        "2": "Growth through building resources; developing self‑worth.",
+        "3": "Growth through communication; learning from siblings.",
+        "4": "Growth through home and family; emotional security.",
+        "5": "Growth through creativity, romance, children; self‑expression.",
+        "6": "Growth through work, service, health; practical skills.",
+        "7": "Growth through partnerships; learning to relate.",
+        "8": "Growth through transformation, shared resources, psychology.",
+        "9": "Growth through travel, higher education, philosophy.",
+        "10": "Growth through career, public role; developing reputation.",
+        "11": "Growth through friendships, groups, social ideals.",
+        "12": "Growth through solitude, spirituality, institutions."
+      },
+      "South_Node": {
+        "1": "Innate independence; may over‑identify with self.",
+        "2": "Innate security with resources; may be possessive.",
+        "3": "Innate communication skills; may scatter energy.",
+        "4": "Innate attachment to home; may resist leaving.",
+        "5": "Innate creativity; may avoid responsibility.",
+        "6": "Innate service; may over‑work or neglect self.",
+        "7": "Innate relationship skills; may lose self in others.",
+        "8": "Innate depth; may fear change or over‑control.",
+        "9": "Innate wisdom; may become dogmatic.",
+        "10": "Innate ambition; may sacrifice personal life.",
+        "11": "Innate social ease; may neglect deeper bonds.",
+        "12": "Innate spirituality; may avoid worldly engagement."
+      },
+      "Part_of_Fortune": {
+        "1": "Well‑being through self‑expression; fortunate beginnings.",
+        "2": "Happiness through material comfort; financial luck.",
+        "3": "Joy in communication, learning, travel.",
+        "4": "Fortune through home, family, real estate.",
+        "5": "Happiness through creativity, children, romance.",
+        "6": "Well‑being through work, service, health.",
+        "7": "Fortune through partnerships, marriage.",
+        "8": "Happiness through transformation, shared resources.",
+        "9": "Fortune through travel, education, philosophy.",
+        "10": "Well‑being through career, public recognition.",
+        "11": "Happiness through friends, groups, hopes.",
+        "12": "Fortune through solitude, spiritual practice."
+      }
+    },
+    "interpretation_guidelines": {
+      "career": {
+        "primary": "Planets conjunct angles; 10th house; Lord of 10th; aspects to luminaries.",
+        "element": "Fire – action/industry; Earth – manual/agriculture; Air – intellectual/creative; Water – emotional/water‑related.",
+        "success": "Cardinal signs and angular houses → early prominence; fixed → lasting; mutable → through service; Venus/Jupiter in 10th → elevation."
+      },
+      "finances": {
+        "primary": "2nd and 10th houses, their Lords, Moon (male) or Sun (female).",
+        "beneficial": "Sun–Moon, Venus–Jupiter aspects; harmonious aspects to financial significators.",
+        "malefic": "Mars in 2nd → losses; Saturn in 2nd/10th → restriction; Uranus → sudden changes; Neptune → fraud; Pluto afflicted → bankruptcy."
+      },
+      "relationships": {
+        "primary": "7th, 5th houses; Moon, Venus, Mars; Neptune for romance.",
+        "attraction": "Often to those whose Sun/Moon/Ascendant matches one’s 7th house sign.",
+        "synastry": "Venus–Mars, Moon–Venus strong; Saturn contacts stabilize or burden; Uranus brings unpredictability."
+      },
+      "children": {
+        "fertility": "Moon in Water, Gemini, Sagittarius → fruitful; Moon afflicted in barren signs → few children.",
+        "5th house": "Water signs, Taurus, Virgo favor large family; malefics may indicate difficulties.",
+        "sex": "In male charts, 5th = first child, etc., sign of Lord indicates sex; in female, 4th = first child."
+      },
+      "health": {
+        "primary": "Ascendant, 6th house, their Lords, planets in 1st/6th.",
+        "appearance": "Ascendant and planets conjunct it; Mars → red hair; Saturn → dark/pale; Jupiter → adds size.",
+        "disabilities": "Luminaries afflicted near certain fixed stars → blindness; Mercury in 12th afflicted → deafness; Mercury in Water afflicted → stammer."
+      },
+      "travel": {
+        "primary": "3rd, 9th houses, their Lords; Moon, Mercury, Mars.",
+        "favorable": "Cardinal/mutable signs on 3rd/9th; Water signs → foreign travel; cadent houses → many journeys.",
+        "unfavorable": "Malefics in 3rd/9th or afflicting luminaries → dangers abroad."
+      },
+      "enemies": {
+        "indicators": "Lords of 4th,7th,8th,12th; planets afflicting luminaries or Ascendant.",
+        "types": "Sun in 7th → powerful rivals; Mars → physical foes; Saturn → deceitful; Uranus → public rivals; Neptune → plots; Pluto → scandalmongers."
+      },
+      "death": {
+        "primary": "4th, 8th houses, their Lords; afflictions to luminaries by malefics.",
+        "violent": "Both luminaries afflicted by one malefic; malefics in violent signs and angular; Lord of 8th afflicted.",
+        "manner": "Mars → wounds/burns; Saturn → falls/fractures; Uranus → unusual/suicide; Neptune → drowning/trance."
+      }
+    },
+    "additional_topics": {
+      "fixed_stars": "Only conjunctions (≤2°) to angles, luminaries, or personal planets are considered. Use traditional interpretations (e.g., Regulus = success, Algol = misfortune).",
+      "midpoints": "Sensitive points halfway between two planets; often used in Uranian astrology. Planets conjunct midpoints can activate the combined energy.",
+      "harmonics": "Charts that emphasize specific aspects by multiplying degrees; e.g., 5th harmonic for creativity, 7th for spirituality.",
+      "remedial_measures": "Traditional astrology suggests gemstones, colors, or activities associated with dignified planets to strengthen weak areas; modern approach emphasizes conscious development of challenged functions."
+    }
+  }
+}

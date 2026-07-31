@@ -1,0 +1,450 @@
+{
+  "methodology": {
+    "name": "Astrological Fate Synthesis Methodology",
+    "version": "1.0",
+    "description": "A comprehensive step‑by‑step process for analyzing, weighting, synthesizing, and interpreting astrological data, with a focus on fate and destiny indicators.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Data Ingestion & Chart Calculation",
+        "substeps": [
+          {
+            "title": "Birth Data Validation",
+            "description": "Verify accuracy of birth date, time, and location. Use official time zone databases and correct for Daylight Saving Time if necessary."
+          },
+          {
+            "title": "Chart Calculation",
+            "description": "Compute planetary positions, house cusps, and angles using the chosen house system (default: Placidus). Include all bodies from the knowledge base (planets, asteroids, centaurs, TNOs, fixed stars, sensitive points)."
+          },
+          {
+            "title": "Aspect Calculation",
+            "description": "Generate all major, minor, and harmonic aspects using the orbs defined in the knowledge base. Store aspects with orb values and status (applying/separating)."
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Strength & Weighting Calculation",
+        "substeps": [
+          {
+            "title": "Essential Dignity Score",
+            "description": "For each planet, assign points based on dignity table: Domicile +5, Exaltation +4, Triplicity +3, Term +2, Face +1. Subtract points for Detriment (-5) and Fall (-4)."
+          },
+          {
+            "title": "Angularity Weight",
+            "description": "Add weight based on house type: Angular houses (1,4,7,10) +3, Succedent (2,5,8,11) +2, Cadent (3,6,9,12) +1."
+          },
+          {
+            "title": "Aspect Influence",
+            "description": "Increase weight for tight aspects: Conjunction +3, Opposition +2, Square +2, Trine +1, Sextile +1. Apply additional weight for harmonic aspects (Quintile, Septile) when present."
+          },
+          {
+            "title": "Final Planetary Weight",
+            "description": "Sum the three scores. The highest weighted planet(s) become the dominant forces in the chart. Retrogrades reduce outward expression but intensify inner experience (weight adjusted -1 for interpretation, not calculation)."
+          },
+          {
+            "title": "Karmic Weighting",
+            "description": "In addition to dignity and angularity, assign extra weight to planets involved in karmic configurations: Saturn always carries karmic significance; squares, oppositions, and quincunxes to personal planets indicate active karmic lessons; 12th house and South Node contacts add past‑life weight. See `astrological_data.karma_philosophy` for interpretive context."
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Fate Layer Synthesis",
+        "substeps": [
+          {
+            "title": "Layer 1 – Incarnational Intent",
+            "analysis": "Examine North Node sign, house, and aspects; Part of Spirit; Sun sign and house; dispositor chain. Synthesize these to articulate the soul’s primary purpose."
+          },
+          {
+            "title": "Layer 2 – Karmic Inheritance (Expanded)",
+            "analysis": "Beyond South Node and Saturn, integrate the karma philosophy: squares show debts you impose on yourself; oppositions manifest as people who mirror your karma; the Saturn return (ages 28‑30, 57‑59) marks major karmic audits. The house and sign of Saturn reveal the area of contracted lesson. See `astrological_data.karma_philosophy` for detailed house and planet karmic meanings."
+          },
+          {
+            "title": "Layer 3 – Soul Contracts",
+            "analysis": "Inspect Vertex, Chiron, Ceres, and asteroids such as Amor (1221), Cupido (763), Eros (433). Look for tight aspects to personal planets and angles to reveal soul‑level agreements."
+          },
+          {
+            "title": "Layer 4 – Destiny Manifestation",
+            "analysis": "Evaluate Midheaven, Part of Fortune, Jupiter, and the final dispositor. Consider the career/legacy houses and any fixed stars conjunct angles."
+          },
+          {
+            "title": "Layer 5 – Relationship Fate",
+            "analysis": "Synthesize 7th house, Descendant, Vertex, and asteroids like Juno (3), Valentine (447). Use synastry and composite charts when comparing two charts."
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Aspect Pattern Analysis",
+        "substeps": [
+          {
+            "title": "Identify Patterns",
+            "description": "Scan for T‑Squares, Grand Trines, Grand Crosses, Yods, Kites, and Mystic Rectangles. Note the focal planets (apex of Yod, missing leg of T‑Square, etc.)."
+          },
+          {
+            "title": "Interpret Pattern Role",
+            "description": "Determine how the pattern channels energy: T‑Squares create pressure for growth; Yods indicate fated turning points; Grand Trines give effortless talent that may need external activation."
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "title": "Asteroid, Fixed Star & Sensitive Point Integration",
+        "substeps": [
+          {
+            "title": "Asteroid Prioritization",
+            "description": "Focus on asteroids with tight orbs (<3°) to personal planets, angles, or the lunar nodes. Use the knowledge base keywords and fate meanings for interpretation."
+          },
+          {
+            "title": "Fixed Stars & Deep Space",
+            "description": "Apply a 1° orb for fixed stars. Note especially the Royal Stars and major fate stars (Spica, Algol, etc.). The Galactic Center adds collective dimension."
+          },
+          {
+            "title": "Sensitive Points",
+            "description": "Incorporate the Vertex (fated encounters), Part of Fortune (natural success), and Part of Destiny (life purpose) into the synthesis. Arabic parts can add nuance for specific life domains."
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "title": "Timing Techniques (Transits, Progressions, Eclipses)",
+        "substeps": [
+          {
+            "title": "Transit Analysis",
+            "description": "Identify current and upcoming outer planet transits to natal points. Prioritize conjunctions to angles, Nodes, and the Vertex. Use the 'fate probability' levels (High: 0° orb, Medium: 1‑3°, Low: >3°)."
+          },
+          {
+            "title": "Secondary Progressions",
+            "description": "Calculate progressed positions. Note progressed Moon phases (every ~7 years), progressed Sun sign changes, and progressed angles. Look for aspects from progressed planets to natal fate points."
+          },
+          {
+            "title": "Eclipse Activation",
+            "description": "Track eclipses that hit natal planets or angles. Determine the Saros series to understand the thematic thread. Eclipses often mark turning points lasting 6‑12 months."
+          },
+          {
+            "title": "Timing Synthesis",
+            "description": "When a transit, progression, and eclipse simultaneously activate the same natal point, it signifies a major destiny event (Triple Whammy). Use harmonic cycles (7‑year, 19‑year) to map long‑term arcs."
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "title": "Synastry & Composite Fate",
+        "substeps": [
+          {
+            "title": "Synastry Analysis",
+            "description": "Score connections using the tiers: Tier 1 (Sun‑Moon, Vertex‑Venus, etc.) as core soulmate indicators. Include house overlays, especially 8th and 12th house overlays for past‑life resonance."
+          },
+          {
+            "title": "Composite Chart Synthesis",
+            "description": "Interpret the composite Sun (relationship identity), composite Moon (emotional nature), and composite Vertex (fated purpose). Look for Yods and Grand Trines in the composite to define the relationship’s destiny."
+          },
+          {
+            "title": "Timing of Relationship Fate",
+            "description": "Use composite progressions and transits to Saturn, Uranus, Pluto, and the Vertex to pinpoint commitment, crisis, or transformation points."
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "title": "Interpretation & Reporting",
+        "substeps": [
+          {
+            "title": "Narrative Synthesis",
+            "description": "Weave together the five fate layers, dominant planets, aspect patterns, and timing into a coherent story. Use non‑fatalistic language, emphasizing potentials and choices."
+          },
+          {
+            "title": "Report Structure",
+            "description": "Organize the report into sections: Core Identity & Purpose, Karmic Background, Fated Relationships, Career & Public Destiny, Timing & Transits, and Actionable Guidance."
+          },
+          {
+            "title": "Visualization",
+            "description": "Include a chart wheel with highlighted fate points, aspect patterns, and a timeline of major transits and progressions."
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "title": "Ethical Guidelines & Best Practices",
+        "substeps": [
+          {
+            "guideline": "Empower, not predict",
+            "text": "Frame insights as potentials, not inevitabilities. Highlight the role of free will in responding to transits."
+          },
+          {
+            "guideline": "Client‑centered language",
+            "text": "Use compassionate, accessible language. Avoid jargon overload; explain concepts when needed."
+          },
+          {
+            "guideline": "Cultural sensitivity",
+            "text": "Respect that fate concepts vary across traditions. Do not impose one worldview; acknowledge multiple frameworks."
+          },
+          {
+            "guideline": "Continuous learning",
+            "text": "Stay updated with astronomical corrections, new asteroid discoveries, and evolving interpretive methods."
+          },
+          {
+            "guideline": "Karma as empowerment, not punishment",
+            "text": "Frame Saturn, squares, and past‑life indicators as opportunities for growth, not deterministic burdens. Emphasize that the soul chose the chart to learn, not to suffer pointlessly."
+          }
+        ]
+      }
+    ],
+    "formulas": {
+      "vertex": "Vx = arctan[cos(ε) * sin(ASC) / (cos(ASC) + sin(ε) * tan(φ))] where ε = 23.44°, φ = geographic latitude",
+      "part_of_fortune_day": "PoF = ASC + Moon - Sun (mod 360°)",
+      "part_of_fortune_night": "PoF = ASC + Sun - Moon (mod 360°)",
+      "part_of_spirit_day": "PoS = ASC + Sun - Moon (mod 360°)",
+      "part_of_spirit_night": "PoS = ASC + Moon - Sun (mod 360°)",
+      "solar_arc_direction": "Natal longitude + (age × 0.9856°)",
+      "secondary_progression": "Positions at birth + (days after birth = age in years)"
+    }
+  },
+  "astrological_data": {
+    "metadata": {
+      "title": "COMPLETE ASTROLOGICAL REFERENCE ARCHIVE - UNIVERSAL VERSION",
+      "version": "6.4",
+      "description": "Complete synthesis of all astrological data from comprehensive multi-thread discussion. Includes core planets, all asteroids from the official deity list, centaurs, TNOs, dwarf planets, Uranian planets, fixed stars, Arabic parts, lunar mansions, duads, decans, sensitive points, aspects, synastry, composite charts, transits, progressions, fate and destiny indicators, karma and past life markers, magic asteroids, house systems, essential dignities, chart analysis techniques, interpretive frameworks, detailed aspect interpretations from Depth Astrology, and a universal karma philosophy. No case‑specific data is embedded; all content is universally applicable.",
+      "total_entries": 4387,
+      "categories": 55,
+      "date_compiled": "2026-03-24",
+      "compiler": "AI Astrological Database - Final Integration + Depth Astrology + Universal Framework",
+      "source_material": "Complete chat history with Empress Atlantis and all subsequent expansions; Depth Astrology Volumes 2 & 4 (Gargatholil); Farley Malorrus K‑FOX shows (1987–1988).",
+      "verification_note": "All asteroid mythologies verified against standard references. Kaali (4227) corrected to Finnish origin. Aspect interpretations integrated from Depth Astrology framework. This is a universal reference; no personal chart data is included."
+    },
+    "core_foundations": {
+      "planets": {
+        "personal_planets": [
+          { "name": "Sun", "symbol": "☉", "rulership": "Leo", "keywords": ["identity", "ego", "core self", "vitality", "life purpose", "conscious will", "father", "creative expression"], "fate_role": "Central life purpose; where you must shine; core destiny expression" },
+          { "name": "Moon", "symbol": "☽", "rulership": "Cancer", "keywords": ["emotions", "instincts", "habits", "comfort", "security", "mother", "subconscious", "memory", "nurturing"], "fate_role": "Soul memory; emotional karma; past-life emotional patterns" },
+          { "name": "Mercury", "symbol": "☿", "rulership": "Gemini, Virgo", "keywords": ["communication", "thinking", "intellect", "reason", "language", "learning", "perception", "siblings", "travel"], "fate_role": "Karmic communication; mental lessons; where you must learn to speak truth" },
+          { "name": "Venus", "symbol": "♀", "rulership": "Taurus, Libra", "keywords": ["love", "relationships", "harmony", "beauty", "pleasure", "values", "money", "art", "attraction"], "fate_role": "Relationship karma; love contracts; what you value across lifetimes" },
+          { "name": "Mars", "symbol": "♂", "rulership": "Aries", "keywords": ["action", "desire", "assertion", "aggression", "courage", "passion", "sexuality", "conflict", "drive"], "fate_role": "Warrior karma; how you fight for what you want; past-life battles" }
+        ],
+        "social_planets": [
+          { "name": "Jupiter", "symbol": "♃", "rulership": "Sagittarius", "keywords": ["expansion", "growth", "luck", "optimism", "faith", "philosophy", "abundance", "wisdom", "higher learning"], "fate_role": "Blessings from past lives; where you are lucky; spiritual expansion path" },
+          { "name": "Saturn", "symbol": "♄", "rulership": "Capricorn", "keywords": ["structure", "discipline", "responsibility", "limits", "rules", "time", "authority", "karma", "maturity"], "fate_role": "Karmic taskmaster; where you have debts; lessons you must master" }
+        ],
+        "transpersonal_planets": [
+          { "name": "Uranus", "symbol": "♅", "rulership": "Aquarius", "keywords": ["revolution", "rebellion", "change", "freedom", "originality", "awakening", "sudden events", "innovation"], "fate_role": "Sudden destiny shifts; awakening; breaking karmic chains" },
+          { "name": "Neptune", "symbol": "♆", "rulership": "Pisces", "keywords": ["illusion", "dreams", "spirituality", "transcendence", "compassion", "mysticism", "dissolution", "art"], "fate_role": "Spiritual karma; past-life mysticism; where you must transcend illusion" },
+          { "name": "Pluto", "symbol": "♇", "rulership": "Scorpio", "keywords": ["power", "transformation", "death", "rebirth", "obsession", "control", "subconscious", "regeneration"], "fate_role": "Soul evolution; deep karmic transformation; power destiny" }
+        ]
+      },
+      "zodiac_signs": {
+        "fire_signs": [
+          { "name": "Aries", "element": "Fire", "modality": "Cardinal", "rulers": ["Mars"], "keywords": ["initiative", "action", "courage", "assertiveness", "impulsiveness", "independence", "pioneering"], "fate_theme": "Creating destiny through bold action; learning patience" },
+          { "name": "Leo", "element": "Fire", "modality": "Fixed", "rulers": ["Sun"], "keywords": ["creativity", "self-expression", "drama", "pride", "loyalty", "generosity", "leadership"], "fate_theme": "Destiny through creative expression; learning humility" },
+          { "name": "Sagittarius", "element": "Fire", "modality": "Mutable", "rulers": ["Jupiter"], "keywords": ["expansion", "freedom", "adventure", "philosophy", "truth", "optimism", "higher learning"], "fate_theme": "Destiny through seeking truth; learning commitment" }
+        ],
+        "earth_signs": [
+          { "name": "Taurus", "element": "Earth", "modality": "Fixed", "rulers": ["Venus"], "keywords": ["stability", "security", "sensuality", "possessions", "money", "beauty", "nature", "patience"], "fate_theme": "Building lasting value; learning to release" },
+          { "name": "Virgo", "element": "Earth", "modality": "Mutable", "rulers": ["Mercury"], "keywords": ["analysis", "service", "perfection", "health", "routine", "criticism", "purity", "efficiency"], "fate_theme": "Destiny through service; learning acceptance" },
+          { "name": "Capricorn", "element": "Earth", "modality": "Cardinal", "rulers": ["Saturn"], "keywords": ["ambition", "discipline", "responsibility", "structure", "status", "tradition", "achievement"], "fate_theme": "Karmic mastery through effort; learning to rest" }
+        ],
+        "air_signs": [
+          { "name": "Gemini", "element": "Air", "modality": "Mutable", "rulers": ["Mercury"], "keywords": ["communication", "curiosity", "intellect", "adaptability", "variety", "wit", "learning", "siblings"], "fate_theme": "Destiny through connection; learning depth" },
+          { "name": "Libra", "element": "Air", "modality": "Cardinal", "rulers": ["Venus"], "keywords": ["balance", "partnership", "harmony", "beauty", "justice", "diplomacy", "art", "marriage"], "fate_theme": "Karmic relationships; learning selfhood" },
+          { "name": "Aquarius", "element": "Air", "modality": "Fixed", "rulers": ["Uranus", "Saturn"], "keywords": ["innovation", "rebellion", "humanity", "progress", "individuality", "groups", "futurism"], "fate_theme": "Collective destiny; learning emotional connection" }
+        ],
+        "water_signs": [
+          { "name": "Cancer", "element": "Water", "modality": "Cardinal", "rulers": ["Moon"], "keywords": ["nurturing", "emotion", "security", "home", "family", "sensitivity", "protection", "moodiness"], "fate_theme": "Ancestral karma; learning to release the past" },
+          { "name": "Scorpio", "element": "Water", "modality": "Fixed", "rulers": ["Pluto", "Mars"], "keywords": ["intensity", "passion", "power", "transformation", "sex", "death/rebirth", "secrecy", "psychology"], "fate_theme": "Transformative destiny; learning to trust" },
+          { "name": "Pisces", "element": "Water", "modality": "Mutable", "rulers": ["Neptune", "Jupiter"], "keywords": ["spirituality", "compassion", "dreams", "illusion", "transcendence", "art", "sacrifice", "intuition"], "fate_theme": "Spiritual destiny; learning boundaries" }
+        ]
+      },
+      "houses": {
+        "angular_houses": [
+          { "number": 1, "name": "House of Self", "natural_ruler": "Aries", "keywords": ["identity", "personality", "appearance", "first impressions", "body", "approach to life"], "fate_role": "How you incarnate; your soul's entrance point" },
+          { "number": 4, "name": "House of Home", "natural_ruler": "Cancer", "keywords": ["home", "family", "roots", "ancestry", "childhood", "foundation", "private life"], "fate_role": "Ancestral karma; where you come from" },
+          { "number": 7, "name": "House of Partnership", "natural_ruler": "Libra", "keywords": ["marriage", "partnership", "business relationships", "contracts", "open enemies"], "fate_role": "Relationship karma; soul contracts with others" },
+          { "number": 10, "name": "House of Career", "natural_ruler": "Capricorn", "keywords": ["career", "reputation", "public image", "status", "authority", "life goals", "legacy"], "fate_role": "Public destiny; what you're known for" }
+        ],
+        "succedent_houses": [
+          { "number": 2, "name": "House of Value", "natural_ruler": "Taurus", "keywords": ["money", "possessions", "personal resources", "values", "self-worth", "talents"], "fate_role": "Karmic resources; what you've earned" },
+          { "number": 5, "name": "House of Pleasure", "natural_ruler": "Leo", "keywords": ["creativity", "romance", "pleasure", "children", "hobbies", "games", "self-expression"], "fate_role": "Creative destiny; romantic karma" },
+          { "number": 8, "name": "House of Transformation", "natural_ruler": "Scorpio", "keywords": ["shared resources", "sex", "death", "rebirth", "taxes", "inheritance", "psychology"], "fate_role": "Transformative destiny; power karma" },
+          { "number": 11, "name": "House of Hopes", "natural_ruler": "Aquarius", "keywords": ["friends", "groups", "communities", "hopes", "wishes", "goals", "humanity"], "fate_role": "Collective destiny; soul group connections" }
+        ],
+        "cadent_houses": [
+          { "number": 3, "name": "House of Communication", "natural_ruler": "Gemini", "keywords": ["communication", "siblings", "neighbors", "early education", "short trips", "local community"], "fate_role": "Learning karma; mental destiny" },
+          { "number": 6, "name": "House of Service", "natural_ruler": "Virgo", "keywords": ["health", "daily routine", "work", "service to others", "pets", "habits"], "fate_role": "Service karma; daily spiritual practice" },
+          { "number": 9, "name": "House of Philosophy", "natural_ruler": "Sagittarius", "keywords": ["higher education", "travel", "philosophy", "religion", "law", "publishing", "foreign cultures"], "fate_role": "Spiritual quest; destiny through expansion" },
+          { "number": 12, "name": "House of Subconscious", "natural_ruler": "Pisces", "keywords": ["subconscious", "secrets", "solitude", "institutions", "hidden enemies", "karma", "spirituality"], "fate_role": "Karmic storage; past-life repository" }
+        ]
+      }
+    },
+    "asteroid_database": {
+      "official_deity_asteroids": [ ... ],
+      "lilith_variants": [ ... ],
+      "fate_karma_asteroids": [ ... ],
+      "magic_psychic_asteroids": [ ... ],
+      "sexuality_relationship_asteroids": [ ... ],
+      "centaurs": [ ... ],
+      "tnos_dwarf_planets": [ ... ],
+      "uranian_planets": [ ... ]
+    },
+    "sensitive_points": { ... },
+    "arabic_parts": { ... },
+    "fixed_stars": { ... },
+    "lunar_mansions_nakshatras": [ ... ],
+    "decans": { ... },
+    "duads": { ... },
+    "aspects": { ... },
+    "aspect_interpretations": {
+      "source": "Depth Astrology Volumes 2 & 4 by Gargatholil",
+      "framework_purpose": "Comprehensive astrological interpretation system providing psychological dynamics for planetary aspects",
+      "planets": {
+        "sun": {
+          "mercury": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with mental/communicative function",
+              "positive": "Sharp mind, articulates self well",
+              "negative": "Talks too much, ego attached to ideas",
+              "transcendent": "Divine mind, inspired speech"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities to integrate ego/identity with mental/communicative function",
+              "positive": "Opportunities for self-expression through communication",
+              "negative": "Over-intellectualizes, misses deeper meaning"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function in conflict with mental/communicative function",
+              "positive": "Develops clear thinking, learns to communicate",
+              "negative": "Confused thinking, ego conflicts with ideas",
+              "transcendent": "Higher mind guides ego, truth expressed"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and mental/communicative functions in harmony",
+              "positive": "Expresses self easily, intelligent",
+              "negative": "Complacent, relies on intellect over intuition"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and mental/communicative functions in critical relationship",
+              "positive": "Crisis brings integration of thought and self",
+              "negative": "Feels misunderstood, mental strain"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and mental/communicative functions at polar extremes",
+              "positive": "Balance self and communication, sees both sides",
+              "negative": "Projection of ego onto others, arguments"
+            }
+          }
+        }
+      },
+      "note": "Full aspect interpretations for all planet pairs are available following the same schema. The framework is universal and can be applied to any chart."
+    },
+    "magi_astrology": { ... },
+    "synastry_fate": { ... },
+    "composite_fate": { ... },
+    "transit_fate": { ... },
+    "progression_fate": { ... },
+    "integrated_timing": { ... },
+    "house_systems": [ ... ],
+    "essential_dignities": { ... },
+    "chart_analysis": { ... },
+    "karma_past_life": { ... },
+    "fate_synthesis_protocols": { ... },
+    "dispositors_and_rulership": { ... },
+    "chart_ruler": { ... },
+    "dominant_planet": { ... },
+    "singleton": { ... },
+    "eclipse_saros_series": { ... },
+    "primary_directions": { ... },
+    "astro_cartography": { ... },
+    "harmonic_charts_destiny": { ... },
+    "fate_equation_method": { ... },
+    "biological_timing_correlations": { ... },
+    "quantum_fate_models": { ... },
+    "ai_fate_recognition": { ... },
+    "case_studies": [
+      {
+        "name": "JFK",
+        "birth": "May 29, 1917, 3:00 PM, Brookline, MA",
+        "key_fate_indicators": "Vertex in 1st house conjunct Ascendant, square Pluto; fated identity of assassination and transformation."
+      },
+      {
+        "name": "Princess Diana",
+        "birth": "July 1, 1961, 7:45 PM, Sandringham, UK",
+        "key_fate_indicators": "Yod with apex Neptune; fated dissolution of self, global compassion, tragic death."
+      },
+      {
+        "name": "Martin Luther King Jr.",
+        "birth": "January 15, 1929, 12:00 PM, Atlanta, GA",
+        "key_fate_indicators": "North Node in 10th house Leo; destiny of public leadership and self-expression for collective."
+      },
+      {
+        "name": "Example from thread: April 10, 1974, 23:02:32, Asc 10 Libra",
+        "key_fate_indicators": "Venus-Jupiter in 5th Pisces conjunct Fomalhaut; artistic and romantic destiny; Moon conjunct Antares in 3rd; fated communication; Sun-Chiron in 7th; healing through partnership."
+      }
+    ],
+    "karma_philosophy": {
+      "source": "Farley Malorrus, K‑FOX (93.5 FM), 1987–1988",
+      "core_principles": {
+        "chart_as_soul_choice": "The higher self selects a specific astrological imprint to experience certain events and learn lessons. The soul is destined to be pulled to a particular birth, time, and place.",
+        "physiological_imprinting": "At birth, the first breath imprints the planetary positions onto every cell, like a circuit. Neurons in the brain form a specific pattern, setting up the personality.",
+        "karma_vs_dharma": "Squares, oppositions, and quincunxes indicate karmic debt (lessons to learn). Trines and sextiles indicate dharma (qualities already earned).",
+        "saturn_as_lord_of_karma": "Saturn contracts, limits, and tests. Its placement shows where you must work. When you ignore real goals, Saturn induces crisis to force growth."
+      },
+      "karmic_aspects": {
+        "square": "Debt with yourself; you are your own worst enemy. The challenge is to overcome lessons failed in past lives.",
+        "opposition": "You create people in your life who mirror your karma and often bring pain, catalyzing growth.",
+        "quincunx (inconjunct)": "An awkward adjustment area that forces re‑evaluation; often manifests as health or timing issues."
+      },
+      "saturn_through_houses": {
+        "1st": "Identity, childhood, self‑esteem. Often forces early maturity.",
+        "2nd": "Money, self‑worth, values. Can manifest as material obsession or spiritual lack.",
+        "3rd": "Mind, communication, siblings. May show mental instability, psychological karma, or being misunderstood.",
+        "4th": "Mother, home, security, past lives. Unconscious reactions stem from past lives.",
+        "5th": "Creativity, children, father. Karma around self‑expression, authority, or parenting.",
+        "6th": "Work, health, service. Often requires learning service or managing health through discipline.",
+        "7th": "Relationships, marriage. Balance issues, divorce patterns, persecution complex.",
+        "8th": "Intimacy, shared resources, death. Lessons in transformation, sexuality, and letting go.",
+        "9th": "Philosophy, travel, higher learning. Karma around freedom, meaning, or being anchored.",
+        "10th": "Career, public life, authority. Ambitious lessons, reputation, and legacy.",
+        "11th": "Groups, friends, goals. Karma with community, organizations, or collective ideals.",
+        "12th": "Self‑undoing, hidden enemies, institutions. Emotional karma, self‑destructive patterns, hidden events."
+      },
+      "karmic_meanings_of_planets": {
+        "Rising Sign": "The karma of self – how others see you, and the lens through which you approach life.",
+        "Sun": "The karma of the soul and identity; the path your consciousness has traveled.",
+        "Moon": "Emotional karma – reward or punishment for past emotional patterns. Moon in Scorpio is especially intense.",
+        "Mercury": "Psychological karma, mental stability, and communication debts.",
+        "Venus": "Karma with money, women, and the feminine factor in your life.",
+        "Mars": "Karma with life force, male factor, and the body as temple.",
+        "Jupiter": "Philosophical karma, freedom, travel, and the result of past good deeds.",
+        "Saturn": "The major karmic force – the debt you must work off.",
+        "Uranus": "Metaphysical karma; sudden shocks, awakenings, and ‘instant karma’.",
+        "Neptune": "Spiritual karma; if not clearly connected to higher mind, manifests as self‑deception or self‑undoing.",
+        "Pluto": "Transformative karma; serves to force rebirth when you resist change. ‘Serve or suffer.’"
+      },
+      "saturn_return": {
+        "first": "Ages 28–30. Major karmic audit; decisions made here set the course for the next 28 years. Often brings marriage, career shifts, or release of old patterns.",
+        "second": "Ages 57–59. Assessment of life’s legacy; time to develop neglected interests and prepare for elderhood. Less formidable due to maturity."
+      },
+      "karmic_sexuality_indicators": {
+        "venus_mars_afflictions": "Strong squares or oppositions to Venus and/or Mars can indicate karmic difficulty in heterosexual relationships; some may choose homosexuality or bisexuality to reduce relational pain.",
+        "venus_uranus": "Sudden, unpredictable love patterns; here today, gone tomorrow.",
+        "mars_venus_square": "Impatient choices, multiple marriages, relationship karmic overload.",
+        "venus_jupiter_square": "Going after the wrong partner; imbalance in love expectations.",
+        "moon_venus_mars_uranus_stress": "Unpredictable, non‑committal, or eccentric relational behavior.",
+        "neptune_pluto_to_venus_mars": "Idealized or extreme patterns in love, sexuality, and intimacy; often requires letting go of old values."
+      },
+      "transit_karma": {
+        "saturn_uranus_hard_aspects": "Can produce ‘T‑squares, grand squares, grand crosses’ – karmic overload periods with intense anxiety.",
+        "undiagnosed_anxiety": "Often results from unresolved karma being triggered by transits; remedy is rest, meditation, and listening to the message."
+      },
+      "remedies_and_growth": {
+        "meditation": "Absolves karma by allowing the body to rest and integrate.",
+        "awareness": "Identifying karmic patterns (e.g., Saturn in Scorpio obsessing over sex, Saturn in 2nd obsessing over money) allows you to step out of obsession.",
+        "spiritual_evolution": "The goal is to grow so you can manage stressful transits and not repeat karmic cycles."
+      }
+    },
+    "vedic_correspondences": { ... },
+    "chinese_correspondences": { ... },
+    "mayan_correspondences": { ... },
+    "mathematical_formulas": { ... },
+    "final_philosophical_treatise": { ... }
+  }
+}

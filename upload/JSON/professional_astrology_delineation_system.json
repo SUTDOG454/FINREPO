@@ -1,0 +1,375 @@
+{
+  "system_metadata": {
+    "module_name": "PROFESSIONAL_ASTROLOGY_DELINEATION_SYSTEM",
+    "version": "2.2",
+    "description": "Full-stack delineation engine that operationalizes a professional, stepwise approach to reading any chart type: natal, synastry, composite, horary-style relationship questions, and timing.",
+    "inspired_by": [
+      "Traditional and modern delineation outlines that move from whole-chart overview to specifics [web:212][web:215][web:213]",
+      "Rubric-based approaches to chart reading and topic-focused glyphs [web:211]",
+      "Aspect-pattern-based storyline construction [web:218]",
+      "Professional planet-in-sign/house/aspect formulas [web:214]"
+    ],
+    "core_principles": {
+      "foundations_first": "Always interpret the natal chart foundation before synastry, composites, or timing.",
+      "from_general_to_specific": "Start with chart shape, sect, angularity, dominant planets, and only then move into details.",
+      "topic_rubrics": "Use specific rubrics for topics such as career, relationships, spirituality, health, etc.",
+      "integration_over_fragmentation": "Synthesize multiple techniques into a coherent narrative rather than isolated factoids."
+    }
+  },
+
+  "global_concepts": {
+    "sect_and_chart_type": {
+      "sect": {
+        "description": "Diurnal vs nocturnal charts; used to weight benefic/malefic expression [web:212].",
+        "rules": {
+          "diurnal_chart": "Sun above the horizon (houses 7–12).",
+          "nocturnal_chart": "Sun below the horizon (houses 1–6).",
+          "in_sect_benefic": {
+            "diurnal": "Jupiter",
+            "nocturnal": "Venus"
+          },
+          "in_sect_malefic": {
+            "diurnal": "Saturn",
+            "nocturnal": "Mars"
+          }
+        }
+      },
+      "chart_purpose": {
+        "natal": "Core psychological, life-theme, and potential map.",
+        "synastry": "Interpersonal dynamics, attraction, and compatibility.",
+        "composite": "Chart of the relationship itself as a third entity.",
+        "horary": "Momentary chart for specific questions, with specialized rules.",
+        "timing": "Solar arcs, progressions, transits, profections, and returns to describe unfolding in time."
+      }
+    },
+    "topic_rubrics_overview": {
+      "relationship_rubric": [
+        "Natal relationship needs and style (Moon, Venus, 7th, 5th, 8th, Mars, ASC ruler).",
+        "Synastry overlays and aspects for attraction, compatibility, and growth.",
+        "Composite chart for relationship’s purpose and structure.",
+        "Timing around meeting, commitment, crises, and transitions."
+      ],
+      "career_rubric": [
+        "Angular planets and MC ruler condition.",
+        "10th house planets and sign, 2nd and 6th houses for resources and work.",
+        "Lot of Fortune and Spirit, Nodes, and major aspect patterns.",
+        "Timing of career changes via solar arcs, transits, and profections."
+      ],
+      "spiritual_rubric": [
+        "9th and 12th houses, Neptune, Jupiter, Nodes, and D12 overlays.",
+        "Lot of Spirit, Lot of Daimon, and other spiritual lots.",
+        "Progressed and transiting outer-planet cycles.",
+        "Aspect patterns related to mysticism (e.g., Neptune emphasis, septiles, noviles)."
+      ]
+    }
+  },
+
+  "interpretation_priority_system": {
+    "priority_tiers": {
+      "tier_1_primary": [
+        "Luminaries (Sun, Moon).",
+        "Angles (ASC, MC, IC, DSC) and their rulers.",
+        "Chart sect and dominant planets.",
+        "Elemental and modal balance.",
+        "Major aspect patterns (T-squares, Grand Trines, Yods, etc.)."
+      ],
+      "tier_2_secondary": [
+        "Inner planets (Mercury, Venus, Mars) in signs/houses.",
+        "Jupiter and Saturn placements and aspects.",
+        "Houses related to the question (e.g., 7th for relationships, 10th for career)."
+      ],
+      "tier_3_tertiary": [
+        "Outer planets (Uranus, Neptune, Pluto) by house and aspect.",
+        "Asteroids, fixed stars, minor aspects, and specialized techniques.",
+        "Lots/Arabic Parts beyond Fortune and Spirit."
+      ]
+    },
+    "operational_rules": {
+      "rule_of_three": "A theme must appear at least three times (e.g., sign repetition, house repetition, aspects, lots) to be treated as a primary life theme.",
+      "magnification_rule": "Exact aspects and angular hits magnify the importance of the involved planets and houses.",
+      "context_rule": "The client’s stated questions and life context act as an additional filter on what is emphasized."
+    }
+  },
+
+  "delineation_workflow_master": {
+    "step_0_intake_and_context": {
+      "inputs": [
+        "Client’s questions and goals.",
+        "Life stage and major known events.",
+        "Scope of reading (natal, synastry, timing, or combined)."
+      ],
+      "actions": [
+        "Determine chart types required (natal only, natal+transits, relationship package, etc.).",
+        "Select appropriate rubrics and topic focus."
+      ]
+    },
+    "step_1_chart_overview": {
+      "tasks": [
+        "Check sect (diurnal/nocturnal).",
+        "Assess overall chart shape (bundle, splash, bucket, locomotive, etc.).",
+        "Identify angular planets and stelliums.",
+        "Evaluate elemental and modal balance.",
+        "Identify dominant planets (highest strength scores from strength_weighted_analysis)."
+      ]
+    },
+    "step_2_planet_by_planet": {
+      "formula": "Planet in Sign + House + Aspects + Condition = Interpretation.",
+      "sequence": [
+        "Sun: Core identity, vitality, and purpose.",
+        "Moon: Emotional needs, instincts, and security patterns.",
+        "ASC and ASC ruler: Persona and approach to life.",
+        "MC and MC ruler: Career, vocation, public role.",
+        "Mercury, Venus, Mars: Communication, relating, desire, and assertion style.",
+        "Jupiter and Saturn: Growth and structure themes.",
+        "Uranus, Neptune, Pluto: Transpersonal, generational, and transformational themes."
+      ]
+    },
+    "step_3_patterns_and_themes": {
+      "tasks": [
+        "Identify aspect patterns and their main storyline roles [web:218].",
+        "Check for repeated sign/house themes.",
+        "Run through topic rubrics (relationship, career, spiritual, etc.).",
+        "Map these themes onto the client’s questions."
+      ]
+    },
+    "step_4_strength_and_weighting": {
+      "integration": "Use STRENGTH_WEIGHTED_ANALYSIS_MASTERNODE to refine which planets and themes are most emphasized.",
+      "outputs": [
+        "final_planet_strength_scores (0–100).",
+        "chart_power_harmony_discord_totals.",
+        "karmic_weight_overlays from D12 and lots.",
+        "magi_synastry_and_timing_modifiers where applicable."
+      ]
+    },
+    "step_5_synthesis_and_delivery": {
+      "tasks": [
+        "Combine all factors into a coherent narrative using unified_synthesis_framework.",
+        "Translate technical language into experiential, empowering language.",
+        "Highlight strengths and growth opportunities.",
+        "Outline practical strategies and reflection prompts."
+      ]
+    }
+  },
+
+  "chart_type_specific_frameworks": {
+    "natal": {
+      "overview": "Apply full delineation_workflow_master with a focus on life themes, strengths, challenges, and potentials.",
+      "key_focus_areas": [
+        "Sun–Moon–ASC triad.",
+        "Angular planets and house rulers.",
+        "Elemental/modal balance and dominant planets.",
+        "Life-purpose and vocational indicators.",
+        "Relationship style and attachment patterns.",
+        "Spiritual/ancestral themes via D12 and lots."
+      ]
+    },
+    "synastry": {
+      "overview": "Layer-on approach starting from solid natal understanding for each person.",
+      "steps": [
+        "Complete baseline natal delineation for Person A and Person B.",
+        "Compare elemental and modal balances.",
+        "Analyze Sun–Moon–ASC–Venus–Mars inter-aspects.",
+        "Evaluate Saturn contacts, Nodes, Vertex, and major configurations.",
+        "Integrate Magi linkages if using that system for relationship timing and depth.",
+        "Identify relationship type (e.g., long-term stable, karmic catalyst, spiritual companion) using Synastry-Relationship-Types module."
+      ]
+    },
+    "composite": {
+      "overview": "Interpret the composite chart as the ‘relationship entity’.",
+      "steps": [
+        "Assess composite Sun, Moon, ASC, and angles.",
+        "Identify composite aspect patterns.",
+        "Analyze composite Venus, Mars, Jupiter, Saturn, and Nodes.",
+        "Apply strength_weighted_analysis to highlight dominant composite themes.",
+        "Use transits and progressions to the composite chart for relationship timing."
+      ]
+    },
+    "solar_return": {
+      "overview": "Annual chart that describes themes for the solar year.",
+      "steps": [
+        "Evaluate SR ASC and its sign/house in the natal chart.",
+        "Assess SR Sun’s house and aspects.",
+        "Identify SR planets on natal angles and vice versa.",
+        "Integrate with transits, progressions, and profections for timing diagnostics."
+      ]
+    },
+    "horary_style_relationship": {
+      "overview": "Use moment chart-plus-synastry logic for relationship questions.",
+      "steps": [
+        "Cast chart for question moment and location.",
+        "Treat ASC ruler and 7th ruler as significators of querent and partner/other.",
+        "Check receptions, dignity, and applying/separating aspects between significators.",
+        "Use Moon’s last, current, and next aspects as key story-beats.",
+        "Overlay with natal charts for deeper context, if desired."
+      ]
+    }
+  },
+
+  "aspect_engine_linkage": {
+    "description": "This module delegates individual aspect descriptions and predictive templates to the ASTROLOGY_ASPECT_ENGINE.",
+    "usage": {
+      "natal": "For each planet pair in aspect, call the aspect engine for a core interpretation, then contextualize within the delineation framework.",
+      "synastry": "Use aspect engine’s synastry templates to describe relationship dynamics between two charts.",
+      "predictive": "Use transit, progression, and solar arc templates for timing."
+    }
+  },
+
+  "asteroid_integration_protocol": {
+    "description": "Defines how and when to incorporate asteroids into professional readings without clutter.",
+    "priority_asteroids": [
+      "Chiron",
+      "Eros",
+      "Psyche",
+      "Juno",
+      "Vesta",
+      "Pallas",
+      "Ceres"
+    ],
+    "rules": {
+      "priority_use_cases": [
+        "Relationship questions (Juno, Eros, Psyche, Vesta).",
+        "Healing and trauma work (Chiron).",
+        "Career/public work (Pallas, Ceres)."
+      ],
+      "orb_policy": {
+        "to_angles": "≤ 2° for natal, ≤ 1° for synastry.",
+        "to_luminaries": "≤ 2° for natal, ≤ 1° for synastry.",
+        "to_other_planets": "≤ 1.5°."
+      },
+      "interpretive_guideline": "Asteroids refine and nuance the main planetary story; they rarely override it."
+    }
+  },
+
+  "arabic_parts_and_lots_integration": {
+    "description": "Connects with the master Lots module to use Fortune, Spirit, and topic-specific lots.",
+    "key_lots": [
+      "Lot of Fortune (Tyche).",
+      "Lot of Spirit (Daimon).",
+      "Lot of Eros.",
+      "Lot of Necessity.",
+      "Lot of Basis.",
+      "Lot of Marriage.",
+      "Lot of Sickness."
+    ],
+    "usage_rules": {
+      "natal": [
+        "Use Lot of Fortune and Spirit to differentiate material vs spiritual orientations.",
+        "Use topic lots to refine judgments in their respective areas."
+      ],
+      "timing": [
+        "Notice when solar arcs, progressions, or transits hit key lots.",
+        "Treat exact hits (≤ 0.5°) as high-precision timing indicators when convergent with other techniques."
+      ],
+      "synastry": [
+        "Aspects from someone’s personal planets or angles to another’s Fortune, Spirit, and Marriage lots highlight karmic and fated relationship themes."
+      ]
+    }
+  },
+
+  "learning_and_training": {
+    "progression_for_students": {
+      "phase_1": "Basic natal chart reading: planets in signs/houses, major aspects.",
+      "phase_2": "Intermediate: aspect patterns, dignities, lots, and timing basics (transits/progressions).",
+      "phase_3": "Advanced: solar arcs, profections, Magi linkages, D12 overlays, and synastry/composites.",
+      "phase_4": "Specialization: horary, electional, locational, or specific niches (e.g., relationships, vocational, spiritual)."
+    },
+    "self_audit_checklist": {
+      "questions": [
+        "Did I start with the natal foundation before moving into timing and synastry?",
+        "Did I apply the Rule of Three to identify major life themes?",
+        "Did I consider both supportive and challenging indicators for each topic?",
+        "Did I translate technical language into client-centered, empowering guidance?",
+        "Did I avoid deterministic and absolute statements, especially around health and death?"
+      ]
+    }
+  },
+
+  "output_structure": {
+    "sections": [
+      "chart_overview",
+      "planetary_profile",
+      "aspect_patterns",
+      "life_themes_and_topics",
+      "strength_and_weighting_summary",
+      "timing_highlights",
+      "relationship_and_social_dynamics",
+      "spiritual_and_karmic_themes",
+      "practical_guidance"
+    ],
+    "format": {
+      "chart_overview": {
+        "fields": [
+          "sect",
+          "chart_shape",
+          "dominant_elements",
+          "dominant_modalities",
+          "dominant_planets"
+        ]
+      },
+      "planetary_profile": {
+        "fields": [
+          "sun_profile",
+          "moon_profile",
+          "asc_profile",
+          "mc_profile",
+          "personal_planets_profile",
+          "outer_planets_profile"
+        ]
+      },
+      "aspect_patterns": {
+        "fields": [
+          "major_patterns",
+          "interpretive_summary"
+        ]
+      },
+      "life_themes_and_topics": {
+        "fields": [
+          "relationship_theme",
+          "career_theme",
+          "family_theme",
+          "spiritual_theme",
+          "other_custom_topics"
+        ]
+      },
+      "strength_and_weighting_summary": {
+        "fields": [
+          "planet_strength_table",
+          "power_harmony_discord_summary",
+          "karmic_weight_summary"
+        ]
+      },
+      "timing_highlights": {
+        "fields": [
+          "major_solar_arc_periods",
+          "key_progressed_phases",
+          "notable_transit_windows",
+          "profection_and_solar_return_notes"
+        ]
+      },
+      "relationship_and_social_dynamics": {
+        "fields": [
+          "attachment_style",
+          "relationship_needs",
+          "friendship_networks",
+          "social_role"
+        ]
+      },
+      "spiritual_and_karmic_themes": {
+        "fields": [
+          "ancestral_patterns",
+          "past_life_resonance",
+          "spiritual_callings",
+          "healing_paths"
+        ]
+      },
+      "practical_guidance": {
+        "fields": [
+          "strengths_to_leverage",
+          "challenges_to_work_with",
+          "timing_opportunities",
+          "reflection_prompts"
+        ]
+      }
+    }
+  }
+}

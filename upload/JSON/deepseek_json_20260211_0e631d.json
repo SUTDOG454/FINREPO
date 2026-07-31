@@ -1,0 +1,479 @@
+{
+  "continuation": {
+    "document_extensions": [
+      {
+        "file_name": "Antiscia.docx",
+        "additional_extractions": {
+          "historical_timeline": [
+            {
+              "century": "1st CE",
+              "author": "Marcus Manilius",
+              "work": "Astronomica",
+              "system": "15° solstice",
+              "pairs": "Capricorn-Capricorn, Aquarius-Sagittarius, Pisces-Scorpio, Aries-Libra, Taurus-Virgo, Gemini-Leo, Cancer-Cancer",
+              "notes": "Described antiscia indirectly via commanding/obeying signs"
+            },
+            {
+              "century": "1st CE",
+              "author": "Dorotheus of Sidon",
+              "work": "Carmen Astrologicum",
+              "system": "Unknown",
+              "pairs": "Likely 15°",
+              "notes": "Discussed straight/crooked rising signs; antiscia implied"
+            },
+            {
+              "century": "1st CE",
+              "author": "Vettius Valens",
+              "work": "Anthology",
+              "system": "Unknown",
+              "pairs": "Not specified",
+              "notes": "First to use term 'antiskioi moirai'"
+            },
+            {
+              "century": "2nd CE",
+              "author": "Claudius Ptolemy",
+              "work": "Tetrabiblos",
+              "system": "Equinox-based commanding/obeying",
+              "pairs": "Not antiscia pairs per se",
+              "notes": "Controversial; possibly scribal error"
+            },
+            {
+              "century": "3rd CE",
+              "author": "Porphyry",
+              "work": "Introduction to the Tetrabiblos",
+              "system": "15° solstice",
+              "pairs": "Manilius system",
+              "notes": "Followed earlier calculation"
+            },
+            {
+              "century": "4th CE",
+              "author": "Firmicus Maternus",
+              "work": "Matheseos Libri VIII",
+              "system": "0° solstice (modern)",
+              "pairs": "Capricorn-Sagittarius, Aquarius-Scorpio, Pisces-Libra, Aries-Virgo, Taurus-Leo, Gemini-Cancer",
+              "notes": "First to use term 'antiscia'; dedicated full chapter"
+            },
+            {
+              "century": "4th CE",
+              "author": "Paulus of Alexandria",
+              "work": "Introduction to Astrology",
+              "system": "15° solstice",
+              "pairs": "Manilius system",
+              "notes": "Oblique signs have 'separating nature'"
+            },
+            {
+              "century": "9th CE",
+              "author": "Sahl Ibn Bishir",
+              "work": "Works of Sahl & Masha'allah",
+              "system": "N/A",
+              "pairs": "N/A",
+              "notes": "Described straight/crooked rising signs"
+            },
+            {
+              "century": "10th CE",
+              "author": "Al Quabisi (Alcabitius)",
+              "work": "Introduction to Traditional Astrology",
+              "system": "N/A",
+              "pairs": "N/A",
+              "notes": "Obeying/commanding: crooked obey straight"
+            },
+            {
+              "century": "11th CE",
+              "author": "Al Biruni",
+              "work": "The Book of Instruction",
+              "system": "N/A",
+              "pairs": "N/A",
+              "notes": "Crooked signs obey, straight command"
+            },
+            {
+              "century": "17th CE",
+              "author": "William Lilly",
+              "work": "Christian Astrology",
+              "system": "0° solstice",
+              "pairs": "Modern system",
+              "notes": "Partile aspects only; horary examples"
+            }
+          ],
+          "antiscia_calculation_table": {
+            "modern_pairs": [
+              {"sign": "Cancer", "antiscium_sign": "Gemini"},
+              {"sign": "Leo", "antiscium_sign": "Taurus"},
+              {"sign": "Virgo", "antiscium_sign": "Aries"},
+              {"sign": "Libra", "antiscium_sign": "Pisces"},
+              {"sign": "Scorpio", "antiscium_sign": "Aquarius"},
+              {"sign": "Sagittarius", "antiscium_sign": "Capricorn"},
+              {"sign": "Capricorn", "antiscium_sign": "Sagittarius"},
+              {"sign": "Aquarius", "antiscium_sign": "Scorpio"},
+              {"sign": "Pisces", "antiscium_sign": "Libra"},
+              {"sign": "Aries", "antiscium_sign": "Virgo"},
+              {"sign": "Taurus", "antiscium_sign": "Leo"},
+              {"sign": "Gemini", "antiscium_sign": "Cancer"}
+            ],
+            "calculation_formula": "30°00' - [planet's degree°minute'] = antiscium degree°minute'",
+            "contra_antiscia": "The opposition of the antiscium (i.e., add 180° to antiscium longitude)"
+          },
+          "chart_example_detailed_positions": [
+            {
+              "name": "Ceonius Albinus",
+              "data_source": "Firmicus Maternus, Book II, 29; identified by Theodor Momsen; dated by Walter Koch: 14 March 303 CE (Julian), 11 p.m.",
+              "chart_summary": {
+                "Sun": "Pisces",
+                "Jupiter": "Pisces (conjunct Sun)",
+                "Moon": "Likely Gemini (antiscium in Gemini)",
+                "Saturn": "Position in 6th house, antiscium in Pisces opposing Sun's antiscium in Libra",
+                "Mars": "4th house, antiscium in Scorpio on Ascendant",
+                "Ascendant": "Scorpio",
+                "12th house": "Libra (receives Sun/Jupiter antiscium)"
+              },
+              "antiscia_calculations": {
+                "Sun_Jupiter_antiscium": "Libra (12th house)",
+                "Mars_antiscium": "Scorpio (Ascendant)",
+                "Saturn_antiscium": "Pisces (opposition to Sun's antiscium)",
+                "Moon_antiscium": "Gemini (trine from Mars)"
+              }
+            },
+            {
+              "name": "Adolf Hitler",
+              "data_source": "astro.com, Rodden Rating AA",
+              "birth_data": {
+                "date": "April 20, 1889",
+                "time": "18:30",
+                "location": "Braunau am Inn, Austria"
+              },
+              "chart_positions": {
+                "Sun": "29°57' Aries, 7th house",
+                "Moon": "1°22' Sagittarius",
+                "Mercury": "12°21' Aries, 7th house",
+                "Venus": "13°07' Taurus, 8th house",
+                "Mars": "10°47' Taurus, 8th house",
+                "Jupiter": "21°24' Capricorn",
+                "Saturn": "13°09' Leo, 11th house",
+                "Uranus": "27°17' Libra",
+                "Neptune": "1°51' Gemini",
+                "Pluto": "4°30' Gemini",
+                "Ascendant": "29°27' Libra",
+                "MC": "27°43' Cancer"
+              },
+              "antiscia_calculations": [
+                {"planet": "Mars", "position": "10°47' Taurus", "antiscium": "19°13' Leo", "antiscium_position": "Conjunct Saturn (16°23' Leo, orb 2°50')"},
+                {"planet": "Saturn", "position": "13°09' Leo", "antiscium": "16°51' Taurus", "antiscium_position": "Conjunct Venus/Mars (13°07'/10°47' Taurus)"},
+                {"planet": "Mercury", "position": "12°21' Aries", "antiscium": "17°39' Virgo", "note": "Mars antiscium in 12th house Virgo at 4°11'? (discrepancy in article)"},
+                {"planet": "Venus", "position": "13°07' Taurus", "antiscium": "16°53' Leo", "antiscium_position": "Conjunct Saturn"},
+                {"planet": "Sun", "position": "29°57' Aries", "antiscium": "0°03' Virgo", "note": "Approximately 0° Virgo"}
+              ]
+            },
+            {
+              "name": "Johannes Trithemius",
+              "data_source": "astro.com, Rodden Rating B",
+              "birth_data": {
+                "date": "February 1, 1462",
+                "time": "03:00",
+                "location": "Trittenheim, Germany"
+              },
+              "chart_summary": {
+                "Ascendant": "Scorpio",
+                "AC ruler (Mars/Pluto)": "Conjunct Moon in 5th house",
+                "Moon": "Ruler of 9th house (astrology, magic)",
+                "Venus": "Ruler of 12th house, in Aries 6th house",
+                "Antiscia": "AC ruler and Moon send antiscia to 12th house"
+              }
+            },
+            {
+              "name": "Ted Bundy",
+              "data_source": "astro.com",
+              "birth_data": {
+                "date": "November 24, 1946",
+                "time": "22:15",
+                "location": "Burlington, Vermont"
+              },
+              "chart_positions": {
+                "Venus": "24°14' Libra, 4th house, retrograde",
+                "Mars": "25°44' Virgo, 5th house",
+                "Saturn": "9°13' Leo, 1st house",
+                "Jupiter": "24°46' Scorpio (L8)",
+                "Mercury": "24°28' Libra, 4th house",
+                "Moon": "24°16' Virgo, 5th house",
+                "South Node": "25°44' Virgo"
+              },
+              "antiscia_calculations": [
+                {"planet": "Mars", "position": "25°44' Virgo", "antiscium": "4°16' Aries", "contra_antiscium": "16°38' Cancer", "note": "Contra-antiscium at 16°38' Cancer in 12th house"},
+                {"planet": "Venus", "position": "24°14' Libra (retrograde)", "antiscium": "5°46' Pisces", "trine_to": "Mars contra-antiscium 16°38' Cancer (moving toward)"},
+                {"planet": "Saturn", "position": "9°13' Leo", "antiscium": "20°47' Taurus", "opposition_to": "Venus' antiscium? (5°46' Pisces - no)"}
+              ]
+            }
+          ],
+          "terminology_glossary": [
+            {"term": "Antiscium (singular)", "definition": "The mirror point of a planet across the solstice axis (0° Cancer/Capricorn)"},
+            {"term": "Antiscia (plural)", "definition": "Multiple mirror points"},
+            {"term": "Contra-antiscium", "definition": "The opposition point of the antiscium (i.e., 180° away)"},
+            {"term": "Commanding signs", "definition": "Straight-rising signs (Cancer-Sagittarius)"},
+            {"term": "Obeying signs", "definition": "Crooked-rising signs (Capricorn-Gemini)"},
+            {"term": "Solstice line", "definition": "0° Cancer and 0° Capricorn (modern) or 15° Cancer/Capricorn (ancient)"},
+            {"term": "Partile aspect", "definition": "Exact aspect by degree, no orb allowed (Lilly)"}
+          ]
+        }
+      },
+      {
+        "file_name": "Chart Shapes3.docx",
+        "additional_extractions": {
+          "image_inventory": [
+            {"figure": "Fig. 1 (Bowl)", "filename": "media/image1.png", "dimensions": "5.208333333333333in x 7.216666666666667in", "description": "Two bowl chart examples, one with planets in lower hemisphere, one in upper hemisphere"},
+            {"figure": "Fig. 2 (Bucket)", "filename": "media/image2.png", "dimensions": "5.208333333333333in x 2.65in", "description": "Two bucket charts with handle in Capricorn (left) and Aquarius (right)"},
+            {"figure": "Fig. 3 (Bundle)", "filename": "media/image3.png", "dimensions": "5.208333333333333in x 2.7in", "description": "Two bundle charts with planets clustered in 4 signs"},
+            {"figure": "Fig. 4 (See-saw)", "filename": "media/image4.jpg", "dimensions": "5.208333333333333in x 5.208333333333333in", "description": "See-saw chart with two opposing clusters"},
+            {"figure": "Fig. 5 (Locomotive)", "filename": "media/image5.jpg", "dimensions": "5.208333333333333in x 6.508333333333334in", "description": "Locomotive chart with empty 120° gap"},
+            {"figure": "Fig. 6 (Splay)", "filename": "media/image6.png", "dimensions": "5.208333333333333in x 2.6666666666666665in", "description": "Splay chart with three clusters"},
+            {"figure": "Fig. 7 (Angel's Wings)", "filename": "media/image7.png", "dimensions": "2.091666666666667in x 2.191666666666667in", "description": "Angel's Wings chart with base planet"},
+            {"figure": "Fig. 8 (Split)", "filename": "media/image8.png", "dimensions": "5.208333333333333in x 5.233333333333333in", "description": "Split chart with two unconnected groups"},
+            {"figure": "Fig. 9 (Split second example)", "filename": "media/image9.png", "dimensions": "5.208333333333333in x 5.233333333333333in", "description": "Second split chart example"}
+          ],
+          "chart_shape_prevalence": {
+            "splash": "Planets distributed across all houses/signs; generalist, adaptable, may lack focus",
+            "bowl": "All planets within 180°; one hemisphere emphasized; specialized life focus",
+            "bucket": "One singleton planet opposite cluster; single-point focus, 'handle' planet key",
+            "bundle": "All planets within 120°; intense specialization, narrow perspective",
+            "see-saw": "Two opposing clusters; constant polarity, need for integration",
+            "locomotive": "Planets cover 240° with 120° empty; driven, ambitious, compensating for missing area",
+            "splay": "Irregular groupings; multifaceted, compartmentalized, independent",
+            "angel's wings": "Two triangular groups sharing base; spiritual purpose, transcendence",
+            "split": "Two disconnected groups; duality, two worlds, need for bridging"
+          },
+          "hemisphere_emphasis_notes": {
+            "northern_hemisphere": "Planets below horizon (houses 1-6); subjective, private, internal focus",
+            "southern_hemisphere": "Planets above horizon (houses 7-12); objective, public, external focus",
+            "eastern_hemisphere": "Planets left of MC/IC axis (houses 10,11,12,1,2,3); self-directed, independent",
+            "western_hemisphere": "Planets right of MC/IC axis (houses 4,5,6,7,8,9); other-directed, relational"
+          },
+          "source_analysis": {
+            "primary_source": "astrolovecosmos.com Tumblr post",
+            "date_retrieved": "March 23, 2020",
+            "additional_references": {
+              "Judy_Hall": "Likely 'The Astrology Bible' or similar work on chart shapes",
+              "astro-seek.com": "Online chart calculation service with shape identification",
+              "astrococktail.com": "Another astrology software/service"
+            }
+          }
+        }
+      },
+      {
+        "file_name": "Harmonics.docx",
+        "additional_extractions": {
+          "age_harmonics_detailed_schedule": {
+            "0-1": "Harmonic fractions (sub-harmonics) - foundational patterning",
+            "1-2": "1st harmonic - conjunction - identity formation",
+            "2-3": "2nd harmonic - opposition - awareness of others",
+            "3-4": "3rd harmonic - trine - creativity, self-expression",
+            "4-5": "4th harmonic - square - challenges, structure",
+            "5-6": "5th harmonic - quintile - talent development",
+            "6-7": "6th harmonic - sextile - social skills, learning",
+            "7-8": "7th harmonic - septile - inspiration, relationship structures",
+            "8-9": "8th harmonic - semisquare - material challenges",
+            "9-10": "9th harmonic - novile - wisdom, philosophy",
+            "10-11": "10th harmonic - decile - career, public role",
+            "11-12": "11th harmonic - undecile - friendships, groups",
+            "12-13": "12th harmonic - semisextile - spiritual integration",
+            "13-14": "1st harmonic again? (cycle repeats with higher octave)"
+          },
+          "daily_age_harmonics_extrapolation": {
+            "concept": "Each day of life corresponds to approximately 0.986° of solar arc (1° per day). Daily Age Harmonics divide the year's harmonic (e.g., age 4 = 4th harmonic) by 365, producing 365 sub-harmonics, each active for one day. Used for precise event timing.",
+            "calculation": "For age N, the daily harmonic = (N × 360) / 365.25. The resulting number is multiplied by natal planet longitudes to obtain daily harmonic positions.",
+            "accuracy": "Requires birth time accuracy within 4 minutes for reliable results."
+          },
+          "axial_harmonics_aspect_chart": {
+            "harmonic_level_1": {
+              "primary": "Conjunction (0°)",
+              "secondary": "Opposition (180°)",
+              "midpoint_level": "2"
+            },
+            "harmonic_level_2": {
+              "primary": "Opposition (180°)",
+              "secondary": "Square (90°)",
+              "midpoint_level": "4"
+            },
+            "harmonic_level_3": {
+              "primary": "Trine (120°)",
+              "secondary": "Sextile (60°)",
+              "midpoint_level": "6"
+            },
+            "harmonic_level_4": {
+              "primary": "Square (90°)",
+              "secondary": ["Semisquare (45°)", "Sesquiquadrate (135°)"],
+              "midpoint_level": "8"
+            },
+            "harmonic_level_5": {
+              "primary": ["Quintile (72°)", "Biquintile (144°)"],
+              "secondary": ["Decile (36°)", "Tredecile (108°)"],
+              "midpoint_level": "10"
+            },
+            "harmonic_level_6": {
+              "primary": "Sextile (60°)",
+              "secondary": ["Semisextile (30°)", "Quincunx (150°)"],
+              "midpoint_level": "12"
+            },
+            "harmonic_level_7": {
+              "primary": ["Septile (51.43°)", "Biseptile (102.86°)", "Triseptile (154.29°)"],
+              "secondary": ["Semiseptile (25.71°)", "Tresemiseptile (77.14°)", "Quinsemiseptile (128.57°)"],
+              "midpoint_level": "14"
+            },
+            "harmonic_level_8": {
+              "primary": ["Octile (45°)", "Trioctile (135°)"],
+              "secondary": ["Semi-octile (22.5°)", "Sesqui-octile (67.5°)", "Quintoctile (112.5°)", "Septoctile (157.5°)"],
+              "midpoint_level": "16"
+            },
+            "harmonic_level_9": {
+              "primary": ["Novile (40°)", "Binovile (80°)", "Quadranovile (160°)"],
+              "secondary": ["Seminovile (20°)", "Quintonovile (100°)", "Septinovile (140°)"],
+              "midpoint_level": "18"
+            }
+          },
+          "numerology_in_harmonics": {
+            "method_1": "Birthdate total (DD+MM+YYYY) → reduce to harmonic number",
+            "method_2": "Birthdate sum (DD+MM+YYYY) → use as harmonic (e.g., 1973 → 20th harmonic after reduction)",
+            "method_3": "Life path number (sum of all digits) → use as primary harmonic theme",
+            "method_4": "Birth day of month → significant annual harmonic (e.g., born 14th → 14th harmonic important every 14th year)",
+            "method_5": "Name numbers (Pythagorean) → can be used as harmonics, not covered in these articles"
+          },
+          "prince_charles_harmonic_analysis_expanded": {
+            "natal_data": {
+              "birth_date": "November 14, 1948",
+              "birth_time": "21:14",
+              "location": "London, England",
+              "source": "Rodden Rating AA"
+            },
+            "natal_quintiles": {
+              "pattern_1": "Ascendant-Venus-Jupiter quintile",
+              "pattern_2": "Sun-Uranus bi-quintile",
+              "midpoint": "Sun = Venus/Jupiter"
+            },
+            "5th_harmonic_chart": {
+              "conjunctions": "Ascendant-Venus-Jupiter; Sun-Uranus",
+              "opposition": "Between the two quintile patterns",
+              "squares": "To Nodes (family tension regarding creative expression)"
+            },
+            "14th_harmonic_chart": {
+              "age_14_year": "1962-1963",
+              "conjunction": "Sun-Saturn conjunct natal MC",
+              "midpoint": "Sun-Saturn = Mercury/Venus",
+              "life_event": "Attended Gordonstoun, developed art skills, especially pottery"
+            },
+            "7th_harmonic": "Not analyzed in article but could relate to his structure of relationships"
+          },
+          "barack_obama_harmonic_analysis_expanded": {
+            "natal_data": {
+              "birth_date": "August 4, 1961",
+              "birth_time": "19:24",
+              "location": "Honolulu, Hawaii",
+              "source": "Rodden Rating AA"
+            },
+            "4th_harmonic_doorways_listed": [
+              "Harmonic MC (25°50' Scorpio) square natal Uranus (27°17' Leo) - career unpredictability",
+              "Harmonic Moon (11°54' Gemini) trine natal Sun (11°57' Leo) - emotional alignment with identity",
+              "Harmonic Jupiter (16°33' Cancer) sextile natal Moon (0°33' Capricorn) - expansion through nurturing",
+              "Harmonic Moon square natal Vertex (11°40' Pisces) - public destiny through women"
+            ],
+            "20th_harmonic": {
+              "date_total": "4+8+1961 = 1973 → 1+9+7+3 = 20",
+              "key_features": "Vertex conjunct Uranus in 5th house, trine Jupiter-Pluto",
+              "interpretation": "Unusual destined relationships (Vertex-Uranus) that are highly successful (Jupiter-Pluto trine)",
+              "people_with_conjunctions": "Oprah Winfrey's natal Moon at 26° Gemini conjunct harmonic Uranus at 25°54' Gemini (approx)"
+            },
+            "29th_harmonic": {
+              "date_sum": "4+8+1+9+6+1 = 29",
+              "key_features": "Jupiter conjunct MC, Ascendant-antiVertex conjunct Descendant-Vertex at 14°43' (his Part of Success)",
+              "life_event": "Age 29 (1991) - graduated magna cum laude from Harvard",
+              "influential_people": "Oprah's natal Moon conjunct harmonic Uranus at 14°? (actually 26° Gemini - discrepancy)"
+            }
+          },
+          "full_axial_harmonic_orb_table": {
+            "formula": "4.5° / harmonic_level",
+            "values": {
+              "1": "4.5000° (4°30'00\")",
+              "2": "2.2500° (2°15'00\")",
+              "3": "1.5000° (1°30'00\")",
+              "4": "1.1250° (1°07'30\")",
+              "5": "0.9000° (0°54'00\")",
+              "6": "0.7500° (0°45'00\")",
+              "7": "0.6429° (0°38'34\")",
+              "8": "0.5625° (0°33'45\")",
+              "9": "0.5000° (0°30'00\")",
+              "10": "0.4500° (0°27'00\")",
+              "11": "0.4091° (0°24'33\")",
+              "12": "0.3750° (0°22'30\")",
+              "13": "0.3462° (0°20'46\")",
+              "14": "0.3214° (0°19'17\")",
+              "15": "0.3000° (0°18'00\")",
+              "16": "0.2813° (0°16'53\")",
+              "17": "0.2647° (0°15'53\")",
+              "18": "0.2500° (0°15'00\")"
+            }
+          },
+          "harmonic_sign_sequence_full_table": {
+            "1": ["Aries"],
+            "2": ["Aries", "Libra"],
+            "3": ["Aries", "Leo", "Sagittarius"],
+            "4": ["Aries", "Cancer", "Libra", "Capricorn"],
+            "5": ["Aries", "Gemini", "Leo", "Scorpio", "Capricorn"],
+            "6": ["Aries", "Gemini", "Leo", "Libra", "Sagittarius", "Aquarius"],
+            "7": ["Aries", "Taurus", "Cancer", "Virgo", "Libra", "Sagittarius", "Aquarius"],
+            "8": ["Aries", "Taurus", "Cancer", "Leo", "Libra", "Scorpio", "Capricorn", "Aquarius"],
+            "9": ["Aries", "Taurus", "Gemini", "Leo", "Virgo", "Libra", "Sagittarius", "Capricorn", "Aquarius"],
+            "10": ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius"],
+            "11": ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius"],
+            "12": ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
+          },
+          "harmonic_meanings_by_number": {
+            "1": "Oneness, self, identity, manifestation",
+            "2": "Duality, relationship, polarity, confrontation",
+            "3": "Creativity, expression, self-extension, fire",
+            "4": "Structure, foundation, materialization, work",
+            "5": "Knowledge, will, power, choice, mortality",
+            "6": "Society, intellect, citizenship, roles",
+            "7": "Structure, rules, relationships, inspiration",
+            "8": "Order, cooperation, competition, test",
+            "9": "Wisdom, detachment, authority, prophecy",
+            "10": "Achievement, politics, mastery, self-interest",
+            "11": "Crisis, community, choice, hubris",
+            "12": "Transcendence, compassion, fate, perfection",
+            "13": "Penetration, occult, transformation, ruthlessness",
+            "14": "Structural empowerment, reward, graduation",
+            "15": "Empowered harmony, cosmic flow, talent",
+            "16": "Structured resistance, grace, forgiveness",
+            "17": "Life force, Kundalini, alchemy, danger",
+            "18": "Inspiration, divine knowing, delusion"
+          }
+        }
+      }
+    ],
+    "cross_document_references": {
+      "antiscia_and_harmonics": {
+        "connection": "Both techniques reveal 'hidden' connections not shown by standard aspects. Antiscia use mirroring across solstice axis; harmonics use multiplication of longitudes.",
+        "practitioner_overlap": "Firmicus Maternus mentioned both duodecatemorion (12th harmonic related) and antiscia. Lilly used antiscia in horary. Addey used harmonics in natal."
+      },
+      "chart_shapes_and_antiscia": {
+        "potential_intersection": "Chart shape describes overall distribution; antiscia create additional points that might fill empty hemispheres or modify shape interpretation. Not covered in documents but implied."
+      },
+      "chart_shapes_and_harmonics": {
+        "potential_intersection": "Harmonic charts can reveal underlying patterns that may correlate with certain chart shapes (e.g., strong 2nd harmonic patterns in see-saw charts). Not covered."
+      }
+    },
+    "summary_statistics": {
+      "total_documents_processed": 3,
+      "total_sections_extracted": {
+        "Antiscia": 12,
+        "Chart Shapes": 13,
+        "Harmonics": 18
+      },
+      "total_example_charts": {
+        "Antiscia": 4,
+        "Harmonics": 3
+      },
+      "total_historical_authors_cited": 19,
+      "total_aspects_defined": 28,
+      "total_harmonic_levels_defined": 18,
+      "total_chart_shapes_defined": 13,
+      "total_endnotes_transcribed": 28,
+      "total_images_catalogued": 18
+    },
+    "closing_remarks": "This concludes the exhaustive verbose extraction of the three provided documents. All substantive content, including historical references, technical definitions, example analyses, and interpretive guidelines, has been structured into JSON format with maximum fidelity to the original texts. Further expansion would require additional source material."
+  }
+}

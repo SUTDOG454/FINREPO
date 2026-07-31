@@ -1,0 +1,84 @@
+{
+  "harmonic_synastry_weights": {
+    "description": "Tree-specific harmonic confirmation weights for synastry scoring",
+    "default_harmonic_weight": 0.0,
+    "harmonics": {
+      "5th": {
+        "angle": 72.0,
+        "relationship_theme": "attraction, creativity, romance, style, charm, artistic affinity",
+        "harmonic_aspects": ["quintile", "biquintile"],
+        "default_weight": 1.05,
+        "best_domain": "relationship_marriage_tree",
+        "secondary_domains": ["wealth_tree", "intellect_tree"],
+        "orb_standard": 1.5,
+        "interpretation": "Reveals creative chemistry, romantic spark, and aesthetic compatibility."
+      },
+      "7th": {
+        "angle": 51.428571,
+        "relationship_theme": "fate-like bond, inspired compatibility, skillful intimacy, spiritual focus",
+        "harmonic_aspects": ["septile", "biseptile", "triseptile"],
+        "default_weight": 1.08,
+        "best_domain": "relationship_marriage_tree",
+        "secondary_domains": ["spiritual_tree", "leadership_tree"],
+        "orb_standard": 1.0,
+        "interpretation": "Indicates a destined, spiritually charged connection that feels guided or fated."
+      },
+      "9th": {
+        "angle": 40.0,
+        "relationship_theme": "marriage, trust, soul-purpose, shared meaning, spiritual partnership",
+        "harmonic_aspects": ["novile", "binovile", "quadranovile"],
+        "default_weight": 1.12,
+        "best_domain": "relationship_marriage_tree",
+        "secondary_domains": ["wealth_tree", "spiritual_tree"],
+        "orb_standard": 1.0,
+        "interpretation": "Strongest harmonic for marriage-grade trust, soulmate resonance, and shared life purpose."
+      },
+      "11th": {
+        "angle": 32.727272,
+        "relationship_theme": "idealism, yearning, instability, unconventional rapport, restlessness",
+        "harmonic_aspects": ["undecile", "biundecile"],
+        "default_weight": 0.98,
+        "best_domain": "relationship_marriage_tree",
+        "secondary_domains": ["creativity_tree"],
+        "orb_standard": 0.8,
+        "interpretation": "Indicates emotional fascination and idealistic longing, but can also signal instability."
+      },
+      "13th": {
+        "angle": 27.692307,
+        "relationship_theme": "specialized transformation, refinement, alchemical change",
+        "harmonic_aspects": ["tredecile"],
+        "default_weight": 0.95,
+        "best_domain": "transformation_tree",
+        "secondary_domains": ["wealth_tree"],
+        "orb_standard": 0.8,
+        "interpretation": "Subtle transformation and refinement in relationship dynamics."
+      },
+      "24th": {
+        "angle": 15.0,
+        "relationship_theme": "subtle integration, layered confirmation, micro-harmonics",
+        "harmonic_aspects": ["quartodecile"],
+        "default_weight": 0.92,
+        "best_domain": "all_domains",
+        "secondary_domains": [],
+        "orb_standard": 0.5,
+        "interpretation": "Micro-pattern confirmation for precise resonance detection."
+      },
+      "32nd": {
+        "angle": 11.25,
+        "relationship_theme": "micro-pattern confirmation, precision resonance, fine-tuning",
+        "harmonic_aspects": ["triacontadile"],
+        "default_weight": 0.9,
+        "best_domain": "all_domains",
+        "secondary_domains": [],
+        "orb_standard": 0.3,
+        "interpretation": "Highest precision harmonic for confirming subtle patterns."
+      }
+    },
+    "harmonic_calculation": {
+      "formula": "harmonic_position = (natal_longitude × harmonic_number) mod 360",
+      "example": "Natal Venus at 225° (15° Scorpio) × 9 = 2025 mod 360 = 225° → 15° Scorpio again",
+      "synastry_method": "Calculate harmonic charts for both partners, then compare harmonic positions to partner's natal chart and to synastry midpoints",
+      "confirmation_rule": "Harmonic confirmation only applies when the same bond pattern appears in harmonic form AND in natal synastry"
+    }
+  }
+}

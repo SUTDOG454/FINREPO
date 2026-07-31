@@ -1,0 +1,4149 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"astrolearn_integration_v6_4": {
+			"type": "object",
+			"properties": {
+				"astrolearn_interpretation_weighting_matrix": {
+					"type": "object",
+					"properties": {
+						"chart_shapes": {
+							"type": "object",
+							"properties": {
+								"Bowl": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Bucket": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Bundle": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Fan": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Locomotive": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Seesaw": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Splash": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Splay": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"metadata": {
+							"type": "object",
+							"properties": {
+								"source": {
+									"type": "string"
+								}
+							}
+						},
+						"natal_chart_priority_tiers": {
+							"type": "object",
+							"properties": {
+								"TIER_1_ESSENTIAL_5": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"weight": {
+											"type": "string"
+										}
+									}
+								},
+								"TIER_2_PRIMARY": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"weight": {
+											"type": "string"
+										}
+									}
+								},
+								"TIER_3_SECONDARY": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"weight": {
+											"type": "string"
+										}
+									}
+								},
+								"TIER_4_CONTEXT": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"weight": {
+											"type": "string"
+										}
+									}
+								},
+								"TIER_5_REFINEMENT": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"weight": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"orb_priority_matrix": {
+							"type": "object",
+							"properties": {
+								"1_to_3_degrees": {
+									"type": "string"
+								},
+								"3_to_5_degrees": {
+									"type": "string"
+								},
+								"5_to_7_degrees": {
+									"type": "string"
+								},
+								"magi_alignment": {
+									"type": "string"
+								},
+								"over_7_degrees": {
+									"type": "string"
+								},
+								"under_1_degree": {
+									"type": "string"
+								}
+							}
+						},
+						"synastry_priority_tiers": {
+							"type": "object",
+							"properties": {
+								"TIER_1_BOND_INDICATORS": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magi_correlation": {
+											"type": "string"
+										},
+										"minimum_score": {
+											"type": "integer"
+										}
+									}
+								},
+								"TIER_2_COMPATIBILITY": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magi_correlation": {
+											"type": "string"
+										},
+										"minimum_score": {
+											"type": "integer"
+										}
+									}
+								},
+								"TIER_3_TENSION_GROWTH": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"note": {
+											"type": "string"
+										},
+										"synthesis": {
+											"type": "string"
+										}
+									}
+								},
+								"TIER_4_BACKGROUND": {
+									"type": "object",
+									"properties": {
+										"factors": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"note": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"conceptual_foundation_duality": {
+					"type": "object",
+					"properties": {
+						"planet_sex_classification": {
+							"type": "object",
+							"properties": {
+								"feminine_houses": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "integer" } ]
+									}
+								},
+								"feminine_planets": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"hermaphrodite": {
+									"type": "object",
+									"properties": {
+										"description": {
+											"type": "string"
+										},
+										"planet": {
+											"type": "string"
+										}
+									}
+								},
+								"masculine_houses": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "integer" } ]
+									}
+								},
+								"masculine_planets": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"planetary_representations": {
+									"type": "object",
+									"properties": {
+										"Jupiter": {
+											"type": "string"
+										},
+										"Mars": {
+											"type": "string"
+										},
+										"Mercury": {
+											"type": "string"
+										},
+										"Moon": {
+											"type": "string"
+										},
+										"Neptune": {
+											"type": "string"
+										},
+										"Saturn": {
+											"type": "string"
+										},
+										"Sun": {
+											"type": "string"
+										},
+										"Uranus": {
+											"type": "string"
+										},
+										"Venus": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"prenatal_epoch_trutine_of_hermes": {
+							"type": "object",
+							"properties": {
+								"description": {
+									"type": "string"
+								},
+								"keywords": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"sex_law": {
+									"type": "string"
+								},
+								"uses": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								}
+							}
+						},
+						"principle_of_duality": {
+							"type": "object",
+							"properties": {
+								"integration": {
+									"type": "string"
+								},
+								"keywords": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"statement": {
+									"type": "string"
+								}
+							}
+						},
+						"psychic_vs_physical_sex": {
+							"type": "object",
+							"properties": {
+								"feminine_negative_signs": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"keywords": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"masculine_positive_signs": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"rule_of_thumb": {
+									"type": "string"
+								},
+								"statement": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"fixed_stars_catalog": {
+					"type": "object",
+					"properties": {
+						"four_royal_stars_summary": {
+							"type": "object",
+							"properties": {
+								"Aldebaran": {
+									"type": "object",
+									"properties": {
+										"direction": {
+											"type": "string"
+										},
+										"season": {
+											"type": "string"
+										},
+										"test": {
+											"type": "string"
+										}
+									}
+								},
+								"Antares": {
+									"type": "object",
+									"properties": {
+										"direction": {
+											"type": "string"
+										},
+										"season": {
+											"type": "string"
+										},
+										"test": {
+											"type": "string"
+										}
+									}
+								},
+								"Fomalhaut": {
+									"type": "object",
+									"properties": {
+										"direction": {
+											"type": "string"
+										},
+										"season": {
+											"type": "string"
+										},
+										"test": {
+											"type": "string"
+										}
+									}
+								},
+								"Regulus": {
+									"type": "object",
+									"properties": {
+										"direction": {
+											"type": "string"
+										},
+										"season": {
+											"type": "string"
+										},
+										"test": {
+											"type": "string"
+										}
+									}
+								},
+								"overview": {
+									"type": "string"
+								}
+							}
+						},
+						"metadata": {
+							"type": "object",
+							"properties": {
+								"magnitude": {
+									"type": "string"
+								},
+								"method": {
+									"type": "string"
+								},
+								"orb_rule": {
+									"type": "string"
+								},
+								"precession": {
+									"type": "string"
+								},
+								"sources": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"strongest_placement": {
+									"type": "string"
+								}
+							}
+						},
+						"stars": {
+							"type": "object",
+							"properties": {
+								"Alcyone": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Aldebaran": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										},
+										"royal_star": {
+											"type": "string"
+										},
+										"test": {
+											"type": "string"
+										}
+									}
+								},
+								"Algol": {
+									"type": "object",
+									"properties": {
+										"brady": {
+											"type": "string"
+										},
+										"conjunct_ASC": {
+											"type": "string"
+										},
+										"conjunct_MC": {
+											"type": "string"
+										},
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Alhena": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Antares": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										},
+										"royal_star": {
+											"type": "string"
+										},
+										"test": {
+											"type": "string"
+										}
+									}
+								},
+								"Arcturus": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Bellatrix": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Canopus": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Castor": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										}
+									}
+								},
+								"Denebola": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										}
+									}
+								},
+								"El_Nath": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										}
+									}
+								},
+								"Fomalhaut": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										},
+										"royal_star": {
+											"type": "string"
+										},
+										"test": {
+											"type": "string"
+										}
+									}
+								},
+								"Pollux": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										}
+									}
+								},
+								"Procyon": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Regulus": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										},
+										"precession_note": {
+											"type": "string"
+										},
+										"royal_star": {
+											"type": "string"
+										},
+										"test": {
+											"type": "string"
+										}
+									}
+								},
+								"Rigel": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Scheat": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								},
+								"Sirius": {
+									"type": "object",
+									"properties": {
+										"conjunct_ASC": {
+											"type": "string"
+										},
+										"conjunct_MC": {
+											"type": "string"
+										},
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										},
+										"significance": {
+											"type": "string"
+										}
+									}
+								},
+								"Spica": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										},
+										"significance": {
+											"type": "string"
+										}
+									}
+								},
+								"Zosma": {
+									"type": "object",
+									"properties": {
+										"constellation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magnitude": {
+											"type": "number"
+										},
+										"nature": {
+											"type": "string"
+										},
+										"negative": {
+											"type": "string"
+										},
+										"position_2000": {
+											"type": "string"
+										},
+										"positive": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"integration_cross_reference_updates": {
+					"type": "object",
+					"properties": {
+						"cross_system_synthesis_rules": {
+							"type": "object",
+							"properties": {
+								"dwad_layer": {
+									"type": "string"
+								},
+								"fixed_stars_rule": {
+									"type": "string"
+								},
+								"magi_layer": {
+									"type": "string"
+								},
+								"opposition_synthesis": {
+									"type": "string"
+								},
+								"quincunx_rule": {
+									"type": "string"
+								},
+								"rule_of_four": {
+									"type": "string"
+								},
+								"traditional_heindel_layer": {
+									"type": "string"
+								},
+								"trine_rule": {
+									"type": "string"
+								}
+							}
+						},
+						"scoring_framework_updates": {
+							"type": "object",
+							"properties": {
+								"RSL_formal_rules": {
+									"type": "string"
+								},
+								"graves_harmonic_aspects": {
+									"type": "string"
+								},
+								"mid_degree_addition": {
+									"type": "string"
+								},
+								"quindecile_modern_165": {
+									"type": "string"
+								},
+								"saturn_balance": {
+									"type": "string"
+								},
+								"ten_principles_as_checklist": {
+									"type": "string"
+								}
+							}
+						},
+						"sections_extended_or_added": {
+							"type": "object",
+							"properties": {
+								"aspect_system": {
+									"type": "string"
+								},
+								"chart_shapes": {
+									"type": "string"
+								},
+								"conceptual_foundation_duality": {
+									"type": "string"
+								},
+								"fixed_stars_catalog": {
+									"type": "string"
+								},
+								"interpretation_weighting_matrix": {
+									"type": "string"
+								},
+								"magi_CAC": {
+									"type": "string"
+								},
+								"magi_RSL": {
+									"type": "string"
+								},
+								"magi_advanced_patterns": {
+									"type": "string"
+								},
+								"magi_captivations": {
+									"type": [ "object", "string" ]
+								},
+								"magi_chiron_juno_rules": {
+									"type": "string"
+								},
+								"magi_cinderella_transits": {
+									"type": "string"
+								},
+								"magi_geometrical_patterns": {
+									"type": "string"
+								},
+								"magi_heartbreak_nuclear_clashes": {
+									"type": [ "object", "string" ]
+								},
+								"magi_historical_context": {
+									"type": [ "object", "string" ]
+								},
+								"magi_marriage_charts": {
+									"type": [ "object", "string" ]
+								},
+								"magi_mid_degrees": {
+									"type": [ "object", "string" ]
+								},
+								"magi_six_dimensions": {
+									"type": [ "object", "string" ]
+								},
+								"magi_ten_principles": {
+									"type": "string"
+								},
+								"planetary_cycles_ages": {
+									"type": "string"
+								},
+								"predictive_systems": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"integration_metadata": {
+					"type": "object",
+					"properties": {
+						"integration_date": {
+							"type": "string"
+						},
+						"integration_target": {
+							"type": "string"
+						},
+						"integration_version": {
+							"type": "string"
+						},
+						"keywords_global": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"library_scope": {
+							"type": "string"
+						},
+						"major_new_sections": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"source_document": {
+							"type": "string"
+						}
+					}
+				},
+				"magi_advanced_patterns_and_geometry": {
+					"type": "object",
+					"properties": {
+						"bi_level_aspects": {
+							"type": "object",
+							"properties": {
+								"bi_level_clash": {
+									"type": "object",
+									"properties": {
+										"description": {
+											"type": "string"
+										},
+										"power": {
+											"type": "string"
+										}
+									}
+								},
+								"bi_level_enhancement": {
+									"type": "object",
+									"properties": {
+										"description": {
+											"type": "string"
+										},
+										"power": {
+											"type": "string"
+										}
+									}
+								},
+								"definition": {
+									"type": "string"
+								}
+							}
+						},
+						"dragons": {
+							"type": "object",
+							"properties": {
+								"definition": {
+									"type": "string"
+								},
+								"dragonize": {
+									"type": "string"
+								},
+								"dragonized_clash": {
+									"type": "string"
+								},
+								"formation_options": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"types": {
+									"type": "object",
+									"properties": {
+										"Romantic_Dragon": {
+											"type": "string"
+										},
+										"Sexual_Dragon": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"geometrical_patterns": {
+							"type": "object",
+							"properties": {
+								"Cradle": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Five_Spearhead_Pattern": {
+									"type": "object",
+									"properties": {
+										"definition": {
+											"type": "string"
+										},
+										"significance": {
+											"type": "string"
+										}
+									}
+								},
+								"Flying_Eagle": {
+									"type": "object",
+									"properties": {
+										"definition": {
+											"type": "string"
+										},
+										"synastry": {
+											"type": "string"
+										}
+									}
+								},
+								"Fortress": {
+									"type": "object",
+									"properties": {
+										"Invincible_Fortress": {
+											"type": "string"
+										},
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Parallelogram": {
+									"type": "object",
+									"properties": {
+										"definition": {
+											"type": "string"
+										},
+										"financial_example": {
+											"type": "string"
+										}
+									}
+								},
+								"Right_Angle": {
+									"type": "object",
+									"properties": {
+										"definition": {
+											"type": "string"
+										},
+										"use": {
+											"type": "string"
+										}
+									}
+								},
+								"Spearhead": {
+									"type": "object",
+									"properties": {
+										"definition": {
+											"type": "string"
+										},
+										"examples": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"Star_of_David": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								},
+								"Wedge": {
+									"type": "object",
+									"properties": {
+										"character": {
+											"type": "string"
+										},
+										"definition": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"high_balance": {
+							"type": "object",
+							"properties": {
+								"definition": {
+									"type": "string"
+								},
+								"financial": {
+									"type": "string"
+								},
+								"significance": {
+									"type": "string"
+								}
+							}
+						},
+						"magi_quads": {
+							"type": "object",
+							"properties": {
+								"characteristics": {
+									"type": "string"
+								},
+								"definition": {
+									"type": "string"
+								},
+								"orb": {
+									"type": "string"
+								},
+								"v6_3_connection": {
+									"type": "string"
+								}
+							}
+						},
+						"three_planet_sexual_vortex": {
+							"type": "object",
+							"properties": {
+								"definition": {
+									"type": "string"
+								},
+								"effect": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"magi_captivations": {
+					"type": "object",
+					"properties": {
+						"applies_to": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"controlled": {
+							"type": "string"
+						},
+						"controller": {
+							"type": "string"
+						},
+						"definition": {
+							"type": "string"
+						},
+						"key_feature": {
+							"type": "string"
+						},
+						"mechanism": {
+							"type": "string"
+						},
+						"mitigation": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"specific_types": {
+							"type": "object",
+							"properties": {
+								"Heartbreak_Bondage": {
+									"type": "string"
+								},
+								"Heartbreak_Clash_Captivation": {
+									"type": "string"
+								}
+							}
+						},
+						"types": {
+							"type": "object",
+							"properties": {
+								"Clash_Captivation": {
+									"type": "string"
+								},
+								"Linkage_Captivation": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"magi_chiron_juno_three_rules": {
+					"type": "object",
+					"properties": {
+						"Chiron_symbolisms": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"Juno_symbolisms": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"Rule_One": {
+							"type": "string"
+						},
+						"Rule_Three": {
+							"type": "object",
+							"properties": {
+								"limitation": {
+									"type": "string"
+								},
+								"name": {
+									"type": "string"
+								},
+								"positive": {
+									"type": "string"
+								},
+								"statement": {
+									"type": "string"
+								}
+							}
+						},
+						"Rule_Two": {
+							"type": "string"
+						},
+						"core_distinction": {
+							"type": "string"
+						},
+						"example": {
+							"type": "string"
+						}
+					}
+				},
+				"magi_cinderella_transits_gateways": {
+					"type": "object",
+					"properties": {
+						"cinderella_gateway": {
+							"type": "string"
+						},
+						"definition": {
+							"type": "string"
+						},
+						"extended": {
+							"type": "object",
+							"properties": {
+								"Jupiter_Chiron_midpoint": {
+									"type": "string"
+								},
+								"Neptune_Chiron_midpoint": {
+									"type": "string"
+								}
+							}
+						},
+						"natal_cinderella_aspects": {
+							"type": "string"
+						},
+						"protocol": {
+							"type": "object",
+							"properties": {
+								"caveats": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"duration": {
+									"type": "string"
+								}
+							}
+						},
+						"traditional": {
+							"type": "object",
+							"properties": {
+								"Chiron_enhancement_TO_natal": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"Enhancement_TO_natal_Chiron_FROM_transiting": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								}
+							}
+						},
+						"what_they_do": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						}
+					}
+				},
+				"magi_combined_alignment_charts": {
+					"type": "object",
+					"properties": {
+						"definition": {
+							"type": "string"
+						},
+						"interpretation_protocol": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"six_dimensional": {
+							"type": "string"
+						},
+						"special_types": {
+							"type": "object",
+							"properties": {
+								"First_Contact_Chart": {
+									"type": "string"
+								},
+								"Marriage_Chart": {
+									"type": "string"
+								},
+								"Natalization_Chart": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"magi_heartbreak_nuclear_clashes": {
+					"type": "object",
+					"properties": {
+						"heartbreak_clash": {
+							"type": "object",
+							"properties": {
+								"effects": {
+									"type": "string"
+								},
+								"formation": {
+									"type": "string"
+								},
+								"mitigation": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								}
+							}
+						},
+						"impossible_dream_clash": {
+							"type": "object",
+							"properties": {
+								"aspect": {
+									"type": "string"
+								},
+								"effect": {
+									"type": "string"
+								}
+							}
+						},
+						"nuclear_clash": {
+							"type": "object",
+							"properties": {
+								"effects": {
+									"type": "string"
+								},
+								"formation": {
+									"type": "string"
+								}
+							}
+						},
+						"nuclear_heartbreak_clash": {
+							"type": "string"
+						},
+						"saturn_balance": {
+							"type": "object",
+							"properties": {
+								"balanced": {
+									"type": "string"
+								},
+								"definition": {
+									"type": "string"
+								},
+								"unbalanced": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"magi_historical_context": {
+					"type": "object",
+					"properties": {
+						"distinguishing_features": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"founding": {
+							"type": "object",
+							"properties": {
+								"US_branch": {
+									"type": "string"
+								},
+								"early_character": {
+									"type": "string"
+								},
+								"founders": {
+									"type": "string"
+								},
+								"membership": {
+									"type": "string"
+								},
+								"migration": {
+									"type": "string"
+								},
+								"year": {
+									"type": "string"
+								}
+							}
+						},
+						"published_books": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						}
+					}
+				},
+				"magi_marriage_charts": {
+					"type": "object",
+					"properties": {
+						"all_six_dimensions_required": {
+							"type": "string"
+						},
+						"dangerous_day_indicators": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"essential_elements": {
+							"type": "object",
+							"properties": {
+								"MUST_HAVE": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"MUST_NOT_HAVE": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								}
+							}
+						},
+						"famous_divorce_examples": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"hidden_clashes_warning": {
+							"type": "string"
+						},
+						"importance": {
+							"type": "string"
+						},
+						"perfect_day_indicators": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"what_it_determines": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						}
+					}
+				},
+				"magi_mid_degrees": {
+					"type": "object",
+					"properties": {
+						"distinction": {
+							"type": "object",
+							"properties": {
+								"mid_degree": {
+									"type": "string"
+								},
+								"midpoint": {
+									"type": "string"
+								}
+							}
+						},
+						"major_mid_degrees": {
+							"type": "object",
+							"properties": {
+								"Jupiter_Chiron_mid_degree": {
+									"type": "object",
+									"properties": {
+										"as_transit": {
+											"type": "string"
+										},
+										"notation": {
+											"type": "string"
+										},
+										"power": {
+											"type": "string"
+										}
+									}
+								},
+								"Saturn_Chiron_mid_degree": {
+									"type": "object",
+									"properties": {
+										"notation": {
+											"type": "string"
+										},
+										"power": {
+											"type": "string"
+										},
+										"rule": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"major_midpoints": {
+							"type": "object",
+							"properties": {
+								"Jupiter_Chiron_midpoint": {
+									"type": "object",
+									"properties": {
+										"as_transit": {
+											"type": "string"
+										},
+										"name": {
+											"type": "string"
+										},
+										"rule": {
+											"type": "string"
+										}
+									}
+								},
+								"Neptune_Chiron_midpoint": {
+									"type": "object",
+									"properties": {
+										"domains": {
+											"type": "string"
+										}
+									}
+								},
+								"Saturn_Chiron_midpoint": {
+									"type": "object",
+									"properties": {
+										"as_transit": {
+											"type": "string"
+										},
+										"name": {
+											"type": "string"
+										},
+										"rule": {
+											"type": "string"
+										}
+									}
+								},
+								"Saturn_Jupiter_midpoint": {
+									"type": "object",
+									"properties": {
+										"as_transit": {
+											"type": "string"
+										},
+										"name": {
+											"type": "string"
+										},
+										"rule": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"midpoint_crossings": {
+							"type": "string"
+						}
+					}
+				},
+				"magi_romantic_super_linkages": {
+					"type": "object",
+					"properties": {
+						"example": {
+							"type": "string"
+						},
+						"formal_definition": {
+							"type": "string"
+						},
+						"keywords": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"significance": {
+							"type": "object",
+							"properties": {
+								"heaven_and_hell": {
+									"type": "string"
+								},
+								"insufficient": {
+									"type": "string"
+								},
+								"marriage_indicator": {
+									"type": "string"
+								},
+								"power_levels": {
+									"type": "string"
+								},
+								"threshold": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"magi_six_dimensions": {
+					"type": "object",
+					"properties": {
+						"core_principle": {
+							"type": "string"
+						},
+						"dimensions": {
+							"type": "object",
+							"properties": {
+								"1_geocentric_longitudes_zodiac12": {
+									"type": "string"
+								},
+								"2_geocentric_declinations": {
+									"type": "string"
+								},
+								"3_heliocentric_longitudes_zodiac12": {
+									"type": "string"
+								},
+								"4_heliocentric_latitudes": {
+									"type": "string"
+								},
+								"5_geocentric_zodiac7": {
+									"type": "string"
+								},
+								"6_heliocentric_zodiac7": {
+									"type": "string"
+								}
+							}
+						},
+						"orb_standards": {
+							"type": "object",
+							"properties": {
+								"geocentric_declinations": {
+									"type": "string"
+								},
+								"geocentric_longitudes": {
+									"type": "string"
+								},
+								"heliocentric_latitudes": {
+									"type": "string"
+								},
+								"heliocentric_longitudes": {
+									"type": "string"
+								},
+								"super_aspect_override": {
+									"type": "string"
+								},
+								"symmetrical_geometry": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"magi_ten_principles_of_love": {
+					"type": "object",
+					"properties": {
+						"checklist": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"integration_requirement": {
+							"type": "string"
+						},
+						"principles": {
+							"type": "object",
+							"properties": {
+								"10_Perfect_Wedding_Day": {
+									"type": "string"
+								},
+								"1_Cinderella_Transits": {
+									"type": "string"
+								},
+								"2_RSL_for_Marriage": {
+									"type": "string"
+								},
+								"3_Heartbreak_Transits": {
+									"type": "string"
+								},
+								"4_RSL_Necessity": {
+									"type": "string"
+								},
+								"5_Heartbreak_Clash_Danger": {
+									"type": "string"
+								},
+								"6_Chiron_Linkages_vs_Clashes": {
+									"type": "string"
+								},
+								"7_Juno_vs_Chiron": {
+									"type": "string"
+								},
+								"8_First_Meeting_Chart": {
+									"type": "string"
+								},
+								"9_CAC_Compatibility": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"philip_graves_30_aspect_system": {
+					"type": "object",
+					"properties": {
+						"aspect_patterns": {
+							"type": "object",
+							"properties": {
+								"Grand_Cross": {
+									"type": "object",
+									"properties": {
+										"structure": {
+											"type": "string"
+										},
+										"types": {
+											"type": "object",
+											"properties": {
+												"Cardinal": {
+													"type": "string"
+												},
+												"Fixed": {
+													"type": "string"
+												},
+												"Mutable": {
+													"type": "string"
+												}
+											}
+										}
+									}
+								},
+								"Grand_Trine": {
+									"type": "object",
+									"properties": {
+										"element_variations": {
+											"type": "object",
+											"properties": {
+												"Air": {
+													"type": "string"
+												},
+												"Earth": {
+													"type": "string"
+												},
+												"Fire": {
+													"type": "string"
+												},
+												"Water": {
+													"type": "string"
+												}
+											}
+										},
+										"magi_note": {
+											"type": "string"
+										},
+										"shadow": {
+											"type": "string"
+										},
+										"structure": {
+											"type": "string"
+										}
+									}
+								},
+								"Kite": {
+									"type": "object",
+									"properties": {
+										"effect": {
+											"type": "string"
+										},
+										"structure": {
+											"type": "string"
+										}
+									}
+								},
+								"Mystic_Rectangle": {
+									"type": "object",
+									"properties": {
+										"effect": {
+											"type": "string"
+										},
+										"structure": {
+											"type": "string"
+										}
+									}
+								},
+								"Stellium": {
+									"type": "object",
+									"properties": {
+										"cunningham_alphabet": {
+											"type": "string"
+										},
+										"effect": {
+											"type": "string"
+										},
+										"structure": {
+											"type": "string"
+										}
+									}
+								},
+								"T_Square": {
+									"type": "object",
+									"properties": {
+										"apex_planet": {
+											"type": "string"
+										},
+										"missing_leg": {
+											"type": "string"
+										},
+										"structure": {
+											"type": "string"
+										}
+									}
+								},
+								"Yod": {
+									"type": "object",
+									"properties": {
+										"apex_planet": {
+											"type": "string"
+										},
+										"nicknames": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"structure": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"complete_catalog": {
+							"type": "object",
+							"properties": {
+								"Binovile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Biquintile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Biseptile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Biundecile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Conjunction": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"heindel_keyword": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magi_class": {
+											"type": "string"
+										},
+										"magi_power": {
+											"type": "integer"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Decile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										},
+										"quintile_family": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"Novile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"novile_family": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Opposition": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"heindel_keyword": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magi_class": {
+											"type": "string"
+										},
+										"magi_power": {
+											"type": "integer"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										},
+										"synthesis_note": {
+											"type": "string"
+										}
+									}
+								},
+								"Quartisextile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"practical_note": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Quartisquare": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Quincunx": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"heindel_keyword": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magi_class": {
+											"type": "string"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Quindecile_modern_165deg": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"disambiguation": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										},
+										"sources": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"Quindecile_traditional_24deg": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"disambiguation": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Quintaquartisextile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Quintile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										},
+										"quintile_family": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"Seminovile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"novile_family": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Semiseptile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										},
+										"septile_family": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"Semisextile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Semisquare": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Septile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										},
+										"septile_family": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"significance": {
+											"type": "string"
+										}
+									}
+								},
+								"Sesquiquadrate": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Sextile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"heindel_keyword": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magi_class": {
+											"type": "string"
+										},
+										"magi_power": {
+											"type": "integer"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Square": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"heindel_keyword": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magi_class": {
+											"type": "string"
+										},
+										"magi_power": {
+											"type": "integer"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Tredecile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Trine": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"heindel_keyword": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"magi_class": {
+											"type": "string"
+										},
+										"magi_power": {
+											"type": "integer"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										},
+										"shadow": {
+											"type": "string"
+										}
+									}
+								},
+								"Triquartisquare": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Trisemiseptile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Tritredecile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Undecile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "number"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								},
+								"Vigintile": {
+									"type": "object",
+									"properties": {
+										"angle": {
+											"type": "integer"
+										},
+										"circle_division": {
+											"type": "string"
+										},
+										"harmonic_series": {
+											"type": "string"
+										},
+										"harmony": {
+											"type": "string"
+										},
+										"interpretation": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"orb": {
+											"type": "string"
+										},
+										"quality": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"metadata": {
+							"type": "object",
+							"properties": {
+								"graves_orb_constants": {
+									"type": "object",
+									"properties": {
+										"Binovile_80": {
+											"type": "string"
+										},
+										"Biquintile_144": {
+											"type": "string"
+										},
+										"Biseptile_102": {
+											"type": "string"
+										},
+										"Biundecile_65": {
+											"type": "string"
+										},
+										"Conjunction_0": {
+											"type": "string"
+										},
+										"Decile_36": {
+											"type": "string"
+										},
+										"Novile_40": {
+											"type": "string"
+										},
+										"Opposition_180": {
+											"type": "string"
+										},
+										"Quartisextile_15": {
+											"type": "string"
+										},
+										"Quartisquare_22": {
+											"type": "string"
+										},
+										"Quincunx_150": {
+											"type": "string"
+										},
+										"Quindecile_24_traditional": {
+											"type": "string"
+										},
+										"Quintaquartisextile_75": {
+											"type": "string"
+										},
+										"Quintile_72": {
+											"type": "string"
+										},
+										"Seminovile_20": {
+											"type": "string"
+										},
+										"Semiseptile_25": {
+											"type": "string"
+										},
+										"Semisextile_30": {
+											"type": "string"
+										},
+										"Semisquare_45": {
+											"type": "string"
+										},
+										"Septile_51": {
+											"type": "string"
+										},
+										"Sesquiquadrate_135": {
+											"type": "string"
+										},
+										"Sextile_60": {
+											"type": "string"
+										},
+										"Square_90": {
+											"type": "string"
+										},
+										"Tredecile_27": {
+											"type": "string"
+										},
+										"Trine_120": {
+											"type": "string"
+										},
+										"Triquartisquare_67": {
+											"type": "string"
+										},
+										"Trisemiseptile_77": {
+											"type": "string"
+										},
+										"Tritredecile_83": {
+											"type": "string"
+										},
+										"Undecile_32": {
+											"type": "string"
+										},
+										"Vigintile_18": {
+											"type": "string"
+										}
+									}
+								},
+								"orb_principles": {
+									"type": "object",
+									"properties": {
+										"angular_amplification": {
+											"type": "string"
+										},
+										"applying_stronger": {
+											"type": "string"
+										},
+										"closeness": {
+											"type": "string"
+										},
+										"luminary_allowance": {
+											"type": "string"
+										},
+										"station_amplification": {
+											"type": "string"
+										}
+									}
+								},
+								"quality_classification": {
+									"type": "object",
+									"properties": {
+										"compulsive_modern": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"minor_complex": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"minor_hard": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"minor_mystical": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"minor_soft": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"ordering": {
+											"type": "string"
+										},
+										"ptolemaic_major_5": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"source": {
+									"type": "string"
+								},
+								"total_aspects": {
+									"type": "integer"
+								}
+							}
+						}
+					}
+				},
+				"planetary_cycles_ages_complete": {
+					"type": "object",
+					"properties": {
+						"life_phase_map": {
+							"type": "object",
+							"properties": {
+								"age_0_7_Moon_cycle": {
+									"type": "object",
+									"properties": {
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_12_Jupiter_return_1": {
+									"type": "object",
+									"properties": {
+										"cycle": {
+											"type": "string"
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_14_15_Saturn_opposition": {
+									"type": "object",
+									"properties": {
+										"cycle": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_21_Saturn_square_2_and_Uranus_square_1": {
+									"type": "object",
+									"properties": {
+										"planets": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_28_30_Saturn_return_1": {
+									"type": "object",
+									"properties": {
+										"chakra": {
+											"type": "string"
+										},
+										"cycle": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_35_Jupiter_return_3": {
+									"type": "object",
+									"properties": {
+										"cycle": {
+											"type": "string"
+										},
+										"planet": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_36_to_42_Pluto_square": {
+									"type": "object",
+									"properties": {
+										"note": {
+											"type": "string"
+										},
+										"planet": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_38_42_Uranus_opposition": {
+									"type": "object",
+									"properties": {
+										"chakra": {
+											"type": "string"
+										},
+										"cycle": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"note": {
+											"type": "string"
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_40_41_Neptune_square": {
+									"type": "object",
+									"properties": {
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_49_51_Chiron_return": {
+									"type": "object",
+									"properties": {
+										"chakra": {
+											"type": "string"
+										},
+										"cycle": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_58_60_Saturn_return_2": {
+									"type": "object",
+									"properties": {
+										"chakra": {
+											"type": "string"
+										},
+										"cycle": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_59_Jupiter_return_5": {
+									"type": "object",
+									"properties": {
+										"cycle": {
+											"type": "string"
+										},
+										"planet": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_63_Uranus_trine": {
+									"type": "object",
+									"properties": {
+										"cycle": {
+											"type": "string"
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_7_Mercury": {
+									"type": "object",
+									"properties": {
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"age_84_Uranus_return": {
+									"type": "object",
+									"properties": {
+										"chakra": {
+											"type": "string"
+										},
+										"cycle": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"planet": {
+											"type": "string"
+										},
+										"task": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"metadata": {
+							"type": "object",
+							"properties": {
+								"source": {
+									"type": "string"
+								}
+							}
+						},
+						"nodal_return_cycle": {
+							"type": "object",
+							"properties": {
+								"first_return_age_18_19": {
+									"type": "string"
+								},
+								"period": {
+									"type": "string"
+								},
+								"second_return_age_37_38": {
+									"type": "string"
+								},
+								"third_return_age_55_56": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"predictive_systems_extended": {
+					"type": "object",
+					"properties": {
+						"eclipse_interpretation": {
+							"type": "object",
+							"properties": {
+								"activation_rule": {
+									"type": "string"
+								},
+								"lunar_eclipse": {
+									"type": "object",
+									"properties": {
+										"conjunct_angle": {
+											"type": "string"
+										},
+										"duration": {
+											"type": "string"
+										},
+										"nature": {
+											"type": "string"
+										}
+									}
+								},
+								"saros_series": {
+									"type": "string"
+								},
+								"solar_eclipse": {
+									"type": "object",
+									"properties": {
+										"conjunct_angle": {
+											"type": "string"
+										},
+										"duration": {
+											"type": "string"
+										},
+										"nature": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"progressed_moon_phases": {
+							"type": "object",
+							"properties": {
+								"Balsamic": {
+									"type": "object",
+									"properties": {
+										"advice": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"First_Quarter": {
+									"type": "object",
+									"properties": {
+										"advice": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"Full_Moon": {
+									"type": "object",
+									"properties": {
+										"advice": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"Last_Quarter": {
+									"type": "object",
+									"properties": {
+										"advice": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"New_Moon": {
+									"type": "object",
+									"properties": {
+										"advice": {
+											"type": "string"
+										},
+										"theme": {
+											"type": "string"
+										}
+									}
+								},
+								"cycle_length": {
+									"type": "string"
+								}
+							}
+						},
+						"solar_arc": {
+							"type": "object",
+							"properties": {
+								"formula": {
+									"type": "string"
+								},
+								"key_triggers": {
+									"type": "object",
+									"properties": {
+										"SA_Moon_aspects": {
+											"type": "string"
+										},
+										"SA_Sun_conjunct_natal_planet": {
+											"type": "string"
+										},
+										"SA_angle_conjunct_natal_planet": {
+											"type": "string"
+										},
+										"SA_planet_conjunct_natal_angle": {
+											"type": "string"
+										}
+									}
+								},
+								"magi_correlation": {
+									"type": "string"
+								},
+								"orb": {
+									"type": "string"
+								},
+								"rate": {
+									"type": "string"
+								}
+							}
+						},
+						"transit_themes": {
+							"type": "object",
+							"properties": {
+								"Chiron": {
+									"type": "object",
+									"properties": {
+										"general": {
+											"type": "string"
+										},
+										"magi_note": {
+											"type": "string"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"sign_duration": {
+											"type": "string"
+										},
+										"to_Chiron": {
+											"type": "string"
+										},
+										"to_Moon": {
+											"type": "string"
+										},
+										"to_Sun": {
+											"type": "string"
+										}
+									}
+								},
+								"Jupiter": {
+									"type": "object",
+									"properties": {
+										"general": {
+											"type": "string"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"sign_duration": {
+											"type": "string"
+										},
+										"to_ASC": {
+											"type": "string"
+										},
+										"to_Jupiter": {
+											"type": "string"
+										},
+										"to_MC": {
+											"type": "string"
+										},
+										"to_Moon": {
+											"type": "string"
+										},
+										"to_Sun": {
+											"type": "string"
+										},
+										"to_Venus": {
+											"type": "string"
+										}
+									}
+								},
+								"Neptune": {
+									"type": "object",
+									"properties": {
+										"general": {
+											"type": "string"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"sign_duration": {
+											"type": "string"
+										},
+										"to_ASC": {
+											"type": "string"
+										},
+										"to_Moon": {
+											"type": "string"
+										},
+										"to_Sun": {
+											"type": "string"
+										},
+										"to_Venus": {
+											"type": "string"
+										}
+									}
+								},
+								"Pluto": {
+									"type": "object",
+									"properties": {
+										"general": {
+											"type": "string"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"sign_duration": {
+											"type": "string"
+										},
+										"to_ASC": {
+											"type": "string"
+										},
+										"to_Moon": {
+											"type": "string"
+										},
+										"to_Sun": {
+											"type": "string"
+										},
+										"to_Venus": {
+											"type": "string"
+										}
+									}
+								},
+								"Saturn": {
+									"type": "object",
+									"properties": {
+										"general": {
+											"type": "string"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"sign_duration": {
+											"type": "string"
+										},
+										"through_house_themes": {
+											"type": "object",
+											"properties": {
+												"H10": {
+													"type": "string"
+												},
+												"H12": {
+													"type": "string"
+												},
+												"H7": {
+													"type": "string"
+												}
+											}
+										},
+										"to_ASC": {
+											"type": "string"
+										},
+										"to_MC": {
+											"type": "string"
+										},
+										"to_Moon": {
+											"type": "string"
+										},
+										"to_Saturn": {
+											"type": "string"
+										},
+										"to_Sun": {
+											"type": "string"
+										},
+										"to_Venus": {
+											"type": "string"
+										}
+									}
+								},
+								"Uranus": {
+									"type": "object",
+									"properties": {
+										"general": {
+											"type": "string"
+										},
+										"orb": {
+											"type": "string"
+										},
+										"sign_duration": {
+											"type": "string"
+										},
+										"to_ASC": {
+											"type": "string"
+										},
+										"to_Moon": {
+											"type": "string"
+										},
+										"to_Sun": {
+											"type": "string"
+										},
+										"to_Venus": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"seventh_house_marriage_delineation": {
+					"type": "object",
+					"properties": {
+						"houses_through_marriage_lens": {
+							"type": "object",
+							"properties": {
+								"H1": {
+									"type": "string"
+								},
+								"H10": {
+									"type": "string"
+								},
+								"H11": {
+									"type": "string"
+								},
+								"H12": {
+									"type": "string"
+								},
+								"H2": {
+									"type": "string"
+								},
+								"H3": {
+									"type": "string"
+								},
+								"H4": {
+									"type": "string"
+								},
+								"H5": {
+									"type": "string"
+								},
+								"H6": {
+									"type": "string"
+								},
+								"H7": {
+									"type": "string"
+								},
+								"H8": {
+									"type": "string"
+								},
+								"H9": {
+									"type": "string"
+								}
+							}
+						},
+						"seventh_house_core": {
+							"type": "object",
+							"properties": {
+								"antagonistic_role": {
+									"type": "string"
+								},
+								"complementary_role": {
+									"type": "string"
+								},
+								"primary_rulership": {
+									"type": "string"
+								}
+							}
+						},
+						"source": {
+							"type": "string"
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,131 @@
+{
+  "jimmy_9hotspot_master": {
+    "metadata": {
+      "subject": "Jimmy",
+      "birth_data_ref": "EJimmy Natal 1974",
+      "layer": "9th-harmonic novile + parans + fixed stars",
+      "version": "v1.0",
+      "file_path": "F:\\ASTROLOGY\\JENI AI\\DATA\\JIMMY\\jimmy_9hotspot_master.json"
+    },
+
+    "novile_layer": {
+      "harmonic": 9,
+      "positions": {
+        "Sun":       { "sign": "Libra",   "deg": 6,  "min": 12, "sec": 14 },
+        "Moon":      { "sign": "Cancer",  "deg": 2,  "min": 4,  "sec": 18 },
+        "Mercury":   { "sign": "Pisces",  "deg": 20, "min": 16, "sec": 43 },
+        "Venus":     { "sign": "Leo",     "deg": 9,  "min": 42, "sec": 42 },
+        "Mars":      { "sign": "Taurus",  "deg": 9,  "min": 55, "sec": 18 },
+        "Jupiter":   { "sign": "Virgo",   "deg": 7,  "min": 0,  "sec": 2  },
+        "Saturn":    { "sign": "Gemini",  "deg": 24, "min": 23, "sec": 33 },
+        "Uranus":    { "sign": "Taurus",  "deg": 23, "min": 45, "sec": 45 },
+        "Neptune":   { "sign": "Gemini",  "deg": 24, "min": 24, "sec": 45 },
+        "Pluto":     { "sign": "Scorpio", "deg": 15, "min": 27, "sec": 55 },
+        "True_Node": { "sign": "Libra",   "deg": 9,  "min": 58, "sec": 42 }
+      },
+      "core_aspects": [
+        {
+          "id": "H9_SaturnNeptune_conj",
+          "body_1": "Saturn",
+          "body_2": "Neptune",
+          "aspect_family": "conjunction",
+          "harmonic_family": 9,
+          "orb_deg": 0.01,
+          "strength": "exact",
+          "keywords": [
+            "spiritual_discipline",
+            "practical_mysticism",
+            "ideals_vs_reality"
+          ]
+        },
+        {
+          "id": "H9_VenusMars_square_like",
+          "body_1": "Venus",
+          "body_2": "Mars",
+          "aspect_family": "square_like",
+          "harmonic_family": 9,
+          "orb_deg": 0.22,
+          "strength": "very_tight",
+          "keywords": [
+            "relational_curriculum",
+            "creative_passion_tension"
+          ]
+        },
+        {
+          "id": "H9_MarsJupiter_trine_like",
+          "body_1": "Mars",
+          "body_2": "Jupiter",
+          "aspect_family": "trine_like",
+          "harmonic_family": 9,
+          "orb_deg": 2.92,
+          "strength": "moderate",
+          "keywords": [
+            "purposeful_action",
+            "growth_through_movement"
+          ]
+        }
+      ]
+    },
+
+    "paran_links": [
+      {
+        "id": "PARAN_SaturnUpper_PlutoRising_40N01",
+        "linked_novile_ids": ["H9_SaturnNeptune_conj"],
+        "bodies": ["Saturn", "Pluto"],
+        "theme": "power_structure",
+        "weight": 1.0,
+        "note": "Use actual IDs from jimmy_parans_master.json."
+      },
+      {
+        "id": "PARAN_VenusMars_angular_family",
+        "linked_novile_ids": ["H9_VenusMars_square_like"],
+        "bodies": ["Venus", "Mars"],
+        "theme": "relationship_heat",
+        "weight": 0.8,
+        "note": "Populate from your real Venus–Mars parans."
+      }
+    ],
+
+    "fixed_star_links": [
+      {
+        "id": "STAR_Regulus_to_Saturn",
+        "body": "Saturn",
+        "star": "Regulus",
+        "aspect": "conjunction",
+        "orb_deg": 0.5,
+        "linked_novile_ids": ["H9_SaturnNeptune_conj"],
+        "weight": 1.8,
+        "note": "Replace with actual star hit from jimmy_fixed_stars_master.json."
+      },
+      {
+        "id": "STAR_Sirius_to_Venus",
+        "body": "Venus",
+        "star": "Sirius",
+        "aspect": "conjunction",
+        "orb_deg": 0.8,
+        "linked_novile_ids": ["H9_VenusMars_square_like"],
+        "weight": 2.0,
+        "note": "Replace with the real Sirius–Venus entry if present."
+      }
+    ],
+
+    "hotspots": [
+      {
+        "id": "9HOT_SaturnNeptune_spine",
+        "core_novile_id": "H9_SaturnNeptune_conj",
+        "theme": "spiritual_discipline",
+        "parans": ["PARAN_SaturnUpper_PlutoRising_40N01"],
+        "fixed_stars": ["STAR_Regulus_to_Saturn"],
+        "combined_weight": 2.5
+      },
+      {
+        "id": "9HOT_VenusMars_relationship_creative",
+        "core_novile_id": "H9_VenusMars_square_like",
+        "theme": "relational_refinement",
+        "parans": ["PARAN_VenusMars_angular_family"],
+        "fixed_stars": ["STAR_Sirius_to_Venus"],
+        "combined_weight": 2.2
+      }
+    ]
+  }
+}

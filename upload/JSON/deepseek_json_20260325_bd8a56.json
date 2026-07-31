@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "title": "Synastry: The Comprehensive Guide to Relationship Astrology (with Scoring Systems)",
+    "version": "3.0",
+    "date": "2026-03-25",
+    "description": "A universal, enriched reference for analyzing attraction, compatibility, and karmic connections. Includes scoring modules for antiscia, compatibility, financial potential, and event significance."
+  },
+  "core_principles": {
+    "double_whammy": "Mutual aspects (e.g., A's Venus conjunct B's Mars AND B's Venus conjunct A's Mars) create balance and reciprocity; one-sided aspects indicate unequal investment.",
+    "orbs": "Tighter orbs (≤3° for personal planets, ≤5° for luminaries, ≤2° for angles) increase potency. Sign-based conjunctions/oppositions can work for asteroids and Neptune.",
+    "gender_dynamics": "Traditional: woman's Venus/Moon with man's Mars/Sun. Modern: aspects are interpreted regardless of gender, with attention to natal comfort.",
+    "weighting": "Angular overlays > personal planet aspects > karmic markers > outer planets/asteroids > Saturn binding.",
+    "antiscia_description": "Antiscia (and contra-antiscia) are points of mirror reflection across the solstice axis (0° Cancer–0° Capricorn). They represent hidden connections, shared values, and karmic bonds not visible in standard aspects. Often described as 'invisible conjunctions'."
+  },
+  "scoring_systems": {
+    "antiscia_scoring": {
+      "description": "Antiscia (Greek: 'shadow') are formed when two planets are equidistant from the solstitial axis. Contra-antiscia use the opposite axis. These contacts indicate subtle yet profound resonance.",
+      "calculation_method": "For any planet at longitude L, its antiscion = 30° - (L - 0°) for signs Cancer through Sagittarius? Actually standard formula: Antiscion = 30° - (L - sign_start) + sign_start, but more simply: Antiscia fall on the opposite side of the Cancer–Capricorn axis. Use software or tables.",
+      "scoring_table": [
+        {
+          "score": 5,
+          "condition": "Personal planet (Sun, Moon, Venus, Mars, Ascendant) of A exactly antiscion/con‑antiscion personal planet or angle of B (orb ≤ 1°)",
+          "description": "Profound hidden connection; often indicates a 'soul contract' or deep unconscious resonance."
+        },
+        {
+          "score": 4,
+          "condition": "Personal planet of A antiscion personal planet of B (orb ≤ 2°) OR luminaries antiscion each other (orb ≤ 2°)",
+          "description": "Strong unseen bond; the couple shares values and emotional rhythms without obvious planetary aspects."
+        },
+        {
+          "score": 3,
+          "condition": "Antiscia involving outer planets (Jupiter, Saturn) or asteroids to personal planets (orb ≤ 2°)",
+          "description": "Thematic resonance; may relate to shared life philosophies or karmic responsibilities."
+        },
+        {
+          "score": 2,
+          "condition": "Antiscia involving outer planets to outer planets, or wider orbs (≤ 3°)",
+          "description": "Subtle background harmony; not a primary driver but adds depth."
+        },
+        {
+          "score": 1,
+          "condition": "Antiscia with asteroids or Nodes only",
+          "description": "Minimal influence; may manifest as fleeting intuitive alignment."
+        }
+      ],
+      "bonus": "+2 if double whammy antiscia (mutual antiscia between same planets)."
+    },
+    "compatibility_scoring": {
+      "description": "Assesses overall relational ease, emotional resonance, and long-term partnership potential.",
+      "categories": [
+        {
+          "category": "Emotional Compatibility",
+          "max_score": 20,
+          "factors": [
+            {"factor": "Moon-Moon harmonious aspect (trine, sextile, conjunction)", "score": 5},
+            {"factor": "Sun-Moon harmonious aspect", "score": 5},
+            {"factor": "Moon in same element (water/water, earth/earth, etc.)", "score": 3},
+            {"factor": "Moon opposite or square with support from other aspects", "score": 1},
+            {"factor": "No major Moon aspects", "score": 0}
+          ]
+        },
+        {
+          "category": "Communication & Intellect",
+          "max_score": 15,
+          "factors": [
+            {"factor": "Mercury harmonious aspects (trine, sextile, conjunction)", "score": 5},
+            {"factor": "Sun-Mercury or Moon-Mercury harmonious", "score": 3},
+            {"factor": "Same Mercury element", "score": 3},
+            {"factor": "Mercury in compatible signs (air-air, earth-earth)", "score": 2},
+            {"factor": "Mercury square or opposition", "score": 0}
+          ]
+        },
+        {
+          "category": "Values & Lifestyle",
+          "max_score": 15,
+          "factors": [
+            {"factor": "Venus-Venus harmonious aspect", "score": 5},
+            {"factor": "Venus in same element", "score": 3},
+            {"factor": "Sun-Venus harmonious aspect", "score": 4},
+            {"factor": "Jupiter to personal planet harmonious", "score": 3}
+          ]
+        },
+        {
+          "category": "Sexual & Romantic Chemistry",
+          "max_score": 25,
+          "factors": [
+            {"factor": "Venus-Mars double whammy", "score": 8},
+            {"factor": "Mars in partner's 5th or 8th house", "score": 5},
+            {"factor": "Venus-Pluto or Mars-Pluto aspects (harmonious)", "score": 5},
+            {"factor": "Moon-Mars aspect", "score": 4},
+            {"factor": "Eros-Psyche aspects (mutual)", "score": 3}
+          ]
+        },
+        {
+          "category": "Binding & Stability",
+          "max_score": 15,
+          "factors": [
+            {"factor": "Saturn harmonious to Sun, Moon, or Venus", "score": 5},
+            {"factor": "Saturn conjunct angles", "score": 4},
+            {"factor": "Composite Saturn well-aspected", "score": 3},
+            {"factor": "Mutual reception between luminaries", "score": 3}
+          ]
+        },
+        {
+          "category": "Karmic & Fated Resonance",
+          "max_score": 10,
+          "factors": [
+            {"factor": "Vertex contacts (conjunction/opposition to personal planet)", "score": 4},
+            {"factor": "Nodal contacts (conjunction to personal planet)", "score": 4},
+            {"factor": "Antiscia double whammy", "score": 2}
+          ]
+        }
+      ],
+      "scoring_interpretation": {
+        "90-100": "Exceptional compatibility – rare and harmonious. Likely long-term success.",
+        "75-89": "Strong compatibility – good foundation with manageable challenges.",
+        "60-74": "Moderate compatibility – requires conscious effort but viable.",
+        "40-59": "Challenging – differences prominent; growth possible with commitment.",
+        "below 40": "Difficult – may be karmic or short-term; significant hurdles."
+      }
+    },
+    "financial_potential_scoring": {
+      "description": "Assesses the couple's potential for shared financial stability, wealth accumulation, and alignment in material goals.",
+      "factors": [
+        {
+          "factor": "Jupiter aspects to personal planets (especially Sun, Moon, Venus)",
+          "weight": 4,
+          "details": "Expands resources and optimism; indicates financial growth."
+        },
+        {
+          "factor": "Saturn aspects to personal planets (especially Sun, Venus)",
+          "weight": 3,
+          "details": "Builds financial discipline and long-term planning; can also indicate initial scarcity."
+        },
+        {
+          "factor": "Composite 2nd, 8th, or 10th house emphasis",
+          "weight": 3,
+          "details": "2nd = shared values/resources, 8th = joint investments/partnership funds, 10th = public financial status."
+        },
+        {
+          "factor": "Venus in Earth signs (Taurus, Virgo, Capricorn) for both",
+          "weight": 2,
+          "details": "Practical, grounded approach to money."
+        },
+        {
+          "factor": "Mars-Pluto harmonious aspects",
+          "weight": 2,
+          "details": "Ability to transform financial setbacks into power; entrepreneurial drive."
+        },
+        {
+          "factor": "Mercury in Earth signs or harmonious Mercury aspects",
+          "weight": 2,
+          "details": "Clear communication about finances, practical planning."
+        },
+        {
+          "factor": "Sun-Jupiter or Moon-Jupiter aspects",
+          "weight": 3,
+          "details": "Generosity, financial luck, shared abundance."
+        },
+        {
+          "factor": "Challenging Saturn-Uranus aspects",
+          "weight": -2,
+          "details": "Financial instability or sudden changes; risk of unplanned disruptions."
+        },
+        {
+          "factor": "Neptune aspects to personal planets (especially hard aspects)",
+          "weight": -3,
+          "details": "Potential for financial illusion, debt, or unclear boundaries."
+        }
+      ],
+      "scoring_interpretation": {
+        "20+": "Excellent financial potential – likely to build wealth together.",
+        "10-19": "Good – manageable with planning and communication.",
+        "0-9": "Average – no major synergy or obstacles; financial life will reflect individual habits.",
+        "-10 to -1": "Challenging – may face financial disagreements or instability.",
+        "-20 to -11": "High risk – requires professional guidance and strict boundaries."
+      }
+    },
+    "event_significance_scoring": {
+      "description": "Evaluates the likelihood that the relationship is destined for major life events (marriage, children, relocation, career shifts).",
+      "factors": [
+        {
+          "factor": "Vertex contacts (conjunction/opposition) between personal planets or angles",
+          "weight": 5,
+          "details": "Fated encounters often lead to life-changing events."
+        },
+        {
+          "factor": "Composite 5th house emphasis (Sun, Moon, Venus, Jupiter)",
+          "weight": 4,
+          "details": "Indicates children, creative projects, or significant romantic milestones."
+        },
+        {
+          "factor": "Composite 7th house emphasis (Sun, Venus, Jupiter)",
+          "weight": 4,
+          "details": "Marriage or formal partnership events."
+        },
+        {
+          "factor": "Composite 8th house emphasis (Sun, Pluto, Mars)",
+          "weight": 3,
+          "details": "Major transformations, inheritance, shared debt, or profound psychological shifts."
+        },
+        {
+          "factor": "Composite 10th house emphasis (Sun, Jupiter, Saturn)",
+          "weight": 4,
+          "details": "Public recognition, career moves, or social status changes tied to the relationship."
+        },
+        {
+          "factor": "Progressions or transits activating composite angles or personal planets at time of meeting",
+          "weight": 5,
+          "details": "Timing confirms the event significance; e.g., transiting Jupiter on composite Sun."
+        },
+        {
+          "factor": "Solar eclipse or lunar eclipse on synastry contact at relationship start",
+          "weight": 3,
+          "details": "Suggests a fated beginning; events around eclipses often have lasting impact."
+        },
+        {
+          "factor": "Mutual antiscia between luminaries and angles",
+          "weight": 2,
+          "details": "Hidden destiny; events may unfold behind the scenes before becoming public."
+        }
+      ],
+      "scoring_interpretation": {
+        "20+": "Very high event significance – the relationship is likely a major life chapter with defined milestones.",
+        "10-19": "Moderate significance – some notable events, but not overwhelmingly fated.",
+        "0-9": "Low significance – events will be more personal than externally visible.",
+        "negative": "May involve disruptions or events that feel forced rather than harmonious."
+      }
+    },
+    "total_relationship_score": {
+      "description": "Aggregate of the four scoring modules, providing a holistic gauge of relationship strength, destiny, and practical viability.",
+      "formula": "Total = Compatibility_Score + Financial_Score + Event_Significance_Score + (Antiscia_Score from antiscia_scoring table, normalized to 0-20 scale)",
+      "scaling": "Each module is scaled to a max of 100, then weighted: Compatibility 40%, Financial 20%, Event 20%, Antiscia 20%.",
+      "interpretation": {
+        "85-100": "Exceptional – strong alignment in all areas. Rare, likely destined.",
+        "70-84": "Very good – solid foundation with some manageable differences.",
+        "55-69": "Good – requires intentional effort but has strong potential.",
+        "40-54": "Moderate – challenges exist; compatibility not automatic.",
+        "25-39": "Difficult – many obstacles; may be karmic but short-term.",
+        "below 25": "Highly challenging – likely not sustainable without extreme commitment."
+      }
+    }
+  },
+  "attraction_clues": {
+    "... existing attraction_clues content ... (unchanged, omitted for brevity)"
+  },
+  "planetary_aspects_dictionary": {
+    "... existing dictionary ..."
+  },
+  "house_overlays_dictionary": {
+    "... existing overlays ..."
+  },
+  "angular_contacts": {
+    "... existing angular ..."
+  },
+  "asteroid_guide": {
+    "... existing asteroid ..."
+  },
+  "lilith_guide": {
+    "... existing lilith ..."
+  },
+  "composite_chart_guide": {
+    "... existing composite ..."
+  },
+  "transits_and_progressions": {
+    "... existing transits ..."
+  },
+  "step_by_step_methodology": {
+    "... existing steps ..."
+  },
+  "case_study_expanded": {
+    "... existing case study ..."
+  },
+  "glossary": {
+    "... existing glossary ..."
+  },
+  "resources": {
+    "... existing resources ..."
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "unified_astrology_methodology": {
+    "description": "Complete unified methodology integrating astro.com Swiss Ephemeris pipeline, multi-tradition synthesis, vocational/esoteric/Vedic layers, transit‑midpoint interpretations, professional consultation templates, expanded relationship scoring rubric, and structural strength modifiers.",
+    "version": "2.2-Final",
+    "date": "2026-03-25",
+    "methodology": {
+      "version": "1.0-Unified-AstroCom-2026",
+      "core_objective": "High-precision delineation via multi-dimensional extraction, normalization, synthesis, weighting, strength calculation, and interpretive reporting across all traditions and chart types.",
+      "data_sources": { ... },
+      "extraction_pipeline": { ... },
+      "step_2_normalization": { ... },
+      "step_3_synthesis": { ... },
+      "step_4_delineation": { ... },
+      "chart_type_extensions": { ... },
+      "validation": { ... },
+      "weighting_formulas": { ... }
+    },
+    "sample_birth_chart_generation": { ... },
+    "vocational_indicators": { ... },
+    "esoteric_astrology": { ... },
+    "vedic_astrology": { ... },
+    "transit_midpoint_interpretations": [ ... ],
+    "consultation_templates": { ... },
+    "relationship_scoring_rubric": {
+      "description": "Quantitative scoring system for assessing synastry strength, soulmate potential, and overall relationship destiny, based on Magi Astrology, traditional synastry, and modern asteroid/karmic insights.",
+      "categories": [
+        {
+          "name": "Romantic Super Linkages (Magi)",
+          "score_range": "0-10",
+          "calculation": "+2 for each linkage (Sun–Venus, Venus–Pluto, Moon–Jupiter, Sun–Mercury) within 1‑3° orb",
+          "interpretation": "Deep mutual attraction, harmonic love, high compatibility; strong support for successful, joyous union and spiritual bond."
+        },
+        {
+          "name": "Cinderella / Soulmate Linkages",
+          "score_range": "0-6",
+          "calculation": "+2 for each of: Venus–Neptune, Vertex–Eros, North Node–Lilith, Venus biquintile Moon",
+          "interpretation": "Romantic idealism, soul recognition, transformative love often marked by profound spiritual lessons or destiny."
+        },
+        {
+          "name": "Moon–Sun and Venus–Jupiter Harmonies",
+          "score_range": "0-4",
+          "calculation": "+1 for each supportive aspect (trine, sextile, conjunction) between partners’ Moon, Sun, Venus, or Jupiter",
+          "interpretation": "Warm, affectionate, nurturing dynamic conducive to long‑term partnership."
+        },
+        {
+          "name": "Karmic and Destiny Indicators (Nodes, Vertex, Chiron, Pluto)",
+          "score_range": "0-5",
+          "calculation": "+1 for each major aspect (conjunction, opposition, trine) between Nodes, Vertex, Chiron, Pluto and personal planets",
+          "interpretation": "Soul contracts, past‑life connections, transformative karmic ties for spiritual growth and healing."
+        },
+        {
+          "name": "Love Asteroids and Relationship Points",
+          "score_range": "0-3",
+          "calculation": "+1 for significant aspects (conjunction, opposition, sextile) involving Juno, Eros, Psyche, Amor",
+          "interpretation": "Nuanced layers of commitment, passion, spiritual romance, elevating the mundane to the sacred."
+        },
+        {
+          "name": "Transformational and Intense Dynamics",
+          "score_range": "0-3",
+          "calculation": "+1 for each supportive major aspect (trine, sextile, conjunction) of Pluto, Uranus, Neptune, Chiron",
+          "interpretation": "Intense emotional and psychological depth; potential for crises and breakthroughs."
+        },
+        {
+          "name": "Sexual Chemistry and Magnetism",
+          "score_range": "0-3",
+          "calculation": "+1 for each strong sextile, trine, conjunction of Venus–Mars, Venus–Eros, Mars–Lilith",
+          "interpretation": "Essential for physical chemistry; sustains attraction even through challenges."
+        },
+        {
+          "name": "Communication & Mental Connection",
+          "score_range": "0-3",
+          "calculation": "+1 for each favorable Mercury aspect with Venus, Sun, Jupiter, or Moon",
+          "interpretation": "Intellectual rapport and ease of dialogue fortify emotional intimacy."
+        },
+        {
+          "name": "Commitment and Stability",
+          "score_range": "0-3",
+          "calculation": "+1 for each enduring positive Saturn aspect to personal or angular planets",
+          "interpretation": "Potential for lasting commitment, responsibility, and maturity."
+        },
+        {
+          "name": "Declinations, Parallels, Contra‑Parallels",
+          "score_range": "0-2",
+          "calculation": "+1 for each exact parallel or contra‑parallel involving main planets or angles",
+          "interpretation": "Hidden connection on a subtle, energetic level, often below conscious awareness."
+        },
+        {
+          "name": "House Overlay Influence",
+          "score_range": "0-2",
+          "calculation": "+1 for Sun, Moon, Venus, or Mars falling in partner’s 1st, 4th, 5th, 7th, or 10th house",
+          "interpretation": "Highlights areas of life focus and relational investment."
+        },
+        {
+          "name": "Harmonic Aspect Patterns & Angle Activation",
+          "score_range": "0-3",
+          "calculation": "+1 per pattern (kite, yod, stellium) and angle (Asc/MC) activation",
+          "interpretation": "Rare, often fated connections blessed by archetypal forces."
+        },
+        {
+          "name": "Dispositor Chains & Final Dispositor Power",
+          "score_range": "0-2",
+          "calculation": "+2 if unbroken planetary disposition chains exist between core planets",
+          "interpretation": "Shared life themes and consolidated energies influencing the relationship destiny."
+        },
+        {
+          "name": "Midpoint Analysis",
+          "score_range": "0-2",
+          "calculation": "+1 for each planet within 1° of partner’s midpoints",
+          "interpretation": "Synthesis, blending of energies, and integration."
+        },
+        {
+          "name": "Negative: Heartbreak Clashes",
+          "score_range": "-3 per occurrence",
+          "calculation": "-3 for each (e.g., Venus square Chiron, Saturn–Sun square)",
+          "interpretation": "Tests, obstacles, deep learning edges; can be neutralized by many positives."
+        },
+        {
+          "name": "Negative: Nuclear Clashes",
+          "score_range": "-3 per occurrence",
+          "calculation": "-3 for each (e.g., Sun–Saturn square, Pluto–Ascendant opposition)",
+          "interpretation": "Disempowering, risk of power struggle; must be compensated by multiple positives."
+        }
+      ],
+      "scoring_interpretation": {
+        "15+": "Exceptionally strong karmic, romantic, and soulmate bond with deep destiny significance. Very likely lifelong union and transformation.",
+        "10-14": "Very compatible and fated; strong soulful connection with occasional challenges.",
+        "5-9": "Moderate compatibility; potential growth through the relationship.",
+        "<5": "Weak or casual connection; may require effort or not destined for longevity."
+      },
+      "application_notes": [
+        "Double‑count aspects that fit multiple categories (e.g., Sun–Venus counts for both Romantic Super Linkage and Cinderella Linkage if applicable).",
+        "Tight orbs (≤3° for major aspects, ≤1° for asteroids/points) are assumed; ultra‑tight (≤1°) may be given extra weight in manual interpretation.",
+        "The presence of at least one Romantic Super Linkage is required for marriage probability according to the Magi system.",
+        "Negatives must be evaluated in context; a high positive score can outweigh them, but they still indicate areas for conscious work.",
+        "The rubric is designed to be used alongside composite chart analysis and timing techniques (transits, progressions) for forecasting."
+      ],
+      "structural_strength_modifiers": {
+        "description": "Structural components that support or challenge the relationship foundation. These are added as a separate modifier (±10 max) to the core synastry score, providing a more complete picture of relationship viability.",
+        "max_total": 10,
+        "categories": [
+          {
+            "name": "Rulership, Dispositors, Chart Ruler",
+            "score_range": "-4 to +4",
+            "calculation": {
+              "+2": "Clear final dispositor or mutual reception linking both charts’ luminaries or relationship houses (5/7/8).",
+              "+1": "Strong, harmonious aspects between rulers of each partner’s 1st, 5th, and 7th houses.",
+              "-1": "Rulers of 1/7 in mutual hard conflict (square/opposition) with no support from benefics."
+            },
+            "interpretation": "Strong dispositor networks show a “shared nervous system” in the relationship; fractured rulerships show fragmented priorities.",
+            "additional": {
+              "chart_ruler_linkage": "+2 when each partner’s chart ruler is in easy aspect to the other’s Sun, Moon, Venus, or 7th‑house ruler.",
+              "chart_ruler_compatible_sign": "+1 when chart rulers in compatible signs/elements.",
+              "chart_ruler_afflicted": "-1 when chart ruler under siege (combust, heavily squared) and ruling key relationship houses."
+            }
+          },
+          {
+            "name": "Essential & Accidental Dignity, Sect, Joy",
+            "score_range": "-4 to +4",
+            "calculation": {
+              "+2": "Benefics (Venus/Jupiter) dignified and tied to 1/5/7 rulers or overlays.",
+              "+1": "Relationship significators in triplicity, term, or face dignity.",
+              "-1": "Key significators (Sun, Moon, Venus, 7th ruler) in detriment/fall without benefic help.",
+              "+2": "Benefic of sect (Jupiter by day, Venus by night) in good condition and aspecting relationship points.",
+              "+1": "Malefic of sect (Saturn by day, Mars by night) in hayz or “joy” house, mitigating harm.",
+              "-1": "Out‑of‑sect malefics afflicting 1/7 rulers, Sun, Moon, or Venus.",
+              "+1": "Planet in its traditional house of joy and relevant to intimacy (Moon in 3rd, Venus in 5th, Mars in 6th, Saturn in 12th, etc.)."
+            },
+            "interpretation": "Joy elevates that planet as a resource; in relationship charts it shows where the couple naturally thrives."
+          },
+          {
+            "name": "House Overlays & Rulers in Houses",
+            "score_range": "-5 to +5",
+            "calculation": {
+              "+2": "Partner’s Sun/Moon/Venus in the other’s 1st, 5th, 7th, or 8th.",
+              "+1": "Repeated overlays in 4th/10th (life‑building, family, public life).",
+              "-1": "Heavy overlay in 6th/12th with malefics and no benefic support (servitude, hidden pain).",
+              "+2": "7th‑house ruler placed in 5th or 11th and well aspected (love + friendship + partnership).",
+              "+1": "1st/7th‑house rulers in supportive houses for long‑term bonds (4th, 7th, 10th).",
+              "-1": "7th‑house ruler in 12th, 6th, or 8th severely afflicted, with no mitigation."
+            },
+            "interpretation": "House overlays and ruler placements show where the relationship invests its energy and where challenges may arise."
+          },
+          {
+            "name": "Modes, Elements, Triplicity, Temperament",
+            "score_range": "-3 to +3",
+            "calculation": {
+              "+2": "Complementary mix—one provides initiative (cardinal), the other staying power (fixed).",
+              "+1": "Shared emphasis producing teamwork (both strong cardinal or both strong fixed).",
+              "-1": "One extreme cardinal, the other extreme mutable with no bridging aspects—promises vs. follow‑through conflict.",
+              "+2": "Shared Sun/Moon/Venus triplicity (e.g., fire with fire, air with air) or strong trines between elements.",
+              "+1": "Missing element compensated by synastry overlays (e.g., no water but many 4th/8th overlays).",
+              "-1": "Total mismatch with repeated tension (e.g., water/earth vs. fire/air with no strong bridging aspects).",
+              "+1": "Similar overall temperament profiles (both hot‑wet, etc.) or complementarity with trines/sextiles.",
+              "-1": "Extreme mismatch without supportive aspects."
+            },
+            "interpretation": "Elemental and modal harmony creates natural ease; mismatches require conscious accommodation."
+          },
+          {
+            "name": "Motion, Aspect Direction, Retrogrades, Combustion/Cazimi",
+            "score_range": "-3 to +3",
+            "calculation": {
+              "+1": "Retrograde benefic making helpful aspects to the other’s key points (internalized wisdom).",
+              "-1": "Multiple retrograde malefics aspecting each other or the angles (inner blockage reflected in relationship).",
+              "+2": "Planet cazimi (within about 1° of the Sun), especially Venus, Jupiter, or the 7th ruler—royal empowerment.",
+              "-2": "Combust (within about 8°–9°), especially Mercury, Venus, or 7th ruler—difficulty expressing that function unless supported.",
+              "-1": "Under the beams but not combust: weakened but not destroyed.",
+              "+1": "Many applying trines/sextiles between charts—growth potential.",
+              "-1": "Key harmonious aspects separating while hard aspects apply in predictive work, suggesting a stress period."
+            },
+            "interpretation": "Apparent motion and combustion affect the expression and timing of planetary functions in the relationship."
+          },
+          {
+            "name": "Orbs, Patterns, Shapes, Quadrant & Hemisphere",
+            "score_range": "-5 to +5",
+            "calculation": {
+              "+2": "Multiple exact aspects (≤1°) linking luminaries, angles, Nodes, and relationship planets.",
+              "+1": "Majority of key aspects within tight working orbs (≤3°).",
+              "-1": "“Nice” aspects only at very wide orbs (>6°) and hard aspects within tight orbs.",
+              "+2": "Patterns that give coherence—Grand Trine with a Kite, Mystic Rectangle, Cradle/Trapeze, Pentagram of quintiles.",
+              "+1": "One or more focused T‑squares that give shared mission, especially in cardinal signs.",
+              "-2": "Grand Cross/T‑square exclusively involving malefics and relationship rulers with no soft aspects as release valves.",
+              "+1": "Complementary shapes—e.g., one bowl, one locomotive, showing natural role division.",
+              "-1": "Both charts heavily skewed in the same defensive pattern (e.g., double bucket with Saturn as handle), intensifying blind spots.",
+              "+1": "One partner more Eastern (self-initiating), the other more Western (other‑oriented)—good balance.",
+              "+1": "Northern/Southern balance—one emphasizes inner/private life, the other outer/social expression.",
+              "-1": "Both locked into the same extreme hemisphere with strong avoidance of the opposite (e.g. double South with no inner grounding).",
+              "+1": "Emphasis on 3rd quadrant (relationship houses 7–9) in at least one chart.",
+              "+1": "Mix of 1st (self), 3rd (relationships), and 4th (service/legacy) quadrants across the two charts.",
+              "-1": "All planets concentrated in 1st quadrant for both partners, showing difficulty moving beyond self-focus."
+            },
+            "interpretation": "Aspect orbs, patterns, and hemispheric distribution reveal how energy flows and where the relationship is likely to focus its growth or struggle."
+          },
+          {
+            "name": "Dominants, Mode of Expression, Overall Weight",
+            "score_range": "-3 to +3",
+            "calculation": {
+              "+2": "Venus, Moon, or Jupiter dominant in at least one chart and well‑aspected to the other’s key points.",
+              "+1": "Shared dominant (e.g., both strongly Plutonian or Mercurial), aiding mutual understanding.",
+              "-1": "Dominant malefic (Saturn/Mars/Pluto) strongly afflicting 7th‑house matters in both charts.",
+              "+1": "Shared dominant sign element (both strongly cardinal fire, etc.) with compatible life pace.",
+              "-1": "One slow, fixed/earth dominant vs. one fast, cardinal/fire dominant with no connecting aspects."
+            },
+            "interpretation": "Dominant planetary energies shape the relationship’s core dynamic; harmony in dominants creates flow, dissonance creates friction."
+          }
+        ],
+        "integration_guidance": [
+          "Add up all structural strength modifier points (from categories above) to obtain a final modifier between -10 and +10.",
+          "Add this modifier to the core synastry score (from the main relationship_scoring_rubric categories).",
+          "If core synastry score is high but structural modifier is very negative, interpret as “soulmate with major structural challenges that must be consciously worked.”",
+          "If core synastry is moderate but structural modifier is high, interpret as “quietly stable, supportive partnership that may feel more fated over time.”",
+          "If both core and structural are high, interpret as “once‑in‑a‑lifetime, karmically orchestrated and structurally supported union.”",
+          "If both are low or negative, interpret as “learning relationship” or “short‑term karmic encounter” rather than long‑term union."
+        ]
+      }
+    },
+    "dominant_planet_methods": {
+      "description": "Multiple methods used by astrologers to determine the dominant planets in a chart and the chart ruler.",
+      "methods": [
+        {
+          "name": "Ascendant Ruler (Chart Ruler) Method",
+          "description": "Identify the zodiac sign on the Ascendant; the traditional ruling planet of that sign is the primary chart ruler. The chart ruler is often dominant if it is positioned strongly (in domicile or exaltation), especially if it makes close aspects to the Ascendant, Sun, or Moon.",
+          "notes": "Simplest and most widely accepted way to determine the chart ruler."
+        },
+        {
+          "name": "Angular Houses and Placement Scoring",
+          "description": "Planets in angular houses (1st, 4th, 7th, 10th) are considered more powerful and likely dominant. Also consider planets conjunct to angles. Planets aspecting the Sun, Moon, or Ascendant are given extra weight."
+        },
+        {
+          "name": "Essential and Accidental Dignity Scoring",
+          "description": "Evaluate planets based on essential dignity (in domicile, exaltation, triplicity, term, or face). Add accidental dignity by their house position, aspects, and proximity to angles. The planet with the highest combined score may be the dominant planet or chart ruler if it rules the Ascendant sign."
+        },
+        {
+          "name": "Element and Mode Balance Approach",
+          "description": "Calculate the balance of elements (fire, earth, air, water) and qualities (cardinal, fixed, mutable). The dominant element and mode usually correlate to dominant signs and their rulers. The planet ruling that dominant element or quality can be considered dominant in the chart."
+        },
+        {
+          "name": "Multiple Dominants Concept",
+          "description": "Beyond the single chart ruler, multiple planets can be dominant, including those closest to Ascendant or Midheaven, in strong aspects to Sun, Moon, or Ascendant, placed in sign of domicile or exaltation, or having multiple close and exact aspects. These dominants influence personality and life themes alongside the chart ruler."
+        },
+        {
+          "name": "Advanced Classical Methods (Almuten, Rex and Miles)",
+          "description": "Almuten: planet with highest total score combining essential and accidental dignity regarding Ascendant, Sun, Moon, Parans, and Parts of Fortune. Rex and Miles: two separate dominants — Rex (king) based on essential dignity and Miles (soldier) based on accidental dignities like house placement and aspects. These methods exclude the Sun and Moon as dominants, focusing on Saturn, Jupiter, Mars, Venus, and Mercury."
+        },
+        {
+          "name": "Intuitive and Contextual Considerations",
+          "description": "Consider natal themes, life circumstances, and planetary combinations in the chart to identify the dominant energy. Some planets may overshadow the Ascendant ruler if positioned powerfully or placed in angular houses influencing the chart strongly."
+        }
+      ],
+      "summary": "The chart ruler is primarily the ruler of the Ascendant sign but can be validated or supplanted by planets strong in dignity and placement. Dominant planets are identified by angular house placement, essential and accidental dignity, aspect activity, elemental and quality balances, and scoring systems. Different approaches can be combined for a nuanced, comprehensive understanding of dominance in a natal chart."
+    },
+    "angularity_weighting_guide": {
+      "description": "When weighting house placements and angularity in determining chart dominants, astrologers emphasize the following principles.",
+      "principles": [
+        "Angular Houses Carry the Most Weight: The 1st, 4th, 7th, and 10th houses, known as angular houses, represent key life areas related to self-identity, roots/home, partnerships, and career/public life. Planets located in these houses are considered highly influential and powerful in shaping the chart’s dominant energies.",
+        "Proximity to House Cusps Enhances Power: A planet closer to the cusp (starting point) of any house, especially angular houses, is considered more potent. Closer proximity to an angle—such as the Ascendant (1st house cusp) or Midheaven (10th house cusp)—gives a planet greater prominence.",
+        "Angular Planets Are Primary Indicators: Planets in angular houses often act as chart rulers or key dominants due to their direct influence on the person’s external expression and major life themes. For example, Mars in the 1st house energizes self-assertion; Saturn in the 10th house signals career structure.",
+        "Succedent Houses Offer Moderate Influence: The 2nd, 5th, 8th, and 11th houses, called succedent houses, have intermediate power. Planets here influence material resources, creativity, transformation, and social networks, adding nuanced weight to dominants.",
+        "Cadent Houses Are Less Dominant: The 3rd, 6th, 9th, and 12th houses, or cadent houses, are considered the least powerful regarding angularity. Their influence is more subtle, often manifesting in learning, service, philosophy, or spiritual areas, but they usually do not overpower angular house placements.",
+        "House Ruler Significance: Planets that rule angular houses by sign placement or dispositorship gain additional strength and should be weighted accordingly when seeking dominants.",
+        "Aspect Connections to Angles: Planets aspecting angles (Ascendant, Descendant, Midheaven, IC) or angular house cusps increase their dominant role in the chart.",
+        "Methodologies Include Point Systems: Some astrologers assign points for angular house placements, proximity to cusps, essential dignity (domicile, exaltation), and aspects to angles, totaling a planet’s strength. Planets in angular houses receive the highest point values.",
+        "Thematic Reinforcement: Angular house planets anchor critical life areas; thus, a planet positioned here that aligns with key themes of the chart’s signature (Sun, Moon, Ascendant) is strongly dominant."
+      ],
+      "weighting_table": {
+        "house_type": ["Angular Houses", "Succedent Houses", "Cadent Houses"],
+        "houses": ["1,4,7,10", "2,5,8,11", "3,6,9,12"],
+        "relative_weight": ["Highest weight, key life pillars", "Moderate weight, support key themes", "Least weight, subtle background themes"]
+      }
+    }
+  }
+}

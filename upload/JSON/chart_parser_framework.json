@@ -1,0 +1,90 @@
+{
+  "inputFormat": {
+    "pattern": "Name. MM/DD/YYYY. HH:MM TZ. City, State, Country",
+    "example": "Jimmy. 04/10/1974. 19:02 EDT. Bellaire, OH, USA",
+    "components": [
+      "name",
+      "birthDate",
+      "birthTime",
+      "timezoneAbbreviation",
+      "birthLocation"
+    ]
+  },
+  "timezoneSupport": {
+    "supportedAbbreviations": [
+      "EST",
+      "EDT",
+      "ET",
+      "CST",
+      "CDT",
+      "CT",
+      "MST",
+      "MDT",
+      "MT",
+      "PST",
+      "PDT",
+      "PT",
+      "AKST",
+      "AKDT",
+      "HST",
+      "UTC",
+      "GMT",
+      "BST",
+      "CET",
+      "CEST",
+      "IST",
+      "JST",
+      "AEST",
+      "AEDT"
+    ],
+    "normalizationSteps": [
+      "parse timezone abbreviation",
+      "resolve historical UTC offset",
+      "apply daylight saving rules for date and place",
+      "convert local time to UTC",
+      "store normalized offset and source metadata"
+    ]
+  },
+  "verification": {
+    "sources": [
+      "Astro.com",
+      "Astro-Seek",
+      "NASA JPL Horizons",
+      "TimeandDate.com",
+      "Cafe Astrology"
+    ],
+    "toleranceDegrees": 0.5,
+    "consensusRules": [
+      "Verified when 3 or more sources agree within tolerance",
+      "Probable when 2 sources agree within tolerance",
+      "Unverified when fewer than 2 sources agree",
+      "Store source-specific calculation settings and rounding behavior"
+    ]
+  },
+  "locking": {
+    "statuses": [
+      "parsed",
+      "normalized",
+      "computed",
+      "cross_checked",
+      "verified",
+      "locked"
+    ],
+    "metadata": [
+      "verificationStatus",
+      "isAuthoritative",
+      "consensusSources",
+      "toleranceUsed",
+      "verificationTimestamp"
+    ]
+  },
+  "recordLifecycle": [
+    "ingest raw text",
+    "validate syntax",
+    "normalize date/time/location",
+    "compute chart positions",
+    "cross-check sources",
+    "apply consensus rule",
+    "lock verified record"
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "system_name": "AFM Enterprise Unified Architecture",
+  "version": "1.0",
+  "description": "Complete specification integrating astrological delineation framework (Graves), celestial bodies catalog, AFM models, GNN, midpoint AI, transit alerts, frontend UI, and production infrastructure.",
+  "modules": {
+    "delineation_framework": {
+      "metadata": {
+        "version": "2.0",
+        "source": "Philip M. Graves, Astrolearn (2002–2023)",
+        "description": "Comprehensive astrological delineation framework with traditional and modern techniques."
+      },
+      "core_principles": {
+        "causality": "Astronomical conditions at birth are real causal agents influencing personality and life events.",
+        "factors": ["Sign placements", "House placements", "Aspects", "Essential/accidental dignities", "Dispositorship", "Chart patterns"],
+        "synthesis": "Read each house systematically, weigh all factors, integrate through intuitive synthesis."
+      },
+      "houses": {
+        "classifications": {
+          "angular": [1,4,7,10],
+          "succedent": [2,5,8,11],
+          "cadent": [3,6,9,12],
+          "personal": [1,2,3,4,5,6],
+          "social": [7,8,9,10,11,12]
+        },
+        "hemispheres": {
+          "eastern": "Self‑expression, personal will.",
+          "western": "Awareness of others, social involvement.",
+          "northern": "Personal, subjective, inward.",
+          "southern": "Impersonal, social, public."
+        },
+        "reading_steps": [
+          "General significations of the house.",
+          "Sign on cusp – modifies character.",
+          "Position of the house Lord – how and where affairs manifest.",
+          "Mutual reception with Lord’s house – links principles.",
+          "Aspects of Lord to Ascendant – strengthens/weakens.",
+          "Planets in the house – their nature, sign, aspects, dispositors.",
+          "Synthesize with the whole chart."
+        ],
+        "house_meanings": {
+          "1": "Body, appearance, early environment, persona, self‑expression.",
+          "2": "Money, possessions, values, earned income, self‑worth.",
+          "3": "Siblings, communication, short travel, intellect, local environment.",
+          "4": "Home, family, roots, early life, parents (especially father), endings.",
+          "5": "Creativity, romance, children, pleasure, speculation, self‑expression.",
+          "6": "Work, service, health, routines, employees, daily life.",
+          "7": "Partnerships, marriage, open enemies, contracts, public relations.",
+          "8": "Death, transformation, shared resources, sex, inheritance, psychological depth.",
+          "9": "Travel, higher education, philosophy, religion, law, publishing.",
+          "10": "Career, public status, reputation, authority, parent (mother).",
+          "11": "Friends, groups, hopes, humanitarian causes, income from work.",
+          "12": "Subconscious, secrets, institutions, self‑undoing, spirituality, hidden enemies."
+        }
+      },
+      "signs": {
+        "basis": "Tropical zodiac",
+        "elements": {
+          "fire": ["Aries","Leo","Sagittarius"],
+          "earth": ["Taurus","Virgo","Capricorn"],
+          "air": ["Gemini","Libra","Aquarius"],
+          "water": ["Cancer","Scorpio","Pisces"]
+        },
+        "modes": {
+          "cardinal": ["Aries","Cancer","Libra","Capricorn"],
+          "fixed": ["Taurus","Leo","Scorpio","Aquarius"],
+          "mutable": ["Gemini","Virgo","Sagittarius","Pisces"]
+        }
+      },
+      "planets": {
+        "traditional": {
+          "Sun": { "rulership": "Leo", "exaltation": "Aries", "fall": "Libra", "detriment": "Aquarius", "keywords": "core identity, vitality, will" },
+          "Moon": { "rulership": "Cancer", "exaltation": "Taurus", "fall": "Scorpio", "detriment": "Capricorn", "keywords": "emotions, instincts, habits" },
+          "Mercury": { "rulership": "Gemini/Virgo", "exaltation": "Aquarius", "fall": "Leo", "detriment": "Sagittarius/Pisces", "keywords": "mind, communication" },
+          "Venus": { "rulership": "Taurus/Libra", "exaltation": "Pisces", "fall": "Virgo", "detriment": "Aries/Scorpio", "keywords": "love, beauty, values" },
+          "Mars": { "rulership": "Aries/Scorpio", "exaltation": "Capricorn", "fall": "Cancer", "detriment": "Libra/Taurus", "keywords": "action, energy, assertion" },
+          "Jupiter": { "rulership": "Sagittarius/Pisces", "exaltation": "Cancer", "fall": "Capricorn", "detriment": "Gemini/Virgo", "keywords": "expansion, optimism" },
+          "Saturn": { "rulership": "Capricorn/Aquarius", "exaltation": "Libra", "fall": "Aries", "detriment": "Cancer/Leo", "keywords": "structure, discipline, limitation" }
+        },
+        "modern": {
+          "Uranus": { "rulership": "Aquarius", "exaltation": "Scorpio", "fall": "Taurus", "detriment": "Leo", "keywords": "innovation, rebellion, change" },
+          "Neptune": { "rulership": "Pisces", "exaltation": "Cancer", "fall": "Capricorn", "detriment": "Virgo", "keywords": "illusion, spirituality, dreams" },
+          "Pluto": { "rulership": "Scorpio", "exaltation": "Aries", "fall": "Libra", "detriment": "Taurus", "keywords": "transformation, power, regeneration" }
+        }
+      },
+      "dignities": {
+        "essential": [
+          {"type":"Domicile","value":5},
+          {"type":"Exaltation","value":4},
+          {"type":"Triplicity","value":3},
+          {"type":"Term","value":2},
+          {"type":"Face","value":1}
+        ],
+        "debilities": [
+          {"type":"Detriment","value":-5},
+          {"type":"Fall","value":-4},
+          {"type":"Peregrine","value":-5}
+        ],
+        "accidental": {
+          "by_house": {"1st/10th":5, "2nd/5th":3, "3rd":1, "4th/7th/11th":4, "9th":2, "6th/8th":-2, "12th":-5},
+          "by_aspect": {"Cazimi":5, "Combust":-5, "Under Sunbeams":-4, "Partile conjunct benefic":5, "Partile conjunct malefic":-5}
+        }
+      },
+      "aspects": {
+        "major": [
+          {"name":"Conjunction","angle":0,"orb":9,"influence":"Blends energies"},
+          {"name":"Opposition","angle":180,"orb":9,"influence":"Tension, awareness"},
+          {"name":"Trine","angle":120,"orb":4.5,"influence":"Harmonious flow"},
+          {"name":"Square","angle":90,"orb":6,"influence":"Conflict, motivation"},
+          {"name":"Sextile","angle":60,"orb":3,"influence":"Opportunity"}
+        ],
+        "minor": {
+          "Semisextile (30°)": "Tension requiring adjustment",
+          "Quincunx (150°)": "Unconscious drain, fated crises",
+          "Semisquare (45°)": "Frustration, hidden obstacles",
+          "Sesquiquadrate (135°)": "Tension requiring resolution",
+          "Quintile (72°)": "Creative insight",
+          "Septile (51.4°)": "Inspiration, collective compulsion"
+        }
+      },
+      "chart_patterns": {
+        "bowl": "All within 180°, self‑contained, focused",
+        "bucket": "One opposite the bowl, overriding goal",
+        "bundle": "All within 120°, narrow focus",
+        "locomotive": "Within 240°, ambition",
+        "seesaw": "Two opposing clusters, indecision",
+        "splash": "Scattered, multiple interests",
+        "splay": "Irregular groups, independent"
+      },
+      "relationship_astrology": {
+        "objective_compatibility": "Moon, Venus, Mars, Neptune, 5th/7th/8th houses",
+        "synastry": {
+          "house_overlays": "Planets of one in other's houses show manifestation areas",
+          "interplanetary_aspects": "Venus–Mars, Moon–Venus, Sun–Moon key; Saturn stabilizes, Uranus excites"
+        },
+        "composite_charts": "Midpoint of each pair; represents relationship as autonomous entity"
+      }
+    },
+    "celestial_bodies_catalog": {
+      "asteroids": [
+        {"name":"Juno","number":"3","keywords":["marriage","commitment","legal bonds"],"description":"Marriage partnerships and commitment."},
+        {"name":"Eros","number":"433","keywords":["erotic love","sexual desire","passion"],"description":"Sex and sexual desire, creative passion."},
+        {"name":"Psyche","number":"16","keywords":["soul love","telepathy","intuition"],"description":"Soul connection, soulmate indicator."},
+        {"name":"Amor","number":"1221","keywords":["compassion","empathy","loving kindness"],"description":"Potential for intimacy, path to self-love."},
+        {"name":"Aphrodite","number":"1388","keywords":["love","beauty","fertility"],"description":"Goddess of love and fertility."},
+        {"name":"Cupido","number":"763","keywords":["infatuation","attraction","flirtation"],"description":"Crushes and instant attraction."},
+        {"name":"Sappho","number":"80","keywords":["poetry","artistic expression","sexuality"],"description":"Same-sex attraction, artistic sensitivity."},
+        {"name":"Karma","number":"3811","keywords":["karmic connections","past life patterns"],"description":"Karmic relationships."},
+        {"name":"Black Moon Lilith","number":"h13/h21","keywords":["magic","tantric sex","kundalini"],"description":"Creative force, tantric sex, animal magnetism."},
+        {"name":"Priapus","number":"h22","keywords":["phallic energy","physical attraction"],"description":"Overwhelming need to merge sexually."},
+        {"name":"Vesta","number":"4","keywords":["sacred sex","devotion","ritual"],"description":"Spiritual transformation through sex."},
+        {"name":"Chiron","number":"2060","keywords":["wounded healer","transformation","teaching"],"description":"Wounds that become wisdom."}
+      ],
+      "sensitive_points": [
+        {"name":"Vertex","keywords":["fated encounters","destiny"],"description":"Fated encounters, turning points."},
+        {"name":"North Node","keywords":["life purpose","soul growth"],"description":"Growth direction."},
+        {"name":"South Node","keywords":["past life karma","comfort zone"],"description":"Past life patterns."},
+        {"name":"Part of Fortune","keywords":["luck","joy","manifestation"],"description":"Natural gifts, well-being."}
+      ]
+    },
+    "afm_models": {
+      "transformer": {
+        "name": "AFMTransformer",
+        "architecture": {
+          "embedding_dim": 1024,
+          "layers": 24,
+          "heads": 16,
+          "vocab_size": 20000,
+          "context_length": 4096
+        },
+        "input_schema": {
+          "tokens": ["object_id", "aspect_type", "house_id", "sign_id", "dignity_score"],
+          "embeddings": "learned"
+        },
+        "training": {
+          "objective": "multi-task: next-token prediction + score regression + archetype classification",
+          "dataset": "synthetic + real chart pairs",
+          "optimizer": "AdamW",
+          "batch_size": 32,
+          "epochs": 20
+        }
+      },
+      "graph_neural_network": {
+        "name": "AstroGNN",
+        "type": "GCNConv",
+        "node_features": ["sign_embedding", "house_embedding", "dignity_score", "retrograde_flag"],
+        "edge_features": ["aspect_type", "orb_weight"],
+        "output": "graph embedding (128-dim) + archetype cluster assignment"
+      },
+      "midpoint_ai": {
+        "feature_generation": "pairwise midpoints of all planets/points",
+        "feature_count": "> 1000",
+        "clustering": "KMeans (n=24) to detect archetypes",
+        "use_cases": ["personality vectors", "relationship fusion", "event triggering"]
+      },
+      "daily_probability_engine": {
+        "inputs": ["transits", "progressions", "midpoints", "synastry_overlay"],
+        "model": "time-series transformer",
+        "outputs": {
+          "love_probability": "[0,1]",
+          "conflict_probability": "[0,1]",
+          "sexual_activation": "[0,1]",
+          "career_opportunity": "[0,1]"
+        }
+      }
+    },
+    "enterprise_architecture": {
+      "backend": {
+        "framework": "FastAPI",
+        "services": [
+          "ephemeris_service",
+          "chart_calculation_engine",
+          "interpretation_engine",
+          "ML_inference_service"
+        ],
+        "api": {
+          "endpoints": [
+            "/chart/generate",
+            "/synastry/analyze",
+            "/predict/daily",
+            "/transit/alerts",
+            "/midpoint/clusters"
+          ]
+        },
+        "realtime": "WebSockets for transit alerts"
+      },
+      "frontend": {
+        "framework": "React (Next.js)",
+        "features": [
+          "interactive chart wheel (SVG + D3)",
+          "aspect graph visualization",
+          "probability timeline graphs",
+          "relationship dashboard (synastry)",
+          "midpoint cluster visualization"
+        ],
+        "components": [
+          "ChartWheel",
+          "AspectGrid",
+          "ProbabilityGraph",
+          "SynastryPanel",
+          "MidpointClusterMap"
+        ]
+      },
+      "infrastructure": {
+        "ml_training": "PyTorch + CUDA",
+        "deployment": "Docker + Kubernetes",
+        "database": "PostgreSQL + vector DB (FAISS)",
+        "cache": "Redis",
+        "monitoring": "Prometheus + Grafana"
+      },
+      "data_ingestion": {
+        "ephemeris": "NASA JPL DE440 + Swiss Ephemeris fallback",
+        "chart_data": "astro.com format, custom JSON",
+        "synthetic_generation": "rule-based chart generator"
+      }
+    },
+    "file_structure_template": {
+      "afm_system/": {
+        "backend/": {
+          "api/": ["routes_chart.py", "routes_synastry.py", "routes_transit.py", "routes_midpoints.py"],
+          "core/": ["config.py", "dependencies.py"],
+          "astro/": ["ephemeris.py", "chart.py", "aspects.py", "houses.py"],
+          "engine/": ["interpretation.py", "synastry.py", "sexuality.py", "midpoint.py"],
+          "ml/": ["dataset.py", "transformer.py", "gnn.py", "train.py"],
+          "realtime/": ["transit_tracker.py", "alert_engine.py"],
+          "db/": ["models.py", "session.py"]
+        },
+        "frontend/": {
+          "src/": {
+            "components/": ["ChartWheel.js", "AspectGraph.js", "ProbabilityGraph.js", "SynastryPanel.js", "MidpointClusterMap.js"],
+            "pages/": ["Dashboard.js", "Relationship.js", "Predictions.js"],
+            "hooks/": ["useChart.js", "useTransit.js"],
+            "utils/": ["api.js", "astroHelpers.js"]
+          }
+        },
+        "docker/": ["Dockerfile", "docker-compose.yml"],
+        "k8s/": ["deployment.yaml", "service.yaml", "ingress.yaml"],
+        "data/": {
+          "raw/": ["de440.bsp", "sweph/"],
+          "processed/": ["chart_features.parquet", "midpoint_vectors.npy"]
+        },
+        "notebooks/": ["afm_exploration.ipynb", "gnn_archetypes.ipynb"],
+        "scripts/": ["ingest_astro_databank.py", "generate_synthetic_charts.py"],
+        "requirements.txt": "",
+        "README.md": ""
+      }
+    }
+  },
+  "integration": {
+    "pipeline_flow": [
+      "Ephemeris → positions",
+      "Aspect engine → graph",
+      "GNN → archetype embeddings",
+      "Midpoint engine → feature vectors",
+      "AFM transformer → interpretation + scores",
+      "Probability engine → daily forecasts",
+      "Alert engine → real-time notifications",
+      "Frontend → visualization + user interaction"
+    ]
+  }
+}

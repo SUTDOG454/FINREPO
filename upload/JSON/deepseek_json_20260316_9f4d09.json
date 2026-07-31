@@ -1,0 +1,79 @@
+{
+  "client_person_a": {
+    "client_id": "PERSON_A",
+    "birth_data": {
+      "date": "1974-04-10",
+      "day_of_week": "Wednesday",
+      "time": "19:02",
+      "timezone": "EDT (UTC-4)",
+      "location": "Bellaire, OH, USA",
+      "coordinates": {
+        "longitude": -80.75,
+        "latitude": 40.0167
+      },
+      "sidereal_time": "6:54:10",
+      "julian_day": 2442148.46024,
+      "local_mean_time": "19:02:00",
+      "greenwich_mean_time": "23:02:00",
+      "house_system": "Placidus",
+      "zodiac": "Tropical",
+      "ayanamsa": "0°00' (Tropical)",
+      "solar_fire_angle": "44.8° pT"
+    },
+    "natal_planets": {
+      "sun": { "longitude": "20°41'22\"", "sign": "Aries", "house": 7, "declination": "8°44'07\" N", "speed": "58'52\"", "direction": "direct" },
+      "moon": { "longitude": "10°13'49\"", "sign": "Sagittarius", "house": 3, "declination": "22°56'24\" S", "speed": "12°24'36\"", "direction": "direct" },
+      "mercury": { "longitude": "28°55'11\"", "sign": "Pisces", "house": 6, "declination": "2°44'03\" S", "speed": "1°34'54\"", "direction": "direct" },
+      "venus": { "longitude": "4°24'45\"", "sign": "Pisces", "house": 5, "declination": "9°25'36\" S", "speed": "1°01'23\"", "direction": "direct" },
+      "mars": { "longitude": "24°26'09\"", "sign": "Gemini", "house": 9, "declination": "24°52'50\" N", "speed": "35'26\"", "direction": "direct" },
+      "jupiter": { "longitude": "7°26'40\"", "sign": "Pisces", "house": 5, "declination": "9°35'15\" S", "speed": "12'21\"", "direction": "direct" },
+      "saturn": { "longitude": "29°22'37\"", "sign": "Gemini", "house": 9, "declination": "22°41'31\" N", "speed": "4'21\"", "direction": "direct" },
+      "uranus": { "longitude": "25°58'25\"", "sign": "Libra", "house": 1, "declination": "9°27'58\" S", "speed": "-2'33\"", "direction": "retrograde" },
+      "neptune": { "longitude": "9°22'45\"", "sign": "Sagittarius", "house": 3, "declination": "20°15'20\" S", "speed": "-55\"", "direction": "retrograde" },
+      "pluto": { "longitude": "5°03'06\"", "sign": "Libra", "house": 12, "declination": "13°43'31\" N", "speed": "-1'35\"", "direction": "retrograde", "latitude": "17°09'48\" N" },
+      "chiron": { "longitude": "~20°22' Aries", "sign": "Aries", "house": 7, "estimated": true },
+      "true_node": { "longitude": "21°06'31\"", "sign": "Sagittarius", "house": 3, "declination": "23°08'38\" S", "speed": "-1'28\"", "direction": "retrograde" },
+      "mean_node": { "longitude": "22°37'53\"", "sign": "Sagittarius", "house": 3, "declination": "23°14'15\" S", "speed": "-3'11\"", "direction": "retrograde" }
+    },
+    "houses": {
+      "1": { "cusp": "10°48'41\"", "sign": "Libra" },
+      "2": { "cusp": "7°46'52\"", "sign": "Scorpio" },
+      "3": { "cusp": "8°44'02\"", "sign": "Sagittarius" },
+      "4": { "cusp": "12°27'31\"", "sign": "Capricorn" },
+      "5": { "cusp": "15°45'28\"", "sign": "Aquarius" },
+      "6": { "cusp": "15°35'19\"", "sign": "Pisces" },
+      "7": { "cusp": "10°48'41\"", "sign": "Aries" },
+      "8": { "cusp": "7°46'52\"", "sign": "Taurus" },
+      "9": { "cusp": "8°44'02\"", "sign": "Gemini" },
+      "10": { "cusp": "12°27'31\"", "sign": "Cancer" },
+      "11": { "cusp": "15°45'28\"", "sign": "Leo" },
+      "12": { "cusp": "15°35'19\"", "sign": "Virgo" }
+    },
+    "angles": {
+      "ascendant": "10°48'41\" Libra",
+      "midheaven": "12°27'31\" Cancer",
+      "descendant": "10°48'41\" Aries",
+      "imum_coeli": "12°27'31\" Capricorn"
+    },
+    "aspects": [
+      { "planet1": "sun", "planet2": "moon", "aspect": "trine", "orb": "1°17'", "direction": "applying" },
+      { "planet1": "moon", "planet2": "mercury", "aspect": "square", "orb": "3°45'", "direction": "applying" },
+      { "planet1": "mercury", "planet2": "venus", "aspect": "trine", "orb": "1°45'", "direction": "separating" },
+      { "planet1": "venus", "planet2": "mars", "aspect": "opposition", "orb": "5°17'", "direction": "applying" },
+      { "planet1": "mars", "planet2": "jupiter", "aspect": "sextile", "orb": "1°57'", "direction": "applying" },
+      { "planet1": "jupiter", "planet2": "saturn", "aspect": "opposition", "orb": "9°53'", "direction": "applying" },
+      { "planet1": "saturn", "planet2": "uranus", "aspect": "conjunction", "orb": "8°14'", "direction": "applying" },
+      { "planet1": "uranus", "planet2": "neptune", "aspect": "conjunction", "orb": "5°49'", "direction": "separating" },
+      { "planet1": "neptune", "planet2": "pluto", "aspect": "conjunction", "orb": "2°47'", "direction": "separating" },
+      { "planet1": "pluto", "planet2": "true_node", "aspect": "trine", "orb": "0°45'", "direction": "applying" }
+    ],
+    "special_conditions": {
+      "out_of_bounds_planets": ["mars"],
+      "high_latitude_planets": ["pluto"],
+      "anaretic_degrees": ["mercury", "saturn"],
+      "retrograde_planets": ["uranus", "neptune", "pluto", "true_node", "mean_node"],
+      "elemental_balance": { "fire": 3, "earth": 0, "air": 5, "water": 4 },
+      "modal_balance": { "cardinal": 3, "fixed": 0, "mutable": 9 }
+    }
+  }
+}

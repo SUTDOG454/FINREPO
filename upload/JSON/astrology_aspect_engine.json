@@ -1,0 +1,377 @@
+{
+  "module_metadata": {
+    "module_name": "ASTROLOGY_ASPECT_ENGINE",
+    "version": "2.0",
+    "description": "Core aspect interpretation engine providing archetypes, natal templates, and predictive (transits, progressions, solar arcs) scaffolding for any chart type.",
+    "inspired_by": [
+      "Developer-friendly aspect calculation guides [web:225]",
+      "Systematic delineation and aspect pattern thinking [web:218][web:229]",
+      "Integrated predictive technique comparisons for transits, progressions, and solar arcs [web:226][web:228]"
+    ]
+  },
+
+  "aspect_fundamentals": {
+    "aspect_definitions": {
+      "conjunction": 0,
+      "opposition": 180,
+      "trine": 120,
+      "square": 90,
+      "sextile": 60,
+      "quincunx": 150,
+      "semi_square": 45,
+      "sesqui_square": 135,
+      "semi_sextile": 30,
+      "quintile": 72,
+      "bi_quintile": 144,
+      "septile": 51.43,
+      "novile": 40
+    },
+    "default_orbs": {
+      "major": 8,
+      "minor": 2,
+      "predictive_outer": 2,
+      "predictive_inner": 1
+    },
+    "aspect_dynamics": {
+      "conjunction": {
+        "type": "amplification",
+        "description": "Fusion and intensification of planetary principles; may be harmonious or challenging depending on planets involved."
+      },
+      "opposition": {
+        "type": "polarity",
+        "description": "Tension and awareness through projection and balancing opposing principles."
+      },
+      "square": {
+        "type": "dynamic_challenge",
+        "description": "Friction requiring action and adjustment; major growth driver."
+      },
+      "trine": {
+        "type": "flow",
+        "description": "Natural ease and talent; can become passive if not intentionally used."
+      },
+      "sextile": {
+        "type": "opportunity",
+        "description": "Potential for growth through conscious engagement and communication."
+      },
+      "quincunx": {
+        "type": "adjustment",
+        "description": "Incongruent energies requiring ongoing adaptation and refinement."
+      },
+      "minor_harmonics": {
+        "semi_square": "Subtle friction, low-grade tension and restlessness.",
+        "sesqui_square": "Accumulated tension that may release abruptly.",
+        "quintile": "Creative specialization and unique talents.",
+        "bi_quintile": "Refined, often high-level creative or technical ability.",
+        "septile": "Fated, spiritual, or irrational-feeling connections.",
+        "novile": "Internal completion, gestation, or contemplative processes."
+      }
+    },
+    "planet_archetypes": {
+      "Sun": {
+        "core_themes": ["identity", "vitality", "purpose", "ego", "creative_will"],
+        "keywords": ["radiance", "conscious_self", "life_direction"]
+      },
+      "Moon": {
+        "core_themes": ["emotion", "instincts", "habits", "needs", "memory"],
+        "keywords": ["nurture", "security", "body_rhythms"]
+      },
+      "Mercury": {
+        "core_themes": ["thinking", "communication", "learning", "coordination"],
+        "keywords": ["information", "speech", "reasoning"]
+      },
+      "Venus": {
+        "core_themes": ["relationship", "attraction", "values", "aesthetics"],
+        "keywords": ["love", "pleasure", "harmony"]
+      },
+      "Mars": {
+        "core_themes": ["desire", "action", "assertion", "anger"],
+        "keywords": ["drive", "initiative", "courage"]
+      },
+      "Jupiter": {
+        "core_themes": ["growth", "expansion", "beliefs", "opportunities"],
+        "keywords": ["faith", "abundance", "optimism"]
+      },
+      "Saturn": {
+        "core_themes": ["structure", "limits", "discipline", "time"],
+        "keywords": ["responsibility", "mastery", "boundaries"]
+      },
+      "Uranus": {
+        "core_themes": ["change", "liberation", "innovation"],
+        "keywords": ["freedom", "sudden_shift", "eccentricity"]
+      },
+      "Neptune": {
+        "core_themes": ["imagination", "dissolution", "spirituality"],
+        "keywords": ["dreams", "idealism", "confusion"]
+      },
+      "Pluto": {
+        "core_themes": ["power", "transformation", "depth"],
+        "keywords": ["regeneration", "control", "purging"]
+      },
+      "Chiron": {
+        "core_themes": ["wounding", "healing", "integration"],
+        "keywords": ["bridge", "medicine", "mentoring"]
+      }
+    }
+  },
+
+  "planet_pair_archetypes": {
+    "Sun_Moon": {
+      "core_story": "Integration of conscious identity and emotional needs; vital for inner congruence.",
+      "relationship_theme": "How will and feeling cooperate or conflict in close bonds."
+    },
+    "Sun_Saturn": {
+      "core_story": "Tension or alliance between ego and authority/restriction.",
+      "keywords": ["duty", "self-discipline", "fear_of_failure"]
+    },
+    "Moon_Pluto": {
+      "core_story": "Intense emotional depth, catharsis, and potential for emotional control or obsession.",
+      "keywords": ["emotional_extremes", "shadow_work", "attachment_patterns"]
+    },
+    "Venus_Mars": {
+      "core_story": "Attraction, desire, and the dance between giving/receiving affection and pursuing what we want.",
+      "relationship_theme": "Chemistry and erotic style in relating."
+    },
+    "Venus_Saturn": {
+      "core_story": "Love and value meet structure, responsibility, and fear.",
+      "keywords": ["commitment", "guarded_heart", "loyalty_tests"]
+    },
+    "Venus_Pluto": {
+      "core_story": "Transformative, sometimes obsessive love and value experiences.",
+      "relationship_theme": "Power dynamics and deep attachment in intimacy."
+    },
+    "Mars_Saturn": {
+      "core_story": "Drive and restraint; frustration that can channel into disciplined effort or burnout.",
+      "keywords": ["controlled_action", "blocked_energy", "strategic_effort"]
+    },
+    "Mars_Uranus": {
+      "core_story": "Explosive or liberating action; sudden impulses and breakthroughs.",
+      "keywords": ["rebellion", "accidents_risk", "innovation_in_action"]
+    },
+    "Jupiter_Saturn": {
+      "core_story": "Expansion meets limitation; realistic growth and tested opportunities.",
+      "keywords": ["strategic_planning", "measured_risk", "maturity"]
+    },
+    "Saturn_Neptune": {
+      "core_story": "Boundary vs dissolution; building or losing structure around dreams.",
+      "keywords": ["disillusionment", "spiritual_discipline", "escapism_limits"]
+    },
+    "Saturn_Pluto": {
+      "core_story": "Intense restructuring; power struggles and deep endurance.",
+      "keywords": ["survival", "regeneration", "authority_crises"]
+    }
+  },
+
+  "natal_aspect_templates": {
+    "template_structure": {
+      "fields": [
+        "headline",
+        "core_interpretation",
+        "strength_modifiers",
+        "shadow_expression",
+        "evolved_expression",
+        "house_context_modifiers"
+      ]
+    },
+    "generic_templates": {
+      "Sun_square_Moon": {
+        "headline": "Inner conflict between will and feeling.",
+        "core_interpretation": "There is a dynamic tension between the conscious identity and emotional needs, often experienced as feeling pulled between different priorities or loyalties.",
+        "strength_modifiers": [
+          "Stronger if either luminary is angular or tightly aspected to outer planets.",
+          "Intensity increases with tighter orb."
+        ],
+        "shadow_expression": "Moodiness, self-sabotage, or difficulty making choices that satisfy both heart and mind.",
+        "evolved_expression": "Ability to navigate complex emotional realities and hold multiple perspectives, leading to emotional maturity.",
+        "house_context_modifiers": [
+          "If involving 1st/7th houses, the conflict plays out strongly in relationships.",
+          "If involving 4th/10th houses, tension often centers around home vs career."
+        ]
+      },
+      "Venus_trine_Jupiter": {
+        "headline": "Natural generosity and social warmth.",
+        "core_interpretation": "Ease with expressing affection and generosity, often accompanied by a generally optimistic and attractive social presence.",
+        "strength_modifiers": [
+          "Amplified in Fire signs or when Venus or Jupiter rules important angles.",
+          "Subtle but pleasant even in cadent houses."
+        ],
+        "shadow_expression": "Tendency toward indulgence or expecting things to come easily without effort.",
+        "evolved_expression": "Balanced generosity and wise enjoyment of life, often supporting healthy relationships and financial luck.",
+        "house_context_modifiers": [
+          "Involving the 2nd or 8th can signal ease with resources and shared finances.",
+          "Involving the 5th or 11th often emphasizes enjoyment of creativity and friendships."
+        ]
+      },
+      "Mars_square_Saturn": {
+        "headline": "Tension between drive and constraint.",
+        "core_interpretation": "Action impulses meet external or internal limits, prompting frustration but also potential for disciplined effort.",
+        "strength_modifiers": [
+          "Very strong when exact and involving angles.",
+          "Relieved when supported by trines/sextiles from benefics."
+        ],
+        "shadow_expression": "Chronic frustration, anger turned inward, or fear of taking initiative.",
+        "evolved_expression": "Strategic persistence, ability to work through obstacles methodically and build long-lasting achievements.",
+        "house_context_modifiers": [
+          "If Mars rules the ASC, this aspect strongly shapes self-assertion and health.",
+          "If Saturn rules the MC, it heavily impacts career trajectory and authority relationships."
+        ]
+      }
+    }
+  },
+
+  "synastry_aspect_templates": {
+    "template_structure": {
+      "fields": [
+        "headline",
+        "attraction_vector",
+        "growth_vector",
+        "challenge_vector",
+        "long_term_potential_factors"
+      ]
+    },
+    "generic_templates": {
+      "PersonA_Sun_conjunct_PersonB_Moon": {
+        "headline": "Core resonance between identity and emotional nature.",
+        "attraction_vector": "Strong feeling of familiarity and being ‘seen’ at a core level.",
+        "growth_vector": "Both can learn to balance giving and receiving support as they reflect each other’s needs and aspirations.",
+        "challenge_vector": "If one grows faster, the other may feel left behind or overly depended upon.",
+        "long_term_potential_factors": "Favorable for long-term bonds when Saturn aspects are supportive and values are aligned."
+      },
+      "PersonA_Venus_square_PersonB_Mars": {
+        "headline": "High chemistry with friction.",
+        "attraction_vector": "Strong mutual attraction, often immediate and physical or romantic.",
+        "growth_vector": "Opportunity to learn about desires, boundaries, and negotiation in intimacy.",
+        "challenge_vector": "Differences in love language vs desire expression may created repeated misunderstandings.",
+        "long_term_potential_factors": "More sustainable if there is emotional compatibility and Saturn support elsewhere in synastry."
+      },
+      "PersonA_Saturn_conjunct_PersonB_Venus": {
+        "headline": "Commitment lessons in love.",
+        "attraction_vector": "Sense of seriousness and importance in the relationship; can feel fated or binding.",
+        "growth_vector": "Potential to build lasting structures around love, finances, and shared responsibilities.",
+        "challenge_vector": "May feel heavy, critical, or fear-inducing around intimacy and affection.",
+        "long_term_potential_factors": "Can sustain long-term relationships when mutual respect and emotional openness are cultivated."
+      }
+    }
+  },
+
+  "predictive_systems": {
+    "transits": {
+      "description": "Real-time planetary positions and aspects to natal points; external events and current energies [web:226][web:225].",
+      "core_principles": {
+        "outer_planets": "Define longer-term cycles and themes.",
+        "inner_planets": "Act as triggers, timing short windows when outer-planet themes manifest.",
+        "orb_policy": {
+          "outer_to_natal": 2,
+          "inner_to_natal": 1
+        }
+      },
+      "transit_templates": {
+        "Saturn_transit_conjunct_Sun": {
+          "headline": "Reality check for identity and direction.",
+          "core_effect": "Responsibilities and limitations become more visible around self-expression and life path.",
+          "shadow_expression": "Feeling burdened, criticized, or doubting one’s worth.",
+          "evolved_expression": "Clarifying commitments, building resilience, and defining mature goals.",
+          "timing_notes": [
+            "Stronger when exact, often significant within ±3 months of exact hit.",
+            "May be felt earlier if Saturn is strongly placed in natal chart."
+          ]
+        },
+        "Uranus_transit_square_Moon": {
+          "headline": "Emotional disruption and awakening.",
+          "core_effect": "Sudden changes in emotional patterns, home, or family dynamics.",
+          "shadow_expression": "Anxiety, restlessness, and impulsive choices around security.",
+          "evolved_expression": "Liberation from outdated emotional patterns, experimentation with new ways of nurturing self.",
+          "timing_notes": [
+            "Typically felt over several months, with spikes at exact hits.",
+            "Multiple passes (retrograde) extend the cycle."
+          ]
+        }
+      }
+    },
+    "progressions": {
+      "description": "Symbolic evolution of the natal chart, using 1 day = 1 year; inner psychological changes [web:226][web:216][web:219].",
+      "core_principles": {
+        "progressed_Moon": "Key timer of emotional development; ~2.5 years per sign.",
+        "progressed_Sun": "Marks ~30-year identity chapters when changing sign or house.",
+        "progressed_to_natal_aspects": "Reveal periods when inner shifts align with natal themes."
+      },
+      "progression_templates": {
+        "progressed_Moon_conjunct_natal_Sun": {
+          "headline": "Emotional focus on identity and new beginnings.",
+          "core_effect": "Heightened awareness of personal needs in relation to life direction.",
+          "shadow_expression": "Self-centeredness or emotional volatility.",
+          "evolved_expression": "Integrating feelings with purpose; powerful time to initiate new personal cycles."
+        },
+        "progressed_Sun_change_of_sign": {
+          "headline": "Shift in life narrative tone.",
+          "core_effect": "A subtle but profound change in how one experiences identity, priorities, and style.",
+          "shadow_expression": "Temporary confusion or disorientation as new themes emerge.",
+          "evolved_expression": "Opportunity to step into a refreshed version of self aligned with the new sign’s qualities."
+        }
+      }
+    },
+    "solar_arcs": {
+      "description": "Uniformly advancing all points by the Sun’s arc (~1° per year) to pinpoint major life events [web:226].",
+      "core_principles": {
+        "arc_to_angles": "Solar arc contacts to ASC/MC/IC/DSC are prime event indicators.",
+        "arc_to_luminaries": "SA Sun/Moon aspects to natal planets or angles mark critical life developments.",
+        "precise_timing": "Used to narrow down years of major change; refined by transits and progressions."
+      },
+      "solar_arc_templates": {
+        "SA_ASC_conjunct_natal_MC": {
+          "headline": "Visibility and life-direction reorientation.",
+          "core_effect": "A year of career, status, or public role shifts that strongly affect identity.",
+          "shadow_expression": "Stress around public expectations or sudden directional changes.",
+          "evolved_expression": "Opportunity to align external path with inner calling."
+        },
+        "SA_Pluto_square_natal_Sun": {
+          "headline": "Intense transformation of identity and power dynamics.",
+          "core_effect": "Confrontation with deep personal fears, power issues, or life-direction crises.",
+          "shadow_expression": "Obsessive struggles, burnout, or attempts to control outcomes.",
+          "evolved_expression": "Profound regeneration, empowerment, and release of outdated identities."
+        }
+      }
+    },
+    "predictive_integration": {
+      "three_layer_model": {
+        "transits": "Like real-time weather: what is happening now [web:226].",
+        "progressions": "Like seasonal patterns: how the internal climate is shifting.",
+        "solar_arcs": "Like plotting hurricanes: when big events are most likely to hit."
+      },
+      "convergence_rules": {
+        "rule_1": "Treat solar arcs as primary markers for major years.",
+        "rule_2": "Use progressions to describe the inner psychological storyline of those years.",
+        "rule_3": "Use transits to narrow down months/weeks and describe specific triggers.",
+        "rule_4": "Increase significance when all three highlight similar themes or points."
+      }
+    }
+  },
+
+  "aspect_interpretation_generator": {
+    "input_parameters": [
+      "planet_a",
+      "planet_b",
+      "aspect_type",
+      "orb",
+      "house_a",
+      "house_b",
+      "chart_type",
+      "is_exact",
+      "is_angular",
+      "is_part_of_pattern"
+    ],
+    "output_structure": {
+      "headline": "Short label summarizing the aspect’s core theme.",
+      "core_meaning": "1–3 sentences describing main psychological or situational meaning.",
+      "shadow_expression": "Likely problems if the aspect is unconscious or stressed.",
+      "evolved_expression": "Growth path and mature use of the energy.",
+      "timing_weight": "For predictive charts, rating of how impactful this aspect is likely to be (low/medium/high).",
+      "notes": "Optional additional contextual notes referencing patterns, houses, or chart type."
+    },
+    "logic": {
+      "step_1_lookup": "Identify base template from planet_pair_archetypes and aspect_dynamics.",
+      "step_2_adjust_for_aspect": "Modify base meaning based on aspect_type (e.g., square vs trine).",
+      "step_3_apply_context": "Incorporate house_a, house_b, and chart_type for topic emphasis.",
+      "step_4_weighting": "Use orb, is_exact, is_angular, and is_part_of_pattern to tag timing_weight and intensify language."
+    }
+  }
+}

@@ -1,0 +1,1448 @@
+{
+  "SYNTHESIZED_UNIVERSAL_ASTROLOGY_FRAMEWORK": {
+
+    "synthesis_metadata": {
+      "title": "Synthesized Universal Astrology Framework — Combined Master Output",
+      "synthesis_date": "2026-03-11",
+      "source_file_1": "Universal_Astrology_Methodology_Framework.md — Master Framework v4.0",
+      "source_file_2": "astrolearn_framework_1.json — Astrolearn Comprehensive Astrological Extraction Framework v2.0_EXTENDED_NORMALIZED",
+      "source_file_1_scope": "30+ chart types | Relationship Astrology Priority 70% | Schema Version: Normalized Interaction Model v3.0",
+      "source_file_2_scope": "10000+ discrete volumes | 14600+ periodical issues | 21 complete sections | 30 aspects | 12 sign archetypes | 12 house archetypes | Philip Graves — Astrolearn UK",
+      "source_file_2_primary_url": "https://www.astrolearn.com/astrology-articles/",
+      "source_file_2_author": "Philip Graves — Astrolearn Astrology Library and Information Centre, UK",
+      "source_file_2_extraction_date": "2026-03-05",
+      "source_file_2_total_characters": "217791",
+      "source_file_2_total_json_keys": "2977",
+      "source_file_2_total_text_strings": "3542",
+      "combined_sections_ingested": 21,
+      "combined_article_groups": {
+        "group_1": "MSN Groups introductory articles — Planets, Signs, Houses/Angles, Aspects, Calculation, Synastry, Prediction",
+        "group_2_to_8": "Blog-type articles originally posted to Facebook, Skyscript, and external WordPress blog (2006–2013+)"
+      },
+      "source_documents_normalized_from": [
+        "Ptolemy — Classical Tradition",
+        "Raphael's Manual — Traditional Orbs and Aspects",
+        "William Lilly — Classical Tradition",
+        "Bernadette Brady — Fixed Stars, Eagle/Lark Paradigm",
+        "Robert Hand — Modern Classics",
+        "Liz Greene — Psychological Astrology",
+        "Suskin — Synastry Interaspect Hierarchy",
+        "Hayden / Davison — Davison Relationship Chart Method",
+        "Demetra George — Asteroids and Advanced Techniques",
+        "Martha Lang-Wescott — Asteroid Interpretation",
+        "Barbara Hand Clow — Liquid Light of Sex / Kundalini Model",
+        "John Addey — Harmonics in Astrology 1976",
+        "Stephen Arroyo — Interpretation Weighting",
+        "G.W. Cunningham — Astrological Alphabet Principle",
+        "Ebertin — Midpoints and Cosmobiology",
+        "Philip Graves — Astrolearn Multi-Article Extraction",
+        "SomaticAstrology.co — Somatic/Traditional Dignity System",
+        "Astroalive.com, Astronomicon.co, TDJacobs.com, Astro-Seek.com — Prioritized Web Sources"
+      ],
+      "synthesis_keywords": [
+        "universal astrology methodology",
+        "chart hierarchy",
+        "planetary strength scoring",
+        "essential dignity",
+        "accidental dignity",
+        "sect light",
+        "chart ruler",
+        "synastry",
+        "composite chart",
+        "Davison chart",
+        "coalescent chart",
+        "draconic chart",
+        "harmonic charts",
+        "predictive timeline",
+        "fixed stars",
+        "asteroids",
+        "transits",
+        "solar arc directions",
+        "secondary progressions",
+        "profections",
+        "arabic parts",
+        "aspect system",
+        "orb matrix",
+        "interpretation weighting matrix",
+        "relationship astrology",
+        "natal profiling",
+        "relational needs assessment",
+        "soul contract map",
+        "karmic astrology",
+        "universalization templates",
+        "Magi astrology",
+        "Chiron romance planet",
+        "planetary cycles ages",
+        "Clow kundalini model",
+        "eclipse interpretation",
+        "retrograde system"
+      ]
+    },
+
+    "PART_I_MASTER_SCHEMA": {
+      "section_title": "The Interaction Schema — Universal Backbone",
+      "description": "All chart types, interpretations, and delineations in this system are governed by a six-key interaction schema derived directly from the project JSON. Every technique — from natal basics to coalescent harmonics — must be positioned within this relational map before interpretation can begin.",
+      "mandate": "No chart may be interpreted in isolation. It must first be located within the schema network.",
+      "schema_keys": {
+        "derived_from": {
+          "definition": "Direct computational inputs used to produce this chart",
+          "role_in_reading": "Establishes the reading sequence — what must be read FIRST"
+        },
+        "feeds_into": {
+          "definition": "Charts taking this chart as primary input for further derivation",
+          "role_in_reading": "Determines what this chart UNLOCKS next"
+        },
+        "overlays_with": {
+          "definition": "Charts commonly bi-wheeled or read in tandem",
+          "role_in_reading": "Defines the SIMULTANEOUS reading layer"
+        },
+        "timing_with": {
+          "definition": "Timing layers standardly applied to this base",
+          "role_in_reading": "Controls the PREDICTIVE stack"
+        },
+        "supports": {
+          "definition": "Charts this chart conceptually validates or adds nuance to",
+          "role_in_reading": "Sets CONFIRMATION logic"
+        },
+        "alternative_to": {
+          "definition": "Charts serving a functionally similar role via different construction",
+          "role_in_reading": "Defines METHODOLOGICAL CHOICES"
+        }
+      }
+    },
+
+    "PART_II_CHART_HIERARCHY": {
+      "section_title": "Chart Hierarchy and Reading Sequence",
+      "tier_0_root_foundation": {
+        "description": "Root foundation charts with no derived_from dependencies. They are the origin points of all further analysis.",
+        "mandatory_reading": "Must be read FIRST before any derived or overlay charts.",
+        "charts": [
+          {
+            "name": "Natal Chart",
+            "id": "natal_chart",
+            "system": "Western",
+            "dimension": "Individual",
+            "interpretation_framework": "Planets, houses, aspects, angles, and special points — personality, relationships, cycles, or location-based influences",
+            "strength_calculation": "Planetary dignity, house activation, aspect intensity, chart-type-specific weighting"
+          },
+          {
+            "name": "Vedic Rāśi Chart (D-1)",
+            "id": "vedic_rasi_chart",
+            "system": "Vedic / Jyotiṣa",
+            "dimension": "Individual"
+          },
+          {
+            "name": "Transit Chart",
+            "id": "transit_chart",
+            "system": "Western",
+            "dimension": "Dynamic overlay"
+          }
+        ]
+      },
+      "tier_1_primary_derived": {
+        "description": "Derived directly from one or both natal charts. These must follow, never precede, a complete Tier 0 reading.",
+        "charts": [
+          {
+            "name": "Persona Chart",
+            "id": "persona_chart",
+            "derives_from": "natal_chart",
+            "key_function": "Sub-personality masks per planet"
+          },
+          {
+            "name": "Asteroid Chart",
+            "id": "asteroid_chart",
+            "derives_from": "natal_chart",
+            "key_function": "Soul-level karmic/erotic themes"
+          },
+          {
+            "name": "Fixed Star Chart",
+            "id": "fixed_star_chart",
+            "derives_from": "natal_chart",
+            "key_function": "Destiny signatures, mythic narrative"
+          },
+          {
+            "name": "Draconic Natal",
+            "id": "draconic_natal_chart",
+            "derives_from": "natal_chart",
+            "key_function": "Pre-incarnational soul intent"
+          },
+          {
+            "name": "Arabic Parts / Lots",
+            "id": "arabic_parts_chart",
+            "derives_from": "natal_chart",
+            "key_function": "Fate/thematic condensed points"
+          },
+          {
+            "name": "Secondary Progressions",
+            "id": "progressions_individual",
+            "derives_from": "natal_chart",
+            "key_function": "Inner emotional/psychological evolution"
+          },
+          {
+            "name": "Solar Arc Directions",
+            "id": "solar_arc_directions",
+            "derives_from": "natal_chart / composite / davison",
+            "key_function": "Major developmental triggers"
+          },
+          {
+            "name": "Return Charts",
+            "id": "return_charts",
+            "derives_from": "natal_chart",
+            "key_function": "Annual/periodic cycle themes"
+          },
+          {
+            "name": "Navāṁśa Chart (D-9)",
+            "id": "navamsa_chart",
+            "derives_from": "vedic_rasi_chart",
+            "key_function": "Marriage, dharma, soul depth"
+          },
+          {
+            "name": "Other Vargas (D-2 to D-60)",
+            "id": "other_divisional_charts",
+            "derives_from": "vedic_rasi_chart",
+            "key_function": "Domain-specific karmic refinement"
+          }
+        ]
+      },
+      "tier_2_relationship_entity_charts": {
+        "description": "These charts treat the relationship as its own independent being with a 'birthday,' a purpose, and an evolution. Require BOTH natal charts as input.",
+        "methodology_rule": "Synastry = 'live field between us.' Composite = 'who we are abstractly.' Davison = 'who we are in real time and space.' Read ALL THREE before forming conclusions about any significant relationship.",
+        "charts": [
+          {
+            "name": "Synastry Chart",
+            "id": "synastry_chart",
+            "construction_method": "Two natal charts overlaid",
+            "key_difference": "Shows how it feels between two people"
+          },
+          {
+            "name": "Composite Chart",
+            "id": "composite_chart",
+            "construction_method": "Zodiacal midpoints of two natals",
+            "key_difference": "Abstract we-self entity"
+          },
+          {
+            "name": "Davison Relationship Chart",
+            "id": "davison_relationship_chart",
+            "construction_method": "Midpoint in TIME and SPACE between births",
+            "key_difference": "Real astronomical entity — most event-correlated",
+            "construction_formula": {
+              "mid_time": "Average Julian Day Numbers of both births",
+              "mid_space": "Average geographic coordinates (latitude + longitude) of both birthplaces",
+              "result": "An actual date, time, and location — cast as standard natal chart"
+            }
+          },
+          {
+            "name": "Coalescent Chart",
+            "id": "coalescent_chart",
+            "construction_method": "Harmonic frequency merging",
+            "key_difference": "Spiritual/vibrational truth-test"
+          },
+          {
+            "name": "Harmonic Charts",
+            "id": "harmonic_charts",
+            "construction_method": "Natal × harmonic number",
+            "key_difference": "Soul-level resonance, fate threads"
+          },
+          {
+            "name": "Draconic Relationship",
+            "id": "draconic_relationship_chart",
+            "construction_method": "Draconic natals of both partners",
+            "key_difference": "Soul contract / past-life map"
+          }
+        ]
+      },
+      "tier_3_derived_relationship_forecasting": {
+        "description": "Require Tier 2 relationship charts as inputs. Used for timing and lifecycle analysis of the relationship entity.",
+        "charts": [
+          {
+            "name": "Progressed Composite",
+            "id": "progressed_composite_chart",
+            "derived_from": "composite_chart",
+            "purpose": "Relationship lifecycle phases (abstract)"
+          },
+          {
+            "name": "Progressed Davison",
+            "id": "progressed_davison_chart",
+            "derived_from": "davison_relationship_chart",
+            "purpose": "Internal maturation of relationship entity"
+          },
+          {
+            "name": "Solar Arc Davison",
+            "id": "solar_arc_davison_chart",
+            "derived_from": "davison_relationship_chart",
+            "purpose": "Major external milestones"
+          },
+          {
+            "name": "Davison + Natals Overlay",
+            "id": "davison_plus_natals_chart",
+            "derived_from": "davison + both natals",
+            "purpose": "How each partner fits the relationship entity"
+          }
+        ]
+      },
+      "tier_4_specialized_overlays": {
+        "description": "Specialized overlay and refinement techniques applied across the reading stack.",
+        "charts": [
+          {
+            "name": "Antiscion / Antiscia",
+            "id": "antiscion_chart",
+            "primary_function": "Hidden subconscious bonds/aversions"
+          },
+          {
+            "name": "Parans Chart",
+            "id": "parans_chart",
+            "primary_function": "Locational destiny, star-planet horizon contacts"
+          }
+        ]
+      }
+    },
+
+    "PART_III_PLANETARY_STRENGTH_CALCULATION": {
+      "section_title": "Planetary Strength Calculation System",
+      "sources": [
+        "SomaticAstrology.co",
+        "Classical Tradition (Ptolemy, Raphael, Lilly)",
+        "Astrolearn / Philip Graves"
+      ],
+      "maximum_total_score": 40,
+      "strength_tiers": {
+        "dominant": { "range": "28–40", "interpretation": "Planet shapes the entire life" },
+        "strong": { "range": "16–27", "interpretation": "Planet expresses clearly and consistently" },
+        "moderate": { "range": "8–15", "interpretation": "Planet active in specific domains" },
+        "weak": { "range": "0–7", "interpretation": "Planet struggles; may compensate or project" },
+        "debilitated": { "range": "negative", "interpretation": "Planet creates consistent challenges" }
+      },
+      "layer_A_essential_dignity": {
+        "description": "Measures a planet's intrinsic capacity to function well — independent of circumstance. Represents raw ability.",
+        "rulership_table_traditional": {
+          "Sun": { "symbol": "☀️", "rules": "Leo", "exalts_in": "Aries", "detriment": "Aquarius", "fall": "Libra" },
+          "Moon": { "symbol": "🌙", "rules": "Cancer", "exalts_in": "Taurus", "detriment": "Capricorn", "fall": "Scorpio" },
+          "Mercury": { "symbol": "☿", "rules": ["Gemini", "Virgo"], "exalts_in": "Virgo", "detriment": ["Sagittarius", "Pisces"], "fall": "Pisces" },
+          "Venus": { "symbol": "♀", "rules": ["Taurus", "Libra"], "exalts_in": "Pisces", "detriment": ["Aries", "Scorpio"], "fall": "Virgo" },
+          "Mars": { "symbol": "♂", "rules": ["Aries", "Scorpio"], "exalts_in": "Capricorn", "detriment": ["Taurus", "Libra"], "fall": "Cancer" },
+          "Jupiter": { "symbol": "♃", "rules": ["Sagittarius", "Pisces"], "exalts_in": "Cancer", "detriment": ["Gemini", "Virgo"], "fall": "Capricorn" },
+          "Saturn": { "symbol": "♄", "rules": ["Capricorn", "Aquarius"], "exalts_in": "Libra", "detriment": ["Cancer", "Leo"], "fall": "Aries" }
+        },
+        "scoring": {
+          "Domicile_Rulership": "+5",
+          "Exaltation": "+4",
+          "Triplicity_Ruler": "+3",
+          "Term_Bound_Ruler": "+2",
+          "Face_Decan_Ruler": "+1",
+          "Peregrine_no_dignity": "0",
+          "Detriment": "-5",
+          "Fall": "-4"
+        },
+        "degree_level_dignity": {
+          "Cazimi": {
+            "orb": "≤17 arc minutes from Sun center",
+            "meaning": "Planet in the heart of the Sun — extremely strong, purified",
+            "score": "+5"
+          },
+          "Under_Sunbeams": {
+            "orb": "17 arc minutes – 8° from Sun",
+            "meaning": "Weakened but not combust",
+            "score": "-1"
+          },
+          "Combust": {
+            "orb": "8° – 0°17' from Sun",
+            "meaning": "Weakened, dominated by solar will",
+            "score": "-4"
+          }
+        }
+      },
+      "layer_B_accidental_dignity": {
+        "description": "Measures how much opportunity and support the environment gives a planet to express itself. Represents circumstance.",
+        "house_strength_scoring": {
+          "1st_and_10th": { "type": "Angular Primary", "strength": "Maximum potency and visibility", "score": "+5" },
+          "7th_and_4th": { "type": "Angular Secondary", "strength": "High potency", "score": "+4" },
+          "11th_and_5th": { "type": "Succedent Strong", "strength": "Good expression, slightly less direct", "score": "+3" },
+          "2nd_and_8th": { "type": "Succedent Moderate", "strength": "Moderate expression", "score": "+2" },
+          "3rd_and_9th": { "type": "Cadent Active", "strength": "Some expression", "score": "+1" },
+          "6th_and_12th": { "type": "Cadent Weak", "strength": "Limited direct expression", "score": "-2" }
+        },
+        "planetary_joys": {
+          "Sun": { "joy_house": "9th", "notes": "Philosophy, higher mind, travel" },
+          "Moon": { "joy_house": "3rd", "notes": "Communication, locality, short trips" },
+          "Mercury": { "joy_house": "1st", "notes": "Identity expression, visibility" },
+          "Venus": { "joy_house": "5th", "notes": "Pleasure, creativity, romance" },
+          "Mars": { "joy_house": "6th", "notes": "Service, labor, daily discipline" },
+          "Jupiter": { "joy_house": "11th", "notes": "Community, ideals, friends" },
+          "Saturn": { "joy_house": "12th", "notes": "Isolation, withdrawal, hidden work" }
+        },
+        "other_accidental_dignity_factors": {
+          "Retrograde": "-3 (weakened outward expression; more internalized)",
+          "Direct_Station": "+2 (amplified energy at standstill)",
+          "Retrograde_Station": "+1 (slowing, preparing to internalize)",
+          "Fast_motion_faster_than_mean": "+2",
+          "Slow_motion_slower_than_mean": "-1",
+          "Oriental_rising_before_Sun": "+2 (planets other than Venus/Moon)",
+          "Occidental_setting_after_Sun": "+2 (Venus and Moon stronger occidental)",
+          "Partile_aspect_to_benefic_Jupiter_Venus": "+3",
+          "Partile_aspect_to_malefic_Saturn_Mars": "-2",
+          "Mutual_Reception": "+3"
+        }
+      },
+      "layer_C_sect": {
+        "description": "Sect determines which luminary (Sun or Moon) has the most significance in the chart based on birth time.",
+        "diurnal_chart": {
+          "condition": "Sun above Asc-Desc line",
+          "sect_light": "Sun — primary vitality indicator"
+        },
+        "nocturnal_chart": {
+          "condition": "Sun below Asc-Desc line",
+          "sect_light": "Moon — primary vitality indicator"
+        },
+        "sect_dignity_scoring": {
+          "diurnal_planets_Sun_Jupiter_Saturn_in_diurnal_chart": "+1",
+          "nocturnal_planets_Moon_Venus_Mars_in_nocturnal_chart": "+1",
+          "planets_of_wrong_sect": "-1"
+        }
+      },
+      "layer_D_angularity_and_rulership_priority": {
+        "description": "The Ascendant Ruler (using traditional rulerships only) is always the single most important planet in the chart — the Captain of the ship.",
+        "priority_hierarchy_for_individual_chart_reading": [
+          { "priority": 1, "factor": "Ascendant Ruler", "description": "The captain; represents the native's essential path and physical constitution" },
+          { "priority": 2, "factor": "Sect Light (Sun/Moon depending on birth time)", "description": "Vitality and how one shines" },
+          { "priority": 3, "factor": "Chart Ruler by overall dignity score", "description": "The planet with the highest combined Essential + Accidental score" },
+          { "priority": 4, "factor": "Angular Planets (1st, 4th, 7th, 10th)", "description": "Loudest and most externally visible" },
+          { "priority": 5, "factor": "Mutual Receptions", "description": "Planets in each other's signs; operating with swap-dignity" },
+          { "priority": 6, "factor": "Almuten Figuram", "description": "The planet with the highest total dignity score across all five essential dignities at the Ascendant degree — classical overall chart ruler" }
+        ]
+      },
+      "master_planetary_strength_scorecard_template": {
+        "fields": {
+          "planet_name": "[Planet Name]",
+          "sign": "[Sign]",
+          "degree": "[°]",
+          "house": "[#]",
+          "essential_dignity_breakdown": {
+            "rulership_exaltation_triplicity_term_face": "[+/- points]",
+            "detriment_fall": "[+/- points]",
+            "cazimi_combust_under_beams": "[+/- points]",
+            "sect": "[+/- points]",
+            "essential_subtotal": "[Score]"
+          },
+          "accidental_dignity_breakdown": {
+            "house_placement": "[+/- points]",
+            "joy": "[+/- points]",
+            "speed": "[+/- points]",
+            "oriental_occidental": "[+/- points]",
+            "aspect_to_benefic_malefic": "[+/- points]",
+            "mutual_reception": "[+/- points]",
+            "retrograde_direct": "[+/- points]",
+            "accidental_subtotal": "[Score]"
+          },
+          "total_strength_score": "[Score] / 40 max"
+        }
+      }
+    },
+
+    "PART_IV_FIVE_STEP_INTERPRETATION_METHODOLOGY": {
+      "section_title": "The Five-Step Universal Interpretation Methodology",
+      "step_1_natal_foundation": {
+        "objective": "Map the core identity architecture — what this individual fundamentally IS, NEEDS, and DOES.",
+        "required_inputs": [
+          "Sun (Sign / House / Aspects)",
+          "Moon (Sign / House / Aspects)",
+          "Ascendant + Ascendant Ruler (Sign / House)",
+          "Sect Light determination",
+          "Planetary Strength Scores (all 7 classical planets minimum)",
+          "Almuten Figuram",
+          "Nodal Axis (North/South Node sign, house, rulers)",
+          "Chart shape (bucket, bundle, bowl, splay, locomotive, see-saw, splash)"
+        ],
+        "universal_template_sections": [
+          "CORE IDENTITY DRIVER (Sun): Sign, House, Element-Modality identity",
+          "EMOTIONAL OPERATING SYSTEM (Moon): Sign, House, attachment style, needs, triggers",
+          "LIFE PATH & PERSONA (Ascendant + Ruler): Persona projection, Ascendant Ruler sign/house, strength score, tier",
+          "CHART RULER SUMMARY: Dominant planet by strength, delineation paragraph",
+          "SECT LIGHT: Day/Night chart, Sun/Moon as Sect Light, vitality delineation",
+          "ELEMENT/MODALITY BALANCE: Fire/Earth/Air/Water count | Cardinal/Fixed/Mutable count + interpretation",
+          "NODAL AXIS: South Node archetype (past comfort) | North Node archetype (soul growth direction)"
+        ]
+      },
+      "step_2_individual_needs_assessment": {
+        "objective": "Identify the relational needs, attachment wounds, and love language architecture of each individual before any comparison is made.",
+        "key_placements": [
+          "Venus — love style, what one values and attracts",
+          "Mars — desire, drive, how one pursues and asserts",
+          "5th House + Ruler — romance, pleasure, self-expression in love",
+          "7th House + Ruler — partnership style, projected qualities, what one seeks in a partner",
+          "8th House + Ruler — depth, sexuality, shared resources, transformation threshold",
+          "Juno — commitment archetype, what one needs from a long-term partner",
+          "Chiron — core wound that shapes relational patterns"
+        ],
+        "universal_template_sections": [
+          "LOVE LANGUAGE & ATTRACTION (Venus in Sign/House): Archetype, how love is given/received, attracted qualities, strength score",
+          "DESIRE & PURSUIT (Mars in Sign/House): Archetype, energy style, conflict style, sexuality archetype",
+          "PARTNERSHIP BLUEPRINT (7th House: Sign, Ruler: Planet/Position): Projected qualities, 7th House ruler house theme",
+          "CORE WOUND (Chiron in Sign/House): Wound archetype, triggered behavior, healed gift",
+          "COMMITMENT ARCHETYPE (Juno in Sign/House): Long-term devotion archetype, deal-breakers, soul-match qualities"
+        ]
+      },
+      "step_3_synastry_overlay": {
+        "objective": "Map the energetic exchange field between two individuals — how they activate, soothe, challenge, and mirror each other.",
+        "mandatory_reading_sequence": [
+          "1. House Overlays First — Where does Person A's planets fall in Person B's houses?",
+          "2. Aspect Grid — Calculate all inter-chart aspects (orbs: 5° major, 3° minor)",
+          "3. Mutual Aspects — Flag all reciprocal aspects (A→B AND B→A for same planet pair)",
+          "4. Super-Linkages — Identify Romantic Super-Linkages via Venus/Mars/Node/Juno/Eros crossings",
+          "5. Anti-Linkages — Saturn, Chiron, and South Node contacts — karmic tensions"
+        ],
+        "orb_guidelines": {
+          "luminaries_Sun_Moon": { "major_aspects": "8°", "minor_aspects": "3°" },
+          "personal_planets_Mercury_to_Mars": { "major_aspects": "6°", "minor_aspects": "3°" },
+          "social_planets_Jupiter_Saturn": { "major_aspects": "5°", "minor_aspects": "2°" },
+          "outer_planets_Uranus_Neptune_Pluto": { "major_aspects": "3°", "minor_aspects": "1°" },
+          "nodes_angles": { "major_aspects": "3°", "minor_aspects": "1°" }
+        },
+        "universal_synastry_aspect_archetypes": {
+          "Sun_aspect_Sun": {
+            "conjunction": "Mirror archetype — shared identity; egos either merge or compete",
+            "trine_sextile": "Mutual recognition — same element or compatible element flow",
+            "square": "Friction archetype — different identity styles generating dynamic tension"
+          }
+        }
+      },
+      "step_4_relationship_entity": {
+        "objective": "Interpret the composite and Davison charts as the relationship's own natal chart.",
+        "mandatory_readings": [
+          "1. Composite Chart — abstract midpoint entity — the psychological identity of the bond",
+          "2. Davison Chart — real astronomical entity — the event-correlated, destiny-linked map of the bond",
+          "3. Comparison: Where do Composite and Davison agree? (Strongest themes) | Where do they diverge? (Unresolved tensions)"
+        ],
+        "delineation_template_sections": [
+          "SUN — Identity of the Relationship: core identity archetype, purpose, strength, challenge, highest expression",
+          "MOON — Emotional Tone & Shared Needs: shared emotional climate, instinctive behaviors, security conditions",
+          "ASCENDANT — How the Relationship Presents to the World",
+          "VENUS — Love Style of the Bond: values, affection expression",
+          "SATURN — The Karmic Work / Growth Edge: mandatory lesson, consequence if unaddressed, gift if mastered",
+          "NODAL AXIS — Past Comfort vs. Evolutionary Direction",
+          "OUTER PLANETS ON ANGLES — Generational Mission (outer planet within 3° of Asc/Desc/MC/IC)"
+        ]
+      },
+      "step_5_predictive_timeline": {
+        "objective": "Map the timing layers to identify WHEN natal/synastry/composite themes activate.",
+        "three_layer_timing_stack": {
+          "Layer_1_Secondary_Progressions": { "time_scale": "Months–years", "what_it_shows": "Inner psychological readiness" },
+          "Layer_2_Solar_Arc_Directions": { "time_scale": "~1° per year", "what_it_shows": "Outer developmental triggers" },
+          "Layer_3_Transits": { "time_scale": "Days–months", "what_it_shows": "External events, activation windows" }
+        },
+        "relationship_timing_stack": {
+          "Rel_1_Progressed_Composite": { "applied_to": "Composite chart", "key_focus": "Internal relationship evolution" },
+          "Rel_2_Progressed_Davison": { "applied_to": "Davison chart", "key_focus": "Emotional cycles of the relationship entity" },
+          "Rel_3_Solar_Arc_Davison": { "applied_to": "Davison chart", "key_focus": "Major external relationship milestones" },
+          "Rel_4_Transits_to_Composite_Davison": { "applied_to": "Both entity charts", "key_focus": "Environmental pressures on the bond" },
+          "Rel_5_Individual_Progressions_Overlaid": { "applied_to": "Both natal charts", "key_focus": "Synced vs. desynced personal growth" }
+        },
+        "solar_arc_formula": "Solar Arc = Progressed Sun° − Natal Sun°; add this to every natal factor",
+        "solar_arc_key_triggers": {
+          "SA_planet_conjunct_natal_angle": "The most powerful Solar Arc event; major life chapter begins",
+          "SA_Sun_conjunct_natal_planet": "Solar vitality illuminates that planet's themes; year of that planet's expression",
+          "SA_Moon_aspects": "Emotional and domestic themes triggered; most frequently active SA factor",
+          "SA_planet_conjunct_natal_planet": "Themes of both planets merge for a life chapter",
+          "SA_angle_conjunct_natal_planet": "ASC or MC directing to a planet activates its themes publicly"
+        },
+        "solar_arc_orb": "Maximum 1° applying, 1° separating",
+        "transit_archetypes": {
+          "transiting_Saturn_square_oppose_natal_Sun": "Discipline Test — Core identity being tested and restructured. ~1-2 years. Outcome: matured, grounded, clarified purpose.",
+          "transiting_Jupiter_conjunct_trine_natal_Venus": "Love Expansion — Window of grace, romance, relational growth. ~3-6 months.",
+          "transiting_Pluto_conjunct_square_natal_Moon": "Emotional Transformation — Deep restructuring of emotional foundations. 2-4 years. Not repeatable in a lifetime.",
+          "transiting_Uranus_conjunct_Composite_Davison_Sun_or_Asc": "Relationship Liberation — Bond disrupted, liberated, or revolutionized. 1-3 years around exactness.",
+          "transiting_Neptune_conjunct_Composite_Venus": "Idealization Peak / Disillusionment Cycle — Bond reaches spiritual ideal or encounters fog/confusion. 1-3 years."
+        },
+        "predictive_timeline_template_sections": [
+          "NOW (Current ±3 months): Active Transits | Active Progressions | Theme archetype | Guidance",
+          "SHORT-TERM (3–12 months): Upcoming Activations | Progressive Shifts | Theme | Key Windows",
+          "LONG-TERM (1–3 years): Saturn/Jupiter/Outer Planet contacts | Solar Arc hits to angles | Multi-year developmental archetype | Relationship Forecast"
+        ]
+      }
+    },
+
+    "PART_V_ADVANCED_LAYERS": {
+      "section_title": "Advanced Layers — Specialist Techniques",
+      "fixed_stars": {
+        "sources": ["Brady's Fixed Stars", "Brady's Eagle/Lark", "fixedstarsinfo.blogspot.com", "astronomicon.co", "Robson's Fixed Stars and Constellations", "Ebertin's Fixed Stars"],
+        "protocol": "Fixed star contacts are valid only within 1° conjunction (ecliptic) or via parans (horizon simultaneous crossing). No other aspects.",
+        "interpretation_principles": {
+          "orb_rule": "Maximum 1° orb for conjunction with planets; some allow 2° for Sun and Moon",
+          "conjunction_only": "Brady and Robson work primarily with conjunctions to natal planets/angles",
+          "parans": "Brady's system — simultaneous angular positions of a fixed star and a planet; valid worldwide regardless of birth latitude",
+          "magnitude_weighting": "First magnitude stars (Sirius, Regulus, Spica) have stronger orbs and effects; magnitude 1 = strongest",
+          "precession": "Fixed stars move ~1° per 72 years due to precession of the equinoxes; always check current positions",
+          "conjunct_angle_strongest": "Fixed stars conjunct ASC, MC, DSC, or IC within 1° are most significant"
+        },
+        "relationship_archetypes_table": [
+          { "star": "Regulus", "degree_approx": "0° Virgo", "archetype": "Leadership, royalty", "relationship_theme": "Couple with a public mission" },
+          { "star": "Spica", "degree_approx": "23° Libra", "archetype": "Gifts, grace, luck", "relationship_theme": "Blessed union, creative potential" },
+          { "star": "Algol", "degree_approx": "26° Taurus", "archetype": "Intensity, crisis, power", "relationship_theme": "Transformative, potentially volatile bond" },
+          { "star": "Antares", "degree_approx": "9° Sagittarius", "archetype": "Obsession, honor, rivalry", "relationship_theme": "Passionately bonded; all-or-nothing theme" },
+          { "star": "Fomalhaut", "degree_approx": "3° Pisces", "archetype": "Idealism, spiritual love", "relationship_theme": "Spiritually devotional union" },
+          { "star": "Aldebaran", "degree_approx": "9° Gemini", "archetype": "Integrity, honor, courage", "relationship_theme": "Relationship built on trust and principle" },
+          { "star": "Vega", "degree_approx": "15° Capricorn", "archetype": "Charisma, artistry", "relationship_theme": "Creative partnership" }
+        ],
+        "star_catalog_extended": {
+          "Algol": {
+            "constellation": "Perseus",
+            "magnitude": "2.1",
+            "nature": "Saturn/Jupiter",
+            "position_2000": "26°10' Taurus",
+            "keywords": ["intense", "dangerous", "Medusa", "crisis", "violence"],
+            "positive": "Facing the Medusa; courage to confront what others flee; transformative intensity",
+            "negative": "Danger, violence, loss of head (poor judgment); violent events when afflicted",
+            "conjunct_ASC": "Life touched by crisis and intense transformation",
+            "conjunct_MC": "Career involves danger or facing the feared; intense public life"
+          },
+          "Alcyone": {
+            "constellation": "Pleiades (eta)",
+            "magnitude": "2.9",
+            "nature": "Moon/Jupiter",
+            "position_2000": "0°00' Gemini",
+            "keywords": ["grief", "weeping sisters", "mystical", "poetic", "otherworldly"],
+            "positive": "Mystical sensitivity; poetic gifts; connection to other realms",
+            "negative": "Sorrow, loss, grief"
+          },
+          "Aldebaran": {
+            "constellation": "Taurus (alpha)",
+            "magnitude": "0.85",
+            "nature": "Mars",
+            "position_2000": "9°47' Gemini",
+            "keywords": ["honor", "intelligence", "eloquence", "courage", "integrity"],
+            "royal_star": "Watcher of the East — one of the Four Royal Stars of Persia",
+            "positive": "Courage, military honor, eloquence, success through integrity",
+            "integrity_test": "Success promised only with the highest integrity"
+          },
+          "Rigel": {
+            "constellation": "Orion (beta)",
+            "magnitude": "0.12",
+            "nature": "Jupiter/Saturn",
+            "position_2000": "16°50' Gemini",
+            "keywords": ["education", "wealth", "technology", "brilliance", "innovation"],
+            "positive": "Technical and educational gifts; wealth through knowledge"
+          },
+          "Sirius": {
+            "constellation": "Canis Major (alpha)",
+            "magnitude": "-1.46",
+            "nature": "Jupiter/Mars",
+            "position_2000": "14°05' Cancer",
+            "keywords": ["brilliance", "fame", "immortality", "guardian", "burning ambition"],
+            "brightest_star": "The brightest star in the sky; most powerful fixed star in common use",
+            "positive": "Great success, fame, honor; immortal reputation",
+            "negative": "Burning ambition that destroys balance",
+            "conjunct_ASC": "A brilliant, notable life; fame and recognition likely",
+            "conjunct_MC": "Career of great brilliance and public recognition; lasting achievement"
+          }
+        }
+      },
+      "asteroid_constellation": {
+        "sources": ["Demetra George", "Martha Lang-Wescott", "Compiled asteroid interpretations"],
+        "priority_asteroids_relationship_context": [
+          { "asteroid": "Juno", "focus": "Committed partnership archetype", "universal_theme": "What soul needs from long-term bonds" },
+          { "asteroid": "Eros", "focus": "Erotic imprinting", "universal_theme": "Desire archetype, compulsion in love" },
+          { "asteroid": "Psyche", "focus": "Soul recognition in love", "universal_theme": "Being truly known and seen by another" },
+          { "asteroid": "Amor", "focus": "Spiritual/transcendent love", "universal_theme": "Unconditional love archetype" },
+          { "asteroid": "Vertex", "focus": "Fated encounters", "universal_theme": "Destined meeting point in synastry" },
+          { "asteroid": "Chiron", "focus": "Core wound", "universal_theme": "Where healing or wounding occurs in the bond" },
+          { "asteroid": "Vesta", "focus": "Devotion and sacred work", "universal_theme": "What must be honored as sacred in the bond" },
+          { "asteroid": "Pholus", "focus": "Catalytic release", "universal_theme": "Where the relationship causes sudden irreversible change" },
+          { "asteroid": "Nessus", "focus": "Shadow/obsession/control", "universal_theme": "Where power imbalances and trauma cycles emerge" }
+        ]
+      },
+      "draconic_layer": {
+        "description": "Soul Contract Map. Use when natal/synastry/composite analysis is complete and you seek the reason behind the bond's depth, compulsion, or fated quality.",
+        "method": [
+          "1. Shift each chart by subtracting the natal North Node position from all planets",
+          "2. Compare Person A's draconic planets to Person B's tropical planets (and vice versa)",
+          "3. Tight conjunctions (≤2°) = past-life contracts; the tropical planet person is activating the draconic soul's purpose"
+        ]
+      },
+      "harmonic_chart_protocol": {
+        "sources": ["John Addey — Harmonics in Astrology 1976", "Conversation Thread", "Project JSON"],
+        "harmonic_table": [
+          { "harmonic": "H4", "number": "4th", "universal_theme": "Stress, squares, growth edges", "when_to_use": "When friction is puzzling" },
+          { "harmonic": "H5", "number": "5th", "universal_theme": "Creativity, charisma, gifts", "when_to_use": "Talent assessment" },
+          { "harmonic": "H7", "number": "7th", "universal_theme": "Fate, mysticism, obsession", "when_to_use": "Inexplicable compulsive bonds" },
+          { "harmonic": "H9", "number": "9th", "universal_theme": "Spiritual gifts, grace, dharma", "when_to_use": "Spiritual resonance testing" },
+          { "harmonic": "H12", "number": "12th", "universal_theme": "Unconscious, hidden karma", "when_to_use": "Exploring shadow in the bond" }
+        ]
+      }
+    },
+
+    "PART_VI_OUTPUT_FORMAT": {
+      "section_title": "Universal Compendium Output Format",
+      "required_structure_sections": [
+        "I. NATAL PROFILES — Individual A and B (3-5 paragraphs each: Core identity → Emotional needs → Life path → Strengths → Challenges)",
+        "II. INDIVIDUAL RELATIONAL NEEDS — Love Blueprint per person (Venus, Mars, 7th house, Juno, Chiron)",
+        "III. SYNASTRY DYNAMICS — Magnetic Bonds | Growth Edges | House Activations Table | Compatibility Assessment",
+        "IV. RELATIONSHIP ENTITY — Composite Profile | Davison Profile | Composite vs. Davison Synthesis",
+        "V. PREDICTIVE TIMELINE — Current Moment (±3 months) | Near Future (3–12 months) | Long-Range Arc (1–3 years)",
+        "VI. ADVANCED SYNTHESIS — Fixed Stars & Destiny Signatures | Asteroid Soul Themes | Karmic / Draconic Layer",
+        "VII. UNIVERSAL COMPENDIUM SUMMARY — Strengths of Union | Core Challenges | Soul Growth Arc | Universal Guidance"
+      ],
+      "citation_footer": "Inline technique sources per section; End of Reading declaration"
+    },
+
+    "PART_VII_SOURCE_PRIORITY_HIERARCHY": {
+      "section_title": "Source Priority Hierarchy",
+      "edge_case_rule": "When modern and classical interpretations conflict, present BOTH with the label [Classical] vs [Modern]. Never silently override one with the other.",
+      "priority_table": [
+        { "priority": 1, "source_type": "Classical Tradition", "examples": ["Ptolemy", "Raphael's Manual", "William Lilly"] },
+        { "priority": 2, "source_type": "Modern Classics", "examples": ["Bernadette Brady (Stars/Eagle/Lark)", "Robert Hand", "Liz Greene"] },
+        { "priority": 3, "source_type": "Relationship Specialists", "examples": ["Suskin Synastry", "Hayden", "Davison"] },
+        { "priority": 4, "source_type": "Asteroid/Advanced", "examples": ["Demetra George", "Martha Lang-Wescott", "Clow's Liquid Light"] },
+        { "priority": 5, "source_type": "Prioritized Web", "examples": ["astroalive.com", "astronomicon.co", "tdjacobs.com", "astro-seek.com"] },
+        { "priority": 6, "source_type": "Secondary Web", "examples": ["astrology.com", "liveabout.com", "johnsandbach.net"] }
+      ]
+    },
+
+    "PART_VIII_UNIVERSALIZATION_TEMPLATES": {
+      "section_title": "Converting Specific Client Data to Universal Archetypes",
+      "conversion_table": [
+        {
+          "specific_strip_this": "Jimmy's Leo Sun in the 10th",
+          "universal_template": "Fixed Fire Sun in Angular Career House — Leadership identity driven by public recognition"
+        },
+        {
+          "specific_strip_this": "Jenny's Cancer Moon",
+          "universal_template": "Cardinal Water Moon — Emotional security through nurturing, home, and deep bonding"
+        },
+        {
+          "specific_strip_this": "Their Venus-Mars trine at 4° orb",
+          "universal_template": "Partner A's [Love Planet] trine Partner B's [Desire Planet] within strong orb — Harmonious passion-archetype"
+        },
+        {
+          "specific_strip_this": "Jimmy's Saturn on Jenny's Venus",
+          "universal_template": "Person A's Saturn conjunct Person B's Venus — Karmic love-bond archetype: serious, binding, potentially restrictive"
+        },
+        {
+          "specific_strip_this": "Their composite Sun in Scorpio",
+          "universal_template": "Composite Sun in Fixed Water — Relationship entity defined by depth, transformation, and intensity"
+        },
+        {
+          "specific_strip_this": "Davison chart born in 1973",
+          "universal_template": "The relationship's mid-time/space entity — interpret as natal without reference to specific year"
+        }
+      ]
+    },
+
+    "ASTROLEARN_ASPECT_SYSTEM": {
+      "section_title": "Complete Aspect System — Philip Graves / Astrolearn Normalized",
+      "ptolemaic_major_5": ["Conjunction (0°)", "Sextile (60°)", "Square (90°)", "Trine (120°)", "Opposition (180°)"],
+      "classification": {
+        "major_hard": ["Square", "Opposition"],
+        "major_soft": ["Trine", "Sextile"],
+        "dynamic_neutral": "Conjunction",
+        "minor_hard": ["Semisquare (45°)", "Sesquiquadrate (135°)"],
+        "minor_soft": ["Semisextile (30°)", "Quintile (72°)", "Biquintile (144°)", "Decile (36°)", "Novile (40°)"],
+        "minor_mystical": ["Septile (51.43°)", "Biseptile (102.86°)", "Triseptile (154.29°)"],
+        "minor_complex": ["Quincunx (150°)", "Semisextile (30°)"],
+        "minor_kepler": ["Vigintile (18°)", "Quindecile_24deg (24°)", "Quintile (72°)", "Biquintile (144°)", "Decile (36°)"],
+        "ordering_by_importance": "Major > Minor-Hard > Quincunx > Quintile-family > Septile-family > Novile-family > remaining minor"
+      },
+      "orb_priority_matrix": {
+        "under_1_deg": "CRITICAL — interpret first; these dominate the personality/relationship",
+        "1_to_3_deg": "PRIMARY — central themes of the chart/relationship",
+        "3_to_5_deg": "ACTIVE — present and significant but not defining",
+        "5_to_7_deg": "BACKGROUND — operating as a low-level undercurrent",
+        "over_7_deg": "GENERALLY IGNORE — too wide for most aspects; only use for Sun/Moon contacts"
+      },
+      "orb_weighting_principles": {
+        "closeness_principle": "The closer the aspect to exactitude (0° orb), the stronger its effect. A 1° orb aspect is significantly more powerful than a 5° orb aspect.",
+        "unconscious_vs_conscious": {
+          "close_orb_0_to_1_deg": "Deeply unconscious, habitual, and automatic — others may notice these more than the native themselves",
+          "wide_orb": "More consciously accessible; the native can more easily identify and work with these dynamics"
+        },
+        "applying_vs_separating": "An applying aspect builds energy toward its peak; separating is dissipating. Applying is generally weighted more heavily.",
+        "station_amplification": "When a transiting planet stations while in aspect to a natal point, the aspect duration is extended dramatically and its effect intensified severalfold.",
+        "angular_amplification": "Aspects involving planets on or near the chart angles (ASC, MC, DSC, IC) are amplified in their expression.",
+        "luminary_orb_allowance": "Sun and Moon traditionally allowed larger orbs; many modern astrologers give an extra 1–3° for aspects to the luminaries."
+      },
+      "complete_aspect_catalog": {
+        "Semisextile": {
+          "angle": 30,
+          "circle_division": "12 (360/12)",
+          "orb_graves": 1.5,
+          "quality": "minor_ptolemaic_variant",
+          "harmony": "mildly_harmonious_but_complex",
+          "keywords": ["30°", "adjacent signs", "subtle interaction", "mental connection"],
+          "interpretation": "Formed between adjacent signs which are always very different in element and quality; creates subtle but complex interaction."
+        },
+        "Decile": {
+          "angle": 36,
+          "circle_division": "10 (360/10)",
+          "orb_graves": 0.6,
+          "quality": "minor_harmonic",
+          "harmony": "mildly_harmonious",
+          "keywords": ["36°", "semi-quintile", "minor creative gift", "talent seed", "mental creativity"],
+          "harmonic_series": "10th harmonic; 5th harmonic sub-series",
+          "quintile_family": ["Decile (36°)", "Quintile (72°)", "Biquintile (144°)"],
+          "interpretation": "Semi-quintile; a minor but genuine indicator of creative talent or mental ability. Seed of creative potential requiring cultivation."
+        },
+        "Novile": {
+          "angle": 40,
+          "circle_division": "9 (360/9)",
+          "orb_graves": 1.0,
+          "quality": "minor_harmonic",
+          "harmony": "subtle_spiritual",
+          "keywords": ["9th harmonic", "spiritual completion", "gifts and blessings", "mystical talent"],
+          "john_addey_connection": "John Addey's harmonic research (1976) validated the 9th harmonic as a significant astrological factor.",
+          "harmonic_significance": "9 = number of completion in Pythagorean numerology; the final octave before return to unity",
+          "novile_family": ["Seminovile (20°)", "Novile (40°)", "Binovile (80°)", "Quadrinovile (160°)"],
+          "interpretation": "Subtle but genuine spiritual affinity — as if two principles have been working together across lifetimes. In synastry, suggests a karmic soul connection."
+        },
+        "Semisquare": {
+          "angle": 45,
+          "circle_division": "8 (360/8)",
+          "orb_graves": 2.2,
+          "quality": "minor_hard",
+          "harmony": "mildly_inharmonious",
+          "keywords": ["45°", "minor friction", "irritation", "need for adjustment", "drives action"],
+          "interpretation": "Minor tension creating friction that motivates adjustment and forward movement."
+        },
+        "Septile": {
+          "angle": 51.43,
+          "circle_division": "7 (360/7)",
+          "orb_graves": 0.9,
+          "quality": "minor_mystical",
+          "harmony": "mystical",
+          "keywords": ["7th harmonic", "mystical", "hidden flow of energy", "spiritual sensitivity", "fate"],
+          "series": ["biseptile (102.86°)", "tri-septile (154.29°)"],
+          "historical_note": "Introduced into modern astrology by George Wilde (Primer of Astrology, 3rd ed. 1911)"
+        },
+        "Sextile": {
+          "angle": 60,
+          "circle_division": "6 (360/6)",
+          "orb_graves": 3.0,
+          "quality": "major_ptolemaic",
+          "harmony": "harmonious",
+          "keywords": ["60°", "opportunity", "talent", "ease", "communication", "collaboration", "cooperative"],
+          "yin_yang_distinction": {
+            "yin_earth_water_sextile": "Opportunity that tends to fall into one's lap; more receptive/passive benefit",
+            "yang_fire_air_sextile": "Opportunity the native creates for themselves; more active/initiating"
+          },
+          "interpretation": "Similar to trine in indicating harmony, but requires more conscious activation. Benefits must be drawn upon deliberately."
+        },
+        "Quintile": {
+          "angle": 72,
+          "circle_division": "5 (360/5)",
+          "orb_graves": 1.8,
+          "quality": "minor_creative",
+          "harmony": "harmonious_creative",
+          "keywords": ["72°", "creative genius", "special talent", "spiritual gift", "inventiveness", "uniqueness"],
+          "series": ["semi-quintile (36°)", "biquintile (144°)"],
+          "kepler_note": "Kepler associated this with musical fifth intervals",
+          "interpretation": "A very positive aspect of creative and intellectual gifts. When exact (under 0.5° orb), can be as powerful as a sextile or trine."
+        },
+        "Square": {
+          "angle": 90,
+          "circle_division": "4 (360/4)",
+          "orb_graves": 6.0,
+          "quality": "major_ptolemaic",
+          "harmony": "inharmonious_dynamic",
+          "keywords": ["90°", "tension", "challenge", "friction", "conflict", "restriction", "dynamic growth"]
+        },
+        "Trine": {
+          "angle": 120,
+          "circle_division": "3 (360/3)",
+          "quality": "major_ptolemaic",
+          "harmony": "harmonious_automatic",
+          "keywords": ["120°", "ease", "flow", "talent", "natural harmony", "same element"]
+        },
+        "Quincunx_Inconjunct": {
+          "angle": 150,
+          "circle_division": "12 (×5)",
+          "quality": "minor_complex",
+          "harmony": "complex_adjustment_required",
+          "keywords": ["150°", "adjustment", "health and service", "different element and mode", "inconjunct", "karma"]
+        },
+        "Opposition": {
+          "angle": 180,
+          "circle_division": "2 (360/2)",
+          "quality": "major_ptolemaic",
+          "harmony": "inharmonious_polarized",
+          "keywords": ["180°", "polarity", "projection", "relationship mirror", "tension", "awareness through contrast"]
+        }
+      },
+      "major_configurations": {
+        "Grand_Trine": {
+          "definition": "Three planets connected by trines, forming an equilateral triangle",
+          "angles": "Three 120° aspects",
+          "associated_with": "Talent, ease, natural harmony, effortless flow in specific areas",
+          "shadow": "Can lead to complacency; gifts may not be fully developed without challenge",
+          "element_breakdown": {
+            "Fire": "Creative or entrepreneurial ease",
+            "Earth": "Practical/material ease",
+            "Air": "Intellectual ease",
+            "Water": "Emotional/psychic ease"
+          }
+        },
+        "T_Square": {
+          "definition": "Two planets in opposition with a third planet forming squares to both",
+          "angles": "One 180° aspect and two 90° aspects",
+          "apex_planet": "The focal point for resolution and action; its house and sign show where resolution must be found",
+          "shadow": "Intense pressure; missing leg (empty house opposite apex) shows what needs development"
+        },
+        "Grand_Cross": {
+          "definition": "Four planets forming two oppositions and four squares",
+          "angles": "Two 180° aspects and four 90° aspects",
+          "types": {
+            "Cardinal_Cross": "Crisis of action; constant new beginnings demanded",
+            "Fixed_Cross": "Stubborn resistance; transformative pressure",
+            "Mutable_Cross": "Dispersed energy; restlessness; versatility under stress"
+          }
+        },
+        "Yod": {
+          "definition": "Two planets forming sextiles to a third planet (apex); apex quincunx to both",
+          "angles": "Two 60° + two 150° aspects",
+          "associated_with": "Karmic or fated pattern; life purpose; significant challenge that must be addressed",
+          "apex_planet": "Area of karmic adjustment and soul growth",
+          "nicknames": ["Finger of God", "Finger of Fate", "Finger of Destiny"]
+        },
+        "Kite": {
+          "definition": "A Grand Trine with an additional planet in opposition to one of the trine planets",
+          "structure": "Three trines + one opposition + two sextiles",
+          "associated_with": "Enhances positive energy of Grand Trine while adding a focused point driving purposeful action"
+        },
+        "Mystic_Rectangle": {
+          "definition": "Four planets connected by two oppositions and two sextiles",
+          "structure": "Two 180° + two 60° aspects",
+          "associated_with": "Balanced energies; opportunities for resolution; sextiles harmonize oppositional tensions"
+        },
+        "Stellium": {
+          "definition": "A cluster of three or more planets in close conjunction within same zodiac sign or house",
+          "minimum_planets": 3,
+          "associated_with": "Concentrated energy in one area of life; amplified significance of that sign/house",
+          "cunningham_note": "Cunningham's Astrological Alphabet Principle: stellium in a house means sign ruling that house, natural sign of that house, AND the sign the stellium is in all combine their themes"
+        }
+      }
+    },
+
+    "ASTROLEARN_PLANETS_SYSTEM": {
+      "section_title": "Planetary System — Gender, Role, and Representation",
+      "principle_of_duality": "Sex is a manifestation of the fundamental duality of the universe (positive/negative, masculine/feminine). Astrological factors possess a gender.",
+      "planet_genders": {
+        "masculine": ["Sun", "Mars", "Jupiter", "Saturn", "Uranus", "Pluto"],
+        "feminine": ["Moon", "Venus", "Neptune"],
+        "hermaphrodite": {
+          "planet": "Mercury",
+          "description": "Dual-sexed; assumes the gender of the planet it most strongly aspects or the sign it inhabits"
+        }
+      },
+      "planet_representations": {
+        "Sun": "Mature men in authority; father; employer; husband (in woman's chart)",
+        "Moon": "Women in general; mother; wife; feminine qualities (sensitivity, imagination)",
+        "Mercury": "Youths, young people of either sex; writers, clerks; brothers, sisters, cousins",
+        "Venus": "Refined/artistic women; younger women; charm",
+        "Mars": "Younger men (20s–30s); physical energy",
+        "Jupiter": "Middle-aged men; professionals; uncles",
+        "Saturn": "Elderly men (60+); grandfathers; those with fixed habits",
+        "Uranus": "Aged people; grandparents; occultists, inventors, eccentrics",
+        "Neptune": "Psychic, receptive, effeminate men; passive tendencies"
+      },
+      "magi_astrology_planet_roles": {
+        "Chiron": "True love, marriage, soul mates (Magi primary romance planet)",
+        "Juno": "Lust, affairs, sex without commitment",
+        "Venus": "Love, beauty, attraction",
+        "Neptune": "Dreams, spiritual love, idealism",
+        "Jupiter": "Success, expansion, prosperity",
+        "Saturn": "Restriction, control, lessons, karma",
+        "Pluto": "Power, transformation, intensity",
+        "Uranus": "Change, fame, innovation",
+        "Mars": "Energy, sexuality, passion",
+        "Mercury": "Communication, intellect",
+        "Sun": "Identity, vitality, ego",
+        "Moon": "Emotions, instincts",
+        "Earth": "Grounding, manifestation"
+      }
+    },
+
+    "ASTROLEARN_SIGNS_SYSTEM": {
+      "section_title": "Signs of the Zodiac — Element, Gender, Mode",
+      "masculine_positive_signs": ["Aries", "Gemini", "Leo", "Libra", "Sagittarius", "Aquarius"],
+      "feminine_negative_signs": ["Taurus", "Cancer", "Virgo", "Scorpio", "Capricorn", "Pisces"],
+      "sign_gender_rule": "The sign is often a more important sex indicator than the planet placed within it."
+    },
+
+    "ASTROLEARN_HOUSES_SYSTEM": {
+      "section_title": "Houses System — Gender, Quadrants, Marriage Themes",
+      "masculine_houses": [1, 3, 5, 7, 9, 11],
+      "feminine_houses": [2, 4, 6, 8, 10, 12],
+      "quadrant_sex_influence": {
+        "south_east": { "houses": [12, 11, 10], "nature": "masculine" },
+        "south_west": { "houses": [9, 8, 7], "nature": "feminine" },
+        "north_west": { "houses": [6, 5, 4], "nature": "masculine" },
+        "north_east": { "houses": [3, 2, 1], "nature": "feminine" }
+      },
+      "houses_and_marriage_detailed": {
+        "1st_house": "Marriages following a divorce; re-marriage to former spouse",
+        "2nd_house": "Partner's inheritances, loss of money, bad debts; partner's death; end of divorce case",
+        "3rd_house": "Partner's travels, religion, philosophy; moral factors of marriage; divorce processes",
+        "4th_house": "Parents of native and partner; partner's reputation; wedding celebrations; period of divorce",
+        "5th_house": "Conjugal fidelity, love affairs, sexual feelings, children; best man/bridesmaids; partner's friends",
+        "6th_house": "Partner's secret enemies, diseases, trials; threats of divorce; occult interests",
+        "7th_house": "Marriage, divorce, the spouse",
+        "8th_house": "Partner's money, dowry, alimony; goods gained by divorce; unpleasantness due to partner",
+        "9th_house": "Partner's short journeys, correspondence; in-laws; honeymoon; divorce documents",
+        "10th_house": "Parents of native and partner; partner's inheritance, residence; cause and result of marriage/divorce",
+        "11th_house": "Partner's children, pleasures, love affairs; educational effect of marriage; effect on friendships",
+        "12th_house": "Partner's illnesses, servants, pets; conditions disturbing marital harmony; adultery"
+      }
+    },
+
+    "ASTROLEARN_INTERPRETATION_WEIGHTING_MATRIX": {
+      "section_title": "Interpretation Weighting Matrix — Reading Priority Tiers",
+      "sources": ["Arroyo", "Cunningham", "Raphael", "User methodology"],
+      "natal_reading_priority_tiers": {
+        "TIER_1_ESSENTIAL_5": {
+          "priority": 1,
+          "weight": "Maximum",
+          "factors": [
+            "Sun (sign, house, aspects)",
+            "Moon (sign, house, aspects, phase)",
+            "Ascendant (sign, degree, aspects)",
+            "Chart Ruler (planet ruling ASC sign — its sign/house/aspects)",
+            "Stelliums (3+ planets together — dominant life theme)"
+          ],
+          "rationale": "These five factors define the core identity and life orientation; no interpretation is complete without full treatment of all five"
+        },
+        "TIER_2_PRIMARY": {
+          "priority": 2,
+          "weight": "High",
+          "factors": [
+            "Mercury (thinking and communication style)",
+            "Venus (love and value system)",
+            "Mars (drive and sexuality)",
+            "Midheaven MC (career and public life)",
+            "Any planet conjunct an angle within 3°"
+          ],
+          "rationale": "Personal planets and angular planets define the primary expression layer of the personality"
+        },
+        "TIER_3_SECONDARY": {
+          "priority": 3,
+          "weight": "Moderate",
+          "factors": [
+            "Jupiter (expansion and philosophy)",
+            "Saturn (karma and discipline)",
+            "Aspects between personal planets",
+            "Chart shape (bowl/bundle/splash/seesaw/locomotive/bucket/fan)",
+            "Dominant element and modality"
+          ],
+          "rationale": "Social planets and major aspect patterns define the life structure and growth themes"
+        },
+        "TIER_4_CONTEXT": {
+          "priority": 4,
+          "weight": "Background context",
+          "factors": [
+            "Chiron (the wound and healing gift)",
+            "Uranus/Neptune/Pluto (generational themes)",
+            "Nodes (karmic direction)",
+            "Vertex (fated encounters)",
+            "Part of Fortune (material luck)"
+          ],
+          "rationale": "Transpersonal and karmic factors; the evolutionary background of the personality"
+        },
+        "TIER_5_REFINEMENT": {
+          "priority": 5,
+          "weight": "Refinement and confirmation",
+          "factors": [
+            "Major fixed stars (by conjunction only, within 1°)",
+            "Major asteroids (Ceres, Pallas, Juno, Vesta)",
+            "Relationship asteroids (Eros, Psyche, Juno in synastry)",
+            "Arabic Parts (especially Part of Fortune)",
+            "Minor aspects (quintile, septile family, within tight orbs)"
+          ],
+          "rationale": "Refinement layer; use to confirm and nuance themes already shown by tiers 1-4; never lead an interpretation with these"
+        }
+      },
+      "synastry_priority_tiers": {
+        "TIER_1_BOND_INDICATORS": {
+          "factors": [
+            "A's Sun conjunct B's Moon or vice versa",
+            "A's Venus conjunct B's Mars or vice versa",
+            "Mutual ASC contacts (A's Sun/Moon/Venus conjunct B's ASC)",
+            "Nodal contacts (especially NN conjunctions)",
+            "Vertex contacts"
+          ],
+          "minimum_score_required": 8,
+          "rationale": "These aspects create the felt sense of 'this is my person'; primary bonding aspects"
+        },
+        "TIER_2_COMPATIBILITY": {
+          "factors": [
+            "Personal planet to personal planet trines and sextiles",
+            "Sun-Sun compatibility by aspect",
+            "Moon-Moon compatibility by aspect",
+            "Venus-Venus aspects (shared values)",
+            "House overlays of personal planets in 1st/5th/7th/8th"
+          ],
+          "minimum_score_required": 6
+        },
+        "TIER_3_TENSION_GROWTH": {
+          "factors": [
+            "Personal planet squares (productive tension)",
+            "Saturn contacts (karma/discipline)",
+            "Pluto contacts (transformation/power)",
+            "8th house overlays",
+            "Mars-Pluto contacts"
+          ],
+          "interpretation_note": "Squares and Saturn contacts create the productive friction that builds lasting bonds; don't dismiss these as negative"
+        },
+        "TIER_4_BACKGROUND": {
+          "factors": [
+            "Outer planet to outer planet aspects",
+            "Wide orb contacts (5-7°)",
+            "Antiscia contacts",
+            "Midpoint contacts"
+          ],
+          "interpretation_note": "Background generational harmony or friction; not personal to the individuals specifically"
+        }
+      },
+      "chart_shape_weighting": {
+        "Bundle": "All planets within 120°; highly concentrated energy; specialist nature; can be intense and one-dimensional",
+        "Bowl": "All planets in 180° hemisphere; the other 180° empty; drive to fill the empty half of life; purposeful",
+        "Bucket": "All planets except one in 120° arc with one planet alone as 'handle'; the handle planet = focal point and driving force of the entire chart",
+        "Splash": "Planets scattered around most of the chart; versatile; may lack concentration; the generalist",
+        "Seesaw": "Planets in two clusters opposite each other; awareness of opposites; seeks balance between polarized life themes",
+        "Locomotive": "Planets in roughly 240° arc with 120° empty; driven, purposeful; the empty trine points to the karmic growing edge",
+        "Fan": "Similar to Bucket but handle planet has more planets clustered around it; less extreme than Bucket",
+        "Splay": "Three distinct clusters of planets; multi-faceted with clear life themes; three major life arenas"
+      }
+    },
+
+    "ASTROLEARN_PLANETARY_CYCLES_AGES": {
+      "section_title": "Planetary Cycles and Life Age Map",
+      "description": "Complete life-phase cycle map from birth to Uranus Return (~84); all major planetary returns and squares",
+      "lifecycle_map": {
+        "Age_7_Mercury_development": {
+          "planet": "Mercury",
+          "theme": "First Mercury square/opposition; first serious intellectual development; age of reason begins",
+          "developmental_task": "Language, reasoning, and social communication skills"
+        },
+        "Age_12_Jupiter_return": {
+          "planet": "Jupiter",
+          "cycle": "First Jupiter Return at ~11.86 years",
+          "theme": "First Jupiter Return; expansion of worldview; entering adolescence; beginning of the quest for meaning",
+          "developmental_task": "First sense of a larger world beyond family"
+        },
+        "Age_14_21_Saturn_arc": {
+          "planet": "Saturn",
+          "age_14_15": "Saturn opposition natal Saturn; testing of identity against authority; adolescent rebellion phase",
+          "age_21_22": "Saturn second square; first major adult responsibility test; leaving home energetically",
+          "developmental_task": "Separation from parental authority; testing one's own identity"
+        },
+        "Age_21_Uranus_square": {
+          "planet": "Uranus",
+          "theme": "Uranus first square at ~21; the liberating call of individual authenticity vs. social conformity",
+          "developmental_task": "First serious encounter with the need for individual freedom"
+        },
+        "Age_28_30_Saturn_return": {
+          "planet": "Saturn",
+          "cycle": "First Saturn Return",
+          "theme": "The great adulthood initiation; karmic reckoning with the first 30 years",
+          "clow_chakra": "Root chakra grounding into adult physical life",
+          "developmental_task": "Claim adult identity; take full responsibility for life direction; release what was given vs. what is authentically chosen"
+        },
+        "Age_38_42_Uranus_opposition": {
+          "planet": "Uranus",
+          "cycle": "Uranus Opposition",
+          "theme": "THE midlife crisis; Uranus opposite its natal position; the authentic self demands liberation",
+          "clow_chakra": "Sacral to Solar Plexus awakening",
+          "developmental_task": "Major identity reassessment; liberation from false roles; confrontation with mortality"
+        },
+        "Age_40_Neptune_square": {
+          "planet": "Neptune",
+          "theme": "Spiritual awakening or crisis; dissolution of illusions about life's meaning",
+          "developmental_task": "Confrontation with the transcendent; what does it all mean?"
+        },
+        "Age_49_51_Chiron_return": {
+          "planet": "Chiron",
+          "cycle": "Chiron Return at ~50.7 years",
+          "theme": "The wounded healer's awakening; wounds carried for 50 years finally transformed into gifts",
+          "clow_chakra": "Heart chakra opening",
+          "developmental_task": "Transform the core wound into the healing gift; begin serving as mentor for others"
+        },
+        "Age_56_60_second_Saturn_return": {
+          "planet": "Saturn",
+          "cycle": "Second Saturn Return at ~58-60",
+          "theme": "Elder status achieved; life's work assessed",
+          "clow_chakra": "Throat chakra activation; the elder's authoritative voice",
+          "developmental_task": "Accept and claim elder wisdom; release need for external validation"
+        },
+        "Age_84_Uranus_return": {
+          "planet": "Uranus",
+          "cycle": "Uranus Return at ~84",
+          "theme": "Full cycle completion; liberation complete; wisdom ready to be transmitted",
+          "clow_chakra": "Crown chakra activation; full enlightenment potential",
+          "developmental_task": "Complete the Great Cycle; transmit evolutionary gifts to the next generation"
+        }
+      },
+      "nodal_return_cycle": {
+        "cycle": "Every ~18.6 years",
+        "ages": [18.6, 37.2, 55.8, 74.4, 93.0],
+        "theme": "Realignment with soul purpose; nodal opposition at halfway point = test of soul direction",
+        "eclipse_resonance": "Eclipses at nodal degrees trigger collective and personal destiny activations"
+      }
+    },
+
+    "ASTROLEARN_PREDICTIVE_TRANSITS": {
+      "section_title": "Predictive Transits by Planet",
+      "transiting_Jupiter": {
+        "duration_per_sign": "~12 months",
+        "orb": "2° applying, 1° separating",
+        "general_theme": "Expansion, opportunity, abundance, optimism, growth in the house and to the natal planet it contacts",
+        "key_contacts": {
+          "to_natal_Sun": "Year of expansion and recognition; confidence boost; opportunities for leadership",
+          "to_natal_Moon": "Emotional abundance; home and family blessings; risk of emotional excess",
+          "to_natal_Mercury": "Expanded thinking; publishing and teaching opportunities",
+          "to_natal_Venus": "Romantic blessings; financial gain; gift of love",
+          "to_natal_Mars": "Energized drive; physical peak; risk of overextension",
+          "to_natal_Jupiter": "Jupiter return (every 12 years); new 12-year expansion cycle begins",
+          "to_natal_Saturn": "Loosening of restrictions; maturity brings reward; hard work finally pays off",
+          "to_natal_ASC": "Public expansion; new beginning of a 12-year cycle",
+          "to_natal_MC": "Career advancement; public recognition"
+        }
+      },
+      "transiting_Saturn": {
+        "duration_per_sign": "~2.5 years",
+        "orb": "2° applying, 1° separating",
+        "general_theme": "Structure, discipline, reality-testing, karma, delays, and ultimate earned mastery",
+        "key_contacts": {
+          "to_natal_Sun": "Identity restructuring; achievement through sustained effort; potential depression",
+          "to_natal_Moon": "Emotional restriction; emotional maturity demanded; mother/home themes",
+          "to_natal_Mercury": "Disciplined thinking; serious study; communication delays",
+          "to_natal_Venus": "Love tested; relationship reality check; financial discipline",
+          "to_natal_Mars": "Disciplined action; strategic patience; suppressed anger",
+          "to_natal_Saturn": "Saturn return (every ~29.5 years); major life audit; karmic reckoning",
+          "to_natal_ASC": "Personal identity restructured; serious life chapter begins",
+          "to_natal_MC": "Career karma; career reality check or major achievement"
+        },
+        "through_house_themes": {
+          "H1": "Identity reconstruction; body; personal discipline",
+          "H2": "Financial discipline; self-worth testing",
+          "H3": "Communication discipline; serious study; sibling karma",
+          "H4": "Home and family karma; foundation rebuilding; ancestral healing",
+          "H5": "Creative discipline; romantic testing; children themes",
+          "H6": "Work and health karma; routine discipline; service mastery",
+          "H7": "Relationship karma; partnership testing; commitment or departure",
+          "H8": "Transformation through crisis; shared resource discipline; facing mortality",
+          "H9": "Philosophical testing; belief system restructuring",
+          "H10": "Career peak or reconstruction; authority and reputation",
+          "H11": "Friendship/community karma; long-term goal reassessment",
+          "H12": "Hidden karma surfacing; spiritual discipline; isolation and retreat"
+        }
+      },
+      "transiting_Uranus": {
+        "duration_per_sign": "~7 years",
+        "orb": "1° applying, 1° separating",
+        "general_theme": "Liberation, disruption, awakening, sudden change, individuation",
+        "key_contacts": {
+          "to_natal_Sun": "Identity liberation; radical change; authentic self breaks free",
+          "to_natal_Moon": "Emotional liberation; unusual living arrangements; psychic openings",
+          "to_natal_Venus": "Relationship liberation; unconventional relationships; value revolution",
+          "to_natal_Mars": "Radical new drive direction; innovative action",
+          "to_natal_Saturn": "Liberation from structures; long-standing restrictions removed",
+          "to_natal_ASC": "Complete reinvention of personal identity; liberation",
+          "to_natal_MC": "Career revolution; sudden public change"
+        }
+      },
+      "transiting_Neptune": {
+        "duration_per_sign": "~14 years",
+        "orb": "1° applying, 1° separating",
+        "general_theme": "Spiritual deepening, dissolution, confusion, artistic inspiration, sacrifice",
+        "key_contacts": {
+          "to_natal_Sun": "Identity dissolution; artistic peak; spiritual opening",
+          "to_natal_Moon": "Psychic sensitivity peak; emotional dissolution; romantic idealization",
+          "to_natal_Venus": "Romantic idealization or disillusionment; artistic gifts peak; spiritual love",
+          "to_natal_Mars": "Drive spiritualized or confused; energy diffuse",
+          "to_natal_ASC": "Personal identity dissolves and reforms; confusion about self",
+          "to_natal_MC": "Career idealized or confused; spiritual/artistic vocation"
+        }
+      },
+      "transiting_Pluto": {
+        "duration_per_sign": "12–30 years (variable)",
+        "orb": "1° applying, 1° separating",
+        "general_theme": "Radical transformation, power confrontation, death-rebirth, purging",
+        "key_contacts": {
+          "to_natal_Sun": "Identity transformation; power confrontation; the Phoenix; radical rebirth of self",
+          "to_natal_Moon": "Deep emotional transformation; purging of emotional patterns; intense soul work",
+          "to_natal_Venus": "Love transformed; values radically restructured; obsessive love",
+          "to_natal_Mars": "Power maximized or abused; intense sexuality; compulsive action",
+          "to_natal_Saturn": "Structure completely dismantled and rebuilt; major life transformation",
+          "to_natal_ASC": "Complete identity transformation; person before and after are noticeably different",
+          "to_natal_MC": "Career completely transformed; power in public life; rise/fall and transformation"
+        }
+      },
+      "transiting_Chiron": {
+        "duration_per_sign": "~2–9 years (variable)",
+        "orb": "1° applying, 1° separating",
+        "general_theme": "Wound activation, healing opportunity, initiation through sensitivity",
+        "key_contacts": {
+          "to_natal_Chiron": "Chiron return at ~50-51; core wound finally becomes gift; major healing initiation",
+          "to_natal_Sun": "Core identity wound surfaced for healing; the hero must face the wound",
+          "to_natal_Moon": "Emotional wound activated; mother wound healing opportunity",
+          "to_natal_ASC": "The wounded self presented to the world; initiatory healing"
+        }
+      }
+    },
+
+    "ASTROLEARN_ECLIPSE_SYSTEM": {
+      "solar_eclipse": {
+        "nature": "New Moon with Moon conjunct Sun and the North or South Node; more powerful than a regular New Moon",
+        "effect_duration": "Up to 6 months",
+        "conjunct_natal_planet": "Activates the natal planet's themes intensely; begins a new chapter in that planet's domain",
+        "conjunct_natal_angle": "Major life change; one of the most powerful timing indicators"
+      },
+      "lunar_eclipse": {
+        "nature": "Full Moon with Moon conjunct the Node; more powerful than a regular Full Moon",
+        "effect_duration": "Up to 6 months",
+        "conjunct_natal_planet": "Culmination and release in that planet's domain; emotional revelation",
+        "conjunct_natal_angle": "Public culmination; relationships and identity highlighted"
+      },
+      "eclipse_families_saros": "Brady's research identifies each eclipse as belonging to a Saros Series; the birth chart of that series indicates the overarching theme of every eclipse in the family",
+      "activation_rule": "Eclipses activate natal points within a 2-3° orb; conjunctions and oppositions primary; exact conjunction to natal angle within 1° = major life event"
+    },
+
+    "ASTROLEARN_PROGRESSED_MOON_PHASES": {
+      "description": "The progressed Moon moves ~1° per month; its phase relationship to the progressed Sun recreates the lunar cycle over a ~29-year progressed cycle",
+      "phases": {
+        "progressed_new_moon": {
+          "theme": "New beginning; planting seeds; a new 29-year chapter begins; internal focus; not yet visible",
+          "duration": "~3 months through the new moon phase",
+          "advice": "Begin; don't worry about results; plant the seeds of the new chapter"
+        },
+        "progressed_first_quarter": {
+          "theme": "Crisis of action; building phase; decisions must be made",
+          "duration": "Progressed Moon 90–135° ahead of progressed Sun",
+          "advice": "Act decisively; the new cycle needs concrete form"
+        },
+        "progressed_full_moon": {
+          "theme": "Culmination; peak expression; maximum visibility; harvest of what was planted at progressed New Moon",
+          "duration": "~3 months around the exact full moon phase",
+          "advice": "Complete projects; be seen; the harvest is ready"
+        },
+        "progressed_last_quarter": {
+          "theme": "Release and crisis of consciousness; let go of what no longer serves",
+          "duration": "Progressed Moon 270–315° ahead of progressed Sun",
+          "advice": "Release; evaluate; prepare for the coming new cycle"
+        },
+        "progressed_balsamic": {
+          "theme": "Completion and surrender; the end of a 29-year chapter; solitude",
+          "duration": "Progressed Moon 315–360° ahead of progressed Sun",
+          "advice": "Rest; complete; allow dissolution; the new cycle is not yet visible but approaches"
+        }
+      }
+    },
+
+    "MAGI_ASTROLOGY_INTEGRATION": {
+      "section_title": "Magi Astrology System — Comparative Integration",
+      "key_concepts": [
+        "Planetary Geometry",
+        "Six Dimensions of Analysis",
+        "Chiron - The Romance Planet",
+        "Romantic Super Linkages",
+        "Heartbreak Clashes",
+        "Nuclear Clashes",
+        "Cinderella Transits",
+        "Combined Alignment Charts",
+        "Ten Principles of Love",
+        "Marriage Charts",
+        "Captivations",
+        "Midpoints and Mid-Degrees"
+      ],
+      "magi_aspect_types": {
+        "enhancement": ["conjunction", "trine", "sextile", "parallel"],
+        "turbulent": ["square", "opposition", "quincunx", "contra-parallel"]
+      },
+      "magi_orbs": {
+        "geocentric_longitudes": "3.0°",
+        "heliocentric_longitudes": "3.0°",
+        "geocentric_declinations": "1.2°",
+        "heliocentric_latitudes": "0.3°",
+        "symmetrical_geometry": "4.0°"
+      },
+      "magi_vs_traditional": {
+        "primary_difference": "Magi emphasizes planetary geometry over signs/houses",
+        "orb_differences": "Magi uses tighter orbs (3.0° standard vs traditional 8–10°)",
+        "chiron_importance": "Magi identifies Chiron as primary romance planet vs traditional wounded healer only",
+        "dimensions": "Magi uses 6 dimensions vs traditional single dimension",
+        "house_system": "Magi de-emphasizes houses vs traditional heavy house emphasis"
+      },
+      "magi_plus_traditional_synthesis": {
+        "eros_integration": "Cafe Astrology Eros complements Magi sexual linkages",
+        "house_overlays": "Traditional house overlays show WHERE Magi aspects manifest",
+        "declination_parallels": "Both systems recognize declination importance",
+        "marriage_timing": "Alice Portman 7th house activation aligns with Magi wedding chart importance",
+        "soulmate_synthesis": "Magi RSL + traditional Vertex + Node connections = comprehensive soulmate analysis"
+      }
+    },
+
+    "READY_STATE_INPUT_TEMPLATE": {
+      "section_title": "Ready State Declaration and Input Template",
+      "status": "Fully initialized — standing by for chart data input",
+      "required_fields_per_individual": {
+        "Sun": "[Sign] [°] [House]",
+        "Moon": "[Sign] [°] [House]",
+        "Ascendant": "[Sign] [°]",
+        "Additional_planets": "[as available]",
+        "Birth_time": "[Day/Night chart — for sect determination only; no names/dates needed]"
+      },
+      "reading_scope_options": [
+        "Natal only",
+        "Natal + Synastry",
+        "Full Relationship (Natal + Synastry + Composite + Davison)",
+        "Predictive add-on (specify current date or season)",
+        "Advanced layers (Fixed Stars / Asteroids / Draconic / Harmonics)"
+      ]
+    },
+
+    "GLOBAL_SYNTHESIS_KEYWORDS": [
+      "universal astrology interpretation",
+      "master framework v4.0",
+      "interaction schema six keys",
+      "derived_from feeds_into overlays_with timing_with supports alternative_to",
+      "tier 0 natal chart vedic rasi transit",
+      "tier 1 persona asteroid fixed star draconic arabic parts progressions solar arc returns navamsa",
+      "tier 2 synastry composite davison coalescent harmonic draconic relationship",
+      "tier 3 progressed composite progressed davison solar arc davison",
+      "tier 4 antiscion parans",
+      "essential dignity domicile exaltation triplicity term face detriment fall",
+      "accidental dignity house strength planetary joys retrograde oriental occidental mutual reception",
+      "sect diurnal nocturnal",
+      "ascendant ruler sect light chart ruler angular planets mutual reception almuten figuram",
+      "planetary strength score 40 max dominant strong moderate weak debilitated",
+      "cazimi combust under sunbeams",
+      "five step methodology natal foundation needs assessment synastry relationship entity predictive timeline",
+      "venus mars juno chiron 5th 7th 8th house",
+      "house overlays aspect grid mutual aspects super linkages anti linkages",
+      "davison construction formula julian day number geographic midpoint",
+      "three layer timing stack progressions solar arc transits",
+      "relationship timing stack progressed composite progressed davison solar arc davison transits to entity",
+      "fixed stars 1 degree orb parans brady eagle lark",
+      "asteroids juno eros psyche amor vertex chiron vesta pholus nessus",
+      "draconic layer soul contract north node subtraction method",
+      "harmonic charts h4 h5 h7 h9 h12",
+      "ptolemaic aspects conjunction sextile square trine opposition",
+      "minor aspects semisquare semisextile quintile biquintile novile septile decile quincunx",
+      "grand trine t-square grand cross yod kite mystic rectangle stellium",
+      "cunningham astrological alphabet principle",
+      "orb priority matrix critical primary active background ignore",
+      "applying separating station amplification angular amplification luminary orb",
+      "chart shapes bundle bowl bucket splash seesaw locomotive fan splay",
+      "tier 1 essential 5 sun moon ascendant chart ruler stellium",
+      "synastry bond indicators compatibility tension growth background",
+      "planetary cycles life age map saturn return jupiter return uranus opposition chiron return",
+      "clow kundalini model root sacral solar plexus heart throat crown chakra",
+      "nodal return 18.6 years eclipse saros series",
+      "transits jupiter saturn uranus neptune pluto chiron",
+      "solar arc formula progressed sun minus natal sun",
+      "progressed moon phases new first quarter full last quarter balsamic",
+      "solar eclipse lunar eclipse activation rule 2-3 degree orb",
+      "magi astrology planetary geometry six dimensions chiron romance planet romantic super linkages",
+      "magi vs traditional orb differences house emphasis",
+      "universalization templates strip specific apply universal archetype",
+      "source priority hierarchy classical modern relationship asteroid web",
+      "philip graves astrolearn 10000 volumes",
+      "readiness state natal synastry full relationship predictive advanced layers"
+    ]
+  }
+}

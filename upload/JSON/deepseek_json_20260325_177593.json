@@ -1,0 +1,133 @@
+{
+  "unified_astrology_methodology": {
+    "version": "4.0",
+    "date": "2026-03-25",
+    "description": "Complete unified astrological system integrating Swiss Ephemeris precision, multi‑tradition synthesis (Western, Vedic, Esoteric, Magi, Uranian), vocational/esoteric/Vedic layers, transit‑midpoint interpretations, professional consultation templates, relationship scoring rubrics (core + structural modifiers), dominant planet methods, angularity weighting, and comprehensive chart strength scoring algorithm.",
+    "methodology": {
+      "core_objective": "High-precision delineation via multi-dimensional extraction, normalization, synthesis, weighting, strength calculation, and interpretive reporting across all traditions and chart types.",
+      "data_sources": {
+        "primary": "Astro.com (Astrodienst Swiss Ephemeris v2.10, AstroDatabank Rodden Ratings AA-B-C-X-DD)",
+        "enrichments": ["Vedic (sidereal, dashas)", "Magi (golden linkages)", "Esoteric (Bailey rays, soul rulers)", "Uranian (midpoints, 90° dial)", "Karmic (nodes, Vertex, Lilith)"],
+        "precision_factors": { "ephemeris_accuracy": 0.001, "house_systems": ["Placidus","Koch","Regiomontanus","Campanus","Equal","Whole Sign","Morinus"], "orb_normalization": "Tightest orb wins; weighted by aspect type" }
+      },
+      "extraction_pipeline": { ... },
+      "step_2_normalization": { ... },
+      "step_3_synthesis": { ... },
+      "step_4_delineation": { ... },
+      "chart_type_extensions": { ... },
+      "validation": { ... },
+      "weighting_formulas": { ... }
+    },
+    "sample_birth_chart_generation": {
+      "description": "Step-by-step demonstration using data: 20 March 1985, 22:56 EDT, Weirton Heights, WV, USA",
+      "planetary_positions": [ ... ],
+      "house_cusps": { ... },
+      "major_aspects": [ ... ],
+      "dominant_planets": ["Sun (9.8)", "Mars (7.6)", "Pluto (7.8)", "Moon (7.2)"],
+      "karmic_summary": "NNode Tau 11th → evolve stable networks; SNode Sco 5th → past intensity with children/creativity.",
+      "esoteric_hooks": "Soul Ray 2 (Love-Wisdom), Personality Ray 1 (Will)."
+    },
+    "vocational_indicators": { ... },
+    "esoteric_astrology": { ... },
+    "vedic_astrology": { ... },
+    "transit_midpoint_interpretations": [ ... ],
+    "consultation_templates": { ... },
+    "relationship_scoring_rubric": {
+      "description": "Quantitative scoring system for synastry strength, soulmate potential, and overall relationship destiny.",
+      "categories": [ ... ],
+      "scoring_interpretation": { ... },
+      "structural_strength_modifiers": {
+        "description": "Structural components that support or challenge the relationship foundation. Added as a separate modifier (±10 max) to the core synastry score.",
+        "max_total": 10,
+        "categories": [
+          { "name": "Rulership, Dispositors, Chart Ruler", "score_range": "-4 to +4", "calculation": { ... } },
+          { "name": "Essential & Accidental Dignity, Sect, Joy", "score_range": "-4 to +4", "calculation": { ... } },
+          { "name": "House Overlays & Rulers in Houses", "score_range": "-5 to +5", "calculation": { ... } },
+          { "name": "Modes, Elements, Triplicity, Temperament", "score_range": "-3 to +3", "calculation": { ... } },
+          { "name": "Motion, Aspect Direction, Retrogrades, Combustion/Cazimi", "score_range": "-3 to +3", "calculation": { ... } },
+          { "name": "Orbs, Patterns, Shapes, Quadrant & Hemisphere", "score_range": "-5 to +5", "calculation": { ... } },
+          { "name": "Dominants, Mode of Expression, Overall Weight", "score_range": "-3 to +3", "calculation": { ... } }
+        ],
+        "integration_guidance": [ ... ]
+      }
+    },
+    "dominant_planet_methods": {
+      "methods": [
+        { "name": "Ascendant Ruler (Chart Ruler) Method", "description": "The planet ruling the Ascendant sign is the primary chart ruler; strong if dignified and aspecting luminaries." },
+        { "name": "Angular Houses and Placement Scoring", "description": "Planets in angular houses (1,4,7,10) are most powerful." },
+        { "name": "Essential and Accidental Dignity Scoring", "description": "Combine dignity scores and house placement points; highest total indicates dominance." },
+        { "name": "Element and Mode Balance Approach", "description": "Dominant element/mode points to its ruling planet." },
+        { "name": "Multiple Dominants Concept", "description": "Several planets can be dominant if strongly placed, aspecting angles, or dignified." },
+        { "name": "Advanced Classical Methods (Almuten, Rex and Miles)", "description": "Almuten: highest total dignity regarding Ascendant, Sun, Moon, etc.; Rex (essential dignity) and Miles (accidental) separate." },
+        { "name": "Intuitive and Contextual Considerations", "description": "Consider life themes, planetary combinations, and chart context." }
+      ],
+      "summary": "Chart ruler primarily from Ascendant; dominance validated by dignity, house, aspects, and element/mode balance."
+    },
+    "angularity_weighting_guide": {
+      "principles": [
+        "Angular Houses (1,4,7,10) carry highest weight.",
+        "Proximity to house cusps (especially angles) enhances power.",
+        "Angular planets often become chart rulers or key dominants.",
+        "Succedent houses (2,5,8,11) have moderate influence.",
+        "Cadent houses (3,6,9,12) have least influence.",
+        "Planets ruling angular houses gain additional strength.",
+        "Aspects to angles increase a planet’s dominant role.",
+        "Point systems assign highest points to angular placements.",
+        "Thematic reinforcement: angular planets aligned with chart signature are strongly dominant."
+      ],
+      "weighting_table": {
+        "Angular Houses": { "houses": [1,4,7,10], "weight": 4 },
+        "Succedent Houses": { "houses": [2,5,8,11], "weight": 2 },
+        "Cadent Houses": { "houses": [3,6,9,12], "weight": 1 }
+      }
+    },
+    "chart_strength_scoring_algorithm": {
+      "description": "Step‑by‑step algorithm to compute an overall chart strength score based on weighted multi‑dimensional factors.",
+      "dimensions": [
+        { "name": "Essential Dignity", "weight": 0.20, "scoring": { "domicile":5, "exaltation":4, "triplicity":3, "term":2, "face":1, "peregrine":0, "detriment":-3, "fall":-2 } },
+        { "name": "House Weight", "weight": 0.20, "scoring": { "angular":4, "succedent":2, "cadent":1 } },
+        { "name": "Proximity to Angles", "weight": 0.10, "scoring": "+2 if ≤3°, +1 if ≤5°" },
+        { "name": "Aspect Strength", "weight": 0.15, "scoring": "Sum of (aspect_weight × orb_factor), normalized to 0‑5" },
+        { "name": "Retrograde / Motion", "weight": 0.05, "scoring": "retrograde=-1, stationary=+1, direct=0, fast=+1, slow=-1" },
+        { "name": "Combustion / Cazimi", "weight": 0.05, "scoring": "cazimi=+3, under beams=-1, combust=-2" },
+        { "name": "Sect / Hayz", "weight": 0.05, "scoring": "benefic of sect well‑placed=+2, malefic of sect in hayz=+1, out‑of‑sect malefic afflicting=-1" },
+        { "name": "Karmic Indicators", "weight": 0.10, "scoring": "conj North Node=+2, South Node=+1, Vertex=+1.5, Royal stars=+2, other bright stars=+1" },
+        { "name": "Midpoint Activation", "weight": 0.05, "scoring": "+1 per key midpoint ≤1°, max +3" },
+        { "name": "Harmonic Patterns", "weight": 0.05, "scoring": "stellium=+2, T‑square=+1, Grand Trine=+2, Yod=+1, Kite=+2, Mystic Rectangle=+2" }
+      ],
+      "steps": [
+        "1. For each planet, collect raw scores for all dimensions.",
+        "2. Normalize each dimension’s raw scores across all planets using min‑max (0‑1).",
+        "3. Multiply each normalized dimension score by its weight and sum per planet.",
+        "4. Aggregate per‑planet scores (average or sum) for a chart‑level base score.",
+        "5. Apply final adjustments based on global chart characteristics (e.g., all planets cadent –0.10).",
+        "6. Output final overall chart strength score between 0 and 1."
+      ]
+    },
+    "comprehensive_scoring_rubric": {
+      "description": "Complete rubric for evaluating astrological chart strength, integrating all components, raw metrics, and interpretive weights.",
+      "components": [
+        { "component": "Essential Dignity", "metrics": "Domicile (5), Exaltation (4), Triplicity (3), Term (2), Face (1), Peregrine (0)", "range": "0-5 per planet", "weight": 4 },
+        { "component": "House Placement", "metrics": "Angular (4), Succedent (2), Cadent (1)", "range": "1-4 per planet", "weight": 4 },
+        { "component": "Aspect Quality & Tightness", "metrics": "Major aspects scored 0‑10 based on type and orb", "range": "0-10 per aspect", "weight": 3 },
+        { "component": "Harmonic & Minor Aspects", "metrics": "Quintiles, biquintiles, septiles, etc.", "range": "0-3 per aspect", "weight": 2 },
+        { "component": "Magi Astrology Linkages", "metrics": "Magical, Romantic, Soulmate, Cinderella, Sexual, Enhancement linkages", "range": "0-10+ total", "weight": 5 },
+        { "component": "Karmic/Destiny Points", "metrics": "Nodes, Vertex, Lilith, Chiron aspects, fixed star contacts", "range": "0-5 per influence", "weight": 4 },
+        { "component": "Midpoints & Sensitive Points", "metrics": "Midpoints, Part of Fortune, etc.", "range": "0-3 per significant contact", "weight": 3 },
+        { "component": "Planetary Motion", "metrics": "Retrograde (±1), combustion/cazimi penalties", "range": "±1 per planet", "weight": 2 },
+        { "component": "Progressed/Composite Chart Scores", "metrics": "Integration of evolved positions and composite signatures", "range": "0-10", "weight": 4 },
+        { "component": "Challenging Factor Penalties", "metrics": "Nuclear clashes, heartbreak squares", "range": "-3 to -10", "weight": 5 },
+        { "component": "Element & Mode Balance", "metrics": "Harmony or imbalance in elements and modalities", "range": "0-5", "weight": 2 },
+        { "component": "Hemisphere & Quadrant Focus", "metrics": "Concentration indicating direction", "range": "0-3", "weight": 1 }
+      ],
+      "scoring_procedure": [
+        "1. Assign raw scores per component for each planet, aspect, or chart feature.",
+        "2. Normalize scores across the chart (min‑max) for comparability.",
+        "3. Multiply normalized scores by weight factors.",
+        "4. Sum weighted scores to a grand total.",
+        "5. Apply penalties for challenging aspects and configurations.",
+        "6. Interpret overall score: 40+ Exceptional/soulmate; 30‑39 Strong; 20‑29 Moderate; <20 Weaker."
+      ]
+    }
+  }
+}

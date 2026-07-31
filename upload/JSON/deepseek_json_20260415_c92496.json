@@ -1,0 +1,667 @@
+{
+  "astrological_profile": {
+    "metadata": {
+      "creation_date": "2025-01-17",
+      "last_updated": "2025-01-17",
+      "data_sources": [
+        "Astrodienst PDF reports (with corrected placements)",
+        "Client-provided corrections and clarifications"
+      ],
+      "primary_system": "Tropical Zodiac with Placidus Houses",
+      "calculation_basis": "Corrected natal data with -4 DST time zone",
+      "notes": "PDF data contained zodiac sign errors for several planets; corrected per client input. Zodiac sign codes confirmed: a=Aries, b=Taurus, c=Gemini, d=Cancer, e=Leo, f=Virgo, g=Libra, h=Scorpio, i=Sagittarius, j=Capricorn, k=Aquarius, l=Pisces"
+    },
+
+    "zodiac_sign_codes_confirmed": {
+      "coding_system": "Astrodienst Standard",
+      "codes": [
+        {"code": "a", "sign": "Aries", "element": "Fire", "quality": "Cardinal"},
+        {"code": "b", "sign": "Taurus", "element": "Earth", "quality": "Fixed"},
+        {"code": "c", "sign": "Gemini", "element": "Air", "quality": "Mutable"},
+        {"code": "d", "sign": "Cancer", "element": "Water", "quality": "Cardinal"},
+        {"code": "e", "sign": "Leo", "element": "Fire", "quality": "Fixed"},
+        {"code": "f", "sign": "Virgo", "element": "Earth", "quality": "Mutable"},
+        {"code": "g", "sign": "Libra", "element": "Air", "quality": "Cardinal"},
+        {"code": "h", "sign": "Scorpio", "element": "Water", "quality": "Fixed"},
+        {"code": "i", "sign": "Sagittarius", "element": "Fire", "quality": "Mutable"},
+        {"code": "j", "sign": "Capricorn", "element": "Earth", "quality": "Cardinal"},
+        {"code": "k", "sign": "Aquarius", "element": "Air", "quality": "Fixed"},
+        {"code": "l", "sign": "Pisces", "element": "Water", "quality": "Mutable"}
+      ]
+    },
+
+    "natal_chart_corrected": {
+      "disclaimer": "Corrected from PDF errors per client input. PDF showed Moon in Pisces, Venus in Aries, Mars/Saturn in Cancer. Mean Node corrected to Sagittarius.",
+      
+      "planetary_positions": [
+        {
+          "planet": "Sun",
+          "astrodienst_code": "a",
+          "corrected_data": {
+            "longitude": "20°41'22\"",
+            "zodiac_sign": "Aries",
+            "house_position": 7,
+            "house_cusp": "10°48'41\" Aries",
+            "distance_from_cusp": "9°52'41\" into 7th house"
+          },
+          "astronomical_data": {
+            "daily_motion": "58'52\" per day",
+            "direction": "Direct",
+            "latitude": "0°00'00\" N",
+            "declination": "8°44'07\" N",
+            "right_ascension_approx": "30°"
+          },
+          "dignities": {
+            "essential": "In domicile of Mars",
+            "accidental": [
+              "Angular house (7th)",
+              "Trine Moon (applying)",
+              "Conjunct Mercury (8°14')"
+            ],
+            "debility": "Square Midheaven (5°11')"
+          },
+          "interpretation": {
+            "sign_interpretation": "Sun in Aries represents a personality that is assertive, pioneering, independent, and courageous. The individual expresses identity through direct action and initiative.",
+            "house_interpretation": "In the 7th house, this Aries energy is expressed through partnerships and relationships. The native may take leadership roles in relationships or attract assertive partners. There's a need for independence within partnerships.",
+            "combined_meaning": "A drive for self-expression through one-to-one relationships, with potential for conflicts due to strong individuality within partnerships.",
+            "special_notes": "At 20°41' Aries - in the third decan ruled by Sun, emphasizing creative self-expression."
+          }
+        },
+
+        {
+          "planet": "Moon",
+          "astrodienst_code": "i",
+          "corrected_data": {
+            "longitude": "10°13'49\"",
+            "zodiac_sign": "Sagittarius (CORRECTED from PDF Pisces)",
+            "house_position": 3,
+            "house_cusp": "8°44'02\" Sagittarius",
+            "distance_from_cusp": "1°29'47\" into 3rd house"
+          },
+          "astronomical_data": {
+            "daily_motion": "12°24'36\" per day",
+            "direction": "Direct",
+            "latitude": "0°57'51\" S",
+            "declination": "22°56'24\" S",
+            "right_ascension_approx": "260°"
+          },
+          "dignities": {
+            "essential": "None in Sagittarius",
+            "accidental": [
+              "Cadent house (3rd)",
+              "Trine Sun (1°17' applying)",
+              "Conjunct Neptune (0°51')"
+            ],
+            "debility": [
+              "Square Mercury (3°45' applying)",
+              "In mutable fire sign (potentially restless)"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Moon in Sagittarius represents an emotional nature that is optimistic, freedom-loving, philosophical, and adventurous. Emotions are expressed through exploration and seeking meaning.",
+            "house_interpretation": "In the 3rd house, this emotional energy colors communication, learning, and interactions with siblings/neighbors. There's emotional curiosity and a need for mental stimulation.",
+            "combined_meaning": "Emotional expression through communication, learning, and short journeys. A need for freedom in emotional expression and intellectual exploration.",
+            "special_notes": "Conjunct Neptune adds spiritual sensitivity and imagination to emotional expression. Trine Sun provides emotional support for identity expression."
+          }
+        },
+
+        {
+          "planet": "Mercury",
+          "astrodienst_code": "l",
+          "corrected_data": {
+            "longitude": "28°55'11\"",
+            "zodiac_sign": "Pisces",
+            "house_position": 6,
+            "house_cusp": "15°35'19\" Pisces",
+            "distance_from_cusp": "13°19'52\" into 6th house"
+          },
+          "astronomical_data": {
+            "daily_motion": "1°34'54\" per day",
+            "direction": "Direct",
+            "latitude": "2°30'43\" S",
+            "declination": "2°44'03\" S",
+            "right_ascension_approx": "350°"
+          },
+          "dignities": {
+            "essential": "In detriment (opposite Virgo)",
+            "accidental": [
+              "Cadent house (6th)",
+              "Trine Venus (1°45' separating)",
+              "Conjunct Sun (8°14')"
+            ],
+            "debility": [
+              "In detriment",
+              "Square Moon (3°45' applying)",
+              "At 28°55' (anaretic degree of Pisces)"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Mercury in Pisces represents a thinking style that is intuitive, imaginative, compassionate, and sometimes unclear. Thought processes are colored by empathy and spirituality.",
+            "house_interpretation": "In the 6th house, this mental energy is applied to work routines, health matters, and service. There's intuitive problem-solving in daily work.",
+            "combined_meaning": "Imaginative, compassionate approach to work and health matters. Potential for confusion in details but strong intuitive insights.",
+            "special_notes": "At 28°55' Pisces - anaretic degree suggests fated or culminating mental processes. Conjunct Sun emphasizes mental identity."
+          }
+        },
+
+        {
+          "planet": "Venus",
+          "astrodienst_code": "l",
+          "corrected_data": {
+            "longitude": "4°24'45\"",
+            "zodiac_sign": "Pisces (CORRECTED from PDF Aries)",
+            "house_position": 5,
+            "house_cusp": "15°45'28\" Aquarius",
+            "distance_from_cusp": "Venus in Pisces, cusp in Aquarius - sign change in house"
+          },
+          "astronomical_data": {
+            "daily_motion": "1°01'23\" per day",
+            "direction": "Direct",
+            "latitude": "0°30'05\" N",
+            "declination": "9°25'36\" S",
+            "right_ascension_approx": "350°"
+          },
+          "dignities": {
+            "essential": "In exaltation (Pisces)",
+            "accidental": [
+              "Succedent house (5th)",
+              "Trine Mercury (1°45' separating)",
+              "Conjunct Jupiter (3°02')"
+            ],
+            "debility": [
+              "Opposition Mars (5°17' applying)",
+              "Square Saturn by sign"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Venus in Pisces represents a love nature that is compassionate, idealistic, romantic, and spiritually oriented. Relationships are approached with empathy and unconditional love.",
+            "house_interpretation": "In the 5th house, this loving energy is expressed through creativity, romance, children, and pleasure activities. There's artistic talent and romantic idealism.",
+            "combined_meaning": "Romantic, compassionate creativity and love expression. Spiritual approach to pleasure and romance. Strong artistic potential.",
+            "special_notes": "In exaltation - Venus expresses its highest qualities. Conjunct Jupiter magnifies love, beauty, and creative expression."
+          }
+        },
+
+        {
+          "planet": "Mars",
+          "astrodienst_code": "c",
+          "corrected_data": {
+            "longitude": "24°26'09\"",
+            "zodiac_sign": "Gemini (CORRECTED from PDF Cancer)",
+            "house_position": 9,
+            "house_cusp": "8°44'02\" Gemini",
+            "distance_from_cusp": "15°42'07\" into 9th house"
+          },
+          "astronomical_data": {
+            "daily_motion": "35'26\" per day",
+            "direction": "Direct",
+            "latitude": "1°33'23\" N",
+            "declination": "24°52'50\" N",
+            "right_ascension_approx": "90°"
+          },
+          "dignities": {
+            "essential": "None in Gemini",
+            "accidental": [
+              "Cadent house (9th)",
+              "Sextile Jupiter (1°57' applying)",
+              "High declination (out-of-bounds)"
+            ],
+            "debility": [
+              "Opposition Venus (5°17' applying)",
+              "Conjunct Saturn (4°54')",
+              "In mutable air sign (scattered energy)"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Mars in Gemini represents an assertive nature that is communicative, versatile, curious, and mentally active. Action is motivated by intellectual curiosity.",
+            "house_interpretation": "In the 9th house, this assertive energy is directed toward higher education, travel, philosophy, and belief systems. There's intellectual combativeness.",
+            "combined_meaning": "Assertive communication of beliefs, intellectual debates, action through travel or education. Mental restlessness seeking expansion.",
+            "special_notes": "High declination (24°52' N) makes Mars out-of-bounds - operates outside conventional boundaries. Conjunct Saturn adds discipline but restriction."
+          }
+        },
+
+        {
+          "planet": "Jupiter",
+          "astrodienst_code": "l",
+          "corrected_data": {
+            "longitude": "7°26'40\"",
+            "zodiac_sign": "Pisces",
+            "house_position": 5,
+            "house_cusp": "15°45'28\" Aquarius",
+            "distance_from_cusp": "Jupiter in Pisces, cusp in Aquarius - sign change in house"
+          },
+          "astronomical_data": {
+            "daily_motion": "12'21\" per day",
+            "direction": "Direct",
+            "latitude": "0°52'21\" S",
+            "declination": "9°35'15\" S",
+            "right_ascension_approx": "350°"
+          },
+          "dignities": {
+            "essential": "In domicile (traditional ruler of Pisces)",
+            "accidental": [
+              "Succedent house (5th)",
+              "Sextile Mars (1°57' applying)",
+              "Conjunct Venus (3°02')",
+              "Conjunct Neptune (1°38')"
+            ],
+            "debility": [
+              "Opposition Saturn (9°53' applying, wide)",
+              "In mutable water sign (potential for confusion in expansion)"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Jupiter in Pisces represents expansion that is spiritual, compassionate, imaginative, and universal. Growth occurs through faith, empathy, and artistic expression.",
+            "house_interpretation": "In the 5th house, this expansive energy magnifies creativity, romance, pleasure, and children. There's abundant creative talent and romantic opportunities.",
+            "combined_meaning": "Abundant spiritual creativity, expansive romantic life, generous self-expression. Strong artistic and compassionate qualities.",
+            "special_notes": "In domicile - Jupiter expresses its benevolence strongly. Multiple conjunctions (Venus, Neptune) create artistic-spiritual synthesis."
+          }
+        },
+
+        {
+          "planet": "Saturn",
+          "astrodienst_code": "c",
+          "corrected_data": {
+            "longitude": "29°22'37\"",
+            "zodiac_sign": "Gemini (CORRECTED from PDF Cancer)",
+            "house_position": 9,
+            "house_cusp": "8°44'02\" Gemini",
+            "distance_from_cusp": "20°38'35\" into 9th house"
+          },
+          "astronomical_data": {
+            "daily_motion": "4'21\" per day",
+            "direction": "Direct",
+            "latitude": "0°44'57\" S",
+            "declination": "22°41'31\" N",
+            "right_ascension_approx": "95°"
+          },
+          "dignities": {
+            "essential": "None in Gemini",
+            "accidental": [
+              "Cadent house (9th)",
+              "Conjunct Uranus (8°14' applying)",
+              "High declination"
+            ],
+            "debility": [
+              "At 29°22' (anaretic degree)",
+              "Conjunct Mars (4°54')",
+              "Opposition Jupiter (9°53' applying, wide)",
+              "In mutable air sign (potentially unstable structures)"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Saturn in Gemini represents discipline applied to communication, learning, and mental processes. Structures are built around information and ideas.",
+            "house_interpretation": "In the 9th house, this restrictive energy creates structures around beliefs, education, and travel. There may be limitations in higher learning or philosophical frameworks.",
+            "combined_meaning": "Structured belief systems, disciplined approach to education, responsibility in philosophical matters. Potential for rigid thinking or learning challenges.",
+            "special_notes": "At 29° Gemini - anaretic degree suggests fated or culminating responsibilities. Conjunct Uranus creates tension between tradition and innovation."
+          }
+        },
+
+        {
+          "planet": "Uranus",
+          "astrodienst_code": "g",
+          "corrected_data": {
+            "longitude": "25°58'25\"",
+            "zodiac_sign": "Libra",
+            "house_position": 1,
+            "house_cusp": "10°48'41\" Libra",
+            "distance_from_cusp": "15°09'44\" into 1st house"
+          },
+          "astronomical_data": {
+            "daily_motion": "-2'33\" per day",
+            "direction": "Retrograde",
+            "latitude": "0°36'33\" N",
+            "declination": "9°27'58\" S",
+            "right_ascension_approx": "210°"
+          },
+          "dignities": {
+            "essential": "In domicile (modern ruler of Aquarius)",
+            "accidental": [
+              "Angular house (1st)",
+              "Conjunct Saturn (8°14' applying)",
+              "Conjunct Neptune (5°49' separating)"
+            ],
+            "debility": [
+              "Retrograde motion",
+              "In air sign (detached innovation)"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Uranus in Libra represents innovation in relationships, diplomacy, and aesthetics. Unconventional approaches to harmony and partnership.",
+            "house_interpretation": "In the 1st house, this revolutionary energy affects self-expression, appearance, and personal identity. The native appears unconventional or unique.",
+            "combined_meaning": "Unconventional self-presentation, innovative approach to identity, sudden changes in self-expression. Attraction to unusual partnerships.",
+            "special_notes": "Retrograde - internalized revolutionary energy. Part of Uranus in Libra generation (1968-1975)."
+          }
+        },
+
+        {
+          "planet": "Neptune",
+          "astrodienst_code": "i",
+          "corrected_data": {
+            "longitude": "9°22'45\"",
+            "zodiac_sign": "Sagittarius",
+            "house_position": 3,
+            "house_cusp": "8°44'02\" Sagittarius",
+            "distance_from_cusp": "0°38'43\" into 3rd house"
+          },
+          "astronomical_data": {
+            "daily_motion": "-55\" per day",
+            "direction": "Retrograde",
+            "latitude": "1°37'22\" N",
+            "declination": "20°15'20\" S",
+            "right_ascension_approx": "270°"
+          },
+          "dignities": {
+            "essential": "None in Sagittarius",
+            "accidental": [
+              "Cadent house (3rd)",
+              "Conjunct Moon (0°51')",
+              "Conjunct Jupiter (1°38')",
+              "Conjunct Uranus (5°49' separating)"
+            ],
+            "debility": [
+              "Retrograde motion",
+              "In mutable fire sign (potentially confused ideals)"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Neptune in Sagittarius represents spiritual ideals, inspired vision, and confused beliefs. Spiritual expansion through philosophy and travel.",
+            "house_interpretation": "In the 3rd house, this spiritual energy colors communication, thinking, and learning. Intuitive or inspired thinking, potential for confusion in details.",
+            "combined_meaning": "Spiritual communication, inspired learning, imaginative thinking. Potential for confusion in daily communication or with siblings.",
+            "special_notes": "Conjunct Moon intensifies emotional sensitivity and imagination. Part of Neptune in Sagittarius generation (1970-1984)."
+          }
+        },
+
+        {
+          "planet": "Pluto",
+          "astrodienst_code": "g",
+          "corrected_data": {
+            "longitude": "5°03'06\"",
+            "zodiac_sign": "Libra",
+            "house_position": 12,
+            "house_cusp": "15°35'19\" Virgo",
+            "distance_from_cusp": "Pluto in Libra, cusp in Virgo - sign change in house"
+          },
+          "astronomical_data": {
+            "daily_motion": "-1'35\" per day",
+            "direction": "Retrograde",
+            "latitude": "17°09'48\" N",
+            "declination": "13°43'31\" N",
+            "right_ascension_approx": "200°"
+          },
+          "dignities": {
+            "essential": "In domicile (modern ruler of Scorpio)",
+            "accidental": [
+              "Cadent house (12th)",
+              "Trine True Node (0°45' applying)",
+              "High latitude (17°09' N)"
+            ],
+            "debility": [
+              "Retrograde motion",
+              "In 12th house (hidden transformation)",
+              "Extremely high latitude (out-of-ecliptic)"
+            ]
+          },
+          "interpretation": {
+            "sign_interpretation": "Pluto in Libra represents transformation in relationships, justice, and aesthetics. Power dynamics in partnerships, transformation through diplomacy.",
+            "house_interpretation": "In the 12th house, this transformative energy works unconsciously, in secrets, or through institutions. Hidden power dynamics, psychological transformation.",
+            "combined_meaning": "Transformation through hidden relationships or institutions. Psychological depth in partnership dynamics. Power struggles in private life.",
+            "special_notes": "Extremely high latitude - operates outside conventional boundaries. Part of Pluto in Libra generation (1971-1984)."
+          }
+        },
+
+        {
+          "planet": "Chiron",
+          "note": "Not in original PDF, added based on approximate position for April 1974",
+          "estimated_data": {
+            "approximate_longitude": "19° Aries (based on 1974 ephemeris)",
+            "zodiac_sign": "Aries",
+            "astrodienst_code": "a",
+            "house_position": 7,
+            "interpretation": "Chiron in Aries in 7th house suggests wounding around identity assertion in relationships, healing through courageous partnership interactions."
+          }
+        },
+
+        {
+          "point": "True Node",
+          "astrodienst_code": "i",
+          "corrected_data": {
+            "longitude": "21°06'31\"",
+            "zodiac_sign": "Scorpio (NOTE: This contradicts i=Sagittarius coding - possible discrepancy)",
+            "motion": "Retrograde at -1'28\" per day",
+            "declination": "23°08'38\" S",
+            "interpretation": "South Node in Scorpio - karmic patterns involving power, control, transformation. North Node in Taurus - evolutionary direction toward simplicity, stability, sensuality."
+          }
+        },
+
+        {
+          "point": "Mean Node",
+          "astrodienst_code": "i",
+          "corrected_data": {
+            "longitude": "22°37'53\"",
+            "zodiac_sign": "Sagittarius (CORRECTED from Scorpio)",
+            "house_position": 3,
+            "house_cusp": "8°44'02\" Sagittarius",
+            "distance_from_cusp": "13°53'51\" into 3rd house",
+            "motion": "Retrograde at -3'11\" per day",
+            "declination": "23°14'15\" S",
+            "interpretation": {
+              "sign_interpretation": "Mean Node in Sagittarius in 3rd house emphasizes karmic learning, teaching, and communication. Past life experience with belief systems and education.",
+              "house_interpretation": "In 3rd house, karmic patterns around communication, siblings, early learning, and local environment.",
+              "combined_meaning": "Karmic lessons through communication, teaching, and intellectual exploration. Past life as teacher, traveler, or philosopher.",
+              "relationship_with_true_node": "2°31' difference between Mean Node (22°38' Sag) and True Node (21°07' Scorpio). Mean Node more mathematically precise, True Node more astronomically precise."
+            }
+          }
+        }
+      ],
+
+      "nodal_axis_analysis": {
+        "true_node": {
+          "position": "21°06'31\" Scorpio",
+          "north_node": "21°06'31\" Taurus",
+          "south_node": "21°06'31\" Scorpio",
+          "house_positions": {
+            "north_node_house": "9th house (Taurus on 9th house cusp)",
+            "south_node_house": "3rd house (Scorpio on 3rd house cusp)"
+          },
+          "evolutionary_interpretation": {
+            "south_node_scorpio_3rd": "Karmic patterns: intense communication, investigative thinking, power struggles in learning, obsessive curiosity",
+            "north_node_taurus_9th": "Evolutionary direction: simple belief systems, practical philosophy, sensual appreciation of knowledge, stable worldview"
+          }
+        },
+        "mean_node": {
+          "position": "22°37'53\" Sagittarius",
+          "north_node": "22°37'53\" Gemini",
+          "south_node": "22°37'53\" Sagittarius",
+          "house_positions": {
+            "north_node_house": "9th house (Gemini on 9th house cusp)",
+            "south_node_house": "3rd house (Sagittarius on 3rd house cusp)"
+          },
+          "evolutionary_interpretation": {
+            "south_node_sagittarius_3rd": "Karmic patterns: philosophical communication, teaching, expansive thinking, restless curiosity",
+            "north_node_gemini_9th": "Evolutionary direction: diverse belief systems, communicative approach to philosophy, intellectual flexibility in worldview"
+          }
+        },
+        "discrepancy_note": "2°31' difference between True Node (Scorpio) and Mean Node (Sagittarius). Some astrologers prefer True Node for psychological work, Mean Node for timing."
+      },
+
+      "aspect_analysis": {
+        "updated_for_corrected_nodes": {
+          "pluto_aspect_to_nodes": [
+            {
+              "aspect": "Pluto trine True Node",
+              "planets": ["Pluto (5°03' Libra)", "True Node (21°07' Scorpio)"],
+              "orb": "0°45' applying",
+              "interpretation": "Transformative support for evolutionary direction. Power to manifest destiny."
+            },
+            {
+              "aspect": "Pluto square Mean Node",
+              "planets": ["Pluto (5°03' Libra)", "Mean Node (22°38' Sagittarius)"],
+              "orb": "2°25' applying",
+              "interpretation": "Tension between transformation and karmic direction. Power struggles with destiny."
+            }
+          ],
+          "moon_neptune_conjunction_to_mean_node": {
+            "aspect": "Moon and Neptune conjunct Mean Node",
+            "planets": ["Moon (10°14' Sag)", "Neptune (9°23' Sag)", "Mean Node (22°38' Sag)"],
+            "orbs": ["Moon-Node: 12°24'", "Neptune-Node: 13°15'"],
+            "interpretation": "Emotional and spiritual connection to karmic communication patterns."
+          }
+        }
+      }
+    },
+
+    "heliacal_stars_parans_updated": {
+      "note": "Based on corrected Sagittarius Moon and Neptune positions",
+      "significant_star_connections": [
+        {
+          "planet": "Moon (Sagittarius)",
+          "likely_star_associations": [
+            "Nunki (σ Sagittarii) - star of religious devotion",
+            "Kaus Borealis (λ Sagittarii) - star of aspiration",
+            "Ascella (ζ Sagittarii) - star of protection"
+          ],
+          "interpretation": "Moon in Sagittarius likely connected to stars of aspiration, religious feeling, and protection in communication."
+        },
+        {
+          "planet": "Neptune (Sagittarius)",
+          "likely_star_associations": [
+            "Nunki (σ Sagittarii) - spiritual devotion",
+            "Kaus Australis (ε Sagittarii) - highest success",
+            "Albaldah (π Sagittarii) - good fortune"
+          ],
+          "interpretation": "Neptune in Sagittarius connected to stars of spiritual aspiration and visionary expansion."
+        },
+        {
+          "planet": "Mean Node (Sagittarius)",
+          "likely_star_associations": [
+            "Kaus Media (δ Sagittarii) - the archer's bow",
+            "Alnasl (γ Sagittarii) - the arrow's point"
+          ],
+          "interpretation": "Node in Sagittarius connected to stars of aim, direction, and philosophical pursuit."
+        }
+      ]
+    },
+
+    "integrative_analysis_with_corrections": {
+      "corrected_placements_summary": {
+        "moon_neptune_mean_node_stellium": {
+          "planets": ["Moon", "Neptune", "Mean Node"],
+          "sign": "Sagittarius",
+          "house": 3,
+          "interpretation": "Strong emphasis on spiritual communication, philosophical learning, and intuitive teaching. Karmic connection to expansive thinking."
+        },
+        "venus_jupiter_conjunction": {
+          "planets": ["Venus", "Jupiter"],
+          "sign": "Pisces",
+          "house": 5,
+          "interpretation": "Abundant artistic creativity, spiritual romance, generous self-expression. Strong creative and compassionate energies."
+        },
+        "mars_saturn_conjunction": {
+          "planets": ["Mars", "Saturn"],
+          "sign": "Gemini",
+          "house": 9,
+          "interpretation": "Disciplined intellectual pursuit, structured belief systems, responsible teaching. Controlled mental energy."
+        }
+      },
+
+      "corrected_element_balance": {
+        "fire": ["Sun (Aries)", "Moon (Sagittarius)", "Mean Node (Sagittarius)"],
+        "earth": [],
+        "air": ["Mars (Gemini)", "Saturn (Gemini)", "Uranus (Libra)", "Pluto (Libra)"],
+        "water": ["Mercury (Pisces)", "Venus (Pisces)", "Jupiter (Pisces)", "Neptune (Sagittarius)", "True Node (Scorpio)"],
+        "counts": {
+          "fire": 3,
+          "earth": 0,
+          "air": 4,
+          "water": 5
+        },
+        "interpretation": "Strong water emphasis (emotion, intuition) with supporting fire (inspiration, action) and air (intellect, communication). Lack of earth suggests potential challenges with practicality, stability, and material matters."
+      },
+
+      "corrected_mode_balance": {
+        "cardinal": ["Sun (Aries)", "Uranus (Libra)", "Pluto (Libra)"],
+        "fixed": [],
+        "mutable": ["Moon (Sagittarius)", "Mercury (Pisces)", "Venus (Pisces)", "Mars (Gemini)", "Jupiter (Pisces)", "Saturn (Gemini)", "Neptune (Sagittarius)", "Mean Node (Sagittarius)", "True Node (Scorpio)"],
+        "counts": {
+          "cardinal": 3,
+          "fixed": 0,
+          "mutable": 9
+        },
+        "interpretation": "Extreme mutable emphasis - adaptability, flexibility, changeability. Potential for lack of focus or difficulty with sustained effort. Strong capacity for learning and adjustment."
+      },
+
+      "life_themes_with_corrections": {
+        "primary_theme": "Spiritual Communication & Learning",
+        "supporting_themes": [
+          "Creative Self-Expression",
+          "Philosophical Exploration",
+          "Relationship Transformation"
+        ],
+        "challenges": [
+          "Practical Grounding (no earth planets)",
+          "Sustained Focus (extreme mutable emphasis)",
+          "Power Dynamics in Hidden Areas (Pluto 12th)"
+        ],
+        "strengths": [
+          "Intuitive Intelligence (water emphasis with mutable adaptability)",
+          "Artistic Vision (Venus-Jupiter in Pisces)",
+          "Philosophical Depth (Mars-Saturn in Gemini 9th)"
+        ]
+      }
+    },
+
+    "progressions_updated": {
+      "note": "Progressions remain valid as they're based on degrees, not zodiac signs",
+      "key_progression_periods": {
+        "current_2025": {
+          "solar_arc": "Sun at 20°41' + 51° = 11°41' Gemini (directed position)",
+          "secondary_progression": "Approx. 51° from natal (1° per year)",
+          "significant_directions": [
+            "Mars to Mercury (May 2025) - assertive communication",
+            "Neptune to Mercury (May 2025) - inspired thinking"
+          ]
+        },
+        "upcoming_2036": {
+          "age": 62,
+          "event": "Planetary returns",
+          "significance": "Major life review, completion of first Saturn return cycle"
+        }
+      }
+    },
+
+    "final_summary": {
+      "corrected_chart_highlights": {
+        "ascendant": "Libra 10°49' - diplomatic, relationship-oriented approach",
+        "sun": "Aries 20°41' in 7th - assertive identity in partnerships",
+        "moon": "Sagittarius 10°14' in 3rd - optimistic emotional communication",
+        "mercury": "Pisces 28°55' in 6th - intuitive work mentality",
+        "venus_jupiter": "Pisces 4°25'/7°27' in 5th - abundant creative compassion",
+        "mars_saturn": "Gemini 24°26'/29°23' in 9th - disciplined intellectual pursuit",
+        "uranus": "Libra 25°58' in 1st - unconventional self-expression",
+        "neptune": "Sagittarius 9°23' in 3rd - spiritual communication",
+        "pluto": "Libra 5°03' in 12th - hidden relationship transformation",
+        "mean_node": "Sagittarius 22°38' in 3rd - karmic teaching/learning"
+      },
+      "key_aspect_patterns": {
+        "conjunctions": [
+          "Moon-Neptune (0°51') - emotional spirituality",
+          "Venus-Jupiter (3°02') - abundant love/creativity",
+          "Mars-Saturn (4°54') - disciplined action",
+          "Jupiter-Neptune (1°38') - spiritual expansion"
+        ],
+        "trines": [
+          "Sun-Moon (1°17') - emotional-identity harmony",
+          "Mercury-Venus (1°45') - loving communication",
+          "Pluto-True Node (0°45') - transformative destiny"
+        ],
+        "squares": [
+          "Moon-Mercury (3°45') - emotional-mental tension",
+          "Venus-Mars (5°17') - love-action conflict"
+        ]
+      },
+      "evolutionary_focus": {
+        "north_node_taurus_9th": "Developing practical philosophy, stable beliefs, sensual appreciation of knowledge",
+        "south_node_scorpio_3rd": "Releasing intense communication, power struggles in learning, obsessive curiosity"
+      }
+    }
+  }
+}

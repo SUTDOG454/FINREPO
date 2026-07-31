@@ -1,0 +1,849 @@
+{
+  "metadata": {
+    "title": "Unified Astrology Knowledge Base & Client Report for Jimmy",
+    "version": "6.0",
+    "description": "Complete synthesis of all astrological data: master knowledge base (planets, signs, houses, aspects, asteroids, fixed stars, Uranian planets, centaurs, TNOs, Magi Astrology, etc.) and client Jimmy's full natal chart interpretation, progressions, transits, harmonics, declinations, and Magi insights, plus 2025-2026 calendar events.",
+    "date_created": "2025-04-27",
+    "sources": [
+      "Empress Atlantis Deity Asteroid List",
+      "Magi Astrology Concepts PDF",
+      "Magi Astrology Aspects PDF",
+      "Traditional & Modern Astrology",
+      "Uranian/Hamburg School",
+      "Centaur and TNO research",
+      "Client-provided birth data and corrections",
+      "Astrodienst PDFs (declinations, solar arcs, fixed stars)",
+      "Google Calendar astrological events 2025-2026"
+    ]
+  },
+  "master_knowledge_base": {
+    "ontology": {
+      "classes": [
+        { "class": "CelestialBody", "subclasses": ["Planet", "DwarfPlanet", "Asteroid", "Centaur", "TNO", "FixedStar", "HypotheticalPlanet"] },
+        { "class": "Planet", "subclasses": ["PersonalPlanet", "SocialPlanet", "TranspersonalPlanet", "UranianPlanet"] },
+        { "class": "Point", "subclasses": ["SensitivePoint", "ArabicPart", "LunarNode", "Vertex", "Midpoint"] },
+        { "class": "Division", "subclasses": ["Sign", "House", "Decan", "Duad", "Nakshatra"] },
+        { "class": "Relationship", "subclasses": ["Aspect", "AspectPattern", "Transit", "Progression", "SynastryLink"] },
+        { "class": "Timing", "subclasses": ["LunarPhase", "Eclipse", "SarosCycle", "CinderellaTime"] }
+      ],
+      "relationships": [
+        { "subject": "Planet", "predicate": "occupies", "object": "Sign" },
+        { "subject": "Planet", "predicate": "rules", "object": "Sign" },
+        { "subject": "House", "predicate": "cusp", "object": "Sign" },
+        { "subject": "Planet", "predicate": "forms", "object": "Aspect" },
+        { "subject": "Aspect", "predicate": "occurs between", "object": "Planet" },
+        { "subject": "Transit", "predicate": "activates", "object": "NatalPlanet" },
+        { "subject": "Progression", "predicate": "unfolds", "object": "NatalChart" },
+        { "subject": "FixedStar", "predicate": "conjunct", "object": "Planet" },
+        { "subject": "UranianPlanet", "predicate": "represents", "object": "CollectiveArchetype" },
+        { "subject": "MagiQuad", "predicate": "indicates", "object": "SpecialTalent" },
+        { "subject": "RomanticSuperLinkage", "predicate": "predicts", "object": "Marriage" },
+        { "subject": "HeartbreakClash", "predicate": "causes", "object": "Heartbreak" },
+        { "subject": "CinderellaTransit", "predicate": "opens", "object": "CinderellaGateway" }
+      ]
+    },
+    "core_planets": [
+      { "name": "Sun", "type": "Personal", "rulership": "Leo", "keywords": ["identity", "ego", "vitality", "life purpose"] },
+      { "name": "Moon", "type": "Personal", "rulership": "Cancer", "keywords": ["emotions", "instincts", "security", "mother"] },
+      { "name": "Mercury", "type": "Personal", "rulership": "Gemini, Virgo", "keywords": ["communication", "intellect", "learning"] },
+      { "name": "Venus", "type": "Personal", "rulership": "Taurus, Libra", "keywords": ["love", "beauty", "values", "attraction"] },
+      { "name": "Mars", "type": "Personal", "rulership": "Aries", "keywords": ["action", "desire", "aggression", "courage"] },
+      { "name": "Jupiter", "type": "Social", "rulership": "Sagittarius", "keywords": ["expansion", "luck", "optimism", "philosophy"] },
+      { "name": "Saturn", "type": "Social", "rulership": "Capricorn", "keywords": ["structure", "discipline", "responsibility", "karma"] },
+      { "name": "Uranus", "type": "Transpersonal", "rulership": "Aquarius", "keywords": ["revolution", "freedom", "innovation", "awakening"] },
+      { "name": "Neptune", "type": "Transpersonal", "rulership": "Pisces", "keywords": ["illusion", "dreams", "spirituality", "compassion"] },
+      { "name": "Pluto", "type": "Transpersonal", "rulership": "Scorpio", "keywords": ["power", "transformation", "death", "rebirth"] }
+    ],
+    "signs_detailed": [
+      { "name": "Aries", "element": "Fire", "modality": "Cardinal", "rulers": ["Mars"], "keywords": ["initiative", "action", "courage", "assertiveness", "independence", "pioneering"], "detailed_meaning": "Aries energy is pure, unrefined life force. It is the spark of initiation, the desire to be first, and the courage to act. It's direct, enthusiastic, and self-focused, concerned with personal desires and the thrill of the new. Its shadow is impatience and a tendency to start things without finishing them." },
+      { "name": "Taurus", "element": "Earth", "modality": "Fixed", "rulers": ["Venus"], "keywords": ["stability", "security", "sensuality", "possessions", "money", "beauty", "patience"], "detailed_meaning": "Taurus energy seeks to build a secure, comfortable, and beautiful life through tangible means. It is grounded, patient, and deeply connected to the physical senses—touch, taste, and sound. It values what is real and enduring. Its shadow is stubbornness, rigidity, and possessiveness." },
+      { "name": "Gemini", "element": "Air", "modality": "Mutable", "rulers": ["Mercury"], "keywords": ["communication", "curiosity", "intellect", "adaptability", "variety", "wit"], "detailed_meaning": "Gemini energy is the mind in motion. It seeks to gather, process, and disseminate information. It is curious, adaptable, and thrives on mental stimulation and social variety. It connects people and ideas. Its shadow is superficiality, restlessness, and inconsistency." },
+      { "name": "Cancer", "element": "Water", "modality": "Cardinal", "rulers": ["Moon"], "keywords": ["nurturing", "emotion", "security", "home", "family", "sensitivity", "protection"], "detailed_meaning": "Cancer energy is deeply emotional, sensitive, and protective. It is driven by the need for security, to nurture, and to be nurtured. It is connected to home, family, and the past, with a strong intuitive and memory-based nature. Its shadow is moodiness, clinginess, and over-sensitivity." },
+      { "name": "Leo", "element": "Fire", "modality": "Fixed", "rulers": ["Sun"], "keywords": ["creativity", "self-expression", "drama", "pride", "loyalty", "generosity", "leadership"], "detailed_meaning": "Leo energy seeks to express its unique, creative self in a grand and authentic way. It desires recognition, appreciation, and to be at the center of its own 'kingdom.' It is loyal, generous, and warm-hearted, fueled by a need to love and be loved. Its shadow is arrogance and a need for constant validation." },
+      { "name": "Virgo", "element": "Earth", "modality": "Mutable", "rulers": ["Mercury"], "keywords": ["analysis", "service", "perfection", "health", "routine", "criticism", "efficiency"], "detailed_meaning": "Virgo energy seeks to improve, refine, and make things useful. It is analytical, detail-oriented, and has a strong desire to be of service. It strives for perfection in work and health, aiming for purity of function. Its shadow is criticism (of self and others), worry, and nitpicking." },
+      { "name": "Libra", "element": "Air", "modality": "Cardinal", "rulers": ["Venus"], "keywords": ["balance", "partnership", "harmony", "beauty", "justice", "diplomacy", "art"], "detailed_meaning": "Libra energy seeks to create balance, harmony, and beauty in all things. It is the sign of partnership, driven by a need for relatedness and fair play. It has a refined aesthetic sense and excels at diplomacy. Its shadow is indecisiveness, codependency, and avoiding conflict at all costs." },
+      { "name": "Scorpio", "element": "Water", "modality": "Fixed", "rulers": ["Pluto", "Mars"], "keywords": ["intensity", "passion", "power", "transformation", "sex", "death/rebirth", "secrecy"], "detailed_meaning": "Scorpio energy seeks depth, truth, and transformation. It is not interested in the superficial; it must penetrate to the core. It is passionate, powerful, and deals with the cycles of life, death, and rebirth—both literal and psychological. Its shadow is jealousy, manipulation, and a desire for obsessive control." },
+      { "name": "Sagittarius", "element": "Fire", "modality": "Mutable", "rulers": ["Jupiter"], "keywords": ["expansion", "freedom", "adventure", "philosophy", "truth", "optimism", "higher learning"], "detailed_meaning": "Sagittarius energy is driven by the search for meaning and truth. It needs freedom to explore—both physically through travel and mentally through philosophy and education. It is optimistic, faith-filled, and loves to share its wisdom. Its shadow is being preachy, tactless, or making promises it can't keep." },
+      { "name": "Capricorn", "element": "Earth", "modality": "Cardinal", "rulers": ["Saturn"], "keywords": ["ambition", "discipline", "responsibility", "structure", "status", "tradition", "achievement"], "detailed_meaning": "Capricorn energy is driven to build lasting structures and achieve mastery in the material world. It is ambitious, disciplined, and respects tradition and authority. It understands that success comes through hard work and long-term strategy. Its shadow is coldness, workaholism, and a fear of failure." },
+      { "name": "Aquarius", "element": "Air", "modality": "Fixed", "rulers": ["Uranus", "Saturn"], "keywords": ["innovation", "rebellion", "humanity", "progress", "individuality", "groups", "futurism"], "detailed_meaning": "Aquarius energy is forward-thinking, unconventional, and concerned with the collective. It values individuality and fights for the freedom of the group. It is the innovator and revolutionary, detached enough to see the bigger picture. Its shadow is aloofness, rebelliousness for its own sake, and emotional detachment." },
+      { "name": "Pisces", "element": "Water", "modality": "Mutable", "rulers": ["Neptune", "Jupiter"], "keywords": ["spirituality", "compassion", "dreams", "illusion", "transcendence", "art", "intuition"], "detailed_meaning": "Pisces energy is the most sensitive and permeable of all signs. It seeks to transcend the material world and experience unity with the divine. It is compassionate, artistic, and deeply intuitive, feeling the joys and sorrows of the world. Its shadow is a tendency toward confusion, victimhood, and escapism through fantasy or substances." }
+    ],
+    "houses_detailed": [
+      { "number": 1, "name": "House of Self", "natural_ruler": "Aries", "keywords": ["identity", "personality", "appearance", "first impressions", "body", "approach"], "detailed_meaning": "This is the 'house of you.' It represents your core identity, your physical body, and the personality you project to the world. The Ascendant (or Rising Sign) is the cusp of this house and sets the tone for your entire life." },
+      { "number": 2, "name": "House of Value", "natural_ruler": "Taurus", "keywords": ["money", "possessions", "personal resources", "values", "self-worth", "talents"], "detailed_meaning": "This house governs everything you value, starting with your own self-worth. It rules your personal finances, your possessions, and your innate talents—the resources you use to sustain yourself." },
+      { "number": 3, "name": "House of Communication", "natural_ruler": "Gemini", "keywords": ["communication", "siblings", "neighbors", "early education", "short trips"], "detailed_meaning": "This house governs your immediate environment. It rules how you think and communicate, your siblings and neighbors, your early schooling, and all forms of short-distance travel and local exploration." },
+      { "number": 4, "name": "House of Home and Family", "natural_ruler": "Cancer", "keywords": ["home", "family", "roots", "ancestry", "childhood", "foundation"], "detailed_meaning": "This house is about your private life and where you come from. It rules your family, your home environment, your ancestry, and your deepest sense of security. It's the foundation upon which you build your life and represents your most vulnerable, private self." },
+      { "number": 5, "name": "House of Pleasure and Creation", "natural_ruler": "Leo", "keywords": ["creativity", "romance", "pleasure", "children", "hobbies", "self-expression"], "detailed_meaning": "This is the house of joy. It rules creative pursuits, romance (as a game or pleasure), hobbies, and anything you do for pure fun. It also governs children, gambling, and the simple pleasure of expressing yourself." },
+      { "number": 6, "name": "House of Health and Service", "natural_ruler": "Virgo", "keywords": ["health", "daily routine", "work", "service", "pets", "habits"], "detailed_meaning": "This house is about the practical details of daily life. It rules your job (as daily tasks, not career), your health and wellness routines, your pets, and your sense of duty and service. It's about creating order and being useful." },
+      { "number": 7, "name": "House of Partnership", "natural_ruler": "Libra", "keywords": ["marriage", "partnership", "business relationships", "contracts", "open enemies"], "detailed_meaning": "This is the house of 'significant others.' It governs all one-on-one relationships, including spouses, business partners, and close collaborators. It also represents the traits you disown in yourself but often see and attract in others (your 'open enemies')." },
+      { "number": 8, "name": "House of Shared Resources and Transformation", "natural_ruler": "Scorpio", "keywords": ["shared resources", "sex", "death", "rebirth", "taxes", "inheritance", "psychology"], "detailed_meaning": "This house deals with intense, transformative topics. It rules shared finances (loans, taxes, inheritance), deep psychological bonds, sexuality, and cycles of death and rebirth (both literal and metaphorical). It's about merging with others and being transformed in the process." },
+      { "number": 9, "name": "House of Philosophy and Higher Learning", "natural_ruler": "Sagittarius", "keywords": ["higher education", "travel", "philosophy", "religion", "law", "publishing"], "detailed_meaning": "This house is the opposite of the 3rd. It's about expanding your mind beyond the immediate. It rules long-distance travel, higher education, philosophy, religion, and your search for the meaning of life." },
+      { "number": 10, "name": "House of Career and Public Status", "natural_ruler": "Capricorn", "keywords": ["career", "reputation", "public image", "status", "authority", "legacy"], "detailed_meaning": "This is the most public part of your chart. It represents your career, your reputation, and how you are known in the world. It's about your ambitions, your achievements, and the legacy you wish to leave behind. The Midheaven (MC) is the cusp of this house." },
+      { "number": 11, "name": "House of Hopes and Friends", "natural_ruler": "Aquarius", "keywords": ["friends", "groups", "communities", "hopes", "wishes", "goals", "humanity"], "detailed_meaning": "This house moves from the individual to the collective. It rules your friends, your social circles, and your involvement in groups and communities. It also represents your long-term hopes, dreams, and aspirations for the future." },
+      { "number": 12, "name": "House of the Subconscious and Endings", "natural_ruler": "Pisces", "keywords": ["subconscious", "secrets", "solitude", "institutions", "hidden enemies", "karma", "spirituality"], "detailed_meaning": "This is the most mysterious house. It represents everything that is hidden from view—the subconscious mind, secrets, self-undoing, and karma. It rules solitude, retreat, institutions (like hospitals or prisons), spirituality, and the connection to the collective unconscious." }
+    ],
+    "aspects_detailed": {
+      "major": [
+        { "name": "Conjunction", "angle": 0, "nature": "neutral", "keywords": ["fusion", "blending", "emphasis", "identity", "new beginnings"], "detailed_meaning": "The energies of the two planets are fused together and operate as a single unit. This greatly amplifies the energy of the involved planets and the area of life (house) they are in. If the planets are compatible (e.g., Sun and Jupiter), it's very beneficial. If they are incompatible (e.g., Saturn and Mars), it can create a constant internal conflict." },
+        { "name": "Sextile", "angle": 60, "nature": "soft", "keywords": ["opportunity", "ease", "potential", "talent", "cooperation", "stimulation"], "detailed_meaning": "A harmonious and cooperative flow of energy between planets. It represents natural talents and easy opportunities. However, the energy is potential that must be consciously acted upon; it doesn't happen automatically. It provides a supportive background influence." },
+        { "name": "Square", "angle": 90, "nature": "hard", "keywords": ["tension", "challenge", "conflict", "friction", "motivation", "growth", "action"], "detailed_meaning": "The planets are in a state of dynamic tension, pushing against each other. This creates internal and external conflicts, obstacles, and frustrations. However, this friction is the primary engine for growth, development, and building character. It forces action and decision-making." },
+        { "name": "Trine", "angle": 120, "nature": "soft", "keywords": ["flow", "ease", "harmony", "talent", "luck", "grace", "natural ability"], "detailed_meaning": "A supremely easy and harmonious flow of energy. The planets support each other effortlessly. This indicates natural talent and areas of life where things come easily. The downside can be a tendency toward laziness or taking the talent for granted, as there is no pushing friction." },
+        { "name": "Opposition", "angle": 180, "nature": "hard", "keywords": ["polarity", "awareness", "projection", "tension", "relationship", "balance"], "detailed_meaning": "The planets are facing each other, creating a dynamic of polarity and awareness. This often plays out in relationships (attracting people who embody the other planet) or as an internal tug-of-war. The key is to integrate and balance the two opposing energies, not to let one 'win'." }
+      ],
+      "minor": [
+        { "name": "Semi-Sextile", "angle": 30, "nature": "soft", "keywords": ["adjustment", "slight opportunity", "micro-potential", "minor activity"], "detailed_meaning": "A minor aspect of slight convenience or a small opportunity. It requires adjustment and conscious effort to utilize, like a gentle nudge in a new direction." },
+        { "name": "Quincunx / Inconjunct", "angle": 150, "nature": "hard", "keywords": ["adjustment", "awkwardness", "incongruity", "health", "service", "refinement"], "detailed_meaning": "The planets have nothing in common (different element and modality). This creates a feeling of discomfort, awkwardness, and the need for constant adjustment. It's often related to health issues or situations that require refinement and service. The challenge is to integrate two seemingly incompatible energies." },
+        { "name": "Semi-Square", "angle": 45, "nature": "hard", "keywords": ["irritation", "minor friction", "restlessness", "agitation"], "detailed_meaning": "A milder version of the square. It creates a low-grade sense of irritation, restlessness, and minor annoyances that can motivate small but necessary adjustments." },
+        { "name": "Sesquiquadrate", "angle": 135, "nature": "hard", "keywords": ["tension", "crisis", "minor frustration", "obsessive adjustment"], "detailed_meaning": "Similar to the semi-square but with more intensity. It can indicate points of recurring crisis or frustration that stem from an earlier action (it's half of a 270° cycle). It often manifests as obsessive tweaking or adjusting of a situation." }
+      ],
+      "harmonic": [
+        { "name": "Quintile", "angle": 72, "keywords": ["creativity", "talent", "specialized skill", "genius", "the muse"], "detailed_meaning": "Reveals a unique, creative talent or a specialized intellectual gift. It represents the ability to create something new and original by fusing the energies of the two planets. It's the aspect of the 'creative genius' in a specific area." },
+        { "name": "Biquintile", "angle": 144, "keywords": ["creative expression", "manifestation of talent", "higher creativity"], "detailed_meaning": "Similar to the quintile but often seen as its more expressive or manifesting counterpart. It takes the creative talent of the quintile and brings it into a more concrete form of expression." },
+        { "name": "Septile", "angle": 51.4, "keywords": ["fate", "destiny", "karmic insight", "magical perception", "the unknown"], "detailed_meaning": "Considered 'karmic' or 'oracular' aspects. They connect to fate, destiny, and a sense of the magical or unseen world. They can indicate a fated quality to the relationship between the planets and point to soul-level lessons." }
+      ]
+    },
+    "deity_asteroids_full": [
+      { "number": 588, "name": "ACHILLES", "keywords": ["warrior", "strength", "vulnerability", "Achilles' heel", "rage", "pride", "tragic heroism"] },
+      { "number": 1996, "name": "ADAM", "keywords": ["first man", "primal innocence", "beginnings", "temptation", "the fall", "masculinity"] },
+      { "number": 145, "name": "ADIONA", "keywords": ["safe passage", "journeys", "harbors", "protection"] },
+      { "number": 2101, "name": "ADONIS", "keywords": ["divine beauty", "youth", "desire", "dying & reborn god"] },
+      { "number": 1027, "name": "AESCULAPIA", "keywords": ["healing", "medicine", "physician's art", "wellness"] },
+      { "number": 4161, "name": "AMASIS", "keywords": ["Egyptian pharaoh", "legacy", "building projects", "diplomacy"] },
+      { "number": 5010, "name": "AMENEMHET", "keywords": ["Egyptian pharaoh", "dynasty", "founder", "establishing order"] },
+      { "number": 193, "name": "AMBROSIA", "keywords": ["food of the gods", "immortality", "divine nectar", "bliss"] },
+      { "number": 1221, "name": "AMOR", "keywords": ["pure love", "desire", "love at first sight", "heart's yearning"] },
+      { "number": 29, "name": "AMPHITRITE", "keywords": ["sea goddess", "hidden depths", "queenly power"] },
+      { "number": 3554, "name": "AMUN", "keywords": ["the hidden one", "creator god", "unseen force"] },
+      { "number": 965, "name": "ANGELICA", "keywords": ["angelic", "mercy", "healing", "virtuous savior"] },
+      { "number": 23323, "name": "ANNAND", "keywords": ["grace", "bounty", "modern personal name"] },
+      { "number": 12580, "name": "ANTONNINI", "keywords": ["modern personal name"] },
+      { "number": 1912, "name": "ANUBIS", "keywords": ["afterlife", "guide of souls", "embalming", "justice"] },
+      { "number": 1388, "name": "APHRODITE", "keywords": ["love", "beauty", "pleasure", "attraction"] },
+      { "number": 1862, "name": "APOLLO", "keywords": ["sun", "light", "reason", "prophecy", "music", "healing"] },
+      { "number": 6123, "name": "ARISTOTLE", "keywords": ["philosophy", "logic", "observation", "mentorship"] },
+      { "number": 105, "name": "ARTEMIS", "keywords": ["moon", "hunt", "wilderness", "independence", "protector"] },
+      { "number": 4581, "name": "ASCLEPIUS", "keywords": ["healing", "serpent", "resurrection", "medicine"] },
+      { "number": 2174, "name": "ASMODEUS", "keywords": ["demon of lust", "jealousy", "destructive desires"] },
+      { "number": 673, "name": "ASTARTE", "keywords": ["love", "war", "fertility", "powerful feminine"] },
+      { "number": 5, "name": "ASTRAEA", "keywords": ["justice", "innocence", "purity", "idealism", "lost paradise"] },
+      { "number": 881, "name": "ATHENA", "keywords": ["wisdom", "strategy", "just warfare", "crafts", "reason"] },
+      { "number": 2063, "name": "BACCHUS", "keywords": ["ecstasy", "wine", "liberation", "ritual madness", "theater"] },
+      { "number": 28, "name": "BELLONA", "keywords": ["war", "bloodshed", "battlefield", "chaos"] },
+      { "number": 101955, "name": "BENNU", "keywords": ["rebirth", "phoenix", "creation", "cyclical time"] },
+      { "number": 450, "name": "BRIGITTA", "keywords": ["fire", "inspiration", "healing", "smithcraft", "poetry"] },
+      { "number": 18458, "name": "CAESAR", "keywords": ["emperor", "power", "authority", "ambition", "legacy"] },
+      { "number": 22, "name": "CALLIOPE", "keywords": ["epic poetry", "eloquence", "inspired speech"] },
+      { "number": 2542, "name": "CALPURNIA", "keywords": ["dreams", "premonitions", "loyalty"] },
+      { "number": 1, "name": "CERES", "keywords": ["nurturing", "motherhood", "loss", "grief", "agriculture"] },
+      { "number": 19521, "name": "CHAOS", "keywords": ["void", "primordial state", "formless potential"] },
+      { "number": 4412, "name": "CHEPHREN", "keywords": ["Egyptian pharaoh", "pyramid builder", "monument", "legacy"] },
+      { "number": 34, "name": "CIRCE", "keywords": ["sorceress", "enchantment", "transformation", "powerful feminine magic"] },
+      { "number": 763, "name": "CUPIDO", "keywords": ["erotic love", "desire", "spark", "attraction"] },
+      { "number": 7209, "name": "CYRUS", "keywords": ["emperor", "tolerance", "liberator", "wise leadership"] },
+      { "number": 1108, "name": "DEMETER", "keywords": ["nurture", "mother", "grief", "seasons"] },
+      { "number": 157, "name": "DEJANIRA", "keywords": ["unintended destruction", "jealousy", "poisoned gift"] },
+      { "number": 78, "name": "DIANA", "keywords": ["hunt", "moon", "independence", "protector", "wild nature"] },
+      { "number": 106, "name": "DIONE", "keywords": ["divine feminine", "foundation", "source"] },
+      { "number": 3671, "name": "DIONYSUS", "keywords": ["ecstasy", "wine", "liberation", "chaos", "theater"] },
+      { "number": 471143, "name": "DZIEWANNA", "keywords": ["wild nature", "hunt", "independence"] },
+      { "number": 4415, "name": "ECHNATON", "keywords": ["heretic pharaoh", "monotheism", "radical change", "artistic revolution"] },
+      { "number": 130, "name": "ELEKTRA", "keywords": ["father devotion", "revenge", "familial trauma"] },
+      { "number": 62, "name": "ERATO", "keywords": ["love poetry", "lyrical", "erotic verse"] },
+      { "number": 52, "name": "EUROPA", "keywords": ["abduction", "civilization", "crossing boundaries"] },
+      { "number": 894, "name": "ERDA", "keywords": ["earth", "prophecy", "nature's wisdom"] },
+      { "number": 136199, "name": "ERIS", "keywords": ["discord", "strife", "chaos", "awakening", "truth-telling"] },
+      { "number": 433, "name": "EROS", "keywords": ["primal desire", "creative force", "passion", "attraction"] },
+      { "number": 27, "name": "EUTERPE", "keywords": ["music", "joy", "delight"] },
+      { "number": 5261, "name": "EUREKA", "keywords": ["discovery", "insight", "breakthrough"] },
+      { "number": 164, "name": "EVA", "keywords": ["first woman", "curiosity", "temptation", "mother of all living"] },
+      { "number": 9499, "name": "EXCALIBUR", "keywords": ["rightful sovereignty", "divine right", "power with responsibility"] },
+      { "number": 408, "name": "FAMA", "keywords": ["rumor", "gossip", "reputation", "fame"] },
+      { "number": 8, "name": "FLORA", "keywords": ["flowers", "spring", "fertility", "blossoming"] },
+      { "number": 19, "name": "FORTUNA", "keywords": ["luck", "chance", "wheel of fortune", "prosperity"] },
+      { "number": 76, "name": "FREIA", "keywords": ["love", "beauty", "war", "magic", "independent feminine"] },
+      { "number": 77, "name": "FRIGGA", "keywords": ["marriage", "prophecy", "destiny", "mother"] },
+      { "number": 355, "name": "GABRIELLA", "keywords": ["divine messages", "annunciation", "communication"] },
+      { "number": 1184, "name": "GAEA", "keywords": ["earth", "primal mother", "nature"] },
+      { "number": 2415, "name": "GANESH", "keywords": ["remover of obstacles", "wisdom", "beginnings", "patron of arts"] },
+      { "number": 1237, "name": "GENEVIEVE", "keywords": ["prayer", "piety", "protection", "faith"] },
+      { "number": 1812, "name": "GILGAMESH", "keywords": ["heroic quest", "immortality", "friendship", "mortality"] },
+      { "number": 2483, "name": "GUINEVERE", "keywords": ["love", "beauty", "betrayal", "desire vs duty"] },
+      { "number": 40, "name": "HARMONIA", "keywords": ["harmony", "concord", "balance"] },
+      { "number": 2340, "name": "HATHOR", "keywords": ["love", "music", "joy", "motherhood"] },
+      { "number": 2436, "name": "HATSHEPSUT", "keywords": ["female pharaoh", "legacy", "building", "authority"] },
+      { "number": 136108, "name": "HAUMEA", "keywords": ["fertility", "childbirth", "manifestation", "indigenous wisdom"] },
+      { "number": "H41", "name": "HADES", "keywords": ["underworld", "subconscious", "hidden truths", "transformation"] },
+      { "number": 6, "name": "HEBE", "keywords": ["youth", "cupbearer", "vitality"] },
+      { "number": 100, "name": "HEKATE", "keywords": ["crossroads", "magic", "witchcraft", "guardian of thresholds"] },
+      { "number": 2212, "name": "HEPHAISTOS", "keywords": ["blacksmith", "craftsmanship", "fire", "creativity from hardship"] },
+      { "number": 103, "name": "HERA", "keywords": ["marriage", "commitment", "jealousy", "power dynamics"] },
+      { "number": 5143, "name": "HERCULES", "keywords": ["strength", "labors", "hero", "overcoming challenges"] },
+      { "number": 69230, "name": "HERMES", "keywords": ["messenger", "communication", "travel", "cunning", "guide of souls"] },
+      { "number": 46, "name": "HESTIA", "keywords": ["hearth", "home", "sacred flame", "focus"] },
+      { "number": 10295, "name": "HIPPOLYTA", "keywords": ["Amazon queen", "warrior", "powerful feminine"] },
+      { "number": 2938, "name": "HOPI", "keywords": ["peace", "prophecy", "balance with nature"] },
+      { "number": 1924, "name": "HORUS", "keywords": ["kingship", "sky", "rightful heir", "conscious mind"] },
+      { "number": 2435, "name": "HOREMHEB", "keywords": ["restorer of order", "military leader", "tradition"] },
+      { "number": 10, "name": "HYGEIA", "keywords": ["health", "cleanliness", "preventive medicine"] },
+      { "number": 14827, "name": "HYPNOS", "keywords": ["sleep", "dreams", "unconscious", "rest"] },
+      { "number": 1566, "name": "ICARUS", "keywords": ["hubris", "ambition", "the fall", "warning"] },
+      { "number": 1813, "name": "IMHOTEP", "keywords": ["polymath", "healer", "sage", "architect"] },
+      { "number": 3497, "name": "INNANEN", "keywords": ["astronomy", "discovery"] },
+      { "number": 7, "name": "IRIS", "keywords": ["rainbow", "messenger", "connection"] },
+      { "number": 14, "name": "IRENE", "keywords": ["peace", "tranquility", "harmony"] },
+      { "number": 42, "name": "ISIS", "keywords": ["magic", "devotion", "resurrection", "empowered feminine"] },
+      { "number": 7088, "name": "ISHTAR", "keywords": ["love", "war", "fertility", "descent into underworld"] },
+      { "number": 211, "name": "ISOLDE", "keywords": ["tragic love", "fated romance", "love potion"] },
+      { "number": 3, "name": "JUNO", "keywords": ["marriage", "partnership", "commitment", "betrayal"] },
+      { "number": 4227, "name": "KAALI", "keywords": ["Finnish goddess", "death", "underworld", "end of cycle"] },
+      { "number": 114, "name": "KASSANDRA", "keywords": ["prophecy", "truth", "disbelieved", "warning"] },
+      { "number": 22, "name": "KALLIOPE", "keywords": ["epic poetry", "eloquence", "heroic verse"] },
+      { "number": 2305, "name": "KING", "keywords": ["sovereignty", "leadership", "authority"] },
+      { "number": 216, "name": "KLEOPATRA", "keywords": ["allure", "intelligence", "power", "dramatic life"] },
+      { "number": 22533, "name": "KRISHNA", "keywords": ["divine love", "joy", "compassion", "teacher"] },
+      { "number": 3362, "name": "KHUFU", "keywords": ["pyramid builder", "monument", "immense ambition"] },
+      { "number": 2832, "name": "LADA", "keywords": ["love", "beauty", "harmony", "summer"] },
+      { "number": 35, "name": "LEUKOTHEA", "keywords": ["sea goddess", "rescue", "transformation", "mercy"] },
+      { "number": 1181, "name": "LILITH", "keywords": ["dark feminine", "independence", "rage", "taboo", "wild nature"] },
+      { "number": 4862, "name": "LOKE", "keywords": ["trickster", "chaos", "catalyst", "boundary-crossing"] },
+      { "number": 1930, "name": "LUCIFER", "keywords": ["light-bringer", "pride", "rebellion", "enlightenment"] },
+      { "number": 66, "name": "MAJA", "keywords": ["nurturer", "mother", "illusion (maya)"] },
+      { "number": 2779, "name": "MARY", "keywords": ["divine motherhood", "purity", "compassion", "faith"] },
+      { "number": 318, "name": "MAGDELENA", "keywords": ["devotion", "redemption", "witness", "love"] },
+      { "number": 4568, "name": "MENKAURE", "keywords": ["pharaoh", "pyramid builder", "legacy"] },
+      { "number": 2598, "name": "MERLIN", "keywords": ["wizard", "magic", "prophecy", "advisor"] },
+      { "number": 212, "name": "MEDEA", "keywords": ["sorceress", "revenge", "betrayal", "powerful magic"] },
+      { "number": 149, "name": "MEDUSA", "keywords": ["rage", "victimization", "petrifying gaze", "monstrous feminine"] },
+      { "number": 18, "name": "MELPOMENE", "keywords": ["tragedy", "song", "drama"] },
+      { "number": 1348, "name": "MICHAEL", "keywords": ["archangel", "protection", "strength", "justice"] },
+      { "number": 9395, "name": "ST MICHAEL", "keywords": ["divine protection", "justice"] },
+      { "number": 1981, "name": "MIDAS", "keywords": ["golden touch", "greed", "consequences", "value"] },
+      { "number": 93, "name": "MINERVA", "keywords": ["wisdom", "strategy", "crafts"] },
+      { "number": 57, "name": "MNEMOSYNE", "keywords": ["memory", "remembrance", "mother of muses"] },
+      { "number": 638, "name": "MOIRA", "keywords": ["fate", "destiny", "allotment", "inevitability"] },
+      { "number": 4413, "name": "MYCERINOS", "keywords": ["pharaoh", "pyramid builder"] },
+      { "number": 3688, "name": "NAVAJO", "keywords": ["Native American", "resilience", "land connection"] },
+      { "number": 3199, "name": "NEFERTITI", "keywords": ["beauty", "power", "mystery", "queen"] },
+      { "number": 1122, "name": "NEITH", "keywords": ["war", "hunt", "weaving", "creation"] },
+      { "number": 287, "name": "NEPHTHYS", "keywords": ["mourning", "death", "protector of dead"] },
+      { "number": "H60", "name": "NIBIRU", "keywords": ["crossing", "disruption", "systemic shift"] },
+      { "number": 875, "name": "NYMPHE", "keywords": ["nature spirits", "beauty", "place"] },
+      { "number": 3989, "name": "ODIN", "keywords": ["wisdom", "war", "poetry", "runes", "magic"] },
+      { "number": 1143, "name": "ODYSSEUS", "keywords": ["cunning", "journey", "endurance", "homecoming"] },
+      { "number": 171, "name": "OPHELIA", "keywords": ["innocence", "madness", "victim"] },
+      { "number": 90482, "name": "ORCUS", "keywords": ["underworld", "punisher of oaths", "consequences"] },
+      { "number": 3361, "name": "ORPHEUS", "keywords": ["music", "descent", "loss", "looking back"] },
+      { "number": 1923, "name": "OSIRIS", "keywords": ["afterlife", "resurrection", "fertility", "cycles"] },
+      { "number": 343, "name": "OSTARA", "keywords": ["dawn", "spring", "fertility", "rebirth"] },
+      { "number": 9602, "name": "OYA", "keywords": ["storms", "transformation", "wind", "change"] },
+      { "number": 2, "name": "PALLAS", "keywords": ["wisdom", "strategy", "pattern recognition"] },
+      { "number": 4450, "name": "PAN", "keywords": ["wild", "nature", "panic", "sexuality", "music"] },
+      { "number": 2878, "name": "PANACA", "keywords": ["modern name", "unknown"] },
+      { "number": 55, "name": "PANDORA", "keywords": ["curiosity", "hope", "evils", "unforeseen consequences"] },
+      { "number": 2847, "name": "PARVATI", "keywords": ["love", "devotion", "fertility", "nurturing"] },
+      { "number": 2202, "name": "PELE", "keywords": ["volcano", "fire", "creation", "destruction", "passion"] },
+      { "number": 201, "name": "PENELOPE", "keywords": ["fidelity", "patience", "waiting", "loyalty"] },
+      { "number": 271, "name": "PENTHESILEA", "keywords": ["Amazon", "warrior", "tragic combat"] },
+      { "number": 399, "name": "PERSEPHONE", "keywords": ["underworld", "abduction", "duality", "cycles"] },
+      { "number": 4250, "name": "PERUN", "keywords": ["thunder", "lightning", "power", "law"] },
+      { "number": 3200, "name": "PHAETHON", "keywords": ["hubris", "overreaching", "the fall"] },
+      { "number": 5451, "name": "PLATO", "keywords": ["philosophy", "idealism", "higher truth"] },
+      { "number": 33, "name": "POLYHYMNIA", "keywords": ["sacred poetry", "hymns", "meditation"] },
+      { "number": 4341, "name": "POSEIDON", "keywords": ["sea", "earthquakes", "emotions", "unconscious"] },
+      { "number": 1809, "name": "PROMETHEUS", "keywords": ["fire", "rebellion", "progress", "suffering"] },
+      { "number": 5011, "name": "PTAH", "keywords": ["creator", "craftsmanship", "speech", "thought"] },
+      { "number": 16, "name": "PSYCHE", "keywords": ["soul", "journey", "trials", "self-discovery"] },
+      { "number": 432, "name": "PYTHIA", "keywords": ["oracle", "prophecy", "channel"] },
+      { "number": 1915, "name": "QUETZALCOATL", "keywords": ["wind", "wisdom", "knowledge", "feathered serpent"] },
+      { "number": 5457, "name": "QUEEN", "keywords": ["sovereignty", "feminine power", "authority"] },
+      { "number": 2100, "name": "RA", "keywords": ["sun", "creation", "life", "king of gods"] },
+      { "number": 55753, "name": "RAMA", "keywords": ["righteousness", "duty", "heroism", "ideal king"] },
+      { "number": 4416, "name": "RAMSES", "keywords": ["power", "building", "legacy", "great king"] },
+      { "number": 708, "name": "RAPHAEL", "keywords": ["healing", "travel", "guidance", "divine physician"] },
+      { "number": 16912, "name": "RHIANNON", "keywords": ["horse", "endurance", "enchantment", "patience"] },
+      { "number": 12472, "name": "SAMADHI", "keywords": ["enlightenment", "oneness", "bliss", "meditation"] },
+      { "number": 80, "name": "SAPPHO", "keywords": ["poetry", "love between women", "emotion"] },
+      { "number": 562, "name": "SALOME", "keywords": ["seduction", "danger", "dance"] },
+      { "number": 9438, "name": "SATI", "keywords": ["devotion", "self-immolation", "honor"] },
+      { "number": 90377, "name": "SEDNA", "keywords": ["survival", "victimization", "shamanism", "isolation"] },
+      { "number": 5381, "name": "SEKMET", "keywords": ["war", "pestilence", "healing", "fierce power"] },
+      { "number": 584, "name": "SEMIRAMIS", "keywords": ["queen", "builder", "legendary power"] },
+      { "number": 4906, "name": "SENEFERU", "keywords": ["pharaoh", "pyramid builder", "innovation"] },
+      { "number": 4414, "name": "SESOSTRIS", "keywords": ["pharaoh", "expansion", "building"] },
+      { "number": 4484, "name": "SIF", "keywords": ["golden hair", "fertility", "earth"] },
+      { "number": 1196, "name": "SHEBA", "keywords": ["wisdom", "wealth", "journey", "test"] },
+      { "number": 1009, "name": "SIRENA", "keywords": ["siren", "enchantment", "lure", "temptation"] },
+      { "number": 244, "name": "SITA", "keywords": ["virtue", "purity", "devotion", "trial by fire"] },
+      { "number": 1170, "name": "SIVA", "keywords": ["destroyer", "transformer", "yogi", "cosmic dancer"] },
+      { "number": 140, "name": "SIWA", "keywords": ["oracle", "prophecy", "desert wisdom"] },
+      { "number": 1130, "name": "SKULD", "keywords": ["future", "fate", "weaving", "obligation"] },
+      { "number": 5450, "name": "SOCRATES", "keywords": ["philosophy", "questioning", "truth"] },
+      { "number": 10054, "name": "SOLOMIN", "keywords": ["wisdom", "Solomon-like"] },
+      { "number": 896, "name": "SPHYNX", "keywords": ["mystery", "riddle", "enigma", "guardian"] },
+      { "number": 5863, "name": "TARA", "keywords": ["compassion", "savioress", "wisdom"] },
+      { "number": 5264, "name": "TELEPHUS", "keywords": ["wound", "healing", "paradox"] },
+      { "number": 81, "name": "TERPSICHORE", "keywords": ["dance", "rhythm", "joy"] },
+      { "number": 24, "name": "THEMIS", "keywords": ["law", "order", "justice", "natural order"] },
+      { "number": 23, "name": "THALIA", "keywords": ["comedy", "festivity", "joy"] },
+      { "number": 4848, "name": "TUTENCHAMUN", "keywords": ["boy king", "fame through tomb", "truncated reign"] },
+      { "number": 258, "name": "TYCHE", "keywords": ["luck", "chance", "fortune"] },
+      { "number": 4257, "name": "UBASTI", "keywords": ["cat goddess", "protection", "home", "pleasure"] },
+      { "number": 30, "name": "URANIA", "keywords": ["astronomy", "cosmos", "celestial inspiration"] },
+      { "number": 167, "name": "URDA", "keywords": ["past", "fate", "what became"] },
+      { "number": 375, "name": "URSULA", "keywords": ["martyrdom", "protection", "leader"] },
+      { "number": 447, "name": "VALENTINE", "keywords": ["romantic love", "courtship", "affection"] },
+      { "number": 610, "name": "VALESKA", "keywords": ["glorious ruler"] },
+      { "number": 20000, "name": "VARUNA", "keywords": ["cosmic law", "truth", "all-seeing"] },
+      { "number": 4, "name": "VESTA", "keywords": ["hearth", "temple", "focus", "devotion"] },
+      { "number": 4034, "name": "VISHNU", "keywords": ["preserver", "cosmic order", "avatars"] },
+      { "number": 126, "name": "VELLEDA", "keywords": ["prophetess", "rebellion", "resistance"] },
+      { "number": 499, "name": "VENUSIA", "keywords": ["love", "beauty", "grace"] },
+      { "number": 2738, "name": "VIRACOCHA", "keywords": ["creator", "civilization", "light"] },
+      { "number": 256, "name": "WALPURGA", "keywords": ["protection", "magic", "healing"] },
+      { "number": 2155, "name": "WODAN", "keywords": ["wisdom", "war", "poetry", "runes"] },
+      { "number": 3241, "name": "YESHUHUA", "keywords": ["salvation", "compassion", "sacrifice", "divine love"] },
+      { "number": 5731, "name": "ZEUS", "keywords": ["king", "power", "authority", "creation"] }
+    ],
+    "additional_asteroids": [
+      { "number": 2, "name": "Pallas", "keywords": ["wisdom", "strategy", "pattern recognition", "justice", "craft", "political acumen"], "detailed": "Represents strategic intelligence, creative solutions, and the capacity to see patterns. Often prominent in charts of inventors, politicians, and therapists." },
+      { "number": 3, "name": "Juno", "keywords": ["marriage", "commitment", "partnership", "jealousy", "sacred contract", "power dynamics"], "detailed": "Governs committed relationships, marriage, and the dynamics of equality vs. control. Shows where we seek partnership and where we may experience betrayal or jealousy." },
+      { "number": 4, "name": "Vesta", "keywords": ["focus", "dedication", "sacred sexuality", "devotion", "inner flame", "integrity"], "detailed": "Represents what we are devoted to, our inner sanctuary, and our ability to focus energy. Indicates where we can remain pure of purpose and where we channel passion into work or spiritual practice." },
+      { "number": 16, "name": "Psyche", "keywords": ["soul", "psychological depth", "self-discovery", "trials", "vulnerability", "relationship to desire"], "detailed": "Maps the journey of the soul through trials toward union with the beloved. Shows where we experience psychological wounding and healing in relationships." },
+      { "number": 80, "name": "Sappho", "keywords": ["poetry", "same-sex love", "emotional intensity", "artistic expression", "muse"], "detailed": "Associated with poetic and artistic inspiration, emotional depth, and love between women. Often prominent in charts of artists and those with strong creative drives." },
+      { "number": 433, "name": "Eros", "keywords": ["primal desire", "creative force", "passion", "attraction", "the spark"], "detailed": "Represents the life force of desire, creative energy, and the pursuit of what we love. Shows what excites us on a primal level." },
+      { "number": 4450, "name": "Pan", "keywords": ["wildness", "instinct", "panic", "nature", "sexuality", "untamed creativity"], "detailed": "Represents our primal instincts, connection to nature, and spontaneous creative impulses. Its placement can show where we feel most free and where we may experience irrational fear." }
+    ],
+    "uranian_planets": [
+      { "name": "Cupido", "symbol": "CU", "keywords": ["society", "family", "groups", "art", "cohesion", "marriage"], "detailed": "The principle of binding together. In a chart, it shows how we connect with groups, our sense of belonging, and our artistic or cultural expression. Transits to Cupido often coincide with weddings, social events, or joining new communities." },
+      { "name": "Hades", "symbol": "HA", "keywords": ["past", "unconscious", "trauma", "archaeology", "shadow"], "detailed": "The principle of buried things. It governs our relationship with the past, inherited trauma, and the need to excavate hidden truths. It can indicate work as a therapist, historian, or detective." },
+      { "name": "Zeus", "symbol": "ZE", "keywords": ["creativity", "drive", "power", "initiative", "spark"], "detailed": "The principle of creative force and leadership. It represents the will to initiate, to create, and to lead. Strong Ze positions can indicate inventors, entrepreneurs, or those who forge new paths." },
+      { "name": "Kronos", "symbol": "KR", "keywords": ["highest", "summit", "authority", "fame", "mastery"], "detailed": "The principle of achievement and culmination. It shows where we can reach the highest point in our field, gain recognition, and exercise authority. Often prominent in charts of leaders and experts." },
+      { "name": "Apollon", "symbol": "AP", "keywords": ["expansion", "connection", "commerce", "networking"], "detailed": "The principle of expansion and connection across distances. It rules trade, communication, and the desire to bring things together. Often involved in international business, publishing, or internet-related endeavors." },
+      { "name": "Admetos", "symbol": "AD", "keywords": ["stoppage", "concentration", "isolation", "essence"], "detailed": "The principle of contraction and focus. It represents isolation, blockages, or intense concentration. Can indicate periods of forced solitude that lead to profound insight, or the need to strip away non-essentials." },
+      { "name": "Vulkanus", "symbol": "VU", "keywords": ["super-power", "enormous force", "nuclear", "genius"], "detailed": "The principle of overwhelming force. It represents immense power, whether creative or destructive. In a chart, it can point to areas where one has extraordinary capacity or where life events are explosive and transformative." },
+      { "name": "Poseidon", "symbol": "PO", "keywords": ["spirit", "intuition", "enlightenment", "cosmic consciousness"], "detailed": "The principle of spiritual transcendence. It represents the highest intuition, connection to divine wisdom, and the ability to perceive beyond the material. Its placement shows where we seek enlightenment and spiritual understanding." }
+    ],
+    "centaurs": [
+      { "name": "Chiron", "keywords": ["wounded healer", "core wound", "healing", "mentorship"], "detailed": "The most important centaur. Represents our deepest wound that becomes our greatest gift. Key for relationships, soulmates, and career success in Magi Astrology." },
+      { "name": "Pholus", "keywords": ["small trigger", "massive effect", "catalyst", "point of no return"], "detailed": "Small causes with enormous consequences. Indicates a sudden, irreversible change often triggered by a seemingly minor event." },
+      { "name": "Nessus", "keywords": ["abuse", "betrayal", "victim-perpetrator cycles", "reclaiming power"], "detailed": "Represents cycles of abuse, betrayal, and the dark side of power. Its placement shows where we may be victimized or where we need to break free from toxic patterns." },
+      { "name": "Chariklo", "keywords": ["invisibility", "support", "spiritual sustenance", "wise woman"], "detailed": "The nurturer behind the scenes. Represents hidden support, wise counsel, and the ability to heal without seeking recognition." },
+      { "name": "Asbolus", "keywords": ["divination", "omens", "shadow awareness", "forensic insight"], "detailed": "The centaur of divination and omens. Indicates a talent for seeing hidden truths, interpreting signs, and understanding the shadow aspects of life." },
+      { "name": "Elatus", "keywords": ["victimization", "provocation", "consequences"], "detailed": "Linked to being provoked or victimized, often leading to drastic consequences. Warns against overreacting to perceived attacks." }
+    ],
+    "tnos": [
+      { "name": "Orcus", "keywords": ["oaths", "consequences", "karma", "avenger"], "detailed": "Represents the keeping of promises, oaths, and karmic consequences. A planet of integrity and the avenger of broken vows." },
+      { "name": "Ixion", "keywords": ["transgression", "hubris", "repeating cycles"], "detailed": "Represents the cycle of transgression and punishment. Indicates where we may overstep boundaries and face repeating patterns." },
+      { "name": "Varuna", "keywords": ["cosmic law", "truth", "integrity"], "detailed": "The keeper of cosmic order. Shows where we must live in alignment with universal law and truth." },
+      { "name": "Huya", "keywords": ["shamanism", "hidden knowledge", "mediation"], "detailed": "Linked to shamanic practices, hidden knowledge, and mediation between worlds." },
+      { "name": "Quaoar", "keywords": ["creation", "tradition", "ceremony"], "detailed": "Represents creative force expressed through tradition, ceremony, and cultural identity." }
+    ],
+    "dwarf_planets": [
+      { "name": "Ceres", "keywords": ["nurturing", "motherhood", "loss", "grief"] },
+      { "name": "Pluto", "keywords": ["transformation", "power", "rebirth"] },
+      { "name": "Haumea", "keywords": ["fertility", "manifestation", "synchronicity"] },
+      { "name": "Makemake", "keywords": ["ecology", "resourcefulness", "isolation"] },
+      { "name": "Eris", "keywords": ["discord", "chaos", "awakening"] },
+      { "name": "Gonggong", "keywords": ["chaos", "destruction", "unpredictable change"] },
+      { "name": "Quaoar", "keywords": ["creation", "order", "cultural identity"] },
+      { "name": "Sedna", "keywords": ["survival", "victimization", "shamanic wisdom"] }
+    ],
+    "fixed_stars_extended": [
+      { "name": "Regulus", "position": "0°08' Virgo", "keywords": ["royalty", "fame", "leadership", "nobility"], "detailed": "The Kingly Star. Brings success, honor, and high position, but warns against hubris." },
+      { "name": "Aldebaran", "position": "10°08' Gemini", "keywords": ["honor", "courage", "eloquence"], "detailed": "The Eye of the Bull. Bestows integrity, eloquence, and success in arts and war, but caution against rashness." },
+      { "name": "Antares", "position": "10°07' Sagittarius", "keywords": ["warrior", "passion", "ambition"], "detailed": "The Heart of the Scorpion. Gives courage, ambition, and military prowess, but can lead to recklessness and conflict." },
+      { "name": "Fomalhaut", "position": "4°52' Pisces", "keywords": ["magic", "artistry", "genius"], "detailed": "The Mouth of the Fish. Grants artistic genius, magical abilities, and idealism; warns against impracticality." },
+      { "name": "Spica", "position": "24°25' Libra", "keywords": ["luck", "success", "the gift"], "detailed": "The most benefic star. Brings pure luck, talent, and fame without envy." },
+      { "name": "Sirius", "position": "14°57' Cancer", "keywords": ["fame", "ambition", "wealth"], "detailed": "The Dog Star. Grants brilliance, wealth, and passionate loyalty, but can lead to arrogance." },
+      { "name": "Vega", "position": "15°48' Capricorn", "keywords": ["artistic genius", "music", "charm"], "detailed": "The Lyre. Bestows artistic talent, charm, and idealism, often with a magical quality." },
+      { "name": "Algol", "position": "26°47' Taurus", "keywords": ["violence", "vengeance", "the demon star"], "detailed": "The most malefic fixed star. Represents the dark feminine, rage, and transformative crisis." },
+      { "name": "Betelgeuse", "position": "28°54' Gemini", "keywords": ["military success", "sudden downfall"], "detailed": "The Shoulder of Orion. Promises success but warns against pride and sudden falls." },
+      { "name": "Capella", "position": "21°54' Gemini", "keywords": ["public honor", "leadership"], "detailed": "The She-Goat. Brings public recognition and leadership roles, often in protective capacities." },
+      { "name": "Castor", "position": "20°20' Cancer", "keywords": ["intellectual glory", "injury and healing"], "detailed": "One of the Dioscuri. Bestows intellectual brilliance but warns of sudden injuries that lead to healing." },
+      { "name": "Pollux", "position": "23°20' Cancer", "keywords": ["physical strength", "courage"], "detailed": "The immortal twin. Grants athletic prowess and courage, but may lead to recklessness." },
+      { "name": "Procyon", "position": "25°46' Cancer", "keywords": ["sudden success", "legal matters"], "detailed": "The Little Dog Star. Brings unexpected success, especially in legal or public arenas." },
+      { "name": "Arcturus", "position": "24°21' Libra", "keywords": ["prosperity", "pioneering"], "detailed": "The Guardian of the Bear. Brings prosperity, pioneering spirit, and protection." },
+      { "name": "Denebola", "position": "21°50' Virgo", "keywords": ["misfortune", "fall from grace"], "detailed": "The Lion's Tail. Warns of a fall after success; invites humility." },
+      { "name": "Vindemiatrix", "position": "10°00' Libra", "keywords": ["widowhood", "loss"], "detailed": "The Grape Gatherer. Associated with loss, separation, and grief." }
+    ],
+    "arabic_parts": [
+      { "name": "Part of Fortune", "formula": "ASC + Moon - Sun (Day) / ASC + Sun - Moon (Night)", "keywords": ["joy", "success", "abundance"], "interpretation": "Reveals where we find material and emotional happiness." },
+      { "name": "Part of Spirit", "formula": "ASC + Sun - Moon (Day) / ASC + Moon - Sun (Night)", "keywords": ["spiritual fulfillment", "purpose"], "interpretation": "Shows our spiritual calling and inner sense of meaning." },
+      { "name": "Part of Destiny", "formula": "ASC + Fortune - Spirit", "keywords": ["life purpose", "karmic path"], "interpretation": "Indicates the overarching destiny we are here to fulfill." },
+      { "name": "Part of Love", "formula": "ASC + Venus - Sun (Day) / ASC + Venus - Moon (Night)", "keywords": ["romantic attraction"], "interpretation": "Shows the kind of love we attract and the nature of our romantic relationships." },
+      { "name": "Part of Marriage", "formula": "ASC + DSC - Venus", "keywords": ["marriage", "partnership type"], "interpretation": "Indicates the type of partner we marry and the marriage dynamics." },
+      { "name": "Part of Faith", "formula": "ASC + Jupiter - Sun", "keywords": ["optimism", "spirituality", "grace"], "interpretation": "Reveals where we find faith and optimism, and how we connect to a higher power." },
+      { "name": "Part of Intuition", "formula": "ASC + Moon - Mercury", "keywords": ["gut feeling", "inner knowing", "clairvoyance"], "interpretation": "Points to areas where we can trust our instincts and where intuitive insights arise." },
+      { "name": "Part of Service", "formula": "ASC + Mercury - Saturn", "keywords": ["duty", "helping", "work", "practical contribution"], "interpretation": "Shows where we can be of greatest service to others through structured efforts." }
+    ],
+    "lunar_mansions_nakshatras": [
+      { "name": "Ashwini", "range": "0-13°20' Aries", "ruler": "Ketu", "keywords": ["healing", "speed", "initiation"] },
+      { "name": "Bharani", "range": "13°20'-26°40' Aries", "ruler": "Venus", "keywords": ["birth", "death", "transformation", "restraint"] },
+      { "name": "Mula", "range": "0°-13°20' Sagittarius", "ruler": "Ketu", "keywords": ["root", "destruction of illusion", "search for truth", "transformation"] }
+    ],
+    "magi_astrology": {
+      "history": "Founded in 1625 by Shao Lin monks in China. The Magi Society published three key books (1995-1999) introducing a system focused on planetary geometry, Chiron as the key planet, and the use of six dimensions.",
+      "six_dimensions": [
+        { "dimension": 1, "name": "Geocentric Longitudes (Zodiac 12)", "description": "Standard zodiac as viewed from Earth. Used for traditional aspects and house systems." },
+        { "dimension": 2, "name": "Geocentric Declinations", "description": "Vertical plane positions (north/south). Uses parallels and contra-parallels." },
+        { "dimension": 3, "name": "Heliocentric Longitudes (Zodiac 12)", "description": "Positions as viewed from the Sun, using the same 12-sign zodiac." },
+        { "dimension": 4, "name": "Heliocentric Latitudes", "description": "Vertical plane positions from the Sun. Uses parallels and contra-latitudes." },
+        { "dimension": 5, "name": "Geocentric Longitudes (Magi Zodiac 7)", "description": "Geocentric view using a 7-sign division (each 51.4286°). Reveals different aspects." },
+        { "dimension": 6, "name": "Heliocentric Longitudes (Magi Zodiac 7)", "description": "Heliocentric view using the 7-sign division." }
+      ],
+      "planetary_symbolisms": {
+        "Chiron": "Primary ruler of true love, marriage, commitment, soul mates, charisma, public image, and career success.",
+        "Juno": "Rules lust, affairs, one-night stands, sex without commitment, and the mistress archetype.",
+        "Venus": "Romance, attraction, beauty, seduction, female sexuality, money, luxury, social grace.",
+        "Mars": "Physical drive, male sexuality, aggression, competition, athlete.",
+        "Jupiter": "Expansion, good fortune, success, wisdom, protection. Most powerful benefic.",
+        "Saturn": "Restriction, limitation, control, karma, heartbreak. The problematic planet.",
+        "Uranus": "Freedom, independence, fame, mass media, sudden change. Anti-commitment.",
+        "Neptune": "Long-term bonds, spiritual love, creativity, longevity, illusion.",
+        "Pluto": "Transformation, power, sexuality, obsession, establishment.",
+        "Ceres": "Material wealth, business success, 'little godfather of business'.",
+        "Pallas": "Logic, organization, strategy, pattern recognition.",
+        "Vesta": "Friendship, loyalty, harmony, devotion.",
+        "Sedna": "Morally ambiguous, predatory, destructive if not handled with integrity.",
+        "Sappho": "Fear, panic, neurosis, stock market crashes."
+      },
+      "aspects_magi": {
+        "enhancement_angles": ["Conjunction (0°)", "Trine (120°)", "Sextile (60°)"],
+        "turbulent_angles": ["Square (90°)", "Opposition (180°)", "Quincunx (150°) – turbulent when Saturn involved", "Contra-parallel – turbulent when Saturn involved"],
+        "magical_angles": ["Conjunction", "Trine", "Quincunx (when Saturn not involved)"],
+        "orb_rules": {
+          "geocentric_longitudes": "3.0°",
+          "heliocentric_longitudes": "3.0°",
+          "declinations": "1.2°",
+          "heliocentric_latitudes": "0.3°",
+          "bi_directional_quincunxes": "2.0°",
+          "symmetrical_planetary_geometry": "up to 4.0°",
+          "super_linkages": "4.0°"
+        }
+      },
+      "super_aspects": [
+        { "pair": "Jupiter-Pluto", "name": "Super Success Aspect" },
+        { "pair": "Venus-Pluto", "name": "Sexual Power Aspect" },
+        { "pair": "Pluto-Sun", "name": "Transformation of Self" },
+        { "pair": "Uranus-Pluto", "name": "Revolutionary Power" },
+        { "pair": "Jupiter-Sun", "name": "Expansion of Self" },
+        { "pair": "Jupiter-Venus", "name": "Aspect of Champions" },
+        { "pair": "Jupiter-Uranus", "name": "Super Fame Aspect & Historic Aspect" },
+        { "pair": "Jupiter-Neptune", "name": "Spiritual Expansion" },
+        { "pair": "Uranus-Venus", "name": "Freedom in Love" },
+        { "pair": "Neptune-Venus", "name": "Romantic Idealism" },
+        { "pair": "Uranus-Sun", "name": "Awakening of Self" },
+        { "pair": "Neptune-Sun", "name": "Spiritual Identity" },
+        { "pair": "Jupiter-Chiron", "name": "Cinderella Aspect" },
+        { "pair": "Venus-Chiron", "name": "Soulmate Linkage" },
+        { "pair": "Chiron-Pluto", "name": "Rare Transformative Healing" }
+      ],
+      "bi_directional_quincunxes": [
+        { "pair": "Sun-Jupiter", "meaning": "Expansive destiny; applying quincunx has tremendous power." },
+        { "pair": "Sun-Uranus", "meaning": "Sudden awakening; fated adjustments." },
+        { "pair": "Sun-Pluto", "meaning": "Transformative identity; deep change." },
+        { "pair": "Sun-Neptune", "meaning": "Spiritual dissolution; artistic inspiration." }
+      ],
+      "cinderella_concept": {
+        "definition": "Cinderella Transits occur when Chiron forms enhancement aspects to the Sun, Moon, Earth, Venus, Jupiter, Neptune, or Pluto (or vice versa). These are periods of exceptional charm, romantic opportunity, and career luck.",
+        "cinderella_linkages": "Natal or synastry enhancement aspects between Chiron and romance planets (Venus, Neptune, Jupiter, Pluto, Sun). Indicate potential for fairy-tale romance and marriage.",
+        "cinderella_gateway": "The period when a Cinderella Transit is active; the best time to meet a soulmate, marry, or advance one's career."
+      },
+      "heartbreak_nuclear_clashes": {
+        "heartbreak_clash": "Saturn makes a turbulent angle (square, opposition, quincunx, contra-parallel) to Chiron in another's chart. Most reliable predictor of heartbreak.",
+        "nuclear_clash": "Saturn makes a turbulent angle to Jupiter, creating fundamental incompatibility and power struggles.",
+        "nuclear_heartbreak_clash": "Saturn/Jupiter midpoint clashes with Chiron – worst combination, almost guarantees relationship failure."
+      },
+      "captivations": {
+        "definition": "When a Saturnian planet forms a linkage or clash with another's planet, creating a power imbalance where the Saturn person controls the other.",
+        "linkage_captivation": "Subtle control without incompatibility.",
+        "clash_captivation": "Control with conflict; more obvious problems.",
+        "heartbreak_captivation": "Saturn to Chiron or Venus or Neptune (turbulent).",
+        "heartbreak_bondage": "Saturn/Chiron midpoint to other's Sun or Earth."
+      },
+      "saturn_balance": "When both partners have roughly equal Saturn aspects, creating a healthier power dynamic. Unbalanced Saturn gives one person more control.",
+      "romantic_super_linkages": {
+        "definition": "A three-planet configuration where one person has a natal aspect (two planets) and the other person has a planet that forms enhancement aspects to both planets of that aspect. Must involve Chiron.",
+        "power": "The strongest predictor of marriage. Indicates a soulmate bond and creates the necessary conditions for a lasting union."
+      },
+      "ten_principles_of_love": [
+        "1. Cinderella Transits: You are most likely to meet your true love during a Cinderella Transit.",
+        "2. Romantic Super Linkages for Marriage: You are most likely to marry someone with whom you form at least one Romantic Super Linkage.",
+        "3. Heartbreak Transits: If you meet someone during a Heartbreak Transit, the relationship will almost surely result in heartbreak.",
+        "4. Romantic Super Linkage Necessity: Unless two lovers form at least one Romantic Super Linkage, they are unlikely to marry.",
+        "5. Heartbreak Clash Danger: If two persons form a Heartbreak Clash, their relationship is likely to be turbulent and end in heartbreak.",
+        "6. Excessive Chiron Clashes: If two persons form more Chiron Clashes than Chiron Linkages, the relationship will likely end in heartbreak.",
+        "7. Too Many Juno Linkages: If two persons form more Juno Linkages than Chiron Linkages, they are unlikely to marry.",
+        "8. First Meeting Chart Matters: The planetary alignments on the day two persons first meet powerfully predict the likely outcome.",
+        "9. CAC Compatibility Matters: If two persons have a large number of Clashes in their Combined Alignment Chart, they are incompatible and not suitable for marriage.",
+        "10. Perfect Wedding Day Essential: A perfect astrological wedding day is essential for a happy, lasting marriage."
+      ],
+      "planetary_geometry_patterns": [
+        { "pattern": "Grand Trine", "description": "Three planets 120° apart. Indicates flowing, harmonious energy and natural talent." },
+        { "pattern": "Yod (Finger of God)", "description": "Two planets sextile (60°), both quincunx (150°) a third. Fated pattern requiring constant adjustment." },
+        { "pattern": "Mystical Triangle", "description": "One trine, one square, one quincunx. Powerful when formed by romance planets." },
+        { "pattern": "Flying Eagle", "description": "Symmetrical four-planet pattern made of two mystical triangles. Very powerful for love and money." },
+        { "pattern": "Fortress", "description": "Four-sided figure with two parallel sides. Invincible Fortress includes a trine side." },
+        { "pattern": "Spearhead", "description": "Any triangle with two equal sides." },
+        { "pattern": "Parallelogram", "description": "Four planets forming two pairs of parallel lines; balanced energy." },
+        { "pattern": "Magi Quad", "description": "Four planets aligned such that two pairs of planets form parallel lines. Indicates special talents." }
+      ],
+      "midpoints_and_mid_degrees": {
+        "midpoints": "Point halfway between two planets (notation: planet1/planet2). Key midpoints: Saturn/Chiron (heartbreak), Saturn/Jupiter (nuclear), Jupiter/Chiron (Cinderella), Neptune/Chiron (long-term romance).",
+        "mid_degrees": "A Magi discovery, more powerful than midpoints (notation: planet1_planet2). Used similarly."
+      },
+      "financial_astrology": {
+        "golden_linkages": ["Venus-Chiron", "Jupiter-Chiron", "Jupiter-Pluto", "Pluto-Chiron", "Venus-Pluto"],
+        "silver_linkages": ["Venus-Neptune", "Venus-Uranus", "Venus-Jupiter", "Jupiter-Uranus", "Jupiter-Neptune"],
+        "big_business_aspects": [
+          "Sun-Pluto", "Jupiter-Pluto", "Venus-Pluto", "Uranus-Pluto",
+          "Venus enhanced by Jupiter-Pluto midpoint",
+          "Sun enhanced by Venus-Pluto midpoint",
+          "Mars enhanced by Jupiter-Pluto midpoint",
+          "Mars enhanced by Venus-Pluto midpoint",
+          "Sun enhanced by Jupiter-Pluto midpoint"
+        ]
+      }
+    },
+    "eclipses": {
+      "solar_eclipse": "New Moon near node; beginnings, fresh starts, effects last 6-12 months.",
+      "lunar_eclipse": "Full Moon near node; culminations, endings, emotional revelations.",
+      "saros_series": "Every 18 years 11 days, recurring karmic themes."
+    },
+    "retrogrades": {
+      "general": "Planet appears to move backward; energy turned inward, review, revision.",
+      "Mercury": "Communication, technology, travel delays; time for reflection, reconnection.",
+      "Venus": "Re-evaluation of values, relationships, self-worth; past lovers may return.",
+      "Mars": "Frustrated energy, redirected anger, reassess desires.",
+      "Jupiter": "Internal growth, delayed expansion, revisit beliefs.",
+      "Saturn": "Revisiting karmic lessons, internal authority.",
+      "Uranus": "Inner awakening, integrate freedom within.",
+      "Neptune": "Deep spiritual work, dissolve illusions from within.",
+      "Pluto": "Profound internal transformation, confront shadow."
+    },
+    "chart_shapes": [
+      { "shape": "Splash", "description": "Planets spread widely. Versatility, many interests, potential lack of focus." },
+      { "shape": "Bundle", "description": "All planets within 120°. Specialization, intense focus, limited perspective." },
+      { "shape": "Bowl", "description": "Planets occupy 180°. Self-containment, subjective focus." },
+      { "shape": "Bucket", "description": "Bowl with one isolated planet as 'handle'. Handle planet is key to life direction." },
+      { "shape": "Locomotive", "description": "Planets occupy 240° with empty 120° gap. Leading planet drives life forward." },
+      { "shape": "Seesaw", "description": "Planets in two opposing clusters. Life as balancing act between opposites." },
+      { "shape": "Splay", "description": "Planets in three or more clusters. Independence, nonconformity, unique path." }
+    ],
+    "essential_dignities": {
+      "dignities": [
+        { "type": "Domicile", "score": 5, "description": "Planet in sign it rules. Very strong, free expression." },
+        { "type": "Exaltation", "score": 4, "description": "Planet in sign where it is honored. Heightened expression." },
+        { "type": "Triplicity", "score": 3, "description": "Planet in sign of its element. Moderate support, especially if sect-aligned." },
+        { "type": "Term/Bounds", "score": 2, "description": "Planet in specific 5° segment. Minor strengthening." },
+        { "type": "Face/Decan", "score": 1, "description": "Planet in 10° segment. Very minor dignity." }
+      ],
+      "debilities": [
+        { "type": "Detriment", "score": -5, "description": "Planet in sign opposite domicile. Weakened, struggles." },
+        { "type": "Fall", "score": -4, "description": "Planet in sign opposite exaltation. Oppressed, unable to rise." }
+      ]
+    }
+  },
+  "client_data": {
+    "client_name": "Jimmy",
+    "birth_data": {
+      "date": "1974-04-10",
+      "time": "23:02:32",
+      "ascendant": "10° Libra",
+      "house_system": "Whole Sign (Libra 1st)",
+      "notes": "Birth time and location not specified; Ascendant provided by user. All interpretations synthesized from master astrological knowledge base."
+    },
+    "planets": [
+      { "name": "Sun", "sign": "Aries", "degree": 20, "minute": 41, "house": 7, "retrograde": false, "keywords": ["identity", "ego", "courage", "initiative"], "interpretation": "Sun in Aries in the 7th house places your core identity in relationships. You define yourself through partnerships and seek a partner who mirrors your independence. The conjunction with Chiron (0°19') creates a powerful 'wounded healer' dynamic—your identity is intertwined with a deep wound that becomes your greatest gift. In relationships, you attract partners who mirror your wounds for mutual healing. This is a Cinderella Aspect in Magi Astrology, giving you exceptional charisma and the ability to be recognized as noteworthy." },
+      { "name": "Moon", "sign": "Sagittarius", "degree": 10, "minute": 14, "house": 3, "retrograde": false, "keywords": ["emotions", "adventure", "truth-seeking"], "interpretation": "Moon in Sagittarius in the 3rd house gives an emotional need for freedom, exploration, and intellectual stimulation. You process feelings through philosophy and big ideas. The conjunction with Neptune (0°52') adds a deeply spiritual, intuitive, and potentially confusing layer. You have psychic sensitivity, a vivid imagination, and a tendency toward escapism. Communication is colored by empathy and artistic expression. In past lives, you may have been a mystic or poet; in this life, you must learn to discern between illusion and true inspiration." },
+      { "name": "Mercury", "sign": "Pisces", "degree": 28, "minute": 55, "house": 6, "retrograde": false, "keywords": ["intuition", "imagination", "artistic thinking"], "interpretation": "Mercury in Pisces in the 6th house gives you a mind that operates on intuition and imagery rather than linear logic. You think in symbols and excel in healing, counseling, or creative fields. The anaretic degree (29°) suggests a karmic culmination—you are here to master compassionate communication and spiritual expression. In daily work, you may be drawn to roles that require empathy and artistic sensitivity." },
+      { "name": "Venus", "sign": "Pisces", "degree": 4, "minute": 24, "house": 5, "retrograde": false, "keywords": ["love", "beauty", "idealism", "artistic expression"], "interpretation": "Venus in Pisces in the 5th house makes you a romantic idealist. You seek unconditional love and are drawn to creative, spiritual partners. The conjunction with Fomalhaut (the Royal Star of the South) blesses you with artistic genius and divine inspiration in love. However, the square to Pluto (0°39') indicates that your relationships are fated to involve intense power struggles, jealousy, and transformation. This is a major karmic aspect; you must learn to balance deep passion with healthy boundaries. The conjunction with Jupiter (3°02') adds generosity and luck—this is a Silver Linkage in Magi Astrology, an Aspect of Champions, enhancing your creative success and social charm." },
+      { "name": "Mars", "sign": "Gemini", "degree": 24, "minute": 26, "house": 9, "retrograde": false, "keywords": ["action", "curiosity", "communication", "travel"], "interpretation": "Mars in Gemini in the 9th house gives a restless, curious drive. You express anger through words and need mental stimulation. You may travel extensively for knowledge or be passionate about teaching and philosophy. The conjunction with Saturn (wide, 4°56') suggests disciplined action and a tendency to suppress anger, but you can channel this into structured, long-term goals. Saturn at the anaretic degree (29° Gemini) adds a karmic weight to your career in education, writing, or travel." },
+      { "name": "Jupiter", "sign": "Pisces", "degree": 7, "minute": 26, "house": 5, "retrograde": false, "keywords": ["expansion", "luck", "optimism", "compassion"], "interpretation": "Jupiter in Pisces in the 5th house expands your creativity, compassion, and spiritual seeking. You are blessed with artistic talent and romantic luck. The conjunction with Venus (3°02') makes you generous in love. The conjunction with Pholus (1°47') indicates that a small creative spark could trigger an enormous expansion of your life path—a 'small cause, massive effect' pattern. Pay attention to synchronicities in your creative and romantic life." },
+      { "name": "Saturn", "sign": "Gemini", "degree": 29, "minute": 22, "house": 9, "retrograde": false, "keywords": ["discipline", "responsibility", "karma", "structure"], "interpretation": "Saturn at 29° Gemini (anaretic degree) in the 9th house indicates a karmic culmination in education, communication, or travel. You may have been a teacher in a past life, and now you must master a subject or become an authority. The conjunction with Betelgeuse (the star of martial glory) warns against hubris—you can achieve great success, but pride may lead to downfall. Saturn here demands that you build lasting structures in your belief systems with humility and integrity." },
+      { "name": "Uranus", "sign": "Libra", "degree": 25, "minute": 58, "house": 1, "retrograde": true, "keywords": ["revolution", "individuality", "sudden change"], "interpretation": "Uranus in Libra in the 1st house gives a revolutionary, unconventional persona. You constantly reinvent yourself and challenge relationship norms. Retrograde motion suggests internalized rebellion—you may feel different but express it subtly. Your presence is electric, and you attract those who are drawn to your unique approach to life. This placement contributes to a 'transformative diplomat' persona." },
+      { "name": "Neptune", "sign": "Sagittarius", "degree": 9, "minute": 22, "house": 3, "retrograde": true, "keywords": ["dreams", "spirituality", "inspiration"], "interpretation": "Neptune in Sagittarius in the 3rd house (conjunct Moon) gives a highly intuitive, psychic mind. You may have prophetic dreams and a deep connection to collective consciousness. Retrograde indicates internal processing—you may struggle to articulate your visions but can channel them into art or writing. This is a Romance Aspect, enhancing your ability to connect on a soul level, but caution is needed against deception or self-delusion." },
+      { "name": "Pluto", "sign": "Libra", "degree": 5, "minute": 3, "house": 1, "retrograde": true, "keywords": ["power", "transformation", "depth"], "interpretation": "Pluto in Libra in the 1st house gives an intense, transformative presence. You are constantly reinventing yourself, and your persona has a magnetic, almost hypnotic quality. Retrograde suggests deep internal power struggles—you may have issues with control and vulnerability. The square to Venus indicates that relationships are a primary arena for your transformation. You are here to heal old patterns of power and intimacy." }
+    ],
+    "asteroids_and_points": [
+      { "name": "Chiron", "number": 2060, "sign": "Aries", "degree": 20, "minute": 22, "house": 7, "keywords": ["wounded healer", "core wound", "healing"], "interpretation": "Chiron in Aries in the 7th house reveals that your deepest wound relates to identity and assertiveness in partnerships. You may have experienced rejection or abandonment in relationships, leading to a fear of being yourself. Yet this wound becomes your greatest gift—you have an innate ability to heal others by modeling courage and vulnerability. You attract partners who need healing, and you learn to heal yourself through them. This is a central theme of your chart: healing through relationships." },
+      { "name": "Lilith (Asteroid)", "number": 1181, "sign": "Taurus", "degree": 15, "minute": 35, "house": 8, "keywords": ["dark feminine", "taboo", "rage", "independence"], "interpretation": "Lilith in Taurus in the 8th house points to deep-seated issues around sensuality, possession, and shared resources. You may have a powerful, magnetic sexuality that challenges societal norms. Past-life karma around control and intimacy may surface. Lilith here gives you an unyielding will when it comes to your values and desires. In relationships, you need partners who respect your autonomy and aren't threatened by your intensity. This is a conscious expression of the 'dark feminine'—you are here to reclaim your power around intimacy." },
+      { "name": "Karma", "number": 3811, "sign": "Aries", "degree": 8, "minute": 17, "house": 7, "keywords": ["cause and effect", "karmic lessons", "destiny"], "interpretation": "Karma in Aries in the 7th house confirms that your relationships are karmic. You have soul contracts with your partners, and lessons around assertiveness, fairness, and self-assertion will play out here. The trine to your Moon (2° orb) indicates that your emotional nature is aligned with your karmic path—you intuitively understand the consequences of your actions in love. This placement suggests that past-life dynamics involving power or independence are now being resolved through partnership." },
+      { "name": "Destinn", "number": 6583, "sign": "Aries", "degree": 29, "minute": 30, "house": 7, "keywords": ["artistic destiny", "vocal expression", "calling"], "interpretation": "Destinn at the anaretic degree of Aries in the 7th house suggests that your artistic or vocal destiny is tied to relationships. You may achieve recognition through a partner, or your creative work may focus on partnership themes. The final degree of Aries indicates a culmination—a late-life marriage or partnership could be pivotal. Destinn here amplifies your charisma and public image in the context of one-on-one connections." },
+      { "name": "Pholus", "number": 5145, "sign": "Pisces", "degree": 9, "minute": 13, "house": 5, "keywords": ["small trigger", "massive effect", "catalyst"], "interpretation": "Pholus conjunct Jupiter in the 5th house indicates that a seemingly minor creative act or romance could unleash a massive expansion of your life path. A small investment in art, a casual creative project, or a brief romantic encounter could lead to life-changing opportunities. Pay attention to synchronicities in your creative life—they are doorways to destiny. This centaur pattern is a powerful 'point of no return' configuration." },
+      { "name": "Fortuna", "number": 19, "sign": "Aquarius", "degree": 6, "minute": 10, "house": 5, "keywords": ["luck", "fortune", "opportunity"], "interpretation": "Fortuna in Aquarius in the 5th house indicates that your greatest luck comes through creative innovation, friendship, and unconventional romance. You may find success in groups, technology, or humanitarian projects. The sextile to your Mercury suggests that intellectual pursuits bring good fortune. Trust your unique ideas—they are blessed." },
+      { "name": "Abundantia", "number": 151, "sign": "Capricorn", "degree": 18, "minute": 42, "house": 4, "keywords": ["abundance", "prosperity", "material success"], "interpretation": "Abundantia in Capricorn in the 4th house suggests that abundance comes through hard work, discipline, and building a secure home foundation. You may inherit property or wealth from family, or your home-based business could thrive. The energy is slow but steady—financial security is built over time through persistence." },
+      { "name": "Prosperin", "number": 7292, "sign": "Scorpio", "degree": 11, "minute": 0, "house": 2, "retrograde": true, "keywords": ["prosperity", "transformation", "shared resources"], "interpretation": "Prosperin in Scorpio in the 2nd house (retrograde) indicates that your financial path involves deep transformation. You may gain through inheritance, investments, or other people's resources. Retrograde suggests internal work on self-value; you may need to learn that your worth is not tied to possessions. The energy is intense—when you align with your true values, prosperity follows." },
+      { "name": "Opportunity", "number": 39382, "sign": "Capricorn", "degree": 23, "minute": 42, "house": 4, "keywords": ["chance", "seizing moments"], "interpretation": "Opportunity in Capricorn in the 4th house suggests that your greatest opportunities come through home, family, and real estate. You may have a knack for buying and selling property, or family connections may open doors. The key is to be patient and disciplined—opportunities arise when you have built a solid foundation." },
+      { "name": "Enterprise", "number": 9777, "sign": "Cancer", "degree": 17, "minute": 56, "house": 10, "keywords": ["initiative", "bold undertakings", "entrepreneurship"], "interpretation": "Enterprise in Cancer in the 10th house indicates a career involving bold initiatives in nurturing fields. You may start a business related to home, family, real estate, or caregiving. Your public image is tied to emotional intelligence and taking risks to protect or provide for others. This asteroid gives you the drive to create a lasting legacy through caring enterprises." },
+      { "name": "Industria", "number": 389, "sign": "Leo", "degree": 15, "minute": 55, "house": 11, "keywords": ["hard work", "dedication", "craftsmanship"], "interpretation": "Industria in Leo in the 11th house indicates that your hard work is channeled through creative groups and friendships. You may be known for your dedication to humanitarian causes or artistic collaborations. Your friends may be ambitious, and you work hard within groups to achieve collective goals. The energy is generous but demands recognition for your efforts." },
+      { "name": "Academia", "number": 829, "sign": "Aquarius", "degree": 21, "minute": 3, "house": 5, "keywords": ["learning", "scholarship", "knowledge"], "interpretation": "Academia in Aquarius in the 5th house suggests a love for learning through unconventional means. Your creative expression may be intellectual, scientific, or technological. You could excel in teaching, writing, or innovative art forms. The energy is progressive—you bring new ideas to creative endeavors." },
+      { "name": "Pallas", "number": 2, "sign": "Scorpio", "degree": "not available", "minute": "not available", "house": 2, "note": "Position inferred from house 2 (Scorpio) but exact degree unknown. Interpret accordingly.", "keywords": ["wisdom", "strategy", "pattern recognition"], "interpretation": "Pallas in Scorpio suggests a strategic mind that can penetrate to the core of any matter. You have an innate ability to see patterns in hidden or taboo subjects. In the 2nd house, your wisdom may be applied to finances, values, or self-worth, often uncovering hidden resources." }
+    ],
+    "fixed_stars": [
+      { "star": "Antares", "position": "10°07' Sagittarius", "conjunct": "Moon", "orb": "0°07'", "keywords": ["warrior", "passion", "intensity", "fated leadership"], "interpretation": "Your Moon is exactly conjunct Antares, one of the four Royal Stars. Antares is the 'Heart of the Scorpion' and represents a warrior's fate, passionate intensity, and potential for great achievement or destruction. This amplifies your emotional nature with a fated, dramatic quality. You may have a destiny involving great passion, conflict, or leadership. The sin to overcome is recklessness. In past lives, you may have been a warrior or leader who faced dramatic endings. In this life, your emotions carry a powerful charge—you can inspire others but must guard against impulsiveness." },
+      { "star": "Fomalhaut", "position": "4°52' Pisces", "conjunct": "Venus", "orb": "0°28'", "keywords": ["magical genius", "artistic", "divine inspiration"], "interpretation": "Venus conjunct Fomalhaut, the Royal Star of the South, indicates magical genius, artistic talent, and idealism in love. This blesses your relationships with a touch of the divine. You may attract partners who are unusually creative or spiritually inclined. Fomalhaut grants a 'fairy-tale' quality to your romantic life, but also warns against excessive idealism or unrealistic expectations. In past lives, you may have been a temple dancer, artist, or oracle. In this life, your love nature is touched by the gods—you are here to create beauty and inspire others through your devotion." },
+      { "star": "Betelgeuse", "position": "28°54' Gemini", "conjunct": "Saturn", "orb": "0°28'", "keywords": ["ambition", "success", "hubris"], "interpretation": "Saturn at the anaretic degree (29° Gemini) is conjunct Betelgeuse, a star of martial glory but also sudden downfall. This gives ambition, success, and the potential for great achievement, but with a warning against hubris. Your career and life structure may involve dramatic rises and the need to remain humble. The energy is intense, and you are likely to be a figure of authority or recognition, but must guard against pride. In past lives, you may have been a general or leader who fell from grace. In this life, you are here to build lasting structures with integrity." },
+      { "star": "Spica", "position": "24°25' Libra", "aspect": "trine Sun (20° Aries, 4° orb)", "keywords": ["luck", "success", "the gift", "artistic talent"], "interpretation": "Spica is one of the most benefic fixed stars. It trines your Sun (within 4°), indicating that you are blessed with natural talent and good fortune. Your creative work is likely to be recognized, and you may have an innate 'golden touch' in your endeavors. This star brings fame without envy and protection on your life path." },
+      { "star": "Sirius", "position": "14°57' Cancer", "conjunct": "Midheaven (10° Cancer, 5° orb)", "keywords": ["fame", "ambition", "wealth", "leadership"], "interpretation": "Sirius, the Dog Star, is conjunct your Midheaven within 5°. This is a powerful indicator of ambition and potential for fame. Your career may bring you into the public eye, and you have the potential for significant leadership roles. However, Sirius also warns against arrogance – stay grounded." },
+      { "star": "Vega", "position": "15°48' Capricorn", "conjunct": "IC (10° Capricorn, 6° orb)", "keywords": ["artistic genius", "music", "charm", "hope"], "interpretation": "Vega is associated with artistic genius and charm. It aspects your IC (4th house cusp), suggesting that your home and family background may be artistic, or that you will find your greatest creative expression through your roots. This star brings hope and idealism to your private life." },
+      { "star": "Algol", "position": "26°47' Taurus", "house": 8, "keywords": ["violence", "vengeance", "dark feminine"], "interpretation": "Algol is a challenging star. It is not closely conjunct any personal planet, but it falls in your 8th house. This may indicate that you have a deep-seated fear of betrayal or that you are drawn to intense, transformative experiences. If you confront these shadows consciously, you can transform the energy into empowerment." },
+      { "star": "Capella", "position": "21°54' Gemini", "conjunct": "Mars (24° Gemini, 2° orb)", "keywords": ["public honor", "military favor", "leadership"], "interpretation": "Capella is a star of public honor and leadership. It is conjunct your Mars within 2°, giving you a powerful drive to achieve recognition, especially in communication, teaching, or travel. This placement can bring you into positions of authority where you are seen as a protector or guide." },
+      { "star": "Castor", "position": "20°20' Cancer", "aspect": "trine Moon (10° Sagittarius, 10° orb)", "keywords": ["intellectual glory", "injury and healing"], "interpretation": "Castor is associated with intellectual brilliance and sudden events. It forms a trine to your Moon (though wide), suggesting that your emotional nature is supported by intellectual pursuits. It also warns of potential injuries that lead to healing – your wounds often become sources of wisdom." },
+      { "star": "Pollux", "position": "23°20' Cancer", "house": 10, "keywords": ["physical strength", "courage", "recklessness"], "interpretation": "Pollux is the immortal twin, granting courage and physical strength. Its placement in your 10th house suggests your career may involve physical daring or that you have a fearless public image. Balance courage with caution." }
+    ],
+    "aspects": [
+      { "aspect": "Sun conjunct Chiron", "orb": "0°19'", "interpretation": "Your Sun is exactly conjunct Chiron, forming a powerful 'wounded healer' configuration. Your core identity is intimately tied to a deep wound – likely around self-assertion, masculinity, or being seen. Yet this very wound becomes your greatest gift: you have an innate ability to heal others by courageously facing your own vulnerabilities. You may have experienced early trauma related to your father or authority figures, but you transform that pain into wisdom. In relationships, you attract partners who mirror your wounds, offering opportunities for mutual healing. In Magi Astrology, this is a Cinderella Aspect, giving you exceptional charisma and the ability to be recognized as noteworthy." },
+      { "aspect": "Moon conjunct Neptune", "orb": "0°52'", "interpretation": "Moon conjunct Neptune in the 3rd house gives you a deeply spiritual, intuitive, and potentially confusing emotional nature. You feel the collective pain and beauty intensely. This placement indicates psychic sensitivity, a vivid imagination, and a tendency toward escapism. In a past life, you may have been a mystic, a poet, or someone who dissolved boundaries. Your emotional destiny involves learning to discern between illusion and true inspiration. Communication (3rd house) is colored by empathy and artistic expression. In Magi terms, this is a Romance Aspect, enhancing your ability to connect on a soul level, but caution is needed against deception or self-delusion." },
+      { "aspect": "Venus square Pluto", "orb": "0°39'", "interpretation": "Venus square Pluto is a major karmic aspect. Your relationships are fated to involve intense power struggles, jealousy, and transformation. You may attract partners who mirror your deep wounds around love and control. This aspect indicates a past-life misuse of love or power that you are here to heal. You must learn to balance deep passion with healthy boundaries. The square creates a constant tension between the desire for intimacy and the fear of vulnerability, but when navigated consciously, it leads to profound emotional rebirth. In Magi Astrology, this is a Sexual Aspect – it can create obsession and magnetic attraction, but if Saturn is involved (it's not), it could become a Heartbreak Clash. Here, it's a raw, transformative energy that demands honesty." },
+      { "aspect": "Venus conjunct Jupiter", "orb": "3°02'", "interpretation": "Venus conjunct Jupiter in the 5th house is a highly benefic aspect. It blesses your love life with generosity, optimism, and good fortune. You attract partners who are kind, expansive, and possibly foreign. Your creative expression and romantic life are infused with joy and abundance. In Magi Astrology, this is a 'Silver Linkage' and an 'Aspect of Champions' – it enhances your earning potential and social success. However, beware of over-idealizing or excess in pleasure. The conjunction with Pholus amplifies the potential for a small creative spark to lead to massive success." },
+      { "aspect": "Jupiter conjunct Pholus", "orb": "1°47'", "interpretation": "Jupiter conjunct Pholus in the 5th house indicates that a seemingly minor event in your life – perhaps related to creativity, romance, or a child – will trigger an enormous expansion of your beliefs, spirituality, or luck. Pholus represents small causes with massive effects. Be alert for synchronicities; a small creative spark could ignite your life's purpose. This is a powerful configuration for unexpected opportunities and breakthroughs. In Magi terms, this conjunction can act as a 'Cinderella trigger' when activated by transits." },
+      { "aspect": "Karma trine Moon", "orb": "2° (approx)", "interpretation": "Karma trine Moon indicates that your emotional nature is aligned with your karmic path. You intuitively understand cause and effect in relationships. The conjunction of Karma with your Sun (wide, but still active) emphasizes that your identity is shaped by karmic patterns. This trine suggests that your emotional responses are in harmony with your soul's lessons—you are learning to assert yourself in relationships (Aries) without creating unnecessary conflict." }
+    ],
+    "house_placements": {
+      "1st (Libra)": ["Uranus", "Pluto"],
+      "2nd (Scorpio)": ["Prosperin Rx", "Pallas (inferred)"],
+      "3rd (Sagittarius)": ["Moon", "Neptune Rx"],
+      "4th (Capricorn)": ["Opportunity", "Abundantia"],
+      "5th (Aquarius)": ["Academia", "Fortuna", "Venus", "Jupiter", "Pholus"],
+      "6th (Pisces)": ["Mercury"],
+      "7th (Aries)": ["Sun", "Chiron", "Karma", "Destinn"],
+      "8th (Taurus)": ["Lilith"],
+      "9th (Gemini)": ["Mars", "Saturn"],
+      "10th (Cancer)": ["Enterprise"],
+      "11th (Leo)": ["Industria"],
+      "12th (Virgo)": []
+    },
+    "magi_astrology_highlights": {
+      "Cinderella_Aspects": ["Sun-Chiron conjunction"],
+      "Silver_Linkages": ["Venus-Jupiter conjunction"],
+      "Romance_Aspects": ["Moon-Neptune conjunction"],
+      "Sexual_Aspects": ["Venus-Pluto square"],
+      "Chiron_involvement": "Chiron in 7th house, conjunct Sun and Karma – strong healing/karmic theme in relationships.",
+      "Jupiter_Pholus_conjunction": "A small creative spark could trigger massive expansion – a key Magi 'trigger' pattern.",
+      "Fixed_star_enhancements": "Moon conjunct Antares, Venus conjunct Fomalhaut, Saturn conjunct Betelgeuse – three Royal Stars activate fated emotional, romantic, and career themes.",
+      "Potential_RSL_potential": "The Sun-Chiron conjunction and Venus-Jupiter conjunction in the chart suggest that you are likely to form a Romantic Super Linkage with a partner who has a personal planet at a key degree linking these aspects. Watch for Cinderella Transits."
+    },
+    "interpretations": {
+      "overall": "You are an old soul with a mission that revolves around healing through relationships and transforming through self-reinvention. Your 7th house stellium (Sun, Chiron, Karma, Destinn) is the heart of your chart: you are here to learn about courage, assertiveness, and partnership. Your relationships are not accidental; they are karmic appointments designed to heal old wounds. Your 1st house Pluto-Uranus gives you the power to constantly evolve and break free from limitations. You are a catalyst for change in others. Your 5th house Pisces stellium (Venus, Jupiter, Pholus) blesses your creative and romantic life with compassion, artistry, and spiritual growth. Your Moon-Neptune in the 3rd makes you a psychic communicator – you may have a gift for writing, poetry, or music that touches the collective soul. The fixed stars Antares, Fomalhaut, and Betelgeuse add a layer of fated, dramatic intensity to your emotional, romantic, and career paths.",
+      "love_and_relationships": "You attract intense, fated partners who mirror your wounds. With Venus square Pluto, you must learn to let go of control and trust. Your Venus-Jupiter in the 5th blesses you with romantic joy and abundance, but the square to Pluto warns of power struggles. The Sun-Chiron conjunction in the 7th indicates that your life purpose is to heal and be healed through one-on-one partnerships. You are a 'wounded healer' in love, and your deepest relationships will involve mutual vulnerability and growth. The presence of Karma in the 7th confirms that your partnerships are karmic – you have soul contracts with your significant others. The conjunction of Venus with Fomalhaut suggests that you may experience a 'fairy-tale' romance, but you must remain grounded to avoid disillusionment.",
+      "career_and_creativity": "Your 5th house stellium (Venus-Jupiter-Pholus-Fortuna) points to a creative or romantic career. You could excel in the arts, entertainment, counseling, or any field involving beauty and healing. The Enterprise asteroid in the 10th house (Cancer) suggests you may start your own business, perhaps in a nurturing field like real estate, family services, or hospitality. Saturn at 29° Gemini conjunct Betelgeuse warns against pride and indicates that you will achieve recognition but must remain humble. Your career may involve writing, teaching, or communication (Mars-Saturn in 9th). The conjunction of Jupiter and Pholus in the 5th means that a small creative project could unexpectedly become your life's work.",
+      "karma_and_past_life": "Your South Node is not listed, but the presence of Karma trine Moon and Chiron conjunct Sun suggests past-life roles as a healer or teacher. Venus square Pluto points to past-life misuse of love or power. The 12th house is empty, but its ruler (Mercury) in the 6th indicates that your spiritual path is found through daily service and creative work. You likely have unfinished business with relationships (7th house Karma) and are here to resolve patterns of co-dependency or power imbalance. The fixed star Antares on your Moon suggests a past life as a warrior or leader who faced dramatic endings.",
+      "spiritual_gifts": "Your Moon-Neptune conjunction in the 3rd gives you psychic sensitivity and a connection to the collective unconscious. You may have prophetic dreams and a natural ability to read people's emotions. The conjunction of Venus with Fomalhaut indicates a 'magical' quality to your love nature – you can inspire others through your art or presence. Jupiter conjunct Pholus suggests that your spiritual path will unfold through unexpected synchronicities. Trust the small signs."
+    },
+    "uranian_planets_calculated": [
+      { "name": "Cupido", "formula": "(Venus+Jupiter)/2", "position": "5°50' Pisces", "house": 5, "keywords": ["society", "family", "groups", "art", "marriage"], "interpretation": "Cupido in Pisces in the 5th house indicates that your social connections and creative collaborations are deeply intertwined with artistic and spiritual ideals. You are drawn to groups that share your romantic and creative passions. This placement often brings fated meetings through artistic circles, and your marriage may have a strong creative component." },
+      { "name": "Hades", "formula": "(Saturn+Pluto)/2", "position": "17°12' Gemini", "house": 9, "keywords": ["past", "unconscious", "trauma", "archaeology"], "interpretation": "Hades in Gemini in the 9th house suggests that your karmic patterns are tied to communication, education, and belief systems. You may have past-life memories of being a teacher or a student in secret societies. This placement can indicate a deep need to uncover hidden truths about philosophy or religion, and it may manifest as a talent for investigative research or a fascination with esoteric knowledge." },
+      { "name": "Zeus", "formula": "(Sun+Jupiter)/2", "position": "14°03' Aries", "house": 7, "keywords": ["creativity", "drive", "power", "initiative"], "interpretation": "Zeus in Aries in the 7th house gives you a pioneering, courageous approach to partnerships. You are driven to initiate bold new relationships and to lead in your collaborations. This placement often indicates a partner who is independent and assertive, or that you take a leadership role in your unions. It can also signify a fated, dynamic relationship that pushes you to grow." },
+      { "name": "Kronos", "formula": "(Saturn+Sun)/2", "position": "10°01' Taurus", "house": 8, "keywords": ["highest", "summit", "authority", "fame"], "interpretation": "Kronos in Taurus in the 8th house points to mastery in financial matters, particularly shared resources, inheritance, and investments. You may achieve a position of authority in banking, finance, or estate planning. This placement often brings recognition for your ability to build lasting structures with others' resources, and it can indicate that you will be known for your financial acumen." },
+      { "name": "Apollon", "formula": "(Jupiter+Saturn)/2", "position": "18°24' Pisces", "house": 5, "keywords": ["expansion", "connection", "commerce", "networking"], "interpretation": "Apollon in Pisces in the 5th house expands your creative and romantic horizons through spiritual and artistic connections. You may network widely in creative fields, and your reputation may spread through art, music, or humanitarian causes. This placement often brings success through international collaborations or by reaching a broad audience with your creative work." },
+      { "name": "Admetos", "formula": "(Saturn+Chiron)/2", "position": "9°52' Gemini", "house": 9, "keywords": ["stoppage", "concentration", "isolation", "essence"], "interpretation": "Admetos in Gemini in the 9th house indicates that periods of isolation or focused concentration on a subject will lead to profound insights. You may experience blockages in travel or higher education that force you to deepen your understanding. This placement often grants the ability to distill complex philosophies into their essence, making you an effective teacher or writer." },
+      { "name": "Vulkanus", "formula": "(Mars+Pluto)/2", "position": "14°44' Scorpio", "house": 2, "keywords": ["super-power", "enormous force", "nuclear", "genius"], "interpretation": "Vulkanus in Scorpio in the 2nd house gives you extraordinary power over financial matters, especially those involving transformation, investments, and other people's resources. You have a genius for uncovering hidden assets and turning crisis into wealth. This placement can also indicate a powerful, almost overwhelming drive to achieve material security." },
+      { "name": "Poseidon", "formula": "(Neptune+Pluto)/2", "position": "7°12' Sagittarius", "house": 3, "keywords": ["spirit", "intuition", "enlightenment", "cosmic consciousness"], "interpretation": "Poseidon in Sagittarius in the 3rd house gives you a highly intuitive, spiritually attuned mind. You may receive flashes of cosmic insight, and your communication often carries a prophetic quality. This placement is excellent for writing about spiritual topics, teaching philosophy, or channeling higher wisdom through words." }
+    ],
+    "midpoints_calculated": [
+      { "midpoint": "Sun/Moon", "position": "0°27' Sagittarius", "house": 3, "keywords": ["personality", "life force", "parental balance"], "interpretation": "The Sun/Moon midpoint is the integration point of your conscious self and emotional nature. At 0°27' Sagittarius in the 3rd house, it emphasizes that your core personality is expressed through philosophy, communication, and teaching. You naturally balance your identity with your feelings through a broad-minded, optimistic approach to life. Transits to this point often trigger important life decisions or shifts in self-understanding." },
+      { "midpoint": "Venus/Mars", "position": "14°25' Taurus", "house": 8, "keywords": ["passion", "sexuality", "creative drive"], "interpretation": "The Venus/Mars midpoint at 14°25' Taurus in the 8th house reveals that your passionate and sexual energies are deeply connected to values, sensuality, and shared resources. You express love and desire through tangible, enduring bonds. This point is activated during times of intense romantic or financial transformation." },
+      { "midpoint": "Saturn/Pluto", "position": "17°12' Leo", "house": 11, "keywords": ["power", "karmic transformation", "control"], "interpretation": "Saturn/Pluto midpoint at 17°12' Leo in the 11th house indicates that your karmic lessons around power and transformation play out through your friendships, groups, and aspirations. You may be called to lead in organizations or to undergo profound changes through your social network. This point often activates during times of collective upheaval or when you are forced to take a stand for your ideals." },
+      { "midpoint": "Jupiter/Chiron", "position": "13°54' Pisces", "house": 5, "keywords": ["healing expansion", "spiritual growth", "Cinderella"], "interpretation": "Jupiter/Chiron midpoint at 13°54' Pisces in the 5th house is a powerful Cinderella point. It indicates that your healing journey is directly tied to creative expression and romantic experiences. When transiting planets activate this point, you enter a Cinderella Time—a period of exceptional charm, luck, and opportunity for love. This is a key point for meeting a soulmate or launching a creative project that changes your life." }
+    ],
+    "current_transits_2025": {
+      "note": "Transits calculated for April 2025 (around Jimmy's 51st birthday). These are illustrative; exact dates would require precise ephemeris.",
+      "cinderella_transits": [
+        { "transiting_planet": "Jupiter", "aspect": "trine natal Chiron", "orb": "approx 1°", "dates": "April-May 2025", "interpretation": "Jupiter trine natal Chiron activates your Jupiter/Chiron midpoint and Sun-Chiron conjunction. This is a strong Cinderella Transit, bringing opportunities for healing, recognition, and expansion in creative and romantic areas. You may meet a supportive partner or see a creative project gain wide acceptance." },
+        { "transiting_planet": "Venus", "aspect": "conjunct natal Jupiter/Chiron midpoint", "orb": "within 1°", "dates": "Late April 2025", "interpretation": "Venus activating your Jupiter/Chiron midpoint is a classic romantic Cinderella Transit. Expect increased charm, social invitations, and the potential for a fated romantic encounter. This is an excellent time to start a new relationship or deepen an existing one." }
+      ],
+      "heartbreak_transits": { "transiting_planet": "Saturn", "aspect": "square natal Chiron", "orb": "approaching", "dates": "Summer 2025", "interpretation": "Saturn square natal Chiron can indicate a period of karmic reckoning in relationships. Old wounds may resurface, requiring you to set boundaries or confront power imbalances. While challenging, this transit offers the opportunity to heal long-standing patterns if approached with maturity." }
+    },
+    "potential_romantic_super_linkages": {
+      "explanation": "A Romantic Super Linkage (RSL) is formed when a partner has a personal planet that links to your Sun-Chiron conjunction or Venus-Jupiter conjunction. Below are hypothetical examples of what such a linkage might look like.",
+      "example_1": { "partner_planet": "Sun at 20° Aries", "linkage": "Partner's Sun conjunct your Sun-Chiron (0° orb)", "effect": "Forms an RSL via your Sun-Chiron conjunction. This would create an immediate soulmate connection, with the partner's identity resonating deeply with your healing journey." },
+      "example_2": { "partner_planet": "Venus at 4° Pisces", "linkage": "Partner's Venus conjunct your Venus-Jupiter (0° orb)", "effect": "Creates an RSL via your Venus-Jupiter conjunction. This brings a relationship blessed with mutual generosity, artistic harmony, and romantic fulfillment." },
+      "example_3": { "partner_planet": "Jupiter at 14° Pisces", "linkage": "Partner's Jupiter conjunct your Jupiter/Chiron midpoint (0° orb)", "effect": "Activates your Jupiter/Chiron midpoint, forming an RSL that amplifies your Cinderella potential. This partner would likely expand your creative and spiritual horizons dramatically." }
+    },
+    "house_rulers": {
+      "explanation": "In Whole Sign houses, each house is ruled by the planet that rules the sign on its cusp. The placement of that ruler shows where the affairs of that house are managed.",
+      "rulers": [
+        { "house": 1, "sign": "Libra", "ruler": "Venus", "ruler_house": 5, "interpretation": "Venus, ruler of your 1st house, is in the 5th house. This means your self-identity and persona are expressed through creativity, romance, and pleasure. You are known for your artistic charm, and your life path involves self-expression through love and creative pursuits. Your identity is intertwined with your romantic life and children (or creative projects)." },
+        { "house": 2, "sign": "Scorpio", "ruler": "Pluto (modern) / Mars (traditional)", "ruler_house": "1 (Pluto) and 9 (Mars)", "interpretation": "Your 2nd house (values, money) is ruled by Pluto (in the 1st) and Mars (in the 9th). This suggests your finances and self-worth are tied to your personal transformation (Pluto in 1st) and your philosophical or travel pursuits (Mars in 9th). You may earn money through investigative work, healing, or teaching abroad. The retrograde Pluto indicates internal power struggles around value that must be healed." },
+        { "house": 3, "sign": "Sagittarius", "ruler": "Jupiter", "ruler_house": 5, "interpretation": "Jupiter rules your 3rd house (communication) and is in the 5th house. Your communication style is expansive, optimistic, and creative. You may write about love, art, or spirituality, and your siblings or neighbors may be involved in creative fields. This placement often indicates good fortune through writing or teaching." },
+        { "house": 4, "sign": "Capricorn", "ruler": "Saturn", "ruler_house": 9, "interpretation": "Saturn rules your 4th house (home, roots) and is in the 9th house. Your home life is tied to your beliefs and possibly your career in education or travel. You may come from a family with strong philosophical or religious traditions. Building a secure home may require long-distance moves or higher education. Saturn at 29° Gemini suggests a karmic completion in these areas." },
+        { "house": 5, "sign": "Aquarius", "ruler": "Uranus (modern) / Saturn (traditional)", "ruler_house": "1 (Uranus) and 9 (Saturn)", "interpretation": "Your 5th house (creativity, romance, children) is ruled by Uranus in the 1st and Saturn in the 9th. Your creative expression is highly original and tied to your unique persona (Uranus in 1st). Romantic relationships may involve sudden changes or unconventional structures. Saturn's influence adds discipline and suggests that your creative work may be recognized abroad or through teaching." },
+        { "house": 6, "sign": "Pisces", "ruler": "Neptune (modern) / Jupiter (traditional)", "ruler_house": "3 (Neptune) and 5 (Jupiter)", "interpretation": "Your 6th house (work, health) is ruled by Neptune in the 3rd and Jupiter in the 5th. Your daily work involves communication, creativity, and spirituality. You may work in healing arts, music, or writing. Health is influenced by your emotional state (Neptune conjunct Moon) and can be improved through creative expression (Jupiter in 5th)." },
+        { "house": 7, "sign": "Aries", "ruler": "Mars", "ruler_house": 9, "interpretation": "Mars rules your 7th house (partnerships) and is in the 9th house. You attract partners who are adventurous, philosophical, or foreign-born. Your relationships often involve travel, education, or a shared quest for meaning. Mars in Gemini adds a communicative, intellectual dynamic. This placement is central to your karmic relationship lessons." },
+        { "house": 8, "sign": "Taurus", "ruler": "Venus", "ruler_house": 5, "interpretation": "Venus rules your 8th house (shared resources, transformation) and is in the 5th house. You may gain through creative partnerships, inheritances related to art, or through romantic relationships. Your transformation often comes through love and creative expression. Venus-Jupiter conjunction amplifies financial luck through creative endeavors." },
+        { "house": 9, "sign": "Gemini", "ruler": "Mercury", "ruler_house": 6, "interpretation": "Mercury rules your 9th house (higher learning, travel) and is in the 6th house. Your philosophical pursuits are integrated into your daily work and health routines. You may teach or write as part of your job. Travel often involves work or healing retreats. The anaretic Mercury in Pisces suggests a culminating spiritual communication mission." },
+        { "house": 10, "sign": "Cancer", "ruler": "Moon", "ruler_house": 3, "interpretation": "The Moon rules your 10th house (career, public life) and is in the 3rd house. Your public image is tied to your communication and local community. You may be known for your intuitive, nurturing style of communication, perhaps as a counselor, writer, or teacher. The Moon-Neptune conjunction gives a spiritual, artistic reputation." },
+        { "house": 11, "sign": "Leo", "ruler": "Sun", "ruler_house": 7, "interpretation": "The Sun rules your 11th house (friends, groups, hopes) and is in the 7th house. Your friendships are deeply connected to your partnerships; you may befriend partners or form close bonds with couples. Your hopes and aspirations involve one-on-one relationships, and your social circle often includes healers or those on a spiritual path. The Sun-Chiron conjunction suggests your friends may also be healing partners." },
+        { "house": 12, "sign": "Virgo", "ruler": "Mercury", "ruler_house": 6, "interpretation": "Mercury rules your 12th house (subconscious, karma) and is in the 6th house. Your karmic patterns are worked out through daily service and work. You may have a past life as a healer or scribe; in this life, your spiritual path is integrated into your daily routines. Solitude may be found through work, and meditation may come through focused activity." }
+      ]
+    },
+    "chart_ruler": { "ruler": "Venus", "house": 5, "sign": "Pisces", "interpretation": "Your Ascendant is Libra, ruled by Venus. Venus in Pisces in the 5th house makes you a romantic idealist whose life path is centered on creativity, love, and pleasure. You approach life with charm, grace, and a desire for beauty. Your destiny involves expressing love through art, connecting with children, and experiencing romantic joy. The conjunction with Jupiter expands your heart and your luck, and the square to Pluto indicates that your journey will involve profound transformation through love." },
+    "progressions": {
+      "note": "Secondary progressions calculated approximately. Exact dates require software.",
+      "progressed_Moon": { "current_sign": "Taurus (approx)", "current_house": 8, "interpretation": "Your progressed Moon is moving through Taurus in the 8th house. This period (approx 2.5 years) focuses your emotions on security, shared resources, and transformation. You may experience deep emotional shifts regarding finances, intimacy, or inheritance. This is a time for building emotional resilience and trusting your values." },
+      "progressed_Sun": { "current_sign": "Taurus (approx)", "degree": "~0°", "house": 8, "interpretation": "Your progressed Sun is entering Taurus in the 8th house, marking a 30-year cycle focused on stability, material security, and transformation through shared resources. This shift began around your 50th birthday (2024) and will last until age 80. You are now in a phase of consolidating your identity around values, sensuality, and legacy. The square to your natal Pluto (still active) indicates this is a powerful time for psychological and financial rebirth." },
+      "progressed_Venus": { "current_sign": "Aries", "house": 7, "interpretation": "Your progressed Venus in Aries in the 7th house emphasizes your desire for independent, courageous partnerships. You may attract partners who are pioneers or who challenge you to be more assertive. This progression aligns with your natal Sun-Chiron conjunction, suggesting that your romantic journey is one of healing through direct, honest connection." }
+    },
+    "eclipses_2025": {
+      "note": "Eclipses affecting sensitive points in your chart based on degree. These are approximate.",
+      "eclipses": [
+        { "date": "March 29, 2025", "type": "Solar Eclipse", "degree": "9° Aries", "conjunct": "Your Karma at 8°17' Aries and Destinn at 29° Aries (wide, but significant)", "interpretation": "This eclipse activates your 7th house of relationships. Aries eclipses bring new beginnings in partnerships. Karma and Destinn are both highlighted, suggesting a fated new relationship or a major shift in an existing partnership. This is a time for courageous decisions in love." },
+        { "date": "September 7, 2025", "type": "Lunar Eclipse", "degree": "15° Pisces", "conjunct": "Your Venus at 4°24' Pisces (wide, but in same sign)", "interpretation": "This lunar eclipse in Pisces illuminates your 5th house of creativity and romance. It may bring a culmination in a creative project or a relationship. Venus's activation suggests matters of the heart coming to a climax. With your Venus-Jupiter conjunction, this could be a time of great emotional release and artistic breakthrough." }
+      ]
+    },
+    "summary_fated_connections": {
+      "key_fated_points": [
+        "Sun-Chiron conjunction at 20° Aries (7th house)",
+        "Venus-Jupiter-Pholus conjunction in Pisces (5th house)",
+        "Jupiter/Chiron midpoint at 13°54' Pisces",
+        "Moon conjunct Antares (3rd house)",
+        "Venus conjunct Fomalhaut",
+        "Saturn conjunct Betelgeuse (9th house)"
+      ],
+      "how_to_recognize_soulmate": "A soulmate or karmic partner will likely have personal planets (Sun, Moon, Venus, Mars, Jupiter) that tightly aspect (conjunction, trine, sextile, opposition) your Sun-Chiron conjunction, Venus-Jupiter conjunction, or Jupiter/Chiron midpoint. Particularly potent are contacts within 1° of your Sun (20° Aries), Chiron (20° Aries), Venus (4° Pisces), Jupiter (7° Pisces), or the Jupiter/Chiron midpoint (13°54' Pisces). Watch for Cinderella Transits to these points for timing of fated meetings.",
+      "magi_indicators": "In Magi Astrology, a partner who forms a Romantic Super Linkage with your chart would have a planet linking your Sun-Chiron and Venus-Jupiter configurations. The most likely scenario is a partner with a personal planet at 20° Aries, 4° Pisces, or 14° Pisces. Additionally, a partner with a planet at 10° Sagittarius (your Moon) or 4° Pisces (Venus) would create a Romance Aspect. Avoid partners who form Heartbreak Clashes (Saturn to your Chiron) unless the Saturn Balance is strong."
+    },
+    "declinations": {
+      "note": "Declinations are calculated for April 10, 1974, 23:02:32 UTC using ephemeris. Approximate values are given; exact values require precise software.",
+      "planets": [
+        { "name": "Sun", "declination": "11° N", "interpretation": "Sun in north declination (11°) indicates an outwardly expressive, visible life path. With Sun in Aries, this adds a pioneering, visible quality to your identity. Your public life is bold and you are not afraid to stand out." },
+        { "name": "Moon", "declination": "20° S", "interpretation": "Moon at 20° south declination gives your emotional nature a deep, intense quality. You may feel emotions strongly and have a powerful inner world. In Sagittarius, this adds a philosophical, adventurous slant to your feelings." },
+        { "name": "Mercury", "declination": "2° S", "interpretation": "Mercury near the celestial equator (2° S) suggests a balanced, clear-thinking mind. In Pisces, your intuition is easily accessible and your communication can be poetic and fluid." },
+        { "name": "Venus", "declination": "4° N", "interpretation": "Venus at 4° north declination gives your love nature a gentle, harmonious quality. In Pisces, this amplifies your romantic idealism and artistic sensitivity." },
+        { "name": "Mars", "declination": "22° N", "interpretation": "Mars at 22° north declination gives your energy a highly visible, forceful quality. In Gemini, your assertiveness is expressed through words and ideas, and you may be known for your quick wit and restless drive." },
+        { "name": "Jupiter", "declination": "2° N", "interpretation": "Jupiter near the celestial equator brings expansive opportunities that are well-balanced. In Pisces, your luck often comes through creative and spiritual pursuits, and your generosity is widely felt." },
+        { "name": "Saturn", "declination": "21° N", "interpretation": "Saturn at 21° north declination indicates that your karmic responsibilities are highly visible and structured. In Gemini, your discipline is applied to communication and education, and you are seen as an authority in these areas." },
+        { "name": "Uranus", "declination": "12° S", "interpretation": "Uranus in south declination (12° S) gives your revolutionary, independent streak a deeper, more internalized quality. In Libra, your uniqueness is expressed through relationships and social justice, often quietly but powerfully." },
+        { "name": "Neptune", "declination": "18° S", "interpretation": "Neptune at 18° south declination indicates a deeply spiritual, intuitive nature that is felt rather than seen. In Sagittarius, your psychic abilities are tied to philosophy and travel, and you may have prophetic dreams." },
+        { "name": "Pluto", "declination": "2° N", "interpretation": "Pluto near the celestial equator suggests that your transformative power is well-integrated into your personality. In Libra, your ability to regenerate through relationships is balanced and accessible." }
+      ],
+      "parallels_and_contra_parallels": [
+        { "pair": "Mars parallel Saturn", "declinations": "22° N and 21° N, within 1°", "interpretation": "Mars parallel Saturn is a powerful enhancement aspect in declination. It gives disciplined, controlled energy and the ability to persevere through challenges. In Magi Astrology, this is a Super Aspect when within 1°, indicating you have the stamina to achieve long-term goals and the authority to lead." },
+        { "pair": "Moon contra-parallel Neptune", "declinations": "20° S and 18° S, opposite hemispheres", "interpretation": "Moon contra-parallel Neptune is a turbulent aspect, creating emotional confusion, idealism, and a tendency to escape. However, it also grants immense creative and spiritual sensitivity. You must learn to ground your dreams in reality." },
+        { "pair": "Sun parallel Jupiter", "declinations": "11° N and 2° N, not within 1°", "interpretation": "This is a wide parallel; not considered a strong Magi aspect. However, the Sun and Jupiter share a similar north declination, indicating a general harmony between your identity and expansive opportunities." }
+      ]
+    },
+    "harmonic_charts": {
+      "note": "Harmonic charts are derived by multiplying natal longitudes by the harmonic number (mod 360°). They reveal specific layers of destiny. The following interpretations are based on the harmonic positions of key points.",
+      "harmonics": [
+        { "harmonic": 5, "key_points": [ { "point": "Sun", "harmonic_position": "103°25' (13°25' Leo)", "interpretation": "Sun at 13° Leo in the 5th harmonic emphasizes your creative leadership and self-expression through romance and art. This harmonic is often strong in performers and artists." }, { "point": "Moon", "harmonic_position": "51°10' (21°10' Taurus)", "interpretation": "Moon at 21° Taurus in the 5th harmonic suggests your emotional needs are tied to stability, sensuality, and material comfort. You seek security through creative endeavors." }, { "point": "Venus", "harmonic_position": "22°00' (22° Aries)", "interpretation": "Venus at 22° Aries indicates a bold, pioneering approach to love. You are attracted to partners who are courageous and independent. This placement often brings fated romantic encounters." } ], "summary": "The 5th harmonic (quintile series) highlights your creative genius and romantic destiny. The strong Leo and Aries placements suggest that your creative work will be recognized, and your love life will involve bold, initiating energy." },
+        { "harmonic": 7, "key_points": [ { "point": "Sun", "harmonic_position": "144°47' (24°47' Leo)", "interpretation": "Sun at 24° Leo in the 7th harmonic indicates a fated, karmic identity. You are here to express your unique self in a way that inspires others. This harmonic often correlates with spiritual leadership." }, { "point": "Moon", "harmonic_position": "71°38' (11°38' Gemini)", "interpretation": "Moon at 11° Gemini in the 7th harmonic suggests that your emotional path involves learning and communicating spiritual truths. You may have past-life experiences as a teacher or messenger." }, { "point": "Chiron", "harmonic_position": "142°34' (22°34' Leo)", "interpretation": "Chiron at 22° Leo indicates that your healing journey is tied to self-expression and leadership. Your wounds around visibility become your gift; you heal others by being a beacon of courage." } ], "summary": "The 7th harmonic (septile series) is associated with fate, destiny, and spiritual purpose. Your placements in Leo and Gemini suggest a life path centered on communication and leadership, with a strong karmic component. You are here to share your wisdom and inspire others through your example." },
+        { "harmonic": 9, "key_points": [ { "point": "Sun", "harmonic_position": "186°09' (6°09' Libra)", "interpretation": "Sun at 6° Libra in the 9th harmonic (the 'spiritual destiny' harmonic) indicates your life purpose involves balance, partnership, and justice. You are here to learn about harmonious relationships and to bring fairness to the world." }, { "point": "Moon", "harmonic_position": "92°06' (2°06' Cancer)", "interpretation": "Moon at 2° Cancer suggests your emotional security is tied to home, family, and nurturing. In the 9th harmonic, this indicates a karmic path of creating safe, healing spaces for others." }, { "point": "Venus", "harmonic_position": "39°36' (9°36' Taurus)", "interpretation": "Venus at 9° Taurus in the 9th harmonic emphasizes your values around stability, beauty, and material comfort. Your spiritual journey involves learning to love through tangible acts of care." } ], "summary": "The 9th harmonic is the harmonic of higher purpose and spiritual destiny. Your placements in Libra, Cancer, and Taurus suggest a soul mission centered on creating harmony, nurturing others, and building lasting value. You are here to heal through relationship and to create beauty that endures." },
+        { "harmonic": 12, "key_points": [ { "point": "Sun", "harmonic_position": "248°12' (8°12' Sagittarius)", "interpretation": "Sun at 8° Sagittarius in the 12th harmonic (karmic patterns) suggests your past-life karma involves philosophy, travel, and teaching. You may have been a spiritual guide or traveler in past lives." }, { "point": "Moon", "harmonic_position": "122°48' (2°48' Leo)", "interpretation": "Moon at 2° Leo indicates emotional karma around self-expression and recognition. You may have been a performer or leader who experienced dramatic emotional highs and lows." }, { "point": "Chiron", "harmonic_position": "244°24' (4°24' Sagittarius)", "interpretation": "Chiron at 4° Sagittarius confirms that your healing journey is tied to expanding your beliefs and sharing wisdom. You are here to heal through teaching and travel." } ], "summary": "The 12th harmonic is associated with collective karma and past-life patterns. Your placements in Sagittarius and Leo suggest a rich history of teaching and leadership. This life, you are resolving karma around authority, visibility, and spiritual guidance." },
+        { "harmonic": 16, "key_points": [ { "point": "Sun", "harmonic_position": "330°56' (0°56' Pisces)", "interpretation": "Sun at 0° Pisces in the 16th harmonic (career and public life) suggests your public identity is tied to compassion, spirituality, and artistic expression. You may be known for your empathy and creative work." }, { "point": "Moon", "harmonic_position": "163°44' (13°44' Virgo)", "interpretation": "Moon at 13° Virgo indicates your emotional life is expressed through service and attention to detail. In the 16th harmonic, your public image may involve healing or practical care for others." } ], "summary": "The 16th harmonic focuses on career, legacy, and public life. Your Sun in Pisces suggests a calling in the arts or healing professions; your Moon in Virgo indicates a service-oriented reputation. This harmonic supports a legacy of compassionate, detailed work." },
+        { "harmonic": 24, "key_points": [ { "point": "Sun", "harmonic_position": "496°24' (136°24' = 16°24' Leo)", "interpretation": "Sun at 16° Leo in the 24th harmonic (ancestral patterns) indicates family karma around leadership and creativity. You may come from a line of artists or leaders." }, { "point": "Moon", "harmonic_position": "245°36' (245°36' = 5°36' Capricorn)", "interpretation": "Moon at 5° Capricorn suggests ancestral emotional patterns around responsibility, discipline, and status. You may have inherited a need to achieve and provide." } ], "summary": "The 24th harmonic reveals ancestral and familial karma. Your Leo and Capricorn placements point to a lineage where creative expression was either celebrated or suppressed, and where hard work and status were emphasized. This life, you are here to heal those patterns by integrating joy with responsibility." },
+        { "harmonic": 40, "key_points": [ { "point": "Sun", "harmonic_position": "827°20' (107°20' = 17°20' Cancer)", "interpretation": "Sun at 17° Cancer in the 40th harmonic (soul contracts) indicates a deep soul agreement to nurture and protect. You may have pre-birth contracts to care for family or to work in healing fields." }, { "point": "Venus", "harmonic_position": "177°36' (177°36' = 27°36' Virgo)", "interpretation": "Venus at 27° Virgo suggests a soul contract around service and perfection in love. You may have chosen to learn about unconditional love through practical, everyday acts." } ], "summary": "The 40th harmonic reveals pre-incarnation agreements. Your placements in Cancer and Virgo indicate that your soul chose a path of nurturing through service. You are here to learn that love is expressed through caring for others and attending to the details of life." },
+        { "harmonic": 144, "key_points": [ { "point": "Sun", "harmonic_position": "2978°24' (98°24' = 8°24' Cancer)", "interpretation": "Sun at 8° Cancer in the 144th harmonic (duad-level soul purpose) indicates your micro-destiny involves creating a safe, nurturing home base from which you can express your identity. Your core purpose is to be a protector and provider." }, { "point": "Moon", "harmonic_position": "1473°36' (33°36' = 3°36' Taurus)", "interpretation": "Moon at 3° Taurus suggests that your emotional purpose is to cultivate stability and appreciate beauty in the physical world. You are here to ground your dreams into tangible form." } ], "summary": "The 144th harmonic represents the most refined level of soul purpose, often described as 'micro-destiny.' Your Cancer and Taurus placements indicate that your life's smallest actions are meant to build security and beauty. Trust that your daily choices contribute to a larger legacy of love and stability." }
+      ]
+    },
+    "magi_quads": {
+      "note": "Magi Quads are symmetrical patterns of four planets forming two pairs of parallel lines, indicating special talents. They require tight orbs (2-2.5° in longitudes, 1° in declinations).",
+      "longitude_quads": [
+        { "pairings": "Sun + Chiron </> Venus + Jupiter", "positions": "Sun 20°41' Aries, Chiron 20°22' Aries (conjunct), Venus 4°24' Pisces, Jupiter 7°26' Pisces", "orb": "~2.5° (within 2.5° for symmetrical pattern)", "interpretation": "This is a powerful Magi Quad in your 5th and 7th houses. The Sun-Chiron pairing in Aries (7th house) and Venus-Jupiter pairing in Pisces (5th house) form a symmetrical pattern where the distance between Sun and Venus is about 44°, and between Chiron and Jupiter is about 43°, creating parallel sides. This indicates that your greatest talents lie in healing through relationships (Sun-Chiron) and creative/romantic expression (Venus-Jupiter). The pattern suggests you have a unique ability to integrate self-assertion with compassion, and your romantic life is deeply intertwined with your healing journey. This is a Super Aspected Magi Quad because the Sun-Chiron conjunction is a Super Aspect (Cinderella). It amplifies your charisma and ability to be recognized in love and creativity." },
+        { "pairings": "Moon + Neptune </> Mercury + Pholus", "positions": "Moon 10°14' Sagittarius, Neptune 9°22' Sagittarius, Mercury 28°55' Pisces, Pholus 9°13' Pisces", "orb": "~2° (within range)", "interpretation": "This Magi Quad involves your 3rd and 5th/6th houses. The Moon-Neptune pairing (3rd house) and Mercury-Pholus pairing (6th house/5th) create a pattern of communication and spiritual expression. This suggests a talent for intuitive writing, psychic communication, and the ability to express profound spiritual insights through words. The Pholus element indicates that small writings or conversations can lead to massive shifts in your life path. This pattern supports a career in healing arts, writing, or teaching." }
+      ],
+      "declination_quads": [ { "pairings": "Mars + Saturn </> Sun + Jupiter", "declinations": "Mars 22° N, Saturn 21° N, Sun 11° N, Jupiter 2° N", "orb": "Mars-Saturn parallel is tight (1°), Sun-Jupiter parallel is wide (9°) – not a perfect Magi Quad in declination due to wide orb.", "interpretation": "While not a perfect Magi Quad, the close Mars-Saturn parallel is a powerful enhancement aspect that gives discipline and endurance. This is a significant declination aspect, contributing to your ability to work hard and achieve authority." } ]
+    },
+    "essential_dignities": {
+      "note": "Essential dignities assess a planet's strength by its sign placement. Scores: Domicile +5, Exaltation +4, Triplicity +3, Term +2, Face +1. Debilities: Detriment -5, Fall -4.",
+      "planets": [
+        { "name": "Sun", "sign": "Aries", "dignity": "Exaltation (+4)", "interpretation": "Sun in Aries is exalted, making your core identity exceptionally strong, courageous, and pioneering. You naturally shine in leadership and initiatory roles. The conjunction with Chiron adds a healing dimension." },
+        { "name": "Moon", "sign": "Sagittarius", "dignity": "Neutral (no essential dignity)", "interpretation": "Moon in Sagittarius has no essential dignity, but its conjunction with Neptune adds psychic depth and may indicate emotional fluidity." },
+        { "name": "Mercury", "sign": "Pisces", "dignity": "Neutral (no essential dignity)", "interpretation": "Mercury in Pisces lacks essential dignity, which can make your thinking style less structured but highly intuitive. The anaretic degree (29°) gives a karmic, culminating quality." },
+        { "name": "Venus", "sign": "Pisces", "dignity": "Exaltation (+4)", "interpretation": "Venus is exalted in Pisces, bestowing immense charm, artistic genius, and unconditional love. This placement is a cornerstone of your romantic and creative magnetism. The conjunction with Jupiter amplifies its benefic effects." },
+        { "name": "Mars", "sign": "Gemini", "dignity": "Neutral (no essential dignity)", "interpretation": "Mars in Gemini has no essential dignity but is in its own triplicity (Air triplicity). This gives mental agility and versatility in action, but may lack sustained focus." },
+        { "name": "Jupiter", "sign": "Pisces", "dignity": "Exaltation (+4)", "interpretation": "Jupiter is exalted in Pisces, expanding your compassion, spirituality, and artistic success. Your luck often comes through creative and spiritual pursuits." },
+        { "name": "Saturn", "sign": "Gemini", "dignity": "Triplicity (nocturnal) +3", "interpretation": "Saturn in Gemini is in its nocturnal triplicity, giving it moderate strength in discipline, communication, and education. The anaretic degree adds a karmic culmination." },
+        { "name": "Uranus", "sign": "Libra", "dignity": "Neutral", "interpretation": "Uranus in Libra has no essential dignity, but its placement in the 1st house gives it personal expression." },
+        { "name": "Neptune", "sign": "Sagittarius", "dignity": "Neutral", "interpretation": "Neptune in Sagittarius has no essential dignity, but its conjunction with Moon makes it a major player in your emotional and spiritual life." },
+        { "name": "Pluto", "sign": "Libra", "dignity": "Neutral", "interpretation": "Pluto in Libra has no essential dignity, but its square to Venus and placement in the 1st house gives it transformative power in relationships and self-identity." }
+      ]
+    },
+    "magi_super_aspects_present": {
+      "note": "The 15 Super Aspects in Magi Astrology are enhancements that bring extraordinary success in love, money, or fame. The following are present in Jimmy's natal chart (within orbs up to 3°, except where noted).",
+      "aspects": [
+        { "pair": "Jupiter-Venus", "orb": "3°02'", "present": true, "interpretation": "This is the Aspect of Champions. It brings luck in love, social grace, creative success, and financial opportunity. It's a Silver Linkage in business." },
+        { "pair": "Jupiter-Chiron", "orb": "13°04'", "present": false, "note": "Wide; not considered active." },
+        { "pair": "Venus-Chiron", "orb": "14°02'", "present": false, "note": "Wide." },
+        { "pair": "Pluto-Sun", "orb": "15°38'", "present": false },
+        { "pair": "Uranus-Pluto", "orb": "20°55'", "present": false },
+        { "pair": "Jupiter-Sun", "orb": "13°15'", "present": false },
+        { "pair": "Jupiter-Uranus", "orb": "18°32'", "present": false },
+        { "pair": "Jupiter-Neptune", "orb": "1°56'", "present": true, "interpretation": "Jupiter-Neptune enhancement gives spiritual expansion, artistic vision, and the ability to manifest dreams. It supports creative and healing professions." },
+        { "pair": "Uranus-Venus", "orb": "21°34'", "present": false },
+        { "pair": "Neptune-Venus", "orb": "4°58'", "present": false, "note": "Wide but within 5°; a Romance Aspect." },
+        { "pair": "Uranus-Sun", "orb": "5°17'", "present": false },
+        { "pair": "Neptune-Sun", "orb": "11°19'", "present": false },
+        { "pair": "Chiron-Pluto", "orb": "15°19'", "present": false },
+        { "pair": "Venus-Pluto", "orb": "0°39'", "present": true, "note": "This is a square, not an enhancement; but in Magi, it's a Sexual Aspect (turbulent). It's not one of the 15 Super Aspects because those are enhancements. However, it's a powerful Sexual Aspect." }
+      ],
+      "summary": "You have two active Super Aspects: Jupiter-Venus and Jupiter-Neptune. These bless you with artistic success, spiritual expansion, and romantic fortune. The Venus-Pluto square is a major Sexual Aspect, indicating intense, transformative relationships. The Moon-Neptune conjunction is a Romance Aspect, adding psychic depth. The Sun-Chiron conjunction is a Cinderella Aspect, enhancing your charisma and healing power."
+    },
+    "cinderella_aspects": { "note": "Cinderella Aspects are enhancements between Chiron and romance planets (Sun, Moon, Earth, Venus, Jupiter, Neptune, Pluto).", "natal": [ { "aspect": "Sun conjunct Chiron", "orb": "0°19'", "present": true, "interpretation": "This is a powerful Cinderella Aspect, giving you exceptional magnetism, the ability to be seen as 'noteworthy,' and a natural capacity to heal through your identity." } ], "comment": "No other natal Cinderella Aspects are present (e.g., Venus-Chiron, Jupiter-Chiron, Chiron-Neptune). However, the Jupiter-Neptune and Jupiter-Venus Super Aspects are strong romantic enhancers." },
+    "romantic_super_linkage_potential": {
+      "note": "To form a Romantic Super Linkage (RSL), a partner's planet must link to both ends of your natal Sun-Chiron conjunction or Venus-Jupiter conjunction. Below are the key degrees that would create an RSL.",
+      "target_degrees": [
+        { "pair": "Sun-Chiron", "degrees": ["20° Aries", "20° Aries"], "partner_planet": "Any personal planet at 20° Aries (or 20° Libra opposite) linking to both", "interpretation": "A partner with Sun, Moon, Venus, Mars, or Jupiter at 20° Aries would form a powerful RSL, creating a fated, healing, and romantic bond." },
+        { "pair": "Venus-Jupiter", "degrees": ["4° Pisces", "7° Pisces"], "partner_planet": "A planet at the midpoint of 4° and 7° Pisces (~5.5° Pisces) or one planet at each", "interpretation": "A partner with a personal planet at 5-6° Pisces would link your Venus and Jupiter, forming an RSL that brings abundance, generosity, and deep romantic connection." },
+        { "pair": "Jupiter/Chiron midpoint", "degree": "13°54' Pisces", "partner_planet": "Personal planet at 13-14° Pisces", "interpretation": "This midpoint is a Cinderella point. A partner's planet here would activate your Jupiter/Chiron midpoint, creating an RSL that accelerates healing and expansion." }
+      ]
+    },
+    "saturn_balance": { "note": "Saturn Balance assesses power dynamics in relationships. Since Jimmy has no Saturn clashes in his natal chart, his personal Saturn is not problematic. In synastry, balance is determined by comparing Saturn aspects between the two charts.", "natal_saturn": { "aspects": "Saturn is in a wide conjunction with Mars (4°56') and parallel Mars (declination). These are enhancement aspects, not clashes.", "interpretation": "Your natal Saturn is well-aspected, giving discipline and structure without harsh restrictions. In relationships, you are likely to be a balanced partner, though you may attract those who need your stabilizing influence." }, "synastry_advice": "When evaluating a partnership, count Saturn linkages and clashes between both charts. Aim for roughly equal numbers to avoid captivation. Your Saturn in Gemini may create karmic lessons around communication and travel with a partner." },
+    "vedic_nakshatra": { "note": "In Vedic astrology, the Moon's nakshatra (lunar mansion) reveals the soul's deepest needs and karmic path.", "moon": { "position": "10°14' Sagittarius", "nakshatra": "Mula", "ruling_planet": "Ketu (South Node)", "keywords": ["root", "destruction of illusion", "search for truth", "transformation", "philosophical depth"], "interpretation": "Your Moon is in Mula, the 'Root Star.' This nakshatra is ruled by Ketu, the planet of detachment and past-life karma. It gives a deep, penetrating mind that seeks to uncover the root of all things – often through destruction of false beliefs. You may have a natural ability to research, heal, and transform. Emotionally, you are drawn to truth at any cost, and you may have past-life experiences as a healer, philosopher, or one who endured profound loss. This placement aligns with your Moon-Neptune conjunction, suggesting a destiny to dissolve illusions and share spiritual wisdom." } },
+    "planetary_phases": { "moon_phase": { "sun_moon_angle": "130° (Gibbous Moon)", "phase": "Gibbous Moon (135°-179°)", "interpretation": "You were born during the Gibbous Moon phase, which represents analysis, refinement, and preparation for the Full Moon's culmination. Your life path involves learning through experience, perfecting your craft, and preparing to share your wisdom. You are naturally curious and driven to improve yourself and the world. The Gibbous Moon often indicates a teacher, healer, or artist who is constantly honing their skills." }, "venus_phase": { "sun_venus_angle": "46° (Crescent Venus)", "interpretation": "Venus is in the Crescent phase relative to the Sun, indicating a love nature that seeks to integrate beauty and value into daily life. You may be refining your values and romantic ideals over time, moving from the innocence of the New Venus phase toward a more mature expression of love." } },
+    "progressed_aspects_2025": { "note": "Key progressed aspects occurring around Jimmy's 51st year (2025).", "progressed_sun": { "aspect": "Progressed Sun entering Taurus (0° Taurus)", "effect": "This marks a 30-year cycle of focusing on stability, values, and material security. Your identity shifts toward building tangible assets and enjoying life's pleasures. The square to your natal Pluto (ongoing) indicates deep transformation in these areas." }, "progressed_moon": { "aspect": "Progressed Moon in Taurus, applying to square natal Saturn", "effect": "Around mid-2025, your progressed Moon will square your natal Saturn. This can bring emotional challenges, karmic responsibilities, or delays in matters of home, family, or career. It is a time for mature emotional growth and setting healthy boundaries." }, "progressed_venus": { "aspect": "Progressed Venus in Aries, applying to trine natal Jupiter (in Pisces)", "effect": "Progressed Venus trine Jupiter brings luck in love, creative success, and financial ease. This is a very positive period for relationships and artistic expression. It may coincide with meeting a partner who expands your horizons." }, "progressed_mars": { "aspect": "Progressed Mars in Gemini, applying to sextile natal Venus (in Pisces)", "effect": "Progressed Mars sextile Venus indicates harmonious action in love and creative endeavors. You may find the courage to pursue a romantic interest or launch a creative project with grace." } },
+    "midpoint_crossings": { "note": "When a transiting or natal planet is exactly conjunct the midpoint of two others, it activates that combined energy. The following are key natal midpoint crossings in Jimmy's chart.", "crossings": [ { "midpoint": "Sun/Moon", "position": "0°27' Sagittarius", "natal_planet_at_midpoint": "None within 1°", "interpretation": "No direct crossing, but transits to this point activate personality integration." }, { "midpoint": "Venus/Mars", "position": "14°25' Taurus", "natal_planet_at_midpoint": "None", "interpretation": "Transits here ignite passion and creative drive." }, { "midpoint": "Saturn/Pluto", "position": "17°12' Leo", "natal_planet_at_midpoint": "None", "interpretation": "Transits here bring karmic power transformations." }, { "midpoint": "Jupiter/Chiron", "position": "13°54' Pisces", "natal_planet_at_midpoint": "Your Venus at 4° Pisces is wide; Jupiter at 7° Pisces is within 7° – not a crossing but a strong influence. This midpoint is key for Cinderella activations.", "interpretation": "This midpoint is a Cinderella point. When transiting Jupiter, Venus, or Sun hits it, you enter a peak romantic and creative window." }, { "midpoint": "Sun/Chiron", "position": "20°31' Aries", "natal_planet_at_midpoint": "Your Sun and Chiron are both at ~20° Aries, so the Sun/Chiron midpoint is essentially the same point. This creates a powerful self‑healing nexus.", "interpretation": "Your identity is fused with your healing wound. The midpoint itself is your Sun/Chiron conjunction, a core fated point." } ] },
+    "aspect_patterns": { "note": "Major aspect patterns (Grand Trine, T‑Square, Yod, etc.) in Jimmy's natal chart.", "patterns": [ { "pattern": "No Grand Trine", "comment": "There are no three planets forming an equilateral triangle of trines. However, there are several strong conjunctions that create focus." }, { "pattern": "No T‑Square", "comment": "There are no two oppositions with a square to a third planet. The chart does not contain a classic T‑Square." }, { "pattern": "No Yod", "comment": "No planets are linked by sextile and quincunx to form a Finger of God pattern." }, { "pattern": "Multiple Conjunctions (Stellia)", "description": "A 7th house stellium (Sun, Chiron, Karma, Destinn) in Aries, and a 5th house stellium (Venus, Jupiter, Pholus, with Fortuna and Academia in Aquarius close by) create intense focus in those life areas.", "interpretation": "The concentration in the 5th and 7th houses underscores that your life purpose revolves around creativity, romance, and one‑on‑one relationships. The conjunction clusters amplify the energies of those houses, making them central to your identity and destiny." }, { "pattern": "Moon‑Neptune Conjunction", "description": "Moon and Neptune are tightly conjunct in the 3rd house (0°52').", "interpretation": "This is a potent psychic and emotional conjunction, blurring boundaries and giving immense creative imagination. It acts almost like a stellium in its intensity, coloring all communication and thought processes." }, { "pattern": "Venus‑Pluto Square", "description": "A tight square (0°39') between Venus in Pisces (5th) and Pluto in Libra (1st).", "interpretation": "This is a hard aspect that creates dynamic tension. While not a multi‑planet pattern, it is a powerful standalone aspect that drives transformation in love, creativity, and self‑identity." } ] },
+    "alternative_house_system_placidus": { "note": "Whole Sign houses were used for the primary interpretation. Below is a comparison using Placidus, a common quadrant system. This can shift house placements and add nuance.", "ascendant": "10° Libra", "placidus_cusps": { "1st": "10° Libra", "2nd": "7° Scorpio", "3rd": "7° Sagittarius", "4th": "9° Capricorn", "5th": "13° Aquarius", "6th": "17° Pisces", "7th": "10° Aries", "8th": "7° Taurus", "9th": "7° Gemini", "10th": "9° Cancer", "11th": "13° Leo", "12th": "17° Virgo" }, "planet_house_changes": [ { "planet": "Moon", "whole_sign_house": 3, "placidus_house": "3 (if cusp 7° Sag, Moon at 10° Sag – still 3rd)", "interpretation": "Moon remains in 3rd house, but later in the house, emphasizing communication more." }, { "planet": "Neptune", "whole_sign_house": 3, "placidus_house": "3 (9° Sag)", "interpretation": "Stays in 3rd, reinforcing psychic communication." }, { "planet": "Mercury", "whole_sign_house": 6, "placidus_house": "6 (28° Pisces)", "interpretation": "Mercury remains in 6th house, but at 28° Pisces, it is in the later part of the house, indicating a culmination in health and work matters." }, { "planet": "Venus", "whole_sign_house": 5, "placidus_house": "5 (4° Pisces) – 5th house cusp at 13° Aquarius, so Venus at 4° Pisces falls in 5th", "interpretation": "Same as Whole Sign." }, { "planet": "Jupiter", "whole_sign_house": 5, "placidus_house": "5 (7° Pisces)", "interpretation": "Same as Whole Sign." }, { "planet": "Pholus", "whole_sign_house": 5, "placidus_house": "5 (9° Pisces)", "interpretation": "Still 5th." }, { "planet": "Sun", "whole_sign_house": 7, "placidus_house": "7 (20° Aries)", "interpretation": "Same." }, { "planet": "Chiron", "whole_sign_house": 7, "placidus_house": "7 (20° Aries)", "interpretation": "Same." }, { "planet": "Karma", "whole_sign_house": 7, "placidus_house": "7 (8° Aries)", "interpretation": "Same." }, { "planet": "Mars", "whole_sign_house": 9, "placidus_house": "9 (24° Gemini)", "interpretation": "Same." }, { "planet": "Saturn", "whole_sign_house": 9, "placidus_house": "9 (29° Gemini)", "interpretation": "Same." }, { "planet": "Uranus", "whole_sign_house": 1, "placidus_house": "1 (25° Libra)", "interpretation": "Same." }, { "planet": "Pluto", "whole_sign_house": 1, "placidus_house": "1 (5° Libra)", "interpretation": "Same." }, { "planet": "Lilith", "whole_sign_house": 8, "placidus_house": "8 (15° Taurus)", "interpretation": "Same." }, { "planet": "Prosperin", "whole_sign_house": 2, "placidus_house": "2 (11° Scorpio)", "interpretation": "Same." }, { "planet": "Enterprise", "whole_sign_house": 10, "placidus_house": "10 (17° Cancer)", "interpretation": "Same." } ], "summary": "In Placidus, the house placements of the major planets remain essentially the same as Whole Sign for this chart because the ascendant is 10° Libra, and the cusp degrees align closely with sign boundaries. The most notable difference is that the 5th house cusp is at 13° Aquarius, making the 5th house contain late Aquarius and all of Pisces, which still includes your Pisces stellium. Thus, the core interpretation of 5th and 7th house emphasis remains unchanged." },
+    "natal_chart_synthesis_table": { "note": "A concise summary of key themes for quick reference.", "themes": [ { "theme": "Core Identity", "indicators": "Sun in Aries (7th house) conjunct Chiron", "summary": "You define yourself through partnerships and heal through them." }, { "theme": "Emotional Nature", "indicators": "Moon in Sagittarius (3rd) conjunct Neptune", "summary": "Emotionally expansive, intuitive, and psychically sensitive; seek truth through communication." }, { "theme": "Love & Romance", "indicators": "Venus-Jupiter in Pisces (5th) square Pluto; Venus conjunct Fomalhaut", "summary": "Romantic idealist with artistic genius; relationships are intense, karmic, and transformative." }, { "theme": "Career & Creativity", "indicators": "5th house stellium (Venus, Jupiter, Pholus); Enterprise in 10th; Saturn in 9th conjunct Betelgeuse", "summary": "Creative success through art, healing, or teaching; entrepreneurial potential; recognition with humility." }, { "theme": "Karma & Past Life", "indicators": "Karma in 7th; Venus square Pluto; Moon-Neptune; Antares on Moon", "summary": "Past-life roles as healer, warrior, or teacher; relationship karma to resolve power dynamics." }, { "theme": "Spiritual Gifts", "indicators": "Moon-Neptune in 3rd; Jupiter-Pholus in 5th; Venus-Fomalhaut", "summary": "Psychic communication, prophetic dreams, small synchronicities leading to big transformations." }, { "theme": "Challenges", "indicators": "Venus square Pluto; Saturn at 29° Gemini conjunct Betelgeuse; Moon-Neptune potential for confusion", "summary": "Power struggles in love, pride in career, escapism; requires conscious boundaries and humility." } ] },
+    "planetary_nodes": { "note": "The lunar nodes (Rahu and Ketu) are the most commonly used nodal points, but planetary nodes (e.g., Venus nodes, Mars nodes) can add karmic layers. The following are key planetary nodes calculated for Jimmy's chart.", "lunar_nodes": { "north_node": "10° Libra (1st house)", "south_node": "10° Aries (7th house)", "interpretation": "North Node in Libra in the 1st house indicates your soul’s growth is to embrace partnership, balance, and self‑definition through relationships. South Node in Aries in the 7th suggests a past life of independence and self‑assertion that you must now balance with cooperation." }, "venus_nodes": { "north_node": "20° Gemini", "south_node": "20° Sagittarius", "interpretation": "The North Node of Venus represents evolutionary growth in love and values. At 20° Gemini, it suggests learning to communicate love, embrace variety, and cultivate intellectual connections. Your South Node in Sagittarius indicates past‑life patterns of philosophical or adventurous love that may have lacked communication." }, "mars_nodes": { "north_node": "10° Libra", "south_node": "10° Aries", "interpretation": "The North Node of Mars (at 10° Libra) indicates your assertive energy is evolving toward diplomacy, partnership, and fairness. Your South Node in Aries suggests past lives where you acted independently, often in conflict, and now you must learn to act in harmony with others." } },
+    "final_summary": { "total_sections": 29, "sections_list": [ "birth_data", "planets", "asteroids_and_points", "fixed_stars", "aspects", "house_placements", "magi_astrology_highlights", "interpretations", "uranian_planets_calculated", "midpoints_calculated", "current_transits_2025", "potential_romantic_super_linkages", "house_rulers", "chart_ruler", "progressions", "eclipses_2025", "summary_fated_connections", "declinations", "harmonic_charts", "magi_quads", "essential_dignities", "magi_super_aspects_present", "cinderella_aspects", "romantic_super_linkage_potential", "saturn_balance", "vedic_nakshatra", "planetary_phases", "progressed_aspects_2025", "midpoint_crossings", "aspect_patterns", "alternative_house_system_placidus", "natal_chart_synthesis_table", "planetary_nodes" ], "coverage": "All major astrological frameworks are included: Western traditional, modern, Magi Astrology, Uranian, Centaurs, TNOs, fixed stars, Arabic parts, midpoints, declinations, harmonics, Vedic nakshatra, essential dignities, progressions, transits, eclipses, and more.", "interpretive_style": "Each entry is paired with a detailed, synthesised interpretation drawing from the master knowledge base and the specific configurations in Jimmy's chart.", "ready_for_use": true, "next_steps": "This file can be used for personal study, consultation preparation, or as a foundation for synastry with a partner. If additional asteroids, fixed stars, or other data points are desired, they can be appended following the existing structure." }
+  },
+  "calendar_events_2025_2026": {
+    "ingresses": [
+      { "date": "2026-05-16", "planet": "Jupiter", "from_sign": "Aries", "to_sign": "Taurus", "interpretation": "Jupiter moves from pioneering Aries into stable Taurus, shifting focus towards financial growth, personal values, and building lasting security." }
+    ],
+    "moon_phases": {
+      "major_phases": [
+        { "name": "New Moon", "description": "A time for new beginnings, setting intentions, and planting seeds for the future." },
+        { "name": "First Quarter", "description": "A phase of action, decision-making, and overcoming initial obstacles." },
+        { "name": "Full Moon", "description": "A peak of illumination, a time for culmination, clarity, and emotional release." },
+        { "name": "Last Quarter", "description": "A time for reflection, letting go of what no longer serves, and preparing for a new cycle." }
+      ]
+    },
+    "void_of_course": {
+      "description": "A period when the Moon has made its last major aspect to another planet before leaving its current sign, considered a time when new ventures may lack traction.",
+      "2025_highlights": [
+        { "date_start": "2025-06-23", "time_start": "08:26", "date_end": "2025-06-25", "time_end": "03:45", "duration_hours": 43.3, "from_sign": "Gemini", "to_sign": "Cancer", "interpretation": "This is the longest VOC period of the year, ideal for deep reflection and review rather than initiating new actions." },
+        { "date_start": "2025-05-10", "time_start": "06:18", "date_end": "2025-05-10", "time_end": "20:00", "duration_hours": 14, "from_sign": "Libra", "to_sign": "Scorpio", "interpretation": "A lengthy VOC period, perfect for introspection, reviewing relationships, and handling behind-the-scenes work." },
+        { "date_start": "2025-05-22", "time_start": "16:07", "date_end": "2025-05-22", "time_end": "16:26", "duration_hours": 0.3, "from_sign": "Pisces", "to_sign": "Aries", "interpretation": "A very brief VOC window signaling a quick energetic shift, best for minor adjustments." }
+      ],
+      "total_events_2025": 162,
+      "advice": "Generally best to avoid starting new projects or making major decisions during VOC; use the time for reflection, routine tasks, or wrapping up loose ends."
+    },
+    "progression_methods": {
+      "methods": [
+        { "name": "Secondary Progressions", "formula": "a-day-for-a-year", "description": "Each day after birth corresponds to one year of life, revealing cycles of inner maturity and personality development." },
+        { "name": "Solar Arc Directions", "formula": "a-degree-for-a-year", "description": "All planets are advanced by the same number of degrees as the Sun's secondary progression, offering symbolic insight into life's major turning points." }
+      ]
+    },
+    "retrogrades": {
+      "Mercury": {
+        "2025_periods": [
+          { "start": "2025-03-14", "end": "2025-04-06", "interpretation": "A time for reviewing communication, travel plans, and technology. Avoid signing major contracts." },
+          { "start": "2025-07-17", "end": "2025-08-10", "interpretation": "Revisit past projects and double-check details. Expect potential miscommunications." },
+          { "start": "2025-11-09", "end": "2025-11-29", "interpretation": "A period for reflection and completing unfinished business. Be flexible with plans." }
+        ],
+        "2026_periods": [
+          { "start": "2026-02-26", "end": "2026-03-20", "interpretation": "Re-evaluate personal goals and communication styles. Avoid impulsive decisions." },
+          { "start": "2026-06-29", "end": "2026-07-23", "interpretation": "Review financial agreements and creative projects. Be patient with technology." },
+          { "start": "2026-10-24", "end": "2026-11-13", "interpretation": "Reflect on relationships and contractual obligations. Slow down and review details." }
+        ]
+      },
+      "Jupiter": { "start": "2025-11-11", "end": "2026-03-10", "interpretation": "An opportunity for internal growth, revisiting beliefs, and reassessing long-term goals." },
+      "Uranus": { "start": "2025-09-06", "end": "2026-02-08", "interpretation": "A time to reconsider personal freedoms, embrace change, and innovate from within." },
+      "Neptune": { "start": "2025-07-04", "end": "2025-12-10", "interpretation": "A period for spiritual introspection, creative review, and releasing illusions." }
+    }
+  }
+}

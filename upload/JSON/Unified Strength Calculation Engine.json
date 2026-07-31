@@ -1,0 +1,36 @@
+{
+  "client": "Jimmy",
+  "calculation_engine": "Astrolog 7.80 Quantitative Manual v1.0",
+  "methodology_layers": {
+    "layer_1_positional_power": {
+      "essential_dignity": {
+        "domicile_exaltation": "+10 to +12 pts",
+        "detriment_fall": "-10 to -12 pts"
+      },
+      "accidental_dignity_multipliers": {
+        "angular_1_4_7_10": 1.5,
+        "succedent_2_5_8_11": 1.0,
+        "cadent_3_6_9_12": 0.5
+      }
+    },
+    "layer_2_aspectual_power": {
+      "base_weights": {
+        "conjunction_opposition": 10,
+        "square_trine": 8,
+        "sextile": 6
+      },
+      "orb_multiplier_formula": "Base Weight * (1 - (Current Orb / Max Allowed Orb))",
+      "significance": "Accounts for ~60% of total rank"
+    },
+    "layer_3_harmonic_resonance": {
+      "bonus_range": "+5% to +10%",
+      "trigger": "Simultaneous reinforcement by multiple geometric frequencies (e.g., 4th Harmonic Triangle)"
+    }
+  },
+  "interpretation_workflow": {
+    "step_1_engine_room": "Identify Rank 1 & 2 planets as primary filters",
+    "step_2_elemental_void": "Calculate percentages; use 'Compensation Logic' for elements < 5%",
+    "step_3_midpoint_anchor": "Identify the 'Power Transformer' with orbs < 0°15'",
+    "step_4_apex_synthesis": "Apply Rank 1 Planet + Rank 1 House + Rank 1 Sign"
+  }
+}

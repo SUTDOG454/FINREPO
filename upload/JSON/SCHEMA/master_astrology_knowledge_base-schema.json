@@ -1,0 +1,559 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"master_astrology_knowledge_base": {
+			"type": "object",
+			"properties": {
+				"celestial_bodies": {
+					"type": "object",
+					"properties": {
+						"centaurs": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						},
+						"dwarf_planets": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						},
+						"fixed_stars": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"position": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						},
+						"planets": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"rulership": {
+												"type": "string"
+											},
+											"type": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						},
+						"tnos": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						},
+						"uranian_planets": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"symbol": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						}
+					}
+				},
+				"client_reference_note": {
+					"type": "string"
+				},
+				"divisions": {
+					"type": "object",
+					"properties": {
+						"decans": {
+							"type": "object",
+							"properties": {
+								"definition": {
+									"type": "string"
+								},
+								"examples": {
+									"type": "array",
+									"items": {
+										"oneOf": [
+											{
+												"type": "object",
+												"properties": {
+													"decan": {
+														"type": "integer"
+													},
+													"degrees": {
+														"type": "string"
+													},
+													"keywords": {
+														"type": "array",
+														"items": {
+															"oneOf": [
+																{
+																	"type": "string"
+																}
+															]
+														}
+													},
+													"ruler": {
+														"type": "string"
+													},
+													"sign": {
+														"type": "string"
+													}
+												}
+											}
+										]
+									}
+								}
+							}
+						},
+						"duads": {
+							"type": "object",
+							"properties": {
+								"definition": {
+									"type": "string"
+								},
+								"example": {
+									"type": "object",
+									"properties": {
+										"duad": {
+											"type": "string"
+										},
+										"keywords": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"sign": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"houses": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"number": {
+												"type": "integer"
+											}
+										}
+									}
+								]
+							}
+						},
+						"nakshatras": {
+							"type": "object",
+							"properties": {
+								"definition": {
+									"type": "string"
+								},
+								"examples": {
+									"type": "array",
+									"items": {
+										"oneOf": [
+											{
+												"type": "object",
+												"properties": {
+													"keywords": {
+														"type": "array",
+														"items": {
+															"oneOf": [
+																{
+																	"type": "string"
+																}
+															]
+														}
+													},
+													"name": {
+														"type": "string"
+													},
+													"range": {
+														"type": "string"
+													},
+													"ruler": {
+														"type": "string"
+													}
+												}
+											}
+										]
+									}
+								}
+							}
+						},
+						"signs": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"element": {
+												"type": "string"
+											},
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"modality": {
+												"type": "string"
+											},
+											"name": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						}
+					}
+				},
+				"metadata": {
+					"type": "object",
+					"properties": {
+						"date_compiled": {
+							"type": "string"
+						},
+						"description": {
+							"type": "string"
+						},
+						"sources": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"title": {
+							"type": "string"
+						},
+						"version": {
+							"type": "string"
+						}
+					}
+				},
+				"ontology": {
+					"type": "object",
+					"properties": {
+						"classes": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"class": {
+												"type": "string"
+											},
+											"subclasses": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											}
+										}
+									}
+								]
+							}
+						},
+						"description": {
+							"type": "string"
+						},
+						"relationships": {
+							"type": [ "object", "array" ],
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"object": {
+												"type": "string"
+											},
+											"predicate": {
+												"type": "string"
+											},
+											"subject": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						}
+					}
+				},
+				"points": {
+					"type": "object",
+					"properties": {
+						"arabic_parts": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"formula": {
+												"type": "string"
+											},
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						},
+						"sensitive_points": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"symbol": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						}
+					}
+				},
+				"relationships": {
+					"type": "object",
+					"properties": {
+						"aspect_patterns": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						},
+						"aspects": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"angle": {
+												"type": "integer"
+											},
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"nature": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						},
+						"synastry_linkages": {
+							"type": "object",
+							"properties": {
+								"definition": {
+									"type": "string"
+								},
+								"types": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								}
+							}
+						}
+					}
+				},
+				"timing": {
+					"type": "object",
+					"properties": {
+						"cinderella_transits": {
+							"type": "string"
+						},
+						"eclipses": {
+							"type": "object",
+							"properties": {
+								"lunar_eclipse": {
+									"type": "string"
+								},
+								"saros_cycle": {
+									"type": "string"
+								},
+								"solar_eclipse": {
+									"type": "string"
+								}
+							}
+						},
+						"lunar_phases": {
+							"type": "array",
+							"items": {
+								"oneOf": [
+									{
+										"type": "object",
+										"properties": {
+											"degrees": {
+												"type": "string"
+											},
+											"keywords": {
+												"type": "array",
+												"items": {
+													"oneOf": [ { "type": "string" } ]
+												}
+											},
+											"phase": {
+												"type": "string"
+											}
+										}
+									}
+								]
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

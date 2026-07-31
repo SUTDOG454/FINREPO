@@ -1,0 +1,23 @@
+{
+  "application": {
+    "name": "MyApp",
+    "version": "2.1.0"
+  },
+  "logging": {
+    "level": "verbose",
+    "outputs": [
+      {
+        "type": "json",
+        "destination": "file",
+        "path": "/var/log/app.json",
+        "verbose_fields": true
+      }
+    ],
+    "verbose_format": {
+      "include_timestamp": true,
+      "include_thread_id": true,
+      "include_process_id": true,
+      "include_caller_info": true
+    }
+  }
+}

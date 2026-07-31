@@ -1,0 +1,471 @@
+{
+  "metadata": {
+    "title": "Astrological Relationship Framework",
+    "sources": [
+      "Rod Suskin - Synastry: Understanding the Astrology of Relationships",
+      "Various online astrological sources (tumblr, astrology blogs)"
+    ],
+    "version": "1.0",
+    "description": "Comprehensive delineations for relationship astrology, including natal analysis, synastry aspects, house overlays, composite charts, karmic indicators, and predictive techniques."
+  },
+  "natal_analysis": {
+    "planets": {
+      "sun": {
+        "general": "Core identity, ego, life purpose.",
+        "dignity_effects": {
+          "in_dignity": "Strength, clarity, positive expression.",
+          "in_detriment": "Weakened expression, challenges in self-assertion.",
+          "in_fall": "Insecurity, difficulty expressing core self."
+        }
+      },
+      "moon": {
+        "general": "Emotional needs, instincts, subconscious.",
+        "dignity_effects": {
+          "in_dignity": "Emotional security, healthy nurturing.",
+          "in_detriment": "Emotional instability, neediness.",
+          "in_fall": "Repressed emotions, insecurity."
+        }
+      }
+    },
+    "hemisphere_emphasis": {
+      "eastern": "Focus on self, personal goals.",
+      "western": "Focus on others, relationships."
+    },
+    "strong_weak_planets": {
+      "criteria": "Essential dignity (rulership, exaltation) and accidental dignity (angularity, direct motion)."
+    }
+  },
+  "synastry_aspects": {
+    "sun_moon": [
+      {
+        "aspect": "conjunction",
+        "interpretation": "Strong emotional bond, mutual understanding. The Moon person supports the Sun person's identity. Powerful for marriage.",
+        "keywords": ["emotional bond", "support", "understanding", "marriage"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["love", "soulmates"]
+      },
+      {
+        "aspect": "square",
+        "interpretation": "Emotional friction. Moon may feel Sun is insensitive; Sun may find Moon overly emotional. Attraction exists but requires work.",
+        "keywords": ["friction", "insensitivity", "emotional conflict"],
+        "weight": "high",
+        "strength": "challenging",
+        "themes": ["conflict", "growth"]
+      },
+      {
+        "aspect": "opposition",
+        "interpretation": "Magnetic attraction, complementary energies. Power imbalance possible; Sun tends to dominate. Common in marriages.",
+        "keywords": ["magnetic", "complementary", "dominance"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["attraction", "marriage"]
+      }
+    ],
+    "sun_venus": [
+      {
+        "aspect": "conjunction",
+        "interpretation": "Deep affection, admiration. Venus finds Sun charming; Sun feels loved. Strong friendship and romantic potential.",
+        "keywords": ["affection", "admiration", "charm", "love"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["love", "romance"]
+      }
+    ],
+    "venus_mars": [
+      {
+        "aspect": "conjunction",
+        "interpretation": "Intense sexual attraction, yin-yang balance. Strong physical chemistry.",
+        "keywords": ["sexual attraction", "chemistry", "passion"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["sex", "attraction"]
+      },
+      {
+        "aspect": "square",
+        "interpretation": "Magnetic but conflicted sexual energy. Mars may be too aggressive; Venus may feel objectified. Passionate but volatile.",
+        "keywords": ["magnetic", "conflict", "volatile", "passion"],
+        "weight": "high",
+        "strength": "challenging",
+        "themes": ["sex", "kink", "taboo"]
+      }
+    ],
+    "moon_pluto": [
+      {
+        "aspect": "conjunction",
+        "interpretation": "Deep emotional intensity, obsession. Pluto person probes Moon's psyche. Can be transformative or possessive.",
+        "keywords": ["intensity", "obsession", "transformation", "possession"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["soulmates", "karma", "wound"]
+      }
+    ],
+    "venus_pluto": [
+      {
+        "aspect": "conjunction",
+        "interpretation": "Overwhelming passion, deep bonding. Pluto person is fascinated by Venus. Sexual and emotional intensity. Can lead to possessiveness.",
+        "keywords": ["passion", "bonding", "fascination", "possessiveness"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["sex", "karma", "obsession"]
+      }
+    ],
+    "sun_saturn": [
+      {
+        "aspect": "conjunction",
+        "interpretation": "Serious commitment, sense of duty. Saturn may restrict Sun's expression. Lasting but heavy.",
+        "keywords": ["commitment", "duty", "restriction", "long-term"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["karma", "marriage"]
+      }
+    ],
+    "moon_saturn": [
+      {
+        "aspect": "square",
+        "interpretation": "Emotional coldness, suppression. Moon feels criticized; Saturn feels burdened. Stability may come at cost of warmth.",
+        "keywords": ["coldness", "suppression", "criticism", "stability"],
+        "weight": "high",
+        "strength": "challenging",
+        "themes": ["wound", "karma"]
+      }
+    ],
+    "venus_saturn": [
+      {
+        "aspect": "trine",
+        "interpretation": "Loyal, enduring love. Mutual respect, willingness to work through difficulties. Good for long-term partnership.",
+        "keywords": ["loyalty", "endurance", "respect", "long-term"],
+        "weight": "high",
+        "strength": "harmonious",
+        "themes": ["love", "marriage", "commitment"]
+      }
+    ],
+    "sun_neptune": [
+      {
+        "aspect": "conjunction",
+        "interpretation": "Romantic idealism, spiritual connection. Risk of deception or disillusionment. May put partner on pedestal.",
+        "keywords": ["idealism", "spiritual", "deception", "illusion"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["soulmates", "romance"]
+      }
+    ],
+    "venus_neptune": [
+      {
+        "aspect": "opposition",
+        "interpretation": "Dreamy, unconditional love. Can lead to unrealistic expectations and disappointment. Strong artistic/spiritual bond.",
+        "keywords": ["dreamy", "unconditional", "unrealistic", "spiritual"],
+        "weight": "high",
+        "strength": "challenging",
+        "themes": ["soulmates", "romance", "wound"]
+      }
+    ],
+    "mars_pluto": [
+      {
+        "aspect": "square",
+        "interpretation": "Intense sexual chemistry, power struggles. Can become obsessive or violent if unchecked. Transformative.",
+        "keywords": ["intense", "chemistry", "power struggle", "obsession"],
+        "weight": "high",
+        "strength": "challenging",
+        "themes": ["sex", "kink", "taboo", "karma"]
+      }
+    ],
+    "sun_pluto": [
+      {
+        "aspect": "opposition",
+        "interpretation": "Magnetic attraction, power dynamics. Pluto person may try to control Sun. Deep transformation.",
+        "keywords": ["magnetic", "power", "control", "transformation"],
+        "weight": "high",
+        "strength": "challenging",
+        "themes": ["karma", "obsession"]
+      }
+    ],
+    "mercury_pluto": [
+      {
+        "aspect": "conjunction",
+        "interpretation": "Deep, probing conversations. Mercury person feels compelled to share secrets. Can be mentally intense.",
+        "keywords": ["probing", "secrets", "intensity", "communication"],
+        "weight": "medium",
+        "strength": "strong",
+        "themes": ["karma", "wound"]
+      }
+    ]
+  },
+  "synastry_houses": {
+    "sun_in_house": {
+      "1": {
+        "interpretation": "Sun person lights up house person's identity. Mutual attraction, similar outlook. Boosts confidence.",
+        "keywords": ["identity", "confidence", "attraction"],
+        "weight": "high",
+        "strength": "strong"
+      },
+      "4": {
+        "interpretation": "Deep sense of home and belonging. Sun person feels like family. Strong emotional bond.",
+        "keywords": ["home", "family", "emotional bond"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["soulmates"]
+      },
+      "5": {
+        "interpretation": "Romance, fun, creativity. Sun person brings joy and pleasure. Strong romantic attraction.",
+        "keywords": ["romance", "fun", "creativity", "attraction"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "sex"]
+      },
+      "7": {
+        "interpretation": "Ideal partnership energy. House person sees Sun as perfect mate. Strong desire for commitment.",
+        "keywords": ["partnership", "commitment", "ideal mate"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["marriage", "soulmates"]
+      },
+      "8": {
+        "interpretation": "Intense, transformative connection. Sun person stirs deep emotions and desires. Sexual magnetism.",
+        "keywords": ["intensity", "transformation", "desire", "magnetism"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["sex", "karma", "taboo"]
+      },
+      "12": {
+        "interpretation": "Mysterious, karmic bond. Sun person awakens subconscious. May feel like fate. Can be confusing.",
+        "keywords": ["mystery", "karma", "subconscious", "fate"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["soulmates", "karma"]
+      }
+    },
+    "moon_in_house": {
+      "4": {
+        "interpretation": "Emotional security, feeling at home. Moon person nurtures house person like family.",
+        "keywords": ["nurture", "security", "home"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["love"]
+      },
+      "7": {
+        "interpretation": "Emotional dependency on partner. Moon person's moods affect relationship strongly. Deep emotional bond.",
+        "keywords": ["dependency", "emotional bond", "partnership"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["marriage"]
+      },
+      "8": {
+        "interpretation": "Intense emotional merging. Moon person feels compelled to share deepest feelings. Powerful psychic connection.",
+        "keywords": ["merging", "psychic", "intensity"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["soulmates", "karma", "sex"]
+      }
+    },
+    "venus_in_house": {
+      "1": {
+        "interpretation": "Love at first sight. Venus person finds house person physically attractive. Mutual charm.",
+        "keywords": ["attraction", "charm", "beauty"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "romance"]
+      },
+      "5": {
+        "interpretation": "Romantic, playful love. Venus person enjoys dating and having fun with house person. Creative inspiration.",
+        "keywords": ["romance", "play", "fun", "creativity"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "sex"]
+      },
+      "7": {
+        "interpretation": "Ideal romantic partner. House person sees Venus as embodying their relationship ideals. Strong desire for union.",
+        "keywords": ["ideal", "union", "partnership"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["marriage", "soulmates"]
+      },
+      "8": {
+        "interpretation": "Deep sexual and emotional attraction. Venus person is captivated by house person's intensity. Transformative love.",
+        "keywords": ["sexual", "intensity", "captivation", "transformation"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["sex", "karma", "taboo"]
+      }
+    },
+    "mars_in_house": {
+      "1": {
+        "interpretation": "Strong physical attraction. Mars person's energy is exciting to house person. Competitive dynamic.",
+        "keywords": ["attraction", "excitement", "competition"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["sex"]
+      },
+      "5": {
+        "interpretation": "Playful, flirtatious energy. Mars person initiates romantic/sexual activities. Fun and adventurous.",
+        "keywords": ["flirtation", "initiation", "fun", "adventure"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["sex", "kink"]
+      },
+      "8": {
+        "interpretation": "Intense sexual desire. Mars person wants to merge deeply. House person feels powerful attraction. Can be obsessive.",
+        "keywords": ["desire", "merging", "obsession", "intensity"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["sex", "karma", "taboo"]
+      }
+    }
+  },
+  "composite": {
+    "sun_in_house": {
+      "5": {
+        "interpretation": "Relationship is centered on fun, romance, creativity. Children may be important.",
+        "keywords": ["fun", "romance", "creativity", "children"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "sex"]
+      },
+      "7": {
+        "interpretation": "Partnership is the core identity. Strong commitment, marriage potential.",
+        "keywords": ["partnership", "commitment", "marriage"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["marriage", "soulmates"]
+      },
+      "8": {
+        "interpretation": "Relationship is intense, transformative. Power dynamics, deep emotional bonding.",
+        "keywords": ["intensity", "transformation", "bonding"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["karma", "sex"]
+      }
+    },
+    "moon_in_house": {
+      "4": {
+        "interpretation": "Emotional foundation is home and family. Relationship provides deep security.",
+        "keywords": ["security", "home", "family"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love"]
+      }
+    },
+    "venus_mars_aspect": {
+      "conjunction": {
+        "interpretation": "Strong sexual and romantic chemistry. Relationship is passionate and harmonious.",
+        "keywords": ["chemistry", "passion", "harmony"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["sex", "love"]
+      }
+    }
+  },
+  "karmic_indicators": {
+    "saturn_cycles": {
+      "seven_year_itch": "Saturn squares its position every ~7 years, bringing relationship challenges and growth opportunities."
+    },
+    "age_differences": {
+      "multiple_of_seven": "Indicates strong karmic bond, especially with Saturn aspects.",
+      "28_years": "Saturn conjunct Saturn; deep soul connection."
+    },
+    "outer_planet_aspects": {
+      "uranus_pluto": {
+        "conjunction": "Intense, fated connection. Relationship brings radical change and transformation.",
+        "themes": ["karma", "soulmates", "taboo"]
+      },
+      "neptune_pluto": {
+        "square": "Spiritual confusion, power struggles. Deep wound healing potential.",
+        "themes": ["karma", "wound", "spiritual"]
+      }
+    },
+    "nodes_synastry": {
+      "sun_conjunct_north_node": {
+        "interpretation": "Fated relationship. Sun person guides Node person toward destiny.",
+        "themes": ["karma", "soulmates"]
+      },
+      "venus_conjunct_south_node": {
+        "interpretation": "Past-life lovers. Strong comfort but may hinder growth.",
+        "themes": ["karma", "love", "wound"]
+      },
+      "moon_conjunct_south_node": {
+        "interpretation": "Emotional familiarity from past life. Can be nurturing or draining.",
+        "themes": ["karma", "wound"]
+      }
+    },
+    "vertex_synastry": {
+      "sun_conjunct_vertex": {
+        "interpretation": "Fated meeting. Sun person embodies Vertex person's destiny.",
+        "themes": ["fate", "soulmates"]
+      }
+    },
+    "asteroids": {
+      "karma_conjunct_sun": {
+        "interpretation": "Fated to be in each other's life for karmic resolution.",
+        "themes": ["karma"]
+      },
+      "nessus_conjunct_venus": {
+        "interpretation": "Intense, potentially abusive attraction. Obsessive sexual bond.",
+        "themes": ["karma", "sex", "taboo", "wound", "abuse"]
+      },
+      "dejanira_conjunct_mars": {
+        "interpretation": "Victim-aggressor dynamics. Sexual wounding.",
+        "themes": ["wound", "sex", "abuse"]
+      },
+      "eros_conjunct_psyche": {
+        "interpretation": "Soulmate connection. Deep erotic and spiritual bond.",
+        "themes": ["soulmates", "love", "sex"]
+      },
+      "lilith_conjunct_venus": {
+        "interpretation": "Forbidden attraction, intense sexual chemistry. Dark, obsessive love.",
+        "themes": ["kink", "taboo", "obsession", "sex"]
+      },
+      "lilith_conjunct_mars": {
+        "interpretation": "Primal sexual aggression. Mars person is drawn to Lilith's wildness.",
+        "themes": ["kink", "taboo", "sex", "aggression"]
+      },
+      "valentine_conjunct_sun": {
+        "interpretation": "Pure, unconditional love. Sun person is adored.",
+        "themes": ["love", "soulmates"]
+      },
+      "amor_conjunct_moon": {
+        "interpretation": "Platonic or unconditional love, nurturing bond.",
+        "themes": ["love"]
+      }
+    }
+  },
+  "predictive": {
+    "transits": {
+      "saturn_return": "Major relationship milestones, often marriage or serious commitment.",
+      "uranus_opposition": "Midlife crisis, potential for divorce or radical change.",
+      "jupiter_transit_to_venus": "Expansion of love, new romance, marriage."
+    },
+    "progressions": {
+      "progressed_moon_conjunct_descendant": "New relationship or commitment."
+    }
+  },
+  "themes": {
+    "karma": {
+      "description": "Indicators of fated connections, past-life debts, and lessons.",
+      "aspects": ["sun_saturn", "moon_saturn", "venus_saturn", "moon_pluto", "venus_pluto", "sun_pluto", "moon_conjunct_south_node", "sun_conjunct_north_node", "saturn_conjunct_nodes", "nessus_aspects", "karma_asteroid"]
+    },
+    "sex": {
+      "description": "Indicators of sexual attraction, chemistry, and expression.",
+      "aspects": ["venus_mars", "mars_pluto", "moon_mars", "venus_pluto", "mars_in_8th", "venus_in_8th", "eros_aspects", "lilith_aspects"]
+    },
+    "love": {
+      "description": "Indicators of affection, romance, and deep caring.",
+      "aspects": ["sun_venus", "venus_moon", "venus_jupiter", "venus_in_5th", "sun_in_5th", "valentine_aspects", "amor_aspects"]
+    },
+    "soulmates": {
+      "description": "Indicators of profound connection, often with karmic or fated quality.",
+      "aspects": ["sun_moon", "sun_conjunct_north_node", "venus_conjunct_south_node", "vertex_aspects", "eros_psyche", "moon_pluto"]
+    },
+    "kink": {
+      "description": "Indicators of unconventional, intense, or taboo sexual expression.",
+      "aspects": ["mars_uranus", "mars_pluto_square", "venus_uranus", "lilith_mars", "lilith_venus", "8th_house_overlays"]
+    },
+    "taboo": {
+      "description": "Indicators of forbidden, secret, or socially unacceptable relationships.",
+      "aspects": ["neptune_venus_hard", "12th_house_overlays", "lilith_aspects", "nessus_dejanira"]
+    },
+    "wound": {
+      "description": "Indicators of emotional or sexual wounding, and potential for healing.",
+      "aspects": ["chiron_aspects", "moon_saturn", "venus_saturn_square", "nessus_conjunct_personal", "dejanira_conjunct_personal"]
+    }
+  }
+}

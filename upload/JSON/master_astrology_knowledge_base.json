@@ -1,0 +1,219 @@
+{
+  "master_astrology_knowledge_base": {
+    "metadata": {
+      "title": "Comprehensive Astrological Knowledge Base with Ontology",
+      "version": "2.0",
+      "description": "Unified reference for all astrological bodies, points, houses, signs, aspects, techniques, and an ontology defining relationships.",
+      "date_compiled": "2025-03-28",
+      "sources": ["Empress Atlantis Deity Asteroid List", "Magi Astrology concepts", "Traditional and Modern Astrology", "Uranian/Hamburg School", "Centaur and TNO research"]
+    },
+    "ontology": {
+      "description": "Hierarchical relationships between astrological entities.",
+      "classes": [
+        {
+          "class": "CelestialBody",
+          "subclasses": ["Planet", "DwarfPlanet", "Asteroid", "Centaur", "TNO", "FixedStar", "HypotheticalPlanet"]
+        },
+        {
+          "class": "Planet",
+          "subclasses": ["PersonalPlanet", "SocialPlanet", "TranspersonalPlanet", "UranianPlanet"]
+        },
+        {
+          "class": "Point",
+          "subclasses": ["SensitivePoint", "ArabicPart", "LunarNode", "Vertex", "Midpoint"]
+        },
+        {
+          "class": "Division",
+          "subclasses": ["Sign", "House", "Decan", "Duad", "Nakshatra"]
+        },
+        {
+          "class": "Relationship",
+          "subclasses": ["Aspect", "AspectPattern", "Transit", "Progression", "SynastryLink"]
+        },
+        {
+          "class": "Timing",
+          "subclasses": ["LunarPhase", "Eclipse", "SarosCycle", "CinderellaTime"]
+        }
+      ],
+      "relationships": [
+        { "subject": "Planet", "predicate": "occupies", "object": "Sign" },
+        { "subject": "Planet", "predicate": "rules", "object": "Sign" },
+        { "subject": "House", "predicate": "cusp", "object": "Sign" },
+        { "subject": "Planet", "predicate": "forms", "object": "Aspect" },
+        { "subject": "Aspect", "predicate": "occurs between", "object": "Planet" },
+        { "subject": "Transit", "predicate": "activates", "object": "NatalPlanet" },
+        { "subject": "Progression", "predicate": "unfolds", "object": "NatalChart" },
+        { "subject": "FixedStar", "predicate": "conjunct", "object": "Planet" },
+        { "subject": "UranianPlanet", "predicate": "represents", "object": "CollectiveArchetype" }
+      ]
+    },
+    "celestial_bodies": {
+      "planets": [
+        { "name": "Sun", "type": "PersonalPlanet", "rulership": "Leo", "keywords": ["identity", "ego", "vitality", "life purpose"] },
+        { "name": "Moon", "type": "PersonalPlanet", "rulership": "Cancer", "keywords": ["emotions", "instincts", "security", "mother"] },
+        { "name": "Mercury", "type": "PersonalPlanet", "rulership": "Gemini, Virgo", "keywords": ["communication", "intellect", "learning"] },
+        { "name": "Venus", "type": "PersonalPlanet", "rulership": "Taurus, Libra", "keywords": ["love", "beauty", "values", "attraction"] },
+        { "name": "Mars", "type": "PersonalPlanet", "rulership": "Aries", "keywords": ["action", "desire", "aggression", "courage"] },
+        { "name": "Jupiter", "type": "SocialPlanet", "rulership": "Sagittarius", "keywords": ["expansion", "luck", "optimism", "philosophy"] },
+        { "name": "Saturn", "type": "SocialPlanet", "rulership": "Capricorn", "keywords": ["structure", "discipline", "responsibility", "karma"] },
+        { "name": "Uranus", "type": "TranspersonalPlanet", "rulership": "Aquarius", "keywords": ["revolution", "freedom", "innovation", "awakening"] },
+        { "name": "Neptune", "type": "TranspersonalPlanet", "rulership": "Pisces", "keywords": ["illusion", "dreams", "spirituality", "compassion"] },
+        { "name": "Pluto", "type": "TranspersonalPlanet", "rulership": "Scorpio", "keywords": ["power", "transformation", "death", "rebirth"] }
+      ],
+      "uranian_planets": [
+        { "name": "Cupido", "symbol": "CU", "keywords": ["society", "family", "groups", "art", "marriage"] },
+        { "name": "Hades", "symbol": "HA", "keywords": ["past", "unconscious", "trauma", "archaeology"] },
+        { "name": "Zeus", "symbol": "ZE", "keywords": ["creativity", "drive", "power", "initiative"] },
+        { "name": "Kronos", "symbol": "KR", "keywords": ["highest", "summit", "authority", "fame"] },
+        { "name": "Apollon", "symbol": "AP", "keywords": ["expansion", "connection", "commerce", "the many"] },
+        { "name": "Admetos", "symbol": "AD", "keywords": ["stoppage", "concentration", "isolation", "essence"] },
+        { "name": "Vulkanus", "symbol": "VU", "keywords": ["super-power", "enormous force", "nuclear"] },
+        { "name": "Poseidon", "symbol": "PO", "keywords": ["spirit", "intuition", "enlightenment", "divinity"] }
+      ],
+      "dwarf_planets": [
+        { "name": "Ceres", "keywords": ["nurturing", "motherhood", "loss", "grief"] },
+        { "name": "Pluto", "keywords": ["transformation", "power", "rebirth"] },
+        { "name": "Haumea", "keywords": ["fertility", "manifestation", "synchronicity"] },
+        { "name": "Makemake", "keywords": ["ecology", "resourcefulness", "isolation"] },
+        { "name": "Eris", "keywords": ["discord", "chaos", "awakening"] },
+        { "name": "Gonggong", "keywords": ["chaos", "destruction", "unpredictable change"] },
+        { "name": "Quaoar", "keywords": ["creation", "order", "cultural identity"] },
+        { "name": "Sedna", "keywords": ["survival", "victimization", "shamanic wisdom"] }
+      ],
+      "centaurs": [
+        { "name": "Chiron", "keywords": ["wounded healer", "core wound", "healing", "mentorship"] },
+        { "name": "Pholus", "keywords": ["small cause", "massive effect", "catalyst"] },
+        { "name": "Nessus", "keywords": ["abuse", "betrayal", "cycles", "reclaiming power"] },
+        { "name": "Chariklo", "keywords": ["invisibility", "support", "spiritual sustenance"] },
+        { "name": "Asbolus", "keywords": ["divination", "omens", "shadow awareness"] },
+        { "name": "Elatus", "keywords": ["victimization", "provocation", "consequences"] }
+      ],
+      "tnos": [
+        { "name": "Orcus", "keywords": ["oaths", "consequences", "karma", "avenger"] },
+        { "name": "Ixion", "keywords": ["transgression", "hubris", "repeating cycles"] },
+        { "name": "Varuna", "keywords": ["cosmic law", "truth", "integrity"] },
+        { "name": "Huya", "keywords": ["shamanism", "hidden knowledge", "mediation"] },
+        { "name": "Quaoar", "keywords": ["creation", "tradition", "ceremony"] }
+      ],
+      "fixed_stars": [
+        { "name": "Regulus", "position": "0°08' Virgo", "keywords": ["royalty", "fame", "leadership"] },
+        { "name": "Aldebaran", "position": "10°08' Gemini", "keywords": ["honor", "courage", "eloquence"] },
+        { "name": "Antares", "position": "10°07' Sagittarius", "keywords": ["warrior", "passion", "ambition"] },
+        { "name": "Fomalhaut", "position": "4°52' Pisces", "keywords": ["magic", "artistry", "genius"] },
+        { "name": "Spica", "position": "24°25' Libra", "keywords": ["luck", "success", "the gift"] },
+        { "name": "Sirius", "position": "14°57' Cancer", "keywords": ["fame", "ambition", "wealth"] },
+        { "name": "Vega", "position": "15°48' Capricorn", "keywords": ["artistic genius", "music", "charm"] },
+        { "name": "Algol", "position": "26°47' Taurus", "keywords": ["violence", "vengeance", "demon star"] },
+        { "name": "Betelgeuse", "position": "28°54' Gemini", "keywords": ["military success", "sudden downfall"] }
+      ]
+    },
+    "points": {
+      "sensitive_points": [
+        { "name": "Ascendant", "symbol": "ASC", "keywords": ["persona", "first impressions", "body"] },
+        { "name": "Descendant", "symbol": "DSC", "keywords": ["partnership", "others", "shadow"] },
+        { "name": "Midheaven", "symbol": "MC", "keywords": ["career", "public image", "legacy"] },
+        { "name": "Imum Coeli", "symbol": "IC", "keywords": ["home", "roots", "foundation"] },
+        { "name": "North Node", "symbol": "☊", "keywords": ["destiny", "soul growth", "future"] },
+        { "name": "South Node", "symbol": "☋", "keywords": ["karma", "past lives", "comfort zone"] },
+        { "name": "Vertex", "symbol": "Vx", "keywords": ["fated encounters", "karmic relationships"] },
+        { "name": "Anti-Vertex", "symbol": "AVx", "keywords": ["conscious choices", "free will gateway"] }
+      ],
+      "arabic_parts": [
+        { "name": "Part of Fortune", "formula": "ASC + Moon - Sun (Day) / ASC + Sun - Moon (Night)", "keywords": ["joy", "success", "abundance"] },
+        { "name": "Part of Spirit", "formula": "ASC + Sun - Moon (Day) / ASC + Moon - Sun (Night)", "keywords": ["spiritual fulfillment", "purpose"] },
+        { "name": "Part of Destiny", "formula": "ASC + Fortune - Spirit", "keywords": ["life purpose", "karmic path"] },
+        { "name": "Part of Love", "formula": "ASC + Venus - Sun (Day) / ASC + Venus - Moon (Night)", "keywords": ["romantic attraction"] },
+        { "name": "Part of Marriage", "formula": "ASC + DSC - Venus", "keywords": ["marriage", "partnership type"] },
+        { "name": "Part of Sex", "formula": "ASC + Mars - Venus", "keywords": ["sexual drive", "passion"] }
+      ]
+    },
+    "divisions": {
+      "signs": [
+        { "name": "Aries", "element": "Fire", "modality": "Cardinal", "keywords": ["initiative", "courage", "pioneering"] },
+        { "name": "Taurus", "element": "Earth", "modality": "Fixed", "keywords": ["stability", "sensuality", "patience"] },
+        { "name": "Gemini", "element": "Air", "modality": "Mutable", "keywords": ["communication", "curiosity", "adaptability"] },
+        { "name": "Cancer", "element": "Water", "modality": "Cardinal", "keywords": ["nurturing", "emotion", "home"] },
+        { "name": "Leo", "element": "Fire", "modality": "Fixed", "keywords": ["creativity", "self-expression", "pride"] },
+        { "name": "Virgo", "element": "Earth", "modality": "Mutable", "keywords": ["analysis", "service", "perfection"] },
+        { "name": "Libra", "element": "Air", "modality": "Cardinal", "keywords": ["balance", "partnership", "harmony"] },
+        { "name": "Scorpio", "element": "Water", "modality": "Fixed", "keywords": ["intensity", "transformation", "secrecy"] },
+        { "name": "Sagittarius", "element": "Fire", "modality": "Mutable", "keywords": ["expansion", "philosophy", "adventure"] },
+        { "name": "Capricorn", "element": "Earth", "modality": "Cardinal", "keywords": ["ambition", "discipline", "structure"] },
+        { "name": "Aquarius", "element": "Air", "modality": "Fixed", "keywords": ["innovation", "humanity", "rebellion"] },
+        { "name": "Pisces", "element": "Water", "modality": "Mutable", "keywords": ["spirituality", "compassion", "dreams"] }
+      ],
+      "houses": [
+        { "number": 1, "name": "Self", "keywords": ["identity", "appearance", "first impressions"] },
+        { "number": 2, "name": "Value", "keywords": ["money", "self-worth", "resources"] },
+        { "number": 3, "name": "Communication", "keywords": ["siblings", "local travel", "early education"] },
+        { "number": 4, "name": "Home", "keywords": ["family", "roots", "foundation"] },
+        { "number": 5, "name": "Pleasure", "keywords": ["creativity", "romance", "children"] },
+        { "number": 6, "name": "Service", "keywords": ["health", "daily routine", "work"] },
+        { "number": 7, "name": "Partnership", "keywords": ["marriage", "contracts", "open enemies"] },
+        { "number": 8, "name": "Transformation", "keywords": ["shared resources", "sex", "death"] },
+        { "number": 9, "name": "Philosophy", "keywords": ["higher education", "travel", "religion"] },
+        { "number": 10, "name": "Career", "keywords": ["reputation", "status", "legacy"] },
+        { "number": 11, "name": "Hopes", "keywords": ["friends", "groups", "aspirations"] },
+        { "number": 12, "name": "Subconscious", "keywords": ["secrets", "solitude", "karma"] }
+      ],
+      "decans": {
+        "definition": "10° subdivisions of each sign with secondary rulers.",
+        "examples": [
+          { "sign": "Aries", "decan": 1, "degrees": "0-9", "ruler": "Mars", "keywords": ["pure initiative", "raw courage"] },
+          { "sign": "Aries", "decan": 2, "degrees": "10-19", "ruler": "Sun", "keywords": ["leadership", "charisma"] },
+          { "sign": "Aries", "decan": 3, "degrees": "20-29", "ruler": "Jupiter", "keywords": ["adventurous", "philosophical"] }
+        ]
+      },
+      "duads": {
+        "definition": "2.5° subdivisions revealing soul-level nuance.",
+        "example": { "sign": "Aries", "duad": "Aries-Aries", "keywords": ["pure pioneer", "unfiltered courage"] }
+      },
+      "nakshatras": {
+        "definition": "27 lunar mansions in Vedic astrology.",
+        "examples": [
+          { "name": "Ashwini", "range": "0-13°20' Aries", "ruler": "Ketu", "keywords": ["healing", "speed"] },
+          { "name": "Bharani", "range": "13°20'-26°40' Aries", "ruler": "Venus", "keywords": ["birth", "death", "transformation"] }
+        ]
+      }
+    },
+    "relationships": {
+      "aspects": [
+        { "name": "Conjunction", "angle": 0, "nature": "neutral", "keywords": ["fusion", "emphasis"] },
+        { "name": "Sextile", "angle": 60, "nature": "soft", "keywords": ["opportunity", "ease"] },
+        { "name": "Square", "angle": 90, "nature": "hard", "keywords": ["tension", "challenge"] },
+        { "name": "Trine", "angle": 120, "nature": "soft", "keywords": ["flow", "harmony"] },
+        { "name": "Opposition", "angle": 180, "nature": "hard", "keywords": ["polarity", "balance"] }
+      ],
+      "aspect_patterns": [
+        { "name": "Grand Trine", "keywords": ["flow", "natural talent", "ease"] },
+        { "name": "T-Square", "keywords": ["tension", "motivation", "growth"] },
+        { "name": "Yod", "keywords": ["fate", "adjustment", "spiritual mission"] },
+        { "name": "Grand Cross", "keywords": ["crisis", "mastery", "pressure"] },
+        { "name": "Kite", "keywords": ["harnessed talent", "focused potential"] }
+      ],
+      "synastry_linkages": {
+        "definition": "Enhancement aspects between two charts.",
+        "types": ["Romantic Super Linkage", "Sexual Linkage", "Cinderella Linkage", "Marriage Linkage"]
+      }
+    },
+    "timing": {
+      "lunar_phases": [
+        { "phase": "New Moon", "degrees": "0-44", "keywords": ["beginnings", "initiation"] },
+        { "phase": "Crescent", "degrees": "45-89", "keywords": ["effort", "overcoming obstacles"] },
+        { "phase": "First Quarter", "degrees": "90-134", "keywords": ["crisis", "action"] },
+        { "phase": "Gibbous", "degrees": "135-179", "keywords": ["refinement", "preparation"] },
+        { "phase": "Full Moon", "degrees": "180", "keywords": ["culmination", "awareness"] },
+        { "phase": "Disseminating", "degrees": "225-269", "keywords": ["sharing", "teaching"] },
+        { "phase": "Last Quarter", "degrees": "270-314", "keywords": ["release", "forgiveness"] },
+        { "phase": "Balsamic", "degrees": "315-359", "keywords": ["surrender", "destiny"] }
+      ],
+      "eclipses": {
+        "solar_eclipse": "New Moon near node; beginnings",
+        "lunar_eclipse": "Full Moon near node; endings",
+        "saros_cycle": "18 years 11 days; recurring karmic themes"
+      },
+      "cinderella_transits": "Chiron enhancement transits to romance planets; peak periods for love and opportunity"
+    },
+    "client_reference_note": "Client-specific data (e.g., Jimmy) stored separately. This master knowledge base is universal."
+  }
+}

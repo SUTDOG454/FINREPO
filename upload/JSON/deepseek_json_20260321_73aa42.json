@@ -1,0 +1,143 @@
+{
+  "research_data_pipeline": {
+    "purpose": "Provide a secure, scalable pipeline for generating anonymized astrological datasets and aggregate statistics, suitable for academic research, trend analysis, and machine learning.",
+    "privacy_controls": {
+      "anonymization": "Irreversible hashing of client IDs; removal of all PII; optional bucketing of sensitive temporal/geographic data.",
+      "differential_privacy": "Optionally add noise to aggregates to prevent re‑identification.",
+      "access_control": "Dedicated research database with read‑only access for approved researchers; separate from production."
+    },
+
+    "anonymized_schema": {
+      "research_clients": {
+        "description": "Anonymized client record, one per consenting client.",
+        "fields": {
+          "research_id": {"type": "string", "indexed": true, "description": "SHA‑256 hash of original client_id with secret salt"},
+          "birth_year": {"type": "integer", "description": "Year only, for demographic analysis"},
+          "birth_month": {"type": "integer", "optional": true, "description": "Month (1‑12) if aggregated"},
+          "birth_quarter": {"type": "integer", "optional": true, "description": "Quarter of year"},
+          "time_of_day_bucket": {"type": "string", "enum": ["dawn", "morning", "noon", "afternoon", "dusk", "night"], "description": "Approximate birth time bucket"},
+          "continent": {"type": "string", "optional": true, "description": "Continent of birth (derived from coordinates)"},
+          "country_code": {"type": "string", "optional": true, "description": "ISO country code (if needed)"},
+          "consent_research": {"type": "boolean", "description": "Explicit consent for research use"},
+          "created_at": {"type": "timestamp", "description": "Date added to research dataset"}
+        }
+      },
+      "research_charts": {
+        "description": "Anonymized chart data for each client (may be multiple charts per research_id).",
+        "fields": {
+          "chart_id": {"type": "string", "description": "Hashed original chart_id (optional, for linking within research)"},
+          "research_id": {"type": "string", "indexed": true, "foreign_key": "research_clients.research_id"},
+          "chart_type": {"type": "string", "enum": ["natal", "solar_return", "lunar_return", "progressed"]},
+          "reference_date": {"type": "date", "description": "Date of the chart (for returns/progressions)"},
+          "positions": {"type": "jsonb", "description": "Planetary longitudes, latitudes, speeds"},
+          "houses": {"type": "jsonb", "description": "House cusps in degrees"},
+          "aspects": {"type": "jsonb", "description": "List of aspects with planets, types, orbs"},
+          "patterns": {"type": "jsonb", "description": "Detected aspect patterns (stellium, T‑square, etc.)"},
+          "sign_elements": {"type": "jsonb", "description": "Counts of planets by element/modality"},
+          "created_at": {"type": "timestamp"}
+        }
+      },
+      "aggregate_statistics": {
+        "description": "Pre‑computed aggregates for quick research queries without exposing individual records.",
+        "tables": {
+          "element_counts_by_decade": {
+            "fields": ["birth_decade", "fire_count", "earth_count", "air_count", "water_count", "total_charts"]
+          },
+          "aspect_frequencies": {
+            "fields": ["aspect_type", "frequency", "avg_orb", "total_occurrences"]
+          },
+          "planet_house_distribution": {
+            "fields": ["planet", "house", "count"]
+          },
+          "pattern_prevalence": {
+            "fields": ["pattern_name", "count", "avg_planets_in_pattern"]
+          }
+        }
+      }
+    },
+
+    "aggregation_pipeline": {
+      "frequency": "Daily or weekly (configurable)",
+      "steps": [
+        "1. Extract newly added anonymized charts from the past interval.",
+        "2. Update aggregate tables by incrementing counts.",
+        "3. For new aggregates (e.g., by decade), recompute from full dataset if needed.",
+        "4. Store aggregated results with timestamp for versioning."
+      ],
+      "example_sql": {
+        "update_element_counts": "INSERT INTO element_counts_by_decade (birth_decade, fire_count, ...) VALUES (%s, %s, ...) ON CONFLICT (birth_decade) DO UPDATE SET fire_count = element_counts_by_decade.fire_count + EXCLUDED.fire_count;"
+      }
+    },
+
+    "research_api": {
+      "description": "RESTful API endpoints to serve anonymized data and aggregates to researchers (with authentication and rate limiting).",
+      "endpoints": {
+        "GET /research/aggregates/element_counts": {
+          "params": {"birth_decade": "optional integer"},
+          "returns": "List of element counts by decade"
+        },
+        "GET /research/aggregates/aspect_frequencies": {
+          "params": {"aspect_type": "optional string"},
+          "returns": "Frequency of each aspect type"
+        },
+        "GET /research/charts": {
+          "params": {"limit": 100, "offset": 0, "chart_type": "optional"},
+          "returns": "Paginated list of anonymized chart records (no PII)"
+        },
+        "GET /research/statistics/correlations": {
+          "description": "Pre‑computed correlation coefficients between placements and life outcomes (if such data exists).",
+          "params": {"x": "planet_house", "y": "life_event"}
+        }
+      },
+      "authentication": "API keys with role‑based permissions (researcher, admin).",
+      "rate_limiting": "100 requests per hour per key.",
+      "audit_log": "All API accesses logged for compliance."
+    },
+
+    "visualization_recommendations": {
+      "purpose": "Help researchers derive insights from aggregated data.",
+      "charts": [
+        {
+          "type": "Bar chart",
+          "use": "Planet house distribution – compare frequencies across houses.",
+          "implementation": "Plot house number vs. count, grouped by planet."
+        },
+        {
+          "type": "Heatmap",
+          "use": "Element/modality combinations – show density of planet placements.",
+          "implementation": "Matrix with elements (fire, earth, air, water) on one axis and modalities (cardinal, fixed, mutable) on the other, color by count."
+        },
+        {
+          "type": "Pie chart",
+          "use": "Aspect pattern prevalence – show proportion of T‑squares, Grand Trines, etc."
+        },
+        {
+          "type": "Line chart",
+          "use": "Planet positions over time – e.g., Jupiter ingress years for demographic segments."
+        },
+        {
+          "type": "Scatter plot",
+          "use": "Correlation between two variables (e.g., Saturn return age and career change reports)."
+        }
+      ],
+      "tools": "matplotlib, Plotly, or Tableau for interactive dashboards."
+    },
+
+    "integration_with_framework": {
+      "predictive_calculations": "Research dataset can include computed predictions (transits, progressions, etc.) for each chart, allowing analysis of timing patterns.",
+      "asteroid_inclusion": "Optionally include asteroid positions (Ceres, Pallas, etc.) in the research chart data for specialized studies.",
+      "house_systems": "Allow researchers to select house system (Placidus, Koch, etc.) for analysis; store the system used."
+    },
+
+    "data_retention_for_research": {
+      "policy": "Anonymized research data retained indefinitely unless consent is withdrawn. Aggregates kept permanently.",
+      "consent_withdrawal": "If a client withdraws consent, their research_id is deleted from research tables; aggregates are not retroactively adjusted to preserve statistical integrity (as they cannot be tied back)."
+    },
+
+    "compliance_notes": {
+      "gdpr": "Anonymized data is not considered personal data under GDPR if properly irreversibly anonymized. The hash with secret salt qualifies as pseudonymization; therefore it must be treated with care – we ensure the salt is never exposed and the research database is isolated.",
+      "ccpa": "Aggregated statistics are exempt from deletion requests; individual records are removed upon request.",
+      "hipaa": "Not applicable unless medical data is included, but we advise treating astrological data with similar care."
+    }
+  }
+}

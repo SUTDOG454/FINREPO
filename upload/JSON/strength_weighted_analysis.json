@@ -1,0 +1,323 @@
+{
+  "module_metadata": {
+    "module_name": "STRENGTH_WEIGHTED_ANALYSIS_MASTERNODE",
+    "version": "2.3",
+    "description": "Unified strength, weighting, and scoring system combining Chaldean, Arroyo/Cunningham, Magi, astrodyne-like power/discord, and Dwad (D12) overlays.",
+    "core_goal": "Provide a normalized, numerical and qualitative strength framework that any chart type or technique can plug into, while preserving nuance and avoiding fatalism.",
+    "inspired_by": [
+      "Chaldean order and dignity logic",
+      "Donna Cunningham’s chart weighting and Rule of Three methodology [web:205][web:207]",
+      "Stephen Arroyo’s elemental and energy-balancing emphasis",
+      "Magi Society’s linkage and clash weighting for relationship and event timing [web:170][web:147]",
+      "Astrodyne / power–harmony–discord systems from Church of Light",
+      "Dwadashamsha (D12) ancestral/past-life emphasis [web:208][web:152]"
+    ]
+  },
+
+  "global_scales_and_norms": {
+    "planet_strength_scale": {
+      "description": "Normalized per-planet strength score range used across modules.",
+      "min_value": 0,
+      "max_value": 100,
+      "interpretation_bands": {
+        "0_19": "Very weak / background function.",
+        "20_39": "Below-average expression; may require conscious cultivation.",
+        "40_59": "Moderate / normal expression.",
+        "60_79": "Strong / highly emphasized function.",
+        "80_100": "Very strong / dominant function in the life."
+      }
+    },
+    "chart_total_strength_scale": {
+      "description": "Sum of all planetary and angular strength values.",
+      "approx_range": "500–1500 depending on how many factors are included (asteroids, angles, etc.)."
+    },
+    "event_potential_scale": {
+      "description": "Used mainly in timing (solar arcs, progressions, transits, Magi linkages) to rate how likely and how intense an event-window is.",
+      "min_value": -100,
+      "max_value": 100,
+      "bands": {
+        "-100_-60": "Severe stress/event potential, high likelihood of external challenge.",
+        "-59_-20": "Moderate challenge and restructuring potential.",
+        "-19_19": "Neutral to mild shifts.",
+        "20_59": "Constructive event potential, opportunities available.",
+        "60_100": "Major milestone windows; highly significant openings or turning points."
+      }
+    }
+  },
+
+  "chaldean_and_dignity_layer": {
+    "core_principles": {
+      "chaldean_order": [
+        "Saturn",
+        "Jupiter",
+        "Mars",
+        "Sun",
+        "Venus",
+        "Mercury",
+        "Moon"
+      ],
+      "description": "Traditional speed and distance order used to inform planetary hierarchy and background weighting.",
+      "usage": "Used as a subtle weighting bias: slower, outer planets carry more ‘fate’ or epochal weight; faster inner planets are more about everyday processes."
+    },
+    "essential_dignity_weights": {
+      "exaltation_bonus": 10,
+      "domicile_bonus": 8,
+      "triplicity_bonus": 4,
+      "term_bonus": 2,
+      "face_bonus": 1,
+      "detriment_penalty": -6,
+      "fall_penalty": -8,
+      "peregrine_penalty": -3,
+      "dignity_notes": "Bonuses and penalties are applied on top of a 50-point neutral baseline for each planet, then further adjusted for house placement, aspects, and angularity."
+    },
+    "accidental_dignity_weights": {
+      "angular_house_bonus": 10,
+      "succedent_house_bonus": 4,
+      "cadent_house_penalty": -4,
+      "on_angle_orb_deg": 5,
+      "on_angle_bonus": 12,
+      "retrograde_penalty": -3,
+      "combust_sun_penalty": -8,
+      "cazimi_bonus": 5
+    },
+    "elemental_and_modal_modifiers": {
+      "element_overload_penalty_per_extra_planet": -1,
+      "element_deficiency_penalty": -4,
+      "modality_overload_penalty_per_extra_planet": -1,
+      "modality_deficiency_penalty": -4,
+      "explanation": "Instead of punishing individual planets, overload/deficiency is handled at chart-theme level; planet scores may be slightly modified where appropriate (e.g., a lone planet in a missing element gets a small emphasis bonus as a compensatory focus)."
+    }
+  },
+
+  "elemental_balance_16_point": {
+    "description": "A simple 16-point model used for quick elemental assessment.",
+    "weights": {
+      "sun": 4,
+      "moon": 4,
+      "asc": 4,
+      "dominant_planet": 4
+    },
+    "element_scoring": {
+      "fire": "Sum weights for Fire placements among Sun, Moon, ASC, dominant planet.",
+      "earth": "Same logic for Earth.",
+      "air": "Same logic for Air.",
+      "water": "Same logic for Water."
+    },
+    "interpretation_bands": {
+      "0_3": "Very under-represented element; obvious life ‘missing piece’ theme.",
+      "4_7": "Low presence; area of development and conscious balancing.",
+      "8_11": "Balanced / moderate representation.",
+      "12_16": "Strong elemental focus; can show talent and overemphasis patterns."
+    }
+  },
+
+  "planet_strength_computation": {
+    "base_components": {
+      "baseline_value": 50,
+      "essential_dignity_component": "From chaldean_and_dignity_layer.essential_dignity_weights.",
+      "accidental_dignity_component": "From chaldean_and_dignity_layer.accidental_dignity_weights.",
+      "aspect_power_component": "Derived from aspect count, type, and tightness (see aspect_power_heuristics).",
+      "house_emphasis_component": "Based on house importance (e.g., angular, relationship/identity/mission houses).",
+      "singleton_or_special_status_component": "Adjustments if planet is singleton (only one in an element/modality/quadrant), or is handle of a bucket, apex of T-square, etc."
+    },
+    "formula": "planet_strength = baseline_value + dignity_component + accidental_component + aspect_power_component + house_emphasis_component + special_status_component",
+    "clamping": "Planet_strength is clamped to the 0–100 range after all components are tallied."
+  },
+
+  "aspect_power_heuristics": {
+    "aspect_base_power": {
+      "conjunction": 12,
+      "opposition": 10,
+      "square": 9,
+      "trine": 8,
+      "sextile": 6,
+      "quincunx": 7,
+      "semi_square": 4,
+      "sesqui_square": 4,
+      "semi_sextile": 3,
+      "quintile": 5,
+      "bi_quintile": 5,
+      "septile": 5,
+      "novile": 3
+    },
+    "orb_multipliers": {
+      "exact_under_0_5_deg": 1.6,
+      "tight_0_5_to_1_5_deg": 1.3,
+      "moderate_1_5_to_3_deg": 1.0,
+      "loose_3_to_5_deg": 0.7,
+      "very_loose_over_5_deg": 0.4
+    },
+    "angular_boost": {
+      "aspect_involving_angle_multiplier": 1.2,
+      "explanation": "If either endpoint of the aspect is an angle (ASC, MC, IC, DSC), aspect power is multiplied by this factor."
+    },
+    "planetary_type_weight": {
+      "outer_planet_emphasis": {
+        "saturn": 1.15,
+        "uranus": 1.1,
+        "neptune": 1.1,
+        "pluto": 1.2
+      },
+      "inner_planet_emphasis": {
+        "sun": 1.2,
+        "moon": 1.2,
+        "mercury": 1.0,
+        "venus": 1.05,
+        "mars": 1.05
+      }
+    },
+    "aspect_power_to_planets": {
+      "allocation_method": "Aspect power is divided between the two planets proportionally to their existing strength and functional role in the chart; apex planets receive a higher fraction in configurations like T-squares or yods."
+    }
+  },
+
+  "astrodyne_like_power_harmony_discord": {
+    "description": "Abstracted from astrodyne principles: each planet and aspect contributes to power (strength), harmony (ease), and discord (stress).",
+    "scale": {
+      "power": "0–100 per planet/aspect, aggregated for chart total.",
+      "harmony": "0–100, positive for benefic ease/support.",
+      "discord": "0–100, positive for tension/challenge."
+    },
+    "aspect_sign_harmony_map": {
+      "soft_aspects": {
+        "trine": { "harmony": 8, "discord": 2 },
+        "sextile": { "harmony": 6, "discord": 2 },
+        "semi_sextile": { "harmony": 3, "discord": 1 },
+        "novile": { "harmony": 4, "discord": 1 }
+      },
+      "hard_aspects": {
+        "square": { "harmony": 2, "discord": 8 },
+        "opposition": { "harmony": 3, "discord": 9 },
+        "conjunction_benefic": { "harmony": 8, "discord": 4 },
+        "conjunction_malefic": { "harmony": 3, "discord": 9 },
+        "quincunx": { "harmony": 2, "discord": 7 },
+        "semi_square": { "harmony": 1, "discord": 5 },
+        "sesqui_square": { "harmony": 1, "discord": 5 }
+      }
+    },
+    "benefic_malefic_classification": {
+      "default_benefics": ["Venus", "Jupiter"],
+      "default_malefics": ["Mars", "Saturn", "Pluto"],
+      "contextual_rules": "Moon and Mercury are neutral; classification may vary by sign, house, and aspects."
+    },
+    "usage": {
+      "natal": "Helps quantify whether a configuration is more supportive or challenging.",
+      "predictive": "Allows gradation of transit/progression impact (e.g., Saturn trine Sun has power with moderate discord, Saturn square Sun has higher discord)."
+    }
+  },
+
+  "magi_subsystem": {
+    "description": "Encapsulates Magi-style linkage/clash strength weighting, especially for relationship and event timing.",
+    "aspect_classes": {
+      "linkages": [
+        "Conjunction",
+        "Trine",
+        "Sextile",
+        "Quincunx",
+        "Parallel",
+        "Contra-Parallel"
+      ],
+      "clashes": [
+        "Square",
+        "Opposition"
+      ]
+    },
+    "orb_policy": {
+      "max_orb_deg": 1.0,
+      "preferred_orb_deg": 0.5
+    },
+    "romance_linkages": {
+      "core_types": [
+        "Venus-Chiron",
+        "Chiron-Jupiter",
+        "Chiron-Neptune",
+        "Venus-Neptune"
+      ],
+      "base_scores": {
+        "venus_chiron": 40,
+        "chiron_jupiter": 32,
+        "chiron_neptune": 30,
+        "venus_neptune": 24
+      },
+      "notes": "Venus-Chiron is treated as the most powerful romance/marriage linkage, consistent with Magi descriptions that see it as a primary marriage indicator [web:170][web:147]."
+    },
+    "sexual_linkages": {
+      "core_types": [
+        "Venus-Mars",
+        "Venus-Pluto",
+        "Mars-Pluto"
+      ],
+      "base_scores": {
+        "venus_mars": 22,
+        "venus_pluto": 30,
+        "mars_pluto": 32
+      }
+    },
+    "financial_linkages": {
+      "core_types": [
+        "Jupiter-Chiron",
+        "Jupiter-Venus"
+      ],
+      "base_scores": {
+        "jupiter_chiron": 28,
+        "jupiter_venus": 24
+      }
+    },
+    "clash_types": {
+      "saturn_romance_clash": {
+        "description": "Hard Saturn aspects to Venus, Mars, Neptune, or Chiron.",
+        "penalty": -30
+      },
+      "saturn_chiron_heartbreak_clash": {
+        "description": "Hard Saturn–Chiron aspect labeled as ‘Heartbreak Clash’ in Magi literature.",
+        "penalty": -50
+      },
+      "nuclear_heartbreak_clash": {
+        "description": "Saturn clash to Chiron/Jupiter or similar midpoints, creating amplified heartbreak potential.",
+        "penalty": -70
+      }
+    },
+    "orb_multipliers": {
+      "under_0_5_deg": 1.5,
+      "between_0_5_and_1_0_deg": 1.2,
+      "over_1_0_deg": 0.0
+    },
+    "relationship_score_formula": {
+      "synastry_magi_score": "Σ(linkage_score_i × orb_multiplier_i) + Σ(clash_penalty_j)",
+      "bands": {
+        "80_plus": "Very strong Magi relationship signature; treat as high soulmate/marriage potential but still probabilistic.",
+        "60_79": "High romantic potential with meaningful challenges.",
+        "40_59": "Moderate romantic resonance, may be situational or developmental.",
+        "20_39": "Some attraction or karmic draw, not dominant.",
+        "below_20": "Low Magi-specific influence; rely more on other synastry layers."
+      }
+    },
+    "integration_with_global_strength": {
+      "natal": "Magi linkages normally not used for natal; they are primarily synastry and timing constructs.",
+      "timing": "High scores can add up to +10 event_potential for love/finance windows when converging with traditional timing.",
+      "synastry": "Magi synastry score is tracked separately from traditional compatibility scores and used as a modifier."
+    }
+  },
+
+  "dwad_d12_layer": {
+    "description": "Dwadashamsha (D12) overlay for ancestral, past-life, and subtle psychological themes [web:208][web:152].",
+    "core_principles": {
+      "d12_as_ancestral_chart": "D12 reveals ancestral karma, past-life echoes, and how family-line patterns manifest in the individual.",
+      "soul_resonance": "D12 placements show the ‘resonance’ of ancestry and pre-birth state, including parents and up to seven generations back.",
+      "house_significators": {
+        "d12_ascendant": "Inherited self-image and how ancestral expectations mold personality.",
+        "d12_4th_house": "Maternal lineage, home karma, and emotional foundations.",
+        "d12_9th_house": "Paternal lineage, religious/belief inheritance, and ethical frameworks.",
+        "d12_12th_house": "Past-life states, ancestral unresolved issues, and astral pre-birth themes [web:152]."
+      }
+    },
+    "overlay_rules": {
+      "d12_to_natal_angles": "Planets in D12 tightly conjunct natal ASC, MC, IC, DSC (orb ≤ 2°) receive +6 karmic_weight and signal strong ancestral themes.",
+      "d12_to_natal_luminaries": "Planets in D12 conjunct natal Sun/Moon receive +5 karmic_weight.",
+      "d12_to_natal_nodes": "D12 planets on natal Nodes (orb ≤ 2°) receive +6 karmic_weight; used for karmic/spiritual storyline.",
+      "d12_sign_repetition": "If a planet’s D12 sign matches its natal sign, add a +3 reinforcement to that archetype for ancestral continuity.",
+      "d12_house_emphasis": "Multiple planets in a single D12 house flag that life area as an ancestral task-zone."
+    },
+    "karmic_weight_scale": {
+      "min": 0,
+      "max":

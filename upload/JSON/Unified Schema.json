@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "compiled": "2026-02-16",
+    "description": "Unified astrological reference combining rulership systems, midpoint pictures, transit aspects, and synastry aspects.",
+    "sources": [
+      {"name": "Traditional vs Modern Rulership Systems", "file": "rulership.json"},
+      {"name": "Midpoints by Don McBroom", "file": "midpoints.json"},
+      {"name": "Transit to Natal Aspects", "file": "transits.json"},
+      {"name": "Synastry Aspects", "file": "synastry.json"}
+    ]
+  },
+  "reference": {
+    "planets": [
+      {
+        "symbol": "☉",
+        "name": "Sun",
+        "traditional_ruler": ["Leo"],
+        "modern_ruler": ["Leo"],
+        "exaltation": "Aries",
+        "detriment": ["Aquarius"],
+        "fall": "Libra",
+        "keywords": ["ego", "identity", "vitality", "purpose"],
+        "themes": ["self", "life purpose", "authority"]
+      },
+      {
+        "symbol": "☽",
+        "name": "Moon",
+        "traditional_ruler": ["Cancer"],
+        "modern_ruler": ["Cancer"],
+        "exaltation": "Taurus",
+        "detriment": ["Capricorn"],
+        "fall": "Scorpio",
+        "keywords": ["emotions", "instincts", "home", "nurturing"],
+        "themes": ["feelings", "family", "subconscious"]
+      }
+      // ... all other planets
+    ],
+    "houses": [
+      {
+        "number": 1,
+        "traditional_significations": ["Querent/native", "Body", "Physical appearance"],
+        "modern_significations": ["Self", "Personality", "Outer expression"],
+        "keywords": ["self", "identity", "beginnings"],
+        "joy": "Mercury"
+      },
+      // ... all houses
+    ],
+    "elements": {
+      "Fire": { "signs": ["Aries", "Leo", "Sagittarius"], "keywords": ["action", "inspiration", "will"] },
+      "Earth": { "signs": ["Taurus", "Virgo", "Capricorn"], "keywords": ["practical", "material", "stability"] },
+      "Air": { "signs": ["Gemini", "Libra", "Aquarius"], "keywords": ["communication", "ideas", "social"] },
+      "Water": { "signs": ["Cancer", "Scorpio", "Pisces"], "keywords": ["emotion", "intuition", "depth"] }
+    },
+    "modalities": {
+      "Cardinal": { "signs": ["Aries", "Cancer", "Libra", "Capricorn"], "keywords": ["initiative", "leadership"] },
+      "Fixed": { "signs": ["Taurus", "Leo", "Scorpio", "Aquarius"], "keywords": ["stability", "determination"] },
+      "Mutable": { "signs": ["Gemini", "Virgo", "Sagittarius", "Pisces"], "keywords": ["adaptability", "change"] }
+    }
+  },
+  "midpoint_pictures": [
+    {
+      "midpoint_equation": "☉ = ☿/♆",
+      "focal_point": "Sun",
+      "planets_in_midpoint": ["Mercury", "Neptune"],
+      "interpretation": "Ego definition (☉) can be accomplished through imaginative (♆) communication (☿).",
+      "examples": ["Jim Henson", "Walt Disney", "Thomas Edison"],
+      "keywords": ["ego", "definition", "imaginative", "communication"],
+      "polarity": "neutral",
+      "themes": ["creativity", "identity", "inspiration"],
+      "rulership_references": {
+        "Sun": { "signs_ruled": ["Leo"], "exaltation": "Aries" },
+        "Mercury": { "signs_ruled": ["Gemini", "Virgo"], "exaltation": "Virgo" },
+        "Neptune": { "signs_ruled": ["Pisces"], "exaltation": "Cancer" }
+      }
+    }
+  ],
+  "transit_aspects": [
+    {
+      "transit_planet": "Sun",
+      "natal_planet": "Sun",
+      "aspect": "Conjunct",
+      "aspect_group": "conjunction",
+      "interpretation": "Many happy returns. It's ^your/his/her^ astrological birthday...",
+      "keywords": ["birthday", "new year", "objectives"],
+      "polarity": "positive",
+      "themes": ["celebration", "renewal", "goals"],
+      "rulership_references": { "Sun": { "signs_ruled": ["Leo"] } }
+    }
+  ],
+  "synastry_aspects": [
+    {
+      "planet_a": "Sun",
+      "planet_b": "Moon",
+      "aspect": "Trine",
+      "aspect_group": "soft",
+      "interpretation": "This is a very desirable relationship combination...",
+      "keywords": ["harmony", "attraction", "understanding"],
+      "polarity": "positive",
+      "themes": ["romance", "emotional connection", "compatibility"],
+      "rulership_references": { "Sun": { "signs_ruled": ["Leo"] }, "Moon": { "signs_ruled": ["Cancer"] } }
+    }
+  ]
+}

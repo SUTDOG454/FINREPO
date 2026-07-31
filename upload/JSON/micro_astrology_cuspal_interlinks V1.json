@@ -1,0 +1,487 @@
+{
+  "schema_name": "micro_astrology_cuspal_interlinks",
+  "schema_version": "1.0.0",
+  "schema_type": "analysis_schema",
+  "description": "Normalized production-ready schema for Khullar-style Micro Astrology / Cuspal Interlinks analysis.",
+  "created_for": "natal_chart_analysis",
+  "methodology": {
+    "tradition_name": "Micro Astrology",
+    "system_family": "Cuspal Interlinks Theory",
+    "attribution": {
+      "associated_with": [
+        "S.P. Khullar",
+        "B.K. Kumar"
+      ],
+      "reference_model": "Khullar-style cuspal micro-analysis"
+    },
+    "core_principles": {
+      "promise_before_timing": true,
+      "cusp_hierarchy": true,
+      "sub_sub_lord_decisive": true,
+      "dasha_transit_convergence": true,
+      "micro_timing_precision": true
+    },
+    "hierarchy": [
+      {
+        "level": 1,
+        "key": "star_lord",
+        "function": "involvement",
+        "role": "Proposes the event by showing activation and house linkage."
+      },
+      {
+        "level": 2,
+        "key": "sub_lord",
+        "function": "commitment",
+        "role": "Confirms, modifies, or denies the proposed event."
+      },
+      {
+        "level": 3,
+        "key": "sub_sub_lord",
+        "function": "final_result",
+        "role": "Determines culmination, fruition, or final denial."
+      }
+    ]
+  },
+  "calculation_context": {
+    "zodiac_mode": "sidereal",
+    "ayanamsa": {
+      "name": "Khullar",
+      "value_degrees": null,
+      "value_text": "Khullar ayanamsa",
+      "locked": true
+    },
+    "house_system": {
+      "name": "KP/Khullar cuspal framework",
+      "locked": true
+    },
+    "ephemeris": {
+      "source": "string",
+      "version": "string",
+      "timezone": "string"
+    },
+    "precision": {
+      "birth_time_precision_seconds": 1,
+      "longitude_precision_arcsec": 1,
+      "minimum_recommended_location_radius_km": 25,
+      "analysis_radius_km": 50
+    }
+  },
+  "chart_metadata": {
+    "chart_id": "string",
+    "native_name": "string",
+    "native_id": "string",
+    "birth_datetime": {
+      "date": "YYYY-MM-DD",
+      "time": "HH:MM:SS",
+      "timezone": "string",
+      "julian_day": null
+    },
+    "birth_location": {
+      "city": "string",
+      "region": "string",
+      "country": "string",
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "elevation_m": null
+    },
+    "calculated_at": "YYYY-MM-DDTHH:MM:SSZ"
+  },
+  "event_request": {
+    "event_id": "string",
+    "event_type": "marriage",
+    "event_domain": "relationships",
+    "analysis_goal": "Determine promise, support, and timing for marriage.",
+    "primary_cusps": [
+      7
+    ],
+    "supporting_cusps": [
+      2,
+      11
+    ],
+    "optional_cusps": [
+      5,
+      8,
+      12
+    ],
+    "priority": "high"
+  },
+  "house_quality_model": {
+    "relative_house_sets": {
+      "favorable": [
+        1,
+        3,
+        5,
+        9,
+        11
+      ],
+      "neutral": [
+        2,
+        6,
+        10
+      ],
+      "unfavorable": [
+        4,
+        7,
+        8,
+        12
+      ]
+    },
+    "weights": {
+      "favorable": 1.15,
+      "neutral": 1.0,
+      "unfavorable": 0.85
+    },
+    "notes": "House quality is evaluated relative to the cusp being analyzed."
+  },
+  "cusp_data": [
+    {
+      "cusp_id": "House_1",
+      "house_number": 1,
+      "exact_longitude": 0.0,
+      "longitude_unit": "degrees",
+      "precision_arcsec": 1,
+      "role": {
+        "primary": false,
+        "supporting": false,
+        "auxiliary": false
+      },
+      "ruler_chain": {
+        "sign_lord": {
+          "planet": "string",
+          "house_significations": [
+            0
+          ],
+          "strength": 0.0
+        },
+        "star_lord": {
+          "planet": "string",
+          "house_significations": [
+            0
+          ],
+          "strength": 0.0
+        },
+        "sub_lord": {
+          "planet": "string",
+          "house_significations": [
+            0
+          ],
+          "strength": 0.0
+        },
+        "sub_sub_lord": {
+          "planet": "string",
+          "house_significations": [
+            0
+          ],
+          "strength": 0.0
+        }
+      },
+      "interlink_matrix": {
+        "involvement": [
+          0
+        ],
+        "commitment": [
+          0
+        ],
+        "final_result": [
+          0
+        ]
+      },
+      "house_quality": {
+        "favorable_score": 0.0,
+        "neutral_score": 0.0,
+        "unfavorable_score": 0.0,
+        "net_score": 0.0
+      },
+      "promise_flags": {
+        "promised": false,
+        "strong_promise": false,
+        "denied": false
+      }
+    }
+  ],
+  "planetary_significators": [
+    {
+      "planet": "string",
+      "planet_type": "classical",
+      "sign_position": {
+        "sign": "string",
+        "degree": 0.0
+      },
+      "sign_lord": "string",
+      "star_lord": "string",
+      "sub_lord": "string",
+      "sub_sub_lord": "string",
+      "house_significations": [
+        0
+      ],
+      "functional_role": {
+        "benefic": false,
+        "malefic": false,
+        "mixed": true
+      },
+      "special_status": {
+        "is_rahu": false,
+        "is_ketu": false,
+        "is_luminary": false,
+        "is_outer_planet": false,
+        "is_retrograde": false
+      },
+      "compound_model": {
+        "enabled": false,
+        "dispositor": "string",
+        "dispositor_house_significations": [
+          0
+        ],
+        "triple_agent_logic": false
+      },
+      "strength": {
+        "base_strength": 0.0,
+        "house_quality_adjustment": 0.0,
+        "net_strength": 0.0
+      }
+    }
+  ],
+  "promise_analysis": {
+    "ascendant_logic": {
+      "ascendant_cusp_id": "House_1",
+      "ascendant_sub_sub_lord": "string",
+      "linked_houses": [
+        0
+      ],
+      "access_status": "open",
+      "access_score": 0.0
+    },
+    "event_promise": {
+      "status": "promised",
+      "promise_level": "moderate",
+      "promise_score": 0.0,
+      "confidence": 0.0,
+      "reasoning": [
+        "string"
+      ]
+    },
+    "cusp_alignment": {
+      "primary_alignment_score": 0.0,
+      "supporting_alignment_score": 0.0,
+      "denial_score": 0.0,
+      "net_alignment_score": 0.0
+    },
+    "promise_gates": {
+      "gate_1_ascendant_linkage": true,
+      "gate_2_primary_cusp_linkage": true,
+      "gate_3_supporting_cusp_linkage": true,
+      "gate_4_house_quality_support": true
+    }
+  },
+  "timing_model": {
+    "dasha_system": {
+      "name": "Vimshottari",
+      "mahadasha": "string",
+      "bhukti": "string",
+      "antara": "string",
+      "pratyantara": "string",
+      "activation_score": 0.0
+    },
+    "transit_windows": [
+      {
+        "planet": "string",
+        "timestamp": "YYYY-MM-DDTHH:MM:SSZ",
+        "transit_type": "supportive",
+        "contact_targets": {
+          "sign_lord": false,
+          "star_lord": false,
+          "sub_lord": false,
+          "sub_sub_lord": false,
+          "ascendant_cusp": false
+        },
+        "trigger_weight": 0.0,
+        "notes": "string"
+      }
+    ],
+    "luminary_triggers": {
+      "sun_trigger": false,
+      "moon_trigger": false,
+      "sun_weight": 0.0,
+      "moon_weight": 0.0,
+      "exact_window": "string"
+    },
+    "timing_score": 0.0,
+    "timing_status": "inactive"
+  },
+  "scoring_model": {
+    "version": "1.0.0",
+    "components": {
+      "star_lord_weight": 0.25,
+      "sub_lord_weight": 0.35,
+      "sub_sub_lord_weight": 0.4,
+      "ascendant_weight": 0.2,
+      "primary_cusp_weight": 0.3,
+      "supporting_cusp_weight": 0.2,
+      "dasha_weight": 0.4,
+      "transit_weight": 0.4
+    },
+    "formulas": {
+      "planet_strength_formula": "base_strength + house_quality_adjustment",
+      "cusp_net_score_formula": "(involvement * 0.25) + (commitment * 0.35) + (final_result * 0.4)",
+      "promise_score_formula": "(ascendant_access_score * 0.2) + (primary_alignment_score * 0.3) + (supporting_alignment_score * 0.2) - denial_score",
+      "timing_score_formula": "(dasha_activation_score * 0.4) + (sum(transit_trigger_weight) * 0.4) + (sun_weight * 0.1) + (moon_weight * 0.1)",
+      "final_probability_formula": "(promise_score * 0.55) + (timing_score * 0.45)"
+    },
+    "thresholds": {
+      "low": 0.35,
+      "moderate": 0.55,
+      "high": 0.75,
+      "critical": 0.85
+    },
+    "interpretation_scale": [
+      {
+        "label": "denied",
+        "range": [0.0, 0.34]
+      },
+      {
+        "label": "weakly_supported",
+        "range": [0.35, 0.54]
+      },
+      {
+        "label": "moderately_supported",
+        "range": [0.55, 0.74]
+      },
+      {
+        "label": "strongly_supported",
+        "range": [0.75, 0.84]
+      },
+      {
+        "label": "highly_activated",
+        "range": [0.85, 1.0]
+      }
+    ]
+  },
+  "special_rules": {
+    "rahu_ketu": {
+      "enabled": true,
+      "model": "triple_agent",
+      "description": "Interpret node, dispositor, and star lord together as a composite significator."
+    },
+    "micro_timing": {
+      "enabled": true,
+      "description": "Minute-level or sub-minute event triggering is permitted."
+    },
+    "sex_determination": {
+      "enabled": false,
+      "description": "Optional specialized module for gender-signification research."
+    },
+    "relocation_sensitivity": {
+      "enabled": true,
+      "description": "Birth/event coordinate differences within a small radius may affect cusp subdivision."
+    }
+  },
+  "event_templates": [
+    {
+      "template_id": "marriage",
+      "event_type": "marriage",
+      "primary_cusps": [
+        7
+      ],
+      "supporting_cusps": [
+        2,
+        11
+      ],
+      "required_house_patterns": [
+        [1, 5, 7, 11],
+        [2, 7, 11]
+      ],
+      "denial_patterns": [
+        [4, 8, 12]
+      ],
+      "promise_requirements": {
+        "ascendant_link_required": true,
+        "supporting_cusp_presence_required": true,
+        "benefic_activation_preferred": true
+      },
+      "timing_requirements": {
+        "dasha_required": true,
+        "transit_required": true,
+        "luminary_trigger_optional": true
+      }
+    },
+    {
+      "template_id": "career",
+      "event_type": "career",
+      "primary_cusps": [
+        10
+      ],
+      "supporting_cusps": [
+        2,
+        6,
+        11
+      ],
+      "required_house_patterns": [
+        [1, 2, 6, 10, 11]
+      ],
+      "denial_patterns": [
+        [4, 8, 12]
+      ],
+      "promise_requirements": {
+        "ascendant_link_required": true,
+        "supporting_cusp_presence_required": true,
+        "benefic_activation_preferred": true
+      },
+      "timing_requirements": {
+        "dasha_required": true,
+        "transit_required": true,
+        "luminary_trigger_optional": true
+      }
+    },
+    {
+      "template_id": "relocation",
+      "event_type": "relocation",
+      "primary_cusps": [
+        12
+      ],
+      "supporting_cusps": [
+        4,
+        9
+      ],
+      "required_house_patterns": [
+        [3, 9, 12]
+      ],
+      "denial_patterns": [
+        [1, 7, 8]
+      ],
+      "promise_requirements": {
+        "ascendant_link_required": true,
+        "supporting_cusp_presence_required": true,
+        "benefic_activation_preferred": false
+      },
+      "timing_requirements": {
+        "dasha_required": true,
+        "transit_required": true,
+        "luminary_trigger_optional": true
+      }
+    }
+  ],
+  "prediction_output": {
+    "final_status": "pending",
+    "final_judgment": "string",
+    "result_type": "promised_and_activated",
+    "probability_score": 0.0,
+    "promise_score": 0.0,
+    "timing_score": 0.0,
+    "confidence": 0.0,
+    "summary": "string",
+    "supporting_evidence": [
+      "string"
+    ],
+    "contradicting_evidence": [
+      "string"
+    ],
+    "recommended_reading_mode": "natal_promise_first"
+  },
+  "audit": {
+    "created_at": "YYYY-MM-DDTHH:MM:SSZ",
+    "updated_at": "YYYY-MM-DDTHH:MM:SSZ",
+    "created_by": "string",
+    "notes": "string",
+    "version_notes": "string"
+  }
+}

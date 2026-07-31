@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JSON>
+	<schema>https://json-schema.org/draft/2020-12/schema</schema>
+	<id>https://json-schema.org/draft/2020-12/schema</id>
+	<vocabulary>
+		<https:json-schema.orgdraft2020-12vocabcore>true</https:json-schema.orgdraft2020-12vocabcore>
+		<https:json-schema.orgdraft2020-12vocabapplicator>true</https:json-schema.orgdraft2020-12vocabapplicator>
+		<https:json-schema.orgdraft2020-12vocabunevaluated>true</https:json-schema.orgdraft2020-12vocabunevaluated>
+		<https:json-schema.orgdraft2020-12vocabvalidation>true</https:json-schema.orgdraft2020-12vocabvalidation>
+		<https:json-schema.orgdraft2020-12vocabmeta-data>true</https:json-schema.orgdraft2020-12vocabmeta-data>
+		<https:json-schema.orgdraft2020-12vocabformat-annotation>true</https:json-schema.orgdraft2020-12vocabformat-annotation>
+		<https:json-schema.orgdraft2020-12vocabcontent>true</https:json-schema.orgdraft2020-12vocabcontent>
+	</vocabulary>
+	<dynamicAnchor>meta</dynamicAnchor>
+	<title>Core and Validation specifications meta-schema</title>
+	<allOf>
+		<ref>meta/core</ref>
+	</allOf>
+	<allOf>
+		<ref>meta/applicator</ref>
+	</allOf>
+	<allOf>
+		<ref>meta/unevaluated</ref>
+	</allOf>
+	<allOf>
+		<ref>meta/validation</ref>
+	</allOf>
+	<allOf>
+		<ref>meta/meta-data</ref>
+	</allOf>
+	<allOf>
+		<ref>meta/format-annotation</ref>
+	</allOf>
+	<allOf>
+		<ref>meta/content</ref>
+	</allOf>
+	<type>object</type>
+	<type>boolean</type>
+	<comment>This meta-schema also defines keywords that have appeared in previous drafts in order to prevent incompatible extensions as they remain in common use.</comment>
+	<properties>
+		<definitions>
+			<comment>&quot;definitions&quot; has been replaced by &quot;$defs&quot;.</comment>
+			<type>object</type>
+			<additionalProperties>
+				<dynamicRef>#meta</dynamicRef>
+			</additionalProperties>
+			<deprecated>true</deprecated>
+			<default>
+
+			</default>
+		</definitions>
+		<dependencies>
+			<comment>&quot;dependencies&quot; has been split and replaced by &quot;dependentSchemas&quot; and &quot;dependentRequired&quot; in order to serve their differing semantics.</comment>
+			<type>object</type>
+			<additionalProperties>
+				<anyOf>
+					<dynamicRef>#meta</dynamicRef>
+				</anyOf>
+				<anyOf>
+					<ref>meta/validation#/$defs/stringArray</ref>
+				</anyOf>
+			</additionalProperties>
+			<deprecated>true</deprecated>
+			<default>
+
+			</default>
+		</dependencies>
+		<recursiveAnchor>
+			<comment>&quot;$recursiveAnchor&quot; has been replaced by &quot;$dynamicAnchor&quot;.</comment>
+			<ref>meta/core#/$defs/anchorString</ref>
+			<deprecated>true</deprecated>
+		</recursiveAnchor>
+		<recursiveRef>
+			<comment>&quot;$recursiveRef&quot; has been replaced by &quot;$dynamicRef&quot;.</comment>
+			<ref>meta/core#/$defs/uriReferenceString</ref>
+			<deprecated>true</deprecated>
+		</recursiveRef>
+	</properties>
+</JSON>

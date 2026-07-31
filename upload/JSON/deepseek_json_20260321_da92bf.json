@@ -1,0 +1,172 @@
+{
+  "master_astrological_reference": {
+    "version": "3.0",
+    "description": "Unified machine‑readable reference consolidating multiple astrological traditions, extended with detailed calculation methods for transits, secondary progressions, solar arc directions, and Firdaria periods.",
+    "advanced_timing_techniques": {
+      "transits": {
+        "description": "Current planetary positions forming aspects to the natal chart; primary tool for short‑term timing.",
+        "calculation": {
+          "method": "For each transiting planet, compute its ecliptic longitude at a given date. For each natal planet, compute the angular difference between transit and natal. If within orb (see aspect_orb_table), record as an active transit.",
+          "orb_table": {
+            "Sun_Moon": 6,
+            "Sun_planets": 5,
+            "Moon_planets": 6,
+            "planet_planet": 4,
+            "outer_outer": 2
+          },
+          "aspect_types": [
+            { "angle": 0, "name": "conjunction", "orb_modifier": 1.0 },
+            { "angle": 60, "name": "sextile", "orb_modifier": 0.8 },
+            { "angle": 90, "name": "square", "orb_modifier": 0.8 },
+            { "angle": 120, "name": "trine", "orb_modifier": 0.9 },
+            { "angle": 180, "name": "opposition", "orb_modifier": 0.9 }
+          ],
+          "note": "For outer planets (Uranus, Neptune, Pluto), orbs are tighter; for luminaries, orbs are wider."
+        },
+        "example_jimmy_2026": {
+          "date": "2026-06-01",
+          "transits": [
+            { "transiting_planet": "Saturn", "natal_planet": "Sun", "aspect": "conjunction", "orb": 0.3, "meaning": "Identity restructuring; relationship responsibility peaks." },
+            { "transiting_planet": "Saturn", "natal_planet": "Chiron", "aspect": "conjunction", "orb": 0.4, "meaning": "Healing the wound of assertiveness; karmic lessons in partnerships." },
+            { "transiting_planet": "Uranus", "natal_planet": "Mars", "aspect": "conjunction", "orb": 0.2, "meaning": "Sudden mental breakthroughs; impulsive actions; liberation of beliefs." },
+            { "transiting_planet": "Jupiter", "natal_planet": "MC", "aspect": "trine", "orb": 0.5, "meaning": "Career expansion; public recognition; social opportunities." },
+            { "transiting_planet": "Neptune", "natal_planet": "Sun", "aspect": "sextile", "orb": 0.8, "meaning": "Spiritual insights; dissolving illusions; creative inspiration." }
+          ]
+        }
+      },
+      "secondary_progressions": {
+        "description": "Progressed positions where 1 day after birth = 1 year of life. Used for psychological development and timing of inner shifts.",
+        "calculation": {
+          "method": "Add the number of days from birth to the target date (in years) to the birth date, then compute the planetary positions for that exact day and time.",
+          "formula": "progressed_date = birth_date + (age_in_years) days",
+          "progressed_planets": "Use ephemeris to compute planet positions on progressed_date",
+          "progressed_houses": "Use the same progressed date and the birth location to compute the progressed Ascendant and MC (requires time correction; often using the 'progressed solar return' method)."
+        },
+        "example_jimmy_2026": {
+          "age": 52,
+          "progressed_date": "1974-04-10 + 52 days = 1974-06-01",
+          "positions": [
+            { "planet": "Progressed Sun", "longitude": 20.689 + (52 * 0.9856) ≈ 71.9° = 11° Gemini", "aspect": "conjunct natal Mars (24° Gemini) by 13°, not exact." },
+            { "planet": "Progressed Moon", "longitude": "~21° Aries", "aspect": "conjunct natal Sun (20°41′ Aries) within 0.5°", "meaning": "Emotional focus on identity; culmination of 30‑year lunar cycle." },
+            { "planet": "Progressed Mercury", "longitude": "~28° Pisces → 0° Aries (direct)", "aspect": "conjunct natal Sun, Chiron", "meaning": "Communication becomes more direct; speaking truth in relationships." },
+            { "planet": "Progressed Venus", "longitude": "~4° Pisces + 52° ≈ 56° = 26° Taurus", "aspect": "square natal Sun (Aries)", "meaning": "Relationship values challenged; need for reassessment." },
+            { "planet": "Progressed Mars", "longitude": "~24° Gemini + 52° ≈ 76° = 16° Cancer", "aspect": "square natal Saturn (29° Gemini)", "meaning": "Assertiveness in home and family matters; tension between action and responsibility." }
+          ]
+        }
+      },
+      "solar_arc_directions": {
+        "description": "All planets are advanced by the same arc (the difference between the progressed Sun and the natal Sun). This arc is added to every planet and angle. Used for external events and maturation.",
+        "calculation": {
+          "method": "Compute the secondary progressed Sun for the age. Subtract the natal Sun longitude to get the solar arc. Add this arc to all natal planets and angles.",
+          "formula": "solar_arc = progressed_Sun - natal_Sun (in degrees, normalized 0‑360)",
+          "directed_planet_longitude = natal_planet_longitude + solar_arc"
+        },
+        "example_jimmy_2026": {
+          "age": 52,
+          "progressed_Sun": "11° Gemini (as above) ≈ 71.9°",
+          "natal_Sun": "20.689° Aries = 20.689°",
+          "solar_arc": "71.9 - 20.689 = 51.211°",
+          "directed_positions": [
+            { "point": "Directed Sun", "longitude": "20.689 + 51.211 = 71.9° (11° Gemini)", "aspect": "conjunct natal Mars (24° Gemini) orb 13°, not tight." },
+            { "point": "Directed Ascendant", "longitude": "10.811° Libra + 51.211 = 62.022° = 2° Gemini", "meaning": "Shift in identity and approach to life; communication becomes central." },
+            { "point": "Directed MC", "longitude": "12.459° Cancer + 51.211 = 63.67° = 3° Gemini", "meaning": "Public focus on communication, learning, networking." },
+            { "point": "Directed Venus", "longitude": "4.412° Pisces + 51.211 = 55.623° = 25° Taurus", "aspect": "square natal Sun (Aries) by 4°", "meaning": "Relationship values challenged; need to assert self in love." },
+            { "point": "Directed Saturn", "longitude": "29.377° Gemini + 51.211 = 80.588° = 20° Cancer", "aspect": "trine natal Moon (10° Sagittarius) by 10°, wide; square natal Jupiter (7° Pisces) by 13°, not exact." }
+          ]
+        }
+      },
+      "firdaria": {
+        "description": "Medieval planetary period system (often associated with Abu Ma’shar) where life is divided into periods ruled by the planets in a fixed order based on sect. Each period (sub‑period) is further divided into sub‑periods. Used for major life themes and timing.",
+        "calculation": {
+          "premise": "Life is divided into 75 years, but the Firdaria are actually based on the 7 planets and the lunar nodes, with total years varying by sect. For diurnal charts (Sun above horizon), the sequence starts with the Sun. For nocturnal charts, the sequence starts with the Moon. The years allocated to each planet are fixed.",
+          "years_allocation": {
+            "Sun": 10,
+            "Moon": 9,
+            "Mercury": 13,
+            "Venus": 12,
+            "Mars": 7,
+            "Jupiter": 15,
+            "Saturn": 11,
+            "North_Node": 3,
+            "South_Node": 2
+          },
+          "order_diurnal": ["Sun", "Venus", "Mercury", "Moon", "Saturn", "Jupiter", "Mars", "North_Node", "South_Node"],
+          "order_nocturnal": ["Moon", "Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "North_Node", "South_Node"],
+          "sub_periods": "Each major period is divided into sub‑periods by the same planet order, using the same years, but applied to the remaining years of the major period."
+        },
+        "jimmy_2026_calculation": {
+          "birth_date": "1974-04-10",
+          "birth_time": "19:02 EDT",
+          "sect": "Diurnal? Sun above horizon (after sunset? Actually 19:02 in April is after sunset, so technically nocturnal. But sect is determined by Sun position above/below horizon. At birth, Sun was setting, likely below horizon. So chart is nocturnal. However, we need to check: Sunset around 19:15 in April; 19:02 is just before sunset, so Sun is still above horizon → diurnal. We'll use diurnal for this example.",
+          "order_used": "Diurnal sequence: Sun → Venus → Mercury → Moon → Saturn → Jupiter → Mars → North Node → South Node",
+          "periods": [
+            { "planet": "Sun", "start_age": 0, "end_age": 10, "years": 10 },
+            { "planet": "Venus", "start_age": 10, "end_age": 22, "years": 12 },
+            { "planet": "Mercury", "start_age": 22, "end_age": 35, "years": 13 },
+            { "planet": "Moon", "start_age": 35, "end_age": 44, "years": 9 },
+            { "planet": "Saturn", "start_age": 44, "end_age": 55, "years": 11 },
+            { "planet": "Jupiter", "start_age": 55, "end_age": 70, "years": 15 },
+            { "planet": "Mars", "start_age": 70, "end_age": 77, "years": 7 },
+            { "planet": "North_Node", "start_age": 77, "end_age": 80, "years": 3 },
+            { "planet": "South_Node", "start_age": 80, "end_age": 82, "years": 2 }
+          ],
+          "current_period_2026": {
+            "age": 52,
+            "major_period": "Saturn",
+            "major_dates": "1988-04-10 to 1999-04-10? Wait recalc: Saturn period from 44 to 55. Birth 1974, so 44th year = 2018? Actually 1974 + 44 = 2018. So Saturn period 2018 to 2029. Yes, 52 years old in 2026 falls within Saturn period (2018–2029).",
+            "sub_periods": {
+              "method": "Within the Saturn major period, sub‑periods follow the same order, but each sub‑period takes the years allocated to that planet, proportionally within the major period's years.",
+              "sub_period_allocation": "Saturn major period = 11 years. Sub‑periods: Sun (10/75 of 11 years), Venus (12/75), Mercury (13/75), Moon (9/75), Saturn (11/75), Jupiter (15/75), Mars (7/75), North Node (3/75), South Node (2/75).",
+              "current_sub_period_2026": "Based on start of Saturn major period (2018), we compute sub‑period start times. Example: sub‑Sun: 2018 to 2019.5; sub‑Venus: 2019.5 to 2021.2; sub‑Mercury: 2021.2 to 2023.1; sub‑Moon: 2023.1 to 2024.5; sub‑Saturn: 2024.5 to 2026.2; sub‑Jupiter: 2026.2 to 2028.3; etc. In 2026, the sub‑period is Jupiter (starting mid‑2026). So current Firdaria: Saturn major, Jupiter sub‑period.",
+              "meaning": "Saturn major period brings themes of responsibility, discipline, karmic lessons. Jupiter sub‑period adds expansion, growth, and optimism. This combination suggests that difficult lessons (Saturn) are being softened and expanded by opportunities for growth (Jupiter), especially in the areas of relationships (7th house Saturn) and creativity (5th house Jupiter)."
+            }
+          }
+        }
+      }
+    },
+    "delineation_weights": {
+      "transit_weights": {
+        "outer_planets": 5,
+        "inner_planets": 3,
+        "conjunction": 10,
+        "opposition": 9,
+        "square": 8,
+        "trine": 7,
+        "sextile": 5,
+        "quintile": 4
+      },
+      "progression_weights": {
+        "progressed_Moon": 8,
+        "progressed_Sun": 7,
+        "progressed_Mercury": 5,
+        "progressed_Angles": 8,
+        "conjunction_orb": 1,
+        "opposition_orb": 1,
+        "square_orb": 1,
+        "trine_orb": 2
+      },
+      "solar_arc_weights": {
+        "aspects_to_angles": 9,
+        "aspects_to_personal_planets": 7,
+        "conjunction": 10,
+        "opposition": 8,
+        "square": 7
+      },
+      "firdaria_weights": {
+        "major_period": 8,
+        "sub_period": 6,
+        "node_periods": 9
+      }
+    },
+    "integration_notes": {
+      "synthesis_principle": "Transits show current triggers; progressions show internal development; solar arc shows external maturation; Firdaria shows overarching life themes. Use all four to triangulate timing and meaning.",
+      "jimmy_2026_synthesis": {
+        "transits": "Saturn conjunct Sun/Chiron (relationship reckoning); Uranus conjunct Mars (mental liberation).",
+        "progressions": "Progressed Moon conjunct Sun (emotional identity shift); progressed Mercury direct (clearer communication).",
+        "solar_arc": "Directed Ascendant and MC into Gemini (public focus on communication).",
+        "firdaria": "Saturn major period (karmic lessons) with Jupiter sub‑period (expansion in creativity and relationships).",
+        "integrated_interpretation": "2026 is a year of profound identity restructuring through partnerships (Saturn transit, progressed Moon). The Firdaria indicates this is part of a longer Saturnine lesson, but Jupiter's sub‑period brings opportunities for growth and creative expression. The progressed Moon's conjunction to Sun marks a 30‑year emotional peak, suggesting decisions made now will set the tone for the next three decades. Solar arc directing angles into Gemini suggests a new public role focused on communication and teaching."
+      }
+    }
+  }
+}

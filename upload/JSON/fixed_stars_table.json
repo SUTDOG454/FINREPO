@@ -1,0 +1,471 @@
+{
+  "additions": {
+    "metadata": {
+      "note": "This file contains additional data to be merged into the Unified Astrological Master Dataset. Each top-level key corresponds to a section in the master JSON. If a section does not exist, create it. If it exists, merge the contents appropriately (arrays should be concatenated, objects should be merged recursively)."
+    },
+    "fixed_stars_table": {
+      "stars": [
+        {
+          "name": "Capella",
+          "constellation": "Auriga",
+          "mag": "0.1",
+          "longitude_2000": "21° Gemini 50'",
+          "declination": "+46° 00'",
+          "nature": "Mars/Mercury",
+          "traditional_effect": "Curiosity, wealth, public honor, but danger from falls.",
+          "historical_examples": "Associated with the Charioteer; brings eminence in military or civic affairs."
+        },
+        {
+          "name": "Castor",
+          "constellation": "Gemini",
+          "mag": "1.6",
+          "longitude_2000": "20° Cancer 14'",
+          "declination": "+31° 53'",
+          "nature": "Mercury/Jupiter",
+          "traditional_effect": "Intellectual brilliance, but injury from horses or vehicles; sudden violence.",
+          "historical_examples": "One of the Gemini twins; symbolizes the mortal brother."
+        },
+        {
+          "name": "Pollux",
+          "constellation": "Gemini",
+          "mag": "1.2",
+          "longitude_2000": "23° Cancer 03'",
+          "declination": "+28° 01'",
+          "nature": "Mars",
+          "traditional_effect": "Courage, physical strength, but prone to accidents and rashness.",
+          "historical_examples": "The immortal twin; associated with boxing and combat."
+        },
+        {
+          "name": "Procyon",
+          "constellation": "Canis Minor",
+          "mag": "0.4",
+          "longitude_2000": "25° Cancer 41'",
+          "declination": "+05° 13'",
+          "nature": "Mercury/Mars",
+          "traditional_effect": "Sudden rise, but also sudden fall; wealth through diligence, danger from dogs or small animals.",
+          "historical_examples": "The Little Dog Star; rises before Sirius."
+        },
+        {
+          "name": "Vindemiatrix",
+          "constellation": "Virgo",
+          "mag": "2.8",
+          "longitude_2000": "10° Libra 00'",
+          "declination": "+10° 54'",
+          "nature": "Saturn/Mercury",
+          "traditional_effect": "Divorce, widowhood, sorrow, but also agricultural prosperity.",
+          "historical_examples": "The Grape-Gatherer; associated with the vintage."
+        },
+        {
+          "name": "Spica",
+          "constellation": "Virgo",
+          "mag": "1.0",
+          "longitude_2000": "23° Libra 50'",
+          "declination": "-11° 09'",
+          "nature": "Venus/Mercury",
+          "traditional_effect": "Wealth, honor, artistic talent, success in science and agriculture.",
+          "historical_examples": "The Ear of Wheat; one of the most fortunate stars."
+        },
+        {
+          "name": "Arcturus",
+          "constellation": "Boötes",
+          "mag": "-0.1",
+          "longitude_2000": "24° Libra 00'",
+          "declination": "+19° 11'",
+          "nature": "Mars/Jupiter",
+          "traditional_effect": "Wealth, fame, but violent temper; success in navigation and travel.",
+          "historical_examples": "The Bear-Keeper; associated with the Arcadians."
+        },
+        {
+          "name": "Alphecca",
+          "constellation": "Corona Borealis",
+          "mag": "2.2",
+          "longitude_2000": "12° Scorpio 00'",
+          "declination": "+26° 43'",
+          "nature": "Venus/Mercury",
+          "traditional_effect": "Honor, dignity, artistic ability, but also sorrow through children.",
+          "historical_examples": "The Northern Crown; Ariadne's crown."
+        },
+        {
+          "name": "Unukalhai",
+          "constellation": "Serpens",
+          "mag": "2.6",
+          "longitude_2000": "22° Scorpio 00'",
+          "declination": "+06° 26'",
+          "nature": "Saturn/Mars",
+          "traditional_effect": "Wisdom, healing, but poison and danger from serpents.",
+          "historical_examples": "The Serpent's Heart; associated with Asclepius."
+        },
+        {
+          "name": "Rasalhague",
+          "constellation": "Ophiuchus",
+          "mag": "2.1",
+          "longitude_2000": "23° Sagittarius 00'",
+          "declination": "+12° 33'",
+          "nature": "Saturn/Venus",
+          "traditional_effect": "Wisdom, healing, but danger from poison and serpents; success in medicine.",
+          "historical_examples": "The Head of the Serpent-Bearer."
+        },
+        {
+          "name": "Vega",
+          "constellation": "Lyra",
+          "mag": "0.0",
+          "longitude_2000": "15° Capricorn 19'",
+          "declination": "+38° 47'",
+          "nature": "Venus/Mercury",
+          "traditional_effect": "Artistic genius, idealism, sudden fame, but also melancholy.",
+          "historical_examples": "The Harp Star; associated with Orpheus."
+        },
+        {
+          "name": "Deneb",
+          "constellation": "Cygnus",
+          "mag": "1.3",
+          "longitude_2000": "05° Pisces 20'",
+          "declination": "+45° 17'",
+          "nature": "Venus/Mercury",
+          "traditional_effect": "Artistic and intellectual gifts, but also self‑sacrifice.",
+          "historical_examples": "The Swan's Tail; part of the Northern Cross."
+        },
+        {
+          "name": "Fomalhaut",
+          "constellation": "Piscis Austrinus",
+          "mag": "1.2",
+          "longitude_2000": "03° Pisces 52'",
+          "declination": "-29° 37'",
+          "nature": "Venus/Mercury",
+          "traditional_effect": "Royal star; magical arts, profound loneliness, transcendental success.",
+          "historical_examples": "One of the four Royal Stars of Persia."
+        },
+        {
+          "name": "Achernar",
+          "constellation": "Eridanus",
+          "mag": "0.5",
+          "longitude_2000": "15° Pisces 19'",
+          "declination": "-57° 14'",
+          "nature": "Jupiter",
+          "traditional_effect": "Success in religion, but danger from water; hidden spiritual gifts.",
+          "historical_examples": "The End of the River."
+        }
+      ]
+    },
+    "decans": {
+      "description": "The thirty‑six decans (10° segments of each zodiacal sign) with their rulers and traditional meanings. Based on Teucer of Babylon and Hephaestio of Thebes, with Chaldean order rulership.",
+      "source": "Teucer of Babylon (1st c. CE), Hephaestio of Thebes (5th c. CE), Paulus of Alexandria (4th c. CE)",
+      "decan_list": [
+        { "sign": "Aries", "decan": 1, "range": "0‑10°", "ruler": "Mars", "name": " ", "interpretation": "Courageous, impulsive, prone to head injuries. If Ascendant, native is bold and warlike." },
+        { "sign": "Aries", "decan": 2, "range": "10‑20°", "ruler": "Sun", "name": " ", "interpretation": "Ambitious, proud, seeks leadership. Good for authority figures." },
+        { "sign": "Aries", "decan": 3, "range": "20‑30°", "ruler": "Venus", "name": " ", "interpretation": "Artistic, pleasure‑loving, but may be self‑indulgent." },
+        { "sign": "Taurus", "decan": 1, "range": "0‑10°", "ruler": "Mercury", "name": " ", "interpretation": "Practical, good with money, but stubborn." },
+        { "sign": "Taurus", "decan": 2, "range": "10‑20°", "ruler": "Moon", "name": " ", "interpretation": "Sensitive, nurturing, interested in farming or gardening." },
+        { "sign": "Taurus", "decan": 3, "range": "20‑30°", "ruler": "Saturn", "name": " ", "interpretation": "Patient, enduring, but may be pessimistic." },
+        { "sign": "Gemini", "decan": 1, "range": "0‑10°", "ruler": "Jupiter", "name": " ", "interpretation": "Intelligent, versatile, but may be scattered." },
+        { "sign": "Gemini", "decan": 2, "range": "10‑20°", "ruler": "Mars", "name": " ", "interpretation": "Argumentative, quick‑witted, prone to accidents involving hands." },
+        { "sign": "Gemini", "decan": 3, "range": "20‑30°", "ruler": "Sun", "name": " ", "interpretation": "Communicative, creative, good at writing." },
+        { "sign": "Cancer", "decan": 1, "range": "0‑10°", "ruler": "Venus", "name": "Sothis", "interpretation": "Nurturing, protective, connected to the family lineage." },
+        { "sign": "Cancer", "decan": 2, "range": "10‑20°", "ruler": "Mercury", "name": "Sit", "interpretation": "Emotionally intelligent, good memory, but moody." },
+        { "sign": "Cancer", "decan": 3, "range": "20‑30°", "ruler": "Moon", "name": "Chnoumis", "interpretation": "Highly intuitive, psychic, connected to ancestral spirits." },
+        { "sign": "Leo", "decan": 1, "range": "0‑10°", "ruler": "Saturn", "name": " ", "interpretation": "Dignified, authoritative, but may be overly proud." },
+        { "sign": "Leo", "decan": 2, "range": "10‑20°", "ruler": "Jupiter", "name": " ", "interpretation": "Generous, magnanimous, good leader." },
+        { "sign": "Leo", "decan": 3, "range": "20‑30°", "ruler": "Mars", "name": " ", "interpretation": "Courageous, competitive, but prone to heart problems." },
+        { "sign": "Virgo", "decan": 1, "range": "0‑10°", "ruler": "Sun", "name": " ", "interpretation": "Analytical, precise, good at healing." },
+        { "sign": "Virgo", "decan": 2, "range": "10‑20°", "ruler": "Venus", "name": " ", "interpretation": "Artistic, loves beauty, but may be critical." },
+        { "sign": "Virgo", "decan": 3, "range": "20‑30°", "ruler": "Mercury", "name": " ", "interpretation": "Intellectual, good at writing and research." },
+        { "sign": "Libra", "decan": 1, "range": "0‑10°", "ruler": "Moon", "name": " ", "interpretation": "Charming, diplomatic, but indecisive." },
+        { "sign": "Libra", "decan": 2, "range": "10‑20°", "ruler": "Saturn", "name": " ", "interpretation": "Just, fair, but may be too rigid." },
+        { "sign": "Libra", "decan": 3, "range": "20‑30°", "ruler": "Jupiter", "name": " ", "interpretation": "Balanced, wise, good at law." },
+        { "sign": "Scorpio", "decan": 1, "range": "0‑10°", "ruler": "Mars", "name": " ", "interpretation": "Intense, passionate, secretive." },
+        { "sign": "Scorpio", "decan": 2, "range": "10‑20°", "ruler": "Sun", "name": " ", "interpretation": "Powerful, magnetic, but may be tyrannical." },
+        { "sign": "Scorpio", "decan": 3, "range": "20‑30°", "ruler": "Venus", "name": " ", "interpretation": "Sexually attractive, artistic, but may be vengeful." },
+        { "sign": "Sagittarius", "decan": 1, "range": "0‑10°", "ruler": "Mercury", "name": " ", "interpretation": "Philosophical, loves travel, but may be restless." },
+        { "sign": "Sagittarius", "decan": 2, "range": "10‑20°", "ruler": "Moon", "name": " ", "interpretation": "Optimistic, adventurous, but may be overconfident." },
+        { "sign": "Sagittarius", "decan": 3, "range": "20‑30°", "ruler": "Saturn", "name": " ", "interpretation": "Wise, disciplined in spiritual matters." },
+        { "sign": "Capricorn", "decan": 1, "range": "0‑10°", "ruler": "Jupiter", "name": " ", "interpretation": "Ambitious, responsible, good at management." },
+        { "sign": "Capricorn", "decan": 2, "range": "10‑20°", "ruler": "Mars", "name": " ", "interpretation": "Determined, hard‑working, but may be ruthless." },
+        { "sign": "Capricorn", "decan": 3, "range": "20‑30°", "ruler": "Sun", "name": " ", "interpretation": "Authoritative, respected, but may be cold." },
+        { "sign": "Aquarius", "decan": 1, "range": "0‑10°", "ruler": "Venus", "name": " ", "interpretation": "Humanitarian, friendly, but detached." },
+        { "sign": "Aquarius", "decan": 2, "range": "10‑20°", "ruler": "Mercury", "name": " ", "interpretation": "Innovative, intellectual, but eccentric." },
+        { "sign": "Aquarius", "decan": 3, "range": "20‑30°", "ruler": "Moon", "name": " ", "interpretation": "Visionary, intuitive, but may be unstable." },
+        { "sign": "Pisces", "decan": 1, "range": "0‑10°", "ruler": "Saturn", "name": " ", "interpretation": "Compassionate, spiritual, but may be escapist." },
+        { "sign": "Pisces", "decan": 2, "range": "10‑20°", "ruler": "Jupiter", "name": " ", "interpretation": "Mystical, artistic, good at music and poetry." },
+        { "sign": "Pisces", "decan": 3, "range": "20‑30°", "ruler": "Mars", "name": " ", "interpretation": "Intuitive, healing, but may be self‑sacrificing." }
+      ]
+    },
+    "terms_bounds": {
+      "description": "The Egyptian Bounds (Terms) system, used for determining the rulers of specific degree ranges within each sign. Each bound is ruled by a planet (excluding Sun and Moon). The bounds affect the expression of planets placed within them.",
+      "source": "Dorotheus of Sidon, Vettius Valens, Ptolemy",
+      "bounds_table": {
+        "Aries": [
+          { "start": 1, "end": 6, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 7, "end": 12, "ruler": "Venus", "nature": "benefic" },
+          { "start": 13, "end": 20, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 21, "end": 25, "ruler": "Mars", "nature": "malefic" },
+          { "start": 26, "end": 30, "ruler": "Saturn", "nature": "malefic" }
+        ],
+        "Taurus": [
+          { "start": 1, "end": 8, "ruler": "Venus", "nature": "benefic" },
+          { "start": 9, "end": 14, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 15, "end": 22, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 23, "end": 27, "ruler": "Saturn", "nature": "malefic" },
+          { "start": 28, "end": 30, "ruler": "Mars", "nature": "malefic" }
+        ],
+        "Gemini": [
+          { "start": 1, "end": 6, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 7, "end": 12, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 13, "end": 20, "ruler": "Venus", "nature": "benefic" },
+          { "start": 21, "end": 25, "ruler": "Mars", "nature": "malefic" },
+          { "start": 26, "end": 30, "ruler": "Saturn", "nature": "malefic" }
+        ],
+        "Cancer": [
+          { "start": 1, "end": 7, "ruler": "Mars", "nature": "malefic" },
+          { "start": 8, "end": 13, "ruler": "Venus", "nature": "benefic" },
+          { "start": 14, "end": 19, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 20, "end": 26, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 27, "end": 30, "ruler": "Saturn", "nature": "malefic" }
+        ],
+        "Leo": [
+          { "start": 1, "end": 6, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 7, "end": 11, "ruler": "Venus", "nature": "benefic" },
+          { "start": 12, "end": 18, "ruler": "Saturn", "nature": "malefic" },
+          { "start": 19, "end": 24, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 25, "end": 30, "ruler": "Mars", "nature": "malefic" }
+        ],
+        "Virgo": [
+          { "start": 1, "end": 7, "ruler": "Venus", "nature": "benefic" },
+          { "start": 8, "end": 13, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 14, "end": 18, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 19, "end": 24, "ruler": "Saturn", "nature": "malefic" },
+          { "start": 25, "end": 30, "ruler": "Mars", "nature": "malefic" }
+        ],
+        "Libra": [
+          { "start": 1, "end": 6, "ruler": "Saturn", "nature": "malefic" },
+          { "start": 7, "end": 11, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 12, "end": 19, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 20, "end": 24, "ruler": "Venus", "nature": "benefic" },
+          { "start": 25, "end": 30, "ruler": "Mars", "nature": "malefic" }
+        ],
+        "Scorpio": [
+          { "start": 1, "end": 6, "ruler": "Mars", "nature": "malefic" },
+          { "start": 7, "end": 11, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 12, "end": 19, "ruler": "Venus", "nature": "benefic" },
+          { "start": 20, "end": 24, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 25, "end": 30, "ruler": "Saturn", "nature": "malefic" }
+        ],
+        "Sagittarius": [
+          { "start": 1, "end": 8, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 9, "end": 14, "ruler": "Venus", "nature": "benefic" },
+          { "start": 15, "end": 19, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 20, "end": 25, "ruler": "Saturn", "nature": "malefic" },
+          { "start": 26, "end": 30, "ruler": "Mars", "nature": "malefic" }
+        ],
+        "Capricorn": [
+          { "start": 1, "end": 7, "ruler": "Venus", "nature": "benefic" },
+          { "start": 8, "end": 14, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 15, "end": 22, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 23, "end": 26, "ruler": "Mars", "nature": "malefic" },
+          { "start": 27, "end": 30, "ruler": "Saturn", "nature": "malefic" }
+        ],
+        "Aquarius": [
+          { "start": 1, "end": 7, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 8, "end": 13, "ruler": "Venus", "nature": "benefic" },
+          { "start": 14, "end": 20, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 21, "end": 25, "ruler": "Mars", "nature": "malefic" },
+          { "start": 26, "end": 30, "ruler": "Saturn", "nature": "malefic" }
+        ],
+        "Pisces": [
+          { "start": 1, "end": 8, "ruler": "Venus", "nature": "benefic" },
+          { "start": 9, "end": 14, "ruler": "Jupiter", "nature": "benefic" },
+          { "start": 15, "end": 20, "ruler": "Mercury", "nature": "neutral" },
+          { "start": 21, "end": 26, "ruler": "Mars", "nature": "malefic" },
+          { "start": 27, "end": 30, "ruler": "Saturn", "nature": "malefic" }
+        ]
+      }
+    },
+    "planetary_years": {
+      "description": "The traditional years assigned to each planet, used in various timing techniques (e.g., planetary periods, firdaria, and in assessing the strength of a planet's influence).",
+      "source": "Paulus of Alexandria, Rhetorius, Medieval tradition",
+      "years": {
+        "Sun": { "least": 19, "mean": 69, "greatest": 120 },
+        "Moon": { "least": 25, "mean": 108, "greatest": 320 },
+        "Mercury": { "least": 20, "mean": 76, "greatest": 480 },
+        "Venus": { "least": 8, "mean": 82, "greatest": 151 },
+        "Mars": { "least": 15, "mean": 66, "greatest": 264 },
+        "Jupiter": { "least": 12, "mean": 79, "greatest": 428 },
+        "Saturn": { "least": 30, "mean": 57, "greatest": 265 }
+      }
+    },
+    "triplicity_rulers": {
+      "description": "The Dorothean triplicity rulers (day, night, and participating rulers) used for timing and for determining the quality of a chart. Also includes Ptolemy's alternative scheme.",
+      "dorothean": [
+        {
+          "triplicity": "Fire (Aries, Leo, Sagittarius)",
+          "day_ruler": "Sun",
+          "night_ruler": "Jupiter",
+          "participating": "Saturn"
+        },
+        {
+          "triplicity": "Earth (Taurus, Virgo, Capricorn)",
+          "day_ruler": "Venus",
+          "night_ruler": "Moon",
+          "participating": "Mars"
+        },
+        {
+          "triplicity": "Air (Gemini, Libra, Aquarius)",
+          "day_ruler": "Saturn",
+          "night_ruler": "Mercury",
+          "participating": "Jupiter"
+        },
+        {
+          "triplicity": "Water (Cancer, Scorpio, Pisces)",
+          "day_ruler": "Venus",
+          "night_ruler": "Mars",
+          "participating": "Moon"
+        }
+      ],
+      "ptolemaic": [
+        {
+          "triplicity": "Fire (Aries, Leo, Sagittarius)",
+          "ruler_day_night": "Sun (day), Jupiter (night)"
+        },
+        {
+          "triplicity": "Earth (Taurus, Virgo, Capricorn)",
+          "ruler_day_night": "Venus (day), Moon (night)"
+        },
+        {
+          "triplicity": "Air (Gemini, Libra, Aquarius)",
+          "ruler_day_night": "Saturn (day), Mercury (night)"
+        },
+        {
+          "triplicity": "Water (Cancer, Scorpio, Pisces)",
+          "ruler_day_night": "Mars (both day and night), Venus and Moon as co‑rulers"
+        }
+      ]
+    },
+    "lots_hermetic": {
+      "description": "Additional Hermetic lots from Paulus of Alexandria and Rhetorius, with their formulas and interpretations.",
+      "source": "Paulus of Alexandria, Rhetorius of Egypt",
+      "lots": [
+        {
+          "name": "Lot of Eros",
+          "formula": "Asc + Venus – Jupiter (by day and night)",
+          "interpretation": "Desire, passion, romantic attraction, what the native loves."
+        },
+        {
+          "name": "Lot of Necessity",
+          "formula": "Asc + Saturn – Mercury",
+          "interpretation": "Fate, compulsion, unavoidable events, constraints."
+        },
+        {
+          "name": "Lot of Victory",
+          "formula": "Asc + Jupiter – Mars",
+          "interpretation": "Success in competition, overcoming obstacles, military triumph."
+        },
+        {
+          "name": "Lot of Courage",
+          "formula": "Asc + Mars – Venus",
+          "interpretation": "Boldness, risk‑taking, physical bravery."
+        },
+        {
+          "name": "Lot of Nemesis",
+          "formula": "Asc + Saturn – Venus",
+          "interpretation": "Retribution, karmic justice, downfall of enemies."
+        },
+        {
+          "name": "Lot of Commerce",
+          "formula": "Asc + Mercury – Jupiter",
+          "interpretation": "Business acumen, trade, financial gain."
+        },
+        {
+          "name": "Lot of Art",
+          "formula": "Asc + Venus – Mercury",
+          "interpretation": "Artistic talent, creativity, aesthetic sense."
+        },
+        {
+          "name": "Lot of Travel",
+          "formula": "Asc + Moon – Mercury",
+          "interpretation": "Long journeys, living abroad, foreign connections."
+        }
+      ]
+    },
+    "zodiacal_releasing_detailed": {
+      "description": "Extended instructions for calculating and interpreting Zodiacal Releasing from the Lots of Fortune and Spirit, based on Valens and modern reconstructions.",
+      "calculation_steps": [
+        "1. Determine the Lot of Fortune and Lot of Spirit using the standard formulas.",
+        "2. For each lot, find the zodiacal sign it occupies.",
+        "3. Using the ascensional times (for the native's latitude), assign a number of years to each sign. These are the 'rising times' (chronokratores). Standard lists are available in Valens and in modern software (e.g., Delphic Oracle).",
+        "4. The releasing begins from the sign of the lot. The first period lasts for the number of years of that sign.",
+        "5. Then move to the next sign in zodiacal order, and so on.",
+        "6. Within each major period, sub‑periods are calculated by applying the same method within that sign: take the number of years of the major sign, and divide it among the twelve signs proportionally to their ascensional times.",
+        "7. The 'loosing of the bond' occurs when a releasing period reaches a sign that is 180° from the starting lot. This marks a major transition, often involving radical life changes."
+      ],
+      "peak_periods": {
+        "description": "Within Zodiacal Releasing, certain periods are designated as 'peak periods' (akme) when the releasing reaches the sign of an angle (1st, 4th, 7th, 10th) from the starting point. These indicate climactic times.",
+        "interpretation": "If the releasing reaches a sign that is an angle from the lot, that period is especially powerful and often brings events that define that phase of life."
+      },
+      "example_tycho_brahe": "In 1901, the releasing from Fortune reached Cancer (loosing of bond from Capricorn) with subperiod Virgo. This coincided with the exhumation of his grave. In 2010, the same major and subperiods activated again for the second exhumation."
+    },
+    "case_studies_additional": [
+      {
+        "id": "Valens_own_chart",
+        "natal_configuration": "Born February 8, 120 CE, Antioch. Ascendant: 9° Leo, Sun 18° Aquarius, Moon 21° Libra, Mercury 6° Aquarius, Venus 15° Capricorn, Mars 24° Sagittarius, Jupiter 14° Aquarius, Saturn 2° Capricorn. (According to Pingree's reconstruction)",
+        "fate_event": "Valens was a practicing astrologer, wrote the Anthology. Survived a shipwreck at age 34. Lived to about 175 CE.",
+        "astrological_commentary": "His own chart is used extensively in the Anthology as an example. The Sun conjunct Jupiter in Aquarius gave him intellectual gifts and a philosophical mind. The Moon in Libra in the 10th house (whole sign) gave him a reputation in astrology. Mars in Sagittarius in the 5th house (children, creativity) – he mentions his children. Saturn in Capricorn in the 4th house (father) – his father was a notable figure."
+      },
+      {
+        "id": "Ptolemy",
+        "natal_configuration": "Approx. 100 CE, Alexandria. Chart reconstructed by modern astrologers: Ascendant 16° Virgo, Sun 19° Libra, Moon 28° Scorpio, Mercury 11° Libra, Venus 12° Scorpio, Mars 14° Sagittarius, Jupiter 8° Scorpio, Saturn 15° Taurus. (Speculative)",
+        "fate_event": "Wrote the Tetrabiblos and Almagest; became the most influential astrological author.",
+        "astrological_commentary": "Sun in Libra in the 2nd house (values, money) – he wrote on ethics and values. Moon in Scorpio in the 4th (roots) – deep psychological insight. Mercury conjunct Sun – great intellect. Jupiter in Scorpio with Moon – depth of wisdom."
+      },
+      {
+        "id": "Nostradamus",
+        "natal_configuration": "December 14, 1503, 12:00 noon (approx.), Saint‑Rémy, France. Ascendant 1° Pisces, Sun 22° Sagittarius, Moon 27° Virgo, Mercury 8° Capricorn, Venus 18° Scorpio, Mars 1° Aquarius, Jupiter 17° Gemini, Saturn 21° Capricorn.",
+        "fate_event": "Physician, astrologer, prophet. Published Les Prophéties (1555). Predicted many events.",
+        "astrological_commentary": "Mercury in Capricorn trine Saturn – disciplined, methodical mind. Moon in Virgo square Mercury – analytical but nervous. Jupiter in Gemini in 4th house (roots) – knowledge of many subjects. Ascendant Pisces – visionary, mystical."
+      },
+      {
+        "id": "William_Lilly",
+        "natal_configuration": "May 1, 1602, 7:00 AM, Diseworth, England. Ascendant 17° Gemini, Sun 11° Taurus, Moon 27° Libra, Mercury 23° Taurus, Venus 23° Gemini, Mars 21° Gemini, Jupiter 21° Taurus, Saturn 23° Leo.",
+        "fate_event": "English astrologer, predicted the Great Fire of London (1666) and the English Civil War.",
+        "astrological_commentary": "Mars, Venus, Mercury, and Ascendant in Gemini – brilliant communicator, versatile. Saturn in Leo in 9th house – authority in publishing. Sun in Taurus in 11th house – friends in high places. Moon in Libra in 4th house – mother influential."
+      }
+    ],
+    "house_delineations_expanded": {
+      "description": "Additional delineations for each house from Firmicus Maternus, Rhetorius, and other sources, to be merged into the existing house entries.",
+      "1st": {
+        "firmicus": "If the Moon is here by night, it makes great rulers and emperors. If Mercury is here, it makes eloquent speakers, scribes, and mathematicians. If Saturn is here by day, it makes those who will have a difficult childhood but later rise to prominence through hard work."
+      },
+      "2nd": {
+        "firmicus": "Jupiter in the 2nd gives great wealth, but also generosity. Mars here gives money through strife or military means, but often loss. Saturn here makes one careful with money, but also miserly."
+      },
+      "3rd": {
+        "firmicus": "Venus in the 3rd gives pleasant speech, friendships with siblings. Mars here gives quarrels with brothers and sisters, and danger in short journeys."
+      },
+      "4th": {
+        "firmicus": "Sun in the 4th by day makes noble parents, but by night makes the native's end of life famous. Saturn here indicates an inheritance from the father, but also sorrow over parents."
+      },
+      "5th": {
+        "firmicus": "Jupiter in the 5th gives many children, and good fortune through them. Mars here gives few children, and danger to them. Venus here gives pleasure and joy in children."
+      },
+      "6th": {
+        "firmicus": "Moon in the 6th by day indicates chronic illness but also recovery through public service. Mercury here indicates illness from mental strain, and service in intellectual fields."
+      },
+      "7th": {
+        "firmicus": "Venus in the 7th gives a happy marriage, but if afflicted by Mars, divorce or loss. Jupiter here gives a noble partner. Saturn here gives a late marriage or a partner older."
+      },
+      "8th": {
+        "firmicus": "Sun in the 8th by day indicates a peaceful death, but by night, danger of violence. Jupiter here indicates inheritance, but also spiritual legacy. Mars here indicates violent death."
+      },
+      "9th": {
+        "firmicus": "Jupiter in the 9th gives success in foreign lands, and religious devotion. Mercury here gives interest in astrology and prophecy. Saturn here gives long journeys with hardship."
+      },
+      "10th": {
+        "firmicus": "Sun in the 10th by day gives great fame, leadership. Moon here by night gives eminence through the public. Mercury here gives a career in writing, teaching, or law."
+      },
+      "11th": {
+        "firmicus": "Jupiter in the 11th gives powerful friends, and fulfillment of hopes. Venus here gives friendships with women, and joy through social connections. Saturn here gives friends among the elderly."
+      },
+      "12th": {
+        "firmicus": "Saturn in the 12th indicates secret enemies, and danger of imprisonment. Venus here indicates hidden love affairs, or artistic work done in solitude. Mercury here indicates secret writings, or work in institutions."
+      }
+    }
+  }
+}

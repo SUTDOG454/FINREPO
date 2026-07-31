@@ -1,0 +1,1446 @@
+{
+  "title": "AFE Sector-Asteroid Mapping and Conditional Analysis Framework",
+  "version": "4.0",
+  "last_updated": "2026-02-10",
+  "description": "Complete extraction of all structured data from the AFE source file: sector-asteroid correlation matrix (section 2.5), 6-level conditional analysis framework (section 3.3), backtesting hypotheses for 9 new asteroids (section 3.4), expanded 18-body asteroid dataset (section 2.3 expanded), planetary archetypes, full aspect dynamics, original 9-body asteroid interpretations, natal chart methodology, research backtesting protocol, and practitioner workflow.",
+
+  "section_2_5_sector_asteroid_correlation_matrix": {
+    "description": "Comprehensive mapping of 18 asteroids to S&P 500 sectors, industry groups, and thematic ETFs for targeted financial astrology analysis.",
+    "methodology": "Each sector mapped by primary asteroid ruler, supporting asteroids, and activation patterns. Based on historical correlation analysis and archetypal resonance.",
+    "sector_mappings": {
+      "Technology": {
+        "sector_code": "XLK",
+        "primary_asteroid": "Pallas",
+        "supporting_asteroids": ["Uranus", "Mercury", "Pholus", "Metis"],
+        "themes": ["AI/ML", "Cybersecurity", "Pattern Recognition", "Strategic Intelligence"],
+        "activation_signals": {
+          "bullish": ["Pallas trine Jupiter", "Uranus sextile Sun", "Pholus conjunct Mercury"],
+          "bearish": ["Pallas square Saturn", "Nessus conjunct Uranus", "Saturn conjunct MC"],
+          "breakout": ["Pallas conjunct Uranus", "Pholus station direct", "Uranus enter Gemini"]
+        },
+        "sub_sectors": {
+          "Software": ["Pallas", "Metis", "Mercury"],
+          "Semiconductors": ["Uranus", "Vulcanus (Uranian)", "Pallas"],
+          "Cybersecurity": ["Pallas", "Nessus", "Saturn"],
+          "AI/ML": ["Pallas", "Uranus", "Prometheus (Uranian)"]
+        }
+      },
+      "Communication Services": {
+        "sector_code": "XLC",
+        "primary_asteroid": "Iris",
+        "supporting_asteroids": ["Mercury", "Jupiter", "Eros", "Union"],
+        "themes": ["Messaging", "Social Media", "PR", "Transparency", "Viral Growth"],
+        "activation_signals": {
+          "bullish": ["Iris trine Mercury", "Jupiter conjunct Sun", "Eros trine Venus"],
+          "bearish": ["Iris square Neptune", "Saturn conjunct Mercury", "Nessus conjunct MC"],
+          "viral_event": ["Eros conjunct Iris", "Pholus conjunct Mercury", "Uranus sextile Moon"]
+        },
+        "sub_sectors": {
+          "Social Media": ["Eros", "Iris", "Psyche"],
+          "Streaming": ["Neptune", "Eros", "Jupiter"],
+          "Gaming": ["Eros", "Mars", "Uranus"],
+          "Advertising": ["Iris", "Mercury", "Venus"]
+        }
+      },
+      "Consumer Discretionary": {
+        "sector_code": "XLY",
+        "primary_asteroid": "Eros",
+        "supporting_asteroids": ["Venus", "Jupiter", "Flora", "Psyche"],
+        "themes": ["Desire", "Luxury", "Brand Love", "Growth", "Aesthetics"],
+        "activation_signals": {
+          "bullish": ["Eros trine Venus", "Jupiter conjunct Sun", "Flora sextile Jupiter"],
+          "bearish": ["Eros square Saturn", "Saturn conjunct Venus", "Nessus conjunct Mars"],
+          "mania_phase": ["Eros conjunct Neptune", "Jupiter square Neptune", "Uranus trine Venus"]
+        },
+        "sub_sectors": {
+          "Luxury Goods": ["Eros", "Venus", "Psyche", "Juno"],
+          "E-commerce": ["Mercury", "Uranus", "Eros"],
+          "Restaurants": ["Ceres", "Venus", "Moon"],
+          "Travel": ["Jupiter", "Uranus", "Eros"]
+        }
+      },
+      "Consumer Staples": {
+        "sector_code": "XLP",
+        "primary_asteroid": "Ceres",
+        "supporting_asteroids": ["Moon", "Venus", "Vesta", "Hebe"],
+        "themes": ["Sustenance", "Nurturing", "Core Holdings", "Service", "Stability"],
+        "activation_signals": {
+          "bullish": ["Ceres trine Moon", "Venus sextile Jupiter", "Vesta conjunct Sun"],
+          "bearish": ["Ceres square Saturn", "Saturn conjunct Moon", "Pluto square Ceres"],
+          "defensive_rotation": ["Ceres trine Saturn", "Vesta sextile Sun", "Jupiter in Cancer"]
+        },
+        "sub_sectors": {
+          "Food & Beverage": ["Ceres", "Moon", "Venus"],
+          "Household Products": ["Vesta", "Ceres", "Moon"],
+          "Personal Care": ["Venus", "Flora", "Ceres"],
+          "Retail Staples": ["Ceres", "Vesta", "Saturn"]
+        }
+      },
+      "Healthcare": {
+        "sector_code": "XLV",
+        "primary_asteroid": "Chiron",
+        "supporting_asteroids": ["Ceres", "Neptune", "Saturn", "Vesta"],
+        "themes": ["Healing", "Therapeutics", "Chronic Care", "Service", "Vulnerability"],
+        "activation_signals": {
+          "bullish": ["Chiron trine Jupiter", "Ceres sextile Sun", "Neptune trine Moon"],
+          "bearish": ["Chiron square Saturn", "Saturn conjunct Sun", "Nessus conjunct Chiron"],
+          "breakthrough": ["Chiron conjunct Uranus", "Pholus conjunct Chiron", "Jupiter conjunct Chiron"]
+        },
+        "sub_sectors": {
+          "Pharma": ["Chiron", "Neptune", "Jupiter"],
+          "Biotech": ["Chiron", "Uranus", "Pholus"],
+          "Medical Devices": ["Uranus", "Chiron", "Saturn"],
+          "Healthcare Services": ["Ceres", "Chiron", "Hebe"]
+        }
+      },
+      "Financials": {
+        "sector_code": "XLF",
+        "primary_asteroid": "Karma",
+        "supporting_asteroids": ["Saturn", "Jupiter", "Pluto", "Astraea", "Veritas"],
+        "themes": ["Reckoning", "Justice", "Truth", "Expansion", "Transformation"],
+        "activation_signals": {
+          "bullish": ["Jupiter trine Sun", "Venus sextile Jupiter", "Uranus trine Pluto"],
+          "bearish": ["Karma conjunct Saturn", "Saturn square Pluto", "Nessus conjunct Jupiter"],
+          "crisis": ["Karma conjunct Pluto", "Saturn conjunct Pluto", "Uranus square Pluto"],
+          "regulatory_action": ["Karma conjunct MC", "Astraea conjunct Saturn", "Veritas conjunct Mercury"]
+        },
+        "sub_sectors": {
+          "Banks": ["Saturn", "Jupiter", "Karma", "Astraea"],
+          "Insurance": ["Saturn", "Juno", "Karma"],
+          "Capital Markets": ["Jupiter", "Pluto", "Uranus"],
+          "Fintech": ["Uranus", "Mercury", "Karma"]
+        }
+      },
+      "Industrials": {
+        "sector_code": "XLI",
+        "primary_asteroid": "Pallas",
+        "supporting_asteroids": ["Mars", "Saturn", "Vesta", "Metis"],
+        "themes": ["Strategy", "Defense", "Infrastructure", "Core Industry", "Wisdom"],
+        "activation_signals": {
+          "bullish": ["Pallas trine Mars", "Jupiter conjunct Sun", "Saturn sextile Sun"],
+          "bearish": ["Pallas square Saturn", "Mars square Saturn", "Saturn conjunct MC"],
+          "defense_spending": ["Pallas conjunct Mars", "Mars trine Jupiter", "Saturn in Capricorn"]
+        },
+        "sub_sectors": {
+          "Defense": ["Pallas", "Mars", "Saturn"],
+          "Aerospace": ["Uranus", "Jupiter", "Mars"],
+          "Machinery": ["Saturn", "Vesta", "Mars"],
+          "Transportation": ["Mercury", "Mars", "Uranus"]
+        }
+      },
+      "Energy": {
+        "sector_code": "XLE",
+        "primary_asteroid": "Vesta",
+        "supporting_asteroids": ["Pluto", "Mars", "Neptune", "Ceres"],
+        "themes": ["Sacred Resources", "Power", "Conflict", "Dissolution", "Sustenance"],
+        "activation_signals": {
+          "bullish": ["Vesta trine Jupiter", "Mars sextile Sun", "Pluto trine Sun"],
+          "bearish": ["Vesta square Saturn", "Neptune square Sun", "Saturn conjunct Neptune"],
+          "geopolitical_crisis": ["Mars conjunct Pluto", "Uranus conjunct Mars", "Pholus conjunct Mars"]
+        },
+        "sub_sectors": {
+          "Oil & Gas": ["Pluto", "Neptune", "Vesta"],
+          "Renewable Energy": ["Uranus", "Ceres", "Jupiter"],
+          "Energy Equipment": ["Mars", "Saturn", "Vesta"]
+        }
+      },
+      "Materials": {
+        "sector_code": "XLB",
+        "primary_asteroid": "Ceres",
+        "supporting_asteroids": ["Saturn", "Pluto", "Vesta", "Flora"],
+        "themes": ["Agriculture", "Extraction", "Core Resources", "Growth", "Transformation"],
+        "activation_signals": {
+          "bullish": ["Ceres trine Jupiter", "Jupiter conjunct Sun", "Vesta sextile Sun"],
+          "bearish": ["Ceres square Saturn", "Pluto square Sun", "Saturn conjunct Sun"],
+          "commodity_supercycle": ["Ceres conjunct Jupiter", "Jupiter conjunct Pluto", "Uranus conjunct Ceres"]
+        },
+        "sub_sectors": {
+          "Chemicals": ["Neptune", "Pluto", "Saturn"],
+          "Metals & Mining": ["Pluto", "Mars", "Saturn"],
+          "Agriculture": ["Ceres", "Jupiter", "Moon"],
+          "Construction Materials": ["Saturn", "Vesta", "Mars"]
+        }
+      },
+      "Real Estate": {
+        "sector_code": "XLRE",
+        "primary_asteroid": "Vesta",
+        "supporting_asteroids": ["Moon", "Saturn", "Ceres", "Juno"],
+        "themes": ["Home", "Security", "Family", "Nurturing", "Commitment"],
+        "activation_signals": {
+          "bullish": ["Vesta trine Moon", "Jupiter conjunct Moon", "Venus sextile Jupiter"],
+          "bearish": ["Vesta square Saturn", "Saturn conjunct Moon", "Pluto square Moon"],
+          "interest_rate_sensitive": ["Saturn conjunct Jupiter", "Uranus square Saturn", "Neptune square Sun"]
+        },
+        "sub_sectors": {
+          "REITs": ["Vesta", "Saturn", "Jupiter"],
+          "Residential": ["Moon", "Vesta", "Ceres"],
+          "Commercial": ["Saturn", "Jupiter", "Pluto"],
+          "Data Centers": ["Uranus", "Vesta", "Saturn"]
+        }
+      },
+      "Utilities": {
+        "sector_code": "XLU",
+        "primary_asteroid": "Vesta",
+        "supporting_asteroids": ["Saturn", "Ceres", "Neptune", "Hebe"],
+        "themes": ["Sacred Service", "Stability", "Nurturing", "Dissolution", "Maintenance"],
+        "activation_signals": {
+          "bullish": ["Vesta trine Saturn", "Jupiter sextile Sun", "Ceres trine Moon"],
+          "bearish": ["Saturn conjunct Sun", "Neptune square Sun", "Uranus square Saturn"],
+          "defensive_rotation": ["Vesta conjunct Saturn", "Ceres trine Vesta", "Jupiter in Taurus"]
+        },
+        "sub_sectors": {
+          "Electric": ["Uranus", "Vesta", "Saturn"],
+          "Water": ["Neptune", "Ceres", "Moon"],
+          "Gas": ["Pluto", "Vesta", "Saturn"],
+          "Renewable": ["Uranus", "Ceres", "Jupiter"]
+        }
+      }
+    },
+    "thematic_mappings": {
+      "M&A_Activity": {
+        "primary": ["Union", "Juno"],
+        "supporting": ["Venus", "Jupiter", "Pluto", "Destinn"],
+        "activation": ["Union conjunct Venus", "Juno trine Jupiter", "Pluto conjunct Sun", "Destinn conjunct MC"],
+        "sectors": ["Technology", "Healthcare", "Communication Services"]
+      },
+      "ESG_Investing": {
+        "primary": ["Astraea", "Ceres", "Nessus"],
+        "supporting": ["Saturn", "Jupiter", "Neptune"],
+        "activation": ["Astraea conjunct Sun", "Ceres trine Jupiter", "Nessus square Pluto"],
+        "sectors": ["All sectors", "Energy", "Materials"]
+      },
+      "Gig_Economy": {
+        "primary": ["Hebe", "Uranus", "Eros"],
+        "supporting": ["Mercury", "Mars", "Jupiter"],
+        "activation": ["Hebe conjunct Uranus", "Eros trine Mars", "Uranus conjunct MC"],
+        "sectors": ["Communication Services", "Consumer Discretionary", "Industrials"]
+      },
+      "Cryptocurrency": {
+        "primary": ["Uranus", "Pluto", "Pholus"],
+        "supporting": ["Mercury", "Mars", "Eros"],
+        "activation": ["Uranus conjunct Sun", "Pluto trine Sun", "Pholus station", "Mars conjunct Uranus"],
+        "sectors": ["Technology", "Financials"]
+      },
+      "AI_Revolution": {
+        "primary": ["Pallas", "Uranus", "Prometheus (Uranian)"],
+        "supporting": ["Mercury", "Jupiter", "Saturn"],
+        "activation": ["Pallas conjunct Uranus", "Uranus enter Gemini", "Jupiter conjunct Pallas", "Saturn trine Uranus"],
+        "sectors": ["Technology", "Communication Services", "Industrials"]
+      }
+    }
+  },
+
+  "section_3_3_conditional_analysis_hierarchical_framework": {
+    "description": "Six-level hierarchical conditional filtering system for extracting high-probability signals from astrological noise. Implements Boolean logic gates for AFE probability scoring.",
+    "version": "4.0",
+    "framework_overview": {
+      "principle": "Raw astrological events are noise. Signal emerges from layered conditional filters. Each level acts as a Boolean gate, refining probability.",
+      "probability_multipliers": {
+        "Level_1": 1.0,
+        "Level_2": 1.15,
+        "Level_3": 1.30,
+        "Level_4": 1.50,
+        "Level_5": 1.75,
+        "Level_6": 2.0
+      },
+      "base_probability_thresholds": {
+        "high_confidence": 0.75,
+        "moderate_confidence": 0.50,
+        "low_confidence": 0.25,
+        "invalid": 0.10
+      }
+    },
+    "level_1_planetary_condition": {
+      "description": "Fundamental state of the planet: motion, speed, and dignity",
+      "filters": {
+        "retrograde_status": {
+          "direct": {"weight": 1.0, "description": "Normal forward expression"},
+          "retrograde": {
+            "weight": 0.7,
+            "description": "Internalized, review, delayed",
+            "special_cases": {
+              "Mercury": "Communication/data errors, avoid major decisions",
+              "Mars": "Frustrated action, passive aggression",
+              "Jupiter": "Revised expansion, delayed growth",
+              "Saturn": "Deep structural review, karmic testing",
+              "Venus": "Relationship/value reassessment"
+            }
+          },
+          "station": {"weight": 1.5, "description": "Maximum power, frozen energy, inflection point"}
+        },
+        "planetary_speed": {
+          "swift": {"weight": 1.2, "threshold": ">120% mean speed", "effect": "Accelerated manifestation"},
+          "normal": {"weight": 1.0, "threshold": "80-120% mean speed", "effect": "Standard expression"},
+          "slow": {"weight": 0.8, "threshold": "<80% mean speed", "effect": "Delayed, heavy, resistant"},
+          "extreme_slow": {"weight": 0.6, "threshold": "<50% mean speed", "effect": "Near station, maximum intensity approaching"}
+        },
+        "essential_dignities": {
+          "domicile": {"weight": 1.4, "score": 5, "description": "Planet in own sign, maximum strength"},
+          "exaltation": {"weight": 1.3, "score": 4, "description": "Honored position, elevated expression"},
+          "triplicity": {"weight": 1.15, "score": 3, "description": "Elemental harmony"},
+          "term": {"weight": 1.1, "score": 2, "description": "Minor dignity"},
+          "face": {"weight": 1.05, "score": 1, "description": "Minimal dignity"},
+          "peregrine": {"weight": 1.0, "score": 0, "description": "No essential dignity, neutral"},
+          "detriment": {"weight": 0.7, "score": -5, "description": "Opposite domicile, weakened"},
+          "fall": {"weight": 0.6, "score": -4, "description": "Opposite exaltation, debilitated"}
+        },
+        "mutual_reception": {
+          "present": {"weight": 1.25, "bonus": 5, "description": "Planets in each other's domicile/exaltation, hidden strength"}
+        }
+      },
+      "calculation": "Level_1_Score = (Retrograde_Weight × Speed_Weight × Dignity_Weight) + Mutual_Reception_Bonus"
+    },
+    "level_2_sign_element_context": {
+      "description": "Elemental and modal quality of the sign containing the planet",
+      "filters": {
+        "element": {
+          "fire": {"weight": 1.1, "characteristics": "Impulsive, visionary, quick to act, speculative", "speed": "Fast", "volatility": "High"},
+          "earth": {"weight": 1.0, "characteristics": "Practical, concrete, delayed but lasting", "speed": "Slow", "volatility": "Low"},
+          "air": {"weight": 1.15, "characteristics": "Intellectual, communicative, data-driven", "speed": "Variable", "volatility": "Medium"},
+          "water": {"weight": 0.95, "characteristics": "Emotional, intuitive, psychological", "speed": "Tidal", "volatility": "High"}
+        },
+        "modality": {
+          "cardinal": {"weight": 1.2, "characteristics": "Initiating, action-oriented, volatile starts", "best_for": "Entry signals, new trends"},
+          "fixed": {"weight": 1.0, "characteristics": "Stabilizing, persistent, resistant to change", "best_for": "Trend continuation, holds"},
+          "mutable": {"weight": 0.9, "characteristics": "Adapting, flexible, choppy", "best_for": "Range trading, adjustments"}
+        },
+        "seasonal_timing": {
+          "spring": {"weight": 1.1, "description": "Aries/Taurus/Gemini - New growth"},
+          "summer": {"weight": 1.15, "description": "Cancer/Leo/Virgo - Full manifestation"},
+          "autumn": {"weight": 0.95, "description": "Libra/Scorpio/Sagittarius - Harvest/distribution"},
+          "winter": {"weight": 0.85, "description": "Capricorn/Aquarius/Pisces - Contraction/conservation"}
+        }
+      },
+      "calculation": "Level_2_Score = Element_Weight × Modality_Weight × Seasonal_Weight"
+    },
+    "level_3_house_placement": {
+      "description": "House position determines area of life/market affected and visibility",
+      "filters": {
+        "angularity": {
+          "angular": {"weight": 1.3, "houses": [1, 4, 7, 10], "description": "Visible, active, cardinal impact", "manifestation": "Immediate, external events"},
+          "succedent": {"weight": 1.1, "houses": [2, 5, 8, 11], "description": "Resource-focused, stable", "manifestation": "Gradual, resource accumulation"},
+          "cadent": {"weight": 0.8, "houses": [3, 6, 9, 12], "description": "Hidden, preparatory, mental", "manifestation": "Delayed, internal, behind scenes"}
+        },
+        "financial_houses": {
+          "2nd": {"theme": "Assets, valuation, personal resources", "weight": 1.2},
+          "5th": {"theme": "Speculation, risk, creativity", "weight": 1.15},
+          "8th": {"theme": "Debt, transformation, shared resources", "weight": 1.25},
+          "10th": {"theme": "Career, reputation, public standing", "weight": 1.3},
+          "11th": {"theme": "Gains, hopes, community", "weight": 1.2}
+        },
+        "house_cusp_ruler": {
+          "strong_ruler": {"weight": 1.2, "condition": "Ruler dignified, angular, direct"},
+          "weak_ruler": {"weight": 0.8, "condition": "Ruler debilitated, cadent, retrograde"}
+        }
+      },
+      "calculation": "Level_3_Score = Angularity_Weight × Financial_House_Bonus × Ruler_Strength"
+    },
+    "level_4_aspect_network": {
+      "description": "Web of aspects to and from the planet, including reception",
+      "filters": {
+        "aspect_type": {
+          "conjunction": {"weight": 1.4, "orb": "0-8°", "nature": "Blending, intense"},
+          "opposition": {"weight": 1.3, "orb": "0-8°", "nature": "Polarity, tension"},
+          "square": {"weight": 1.35, "orb": "0-8°", "nature": "Friction, crisis"},
+          "trine": {"weight": 1.2, "orb": "0-8°", "nature": "Flow, ease"},
+          "sextile": {"weight": 1.1, "orb": "0-6°", "nature": "Opportunity"},
+          "quincunx": {"weight": 0.9, "orb": "0-4°", "nature": "Adjustment, awkward"}
+        },
+        "applying_separating": {
+          "applying": {"weight": 1.25, "description": "Building energy, imminent manifestation"},
+          "partile": {"weight": 1.4, "description": "Exact aspect, maximum intensity"},
+          "separating": {"weight": 0.9, "description": "Waning influence, aftermath"}
+        },
+        "reception": {
+          "mutual": {"weight": 1.3, "description": "Planets in each other's dignity"},
+          "one_way": {"weight": 1.15, "description": "One planet in other's dignity"},
+          "none": {"weight": 1.0, "description": "No reception"}
+        },
+        "aspect_pattern_bonus": {
+          "grand_trine": {"weight": 1.4, "description": "Three trines, flow state"},
+          "t_square": {"weight": 1.5, "description": "Tension, crisis, action required"},
+          "grand_cross": {"weight": 1.6, "description": "Maximum pressure, major turning point"},
+          "yod": {"weight": 1.45, "description": "Fated adjustment, destiny point"},
+          "kite": {"weight": 1.35, "description": "Focused talent, opportunity"}
+        }
+      },
+      "calculation": "Level_4_Score = Aspect_Type_Weight × Application_Weight × Reception_Weight × Pattern_Bonus"
+    },
+    "level_5_asteroid_activation": {
+      "description": "Thematic specificity through asteroid and centaur activation",
+      "filters": {
+        "asteroid_category": {
+          "fate_karma": {"bodies": ["Karma", "Destinn", "Nessus"], "weight": 1.3, "theme": "Inevitable events, reckoning"},
+          "relationships": {"bodies": ["Union", "Juno", "Psyche", "Eros"], "weight": 1.25, "theme": "Partnerships, mergers, passion"},
+          "healing_crisis": {"bodies": ["Chiron", "Pholus"], "weight": 1.35, "theme": "Wounding, catalyst, black swan"},
+          "revelation": {"bodies": ["Veritas", "Astraea"], "weight": 1.2, "theme": "Truth, justice, clarity"},
+          "strategy": {"bodies": ["Pallas", "Metis"], "weight": 1.15, "theme": "Intelligence, wisdom"},
+          "resources": {"bodies": ["Ceres", "Vesta"], "weight": 1.1, "theme": "Sustenance, security"},
+          "service": {"bodies": ["Hebe", "Iris"], "weight": 1.05, "theme": "Support, communication"},
+          "growth": {"bodies": ["Flora"], "weight": 1.1, "theme": "Blooming, expansion"}
+        },
+        "activation_type": {
+          "conjunct_natal": {"weight": 1.4, "description": "Asteroid conjunct natal planet/angle"},
+          "conjunct_transit": {"weight": 1.3, "description": "Asteroid conjunct transiting planet"},
+          "opposition": {"weight": 1.25, "description": "Polarized activation"},
+          "square": {"weight": 1.35, "description": "Crisis activation"},
+          "trine": {"weight": 1.15, "description": "Harmonious activation"}
+        },
+        "orb_precision": {
+          "exact_0_1": {"weight": 1.4, "description": "0-1° orb, maximum precision"},
+          "tight_1_2": {"weight": 1.25, "description": "1-2° orb, strong activation"},
+          "moderate_2_3": {"weight": 1.1, "description": "2-3° orb, moderate influence"}
+        }
+      },
+      "calculation": "Level_5_Score = Category_Weight × Activation_Type × Orb_Precision"
+    },
+    "level_6_technical_confluence": {
+      "description": "Price action confirmation and technical alignment",
+      "filters": {
+        "price_structure": {
+          "support_hold": {"weight": 1.3, "description": "Price holding key support during bullish astro"},
+          "resistance_break": {"weight": 1.35, "description": "Breaking resistance with astro trigger"},
+          "fibonacci_alignment": {"weight": 1.2, "description": "Astro window aligns with 0.618/1.618 levels"},
+          "volume_confirmation": {"weight": 1.25, "description": "Volume spike on astro date"}
+        },
+        "trend_alignment": {
+          "with_trend": {"weight": 1.3, "description": "Astro signal aligns with 200DMA trend"},
+          "counter_trend": {"weight": 0.8, "description": "Astro signal against trend (lower probability)"},
+          "range_bound": {"weight": 1.0, "description": "Astro signal in range (mean reversion play)"}
+        },
+        "momentum_indicators": {
+          "rsi_divergence": {"weight": 1.2, "description": "RSI divergence at astro window"},
+          "macd_cross": {"weight": 1.15, "description": "MACD cross on astro date"},
+          "bb_squeeze": {"weight": 1.25, "description": "Bollinger Band squeeze before astro"}
+        }
+      },
+      "calculation": "Level_6_Score = Price_Structure × Trend_Alignment × Momentum_Factor"
+    },
+    "boolean_confluence_engine": {
+      "description": "Final probability calculation using Boolean logic gates",
+      "gate_types": {
+        "AND_gate": {
+          "description": "All conditions must be present for signal",
+          "probability_formula": "P = P1 × P2 × P3 × ... × Pn",
+          "use_case": "High confidence filters, strict criteria"
+        },
+        "OR_gate": {
+          "description": "Any condition triggers signal",
+          "probability_formula": "P = 1 - [(1-P1) × (1-P2) × ... × (1-Pn)]",
+          "use_case": "Alternative pathways, multiple valid scenarios"
+        },
+        "NOT_gate": {
+          "description": "Condition must NOT be present",
+          "probability_formula": "P = 1 - P_condition",
+          "use_case": "Exclusion criteria, invalidation conditions"
+        },
+        "WEIGHTED_gate": {
+          "description": "Weighted combination of conditions",
+          "probability_formula": "P = Σ(Wi × Pi) / Σ(Wi)",
+          "use_case": "Composite scoring, tiered importance"
+        }
+      },
+      "example_configurations": {
+        "high_confidence_long": {
+          "description": "Multi-layered bullish confluence",
+          "conditions": [
+            {"level": 1, "condition": "Jupiter direct, swift, dignified", "gate": "AND"},
+            {"level": 2, "condition": "Fire or Air sign", "gate": "AND"},
+            {"level": 3, "condition": "Angular house (1, 4, 7, 10)", "gate": "AND"},
+            {"level": 4, "condition": "Trine or Sextile to natal Sun/Venus", "gate": "AND"},
+            {"level": 5, "condition": "Union or Juno activated", "gate": "OR"},
+            {"level": 6, "condition": "Price holding support + volume", "gate": "AND"}
+          ],
+          "minimum_score": 0.75,
+          "position_size": "100% of allocated capital"
+        },
+        "crash_warning": {
+          "description": "Multi-factor crash detection",
+          "conditions": [
+            {"level": 1, "condition": "Saturn-Pluto hard aspect", "gate": "AND"},
+            {"level": 2, "condition": "Mars out of bounds OR station", "gate": "OR"},
+            {"level": 3, "condition": "8th house emphasis", "gate": "AND"},
+            {"level": 4, "condition": "Square or Opposition to natal Sun/Moon", "gate": "AND"},
+            {"level": 5, "condition": "Nessus OR Pholus activated", "gate": "OR"},
+            {"level": 6, "condition": "Price breaks 200DMA on volume", "gate": "AND"}
+          ],
+          "minimum_score": 0.70,
+          "position_size": "Hedge or exit"
+        }
+      }
+    },
+    "final_probability_calculation": {
+      "formula": "P_final = Base_P × L1 × L2 × L3 × L4 × L5 × L6 × Boolean_Modifier",
+      "base_probability": "0.50 (random market direction)",
+      "adjustments": {
+        "maximum": 0.95,
+        "minimum": 0.05,
+        "sector_alignment": "±0.10 if asteroid matches sector",
+        "historical_validation": "±0.15 if backtested p<0.05"
+      }
+    }
+  },
+
+  "section_3_4_backtesting_hypotheses_new_asteroids": {
+    "description": "Statistically testable hypotheses for 9 new asteroids (Ceres, Pallas, Juno, Vesta, Astraea, Hebe, Iris, Flora, Metis) following AFE 6-step protocol.",
+    "version": "4.0",
+    "methodology_reference": "Section 3.1 - 6-step backtesting protocol",
+    "hypothesis_categories": {
+      "agriculture_commodities": {
+        "asteroid": "Ceres",
+        "sector_focus": ["MOO", "CORN", "WEAT", "DBA", "XLP"],
+        "hypotheses": [
+          {
+            "id": "CER-001",
+            "name": "Ceres Retrograde Supply Disruption",
+            "hypothesis": "When Ceres is retrograde, agricultural commodity ETFs (CORN, WEAT) show increased volatility and positive returns due to supply uncertainty pricing.",
+            "testable_statement": "Ceres retrograde periods (approx 3 months every 15 months) correlate with 15-day forward returns in CORN that are 1.8x baseline average with p<0.05.",
+            "data_requirements": {
+              "price_data": "CORN, WEAT, DBA daily OHLCV 2007-2025",
+              "astro_data": "Ceres longitude, speed, retrograde status 2007-2025",
+              "control_data": "Non-retrograde Ceres periods for baseline"
+            },
+            "conditionals": [
+              "Ceres speed <80% mean (slowing)",
+              "Ceres in earth sign (Taurus, Virgo, Capricorn)",
+              "Saturn not conjunct Ceres (no structural override)"
+            ],
+            "expected_outcome": {
+              "direction": "Long",
+              "return_threshold": "+8% over 15 days",
+              "volatility_increase": "+25% vs baseline",
+              "win_rate": ">60%"
+            },
+            "validation_metrics": ["t-test", "Sharpe ratio", "maximum drawdown", "win rate"]
+          },
+          {
+            "id": "CER-002",
+            "name": "Ceres-Jupiter Agricultural Abundance",
+            "hypothesis": "Ceres-Jupiter conjunctions in fertile signs (Cancer, Taurus, Virgo) correlate with agricultural sector outperformance.",
+            "testable_statement": "Ceres conjunct Jupiter (orb ≤3°) in water/earth signs predicts 30-day forward outperformance of MOO vs SPY by >5% with p<0.05.",
+            "data_requirements": {
+              "price_data": "MOO, DBA, XLP vs SPY 2007-2025",
+              "astro_data": "Ceres-Jupiter aspects, sign positions"
+            },
+            "conditionals": [
+              "Conjunction in Cancer, Taurus, or Virgo",
+              "Jupiter direct",
+              "Not during Saturn-Ceres square"
+            ],
+            "expected_outcome": {
+              "direction": "Long agriculture",
+              "return_threshold": "MOO outperforms SPY by 5%+",
+              "timeframe": "30 trading days",
+              "win_rate": ">65%"
+            }
+          },
+          {
+            "id": "CER-003",
+            "name": "Ceres Declination Food Crisis",
+            "hypothesis": "Ceres maximum declination (±25°) correlates with extreme food price movements and agricultural volatility spikes.",
+            "testable_statement": "Ceres at maximum declination (>24° N/S) predicts 20-day realized volatility in WEAT that is 2x baseline average.",
+            "data_requirements": {
+              "price_data": "WEAT, CORN volatility 2007-2025",
+              "astro_data": "Ceres declination, latitude"
+            },
+            "conditionals": [
+              "Declination >24° or <-24°",
+              "Within 2° of maximum"
+            ],
+            "expected_outcome": {
+              "direction": "Long volatility",
+              "volatility_threshold": "2x baseline",
+              "timeframe": "20 trading days"
+            }
+          }
+        ]
+      },
+      "defense_cybersecurity": {
+        "asteroid": "Pallas",
+        "sector_focus": ["ITA", "HACK", "CIBR", "AIQ", "BOTZ"],
+        "hypotheses": [
+          {
+            "id": "PAL-001",
+            "name": "Pallas-Mars Defense Spending",
+            "hypothesis": "Pallas-Mars conjunctions correlate with defense sector rallies and cybersecurity spending increases.",
+            "testable_statement": "Pallas conjunct Mars (orb ≤2°) predicts 10-day forward ITA returns >3% above baseline with p<0.05.",
+            "data_requirements": {
+              "price_data": "ITA, HACK, CIBR 2007-2025",
+              "astro_data": "Pallas-Mars aspects, station points"
+            },
+            "conditionals": [
+              "Conjunction in fire or air sign",
+              "Mars direct and swift",
+              "Geopolitical tension index elevated"
+            ],
+            "expected_outcome": {
+              "direction": "Long defense/cyber",
+              "return_threshold": "+3% vs baseline",
+              "timeframe": "10 trading days"
+            }
+          },
+          {
+            "id": "PAL-002",
+            "name": "Pallas Retrograde AI Strategy Review",
+            "hypothesis": "Pallas retrograde periods correlate with AI sector consolidation and strategic repositioning, creating buying opportunities.",
+            "testable_statement": "Pallas retrograde in air signs correlates with 30-day forward AIQ returns that outperform SPY by >7% (buy the dip).",
+            "data_requirements": {
+              "price_data": "AIQ, BOTZ, SPY 2015-2025",
+              "astro_data": "Pallas motion, sign, speed"
+            },
+            "conditionals": [
+              "Pallas retrograde",
+              "In Gemini, Libra, or Aquarius",
+              "Saturn not square Pallas"
+            ],
+            "expected_outcome": {
+              "direction": "Long AI on weakness",
+              "return_threshold": "AIQ outperforms SPY by 7%+",
+              "timeframe": "30 trading days"
+            }
+          },
+          {
+            "id": "PAL-003",
+            "name": "Pallas-Uranus Cyber Breakthrough",
+            "hypothesis": "Pallas-Uranus hard aspects (conjunct, square, opposition) mark major cybersecurity breakthroughs and sector revaluation.",
+            "testable_statement": "Pallas-Uranus hard aspects (orb ≤3°) predict 60-day forward HACK returns >15% with 70% win rate.",
+            "data_requirements": {
+              "price_data": "HACK, CIBR 2015-2025",
+              "astro_data": "Pallas-Uranus aspects, station points"
+            },
+            "conditionals": [
+              "Hard aspect (0, 90, 180°)",
+              "Within 1° of exact",
+              "Uranus direct"
+            ],
+            "expected_outcome": {
+              "direction": "Long cybersecurity",
+              "return_threshold": "+15% over 60 days",
+              "win_rate": ">70%"
+            }
+          }
+        ]
+      },
+      "mergers_acquisitions": {
+        "asteroid": "Juno",
+        "sector_focus": ["XLI", "XLK", "XLV", "MNA"],
+        "hypotheses": [
+          {
+            "id": "JUN-001",
+            "name": "Juno-Union M&A Durability",
+            "hypothesis": "Juno-Union conjunctions indicate M&A deals that close successfully and create long-term value vs deals without this signature.",
+            "testable_statement": "M&A announcements with Juno conjunct Union (orb ≤2°) in target company chart show 90-day post-close outperformance of 12% vs -3% for deals without this aspect.",
+            "data_requirements": {
+              "deal_data": "M&A transactions 2000-2025 with announcement dates",
+              "price_data": "Target company 90-day post-close returns",
+              "astro_data": "Juno and Union positions at announcement"
+            },
+            "conditionals": [
+              "Juno conjunct Union orb ≤2°",
+              "Venus not square Saturn (no value destruction)",
+              "Jupiter trine or sextile Sun"
+            ],
+            "expected_outcome": {
+              "direction": "Long target post-announcement",
+              "return_threshold": "+12% vs -3% baseline",
+              "timeframe": "90 days post-close"
+            }
+          },
+          {
+            "id": "JUN-002",
+            "name": "Juno-Saturn Integration Challenges",
+            "hypothesis": "Juno-Saturn hard aspects in acquiring company chart predict post-merger integration difficulties and underperformance.",
+            "testable_statement": "Acquirers with Juno square Saturn at deal announcement underperform SPY by 15% over 12 months post-close.",
+            "data_requirements": {
+              "deal_data": "Major M&A 2000-2025 with acquirer charts",
+              "price_data": "Acquirer 12-month post-close returns",
+              "astro_data": "Juno-Saturn aspects in acquirer natal/transit"
+            },
+            "conditionals": [
+              "Juno square or opposition Saturn",
+              "Saturn in 10th or 7th house",
+              "No Jupiter trine to Juno"
+            ],
+            "expected_outcome": {
+              "direction": "Short acquirer or avoid",
+              "underperformance": "-15% vs SPY",
+              "timeframe": "12 months"
+            }
+          }
+        ]
+      },
+      "core_holdings_utilities": {
+        "asteroid": "Vesta",
+        "sector_focus": ["XLU", "VNQ", "SCHH", "VPU", "IDU"],
+        "hypotheses": [
+          {
+            "id": "VES-001",
+            "name": "Vesta-Saturn Defensive Rotation",
+            "hypothesis": "Vesta-Saturn conjunctions mark optimal entry points for defensive sectors (utilities, REITs) during market volatility.",
+            "testable_statement": "Vesta conjunct Saturn (orb ≤3°) predicts 60-day forward XLU outperformance of SPY by >8% during VIX >20 periods.",
+            "data_requirements": {
+              "price_data": "XLU, VNQ, VPU vs SPY 2000-2025",
+              "volatility_data": "VIX levels",
+              "astro_data": "Vesta-Saturn aspects"
+            },
+            "conditionals": [
+              "Vesta conjunct Saturn",
+              "VIX >20 (elevated volatility)",
+              "Both planets direct"
+            ],
+            "expected_outcome": {
+              "direction": "Long utilities/REITs",
+              "return_threshold": "Outperform SPY by 8%+",
+              "timeframe": "60 days",
+              "context": "High volatility regime"
+            }
+          },
+          {
+            "id": "VES-002",
+            "name": "Vesta Station Core Holding Signal",
+            "hypothesis": "Vesta station points (retrograde or direct) indicate 'forever stock' accumulation windows for dividend aristocrats.",
+            "testable_statement": "Vesta stations correlate with 90-day forward outperformance of NOBL (dividend aristocrats) by 5% vs SPY.",
+            "data_requirements": {
+              "price_data": "NOBL, VYM, SPY 2013-2025",
+              "astro_data": "Vesta station dates, speed=0"
+            },
+            "conditionals": [
+              "Vesta speed <0.1°/day (station)",
+              "In earth sign (Taurus, Virgo, Capricorn)",
+              "Jupiter trine or sextile Vesta"
+            ],
+            "expected_outcome": {
+              "direction": "Long dividend aristocrats",
+              "return_threshold": "Outperform SPY by 5%",
+              "timeframe": "90 days"
+            }
+          }
+        ]
+      },
+      "legal_regulatory": {
+        "asteroid": "Astraea",
+        "sector_focus": ["XLF", "ESGU", "SUSA", "DSI", "CRBN"],
+        "hypotheses": [
+          {
+            "id": "AST-001",
+            "name": "Astraea-Saturn Regulatory Clarity",
+            "hypothesis": "Astraea-Saturn conjunctions in financial sectors mark regulatory clarity windows that reduce compliance uncertainty and boost sector valuations.",
+            "testable_statement": "Astraea conjunct Saturn in Capricorn/Aquarius predicts 30-day forward XLF returns +4% above baseline as regulatory clarity emerges.",
+            "data_requirements": {
+              "price_data": "XLF, KRE (regional banks) 2000-2025",
+              "astro_data": "Astraea-Saturn aspects, sign positions"
+            },
+            "conditionals": [
+              "Conjunction in Capricorn or Aquarius",
+              "Saturn direct",
+              "No Neptune square (clear not confused)"
+            ],
+            "expected_outcome": {
+              "direction": "Long financials",
+              "return_threshold": "+4% vs baseline",
+              "timeframe": "30 days"
+            }
+          },
+          {
+            "id": "AST-002",
+            "name": "Astraea-Neptune ESG Confusion",
+            "hypothesis": "Astraea-Neptune hard aspects correlate with ESG rating confusion, greenwashing scandals, and ESG fund underperformance.",
+            "testable_statement": "Astraea square Neptune predicts 60-day forward ESGU underperformance of SPY by 6% due to ESG clarity crises.",
+            "data_requirements": {
+              "price_data": "ESGU, SUSA, DSI vs SPY 2015-2025",
+              "astro_data": "Astraea-Neptune aspects"
+            },
+            "conditionals": [
+              "Square or opposition (90, 180°)",
+              "Orb ≤4°",
+              "Neptune in Pisces (stronger effect)"
+            ],
+            "expected_outcome": {
+              "direction": "Underweight ESG",
+              "underperformance": "-6% vs SPY",
+              "timeframe": "60 days"
+            }
+          }
+        ]
+      },
+      "service_economy": {
+        "asteroid": "Hebe",
+        "sector_focus": ["XLY", "XRT", "PEJ", "GIG", "WORK"],
+        "hypotheses": [
+          {
+            "id": "HEB-001",
+            "name": "Hebe-Uranus Gig Economy Expansion",
+            "hypothesis": "Hebe-Uranus conjunctions correlate with gig economy platform growth and service sector innovation rallies.",
+            "testable_statement": "Hebe conjunct Uranus predicts 45-day forward gig economy proxy (Uber + Lyft + DoorDash basket) outperformance of XLY by 12%.",
+            "data_requirements": {
+              "price_data": "UBER, LYFT, DASH, XLY 2019-2025",
+              "astro_data": "Hebe-Uranus aspects"
+            },
+            "conditionals": [
+              "Conjunction in air sign",
+              "Uranus direct",
+              "Jupiter sextile or trine"
+            ],
+            "expected_outcome": {
+              "direction": "Long gig economy",
+              "return_threshold": "Outperform XLY by 12%",
+              "timeframe": "45 days"
+            }
+          },
+          {
+            "id": "HEB-002",
+            "name": "Hebe Retrograde Service Contraction",
+            "hypothesis": "Hebe retrograde periods correlate with service sector labor shortages and wage pressure, squeezing margins.",
+            "testable_statement": "Hebe retrograde predicts 30-day forward XRT underperformance of SPY by 4% due to labor cost concerns.",
+            "data_requirements": {
+              "price_data": "XRT, XLY vs SPY 2000-2025",
+              "labor_data": "Service sector wage growth",
+              "astro_data": "Hebe motion status"
+            },
+            "conditionals": [
+              "Hebe retrograde",
+              "In mutable sign (Gemini, Virgo, Sag, Pisces)",
+              "Saturn square or opposition"
+            ],
+            "expected_outcome": {
+              "direction": "Short retail/services",
+              "underperformance": "-4% vs SPY",
+              "timeframe": "30 days"
+            }
+          }
+        ]
+      },
+      "communications_transparency": {
+        "asteroid": "Iris",
+        "sector_focus": ["XLC", "FCOM", "VOX", "IYZ", "SOCL", "BUZZ"],
+        "hypotheses": [
+          {
+            "id": "IRI-001",
+            "name": "Iris-Mercury Communication Breakthrough",
+            "hypothesis": "Iris-Mercury conjunctions correlate with messaging platform launches, communication tech breakthroughs, and social media rallies.",
+            "testable_statement": "Iris conjunct Mercury (orb ≤2°) predicts 20-day forward SOCL (social media ETF) returns >6% above baseline.",
+            "data_requirements": {
+              "price_data": "SOCL, META, SNAP, TWTR (historical) 2013-2025",
+              "astro_data": "Iris-Mercury aspects"
+            },
+            "conditionals": [
+              "Conjunction in air or fire sign",
+              "Mercury direct",
+              "Not during Mercury retrograde shadow"
+            ],
+            "expected_outcome": {
+              "direction": "Long social media/communications",
+              "return_threshold": "+6% vs baseline",
+              "timeframe": "20 days"
+            }
+          },
+          {
+            "id": "IRI-002",
+            "name": "Iris-Neptune PR Crisis",
+            "hypothesis": "Iris-Neptune hard aspects correlate with corporate PR crises, transparency failures, and social media backlash.",
+            "testable_statement": "Iris square Neptune predicts 10-day forward SOCL underperformance of -5% due to platform trust crises.",
+            "data_requirements": {
+              "price_data": "SOCL, META, SNAP 2013-2025",
+              "event_data": "Major PR crises (Cambridge Analytica, etc.)",
+              "astro_data": "Iris-Neptune aspects"
+            },
+            "conditionals": [
+              "Square or opposition",
+              "Neptune in Pisces",
+              "Mars conjunct or square either body"
+            ],
+            "expected_outcome": {
+              "direction": "Short social media",
+              "underperformance": "-5%",
+              "timeframe": "10 days"
+            }
+          }
+        ]
+      },
+      "growth_blooming": {
+        "asteroid": "Flora",
+        "sector_focus": ["XRT", "XLY", "PEJ", "BITE", "VEGN", "KROP"],
+        "hypotheses": [
+          {
+            "id": "FLO-001",
+            "name": "Flora-Jupiter Growth Blooming",
+            "hypothesis": "Flora-Jupiter conjunctions correlate with 'blooming' phases in growth sectors, especially plant-based and botanical trends.",
+            "testable_statement": "Flora conjunct Jupiter predicts 60-day forward plant-based food basket (BYND, TTCF, OATLY) outperformance of XLY by 15%.",
+            "data_requirements": {
+              "price_data": "BYND, TTCF, OATLY, XLY 2019-2025",
+              "astro_data": "Flora-Jupiter aspects"
+            },
+            "conditionals": [
+              "Conjunction in earth sign (growth grounding)",
+              "Jupiter direct",
+              "Venus trine or sextile"
+            ],
+            "expected_outcome": {
+              "direction": "Long plant-based/botanical",
+              "return_threshold": "Outperform XLY by 15%",
+              "timeframe": "60 days"
+            }
+          },
+          {
+            "id": "FLO-002",
+            "name": "Flora-Saturn Pruning Season",
+            "hypothesis": "Flora-Saturn hard aspects correlate with 'pruning' in growth sectors—consolidation, bankruptcies, and business model failures.",
+            "testable_statement": "Flora square Saturn predicts 90-day forward small-cap growth (IWM growth subset) underperformance of SPY by 8%.",
+            "data_requirements": {
+              "price_data": "IWM, SPY, XRT 2000-2025",
+              "bankruptcy_data": "Retail/consumer bankruptcies",
+              "astro_data": "Flora-Saturn aspects"
+            },
+            "conditionals": [
+              "Square or opposition",
+              "Saturn in earth sign",
+              "No Jupiter trine to Flora"
+            ],
+            "expected_outcome": {
+              "direction": "Short small-cap growth",
+              "underperformance": "-8% vs SPY",
+              "timeframe": "90 days"
+            }
+          }
+        ]
+      },
+      "wisdom_research": {
+        "asteroid": "Metis",
+        "sector_focus": ["XLC", "XLI", "XNTK", "FXL", "IGV", "XSW"],
+        "hypotheses": [
+          {
+            "id": "MET-001",
+            "name": "Metis-Pallas Deep Research Alpha",
+            "hypothesis": "Metis-Pallas conjunctions correlate with research-driven alpha generation in quant and hedge fund strategies.",
+            "testable_statement": "Metis conjunct Pallas predicts 30-day forward quant factor outperformance (value + momentum) of 3% vs market cap weighted.",
+            "data_requirements": {
+              "factor_data": "Value, momentum, quality factor returns 2000-2025",
+              "astro_data": "Metis-Pallas aspects"
+            },
+            "conditionals": [
+              "Conjunction in air sign",
+              "Both planets direct",
+              "Mercury trine or sextile"
+            ],
+            "expected_outcome": {
+              "direction": "Long quant factors",
+              "return_threshold": "+3% factor alpha",
+              "timeframe": "30 days"
+            }
+          },
+          {
+            "id": "MET-002",
+            "name": "Metis-Neptune False Wisdom",
+            "hypothesis": "Metis-Neptune hard aspects correlate with 'false wisdom'—research failures, model blow-ups, and due diligence gaps.",
+            "testable_statement": "Metis square Neptune predicts 45-day forward quant fund underperformance and factor volatility spikes of 40% above baseline.",
+            "data_requirements": {
+              "fund_data": "Quant fund returns, factor volatility 2000-2025",
+              "astro_data": "Metis-Neptune aspects"
+            },
+            "conditionals": [
+              "Square or opposition",
+              "Neptune in Pisces",
+              "Saturn not trine Metis (no grounding)"
+            ],
+            "expected_outcome": {
+              "direction": "Avoid quant/factor crowding",
+              "underperformance": "Factor volatility +40%",
+              "timeframe": "45 days"
+            }
+          }
+        ]
+      }
+    },
+    "cross_asteroid_synthesis": {
+      "description": "Hypotheses involving multiple new asteroids for complex signals",
+      "hypotheses": [
+        {
+          "id": "MULTI-001",
+          "name": "Ceres-Pallas Agriculture-Tech Convergence",
+          "hypothesis": "Ceres-Pallas conjunctions mark AgTech breakthrough periods (precision agriculture, vertical farming).",
+          "testable_statement": "Ceres conjunct Pallas predicts 90-day forward AgTech basket (Deere, Trimble, AppHarvest) outperformance of MOO by 10%.",
+          "asteroids": ["Ceres", "Pallas"],
+          "sector": "AgTech"
+        },
+        {
+          "id": "MULTI-002",
+          "name": "Vesta-Juno Core-M&A Durability",
+          "hypothesis": "Vesta-Juno trines indicate acquisitions that become core holdings (strategic, not financial).",
+          "testable_statement": "M&A with Vesta trine Juno in acquirer chart show 2-year post-close outperformance of 20% vs deals without this aspect.",
+          "asteroids": ["Vesta", "Juno"],
+          "sector": "M&A Strategy"
+        },
+        {
+          "id": "MULTI-003",
+          "name": "Iris-Astraea Transparency-Justice Alignment",
+          "hypothesis": "Iris-Astraea conjunctions mark periods of corporate transparency and regulatory fairness that boost ESG valuations.",
+          "testable_statement": "Iris conjunct Astraea predicts 60-day forward ESGU outperformance of SPY by 6% with reduced volatility.",
+          "asteroids": ["Iris", "Astraea"],
+          "sector": "ESG"
+        }
+      ]
+    },
+    "implementation_protocol": {
+      "step_1": "Data acquisition: Pull OHLCV for all sector ETFs and proxies via yfinance/Alpha Vantage",
+      "step_2": "Ephemeris calculation: Generate Ceres, Pallas, Juno, Vesta, Astraea, Hebe, Iris, Flora, Metis positions 2000-2025 using Swiss Ephemeris",
+      "step_3": "Event filtering: Programmatically identify dates meeting conditional criteria for each hypothesis",
+      "step_4": "Performance measurement: Calculate forward returns (1, 5, 10, 20, 30, 60, 90 days) for each event",
+      "step_5": "Statistical testing: t-test vs baseline, p-value < 0.05, Sharpe ratio, win rate analysis",
+      "step_6": "Walk-forward validation: Test 2015-2020 optimized parameters on 2021-2025 out-of-sample data",
+      "expected_completion": "3-6 months for full 27-hypothesis battery",
+      "resources_required": "Python, PostgreSQL, Swiss Ephemeris, cloud compute for batch processing"
+    }
+  },
+
+  "section_2_3_expanded_asteroid_centaurs_dataset": {
+    "description": "Comprehensive 18-body asteroid and centaur dataset for financial astrology analysis.",
+    "total_bodies": 18,
+    "categories": {
+      "fate_karma": ["Karma", "Destinn", "Nessus"],
+      "relationships_unions": ["Union", "Juno", "Psyche", "Eros"],
+      "healing_crisis": ["Chiron", "Pholus"],
+      "revelation_truth": ["Veritas", "Astraea"],
+      "strategic_wisdom": ["Pallas", "Metis"],
+      "resources_nurturing": ["Ceres", "Vesta", "Hebe"],
+      "communication_commerce": ["Mercury", "Iris", "Flora"]
+    },
+    "asteroids": [
+      {
+        "number": 3811,
+        "name": "Karma",
+        "symbol": "Karm",
+        "glyph": "☊",
+        "orbital_period_years": 4.12,
+        "discovery_date": "1953-10-13",
+        "primary_theme": "Fate, debts, cause-effect, inevitable reckoning",
+        "keywords": ["fated_events", "life_lessons", "reincarnation", "consequences", "judgment"],
+        "financial_signification": "Regulatory judgments, debt crises, antitrust rulings, consequences of past actions, 'what goes around comes around' in market sentiment, accounting scandals exposed, karmic market corrections",
+        "sector_correlations": ["Financials", "Regulatory", "Legal", "Credit Services"],
+        "activation_triggers": ["Conjunctions to Saturn", "Squares to Pluto", "Oppositions to Sun"],
+        "orbital_characteristics": "Fast-moving (4.1 years), frequent activations, personal karma cycles",
+        "historical_examples": "Enron scandal (2001), 2008 mortgage crisis, Theranos collapse (2018)",
+        "interpretation_notes": "When Karma hits a natal chart angle, expect a reckoning. In synastry between companies, indicates fated competitive dynamics or partnership debts."
+      },
+      {
+        "number": 6583,
+        "name": "Destinn",
+        "symbol": "Destn",
+        "glyph": "🜂",
+        "orbital_period_years": 3.79,
+        "discovery_date": "1981-02-28",
+        "primary_theme": "Destiny, fate, inevitability, soul contract",
+        "keywords": ["soul_contract", "must_happen_events", "predestination", "fated_turning_points"],
+        "financial_signification": "Takeover offers that must be accepted, IPO dates that cannot be moved, key shareholder votes with known outcomes, 'destined' CEO appointments, merger fates sealed, unavoidable bankruptcy filings",
+        "sector_correlations": ["M&A", "Corporate Governance", "Private Equity", "IPO Market"],
+        "activation_triggers": ["Conjunctions to North Node", "Trines to Sun", "Oppositions to Uranus"],
+        "orbital_characteristics": "Very fast (3.8 years), frequent destiny checkpoints",
+        "historical_examples": "Disney-Pixar merger (2006), Amazon-Whole Foods (2017), Microsoft-Activision (2023)",
+        "interpretation_notes": "Destinn creates 'inevitability fields' around events. When activated with Union, almost guarantees M&A completion."
+      },
+      {
+        "number": 2060,
+        "name": "Chiron",
+        "symbol": "Chir",
+        "glyph": "⚷",
+        "orbital_period_years": 50.76,
+        "discovery_date": "1977-10-18",
+        "primary_theme": "Wounded healer, healing crisis, chronic weakness becoming strength",
+        "keywords": ["teacher", "healing_crisis", "vulnerability", "mentor", "wisdom_through_pain"],
+        "financial_signification": "Sectors/companies with chronic weakness that becomes strength (pharma founded to cure founder's disease), healing rallies after bear markets, painful truths leading to restructuring, mentor-mentee relationships in leadership",
+        "sector_correlations": ["Pharmaceuticals", "Biotech", "Healthcare", "Therapeutics", "Wellness"],
+        "activation_triggers": ["Conjunctions to Sun", "Squares to Saturn", "Trines to Jupiter"],
+        "orbital_characteristics": "Centaur orbit (50.8 years), bridges Saturn and Uranus, generational healing themes",
+        "historical_examples": "Gilead Sciences (HIV/hepatitis focus), Moderna (mRNA platform persistence), Tesla near-death experiences",
+        "interpretation_notes": "Chiron represents the 'bleeding edge'—where it hurts most but teaches best. Key for turnaround stocks and therapeutic investments."
+      },
+      {
+        "number": 5145,
+        "name": "Pholus",
+        "symbol": "Phol",
+        "glyph": "🜝",
+        "orbital_period_years": 91.85,
+        "discovery_date": "1992-01-09",
+        "primary_theme": "Catalyst, small cause big effect, opening Pandora's Box",
+        "keywords": ["surprise", "opening_potentials", "butterfly_effect", "unforeseen_consequences", "catalyst"],
+        "financial_signification": "Minor earnings miss collapsing a sector, small acquisition unlocking huge value, tweet starting sell-off, unexpected product announcement disrupting industry, 'straw that breaks camel's back' events",
+        "sector_correlations": ["Technology", "Social Media", "Viral Marketing", "Disruptive Innovation"],
+        "activation_triggers": ["Conjunctions to Mercury", "Squares to Uranus", "Oppositions to Pluto"],
+        "orbital_characteristics": "Long orbit (92 years), generational catalysts, second slowest centaur",
+        "historical_examples": "GameStop short squeeze (2021), Archegos collapse (2021), SVB bank run (2023), Flash Crash (2010)",
+        "interpretation_notes": "Pholus is the black swan detector. Watch for Pholus stations and hard aspects during periods of market complacency."
+      },
+      {
+        "number": 7066,
+        "name": "Nessus",
+        "symbol": "Ness",
+        "glyph": "🜟",
+        "orbital_period_years": 122.4,
+        "discovery_date": "1993-04-26",
+        "primary_theme": "Toxic cycles, abuse of power, karmic cleansing, breaking destructive patterns",
+        "keywords": ["toxic_patterns", "abuse_healing", "power_corruption", "karmic_cleansing", "debt_addiction"],
+        "financial_signification": "Ponzi schemes exposed, corporate culture scandals, abusive monopolies broken up, cycles of debt addiction, predatory lending practices, toxic workplace revelations",
+        "sector_correlations": ["Consumer Protection", "Regulatory Enforcement", "Corporate Culture", "HR Tech"],
+        "activation_triggers": ["Conjunctions to Pluto", "Squares to Mars", "Oppositions to Venus"],
+        "orbital_characteristics": "Very long orbit (122 years), generational abuse cycles, third slowest centaur",
+        "historical_examples": "Weinstein Company collapse (2017), Purdue Pharma opioid scandal, FTX fraud exposure (2022), Wells Fargo fake accounts (2016)",
+        "interpretation_notes": "Nessus exposes what has been hidden. Essential for ESG investing and avoiding toxic corporate cultures."
+      },
+      {
+        "number": 433,
+        "name": "Eros",
+        "symbol": "Eros",
+        "glyph": "💘",
+        "orbital_period_years": 1.76,
+        "discovery_date": "1898-09-13",
+        "primary_theme": "Sex, passion, desire, erotic charge, infatuation",
+        "keywords": ["desire", "sexual_union", "infatuation", "FOMO", "obsessive_attraction"],
+        "financial_signification": "Speculative frenzy, meme-stock manias, FOMO trading, obsessive buying, irrational exuberance, 'falling in love' with stocks, cult-like investor communities, dating app economics",
+        "sector_correlations": ["Social Media", "Dating Apps", "Entertainment", "Luxury Goods", "Meme Stocks"],
+        "activation_triggers": ["Conjunctions to Venus", "Trines to Mars", "Squares to Neptune"],
+        "orbital_characteristics": "Very fast (1.8 years), frequent passion cycles, Amor asteroid",
+        "historical_examples": "Tesla cult following (2020-2021), AMC/GME meme stocks (2021), Crypto ICO mania (2017), Dot-com bubble (1999-2000)",
+        "interpretation_notes": "Eros creates irrational attachment. When Eros + Neptune align, bubble conditions are extreme. Watch for disillusionment when Eros moves on."
+      },
+      {
+        "number": 16,
+        "name": "Psyche",
+        "symbol": "Psych",
+        "glyph": "🦋",
+        "orbital_period_years": 5.0,
+        "discovery_date": "1852-03-17",
+        "primary_theme": "Soul, empathy, deep bond, spiritual connection",
+        "keywords": ["spiritual_connection", "soul_union", "empathy", "deep_value", "psychological_insight"],
+        "financial_signification": "Soul-level mergers (Disney-Pixar), deep-value investing, market empathy/psychology-based trading, spiritual connection to assets, brand love, customer loyalty beyond reason, therapeutic business models",
+        "sector_correlations": ["Brand-Heavy Consumer", "Therapeutics", "Psychology", "Spiritual Wellness", "Deep Tech"],
+        "activation_triggers": ["Conjunctions to Moon", "Trines to Neptune", "Sextiles to Pluto"],
+        "orbital_characteristics": "Moderate speed (5 years), soul-cycle timing, metallic asteroid (nickel-iron)",
+        "historical_examples": "Apple brand loyalty, Patagonia purpose-driven business, LVMH luxury emotional connection, Headspace/Calm wellness apps",
+        "interpretation_notes": "Psyche measures the 'soul' of a company—its capacity for deep customer relationships. Essential for brand-value investing."
+      },
+      {
+        "number": 1585,
+        "name": "Union",
+        "symbol": "Unio",
+        "glyph": "🔗",
+        "orbital_period_years": 3.45,
+        "discovery_date": "1947-09-07",
+        "primary_theme": "Union, soul-mating, fusion, merging, blending energies",
+        "keywords": ["fusion", "merging", "strategic_alliance", "soulmate", "partnership"],
+        "financial_signification": "Mergers and acquisitions, joint ventures, strategic alliances, corporate marriages, consolidation plays, integration success/failure, synergy realization",
+        "sector_correlations": ["M&A", "Consolidation", "Strategic Partnerships", "Joint Ventures", "Roll-ups"],
+        "activation_triggers": ["Conjunctions to Venus", "Trines to Jupiter", "Oppositions to 7th house cusp"],
+        "orbital_characteristics": "Fast (3.5 years), frequent partnership opportunities, Amor asteroid",
+        "historical_examples": "Dow-DuPont merger (2017), Salesforce-Slack (2021), Discovery-WarnerMedia (2022), Exxon-Pioneer (2024)",
+        "interpretation_notes": "Primary M&A indicator. Union + Juno = durable marriage. Union + hard Saturn = difficult integration. Union + Uranus = surprise merger."
+      },
+      {
+        "number": 490,
+        "name": "Veritas",
+        "symbol": "Veri",
+        "glyph": "📜",
+        "orbital_period_years": 3.27,
+        "discovery_date": "1902-09-03",
+        "primary_theme": "Truth, revelation, facts exposed, transparency",
+        "keywords": ["truth", "revelation", "audit", "transparency", "investigative_journalism"],
+        "financial_signification": "Earnings reports, audit results, court verdicts, investigative exposes, data dumps, whistleblower revelations, truth-in-advertising enforcement, fact-checking, due diligence findings",
+        "sector_correlations": ["Auditing", "Investigative Media", "Forensic Accounting", "Regulatory Disclosure", "ESG Verification"],
+        "activation_triggers": ["Conjunctions to Mercury", "Squares to Neptune", "Oppositions to Pluto"],
+        "orbital_characteristics": "Fast (3.3 years), frequent truth cycles, Vesta family asteroid",
+        "historical_examples": "Enron audit exposure (2001), Wirecard scandal (2020), Luckin Coffee fraud (2020), Twitter Files (2022), FTX balance sheet reveal (2022)",
+        "interpretation_notes": "Veritas moments are binary—truth revealed or lie maintained. Critical for earnings plays and short-selling based on fraud detection."
+      },
+      {
+        "number": 1,
+        "name": "Ceres",
+        "symbol": "Cere",
+        "glyph": "⚳",
+        "orbital_period_years": 4.60,
+        "discovery_date": "1801-01-01",
+        "primary_theme": "Nurturing, agriculture, food security, mothering, sustenance",
+        "keywords": ["agriculture", "food", "nurturing", "sustainability", "harvest", "mothering", "abundance"],
+        "financial_signification": "Agricultural commodities, food stocks, fertilizer companies, climate plays, sustainable agriculture, food security investments, population growth demographics, mothering/parenting economy, basic sustenance goods, cyclical abundance/scarcity",
+        "sector_correlations": ["Agriculture", "Food & Beverage", "Fertilizers", "Commodities", "Climate Tech", "AgTech", "Consumer Staples"],
+        "sector_etfs": ["MOO", "CORN", "WEAT", "DBA", "XLP", "VDC"],
+        "activation_triggers": ["Conjunctions to Moon", "Trines to Jupiter", "Squares to Saturn", "Oppositions to Pluto"],
+        "orbital_characteristics": "Dwarf planet status (4.6 years), main belt, largest asteroid, spherical body, seasonal cycles",
+        "historical_examples": "Monsanto acquisition (2016), Beyond Meat IPO (2019), fertilizer shortage (2022), wheat price spike (2022), precision agriculture boom (2020-2024)",
+        "interpretation_notes": "Ceres represents the 'harvest cycle'—what is planted must be nurtured before reaping. Key for commodity timing and agricultural investing. Ceres retrograde often correlates with supply chain disruptions in food systems.",
+        "dignities": {"domicile": "Cancer", "exaltation": "Taurus", "detriment": "Capricorn", "fall": "Scorpio"}
+      },
+      {
+        "number": 2,
+        "name": "Pallas",
+        "symbol": "Pall",
+        "glyph": "⚴",
+        "orbital_period_years": 4.62,
+        "discovery_date": "1802-03-28",
+        "primary_theme": "Strategic wisdom, pattern recognition, creative intelligence, defense",
+        "keywords": ["strategy", "intelligence", "pattern_recognition", "defense", "wisdom", "tactics", "chess", "creative_solution"],
+        "financial_signification": "Defense contractors, cybersecurity, AI strategy, chess-like competitive sectors, pattern recognition technologies, strategic consulting, intellectual property law, creative problem-solving companies, competitive intelligence",
+        "sector_correlations": ["Defense", "Cybersecurity", "AI/ML", "Strategy Consulting", "IP Law", "Competitive Intelligence", "Gaming/Strategy"],
+        "sector_etfs": ["ITA", "HACK", "CIBR", "AIQ", "BOTZ", "SKYY"],
+        "activation_triggers": ["Conjunctions to Mercury", "Trines to Mars", "Squares to Jupiter", "Oppositions to Uranus"],
+        "orbital_characteristics": "Large asteroid (4.6 years), main belt, irregular shape, second most massive asteroid",
+        "historical_examples": "Palantir IPO (2020), CrowdStrike growth (2019-2024), defense sector rallies during geopolitical tension, AlphaGo breakthrough (2016), strategic AI acquisitions by Big Tech",
+        "interpretation_notes": "Pallas represents 'strategic intelligence'—the ability to see patterns and plan several moves ahead. Essential for defense, cybersecurity, and AI investing. Pallas-Mercury conjunctions often mark breakthroughs in pattern recognition technology.",
+        "dignities": {"domicile": "Libra", "exaltation": "Aquarius", "detriment": "Aries", "fall": "Leo"}
+      },
+      {
+        "number": 3,
+        "name": "Juno",
+        "symbol": "Juno",
+        "glyph": "⚵",
+        "orbital_period_years": 4.36,
+        "discovery_date": "1804-09-01",
+        "primary_theme": "Marriage, commitment, partnership durability, loyalty, contracts",
+        "keywords": ["marriage", "commitment", "loyalty", "contracts", "partnership", "fidelity", "long_term"],
+        "financial_signification": "Corporate partnership durability, merger integration success, long-term contract value, loyalty programs, subscription models, marriage of equals (not acquisitions), committed capital, private equity hold periods, joint venture stability",
+        "sector_correlations": ["Corporate Partnerships", "Loyalty Programs", "Subscription Economy", "Private Equity", "Joint Ventures", "Long-term Contracts"],
+        "sector_etfs": ["SUBS", "XLP", "VDC", "IYK", "PBJ"],
+        "activation_triggers": ["Conjunctions to Venus", "Trines to Saturn", "Squares to Uranus", "Oppositions to Mars"],
+        "orbital_characteristics": "Large asteroid (4.4 years), main belt, stony composition, named for queen of gods",
+        "historical_examples": "Salesforce-Slack integration challenges (2021-2024), successful Disney-Pixar cultural integration (2006-2024), failed AOL-Time Warner (2001), Amazon-Whole Foods operational merger (2017-2024), long-term defense contracts",
+        "interpretation_notes": "While Union signals M&A events, Juno measures the QUALITY and DURABILITY of partnerships. Juno + Union = successful marriage. Juno + hard aspects = partnership strain or divorce. Critical for assessing merger integration risk.",
+        "dignities": {"domicile": "Libra", "exaltation": "Cancer", "detriment": "Aries", "fall": "Capricorn"}
+      },
+      {
+        "number": 4,
+        "name": "Vesta",
+        "symbol": "Vest",
+        "glyph": "⚶",
+        "orbital_period_years": 3.63,
+        "discovery_date": "1807-03-29",
+        "primary_theme": "Sacred focus, devotion, core holdings, security, hearth and home",
+        "keywords": ["focus", "devotion", "sacred", "core_holdings", "security", "hearth", "concentration", "preservation"],
+        "financial_signification": "Core holdings, sacred assets that must be protected, focused investment strategies, security services, home/hearth economy, utilities, REITs, 'forever stocks', concentrated portfolios, asset protection, family offices, generational wealth preservation",
+        "sector_correlations": ["Utilities", "REITs", "Core Holdings", "Asset Protection", "Family Offices", "Wealth Preservation", "Security Services", "Home Goods"],
+        "sector_etfs": ["XLU", "VNQ", "SCHH", "IYR", "VPU", "IDU"],
+        "activation_triggers": ["Conjunctions to Sun", "Trines to Saturn", "Squares to Uranus", "Oppositions to Neptune"],
+        "orbital_characteristics": "Brightest asteroid (3.6 years), main belt, unique composition (differentiated body), volcanic history",
+        "historical_examples": "Berkshire Hathaway concentrated holdings, utility sector stability during volatility, REIT performance in low-rate environments, family office wealth preservation strategies, 'all-weather' portfolio construction",
+        "interpretation_notes": "Vesta represents the 'sacred flame'—assets that are held with devotion and never sold. Key for identifying 'forever stocks' and core portfolio positions. Vesta-Saturn conjunctions often mark optimal entry points for long-term holds.",
+        "dignities": {"domicile": "Virgo", "exaltation": "Capricorn", "detriment": "Pisces", "fall": "Cancer"}
+      },
+      {
+        "number": 5,
+        "name": "Astraea",
+        "symbol": "Astr",
+        "glyph": "⚹",
+        "orbital_period_years": 4.13,
+        "discovery_date": "1845-12-08",
+        "primary_theme": "Justice, purity, precision, legal clarity, innocence",
+        "keywords": ["justice", "purity", "precision", "legal_clarity", "innocence", "fairness", "exactness"],
+        "financial_signification": "Legal clarity, regulatory fairness, precision manufacturing, purity standards, ESG compliance, innocence/guilt in litigation, exact accounting, fair valuation, justice in bankruptcy proceedings, pristine balance sheets",
+        "sector_correlations": ["Legal Services", "Precision Manufacturing", "ESG Compliance", "Quality Control", "Forensic Accounting", "Regulatory Consulting"],
+        "sector_etfs": ["ESGU", "SUSA", "DSI", "CRBN", "QCLN", "ICLN"],
+        "activation_triggers": ["Conjunctions to Libra planets", "Trines to Saturn", "Squares to Pluto", "Oppositions to Mars"],
+        "orbital_characteristics": "Main belt (4.1 years), named for goddess of justice, last discovered 'classical' asteroid",
+        "historical_examples": "Apple privacy stance (2021), GDPR compliance costs (2018), precision medicine advances, fair trade certification growth, ESG rating standardization, Theranos trial verdict (2022)",
+        "interpretation_notes": "Astraea brings clarity and precision. In financial analysis, Astraea transits help distinguish genuine quality from marketing hype. Astraea-Virgo connections emphasize accounting precision. Astraea-Libra emphasizes legal fairness.",
+        "dignities": {"domicile": "Libra", "exaltation": "Virgo", "detriment": "Aries", "fall": "Pisces"}
+      },
+      {
+        "number": 6,
+        "name": "Hebe",
+        "symbol": "Hebe",
+        "glyph": "🍷",
+        "orbital_period_years": 3.78,
+        "discovery_date": "1847-07-01",
+        "primary_theme": "Service, maintenance, youth, sustenance, employee benefits",
+        "keywords": ["service", "maintenance", "youth", "sustenance", "employee_benefits", "support", "refreshment"],
+        "financial_signification": "Service economy, maintenance services, employee benefits/HR tech, youth-focused brands, gig economy, sustenance services, customer support infrastructure, refreshment/recovery plays, workplace wellness",
+        "sector_correlations": ["HR Tech", "Employee Benefits", "Gig Economy", "Youth Brands", "Maintenance Services", "Customer Support", "Workplace Wellness"],
+        "sector_etfs": ["WORK", "HRTZ", "GIG", "XLY", "XRT", "PEJ"],
+        "activation_triggers": ["Conjunctions to Moon", "Trines to Venus", "Squares to Saturn", "Oppositions to Uranus"],
+        "orbital_characteristics": "Main belt (3.8 years), S-type asteroid, named for goddess of youth",
+        "historical_examples": "Gig economy growth (Uber, Lyft, DoorDash), HR tech boom (Workday, ServiceNow), employee wellness market expansion, youth-focused fintech (Step, Greenlight), maintenance-as-a-service models",
+        "interpretation_notes": "Hebe represents the 'service layer' of the economy—essential maintenance and support functions. Hebe transits often activate during gig economy expansions or employee benefit trend shifts. Hebe-Saturn can indicate service sector constraints.",
+        "dignities": {"domicile": "Virgo", "exaltation": "Gemini", "detriment": "Pisces", "fall": "Sagittarius"}
+      },
+      {
+        "number": 7,
+        "name": "Iris",
+        "symbol": "Iris",
+        "glyph": "🌈",
+        "orbital_period_years": 3.68,
+        "discovery_date": "1847-08-13",
+        "primary_theme": "Communication, messaging, transparency, rainbow bridge, PR",
+        "keywords": ["communication", "messaging", "transparency", "PR", "rainbow", "bridge", "clarity"],
+        "financial_signification": "Public relations, corporate communications, messaging platforms, transparency initiatives, investor relations, brand messaging, clear communication tools, translation services, rainbow economy (LGBTQ+ market), bridging technologies",
+        "sector_correlations": ["PR/Communications", "Messaging Apps", "Investor Relations", "Translation Services", "LGBTQ+ Economy", "MarTech", "AdTech"],
+        "sector_etfs": ["XLC", "FCOM", "VOX", "IYZ", "SOCL", "BUZZ"],
+        "activation_triggers": ["Conjunctions to Mercury", "Trines to Jupiter", "Squares to Neptune", "Oppositions to Saturn"],
+        "orbital_characteristics": "Main belt (3.7 years), bright S-type, named for messenger goddess rainbow",
+        "historical_examples": "Slack/Teams adoption (2020), Zoom communications boom (2020), PR crisis management (various), corporate transparency initiatives, messaging app monetization (WhatsApp, WeChat), translation technology (DeepL)",
+        "interpretation_notes": "Iris is the messenger and bridge-builder. In markets, Iris transits often coincide with major PR campaigns, messaging platform launches, or communication breakthroughs. Iris-Mercury emphasizes clarity; Iris-Neptune can indicate confusion or 'rainbow washing'."
+      },
+      {
+        "number": 8,
+        "name": "Flora",
+        "symbol": "Flor",
+        "glyph": "🌸",
+        "orbital_period_years": 3.27,
+        "discovery_date": "1847-10-18",
+        "primary_theme": "Growth, flowering, blooming, botanical, spring, beauty",
+        "keywords": ["growth", "flowering", "blooming", "botanical", "spring", "beauty", "gardens", "cosmetics"],
+        "financial_signification": "Growth sectors in bloom, botanical ingredients, cosmetics/beauty, spring economic cycles, agricultural flowering, garden/home improvement, floral industry, plant-based products, blooming market phases",
+        "sector_correlations": ["Beauty/Cosmetics", "Botanical Ingredients", "Home & Garden", "Plant-Based Foods", "Spring Retail", "Floral Industry", "Agricultural Inputs"],
+        "sector_etfs": ["XRT", "XLY", "PEJ", "BITE", "VEGN", "KROP"],
+        "activation_triggers": ["Conjunctions to Venus", "Trines to Jupiter", "Squares to Saturn", "Oppositions to Pluto"],
+        "orbital_characteristics": "Main belt (3.3 years), large and dark, named for goddess of flowers",
+        "historical_examples": "Beauty sector growth (Ulta, Sephora), plant-based meat boom (Beyond, Impossible), home improvement boom (2020-2021), botanical beauty trend, spring retail surges, flower delivery apps (1-800-Flowers, UrbanStems)",
+        "interpretation_notes": "Flora represents the 'blooming phase' of growth. Flora transits often mark when sectors or companies 'flower' into their full potential. Flora-Jupiter indicates abundant growth; Flora-Saturn suggests pruning or seasonal constraints."
+      },
+      {
+        "number": 9,
+        "name": "Metis",
+        "symbol": "Meti",
+        "glyph": "🧠",
+        "orbital_period_years": 3.69,
+        "discovery_date": "1848-04-25",
+        "primary_theme": "Wisdom, cunning, deep research, due diligence, prudence",
+        "keywords": ["wisdom", "cunning", "deep_research", "due_diligence", "prudence", "counsel", "deep_knowledge"],
+        "financial_signification": "Deep due diligence, cunning investment strategies, wisdom-based allocation, research-intensive sectors, prudence in capital deployment, strategic counsel, knowledge advantage, information asymmetry plays, wise stewardship",
+        "sector_correlations": ["Research Services", "Due Diligence", "Strategic Consulting", "Knowledge Management", "Information Services", "Wise Stewardship", "Family Office Strategy"],
+        "sector_etfs": ["XLC", "XLI", "XNTK", "FXL", "IGV", "XSW"],
+        "activation_triggers": ["Conjunctions to Mercury", "Trines to Saturn", "Squares to Jupiter", "Oppositions to Neptune"],
+        "orbital_characteristics": "Main belt (3.7 years), named for Titaness of wisdom, Zeus's first wife",
+        "historical_examples": "Renaissance Technologies quant strategies, due diligence industry growth, expert network expansion (GLG, AlphaSights), research-driven hedge funds, wisdom-based family office allocation, information asymmetry trades",
+        "interpretation_notes": "Metis represents 'deep wisdom' and cunning counsel. Metis transits favor research-intensive strategies and due diligence. Metis-Mercury emphasizes information advantage; Metis-Jupiter can indicate wisdom applied to expansion; Metis-Neptune warns against false wisdom."
+      }
+    ]
+  },
+
+  "section_2_1_planetary_archetypes": {
+    "description": "Core planetary archetypes and their primary financial manifestations.",
+    "planets": [
+      {
+        "planet": "Mercury",
+        "core_archetype": "The Messenger, Commerce, Data",
+        "financial_manifestations": "Trading algorithms, news flow, earnings reports, analyst ratings, transportation, telecommunications, contracts, short-term trading patterns."
+      },
+      {
+        "planet": "Uranus",
+        "core_archetype": "The Disruptor, Innovation, Rebellion, Sudden Change",
+        "financial_manifestations": "Technological disruption (blockchain, AI), ETFs and innovative financial products, flash crashes, unexpected news, electricity sector, astrology/fintech, libertarian trends."
+      },
+      {
+        "planet": "Neptune",
+        "core_archetype": "The Dissolver, Illusion, Faith, Diffusion",
+        "financial_manifestations": "Speculative manias and bubbles, fraud/scandals, pharmaceuticals, oil/gas, film, psychic/mood of the market, confusion, central bank 'put', liquidity illusions."
+      },
+      {
+        "planet": "Pluto",
+        "core_archetype": "The Transformer, Power, Compulsion, Regeneration",
+        "financial_manifestations": "Debt (sovereign, personal), bankruptcy, monopoly power, insider trading, coercion, resource extraction, waste management, deep psychological fear/greed, total market reinvention (e.g., 2008)."
+      }
+    ]
+  },
+
+  "section_2_2_aspect_dynamics": {
+    "description": "Complete integrated aspect dataset with financial interpretations.",
+    "definition_of_orb": "The allowable margin of degrees within which an aspect is considered operative. Tighter orbs (e.g., 1-2°) indicate a more precise and potent trigger.",
+    "aspects": [
+      {"name": "Conjunction", "symbol": "Con", "angle": "0°", "orb": "±8°", "type": "Major", "keyword": "Blending", "description": "The strongest blend of energies represented by the two planets. Can be beneficial or detrimental depending on the planets involved.", "financial_interpretation": "A fusion or merger of energies. Initiates a new focus. Highly potent. Can mark explosive beginnings (Mars/Jupiter), heavy burdens (Saturn/Pluto), or catalytic events. Volatility is common as the new combined energy finds expression. In price, often seen at major inflection points or during significant news events."},
+      {"name": "Opposition", "symbol": "Opp", "angle": "180°", "orb": "±8°", "type": "Major", "keyword": "Dynamic (Difficult)", "description": "Planetary energies are polarized, stimulating interaction; integration is the challenge.", "financial_interpretation": "Represents a polarity, tension, or standoff. Often marks a culmination, a 'making aware' of a problem, or a point of decision. Frequently found at market tops and bottoms. Can indicate important negotiations, competitive threats, or the need to balance two sectors."},
+      {"name": "Trine", "symbol": "Tri", "angle": "120°", "orb": "±8°", "type": "Major", "keyword": "Flowing (Easy)", "description": "Planetary energies flow smoothly; connection is easy and beneficial.", "financial_interpretation": "Harmonious support for existing conditions. Facilitates trend continuation with minimal friction. Can lead to complacency, extended trends, or easy money. Often associated with low-volatility grinds higher or lower. The 'path of least resistance' while the aspect is active."},
+      {"name": "Square", "symbol": "SQr", "angle": "90°", "orb": "±8°", "type": "Major", "keyword": "Dynamic (Difficult)", "description": "Planetary energies conflict; creative tension brings rewards through effort.", "financial_interpretation": "Frictional, pressuring, and action-oriented. Creates crises that demand resolution. Highly correlated with volatility, corrections, panic selling, and forceful breakouts. It is the aspect of effort, challenge, and often, significant price movement. Where the trine is flow, the square is a dam that creates energy."},
+      {"name": "Sextile", "symbol": "SXt", "angle": "60°", "orb": "±6°", "type": "Major", "keyword": "Flowing (Easy)", "description": "Energies flow together; opens new possibilities.", "financial_interpretation": "An aspect of opportunity and open doors. Less powerful than a trine, but presents favorable choices. Can correspond to minor bullish inflections, positive sector news, or the opening of a new trade channel. Requires some initiative to capitalize on."},
+      {"name": "Inconjunct (Quincunx)", "symbol": "Quinc", "angle": "150°", "orb": "±4°", "type": "Minor", "keyword": "Dynamic (Difficult)", "description": "Energies do not flow smoothly, creating imbalance and unpredictability; discrimination needed.", "financial_interpretation": "An aspect of adjustment, irritation, and awkwardness. Often creates choppy, unpredictable price action where the trend is unclear. Can force a sector or asset to adjust to new, uncomfortable information. Associated with 'noise' and whipsaws."},
+      {"name": "Semi-Sextile", "symbol": "SSx", "angle": "30°", "orb": "±2°", "type": "Minor", "keyword": "Dynamic (Difficult)", "description": "Energies attract, require effort, allow entry of new information.", "financial_interpretation": "A very minor aspect suggesting a subtle new influence entering the scene. Its effect is often negligible in fast markets but can be part of a complex web of influences."},
+      {"name": "Quintile", "symbol": "Qi", "angle": "72°", "orb": "±2°", "type": "Minor", "keyword": "Flowing (Easy)", "description": "Positive, subtle, spiritual in dimension.", "financial_interpretation": "An aspect of creative talent and inspired action. In markets, may coincide with innovative product announcements, brilliant strategic moves by a company, or periods where 'creative financing' or novel market solutions emerge."},
+      {"name": "Semi-Square (Octile)", "symbol": "SSq", "angle": "45°", "orb": "±2°", "type": "Minor", "keyword": "Dynamic (Difficult)", "description": "Subtle tension; calmness required.", "financial_interpretation": "A minor friction aspect. Creates underlying irritation that can cause minor pullbacks or stalling within a larger trend. Often part of a larger pattern of tension."},
+      {"name": "Sesquiquadrate (Trioctile)", "symbol": "Sesq", "angle": "135°", "orb": "±2°", "type": "Minor", "keyword": "Dynamic (Difficult)", "description": "Subtle tension; control required.", "financial_interpretation": "Similar to the semi-square, a persistent minor aggravation. Can manifest as persistent selling pressure or buying resistance that slowly wears down a trend."},
+      {"name": "Septile", "symbol": "Spt", "angle": "51.43°", "orb": "±1°", "type": "Minor", "keyword": "Mystical", "description": "Hidden flow of energy, spiritual sensitivity.", "financial_interpretation": "A highly specialized aspect related to fate and hidden divisions. Its use is advanced and often pertains to karmic or fated turning points in a company or market's journey."},
+      {"name": "Novile", "symbol": "Nvl", "angle": "40°", "orb": "±1°", "type": "Minor", "keyword": "Idealizing", "description": "Energy of perfection, idealization.", "financial_interpretation": "Related to idealism and the pursuit of perfection. May be active during periods of market euphoria where assets are priced to perfection, or during the launch of a highly anticipated product."},
+      {"name": "Decile", "symbol": "Dcl", "angle": "36°", "orb": "±1°", "type": "Minor", "keyword": "Creative", "description": "Subtle creative flow; invites resourcefulness.", "financial_interpretation": "A minor creative aspect. Can indicate resourceful solutions to financial problems or clever market plays."},
+      {"name": "Undecile (Elftile)", "symbol": "Und", "angle": "32.73°", "orb": "±1°", "type": "Minor", "keyword": "Subtle", "description": "Less commonly used; subtle and irregular energy.", "financial_interpretation": "An irregular, subtle influence rarely used in mainstream financial work but potentially part of exotic market timing models."},
+      {"name": "Parallel", "symbol": "Par", "angle": "Declination", "orb": "Tight", "type": "Special", "keyword": "Blending", "description": "Planets with same declination; similar to conjunction.", "financial_interpretation": "Considered equivalent to a conjunction in strength. A powerful blending of energies that should not be overlooked, especially in precise event timing."},
+      {"name": "Contraparallel", "symbol": "CPar", "angle": "Declination (opposite)", "orb": "Tight", "type": "Special", "keyword": "Polarizing", "description": "Planets with same degree, opposite declination; similar to opposition.", "financial_interpretation": "Considered equivalent to an opposition. Indicates a polarized tension that needs integration."}
+    ]
+  },
+
+  "section_2_3_original_asteroid_interpretations": {
+    "description": "These smaller bodies add intense thematic specialization and narrative color to an analysis. They act as pinpoint lenses, highlighting specific areas of fate, relationship, or crisis. Their effect is most potent when conjunct a sensitive point (like the Sun, Moon, Ascendant, or a planetary midpoint) in a natal or transit chart.",
+    "application_principle": "Asteroids specify the 'what' and 'how' of an event when activated by a major planetary transit or progression. They are not primary drivers but powerful descriptive modifiers.",
+    "asteroids": [
+      {"number": "3811", "name": "Karma", "symbol": "Karm", "primary_theme": "Fate, debts, cause-effect", "keywords": "Fated events, life lessons, reincarnation", "interpretation": "Karmic necessity/resolution; major fate event on angle/midpoint", "financial_signification": "The point of inevitable reckoning. Regulatory judgments, debt crises coming due, consequences of past actions (corporate or national), antitrust rulings, 'what goes around comes around' in market sentiment."},
+      {"number": "6583", "name": "Destinn", "symbol": "Destn", "primary_theme": "Destiny, fate, inevitability", "keywords": "Soul contract, must-happen events", "interpretation": "Predestined turning point", "financial_signification": "Events that feel fated or predestined: takeover offers that must be accepted, IPO dates that cannot be moved, key shareholder votes with a known outcome, the appointment of a 'destined' CEO to save a company."},
+      {"number": "2060", "name": "Chiron", "symbol": "Chir", "primary_theme": "Healing & relationship fate", "keywords": "Teacher, healing crisis", "interpretation": "Marriage/fate axis", "financial_signification": "The 'wounded healer' of markets. Points to sectors or companies with a chronic weakness that becomes the source of their strength. Transits can trigger healing rallies after long bear markets or expose a painful but necessary truth that leads to restructuring."},
+      {"number": "5145", "name": "Pholus", "symbol": "Phol", "primary_theme": "Sudden catalyst", "keywords": "Surprise, opening potentials", "interpretation": "Initiating/sudden fate event", "financial_signification": "The catalyst centaur. Small event that triggers massive, unforeseen consequences (the 'butterfly effect'). A minor earnings miss that collapses a sector, a small acquisition that unlocks huge value, a tweet that starts a sell-off. Symbolizes opening Pandora's Box."},
+      {"number": "7066", "name": "Nessus", "symbol": "Ness", "primary_theme": "Karmic cycles", "keywords": "Toxic patterns, abuse healing", "interpretation": "Where cycles break or repeat, deepest fate", "financial_signification": "Represents toxic cycles, abuse of power, and deep karmic cleansing. In markets: Ponzi schemes exposed, corporate culture scandals, abusive monopolies broken up, cycles of debt addiction."},
+      {"number": "433", "name": "Eros", "symbol": "Eros", "primary_theme": "Sex, passion, eroticism", "keywords": "Desire, sexual union, infatuation", "interpretation": "Erotic charge or union event", "financial_signification": "Raw desire and passion in markets. The asteroid of speculative frenzy, FOMO, meme-stock manias, and obsessive buying. Active during periods of extreme bullish sentiment where logic is abandoned for desire."},
+      {"number": "16", "name": "Psyche", "symbol": "Psych", "primary_theme": "Soul, empathy, deep bond", "keywords": "Spiritual/psychic connection", "interpretation": "Soul-union event or soulmate meeting", "financial_signification": "Represents deep, soul-level mergers and investments. Not just a financial M&A, but a union of vision and purpose (e.g., Disney-Pixar). Also related to psychology-based trading, market empathy, and deep-value investing."},
+      {"number": "1585", "name": "Union", "symbol": "Unio", "primary_theme": "Union, soul-mating", "keywords": "Fusion, merging, blending of energies", "interpretation": "Soulmate, deep marriage/event", "financial_signification": "The signature for mergers, acquisitions, joint ventures, and strategic alliances. Its activation is a primary indicator to scrutinize for corporate marriage news."},
+      {"number": "490", "name": "Veritas", "symbol": "Veri", "primary_theme": "Truth, revel", "keywords": "Truths of past/fate revealed", "interpretation": "Time of truth or fact exposed", "financial_signification": "The moment of truth. Earnings reports, audit results, court verdicts, investigative journalism exposes, data dumps. When activated, expect hidden information to come to light and be priced in."}
+    ]
+  },
+
+  "section_2_4_natal_charts_for_financial_entities": {
+    "description": "A financial entity, like a person, has a birth moment that defines its core nature and cyclical tendencies.",
+    "key_charts": {
+      "corporate_stock": {
+        "preferred_chart": "First Trade Chart (Date, time, and exchange location of the stock's first public trade)",
+        "alternative": "Incorporation Chart (Less precise, as official filing time is rarely known; use a solar chart for Sun sign themes)",
+        "interpretive_focus": "The planetary positions and aspects describe the company's character, strengths, vulnerabilities, and lifecycle. The 2nd House rules assets/valuation, 6th House rules employees/services, 10th House rules reputation/CEO."
+      },
+      "stock_market_index": {
+        "preferred_chart": "Index Inception Chart (e.g., S&P 500: March 4, 1957. Time is debated and requires rectification.)",
+        "reference_chart": "The NYSE Foundation Chart (May 17, 1792, 10:54 AM, New York City) is the traditional 'birth chart' for US equities and is widely used.",
+        "interpretive_focus": "Describes the overall personality and cyclical habits of the market. Transits to its angles (Ascendant, Midheaven) are especially potent for major turns."
+      },
+      "cryptocurrency": {
+        "preferred_chart": "Genesis Block Timestamp (e.g., Bitcoin: January 3, 2009, 18:15:05 UTC). This is the most pure and potent chart for digital assets.",
+        "interpretive_focus": "Describes the underlying technology's philosophy (chart ruler, Mercury/Uranus), its store-of-value proposition (2nd, 8th Houses), and its community (11th House)."
+      },
+      "national_currency_economy": {
+        "preferred_chart": "Founding of the Central Bank (e.g., Federal Reserve: December 23, 1913, late afternoon, Washington D.C.) or signing of key monetary constitution.",
+        "interpretive_focus": "Describes the health and cycles of the currency, debt, and banking system. Transits to its Saturn and Jupiter are critical for credit cycles."
+      }
+    }
+  },
+
+  "section_3_1_backtesting_protocol": {
+    "section_title": "The Empirical Engine: From Hypothesis to Validated Model",
+    "core_message": "No astrological factor should be used in financial decision-making unless it has demonstrated a non-random, statistically significant correlation with price action for the specific asset in question, via rigorous historical testing.",
+    "step_by_step_protocol": [
+      {"step": "1. Hypothesis Formation", "action": "Formulate a specific, testable statement. Example: 'When transiting Jupiter forms a conjunction (orb ≤ 3°) to the natal Sun in the S&P 500 chart, the index shows an average 10-day forward return that is 1.5 times greater than the average 10-day return for all periods.'"},
+      {"step": "2. Data Acquisition", "action": "Gather: a) Precise historical price data (OHLCV) for the asset. b) An ephemeris for the planets/asteroids involved. c) The exact natal chart data for the entity."},
+      {"step": "3. Event Identification and Filtering", "action": "Programmatically identify all historical dates matching the astrological condition. Then, segment these events by critical conditionals: Was Jupiter retrograde or direct? What sign was it in? Were there simultaneous hard aspects from Saturn?"},
+      {"step": "4. Performance Measurement", "action": "For each event date, calculate the price change over a defined forward window (e.g., 1, 5, 10, 30 trading days). Compare this distribution of returns to the distribution of returns for all equivalent random periods in the historical dataset."},
+      {"step": "5. Statistical Analysis", "action": "Use statistical tests (e.g., t-test, Mann-Whitney U test) to determine if the average return during event windows is significantly different from the benchmark average. Calculate the p-value. A p-value < 0.05 suggests the result is unlikely due to chance. Also assess practical significance: What is the win rate? The average return?"},
+      {"step": "6. Walk-Forward Validation (The Gold Standard)", "action": "To avoid overfitting, use Walk-Forward Analysis (WFA): Optimize your model parameters (orb, time window) on an initial in-sample period (e.g., 1970-2000). Then lock those parameters and test the model's performance on a subsequent out-of-sample period (e.g., 2001-2010). Roll the window forward and repeat. A model that holds up across multiple out-of-sample periods is robust."}
+    ],
+    "section_3_2_conditional_analysis": {
+      "verbose_explanation": "The raw astrological event is just noise. The signal is found in the conditional layers. For example, testing 'All Jupiter-Saturn squares' may yield random results. But segmenting the data reveals: 'Jupiter-Saturn squares where Jupiter is Retrograde' show a strong bearish bias, while 'Jupiter-Saturn squares where both are Direct' show no edge. The researcher must become a detective of these conditional filters—retrograde status, sign element, house placement, speed of planet—to discover the true trigger conditions."
+    }
+  },
+
+  "section_4_synthesis_interpretation_trading_workflow": {
+    "section_title": "The Practitioner's Playbook: From Data to Decision",
+    "four_phase_workflow": {
+      "phase_1": {
+        "title": "Macro Regime Analysis",
+        "task": "Set the long-term backdrop. Identify the active 20-year Jupiter-Saturn era (e.g., Air signs 2020-2040: digitalization, information, networks). Note the longer Pluto cycles (e.g., Pluto in Aquarius 2023-2044: collective tech transformation). This tells you the major thematic currents in which all shorter-term waves will flow."
+      },
+      "phase_2": {
+        "title": "Thematic Specification and Natal Check",
+        "task": "Zoom in. For your target asset, examine its natal chart. What are its natal strengths (trines, benefic placements) and vulnerabilities (squares, Saturn/Pluto placements)? Then, look at current transits to this natal chart. Use the asteroid dataset to add specificity: Is transiting Union activating its 7th house? (M&A potential). Is transiting Karma conjunct its Saturn? (Regulatory reckoning)."
+      },
+      "phase_3": {
+        "title": "Event Window Identification via Boolean Confluence",
+        "task": "This is the core decision filter. A high-probability window is defined not by one factor, but by the confluence of multiple, non-correlated factors. Apply Boolean logic.",
+        "boolean_confluence_example": "CONSIDER A LONG POSITION IF: (Transiting Jupiter is applying to a trine of natal Venus) AND (Transiting Venus is not in a hard aspect to natal Saturn) AND (The asteroid 'Valentine' is within 1° of the Ascendant) AND (This 5-day window contains a key Fibonacci support level on the price chart) AND (The broader market trend is bullish). The presence of all these conditions creates a lattice of evidence."
+      },
+      "phase_4": {
+        "title": "Integrated Decision and Risk Management",
+        "task": "The astrological window provides the 'when'. Technical analysis provides the precise 'where' (entry, stop-loss, target). Fundamental analysis provides the 'why' (the rationale for the trade). Risk management is non-negotiable: position size must be determined by the technical stop-loss distance, not by astrological conviction. The final rule: Price is supreme. If the astrological setup is perfect but price breaks below critical support, the trade is invalid."
+      }
+    },
+    "mental_models_for_practitioner": {
+      "model_1": "Windows, Not Dates: Think in terms of 3-5 day 'probability windows' where the cosmic weather is tense or favorable, not exact calendar dates for turns.",
+      "model_2": "The Market is the Teacher: Let go of astrological dogma. If your beautifully configured trine coincides with a crash, study why. The market's reaction is the truth; your interpretation was a hypothesis.",
+      "model_3": "Probability, Not Certainty: This methodology identifies shifts in odds, not guarantees. It is a tool for stacking probabilities in your favor within a robust risk framework, akin to a card counter in blackjack."
+    }
+  }
+}

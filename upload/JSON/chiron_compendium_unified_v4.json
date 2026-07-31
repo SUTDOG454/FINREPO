@@ -1,0 +1,771 @@
+{
+  "chiron_compendium_unified": {
+    "metadata": {
+      "title": "The Complete Astrological Knowledge Base – Unified with Chiron Compendium",
+      "version": "4.0",
+      "date": "2025-03-31",
+      "description": "A master synthesis of Chiron astrology, Jungian archetypes, sexual archetypes (Vivian Robson), deity asteroids, fixed stars, centaurs, TNOs, uranian planets, houses, signs, and advanced relationship techniques. Designed as a comprehensive reference for astrological research, software integration, and human interpretation.",
+      "sources": [
+        "Chiron in House, Sign, Aspect files",
+        "Magi Astrology rubric",
+        "Jessica Davidson, Melanie Reinhart, Barbara Hand Clow",
+        "Tom Jacobs (evolutionary astrology)",
+        "Alice Bailey (esoteric astrology, seven rays)",
+        "Vivian E. Robson — An Astrology Guide to Your Sex Life",
+        "Empress Atlantis Deity Asteroid List",
+        "Uranian/Hamburg School",
+        "Centaur and TNO research",
+        "Fixed star catalogs"
+      ]
+    },
+
+    "ontology": {
+      "description": "Hierarchical relationships between astrological entities.",
+      "classes": [
+        {
+          "class": "CelestialBody",
+          "subclasses": ["Planet", "DwarfPlanet", "Asteroid", "Centaur", "TNO", "FixedStar", "HypotheticalPlanet"],
+          "notes": "The full taxonomy of objects used in astrological interpretation, from classical planets to hypothetical Uranian bodies"
+        },
+        {
+          "class": "Planet",
+          "subclasses": ["PersonalPlanet", "SocialPlanet", "TranspersonalPlanet", "UranianPlanet"],
+          "personal_planets": ["Sun", "Moon", "Mercury", "Venus", "Mars"],
+          "social_planets": ["Jupiter", "Saturn"],
+          "transpersonal_planets": ["Uranus", "Neptune", "Pluto"],
+          "uranian_planets": ["Cupido", "Hades", "Zeus", "Kronos", "Apollon", "Admetos", "Vulkanus", "Poseidon"]
+        },
+        {
+          "class": "Point",
+          "subclasses": ["SensitivePoint", "ArabicPart", "LunarNode", "Vertex", "Midpoint"],
+          "notes": "Calculated or derived points in the chart — not physical bodies but mathematically significant positions"
+        },
+        {
+          "class": "Division",
+          "subclasses": ["Sign", "House", "Decan", "Duad", "Nakshatra"],
+          "notes": "Divisions of the ecliptic or local sky used to contextualize planetary meaning by location"
+        },
+        {
+          "class": "Relationship",
+          "subclasses": ["Aspect", "AspectPattern", "Transit", "Progression", "SynastryLink"],
+          "notes": "The angular, temporal, or comparative relationships between chart factors"
+        },
+        {
+          "class": "Timing",
+          "subclasses": ["LunarPhase", "Eclipse", "SarosCycle", "CinderellaTime"],
+          "notes": "CinderellaTime is a Magi Astrology concept — optimal windows for romantic and relationship breakthroughs"
+        }
+      ],
+      "relationships": [
+        {"subject": "Planet", "predicate": "occupies", "object": "Sign", "notes": "Transient placement by zodiac position"},
+        {"subject": "Planet", "predicate": "rules", "object": "Sign", "notes": "Essential dignities — classical and modern rulerships"},
+        {"subject": "House", "predicate": "cusp", "object": "Sign", "notes": "The sign intercepted or on the cusp of each house determines the tone of that life area"},
+        {"subject": "Planet", "predicate": "forms", "object": "Aspect", "notes": "Angular relationships between two or more chart factors"},
+        {"subject": "Aspect", "predicate": "occurs between", "object": "Planet"},
+        {"subject": "Transit", "predicate": "activates", "object": "NatalPlanet", "notes": "Current sky positions activating natal chart positions"},
+        {"subject": "Progression", "predicate": "unfolds", "object": "NatalChart", "notes": "Secondary progressions: 1 day = 1 year of life"},
+        {"subject": "FixedStar", "predicate": "conjunct", "object": "Planet", "notes": "Fixed stars are interpreted primarily by conjunction within 1–2°"},
+        {"subject": "UranianPlanet", "predicate": "represents", "object": "CollectiveArchetype", "notes": "Hypothetical bodies of the Hamburg School operate as collective/transpersonal forces"}
+      ]
+    },
+
+    "robson_sexuality_framework": {
+      "source": "Vivian E. Robson — An Astrology Guide to Your Sex Life",
+      "overview": "Robson's system maps sexuality, desire, and partnership through planetary gender polarity, sign archetypes, house placement, and a comprehensive set of traditional rules for marriage, agreement, trouble, and partner description. It is rooted in classical horary and natal delineation techniques.",
+
+      "planetary_gender": {
+        "masculine": {
+          "planets": ["Sun", "Mars", "Jupiter", "Saturn", "Uranus", "Pluto"],
+          "qualities": "active, projective, yang",
+          "sexual_expression": "initiating, assertive, penetrative",
+          "principle": "The masculine planets represent outward-directed energy — they seek, pursue, and assert. Sexually, they correspond to the initiating principle regardless of the native's biological gender."
+        },
+        "feminine": {
+          "planets": ["Moon", "Venus", "Neptune"],
+          "qualities": "receptive, magnetic, yin",
+          "sexual_expression": "responsive, nurturing, relational",
+          "principle": "The feminine planets represent inward-directed, receptive energy — they attract rather than pursue. They respond to the world with feeling, warmth, and relational awareness."
+        },
+        "hermaphrodite": {
+          "planet": "Mercury",
+          "rule": "Assumes gender of strongest aspect or sign polarity",
+          "explanation": "Mercury takes on the gender of whatever planet most strongly aspects it, or reflects the masculine/feminine nature of the sign it occupies. In Aries it is masculine; in Taurus it is feminine.",
+          "chiron_note": "Chiron is also classified as hermaphrodite in this framework — reflecting its bridging nature between inner personal planets and outer transpersonal forces"
+        }
+      },
+
+      "zodiac_polarity": {
+        "masculine_signs": ["Aries", "Gemini", "Leo", "Libra", "Sagittarius", "Aquarius"],
+        "feminine_signs": ["Taurus", "Cancer", "Virgo", "Scorpio", "Capricorn", "Pisces"],
+        "principle": "Alternate signs of the zodiac carry alternating masculine/feminine charge. This is distinct from element or modality — it is the base polarity of the sign's expression.",
+        "sexual_archetypes": {
+          "Aries": {
+            "polarity": "masculine",
+            "archetype": "impulsive, passionate, direct sexuality",
+            "description": "Aries sexuality is immediate, instinctual, and driven by conquest. There is an urgency and directness — little patience for preamble. The flame burns bright but can exhaust quickly. Best matched with partners who can receive Aries' impulsive advances without being overwhelmed."
+          },
+          "Taurus": {
+            "polarity": "feminine",
+            "archetype": "sensual, physical, pleasure-oriented sexuality",
+            "description": "Taurus sexuality is deeply embodied — focused on touch, taste, smell, and the full sensory experience of the body. Slow to arouse but intensely engaged once ignited. Values loyalty and consistency in partners. May become possessive."
+          },
+          "Gemini": {
+            "polarity": "masculine",
+            "archetype": "intellectual, experimental, playful sexuality",
+            "description": "Gemini sexuality is primarily mental — aroused by wit, curiosity, and novelty. The erotic imagination is vivid. Partners must be engaging conversationalists. May struggle with emotional depth or sustained commitment; variety is essential."
+          },
+          "Cancer": {
+            "polarity": "feminine",
+            "archetype": "romantic, emotional, nurturing sexuality",
+            "description": "Cancer sexuality is bound up with emotional safety and nurturing. Physical intimacy is an extension of emotional bonding. Very sensitive to rejection; deeply loyal once trust is established. Strong connection between sexuality and the maternal/paternal instinct."
+          },
+          "Leo": {
+            "polarity": "masculine",
+            "archetype": "dramatic, loyal, expressive sexuality",
+            "description": "Leo sexuality is theatrical and heart-centered. Wants to be adored and to adore in return. Generous and loyal once committed. Pride is central — wounded pride can shut down Leo's sexuality entirely. Performance and recognition are important components."
+          },
+          "Virgo": {
+            "polarity": "feminine",
+            "archetype": "reserved, analytical, service-oriented sexuality",
+            "description": "Virgo sexuality is private and selective. There is a strong desire to serve the partner's needs — sometimes to the neglect of their own. Can be inhibited by perfectionism or self-criticism. Once trust is established, Virgo can be deeply attentive and skilled. Cleanliness and health are important."
+          },
+          "Libra": {
+            "polarity": "masculine",
+            "archetype": "romantic, idealized, partnership-oriented sexuality",
+            "description": "Libra sexuality is relational and aesthetic — attracted to beauty, elegance, and the concept of the perfect union. May idealize partners to the point of disappointment. Dislikes conflict or ugliness in the sexual realm. Deeply motivated by partnership harmony."
+          },
+          "Scorpio": {
+            "polarity": "feminine",
+            "archetype": "intense, transformative, depth-oriented sexuality",
+            "description": "Scorpio sexuality is the most intense in the zodiac — an all-or-nothing merger that encompasses power, vulnerability, and transformation. Nothing superficial satisfies Scorpio. Sex is a vehicle for profound psychological and spiritual exchange. May be prone to obsession, jealousy, or control."
+          },
+          "Sagittarius": {
+            "polarity": "masculine",
+            "archetype": "playful, exploratory, freedom-loving sexuality",
+            "description": "Sagittarius sexuality is adventurous and philosophical. Attracted to partners from different cultures or backgrounds. May resist commitment as a threat to freedom. At its best, brings joy, humor, and a spirit of exploration to intimacy. Can be blunt or tactless about desire."
+          },
+          "Capricorn": {
+            "polarity": "feminine",
+            "archetype": "controlled, ambitious, status-oriented sexuality",
+            "description": "Capricorn sexuality is restrained on the surface and strategic beneath. May be attracted to partners of higher status or authority. Takes time to reveal vulnerability. Once committed, is steady and loyal. Sexuality may be used as a vehicle for social or material ambition."
+          },
+          "Aquarius": {
+            "polarity": "masculine",
+            "archetype": "detached, intellectual, unconventional sexuality",
+            "description": "Aquarius sexuality is experimental and concept-driven. Attracted to what is unusual or taboo. May have difficulty integrating emotional depth with sexual expression — keeps an intellectual distance. Open to non-traditional relationship structures. Friendship is often the foundation for intimacy."
+          },
+          "Pisces": {
+            "polarity": "feminine",
+            "archetype": "receptive, emotional, merging-oriented sexuality",
+            "description": "Pisces sexuality seeks complete dissolution of boundaries — a spiritual and emotional merging with the partner. Highly empathic and responsive to the partner's needs, sometimes to the point of losing themselves. Fantasy and imagination are central. May confuse sexual attraction with spiritual connection."
+          }
+        }
+      },
+
+      "house_polarity": {
+        "masculine_houses": [1, 3, 5, 7, 9, 11],
+        "feminine_houses": [2, 4, 6, 8, 10, 12],
+        "note": "House polarity alternates just as sign polarity does. Odd-numbered houses are masculine (active, outward, projective); even-numbered houses are feminine (receptive, inward, containing)."
+      },
+
+      "planetary_sexual_significations": [
+        {
+          "planet": "Sun",
+          "gender": "masculine",
+          "sexual_expression": "Core identity, vitality, ego expression — what one shines as sexually",
+          "house_effect": "Indicates the life area where sexual identity is most prominently expressed",
+          "in_synastry": "The Sun person's vitality and identity activates or illuminates the partner's sexual nature in the aspected planet area"
+        },
+        {
+          "planet": "Moon",
+          "gender": "feminine",
+          "sexual_expression": "Emotional needs, nurturing style, instinctual responses",
+          "house_effect": "Emotional bonding, comfort, receptivity — where one needs to feel safe to be intimate",
+          "in_synastry": "The Moon person's emotional needs color the intimacy of the connection; receptivity and nurturing are the core dynamic"
+        },
+        {
+          "planet": "Mercury",
+          "gender": "hermaphrodite",
+          "sexual_expression": "Sexual communication, curiosity, fantasy, verbal foreplay",
+          "house_effect": "Intellectual rapport, playful talk, mental arousal — the arena where the mind ignites desire",
+          "in_synastry": "Mercury contacts determine whether two people can communicate about desire, fantasy, and needs with ease or awkwardness"
+        },
+        {
+          "planet": "Venus",
+          "gender": "feminine",
+          "sexual_expression": "Love style, sensuality, pleasure, values in relationship",
+          "house_effect": "Harmony, beauty, affection — where one gives and receives love most naturally",
+          "in_synastry": "Venus contacts indicate aesthetic and romantic compatibility; how two people enjoy and appreciate each other"
+        },
+        {
+          "planet": "Mars",
+          "gender": "masculine",
+          "sexual_expression": "Desire, assertiveness, drive, passion",
+          "house_effect": "Initiating, pursuit, energy — the arena where one takes action and asserts desire",
+          "in_synastry": "Mars contacts describe the raw sexual and physical dynamic; the tension, drive, and pursuit between two people"
+        },
+        {
+          "planet": "Jupiter",
+          "gender": "masculine",
+          "sexual_expression": "Expansiveness, optimism, adventure, abundance in love and pleasure",
+          "house_effect": "Generosity, open-mindedness, abundance — where desire expands and multiplies",
+          "in_synastry": "Jupiter contacts bring optimism and generosity to the sexual dynamic; may indicate multiple partners or an expansive approach to love"
+        },
+        {
+          "planet": "Saturn",
+          "gender": "masculine",
+          "sexual_expression": "Restriction, discipline, fear, power dynamics (associated with BDSM and authority in intimacy)",
+          "house_effect": "Commitment, control, maturity — where discipline and structure enter the erotic arena",
+          "in_synastry": "Saturn contacts can create powerful bonds through duty and commitment, or inhibit the free expression of desire through fear and restriction"
+        },
+        {
+          "planet": "Uranus",
+          "gender": "masculine",
+          "sexual_expression": "Unconventional, experimental, sudden attraction, liberation from norms",
+          "house_effect": "Kink, detachment, freedom — where one breaks sexual conventions",
+          "in_synastry": "Uranus contacts bring electricity and excitement but also erratic behavior; the attraction can be sudden, intense, and unstable"
+        },
+        {
+          "planet": "Neptune",
+          "gender": "feminine",
+          "sexual_expression": "Fantasy, idealization, merging, transcendence — the dissolution of self in the other",
+          "house_effect": "Soul-merging, illusion, spirituality — where sexuality takes on a mystical or sacrificial quality",
+          "in_synastry": "Neptune contacts can be profoundly romantic and spiritual or deeply confusing; boundaries dissolve and idealization is strong"
+        },
+        {
+          "planet": "Pluto",
+          "gender": "masculine",
+          "sexual_expression": "Intensity, power, transformation, obsession, taboo",
+          "house_effect": "Deep intimacy, power exchange, regeneration — where sex becomes transformative",
+          "in_synastry": "Pluto contacts create magnetic, often obsessive connections; power dynamics are central and the relationship transforms both parties"
+        },
+        {
+          "planet": "Chiron",
+          "gender": "hermaphrodite",
+          "sexual_expression": "Sexual wound, healing through sexuality, mentorship in intimacy, shame and its transformation",
+          "house_effect": "Sexual mentoring, shame, transformation of pain into wisdom through the body",
+          "in_synastry": "Chiron contacts bring the wound into the sexual arena — the Chiron person may trigger or heal the other's sexual wound; there is teaching and vulnerability in the dynamic"
+        }
+      ],
+
+      "venus_in_houses": [
+        {"house": 1, "effect": "Addicted to flirting. Danger of seduction if afflicted. Often delays marriage.", "notes": "The native leads with charm and attractiveness; the self is experienced as lovable and seductive. If Venus is afflicted in the 1st, this can manifest as using beauty or attraction manipulatively or being led astray by vanity."},
+        {"house": 2, "effect": "May marry for money, or marry a rich partner after delay. Partner not happy because of native's neglect, jealousy or exacting demands.", "notes": "Love and money are deeply intertwined. The native may value a partner for their material resources or find that love comes with financial conditions. The partner may feel used or undervalued."},
+        {"house": 3, "effect": "Danger of entanglements and seduction if afflicted, but sometimes gives monastic tastes. Love affairs on a voyage. Marriage or union abroad or while travelling.", "notes": "Love is connected to communication, local travel, and intellectual rapport. Affairs may begin through correspondence or short journeys. If afflicted, can indicate seduction through charm of words."},
+        {"house": 4, "effect": "Unstable love affairs. Danger of seduction and adultery. Loss of position through a love affair. Strange events in love and marriage. Unreturned affection.", "notes": "Love affairs are often complicated by home and family dynamics. There may be a pattern of seeking love in private or secret. Affection may be offered without return."},
+        {"house": 5, "effect": "Inclined to be jealous and self-indulgent. Precocious and dangerous love affairs. Fortunate marriage.", "notes": "Venus in its natural house domain — creative love, romance, and pleasure are central. The native loves love itself. Jealousy can arise from the intensity of romantic feeling. Marriage is ultimately fortunate."},
+        {"house": 6, "effect": "Many troubles in love. Attachments to inferiors. A partner of low birth or social position. Unhappy marriage. Danger of impotence or venereal diseases.", "notes": "Love is complicated by matters of health, service, or social inequality. The native may be attracted to those they can help or serve, or to those in positions beneath their own. Health concerns enter the romantic sphere."},
+        {"house": 7, "effect": "Native attracted to loose women. Marriage sometimes delayed and sometimes early, but if in Scorpio or Capricorn, an irregular union may be formed. More than one marriage.", "notes": "Venus in the house of partnership is strong for relationship but can indicate an idealized or unrealistic view of the partner. Multiple significant relationships are possible."},
+        {"house": 8, "effect": "Exacting affections. Danger of troubles in love and seduction. Loss of property through women. Marriage may be delayed, may bring financial gain, followed by death of partner, or separation and divorce. A love affair or marriage may be broken by revival of a past scandal.", "notes": "Love is intense, complicated, and transformative. Financial and death themes intersect with romance. The native may inherit through a partner or lose assets through love."},
+        {"house": 9, "effect": "Strange or secret love affairs. Disappointment in love may cause a voyage. Marriage delayed or denied. Marriage abroad, or to a foreigner or traveller. Benefits through relatives by marriage.", "notes": "Love has a philosophical or foreign-culture dimension. The native may idealize love as a concept and be disappointed by its reality. Partners from abroad or different cultural backgrounds are favored."},
+        {"house": 10, "effect": "Rich and happy marriage, often to a social superior. Profession and career benefit through marriage.", "notes": "Venus in the public arena — the native's love life is often visible and brings status. Marriage to someone of higher standing brings advancement. The partner enhances the native's reputation."},
+        {"house": 11, "effect": "Happy love affairs and marriage. Greater happiness in youth than in age. May cohabit with a woman with children.", "notes": "Love is connected to friendship and social networks. The native meets partners through groups or community. Love is generally fortunate, though may diminish in later years."},
+        {"house": 12, "effect": "Entanglement with loose women, and dangerous adulteries. Trouble, enmity, betrayal in love and marriage. Liable to venereal diseases. Danger of death or imprisonment through attachments.", "notes": "Venus in the house of hidden things — love affairs are kept secret, often illicit. The native may sacrifice much for love. Betrayal and sorrow are recurring themes in romantic life."}
+      ],
+
+      "ruler_of_7th_in_houses": [
+        {"ruler_in_house": 1, "effect": "Great friendship with and influence over women. They will cause trouble in the end especially if the lord of the fourth afflicts the significators. If afflicted, discord and strife in marriage. Death of the partner.", "notes": "The partner's energy is strongly identified with the native's own self — the partner feels like an extension of the native or is heavily influenced by them."},
+        {"ruler_in_house": 2, "effect": "Money through marriage, or marriage for money. If afflicted, the wife or husband wastes or steals the native's money. Native outlives partner.", "notes": "Financial themes dominate the partnership. Marriage is practically motivated. The native tends to outlive the spouse."},
+        {"ruler_in_house": 3, "effect": "Marriage to a relative, which will be happy or the reverse according to aspects received. May indicate misconduct of the partner with native's brother or sister.", "notes": "The partner is found in the local environment or family circle. There may be complications involving siblings or neighbors."},
+        {"ruler_in_house": 4, "effect": "Benefit and inheritance through women. Partner of native's race or lineage. Contentions on account of birth, parentage, or inheritance if afflicting ruler of the ascendant.", "notes": "The partner is deeply connected to home and family themes. Inheritance and property are tied to the marriage."},
+        {"ruler_in_house": 5, "effect": "Love match with a young, pleasant, cheerful, and pleasure-loving partner, but if afflicted, an unfaithful one. Injuries and loss through children.", "notes": "Marriage begins as a romance. The partner is youthful and pleasure-oriented. Children bring complications if the ruler is afflicted."},
+        {"ruler_in_house": 6, "effect": "Partner of low birth or of blemished reputation, a servant, or an invalid.", "notes": "The partner may come from humble origins or the native meets them through work or service. Health issues may be significant in the partnership."},
+        {"ruler_in_house": 7, "effect": "Honourable and worthy partner of good family will not love the native, will cause trouble through affairs. If afflicted, sorrow and trouble through marriage, and also from loose women.", "notes": "The partner has status and integrity but the relationship is strained. When afflicted, the partner's conduct causes the native grief."},
+        {"ruler_in_house": 8, "effect": "Partner with money, who benefits by the death of others. If afflicted, extravagant and wasteful partner.", "notes": "The partner has inherited wealth or deals in legacy and death. Transformation and shared resources dominate the partnership."},
+        {"ruler_in_house": 9, "effect": "Benefit or loss and trouble through partner's relatives, according to aspects received. Foreign partner.", "notes": "The partner comes from abroad or a different culture. The partner's extended family plays a significant role in the marriage."},
+        {"ruler_in_house": 10, "effect": "Partner of high birth or position. If afflicted, loss or trouble in the profession through marriage.", "notes": "The partner has status and is publicly visible. Marriage enhances or (if afflicted) damages the native's career."},
+        {"ruler_in_house": 11, "effect": "Many friendships through marriage. Happy marriage to a widow with children. If afflicted, loss of friends, misconduct of partner with native's friends. If Saturn is in aspect, marriage will be one of friendship — almost platonic.", "notes": "Marriage is grounded in friendship and shared social life. The partner may have children from a prior relationship. Platonic undertones may exist if Saturn is involved."},
+        {"ruler_in_house": 12, "effect": "Enmity and dissension with the partner, who will be of obscure birth. If well aspected, marriage to a doctor, nurse, or person connected with an institution.", "notes": "Hidden tensions and private difficulties characterize the marriage. The partner may work in healing or institutional settings. Secrets are likely."}
+      ],
+
+      "marriage_benefit_or_loss_rules": [
+        {"id": 217, "rule": "Malefics very strong in 7th = riches by marriage, but after trouble and scandal."},
+        {"id": 218, "rule": "Ruler of 2nd in Aries/Scorpio/Capricorn/Aquarius in 7th = wife or mistress robs and cheats, unless rulers of Asc and 7th in good aspect."},
+        {"id": 219, "rule": "8th house or its ruler afflicted = lose estate by wife's death."},
+        {"id": 220, "rule": "Venus in 2nd = marriage for money."},
+        {"id": 221, "rule": "Venus in 2nd afflicted by malefic = loss by marriage or through wife."},
+        {"id": 222, "rule": "Venus in 10th = profit or advantage through marriage."},
+        {"id": 223, "rule": "Venus and Jupiter in 7th in Taurus/Cancer aspecting Moon, and Caput with them or Mercury = great wealth through wives."},
+        {"id": 224, "rule": "Venus and Jupiter in 12th = little financial gain through wife."},
+        {"id": 225, "rule": "Venus square or opposition Moon = loss by love and marriage."}
+      ],
+
+      "agreement_in_marriage_rules": [
+        {"id": 226, "rule": "Benefics good aspect Moon = love and harmony. Bad aspect = moderate agreement. Malefics good aspect Moon = moderate agreement but disagreement in particulars. Bad aspect = continual quarrels."},
+        {"id": 227, "rule": "Benefics good aspect ruler of 7th = harmony."},
+        {"id": 228, "rule": "Moon good aspect benefics in 7th, or ruler of 7th = happiness. If afflicted by malefics in 7th = evil through marriage."},
+        {"id": 229, "rule": "Moon or ruler of Asc bad aspect ruler of 7th, especially angular cardinal = discord."},
+        {"id": 230, "rule": "Moon ruling 7th in 8th, decreasing = no great happiness."},
+        {"id": 231, "rule": "Sun and Moon in Gemini/Virgo/Libra/Sagittarius/Aquarius, good aspect each other and Venus/Jupiter = love and harmony. If afflicted with each other and Mars/Saturn/Uranus = perpetual disagreement."},
+        {"id": 232, "rule": "Sun and Moon afflict each other, and malefic afflicts either or both = continual disagreement."},
+        {"id": 233, "rule": "Malefic in 7th = no peace with wives or sweethearts, continual quarrels."},
+        {"id": 234, "rule": "Uranus in 7th = separation or divorce. If afflicted by Mars, violence."},
+        {"id": 235, "rule": "Caput in 7th = happiness and agreement. Cauda = jealousy, discontent, strife."}
+      ],
+
+      "trouble_through_love_and_marriage_rules": [
+        {"id": 114, "rule": "Marriage hindered by malefics; unnatural matters hindered by benefics (Ptolemy)."},
+        {"id": 115, "rule": "In woman's chart, Sun afflicted by Uranus = elopement or seduction or prevents marriage. If Mars also afflicts Moon or Venus, seduction threatened."},
+        {"id": 116, "rule": "Venus powerful but in sign or exaltation of malefic = inconveniences from unlawful loves."},
+        {"id": 117, "rule": "Venus badly placed and afflicted by weak or unfortunate Mars = world of mischief and troubles by love."}
+      ],
+
+      "influences_delaying_or_preventing_marriage": [
+        {"id": 142, "rule": "Woman: Mars in 5th delays marriage. If Saturn afflicts Sun, no marriage unless Jupiter in 7th or two planets in Cancer/Scorpio/Pisces."},
+        {"id": 143, "rule": "Saturn ruling 7th rarely marries before 30 unless Jupiter or Venus in Asc or good aspect Moon."},
+        {"id": 144, "rule": "Saturn strong in 1st/5th/7th/11th in barren sign = single life."},
+        {"id": 145, "rule": "Venus and Moon square or opposition Saturn = single life, little desire."},
+        {"id": 146, "rule": "Men: Moon afflicted by Saturn = single. Women: Sun conjunct planet or Sun afflicted in Taurus = single."},
+        {"id": 147, "rule": "Moon in Libra/Capricorn/Aquarius conjunct Saturn, or in 7th/12th afflicted = single."},
+        {"id": 148, "rule": "Saturn or Mars combust afflicting Moon, Venus, ruler of 7th = no interest in marriage or children."},
+        {"id": 149, "rule": "Venus, Moon, ruler of Asc, significators in Gemini/Leo/Virgo, combust, cadent, retrograde = single, aversion."}
+      ],
+
+      "influences_favouring_marriage": [
+        {"id": 154, "rule": "Moon or ruler of Asc in reception with ruler of 7th; or Moon passes from aspect of ruler of 7th to aspect of ruler of Asc."},
+        {"id": 155, "rule": "Ruler of Asc applying good aspect to ruler of 7th or in reception; or Venus or Moon in reception or good aspect with ruler of 7th, Sun, or Mars = desire for marriage."},
+        {"id": 156, "rule": "Moon, Venus, 7th cusp, ruler of 7th in Cancer/Scorpio/Pisces = marriage and many children if ruler of 5th agrees."},
+        {"id": 157, "rule": "Rulers of Asc and 7th in favorable aspect, especially from Cancer/Scorpio/Pisces = marriage."},
+        {"id": 158, "rule": "Sun, Moon, Venus, Jupiter in good aspect with 7th cusp = marriage."}
+      ],
+
+      "plural_marriages_rules": [
+        {"id": 162, "rule": "Number of wives = number of planets in same sign as Moon that receive Moon's application. If none, number of planets having dignities in that sign and in close aspect."},
+        {"id": 163, "rule": "Woman: number of husbands = number of planets in same sign as Sun conjunct it. If none, number of planets aspecting Sun and dignified in Sun's sign."},
+        {"id": 164, "rule": "Count planets direct, free from Sun's conjunction, between midheaven and Venus in order of signs = number of wives. Retrograde or combust not counted unless in own sign or exaltation."},
+        {"id": 165, "rule": "Weak significators = lovers or mistresses or broken engagements. Moon applying to planet in mutable sign = two wives. Moon in fruitful sign applying to planet in fruitful or double-bodied = three wives. If 7th cusp and ruler in mutable or fruitful, triple marriage strengthened."}
+      ],
+
+      "details_concerning_partner": {
+        "appearance": [
+          {"id": 177, "rule": "Significators in signs of pulchritude (Gemini, Virgo, Libra, Sagittarius) = partner neat or pleasant. In signs of deformity (Aries, Taurus, Cancer, Leo, Capricorn) = ugly, if badly placed or afflicted."},
+          {"id": 178, "rule": "Saturn afflicting partner's significator = deformity or ugliness, increased if combust."},
+          {"id": 179, "rule": "Fixed stars of Saturn nature on 7th cusp, and Saturn ruler of 7th square or opposition Moon = plain, slovenly wife."},
+          {"id": 180, "rule": "Moon aspecting Jupiter, Venus, or 7th cusp improves wife's appearance."}
+        ],
+        "age": [
+          {"id": 182, "rule": "Venus conjunct Saturn in his own terms, or Venus aspect Saturn = marriage to old woman or senior."},
+          {"id": 183, "rule": "Saturn and Mars in 7th = partner considerably senior."}
+        ],
+        "character_and_birth": [
+          {"id": 184, "rule": "Women with Asc, Moon, Mars, Venus, Mercury in Gemini/Sagittarius/Pisces = evil qualities."},
+          {"id": 185, "rule": "Mercury, Venus, Jupiter, Saturn all conjunct = dull, laborious, industrious partner."},
+          {"id": 186, "rule": "Moon decreasing, conjunct Mars in cardinal sign = wife never loves native, loves another."},
+          {"id": 187, "rule": "Moon afflicted by Mars = wife difficult to control, loose conduct. If Mars in Cancer/Scorpio/Pisces, addicted to drink."}
+        ],
+        "health": [
+          {"id": 202, "rule": "Moon in 4th and Venus with Saturn in 10th = wife barren due to age or defect."},
+          {"id": 203, "rule": "Mercury in 7th afflicted by Mars or Uranus = nervous or mentally afflicted partner."},
+          {"id": 204, "rule": "Venus with Saturn in 7th = impotent or sexually weak partner."}
+        ],
+        "previously_married": [
+          {"id": 205, "rule": "Woman: Saturn in 7th aspect Mars = marry widower."},
+          {"id": 206, "rule": "Woman: Saturn in 7th good aspect Sun = widower. If Mars also aspects Saturn, he has family by previous wife."}
+        ],
+        "nationality": [
+          {"id": 208, "rule": "Direction of partner: Aries/Leo/Sagittarius = East; Taurus/Virgo/Capricorn = South; Gemini/Libra/Aquarius = West; Cancer/Scorpio/Pisces = North."},
+          {"id": 209, "rule": "If sign on 7th cusp and sign containing its ruler are different triplicity from rising sign = marries stranger."},
+          {"id": 210, "rule": "Venus and ruler of 7th in same triplicity and angular = neighbour or relative; succedent = same country distant; cadent = foreigner."}
+        ]
+      },
+
+      "surviving_partner_rules": [
+        {"id": 245, "rule": "Years of married life = degrees between partner's significator and next malefic aspect by direction."},
+        {"id": 246, "rule": "Single marriage, Moon conjoined one planet: if Moon stronger than planet, wife dies first; if planet stronger, native dies first."},
+        {"id": 247, "rule": "If ruler of Asc stronger than ruler of 7th, native survives partner. If weaker, partner survives."},
+        {"id": 248, "rule": "Native survives partner whose significator is afflicted by malefics."}
+      ]
+    },
+
+    "deity_asteroids": [
+      {"number": 588, "name": "ACHILLES", "keywords": ["warrior", "strength", "vulnerability", "Achilles' heel", "rage", "pride", "tragic heroism"], "mythology": "Greek hero of the Trojan War — greatest warrior but undone by the one vulnerability (his heel). Represents the pattern of supreme strength with a single fatal weakness."},
+      {"number": 1996, "name": "ADAM", "keywords": ["first man", "primal innocence", "beginnings", "temptation", "the fall", "masculinity"], "mythology": "Hebrew/Abrahamic — the first human, made from earth. Represents primal beginnings, masculine identity, and the descent from innocence."},
+      {"number": 145, "name": "ADIONA", "keywords": ["safe passage", "journeys", "harbors", "protection"], "mythology": "Roman goddess of safe return from journeys. Protective energy for travel and transition."},
+      {"number": 2101, "name": "ADONIS", "keywords": ["divine beauty", "youth", "desire", "dying and reborn god"], "mythology": "Greek/Phoenician — beloved of Aphrodite, killed by a boar, reborn each spring. Represents irresistible beauty, mortality, and cyclical renewal."},
+      {"number": 1027, "name": "AESCULAPIA", "keywords": ["healing", "medicine", "physician's art", "wellness"], "mythology": "Roman form of Asclepius — god of medicine and healing. In the chart indicates areas of healing capacity or chronic health themes."},
+      {"number": 4161, "name": "AMASIS", "keywords": ["Egyptian pharaoh", "legacy", "building projects", "diplomacy"], "mythology": "Egyptian pharaoh of the 26th Dynasty, known for diplomacy with Greece and building projects."},
+      {"number": 5010, "name": "AMENEMHET", "keywords": ["Egyptian pharaoh", "dynasty", "founder", "establishing order"], "mythology": "Egyptian pharaoh who established a new dynasty through political consolidation."},
+      {"number": 193, "name": "AMBROSIA", "keywords": ["food of the gods", "immortality", "divine nectar", "bliss"], "mythology": "Greek — the food or drink of the gods that confers immortality. Represents divine nourishment, transcendent pleasure, and that which sustains beyond ordinary limits."},
+      {"number": 1221, "name": "AMOR", "keywords": ["pure love", "desire", "love at first sight", "heart's yearning"], "mythology": "Roman equivalent of Eros — pure, idealized romantic love. Amor in the chart indicates where and how one loves most completely."},
+      {"number": 29, "name": "AMPHITRITE", "keywords": ["sea goddess", "hidden depths", "queenly power"], "mythology": "Greek — queen of the sea, wife of Poseidon. Represents the deep feminine power of oceanic consciousness."},
+      {"number": 3554, "name": "AMUN", "keywords": ["the hidden one", "creator god", "unseen force"], "mythology": "Egyptian — 'the hidden one,' the supreme creator god whose true nature cannot be known. Represents invisible power and creative force behind all things."},
+      {"number": 965, "name": "ANGELICA", "keywords": ["angelic", "mercy", "healing", "virtuous savior"], "mythology": "From medieval European tradition — the angelic helper, pure and virtuous. Represents divine mercy and the capacity to rescue or inspire."},
+      {"number": 1912, "name": "ANUBIS", "keywords": ["afterlife", "guide of souls", "embalming", "justice"], "mythology": "Egyptian god of the dead and mummification — the jackal-headed guide of souls through the underworld. Weigher of hearts at the final judgment."},
+      {"number": 1388, "name": "APHRODITE", "keywords": ["love", "beauty", "pleasure", "attraction"], "mythology": "Greek goddess of love, beauty, pleasure, and procreation. Born from sea-foam, irresistible to gods and mortals. Represents pure Venusian archetype."},
+      {"number": 1862, "name": "APOLLO", "keywords": ["sun", "light", "reason", "prophecy", "music", "healing"], "mythology": "Greek — god of the sun, music, poetry, art, oracles, truth, archery, plague, healing, and more. Represents solar clarity, artistic perfection, and prophetic vision."},
+      {"number": 6123, "name": "ARISTOTLE", "keywords": ["philosophy", "logic", "observation", "mentorship"], "mythology": "Greek philosopher — student of Plato, teacher of Alexander the Great. Father of logic and empirical observation."},
+      {"number": 105, "name": "ARTEMIS", "keywords": ["moon", "hunt", "wilderness", "independence", "protector"], "mythology": "Greek — twin of Apollo, goddess of the moon, hunt, and wilderness. Represents fierce independence, the untamed feminine, and protection of the vulnerable."},
+      {"number": 4581, "name": "ASCLEPIUS", "keywords": ["healing", "serpent", "resurrection", "medicine"], "mythology": "Greek god of medicine — son of Apollo. His rod with serpent is still the symbol of medicine. Represents healing arts, the physician's wisdom, and resurrection of the ill."},
+      {"number": 2174, "name": "ASMODEUS", "keywords": ["demon of lust", "jealousy", "destructive desires"], "mythology": "Jewish/Islamic — demon of lust, jealousy, and destructive passion. Represents the shadow side of desire and possessive love."},
+      {"number": 673, "name": "ASTARTE", "keywords": ["love", "war", "fertility", "powerful feminine"], "mythology": "Phoenician/Semitic goddess combining love and war — equivalent to Ishtar and Aphrodite. Represents the integrated feminine that is both erotic and fierce."},
+      {"number": 5, "name": "ASTRAEA", "keywords": ["justice", "innocence", "purity", "idealism", "lost paradise"], "mythology": "Greek — goddess of justice and innocence, last of the Titans to live among humans. When she left, the Golden Age ended. Represents idealism, justice, and mourning for what has been lost."},
+      {"number": 881, "name": "ATHENA", "keywords": ["wisdom", "strategy", "just warfare", "crafts", "reason"], "mythology": "Greek — born fully armored from Zeus's head. Goddess of wisdom, war strategy, and crafts. Represents rational intelligence, strategic thinking, and civilized arts."},
+      {"number": 2063, "name": "BACCHUS", "keywords": ["ecstasy", "wine", "liberation", "ritual madness", "theater"], "mythology": "Roman equivalent of Dionysus. Represents intoxication, liberation from social constraints, ritual madness, and the ecstatic arts."},
+      {"number": 28, "name": "BELLONA", "keywords": ["war", "bloodshed", "battlefield", "chaos"], "mythology": "Roman goddess of war — companion to Mars. Represents the uncontrolled, destructive aspect of war and conflict."},
+      {"number": 101955, "name": "BENNU", "keywords": ["rebirth", "phoenix", "creation", "cyclical time"], "mythology": "Egyptian — the Bennu bird, prototype for the Greek phoenix. Sacred to Ra and Osiris. Represents cyclical time, destruction followed by rebirth, and the creative spark."},
+      {"number": 450, "name": "BRIGITTA", "keywords": ["fire", "inspiration", "healing", "smithcraft", "poetry"], "mythology": "Celtic goddess Brigid — triple goddess of poetry, healing, and smithcraft. Represents inspired creativity, healing arts, and the sacred fire."},
+      {"number": 18458, "name": "CAESAR", "keywords": ["emperor", "power", "authority", "ambition", "legacy"], "mythology": "Julius Caesar — Roman general and dictator whose name became a title. Represents political ambition, the rise and fall of powerful individuals, and historical legacy."},
+      {"number": 22, "name": "CALLIOPE", "keywords": ["epic poetry", "eloquence", "inspired speech"], "mythology": "Greek Muse of epic poetry — chief of the Muses. Represents the highest literary inspiration and heroic narrative."},
+      {"number": 2542, "name": "CALPURNIA", "keywords": ["dreams", "premonitions", "loyalty"], "mythology": "Caesar's wife, who dreamed of his assassination and begged him not to attend the Senate. Represents prophetic dreams, loyal partnership, and unheeded warnings."},
+      {"number": 1, "name": "CERES", "keywords": ["nurturing", "motherhood", "loss", "grief", "agriculture"], "mythology": "Roman equivalent of Demeter. Goddess of the harvest, whose grief at Persephone's abduction created winter. Represents the mother archetype, nurturing, grief at separation, and seasonal cycles."},
+      {"number": 19521, "name": "CHAOS", "keywords": ["void", "primordial state", "formless potential"], "mythology": "Greek — the primordial void before creation. Not disorder but the formless state from which all things emerge. Represents creative potential, the unmanifest, and beginnings before form."},
+      {"number": 4412, "name": "CHEPHREN", "keywords": ["Egyptian pharaoh", "pyramid builder", "monument", "legacy"], "mythology": "Egyptian pharaoh who built the second pyramid of Giza and commissioned the Great Sphinx."},
+      {"number": 34, "name": "CIRCE", "keywords": ["sorceress", "enchantment", "transformation", "powerful feminine magic"], "mythology": "Greek — daughter of Helios, powerful sorceress who transformed Odysseus's men into pigs. Represents magical power, the femme fatale, and transformation through enchantment."},
+      {"number": 763, "name": "CUPIDO", "keywords": ["erotic love", "desire", "spark", "attraction"], "mythology": "Roman god of love — equivalent to Eros. The arrow that pierces and ignites desire. In Uranian astrology also represents society, family, and artistic cohesion."},
+      {"number": 7209, "name": "CYRUS", "keywords": ["emperor", "tolerance", "liberator", "wise leadership"], "mythology": "Cyrus the Great — Persian emperor who freed the Jews from Babylonian captivity and issued the first declaration of human rights. Represents enlightened leadership and tolerance."},
+      {"number": 1108, "name": "DEMETER", "keywords": ["nurture", "mother", "grief", "seasons"], "mythology": "Greek goddess of the harvest and mother of Persephone. Her grief at Persephone's abduction by Hades created the seasons."},
+      {"number": 157, "name": "DEJANIRA", "keywords": ["unintended destruction", "jealousy", "poisoned gift"], "mythology": "Greek — wife of Hercules who unwittingly gave him a poisoned cloak, causing his death. Represents the destructive consequences of jealousy and the tragedy of unintended harm."},
+      {"number": 78, "name": "DIANA", "keywords": ["hunt", "moon", "independence", "protector", "wild nature"], "mythology": "Roman equivalent of Artemis. Goddess of the hunt and moon, protector of women and childbirth. Represents wild feminine independence."},
+      {"number": 106, "name": "DIONE", "keywords": ["divine feminine", "foundation", "source"], "mythology": "Greek — titan goddess and mother of Aphrodite in some traditions. Represents the foundational divine feminine."},
+      {"number": 3671, "name": "DIONYSUS", "keywords": ["ecstasy", "wine", "liberation", "chaos", "theater"], "mythology": "Greek god of wine, ecstasy, theater, and ritual madness. Represents liberation from rational constraints and transformative intoxication."},
+      {"number": 471143, "name": "DZIEWANNA", "keywords": ["wild nature", "hunt", "independence"], "mythology": "Slavic goddess of the hunt and wild nature — equivalent to Diana/Artemis."},
+      {"number": 4415, "name": "ECHNATON", "keywords": ["heretic pharaoh", "monotheism", "radical change", "artistic revolution"], "mythology": "Akhenaten — Egyptian pharaoh who attempted to convert Egypt to monotheistic worship of the Aten (solar disk). Represents radical religious and artistic revolution."},
+      {"number": 130, "name": "ELEKTRA", "keywords": ["father devotion", "revenge", "familial trauma"], "mythology": "Greek — daughter of Agamemnon who orchestrated her brother Orestes to avenge their father's murder. Represents filial devotion, the Electra complex, and family-driven vengeance."},
+      {"number": 62, "name": "ERATO", "keywords": ["love poetry", "lyrical", "erotic verse"], "mythology": "Greek Muse of love poetry and lyric verse."},
+      {"number": 52, "name": "EUROPA", "keywords": ["abduction", "civilization", "crossing boundaries"], "mythology": "Greek — Phoenician princess abducted by Zeus in the form of a bull; mother of Minos. Represents crossing of thresholds, abduction themes, and the origins of European civilization."},
+      {"number": 894, "name": "ERDA", "keywords": ["earth", "prophecy", "nature's wisdom"], "mythology": "Germanic earth goddess — equivalent to Gaia. Represents primordial earth wisdom and prophetic knowledge from the land itself."},
+      {"number": 136199, "name": "ERIS", "keywords": ["discord", "strife", "chaos", "awakening", "truth-telling"], "mythology": "Greek goddess of discord — whose golden apple triggered the Trojan War. Modern interpretation emphasizes her as truth-teller who disrupts comfortable illusions."},
+      {"number": 433, "name": "EROS", "keywords": ["primal desire", "creative force", "passion", "attraction"], "mythology": "Greek — primordial god of love and desire, later son of Aphrodite. Represents the life force of desire, creative eros, and the pull toward union."},
+      {"number": 27, "name": "EUTERPE", "keywords": ["music", "joy", "delight"], "mythology": "Greek Muse of music and lyric poetry."},
+      {"number": 5261, "name": "EUREKA", "keywords": ["discovery", "insight", "breakthrough"], "mythology": "Named after Archimedes' famous exclamation — represents the moment of sudden insight and discovery."},
+      {"number": 164, "name": "EVA", "keywords": ["first woman", "curiosity", "temptation", "mother of all living"], "mythology": "Hebrew/Abrahamic — the first woman, whose curiosity led to the eating of the forbidden fruit. Represents feminine initiating force, curiosity, and the fall into knowledge."},
+      {"number": 9499, "name": "EXCALIBUR", "keywords": ["rightful sovereignty", "divine right", "power with responsibility"], "mythology": "Arthurian — the sword in the stone that could only be drawn by the rightful king. Represents legitimate authority, the burden of power, and the divine right to lead."},
+      {"number": 408, "name": "FAMA", "keywords": ["rumor", "gossip", "reputation", "fame"], "mythology": "Roman personification of rumor and fame — equivalent to Greek Pheme. Represents the power of reputation, what spreads through a community, and the dangers of gossip."},
+      {"number": 8, "name": "FLORA", "keywords": ["flowers", "spring", "fertility", "blossoming"], "mythology": "Roman goddess of flowers and spring — festivals in her honor (Floralia) celebrated fertility and sensual pleasure."},
+      {"number": 19, "name": "FORTUNA", "keywords": ["luck", "chance", "wheel of fortune", "prosperity"], "mythology": "Roman goddess of fortune and luck. Her wheel spins constantly — raising some up, casting others down. Represents fate, chance, and the turning of circumstances."},
+      {"number": 76, "name": "FREIA", "keywords": ["love", "beauty", "war", "magic", "independent feminine"], "mythology": "Norse — goddess of love, beauty, war, and magic. She weeps tears of gold for her absent husband Odr. Represents the full-spectrum feminine — lover, warrior, and sorceress."},
+      {"number": 77, "name": "FRIGGA", "keywords": ["marriage", "prophecy", "destiny", "mother"], "mythology": "Norse — chief goddess, wife of Odin, mother of Baldr. She knows all destinies but speaks none. Represents the wise mother, marital commitment, and silent omniscience."},
+      {"number": 355, "name": "GABRIELLA", "keywords": ["divine messages", "annunciation", "communication"], "mythology": "Named for the archangel Gabriel — divine messenger who announced the Annunciation. Represents sacred communication and divine transmission."},
+      {"number": 1184, "name": "GAEA", "keywords": ["earth", "primal mother", "nature"], "mythology": "Greek — primordial earth goddess, mother of the Titans and all life. Represents the living earth, primal maternal power, and ecological consciousness."},
+      {"number": 2415, "name": "GANESH", "keywords": ["remover of obstacles", "wisdom", "beginnings", "patron of arts"], "mythology": "Hindu — elephant-headed son of Shiva and Parvati. Invoked at the beginning of all endeavors. Represents the clearing of obstacles, practical wisdom, and auspicious beginnings."},
+      {"number": 1237, "name": "GENEVIEVE", "keywords": ["prayer", "piety", "protection", "faith"], "mythology": "Patron saint of Paris — a shepherd girl whose prayer is said to have saved Paris from Attila the Hun. Represents humble faith with powerful protective results."},
+      {"number": 1812, "name": "GILGAMESH", "keywords": ["heroic quest", "immortality", "friendship", "mortality"], "mythology": "Sumerian/Babylonian — one of the oldest epic heroes. His quest for immortality after the death of his beloved friend Enkidu represents the search for meaning in the face of mortality."},
+      {"number": 2483, "name": "GUINEVERE", "keywords": ["love", "beauty", "betrayal", "desire vs duty"], "mythology": "Arthurian — Queen Guinevere, wife of King Arthur and lover of Lancelot. Represents the tension between devoted love and moral duty, and the betrayal that destroys an ideal."},
+      {"number": 40, "name": "HARMONIA", "keywords": ["harmony", "concord", "balance"], "mythology": "Greek — goddess of harmony and concord, daughter of Ares and Aphrodite. Represents the harmonizing of opposing forces into unity."},
+      {"number": 2340, "name": "HATHOR", "keywords": ["love", "music", "joy", "motherhood"], "mythology": "Egyptian — goddess of love, beauty, music, and motherhood. Often depicted as a cow or woman with cow horns. Represents sensory pleasure, maternal love, and the arts."},
+      {"number": 2436, "name": "HATSHEPSUT", "keywords": ["female pharaoh", "legacy", "building", "authority"], "mythology": "Egyptian female pharaoh who ruled as if male, commissioning numerous building projects. Represents feminine authority claiming its rightful place."},
+      {"number": 136108, "name": "HAUMEA", "keywords": ["fertility", "childbirth", "manifestation", "indigenous wisdom"], "mythology": "Hawaiian goddess of fertility and childbirth — said to have given birth to the Hawaiian islands. Represents creative manifestation, abundance, and indigenous earth wisdom."},
+      {"number": "H41", "name": "HADES", "type": "Uranian Planet", "keywords": ["underworld", "subconscious", "hidden truths", "transformation", "past", "decay"], "uranian_notes": "One of the eight hypothetical Uranian planets of the Hamburg School. Represents the subconscious, the past, archaeology, trauma, hidden matter, and decay. Also used as a deity asteroid representing the Greek god of the underworld."},
+      {"number": 6, "name": "HEBE", "keywords": ["youth", "cupbearer", "vitality"], "mythology": "Greek — goddess of youth, cupbearer to the gods. Represents eternal youthfulness, service to the divine, and the vitality of beginnings."},
+      {"number": 100, "name": "HEKATE", "keywords": ["crossroads", "magic", "witchcraft", "guardian of thresholds"], "mythology": "Greek — triple goddess of the crossroads, torchbearer, guide of souls, and patron of witchcraft. Represents liminal spaces, the choices that change everything, and magical power."},
+      {"number": 2212, "name": "HEPHAISTOS", "keywords": ["blacksmith", "craftsmanship", "fire", "creativity from hardship"], "mythology": "Greek — lame god of the forge, rejected by his mother Hera but master craftsman. Represents the creative power that comes from being cast out, and genius born from limitation."},
+      {"number": 103, "name": "HERA", "keywords": ["marriage", "commitment", "jealousy", "power dynamics"], "mythology": "Greek — queen of the gods, wife of Zeus. Endlessly betrayed, fiercely retaliatory. Represents marital commitment, the wound of infidelity, and power dynamics in partnership."},
+      {"number": 5143, "name": "HERCULES", "keywords": ["strength", "labors", "hero", "overcoming challenges"], "mythology": "Greek — greatest of heroes, accomplished the twelve labors. Represents superhuman strength, perseverance through impossible challenges, and redemption through service."},
+      {"number": 69230, "name": "HERMES", "keywords": ["messenger", "communication", "travel", "cunning", "guide of souls"], "mythology": "Greek — messenger of the gods, god of travelers, thieves, and the guide of souls to the underworld. Represents quick intelligence, boundary-crossing, and communication between realms."},
+      {"number": 46, "name": "HESTIA", "keywords": ["hearth", "home", "sacred flame", "focus"], "mythology": "Greek — goddess of the hearth and sacred fire. The most modest of the Olympians, she gave up her seat to Dionysus. Represents inner focus, devotion to the center, and the sacred domestic."},
+      {"number": 10295, "name": "HIPPOLYTA", "keywords": ["Amazon queen", "warrior", "powerful feminine"], "mythology": "Greek — queen of the Amazons, whose girdle Hercules was tasked to obtain. Represents fierce feminine warrior power and matriarchal authority."},
+      {"number": 2938, "name": "HOPI", "keywords": ["peace", "prophecy", "balance with nature"], "mythology": "Named for the Hopi people of the American Southwest — known for their prophecies and commitment to peace and sacred balance with the earth."},
+      {"number": 1924, "name": "HORUS", "keywords": ["kingship", "sky", "rightful heir", "conscious mind"], "mythology": "Egyptian — falcon-headed sky god, son of Isis and Osiris. The living king was Horus incarnate. Represents legitimate authority, the conscious solar mind, and new life emerging from death."},
+      {"number": 2435, "name": "HOREMHEB", "keywords": ["restorer of order", "military leader", "tradition"], "mythology": "Egyptian pharaoh who restored traditional order after the religious revolution of Akhenaten."},
+      {"number": 10, "name": "HYGEIA", "keywords": ["health", "cleanliness", "preventive medicine"], "mythology": "Greek — daughter of Asclepius, goddess of health and hygiene. Represents preventive care, cleanliness, and the maintenance of wellness."},
+      {"number": 14827, "name": "HYPNOS", "keywords": ["sleep", "dreams", "unconscious", "rest"], "mythology": "Greek — god of sleep and twin of Thanatos (Death). Represents altered states, dreams, the unconscious, and necessary rest."},
+      {"number": 1566, "name": "ICARUS", "keywords": ["hubris", "ambition", "the fall", "warning"], "mythology": "Greek — son of Daedalus who flew too close to the sun with wax wings. Represents the danger of overreaching, the exhilaration and tragedy of ambition."},
+      {"number": 1813, "name": "IMHOTEP", "keywords": ["polymath", "healer", "sage", "architect"], "mythology": "Egyptian — chancellor to the pharaoh, architect of the Step Pyramid, and physician. Later deified as a god of medicine. Represents the integration of art, science, healing, and wisdom."},
+      {"number": 7, "name": "IRIS", "keywords": ["rainbow", "messenger", "connection"], "mythology": "Greek — goddess of the rainbow, messenger of the gods between heaven and earth. Represents communication across realms, hope, and the bridge between worlds."},
+      {"number": 14, "name": "IRENE", "keywords": ["peace", "tranquility", "harmony"], "mythology": "Greek — goddess of peace (Eirene), one of the Horae. Represents the state of true peace and the absence of conflict."},
+      {"number": 42, "name": "ISIS", "keywords": ["magic", "devotion", "resurrection", "empowered feminine"], "mythology": "Egyptian — wife of Osiris and mother of Horus, supreme sorceress and devoted resurrector. She gathered the pieces of Osiris's dismembered body and brought him back to life. Represents the most powerful feminine archetype: lover, mother, healer, and magician."},
+      {"number": 7088, "name": "ISHTAR", "keywords": ["love", "war", "fertility", "descent into underworld"], "mythology": "Babylonian equivalent of Venus — goddess of love and war who descended into the underworld and returned. Represents the complete feminine archetype that includes both erotic power and warrior strength."},
+      {"number": 211, "name": "ISOLDE", "keywords": ["tragic love", "fated romance", "love potion"], "mythology": "Arthurian/Cornish — Tristan and Isolde, lovers whose passion was both irresistible and impossible. The love potion represents attraction beyond choice. Represents fated love, tragic romance, and the potion-beyond-will."},
+      {"number": 3, "name": "JUNO", "keywords": ["marriage", "partnership", "commitment", "betrayal"], "mythology": "Roman equivalent of Hera. In modern astrology Juno represents the quality of soul-mate connection sought, patterns in committed relationship, and the wound of betrayal."},
+      {"number": 4227, "name": "KAALI", "keywords": ["Finnish goddess", "death", "underworld", "end of cycle"], "mythology": "Finnish — goddess of the underworld and end of cycles. Represents the completion of things, necessary death, and the transition between cycles. Not to be confused with the Hindu Kali (different spelling)."},
+      {"number": 114, "name": "KASSANDRA", "keywords": ["prophecy", "truth", "disbelieved", "warning"], "mythology": "Greek — Trojan prophetess cursed by Apollo to speak truth that no one believed. Represents the tragedy of unheeded warnings, the gift of prophecy, and being dismissed."},
+      {"number": 216, "name": "KLEOPATRA", "keywords": ["allure", "intelligence", "power", "dramatic life"], "mythology": "Cleopatra VII — last pharaoh of Egypt, lover of Julius Caesar and Mark Antony. Represents the integration of feminine allure with political power and intelligence."},
+      {"number": 22533, "name": "KRISHNA", "keywords": ["divine love", "joy", "compassion", "teacher"], "mythology": "Hindu — eighth avatar of Vishnu. Teacher of the Bhagavad Gita, divine lover of Radha. Represents divine joy, compassionate wisdom, and the path of devotional love."},
+      {"number": 3362, "name": "KHUFU", "keywords": ["pyramid builder", "monument", "immense ambition"], "mythology": "Egyptian pharaoh who commissioned the Great Pyramid of Giza — the largest and most enduring monument in human history. Represents monumental ambition and the desire for immortality through legacy."},
+      {"number": 2832, "name": "LADA", "keywords": ["love", "beauty", "harmony", "summer"], "mythology": "Slavic goddess of love, beauty, and harmony — associated with summer and fertility. Represents joyful, harmonious love and the blossoming of life."},
+      {"number": 35, "name": "LEUKOTHEA", "keywords": ["sea goddess", "rescue", "transformation", "mercy"], "mythology": "Greek — sea goddess who transformed from mortal to divine and saved Odysseus from drowning. Represents mercy, rescue, and the transformation that comes through crisis."},
+      {"number": 1181, "name": "LILITH", "keywords": ["dark feminine", "independence", "rage", "taboo", "wild nature"], "mythology": "Jewish — first wife of Adam who refused to be subordinate and became a demon. Represents the dark, uncontained feminine, sexual autonomy, and refusal of suppression. (Note: distinct from Black Moon Lilith, which is a calculated point)"},
+      {"number": 4862, "name": "LOKE", "keywords": ["trickster", "chaos", "catalyst", "boundary-crossing"], "mythology": "Norse — Loki the trickster, shape-shifter, father of monsters. Represents the chaos that breaks stagnant systems and forces evolution through disruption."},
+      {"number": 1930, "name": "LUCIFER", "keywords": ["light-bringer", "pride", "rebellion", "enlightenment"], "mythology": "Latin for 'light-bearer' — in Roman context the morning star, in Abrahamic tradition the fallen angel. In astrology represents the shadow of pride, the rebel archetype, and enlightenment through transgression."},
+      {"number": 66, "name": "MAJA", "keywords": ["nurturer", "mother", "illusion (maya)"], "mythology": "From Pleiad Maia (mother of Hermes) and Sanskrit Maya (cosmic illusion). Represents nurturing, veiling, and the creative illusion that underlies manifested reality."},
+      {"number": 2779, "name": "MARY", "keywords": ["divine motherhood", "purity", "compassion", "faith"], "mythology": "The Virgin Mary — mother of Jesus in Christian tradition. Represents pure unconditional love, compassion, the divine feminine in service to the sacred, and intercessory prayer."},
+      {"number": 318, "name": "MAGDELENA", "keywords": ["devotion", "redemption", "witness", "love"], "mythology": "Mary Magdalene — devoted follower of Jesus, first witness to the resurrection. Represents loyal love, social redemption, and the feminine witness to the sacred."},
+      {"number": 2598, "name": "MERLIN", "keywords": ["wizard", "magic", "prophecy", "advisor"], "mythology": "Arthurian — the great wizard who guided King Arthur and merged magic with kingship. Represents the wise counselor, the magical arts, and prophetic wisdom in service of a greater mission."},
+      {"number": 212, "name": "MEDEA", "keywords": ["sorceress", "revenge", "betrayal", "powerful magic"], "mythology": "Greek — sorceress who helped Jason obtain the Golden Fleece, then murdered their children when he betrayed her. Represents the extremity of betrayal and the destructive power of a scorned powerful feminine."},
+      {"number": 149, "name": "MEDUSA", "keywords": ["rage", "victimization", "petrifying gaze", "monstrous feminine"], "mythology": "Greek — once beautiful, transformed into a monster after assault by Poseidon in Athena's temple. Represents the rage of the violated feminine, the power to freeze others, and the monstrous created by injustice."},
+      {"number": 18, "name": "MELPOMENE", "keywords": ["tragedy", "song", "drama"], "mythology": "Greek Muse of tragedy."},
+      {"number": 1348, "name": "MICHAEL", "keywords": ["archangel", "protection", "strength", "justice"], "mythology": "Archangel Michael — commander of the heavenly armies, protector against evil. Represents divine protection, courage, and the warrior of justice."},
+      {"number": 1981, "name": "MIDAS", "keywords": ["golden touch", "greed", "consequences", "value"], "mythology": "Greek — king whose wish to turn everything to gold was granted and became a curse. Represents the double-edged nature of wishes, the danger of greed, and unintended consequences."},
+      {"number": 93, "name": "MINERVA", "keywords": ["wisdom", "strategy", "crafts"], "mythology": "Roman equivalent of Athena. Goddess of wisdom, strategic warfare, and arts and crafts."},
+      {"number": 57, "name": "MNEMOSYNE", "keywords": ["memory", "remembrance", "mother of muses"], "mythology": "Greek Titan — personification of memory, mother of the nine Muses by Zeus. Represents the power of memory, the oral tradition, and the source of all art and inspiration."},
+      {"number": 638, "name": "MOIRA", "keywords": ["fate", "destiny", "allotment", "inevitability"], "mythology": "Greek — the Moirai (Fates) who spin, measure, and cut the thread of life. Moira (fate) is the portion allotted to each person. Represents what cannot be avoided — destiny's decree."},
+      {"number": 3199, "name": "NEFERTITI", "keywords": ["beauty", "power", "mystery", "queen"], "mythology": "Egyptian queen — 'the beautiful one has come.' Wife of Akhenaten, her bust is one of the most iconic images of ancient Egypt. Represents beauty as power and the mystery of the feminine."},
+      {"number": 1122, "name": "NEITH", "keywords": ["war", "hunt", "weaving", "creation"], "mythology": "Egyptian — one of the oldest deities, goddess of war, hunt, and weaving. Represents the primordial feminine creator who also contains the warrior principle."},
+      {"number": 287, "name": "NEPHTHYS", "keywords": ["mourning", "death", "protector of dead"], "mythology": "Egyptian — sister of Isis, wife of Set. She mourned Osiris alongside Isis and helped with his resurrection. Represents grief, protection of the dead, and liminal spaces between life and death."},
+      {"number": "H60", "name": "NIBIRU", "type": "Hypothetical", "keywords": ["crossing", "disruption", "systemic shift"], "notes": "Controversial hypothetical body — associated in some astrological systems with major systemic upheaval and crossing points."},
+      {"number": 875, "name": "NYMPHE", "keywords": ["nature spirits", "beauty", "place"], "mythology": "Greek — the Nymphs are nature spirits inhabiting specific places — rivers, trees, mountains. Represents the living spirit of place and the beauty inherent in natural forms."},
+      {"number": 3989, "name": "ODIN", "keywords": ["wisdom", "war", "poetry", "runes", "magic"], "mythology": "Norse — AllFather, supreme deity who sacrificed his eye for wisdom and hung on Yggdrasil for nine days to receive the runes. Represents the relentless pursuit of wisdom through sacrifice."},
+      {"number": 1143, "name": "ODYSSEUS", "keywords": ["cunning", "journey", "endurance", "homecoming"], "mythology": "Greek — hero of the Odyssey, known for cunning over brute strength. His ten-year journey home represents the soul's circuitous path toward its true self."},
+      {"number": 171, "name": "OPHELIA", "keywords": ["innocence", "madness", "victim"], "mythology": "From Shakespeare's Hamlet — innocent young woman driven to madness by circumstances beyond her control. Represents victimized innocence, grief-induced dissolution, and the tragic feminine."},
+      {"number": 90482, "name": "ORCUS", "keywords": ["underworld", "punisher of oaths", "consequences"], "mythology": "Roman — god of the underworld who specifically punished oath-breakers. Represents karmic consequences, the enforcing of promises made, and the weight of moral accounting."},
+      {"number": 3361, "name": "ORPHEUS", "keywords": ["music", "descent", "loss", "looking back"], "mythology": "Greek — greatest musician who descended into Hades to retrieve his dead wife Eurydice but lost her by looking back. Represents the power of art, grief, and the inability to release what is gone."},
+      {"number": 1923, "name": "OSIRIS", "keywords": ["afterlife", "resurrection", "fertility", "cycles"], "mythology": "Egyptian — god of death, resurrection, and the afterlife. Murdered by Set, resurrected by Isis, became ruler of the underworld and judge of the dead. Represents the death-rebirth cycle, judgment, and the willingness to descend."},
+      {"number": 343, "name": "OSTARA", "keywords": ["dawn", "spring", "fertility", "rebirth"], "mythology": "Germanic spring goddess whose name gives us 'Easter.' Represents the dawn, the vernal equinox, and life's renewal after winter's death."},
+      {"number": 9602, "name": "OYA", "keywords": ["storms", "transformation", "wind", "change"], "mythology": "Yoruba — Orisha of storms, wind, death, and transformation. She owns the marketplace and guards cemeteries. Represents sudden change, the creative power of destruction, and the breath of transformation."},
+      {"number": 2, "name": "PALLAS", "keywords": ["wisdom", "strategy", "pattern recognition"], "mythology": "Pallas Athena — representing the practical, strategic mind. In modern astrology Pallas indicates creative intelligence, pattern recognition, and the ability to strategize."},
+      {"number": 4450, "name": "PAN", "keywords": ["wild", "nature", "panic", "sexuality", "music"], "mythology": "Greek — goat-footed god of the wild, shepherds, and nature. His sudden appearances caused 'panic.' Represents primal sexuality, the wild unconscious, and the terror of the untamed."},
+      {"number": 55, "name": "PANDORA", "keywords": ["curiosity", "hope", "evils", "unforeseen consequences"], "mythology": "Greek — the first woman, given a jar/box containing all the world's evils. Her curiosity released them; only Hope remained inside. Represents curiosity as both gift and danger, and the preservation of hope."},
+      {"number": 2847, "name": "PARVATI", "keywords": ["love", "devotion", "fertility", "nurturing"], "mythology": "Hindu — consort of Shiva, mother of Ganesha. The devoted wife and loving mother archetype at its highest. Represents devoted, patient love and the nurturing feminine."},
+      {"number": 2202, "name": "PELE", "keywords": ["volcano", "fire", "creation", "destruction", "passion"], "mythology": "Hawaiian — goddess of volcanoes and fire, creator of the Hawaiian islands. Represents passion that both creates and destroys, the primordial creative force of the earth."},
+      {"number": 201, "name": "PENELOPE", "keywords": ["fidelity", "patience", "waiting", "loyalty"], "mythology": "Greek — wife of Odysseus who waited twenty years for his return, weaving and unweaving to delay her suitors. Represents loyal patience, fidelity, and the creative ruse."},
+      {"number": 399, "name": "PERSEPHONE", "keywords": ["underworld", "abduction", "duality", "cycles"], "mythology": "Greek — daughter of Demeter abducted by Hades, who became queen of the underworld. She spends half the year above and half below, creating the seasons. Represents the duality of light and dark within oneself."},
+      {"number": 4250, "name": "PERUN", "keywords": ["thunder", "lightning", "power", "law"], "mythology": "Slavic — god of thunder and lightning, head of the pantheon, enemy of Veles (underworld). Represents divine justice enforced through power, and the sky's authority over the earth."},
+      {"number": 3200, "name": "PHAETHON", "keywords": ["hubris", "overreaching", "the fall"], "mythology": "Greek — son of Helios who begged to drive the solar chariot and lost control, scorching the earth. Zeus killed him with a thunderbolt. Represents the danger of overreaching beyond one's capacity."},
+      {"number": 16, "name": "PSYCHE", "keywords": ["soul", "journey", "trials", "self-discovery"], "mythology": "Greek — mortal woman who became divine through a series of impossible tasks set by Aphrodite, undertaken for love of Eros. Represents the soul's journey toward wholeness and the development of consciousness through trials."},
+      {"number": 432, "name": "PYTHIA", "keywords": ["oracle", "prophecy", "channel"], "mythology": "The title of the oracle at Delphi — the priestess who channeled Apollo's prophecies. Represents prophetic channeling, divine inspiration, and the sacred function of the oracle."},
+      {"number": 1915, "name": "QUETZALCOATL", "keywords": ["wind", "wisdom", "knowledge", "feathered serpent"], "mythology": "Aztec/Mayan — the feathered serpent god of wind, wisdom, and the morning star. Represents the integration of opposites (feathers/serpent = sky/earth), and sacred knowledge."},
+      {"number": 5457, "name": "QUEEN", "keywords": ["sovereignty", "feminine power", "authority"], "notes": "Represents the archetypal feminine in her sovereign power — ruling, commanding, and expressing authority."},
+      {"number": 2100, "name": "RA", "keywords": ["sun", "creation", "life", "king of gods"], "mythology": "Egyptian — the supreme solar deity, creator of all life. Sails across the sky by day and through the underworld at night. Represents the animating power of the sun and the cycle of light."},
+      {"number": 16912, "name": "RHIANNON", "keywords": ["horse", "endurance", "enchantment", "patience"], "mythology": "Welsh — goddess who rode a horse no one could catch and endured false accusations with grace. Represents endurance through injustice, enchantment, and the power of patience."},
+      {"number": 12472, "name": "SAMADHI", "keywords": ["enlightenment", "oneness", "bliss", "meditation"], "mythology": "Sanskrit — the state of complete absorption, the goal of meditation, unity consciousness. Represents the highest spiritual attainment and the dissolution of the separate self."},
+      {"number": 80, "name": "SAPPHO", "keywords": ["poetry", "love between women", "emotion"], "mythology": "Historical — the great Greek lyric poet of Lesbos whose love poetry, much of it addressed to women, represents the highest artistic expression of emotional and erotic love."},
+      {"number": 562, "name": "SALOME", "keywords": ["seduction", "danger", "dance"], "mythology": "Biblical/historical — whose dance for Herod won the head of John the Baptist. Represents seductive power that can lead to dark outcomes, and the danger of beauty weaponized."},
+      {"number": 9438, "name": "SATI", "keywords": ["devotion", "self-immolation", "honor"], "mythology": "Hindu — first wife of Shiva who immolated herself when her father dishonored her husband. Represents extreme devotion and the death that comes from dishonor."},
+      {"number": 90377, "name": "SEDNA", "keywords": ["survival", "victimization", "shamanism", "isolation"], "mythology": "Inuit — sea goddess whose fingers were cut off by her father, creating sea creatures. Represents survival of extreme betrayal and the power found in the depths of isolation."},
+      {"number": 5381, "name": "SEKMET", "keywords": ["war", "pestilence", "healing", "fierce power"], "mythology": "Egyptian — lion-headed goddess of war and pestilence who also healed what she destroyed. Represents the fierce power that both wounds and heals."},
+      {"number": 584, "name": "SEMIRAMIS", "keywords": ["queen", "builder", "legendary power"], "mythology": "Legendary Assyrian queen said to have built the hanging gardens of Babylon. Represents legendary feminine power and ambition expressed through building and rule."},
+      {"number": 4484, "name": "SIF", "keywords": ["golden hair", "fertility", "earth"], "mythology": "Norse — wife of Thor, whose golden hair was cut by Loki and replaced with magical gold. Represents fertility, the harvest, and the earth's abundance."},
+      {"number": 1196, "name": "SHEBA", "keywords": ["wisdom", "wealth", "journey", "test"], "mythology": "The Queen of Sheba who journeyed to test Solomon's wisdom. Represents the integration of wisdom and material power, and the feminine who tests the masculine."},
+      {"number": 1009, "name": "SIRENA", "keywords": ["siren", "enchantment", "lure", "temptation"], "mythology": "From the Greek Sirens — whose irresistible song lured sailors to their deaths. Represents the dangerous enchantment, the beauty that destroys."},
+      {"number": 244, "name": "SITA", "keywords": ["virtue", "purity", "devotion", "trial by fire"], "mythology": "Hindu — wife of Rama, kidnapped by Ravana, rescued, and then subjected to the fire trial to prove her purity. Represents absolute virtue and the ordeal of the devoted feminine."},
+      {"number": 1170, "name": "SIVA", "keywords": ["destroyer", "transformer", "yogi", "cosmic dancer"], "mythology": "Hindu — one of the three primary deities. As Nataraja (cosmic dancer) he dances the universe in and out of existence. Represents destruction as necessary transformation and the ascetic who contains all extremes."},
+      {"number": 140, "name": "SIWA", "keywords": ["oracle", "prophecy", "desert wisdom"], "mythology": "Oracle of Siwa — desert oasis oracle consulted by Alexander the Great who declared him son of Amun. Represents desert wisdom, oracular prophecy, and the divine legitimacy of power."},
+      {"number": 1130, "name": "SKULD", "keywords": ["future", "fate", "weaving", "obligation"], "mythology": "Norse — one of the three Norns who weave fate. Skuld represents the future (as Urd represents the past and Verdandi the present)."},
+      {"number": 5450, "name": "SOCRATES", "keywords": ["philosophy", "questioning", "truth"], "mythology": "Historical Greek philosopher — executed for impiety and corrupting the youth. Father of the Socratic method. Represents relentless questioning in pursuit of truth."},
+      {"number": 896, "name": "SPHYNX", "keywords": ["mystery", "riddle", "enigma", "guardian"], "mythology": "Egyptian/Greek — the guardian who asks the riddle. What cannot be known directly, what must be approached with wisdom. Represents the mystery that protects the sacred and the test of initiation."},
+      {"number": 5863, "name": "TARA", "keywords": ["compassion", "savioress", "wisdom"], "mythology": "Buddhist/Hindu — the compassionate savioress, female Bodhisattva. Represents compassion that actively rescues, the feminine wisdom that liberates."},
+      {"number": 5264, "name": "TELEPHUS", "keywords": ["wound", "healing", "paradox"], "mythology": "Greek — wounded by Achilles' spear, he was told only the wounding weapon could heal him. Represents the paradox that only what wounded can heal — the archetype closely related to Chiron's wound that heals."},
+      {"number": 81, "name": "TERPSICHORE", "keywords": ["dance", "rhythm", "joy"], "mythology": "Greek Muse of dance and chorus."},
+      {"number": 24, "name": "THEMIS", "keywords": ["law", "order", "justice", "natural order"], "mythology": "Greek Titaness of divine law and natural order. She is the 'law' that precedes human legislation — the order of things as they should be."},
+      {"number": 23, "name": "THALIA", "keywords": ["comedy", "festivity", "joy"], "mythology": "Greek Muse of comedy and pastoral poetry."},
+      {"number": 4848, "name": "TUTENCHAMUN", "keywords": ["boy king", "fame through tomb", "truncated reign"], "mythology": "Egyptian boy pharaoh — ruled briefly, died young, but became the most famous pharaoh due to the discovery of his intact tomb. Represents fame outlasting life, legacy, and the poignancy of truncated potential."},
+      {"number": 258, "name": "TYCHE", "keywords": ["luck", "chance", "fortune"], "mythology": "Greek — goddess of luck and fortune, equivalent to Roman Fortuna. Represents the arbitrary quality of chance and the turning wheel of circumstance."},
+      {"number": 4257, "name": "UBASTI", "keywords": ["cat goddess", "protection", "home", "pleasure"], "mythology": "Egyptian — Bastet, the cat goddess of home, protection, and pleasure. Represents domestic protection, sensual pleasure, and the sacred feminine in her gentler, protective aspect."},
+      {"number": 30, "name": "URANIA", "keywords": ["astronomy", "cosmos", "celestial inspiration"], "mythology": "Greek Muse of astronomy. Represents celestial knowledge, cosmic vision, and the inspiration that comes from looking upward."},
+      {"number": 167, "name": "URDA", "keywords": ["past", "fate", "what became"], "mythology": "Norse — Urd, one of the three Norns who weaves fate. She represents the past, what has already become."},
+      {"number": 375, "name": "URSULA", "keywords": ["martyrdom", "protection", "leader"], "mythology": "Christian martyr — led 11,000 virgins on a pilgrimage and was martyred. Represents leadership of the many, sacrifice, and protective courage."},
+      {"number": 447, "name": "VALENTINE", "keywords": ["romantic love", "courtship", "affection"], "mythology": "Patron saint of lovers. Represents romantic love, courtship, and the ritualized expression of affection."},
+      {"number": 20000, "name": "VARUNA", "keywords": ["cosmic law", "truth", "all-seeing"], "mythology": "Vedic — supreme deity of cosmic law and truth, who sees all deeds. Represents the omniscient principle of cosmic order and the inescapability of moral law."},
+      {"number": 4, "name": "VESTA", "keywords": ["hearth", "temple", "focus", "devotion"], "mythology": "Roman equivalent of Hestia. The Vestal Virgins tended her sacred flame. In modern astrology Vesta represents where we focus our sacred attention and what we devote ourselves to with total dedication."},
+      {"number": 4034, "name": "VISHNU", "keywords": ["preserver", "cosmic order", "avatars"], "mythology": "Hindu — the Preserver of the cosmic triad. He descends as an avatar whenever dharma is threatened. Represents the principle of preservation, balance, and protection of cosmic order."},
+      {"number": 126, "name": "VELLEDA", "keywords": ["prophetess", "rebellion", "resistance"], "mythology": "Historical Germanic prophetess who supported rebellion against Roman rule. Represents prophecy in service of liberation and the courage to speak truth to power."},
+      {"number": 499, "name": "VENUSIA", "keywords": ["love", "beauty", "grace"], "mythology": "Directly named for Venus — a distilled expression of Venusian beauty, grace, and loving nature."},
+      {"number": 2738, "name": "VIRACOCHA", "keywords": ["creator", "civilization", "light"], "mythology": "Andean — the creator deity of Incan cosmology who emerged from Lake Titicaca and created the world. Represents the civilizing creative force and the light that orders chaos."},
+      {"number": 256, "name": "WALPURGA", "keywords": ["protection", "magic", "healing"], "mythology": "Christian saint whose feast day (Walpurgis Night, April 30) coincides with pre-Christian spring magic festivals. Represents the intersection of Christian and pagan traditions, and protective magic."},
+      {"number": 2155, "name": "WODAN", "keywords": ["wisdom", "war", "poetry", "runes"], "mythology": "Germanic equivalent of Odin — the sacrificial wisdom seeker who hung on the world tree to receive the runes. Represents wisdom through sacrifice and the magic of the written word."},
+      {"number": 3241, "name": "YESHUHUA", "keywords": ["salvation", "compassion", "sacrifice", "divine love"], "mythology": "A name form of Yeshua/Jesus — represents the archetype of salvific love, sacrificial redemption, compassion, and teaching through example."},
+      {"number": 5731, "name": "ZEUS", "type": "both Deity Asteroid and Uranian Planet", "keywords": ["king", "power", "authority", "creation"], "mythology": "Greek — king of the Olympians. As Uranian planet: creativity, drive, power, initiative, and creative spark. As deity asteroid: the full Zeus archetype — authority, desire, fatherhood, and the lightning bolt of creation."}
+    ],
+
+    "fixed_stars": [
+      {"name": "Regulus", "position": "0°08' Virgo", "magnitude": 1.35, "nature": "Mars/Jupiter", "keywords": ["royalty", "fame", "leadership", "success"], "interpretation": "The 'heart of the lion' — one of the four Royal Stars of Persia. Brings great honor and fame but with the warning that success is reversed if revenge is taken. Conjunctions to personal planets or angles amplify ambition and recognition."},
+      {"name": "Aldebaran", "position": "10°08' Gemini", "magnitude": 0.85, "nature": "Mars", "keywords": ["honor", "courage", "eloquence"], "interpretation": "One of the four Royal Stars — Eye of the Bull in Taurus. Brings honor, intelligence, and eloquence with the shadow of violence or danger if integrity is not maintained."},
+      {"name": "Antares", "position": "10°07' Sagittarius", "magnitude": 0.96, "nature": "Mars/Jupiter", "keywords": ["warrior", "passion", "ambition", "obstinate"], "interpretation": "Heart of the Scorpion and one of the four Royal Stars. Represents the warrior archetype — great strength and courage, but prone to rashness and potential self-destruction. Strong placements bring charismatic power."},
+      {"name": "Fomalhaut", "position": "4°52' Pisces", "magnitude": 1.16, "nature": "Venus/Mercury", "keywords": ["magic", "artistry", "genius", "idealism"], "interpretation": "The loneliest of the bright stars — one of the four Royal Stars. Linked to idealism, magic, and the arts. Brings great gifts but the warning is against corruption of ideals."},
+      {"name": "Spica", "position": "24°25' Libra", "magnitude": 0.98, "nature": "Venus/Mars", "keywords": ["luck", "success", "the gift", "refinement"], "interpretation": "The most fortunate fixed star. Brings a natural gift, talent, or luck that seems to come without effort. One of the most positive influences in the fixed star catalog."},
+      {"name": "Sirius", "position": "14°57' Cancer", "magnitude": -1.46, "nature": "Jupiter/Mars", "keywords": ["fame", "ambition", "wealth", "guardian"], "interpretation": "The brightest star in the sky — Dog Star of Canis Major. Associated with fame, power, and great ambition. In Egyptian tradition, its heliacal rising marked the Nile flood and the new year. Brings worldly success with the potential for excess."},
+      {"name": "Vega", "position": "15°48' Capricorn", "magnitude": 0.03, "nature": "Venus/Mercury", "keywords": ["artistic genius", "music", "charm", "refinement"], "interpretation": "The brightest star in Lyra — associated with Orpheus's lyre. Brings artistic talent, charm, and a magnetic quality. Indicates gifts in music and the arts."},
+      {"name": "Algol", "position": "26°47' Taurus", "magnitude": 2.09, "nature": "Saturn/Jupiter (historically Mars)", "keywords": ["violence", "vengeance", "demon star", "intensity"], "interpretation": "The most malefic fixed star — the 'Demon Star,' blinking eye of Medusa. Associated with violence, decapitation, and extreme intensity. Modern interpretation: represents the rage of the victimized feminine (Medusa's story), intense transformative power when consciously integrated."},
+      {"name": "Betelgeuse", "position": "28°54' Gemini", "magnitude": 0.42, "nature": "Mars/Mercury", "keywords": ["military success", "sudden downfall", "dramatic life"], "interpretation": "Right shoulder of Orion. Brings great success in war, strategy, and achievement, but with potential for sudden reversal and dramatic rise and fall."},
+      {"name": "Arcturus", "position": "24°14' Libra", "magnitude": -0.05, "nature": "Jupiter/Mars", "keywords": ["guardian", "protection", "prosperity"], "interpretation": "The guardian star — fourth brightest in the sky. Brings protection, prosperity, and the capacity to guard others. Associated with navigation and exploration."},
+      {"name": "Rigel", "position": "16°50' Gemini", "magnitude": 0.18, "nature": "Jupiter/Mars", "keywords": ["technical skill", "ambition", "strength", "engineering"], "interpretation": "Left foot of Orion. Brings technical skill, mechanical aptitude, and the capacity to build and achieve through practical mastery. Associated with enduring structures."},
+      {"name": "Capella", "position": "21°51' Gemini", "magnitude": 0.08, "nature": "Mercury/Mars", "keywords": ["educational talent", "public favor", "curiosity"], "interpretation": "The 'goat star' of Auriga. Brings favor in education, public life, and intellectual pursuits. Associated with a curious, restless mind and the ability to win public esteem."}
+    ],
+
+    "centaurs": [
+      {
+        "name": "Chiron",
+        "number": 2060,
+        "discovered": 1977,
+        "mythological_role": "Son of Kronos (Saturn) and the nymph Philyra. Unlike other centaurs, he was wise, civilized, and taught medicine, music, prophecy, and the arts to heroes including Achilles, Jason, and Asclepius. He carried an incurable wound from a poisoned arrow and eventually gave up his immortality to free Prometheus.",
+        "keywords": ["wounded healer", "core wound", "healing", "mentorship", "teaching through pain", "the medicine in the wound"],
+        "astrological_function": "Where Chiron falls in the chart describes the nature of the core wound — what was injured early in life, what we feel eternally insufficient about, and paradoxically the area where we become most able to teach and heal others. The wound is the medicine.",
+        "house_themes": "The house of Chiron describes the life area where the wound is most active and where healing work and teaching gifts emerge.",
+        "sign_themes": "The sign of Chiron colors the nature of the wound and the style of healing.",
+        "aspects": "Chiron aspects to personal planets show how the wound intersects with identity (Sun), emotional life (Moon), communication (Mercury), love (Venus), and desire (Mars)."
+      },
+      {
+        "name": "Pholus",
+        "number": 5145,
+        "mythological_role": "A centaur who opened a sacred communal wine jar against protocol, releasing its scent and triggering a violent battle among the other centaurs. Pholus himself died accidentally, touching Chiron's poisoned arrow while examining it out of curiosity.",
+        "keywords": ["small trigger", "massive effect", "catalyst", "point of no return", "ancestral release", "one small act that changes everything"],
+        "astrological_function": "Pholus indicates where a small, seemingly innocuous action unleashes enormous, uncontainable consequences — often ancestral in nature. The opening of what should not be opened. Generationally inherited patterns that explode when touched."
+      },
+      {
+        "name": "Nessus",
+        "number": 7066,
+        "mythological_role": "A centaur who attempted to rape Dejanira (Hercules' wife) and was shot with a poisoned arrow by Hercules. Dying, he told Dejanira his blood would serve as a love potion; she later used it on Hercules, unknowingly killing him. The cycle of abuse perpetuated across generations.",
+        "keywords": ["abuse", "betrayal", "victim-perpetrator cycles", "reclaiming power", "the buck stops here", "generational trauma"],
+        "astrological_function": "Nessus represents abuse cycles — whether as victim, perpetrator, or both. The placement shows where inherited trauma patterns of violation are being confronted, where the cycle can end. Nessus transits often coincide with abuse coming to light."
+      },
+      {
+        "name": "Chariklo",
+        "number": 10199,
+        "mythological_role": "Chiron's wife, who remained devoted to him throughout his suffering and after his death. She also became a nymph who transformed into the asteroid — her rings (discovered 2013) were the first rings found around a body other than the four giant planets.",
+        "keywords": ["invisibility", "support", "spiritual sustenance", "wise woman", "holding space", "the one who stays"],
+        "astrological_function": "Chariklo represents the capacity to hold space for another's healing without becoming lost oneself. Invisible support, the energy behind the throne. Also indicates where one may efface oneself too much, becoming invisible."
+      },
+      {
+        "name": "Asbolus",
+        "number": 8405,
+        "mythological_role": "A centaur who was a diviner — he read the flight of birds (augury) for omens. His name means 'carbon dust' or 'sooty.'",
+        "keywords": ["divination", "omens", "shadow awareness", "forensic insight", "reading signs", "survival intelligence"],
+        "astrological_function": "Asbolus indicates heightened instinct, the ability to read signs and omens, and a hypervigilant awareness of danger. Often connected to survival-oriented perception — knowing something is wrong before it can be named."
+      },
+      {
+        "name": "Elatus",
+        "number": 31824,
+        "mythological_role": "A centaur who was accidentally wounded by Hercules with a poisoned arrow during the battle at Pholus's cave — the same arrow that eventually also wounded Chiron.",
+        "keywords": ["victimization", "provocation", "consequences", "collateral damage"],
+        "astrological_function": "Elatus represents the pattern of being caught in the crossfire — wounded not by a direct attack but as collateral consequence of events not aimed at oneself. Also relates to provocation and its aftermath."
+      }
+    ],
+
+    "trans_neptunian_objects": [
+      {
+        "name": "Orcus",
+        "number": 90482,
+        "mythology": "Roman — the punisher of oath-breakers in the underworld. An alternate name for the god of the dead.",
+        "keywords": ["oaths", "consequences", "karma", "avenger", "accountability", "what you promised"],
+        "astrological_function": "Orcus represents accountability to what we have committed to — vows, oaths, promises. Where Orcus falls indicates where consequences follow from broken commitments, and where karmic accounting is most active."
+      },
+      {
+        "name": "Ixion",
+        "number": 28978,
+        "mythology": "Greek — the first murderer, invited to Olympus by Zeus and then attempted to violate Hera. Zeus tricked him with a cloud-copy of Hera (Nephele); Ixion was then bound on a spinning wheel for eternity.",
+        "keywords": ["transgression", "hubris", "repeating cycles", "violation of sacred trust", "the wheel"],
+        "astrological_function": "Ixion represents the pattern of repeating the same transgression — being given an opportunity for redemption and violating trust again. Associated with the compulsion to repeat, especially violations of hospitality and sacred boundaries."
+      },
+      {
+        "name": "Varuna",
+        "number": 20000,
+        "mythology": "Vedic — the all-seeing god of cosmic law, truth, and the waters. He bound oath-breakers with invisible fetters.",
+        "keywords": ["cosmic law", "truth", "integrity", "all-seeing", "inescapable moral order"],
+        "astrological_function": "Varuna represents the principle of inescapable cosmic truth — what is really happening beneath appearances. Associated with integrity, the awareness of being observed by the universe, and the consequences of moral choices."
+      },
+      {
+        "name": "Huya",
+        "number": 38628,
+        "mythology": "Named for the god of rain in the Wayuu people of Venezuela and Colombia.",
+        "keywords": ["shamanism", "hidden knowledge", "mediation", "indigenous wisdom", "rain"],
+        "astrological_function": "Huya represents the mediation between realms — the shaman who moves between worlds. Associated with hidden or esoteric knowledge and the bridge between the material and spiritual."
+      },
+      {
+        "name": "Quaoar",
+        "number": 50000,
+        "mythology": "Named for the creation deity of the Tongva people of California — who sang and danced the world into existence.",
+        "keywords": ["creation", "tradition", "ceremony", "singing the world into being", "indigenous cosmology"],
+        "astrological_function": "Quaoar represents creation through ceremony and tradition — the power of ritual to maintain cosmic order. Associated with the importance of honoring one's cultural or spiritual inheritance."
+      },
+      {
+        "name": "Sedna",
+        "number": 90377,
+        "mythology": "Inuit — the great sea goddess whose fingers were cut off by her father as she clung to the side of the boat. Her severed fingers became the seals, walruses, and whales. She sank to the bottom of the ocean and rules the deep.",
+        "keywords": ["survival", "victimization", "shamanic initiation", "isolation", "the depths", "creating from trauma"],
+        "astrological_function": "Sedna represents survival of extreme betrayal and the power found at the bottom of things. Her extreme distance from the Sun (10,000+ year orbit) relates to themes of extreme isolation and the gifts that emerge from it. Where Sedna falls indicates where one may feel most abandoned — and where profound power waits."
+      }
+    ],
+
+    "uranian_planets": [
+      {
+        "name": "Cupido",
+        "symbol": "CU",
+        "keywords": ["society", "family", "groups", "art", "cohesion", "marriage", "collective charm"],
+        "description": "First of the eight hypothetical bodies of the Hamburg School. Represents the social bonding principle — the glue of groups, families, and artistic communities. In midpoints and combinations: partnership-seeking, community formation, and the creation of collective beauty."
+      },
+      {
+        "name": "Hades",
+        "symbol": "HA",
+        "keywords": ["past", "unconscious", "trauma", "archaeology", "shadow", "decay", "the very old"],
+        "description": "Represents all that is hidden, buried, or ancient — the subconscious, the past, the decaying, and the taboo. In midpoints: contact with what is unclean, archaic, or suppressed. Also associated with painstaking detail work and the labor of excavating what is buried."
+      },
+      {
+        "name": "Zeus",
+        "symbol": "ZE",
+        "keywords": ["creativity", "drive", "power", "initiative", "spark", "controlled fire", "military force"],
+        "description": "Represents directed creative power and initiative — the spark that ignites action. Associated with military, firearms, engines, and any directed explosive force. In midpoints: ambition, creative force, and the drive to produce and direct."
+      },
+      {
+        "name": "Kronos",
+        "symbol": "KR",
+        "keywords": ["highest", "summit", "authority", "fame", "mastery", "government", "excellence"],
+        "description": "Represents the highest point of anything — the peak of authority, mastery, government, and fame. In midpoints: contact with those in highest positions, the achievement of summit goals, and the principles of governance and regulation."
+      },
+      {
+        "name": "Apollon",
+        "symbol": "AP",
+        "keywords": ["expansion", "connection", "commerce", "networking", "multiplication", "abundance"],
+        "description": "Represents the principle of peaceful expansion — commerce, networking, connections across distances. In midpoints: multiplication of resources, far-reaching connections, and the broadening of horizons through exchange."
+      },
+      {
+        "name": "Admetos",
+        "symbol": "AD",
+        "keywords": ["stoppage", "concentration", "isolation", "essence", "the core", "immovability"],
+        "description": "Represents the principle of concentration and stoppage — what comes to a halt, what is reduced to its essential core. In midpoints: immobility, contraction, the extraction of essence from matter, and necessary stillness."
+      },
+      {
+        "name": "Vulkanus",
+        "symbol": "VU",
+        "keywords": ["super-power", "enormous force", "nuclear", "genius-level capacity", "irresistible power"],
+        "description": "Represents enormous, almost irresistible force — power at a superhuman scale. In midpoints: access to extraordinary resources or capacity, genius-level expression, and force that overwhelms resistance."
+      },
+      {
+        "name": "Poseidon",
+        "symbol": "PO",
+        "keywords": ["spirit", "intuition", "enlightenment", "cosmic consciousness", "truth", "spiritual light"],
+        "description": "Represents the highest spiritual principle — enlightenment, cosmic consciousness, and pure spirit. In midpoints: spiritual influence, idealistic transmission, and the broadcasting of truth and inspiration across vast distances."
+      }
+    ],
+
+    "sensitive_points": [
+      {"name": "Ascendant", "symbol": "ASC", "keywords": ["persona", "first impressions", "body", "approach to life"], "description": "The eastern horizon at birth — the mask, the body, the way one enters the world and is perceived by others. Also indicates physical appearance and constitution."},
+      {"name": "Descendant", "symbol": "DSC", "keywords": ["partnership", "others", "shadow", "what we attract"], "description": "Opposite the Ascendant — the western horizon. Describes the qualities sought or projected onto partners; the shadow side of the Ascendant."},
+      {"name": "Midheaven", "symbol": "MC", "keywords": ["career", "public image", "legacy", "life direction"], "description": "The highest point in the chart — the south angle. Describes career trajectory, public reputation, and the legacy one leaves in the world."},
+      {"name": "Imum Coeli", "symbol": "IC", "keywords": ["home", "roots", "foundation", "private self"], "description": "Opposite the Midheaven — the north angle and lowest point. Describes home, family of origin, emotional foundations, and the private self hidden from the world."},
+      {"name": "North Node", "symbol": "☊", "keywords": ["destiny", "soul growth", "future", "evolutionary direction"], "description": "The mean point where the Moon's orbit crosses the ecliptic going north. Indicates the soul's evolutionary direction in this lifetime — unfamiliar but destined territory."},
+      {"name": "South Node", "symbol": "☋", "keywords": ["karma", "past lives", "comfort zone", "release"], "description": "Opposite the North Node. Represents accumulated past experience, comfort zones, and karmic patterns to be released or transcended."},
+      {"name": "Vertex", "symbol": "Vx", "keywords": ["fated encounters", "karmic relationships", "third angle"], "description": "The intersection of the ecliptic with the prime vertical. Marks the point of fated encounters and relationships felt as destined. Rarely in houses 1-4; usually houses 5-8."},
+      {"name": "Anti-Vertex", "symbol": "AVx", "keywords": ["conscious choices", "free will gateway", "self-determined path"], "description": "Opposite the Vertex. Represents conscious choice and the free will axis in the chart."}
+    ],
+
+    "arabic_parts": [
+      {"name": "Part of Fortune", "symbol": "☽", "formula_day": "ASC + Moon − Sun", "formula_night": "ASC + Sun − Moon", "keywords": ["joy", "success", "abundance", "the body's wellbeing"], "description": "The most commonly used Lot. Describes where natural luck and physical wellbeing are found. The body-mind alignment point."},
+      {"name": "Part of Spirit", "formula_day": "ASC + Sun − Moon", "formula_night": "ASC + Moon − Sun", "keywords": ["spiritual fulfillment", "purpose", "the soul's orientation"], "description": "Reversal of the Part of Fortune. Describes the soul's spiritual purpose and the direction of conscious fulfillment."},
+      {"name": "Part of Destiny", "formula": "ASC + Part of Fortune − Part of Spirit", "keywords": ["life purpose", "karmic path", "integrated mission"], "description": "Synthesizes Fortune and Spirit — describes the specific karmic purpose for which the soul incarnated."},
+      {"name": "Part of Love", "formula_day": "ASC + Venus − Sun", "formula_night": "ASC + Venus − Moon", "keywords": ["romantic attraction", "where love finds us"], "description": "Describes the area of life where romantic attraction is most naturally experienced."},
+      {"name": "Part of Marriage (Hermes)", "formula": "ASC + cusp of 7th − Venus", "keywords": ["marriage quality", "partnership nature"], "description": "Classical Lot of Marriage — describes the nature and quality of the marriage union."},
+      {"name": "Part of Marriage (Walis)", "formula": "ASC + Venus − Sun", "keywords": ["intercourse", "physical union"], "description": "Alternative Lot of Marriage related to physical union and intimate encounters."},
+      {"name": "Part of Sex", "formula": "ASC + Mars − Venus", "keywords": ["sexual drive", "passion", "erotic orientation"], "description": "Describes the nature and intensity of sexual drive and erotic orientation."}
+    ],
+
+    "houses_detailed": [
+      {"number": 1, "name": "House of Self", "keywords": ["identity", "personality", "appearance", "body", "approach"], "natural_sign": "Aries", "natural_ruler": "Mars", "description": "The house of self — first impressions, persona, physical body. The Ascendant degree is the cusp. Describes how one enters the world, physical appearance, and the mask worn in new encounters. Planets here are strongly expressed and often physically visible."},
+      {"number": 2, "name": "House of Value", "keywords": ["money", "possessions", "self-worth", "talents", "earned income"], "natural_sign": "Taurus", "natural_ruler": "Venus", "description": "The house of material resources and self-worth. Describes what one values, how one earns money, and the relationship to possessions and physical security. Also indicates inherent talents that can be monetized."},
+      {"number": 3, "name": "House of Communication", "keywords": ["siblings", "neighbors", "early education", "short trips", "thinking style"], "natural_sign": "Gemini", "natural_ruler": "Mercury", "description": "The house of communication and local environment. Describes thinking style, communication patterns, relationship with siblings, neighbors, and the immediate community. Also short journeys and early education."},
+      {"number": 4, "name": "House of Home", "keywords": ["family", "roots", "ancestry", "childhood", "foundation", "private life"], "natural_sign": "Cancer", "natural_ruler": "Moon", "description": "The house of home and emotional foundation — the IC is its cusp. Describes family of origin, ancestral patterns, home life, and the inner private self. Also the later years of life and burial."},
+      {"number": 5, "name": "House of Pleasure", "keywords": ["creativity", "romance", "children", "hobbies", "self-expression", "play"], "natural_sign": "Leo", "natural_ruler": "Sun", "description": "The house of creative self-expression, romance, children, and joy. Describes artistic expression, love affairs, one's relationship with children, gambling, and recreational pursuits. Where one shines by choice."},
+      {"number": 6, "name": "House of Service", "keywords": ["health", "daily routine", "work", "pets", "habits", "service"], "natural_sign": "Virgo", "natural_ruler": "Mercury", "description": "The house of health, service, and daily life. Describes physical health patterns, work environment (not career — that is 10H), habits, and the relationship to service and employees. Also small animals and pets."},
+      {"number": 7, "name": "House of Partnership", "keywords": ["marriage", "business partners", "contracts", "open enemies", "the other"], "natural_sign": "Libra", "natural_ruler": "Venus", "description": "The house of one-on-one relationships — the Descendant is its cusp. Describes marriage, significant partnerships, contracts, and what one projects onto others. Also open enemies — those who oppose us directly."},
+      {"number": 8, "name": "House of Transformation", "keywords": ["shared resources", "sex", "death", "rebirth", "taxes", "inheritance", "psychology"], "natural_sign": "Scorpio", "natural_ruler": "Pluto/Mars", "description": "The house of shared resources, death, sex, and transformation. Describes joint finances, inheritance, sexuality, death and the afterlife, psychological depth work, and the profound changes that come through merging with another."},
+      {"number": 9, "name": "House of Philosophy", "keywords": ["higher education", "travel", "philosophy", "religion", "law", "foreign cultures"], "natural_sign": "Sagittarius", "natural_ruler": "Jupiter", "description": "The house of expansion, higher meaning, and long journeys. Describes university education, philosophy, religion, law, foreign cultures and travel, and the search for truth beyond the immediate environment."},
+      {"number": 10, "name": "House of Career", "keywords": ["reputation", "public image", "status", "authority", "legacy", "career"], "natural_sign": "Capricorn", "natural_ruler": "Saturn", "description": "The house of public life and career — the MC is its cusp. Describes professional trajectory, public reputation, relationship with authority and authority figures, and the legacy one leaves. One of the four angular houses."},
+      {"number": 11, "name": "House of Hopes", "keywords": ["friends", "groups", "communities", "hopes", "wishes", "collective aspirations"], "natural_sign": "Aquarius", "natural_ruler": "Uranus/Saturn", "description": "The house of friends, groups, and long-term aspirations. Describes social networks, collective causes, hopes and wishes, and the communities to which one belongs. Also step-children and the children of partners."},
+      {"number": 12, "name": "House of the Subconscious", "keywords": ["secrets", "solitude", "institutions", "hidden enemies", "karma", "spirituality", "the unseen"], "natural_sign": "Pisces", "natural_ruler": "Neptune/Jupiter", "description": "The house of that which is hidden — solitude, institutions (hospitals, prisons, monasteries), hidden enemies, karma, and the subconscious. Also spiritual retreat, transcendence, and what lies beyond ordinary perception. Planets here operate beneath the surface and may be hidden from the native themselves."}
+    ],
+
+    "signs_detailed": [
+      {"name": "Aries", "element": "Fire", "modality": "Cardinal", "rulers": ["Mars"], "esoteric_ruler": "Mercury", "keywords": ["initiative", "action", "courage", "assertiveness", "the pioneer"], "body": "Head, face", "description": "The spark of life and first breath of the zodiac. Aries leads with the instinct to act, compete, and initiate. It is pure potential made kinetic — the will that launches. Shadow: impulsiveness, aggression, inability to finish what is started."},
+      {"name": "Taurus", "element": "Earth", "modality": "Fixed", "rulers": ["Venus"], "esoteric_ruler": "Vulcan", "keywords": ["stability", "security", "sensuality", "patience", "persistence"], "body": "Throat, neck, thyroid", "description": "The embodiment of the senses and the principle of value. Taurus establishes and sustains — it builds slowly but with lasting foundation. Deeply connected to the physical world and its pleasures. Shadow: possessiveness, stubbornness, resistance to change."},
+      {"name": "Gemini", "element": "Air", "modality": "Mutable", "rulers": ["Mercury"], "esoteric_ruler": "Venus", "keywords": ["communication", "curiosity", "intellect", "adaptability", "duality"], "body": "Arms, hands, lungs, nervous system", "description": "The twinned mind — endlessly curious, socially versatile, and quick to make connections. Gemini gathers, sorts, and transmits information. The eternal student. Shadow: superficiality, inconsistency, inability to commit."},
+      {"name": "Cancer", "element": "Water", "modality": "Cardinal", "rulers": ["Moon"], "esoteric_ruler": "Neptune", "keywords": ["nurturing", "emotion", "home", "sensitivity", "memory"], "body": "Chest, breasts, stomach", "description": "The emotional core and the archetypal Mother. Cancer feels everything, remembers everything, and protects what it loves. Home and family are sacred. Shadow: moodiness, clinging, emotional manipulation, inability to release the past."},
+      {"name": "Leo", "element": "Fire", "modality": "Fixed", "rulers": ["Sun"], "esoteric_ruler": "Sun", "keywords": ["creativity", "self-expression", "pride", "generosity", "royalty"], "body": "Heart, back, spine", "description": "The heart of the chart — Leo creates, performs, and loves with magnificent generosity. It wants to be seen and to make others shine. The king or queen in self-exile until they find their throne. Shadow: ego, arrogance, the need for constant validation."},
+      {"name": "Virgo", "element": "Earth", "modality": "Mutable", "rulers": ["Mercury"], "esoteric_ruler": "Moon", "keywords": ["analysis", "service", "perfection", "health", "discernment"], "body": "Digestive system, intestines", "description": "The analyst and servant — Virgo's intelligence is precise, practical, and devoted to improvement. It sees the flaw not to criticize but to perfect. The healer and craftsperson. Shadow: perfectionism, self-criticism, anxiety, hypochondria."},
+      {"name": "Libra", "element": "Air", "modality": "Cardinal", "rulers": ["Venus"], "esoteric_ruler": "Uranus", "keywords": ["balance", "partnership", "harmony", "beauty", "justice"], "body": "Kidneys, adrenal glands, lower back", "description": "The diplomat and partner — Libra seeks harmony, beauty, and the perfect union. It weighs all sides with fairness and aesthetic sensitivity. The mediator and artist. Shadow: indecision, people-pleasing, avoidance of conflict, codependence."},
+      {"name": "Scorpio", "element": "Water", "modality": "Fixed", "rulers": ["Pluto", "Mars"], "esoteric_ruler": "Mars", "keywords": ["intensity", "power", "transformation", "secrecy", "depth"], "body": "Reproductive organs, elimination system", "description": "The deepest sign — Scorpio descends into what others avoid. It transforms through extremity, heals through confronting shadow, and bonds through total merging. Nothing superficial satisfies. Shadow: control, jealousy, revenge, the wielding of power as weapon."},
+      {"name": "Sagittarius", "element": "Fire", "modality": "Mutable", "rulers": ["Jupiter"], "esoteric_ruler": "Earth", "keywords": ["expansion", "freedom", "philosophy", "adventure", "truth"], "body": "Thighs, hips, liver", "description": "The explorer and philosopher — Sagittarius reaches for the horizon, the truth, and the next discovery. It expands through experience and gives meaning to what it finds. The teacher, preacher, and adventurer. Shadow: restlessness, bluntness, dogmatism, commitment avoidance."},
+      {"name": "Capricorn", "element": "Earth", "modality": "Cardinal", "rulers": ["Saturn"], "esoteric_ruler": "Saturn", "keywords": ["ambition", "discipline", "responsibility", "structure", "legacy"], "body": "Knees, bones, skin, teeth", "description": "The builder and authority — Capricorn climbs the mountain methodically, taking responsibility for what it creates. It structures the world for the long term. The CEO, the elder, the patriarch or matriarch. Shadow: rigidity, emotional coldness, status obsession, fear of failure."},
+      {"name": "Aquarius", "element": "Air", "modality": "Fixed", "rulers": ["Uranus", "Saturn"], "esoteric_ruler": "Jupiter", "keywords": ["innovation", "rebellion", "humanity", "individuality", "the future"], "body": "Calves, ankles, circulatory system", "description": "The visionary and revolutionary — Aquarius sees beyond convention into the future. It serves humanity as a whole and rebels against limitation. The inventor, activist, and eccentric genius. Shadow: emotional detachment, contrarianism for its own sake, aloof superiority."},
+      {"name": "Pisces", "element": "Water", "modality": "Mutable", "rulers": ["Neptune", "Jupiter"], "esoteric_ruler": "Pluto", "keywords": ["spirituality", "compassion", "dreams", "illusion", "dissolution"], "body": "Feet, lymphatic system, immune system", "description": "The mystic and the dreamer — Pisces merges with the whole, feels everything, and accesses the invisible realms. It dissolves boundaries in compassion and art. The final sign contains all others. Shadow: escapism, victim patterns, dissolution of self, addiction, martyrdom."}
+    ]
+  }
+}

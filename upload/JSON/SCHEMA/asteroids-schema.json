@@ -1,0 +1,72 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"asteroids": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"asteroid_number": {
+								"type": "integer"
+							},
+							"declination": {
+								"type": "string"
+							},
+							"helio_latitude": {
+								"type": "string"
+							},
+							"helio_longitude": {
+								"type": "string"
+							},
+							"latitude": {
+								"type": "string"
+							},
+							"longitude": {
+								"type": "string"
+							},
+							"name": {
+								"type": "string"
+							},
+							"right_ascension": {
+								"type": "string"
+							},
+							"speed": {
+								"type": "string"
+							}
+						}
+					}
+				]
+			}
+		},
+		"birth_data": {
+			"type": "object",
+			"properties": {
+				"date": {
+					"type": "string"
+				},
+				"location": {
+					"type": "string"
+				},
+				"time": {
+					"type": "string"
+				}
+			}
+		},
+		"chart": {
+			"type": "string"
+		},
+		"columns": {
+			"type": "array",
+			"items": {
+				"oneOf": [ { "type": "string" } ]
+			}
+		},
+		"system": {
+			"type": "string"
+		}
+	}
+}

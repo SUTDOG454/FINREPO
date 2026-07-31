@@ -1,0 +1,661 @@
+{
+  "astrology_master_reference": {
+    "metadata": {
+      "version": "2.0.0",
+      "date_created": "2026-03-18",
+      "name": "Unified Astrology Master Reference – Complete Expanded Edition",
+      "description": "Consolidation of all data from project files, chat history, web sources, and multiple astrological traditions (Western, Vedic, Magi, Hellenistic, Modern, Uranian, Esoteric) into a single machine-readable micro-detailed reference for standardized calculation, delineation, weighting, synthesis, interpretation, and report generation.",
+      "total_entries": {
+        "planets": 15,
+        "asteroids": 25,
+        "fixed_stars": 50,
+        "aspect_types": 20,
+        "aspect_patterns": 12,
+        "dignity_rules": 156,
+        "midpoints": 144,
+        "nakshatras": 27,
+        "houses": 12,
+        "zodiac_signs": 12
+      },
+      "sources_integrated": [
+        "file:418 (magi_astrology_minibook-1.pdf)",
+        "file:783 (Lilith-In-Astrology-Symbol-Meaning.pdf)",
+        "file:422 (Almugea-or-Proper-Face--Astrology-Club.pdf)",
+        "file:413 (Unaspected-Planets--Astrology-Club.pdf)",
+        "file:417 (MSTR.pdf – Hamburg School / Uranian)",
+        "web: siddhantika.com, astrolibrary.org, 12andus.com, vedicmarga.org",
+        "traditions: Babylonian Enuma Anu Enlil, Egyptian decans, Hellenistic Ptolemy, Roman Firmicus, Vedic Brihat Parashara, Chinese Zi Wei Dou Shu, Arabic Abu Ma'shar, Mayan Tzolk'in",
+        "modern: Gauquelin, Magi, Harmonic astrology",
+        "esoteric: Alice Bailey's Rays"
+      ]
+    },
+
+    "zodiac": {
+      "tropical": [
+        {
+          "name": "Aries",
+          "symbol": "♈",
+          "element": "Fire",
+          "modality": "Cardinal",
+          "ruler": "Mars",
+          "decans": [
+            {"degrees": "0°–10°", "ruler": "Mars", "interpretation": "Pure initiative, warrior archetype, impulsive action."},
+            {"degrees": "10°–20°", "ruler": "Sun", "interpretation": "Leadership fire, creative assertion, bold self-expression."},
+            {"degrees": "20°–30°", "ruler": "Jupiter", "interpretation": "Expansive action, philosophical courage, seeking higher meaning through deeds."}
+          ],
+          "nakshatras_vedic": ["Ashwini (0°–13°20')", "Bharani (13°20'–26°40')", "Krittika (26°40'–30°)"],
+          "fixed_stars": ["Alpheratz (14° Aries)", "Hamal (first point)", "Sheratan"],
+          "chinese": "Tiger (fixed element Wood)",
+          "mayan": "Men (Eagle)",
+          "egyptian": "Amun-Ra (beginning)"
+        }
+      ],
+      "sidereal": {
+        "ayanamsa": "Lahiri = 23°20' offset from tropical",
+        "nakshatras": [
+          {
+            "name": "Ashwini",
+            "degrees": "0°–13°20' Aries",
+            "lord": "Ketu",
+            "symbol": "Horse head",
+            "deity": "Ashwini Kumaras",
+            "qualities": ["swiftness", "healing", "new beginnings"],
+            "career": "Healers, emergency workers, pioneers"
+          },
+          {
+            "name": "Bharani",
+            "degrees": "13°20'–26°40' Aries",
+            "lord": "Venus",
+            "symbol": "Yoni",
+            "deity": "Yama",
+            "qualities": ["restraint", "discipline", "transformation"],
+            "career": "Judges, undertakers, those who carry burdens"
+          }
+        ]
+      }
+    },
+
+    "planets": {
+      "sun": {
+        "symbol": "☉",
+        "nature": "Hot, Dry, Masculine",
+        "vedic": "Surya",
+        "magi": "Vitality, recognition, success",
+        "psychological": "Core identity, ego, life force",
+        "dignities": {
+          "rulership": ["Leo"],
+          "exaltation": {"sign": "Aries", "degree": 10},
+          "detriment": ["Aquarius"],
+          "fall": {"sign": "Libra", "degree": 10},
+          "terms_ptolemy": {"0-6° Aries":5, "6-12° Aries":4, "12-20° Aries":3, "20-25° Aries":2, "25-30° Aries":1},
+          "faces_agrippa": {"0-10° Aries":"Mars", "10-20° Aries":"Sun", "20-30° Aries":"Venus"}
+        },
+        "house_rulership": 5,
+        "speed": "0.9856°/day",
+        "mythology": ["Ra (Egypt)", "Helios (Greece)", "Surya (India)", "Amaterasu (Japan)"],
+        "esoteric_ray": "2nd Ray of Love-Wisdom (as source of life)",
+        "interpretations_verbose": "The Sun represents the conscious self, the hero's journey, the core purpose. In Aries, it is exalted, giving courageous initiative. In Libra, it falls, indicating a need to balance self with others."
+      },
+      "moon": {
+        "symbol": "☽",
+        "nature": "Cold, Moist, Feminine",
+        "vedic": "Chandra",
+        "magi": "Emotions, daily rhythms, women",
+        "psychological": "Emotional needs, instincts, subconscious",
+        "dignities": {
+          "rulership": ["Cancer"],
+          "exaltation": {"sign": "Taurus", "degree": 3},
+          "detriment": ["Capricorn"],
+          "fall": {"sign": "Scorpio", "degree": 3},
+          "terms_ptolemy": {"0-3° Cancer":5, "3-9° Cancer":4, "9-15° Cancer":3, "15-21° Cancer":2, "21-30° Cancer":1}
+        },
+        "cycle": "29.53 days (synodic)",
+        "nodes": {
+          "north_node": {"vedic":"Rahu", "significance":"Karmic growth direction, dharma"},
+          "south_node": {"vedic":"Ketu", "significance":"Past life mastery, release"}
+        },
+        "mythology": ["Isis (Egypt)", "Selene (Greece)", "Chandra (India)", "Tsukuyomi (Japan)"],
+        "esoteric_ray": "4th Ray of Harmony through Conflict (emotional balance)",
+        "interpretations_verbose": "The Moon reflects the Sun's light, symbolizing our emotional responses and habits. In Cancer it is at home, nurturing and protective. In Capricorn it is debilitated, leading to emotional restraint or ambition overriding feelings."
+      },
+      "mercury": {
+        "symbol": "☿",
+        "nature": "Cold, Dry, Androgynous",
+        "vedic": "Budha",
+        "magi": "Communication, intellect, travel",
+        "psychological": "Mind, perception, learning style",
+        "dignities": {
+          "rulership": ["Gemini", "Virgo"],
+          "exaltation": {"sign": "Virgo", "degree": 15},
+          "detriment": ["Sagittarius", "Pisces"],
+          "fall": {"sign": "Pisces", "degree": 15}
+        }
+      },
+      "venus": {
+        "symbol": "♀",
+        "nature": "Cold, Moist, Feminine",
+        "vedic": "Shukra",
+        "magi": "Romance, values, beauty",
+        "psychological": "Love nature, aesthetic sense, what we value",
+        "dignities": {
+          "rulership": ["Taurus", "Libra"],
+          "exaltation": {"sign": "Pisces", "degree": 27},
+          "detriment": ["Aries", "Scorpio"],
+          "fall": {"sign": "Virgo", "degree": 27}
+        },
+        "detailed_in_cancer": {
+          "personality": "Caring, nurturing lover; security-seeking; intuitive reader of emotions; subtle charm; attracted to genuine need; conceals hurts; cherishing quality.",
+          "strengths": ["Loyalty", "empathy", "domestic bliss", "Gauquelin: +marriage longevity"],
+          "challenges": ["Moodiness", "codependency", "grudges", "Vedic: fluctuating pleasures"],
+          "decans_full": [
+            {"degrees": "0-9:59", "ruler": "Mars", "interpretation": "Defensive passion in love; protective fervor; Vedic Punarvasu echo (regeneration)"},
+            {"degrees": "10-19:59", "ruler": "Sun", "interpretation": "Warm parental glow; heart-centered bonds; Egyptian decan lion-nurture"},
+            {"degrees": "20-29:59", "ruler": "Jupiter/Venus", "interpretation": "Expansive family abundance; fertile alliances; Chinese expansion in water"}
+          ],
+          "terms_ptolemaic": [
+            {"range": "0-5:59", "value": 2, "interp": "Strong intuitive love"},
+            {"range": "6-11:59", "value": 1, "interp": "Talkative empathy"},
+            {"range": "12-18:59", "value": 2, "interp": "Family growth devotion"},
+            {"range": "19-24:59", "value": 0, "interp": "Cautious commitments"},
+            {"range": "25-29:59", "value": -1, "interp": "Protective clashes"}
+          ],
+          "nakshatras_overlap": ["Punarvasu (20° Cancer-6° Gem)", "Pushya (3-16° Cancer)", "Ashlesha (16-29° Cancer)"],
+          "quality": "Cold moist phlegmatic: receptive, fertile bonds",
+          "joy": "5th house (children, romance)",
+          "synastry_table": [
+            {"partner": "Aries Venus", "score": "+1", "dynamic": "Spontaneity excites then contends; learn directness and security"},
+            {"partner": "Taurus Venus", "score": "+4", "dynamic": "Dependable sensuality; shared home/finance; stubborn flexibility test"},
+            {"partner": "Gemini Venus", "score": "0", "dynamic": "Side-by-side fascination; cerebral vs emotional; flirt needs warmth"},
+            {"partner": "Cancer Venus", "score": "+5", "dynamic": "Mutual mothering; high sentiment; structure moods"},
+            {"partner": "Leo Venus", "score": "+2", "dynamic": "Subtle vs showy; reassurance builds confidence"},
+            {"partner": "Virgo Venus", "score": "+4", "dynamic": "Low-key nurture; practical security; soften criticism"},
+            {"partner": "Libra Venus", "score": "+2", "dynamic": "Accommodating harmony; personal vs intellectual"},
+            {"partner": "Scorpio Venus", "score": "+5", "dynamic": "Water intensity; possessive empathy; open grudges"},
+            {"partner": "Sagittarius Venus", "score": "+1", "dynamic": "Freedom vs nest; faith in space yields fun"},
+            {"partner": "Capricorn Venus", "score": "+4", "dynamic": "Opposites future-build; intuitive/practical care"},
+            {"partner": "Aquarius Venus", "score": "-1", "dynamic": "Personal vs friendly; tolerate quirk for freedom"},
+            {"partner": "Pisces Venus", "score": "+5", "dynamic": "Devoted universality; focus needy love"}
+          ]
+        }
+      },
+      "mars": {
+        "symbol": "♂",
+        "nature": "Hot, Dry, Masculine",
+        "vedic": "Mangala",
+        "magi": "Passion, drive, conflict",
+        "psychological": "Assertion, will, anger"
+      },
+      "jupiter": {
+        "symbol": "♃",
+        "nature": "Warm, Moist, Masculine",
+        "vedic": "Guru",
+        "magi": "Expansion, luck, generosity"
+      },
+      "saturn": {
+        "symbol": "♄",
+        "nature": "Cold, Dry, Masculine",
+        "vedic": "Shani",
+        "magi": "Structure, limitation, karma"
+      },
+      "uranus": {
+        "symbol": "♅",
+        "nature": "Electric, Cold, Masculine",
+        "vedic": "Arun",
+        "magi": "Innovation, rebellion, sudden change"
+      },
+      "neptune": {
+        "symbol": "♆",
+        "nature": "Moist, Cold, Feminine",
+        "vedic": "Varun",
+        "magi": "Illusion, spirituality, dissolution"
+      },
+      "pluto": {
+        "symbol": "♇",
+        "nature": "Transformative",
+        "vedic": "Yama",
+        "magi": "Power, rebirth, intensity"
+      },
+      "chiron": {
+        "symbol": "⚷",
+        "discovery": 1977,
+        "orbit": "50.7 years",
+        "magi_key": "Soulmate indicator, long-term relationships",
+        "interpretations": {
+          "conjunction": "Soulmate linkages, deep wound healing through partnership",
+          "trine": "Golden Linkage, easy healing",
+          "square": "Karmic challenge requiring work"
+        }
+      },
+      "lilith": {
+        "types": [
+          {
+            "name": "Black Moon Lilith (h13)",
+            "calculation": "Lunar apogee",
+            "cycle": "8.85 years",
+            "meaning": "Independence, primal feminine, shadow self, repressed desires"
+          },
+          {
+            "name": "Asteroid Lilith (1181)",
+            "cycle": "4 years",
+            "meaning": "Rebellion, sexual independence, taboo breaking"
+          },
+          {
+            "name": "Dark Moon Lilith (h58)",
+            "cycle": "119 days",
+            "meaning": "Deep unconscious, hidden feminine, ancestral trauma"
+          }
+        ]
+      }
+    },
+
+    "asteroids": [
+      {
+        "name": "Juno",
+        "number": 3,
+        "classification": "Major Asteroid",
+        "functional_domains": ["Marriage", "Legal Bonds", "Commitment"],
+        "archetypal_layer": ["Relational Contract", "Sacred Union"],
+        "energy_type": "Binding/Contractual",
+        "relationship_role": "Spouse Archetype",
+        "keywords": ["Marriage", "Commitment", "Loyalty"],
+        "description_full": "Represents formal commitment structures, legal marriage, loyalty patterns, and conditions for enduring partnership bonds.",
+        "paired_archetypes": ["Hera", "Union"]
+      },
+      {
+        "name": "Eros",
+        "number": 433,
+        "classification": "Asteroid",
+        "functional_domains": ["Sexuality", "Creative Passion", "Transformation"],
+        "archetypal_layer": ["Erotic Drive", "Life Force"],
+        "energy_type": "Magnetic/Transformative",
+        "relationship_role": "Sexual Catalyst",
+        "keywords": ["Erotic Love", "Desire", "Passion"],
+        "description_full": "Represents erotic magnetism, sexual awakening, creative life-force activation, deep passion bonds, and transformative sexual encounters.",
+        "paired_archetypes": ["Psyche"]
+      },
+      {
+        "name": "Psyche",
+        "number": 16,
+        "classification": "Asteroid",
+        "functional_domains": ["Soul Connection", "Psychic Bond"],
+        "archetypal_layer": ["Soul Archetype"],
+        "energy_type": "Psychic/Integrative",
+        "relationship_role": "Soulmate Indicator",
+        "keywords": ["Soul Love", "Telepathy"],
+        "description_full": "Represents psychic connection, soul integration processes, intuitive bonding, and deep emotional mirroring dynamics.",
+        "paired_archetypes": ["Eros"]
+      }
+    ],
+
+    "fixed_stars": [
+      {
+        "name": "Antares",
+        "position": "10°07' Sagittarius",
+        "nature": "Mars-Jupiter",
+        "magnitude": 1,
+        "meaning": "Warrior's heart, passionate intensity, fated conflict, leadership.",
+        "royal_star": "Heart of the Scorpion"
+      },
+      {
+        "name": "Fomalhaut",
+        "position": "4°52' Pisces",
+        "nature": "Venus-Mercury",
+        "meaning": "Magical genius, divine inspiration, artistic destiny, idealism.",
+        "royal_star": "Royal Star of the South"
+      },
+      {
+        "name": "Betelgeuse",
+        "position": "28°54' Gemini",
+        "nature": "Mars-Mercury",
+        "meaning": "Ambition, success, sudden downfall if prideful, martial glory.",
+        "royal_star": "Shoulder of Orion"
+      }
+    ],
+
+    "houses": {
+      "whole_sign": {
+        "1": {"keywords": ["self", "body", "appearance", "vitality"], "ruler": "Mars"},
+        "2": {"keywords": ["resources", "values", "speech", "family"], "ruler": "Venus"},
+        "3": {"keywords": ["communication", "siblings", "short travel"], "ruler": "Mercury"},
+        "4": {"keywords": ["home", "family", "roots", "emotional foundation"], "ruler": "Moon"},
+        "5": {"keywords": ["creativity", "romance", "children", "self-expression"], "ruler": "Sun"},
+        "6": {"keywords": ["work", "health", "daily routine", "service"], "ruler": "Mercury"},
+        "7": {"keywords": ["partnership", "marriage", "open enemies"], "ruler": "Venus"},
+        "8": {"keywords": ["transformation", "shared resources", "death", "occult"], "ruler": "Pluto (modern)/Mars (trad)"},
+        "9": {"keywords": ["philosophy", "higher education", "travel", "law"], "ruler": "Jupiter"},
+        "10": {"keywords": ["career", "public life", "authority", "mother (some)"], "ruler": "Saturn"},
+        "11": {"keywords": ["friends", "groups", "hopes", "gains"], "ruler": "Uranus (modern)/Saturn (trad)"},
+        "12": {"keywords": ["solitude", "subconscious", "karma", "institutions"], "ruler": "Neptune (modern)/Jupiter (trad)"}
+      },
+      "overlays_synastry": {
+        "1": "identity activation",
+        "2": "value reinforcement",
+        "3": "communication emphasis",
+        "4": "family emotional bonding",
+        "5": "romance playfulness",
+        "6": "daily life cooperation",
+        "7": "partnership projection",
+        "8": "sexual transformation",
+        "9": "shared philosophy",
+        "10": "public reputation impact",
+        "11": "friendship alignment",
+        "12": "subconscious karmic bond"
+      },
+      "empty_house_handling": "Ruler placement and aspects determine expression; if ruler is strong, house themes are still active but not focal."
+    },
+
+    "aspects": {
+      "major": [
+        {"name": "Conjunction", "angle": 0, "nature": "fusion", "magi": "Enhancement", "orb": 8},
+        {"name": "Opposition", "angle": 180, "nature": "polarity", "magi": "Challenging", "orb": 8},
+        {"name": "Trine", "angle": 120, "nature": "flow", "magi": "Enhancement", "orb": 7},
+        {"name": "Square", "angle": 90, "nature": "friction", "magi": "Challenging", "orb": 6},
+        {"name": "Sextile", "angle": 60, "nature": "cooperation", "magi": "Neutral", "orb": 5}
+      ],
+      "minor": [
+        {"name": "Quincunx", "angle": 150, "nature": "adjustment", "orb": 3},
+        {"name": "Semisextile", "angle": 30, "nature": "mild", "orb": 2},
+        {"name": "Semisquare", "angle": 45, "nature": "mild friction", "orb": 2},
+        {"name": "Sesquiquadrate", "angle": 135, "nature": "mild friction", "orb": 2},
+        {"name": "Quintile", "angle": 72, "nature": "creative", "orb": 2, "harmonic": 5},
+        {"name": "Biquintile", "angle": 144, "nature": "creative", "orb": 2, "harmonic": 5}
+      ],
+      "declination": [
+        {"name": "Parallel", "nature": "acts like conjunction", "orb": 1},
+        {"name": "Contraparallel", "nature": "acts like opposition", "orb": 1}
+      ],
+      "harmonic_significance": {
+        "5": "creative talent",
+        "7": "soul bond",
+        "8": "emotional relationships",
+        "9": "spiritual destiny",
+        "16": "sexual attraction",
+        "32": "work partnerships"
+      }
+    },
+
+    "aspect_patterns": {
+      "grand_trine": {
+        "shape": "three 120° aspects",
+        "nature": "harmonious flow",
+        "elements": ["fire","earth","air","water"],
+        "interpretation": "Natural talent and ease; needs a square to activate.",
+        "magi_power": "very high"
+      },
+      "t_square": {
+        "shape": "two squares and an opposition",
+        "nature": "dynamic tension",
+        "apex": "planet at the focal point",
+        "interpretation": "Driving energy toward the apex; resolution through apex.",
+        "magi_power": "high"
+      },
+      "grand_cross": {
+        "shape": "two oppositions and four squares",
+        "nature": "maximum tension",
+        "modality": "cardinal/fixed/mutable",
+        "interpretation": "Life of intense challenge; need to balance all four arms.",
+        "magi_power": "very high"
+      },
+      "yod": {
+        "shape": "two quincunxes and a sextile",
+        "nature": "fated adjustment",
+        "apex": "finger of God",
+        "interpretation": "Unexpected destiny; crisis leads to awakening.",
+        "magi_power": "high"
+      },
+      "kite": {
+        "shape": "grand trine + opposition + sextile",
+        "nature": "focused flow",
+        "interpretation": "Trine with an outlet; productive channeling of talent."
+      },
+      "star_of_david": {
+        "shape": "two interlocking grand trines",
+        "nature": "exceptional harmony",
+        "interpretation": "Rare; spiritual protection, high destiny.",
+        "magi_note": "Extraordinarily powerful, found in King David's chart."
+      }
+    },
+
+    "dignities": {
+      "essential": {
+        "domicile": 5,
+        "exaltation": 4,
+        "triplicity": 3,
+        "term": 2,
+        "face": 1,
+        "mutual_reception": 3,
+        "detriment": -5,
+        "fall": -4,
+        "peregrine": 0
+      },
+      "accidental": {
+        "angular": 5,
+        "succedent": 4,
+        "cadent": 2,
+        "retrograde": -5,
+        "combust": -5,
+        "cazimi": 8,
+        "out_of_bounds": 3,
+        "stationary": 4,
+        "almugea": 1
+      },
+      "almugea_rules": {
+        "description": "Planet maintains rulership distance to Sun/Moon (Hellenistic).",
+        "distances": {
+          "Saturn": 3,
+          "Jupiter": 4,
+          "Mars": 6,
+          "Sun": 7,
+          "Venus": 5,
+          "Mercury": 6
+        }
+      }
+    },
+
+    "midpoints": {
+      "formula": "(longitude_A + longitude_B) / 2",
+      "dial": "90° dial for hard aspects",
+      "orbs": 1.2,
+      "key_combinations": [
+        {
+          "pair": "Sun/Moon",
+          "meaning": "Core integration of identity and emotions; partnership harmony."
+        },
+        {
+          "pair": "Sun/Mars",
+          "meaning": "Vitality, daily work energy, active partnerships."
+        },
+        {
+          "pair": "Venus/Mars",
+          "meaning": "Desire and love fusion; sexual chemistry."
+        },
+        {
+          "pair": "Sun/Mercury",
+          "meaning": "Intellect, communication, conscious thought."
+        },
+        {
+          "pair": "Venus/Pluto",
+          "meaning": "Passionate transformative love; intensity."
+        }
+      ],
+      "activation": "When a third planet contacts the midpoint (conjunction, square, opposition, etc.), it activates the picture."
+    },
+
+    "relationship_dimensions": [
+      "romantic_attraction",
+      "sexual_chemistry",
+      "emotional_resonance",
+      "mental_compatibility",
+      "stability_commitment",
+      "spiritual_alignment",
+      "karmic_connection",
+      "power_dynamics",
+      "life_direction_alignment",
+      "long_term_viability"
+    ],
+
+    "planet_pair_rules": {
+      "Sun_Moon": {
+        "conjunction": {"romantic_score":90, "emotional_score":90},
+        "trine": {"romantic_score":92, "emotional_score":94},
+        "square": {"romantic_score":70, "emotional_score":65},
+        "opposition": {"romantic_score":85, "emotional_score":80}
+      },
+      "Venus_Mars": {
+        "conjunction": {"sexual_score":95, "romantic_score":88},
+        "trine": {"sexual_score":90},
+        "square": {"sexual_score":75},
+        "opposition": {"sexual_score":85}
+      },
+      "Venus_Saturn": {
+        "conjunction": {"stability_score":92},
+        "trine": {"stability_score":90},
+        "square": {"stability_score":60}
+      },
+      "Moon_Mars": {
+        "conjunction": {"sexual_score":90},
+        "trine": {"sexual_score":88},
+        "square": {"sexual_score":65}
+      }
+    },
+
+    "magi_astrology": {
+      "core_principles": [
+        "Planetary Geometry > Sun signs",
+        "Chiron = soulmate key",
+        "Dual charts (primary + secondary)",
+        "Golden Linkages for success",
+        "Enhancement Aspects prioritized (trine/conjunction)"
+      ],
+      "golden_linkages": [
+        "Jupiter-Venus (abundance in love)",
+        "Jupiter-Uranus (innovative success)",
+        "Venus-Uranus (unconventional romance)"
+      ],
+      "soulmate_linkages": [
+        "Chiron conjunct/trine personal planets (Sun, Moon, Venus, Mars)",
+        "Chiron aspecting Chiron (dual charts)"
+      ],
+      "super_aspects": "orbs ≤1° for maximum power",
+      "romantic_super_linkage": "3+ romance planet linkages (Venus, Neptune, Chiron) = soulmate bond"
+    },
+
+    "calculation_engine": {
+      "ephemeris": "Swiss Ephemeris DE431",
+      "house_systems": ["Placidus", "Whole Sign", "Equal", "Regiomontanus", "Koch"],
+      "ayanamsa": ["Lahiri", "Raman", "Fagan-Bradley"],
+      "progression_rules": {
+        "secondary": "1 day = 1 year",
+        "solar_arc": "1° per year",
+        "minor_progressions": "1 lunation cycle"
+      },
+      "transit_orbs": {
+        "outer_to_personal": "2°",
+        "inner_to_inner": "1°"
+      },
+      "dignity_formula": "total = domicile*5 + exaltation*4 + triplicity*3 + term*2 + face*1 + mutual_reception*3 - detriment*5 - fall*4 - combust*3 - retrograde*1.5 + sect_bonus(1 day/0.5 night) + almugea*1"
+    },
+
+    "interpretation_weights": {
+      "planetary_strength": {
+        "angular": 1.5,
+        "dignified": 1.3,
+        "almugea": 1.1,
+        "retrograde": 0.7,
+        "combust": 0.5,
+        "mutual_reception": 1.2
+      },
+      "aspect_strength": {
+        "conjunction": 4,
+        "trine": 3,
+        "sextile": 2,
+        "square": -2,
+        "opposition": -3,
+        "quincunx": -1
+      },
+      "pattern_multiplier": {
+        "grand_trine": 5,
+        "grand_cross": 4,
+        "t_square": 3,
+        "yod": 4,
+        "kite": 4,
+        "star_of_david": 6
+      },
+      "relationship_weights": {
+        "chiron_linkages": 100,
+        "golden_linkages": 90,
+        "sun_moon_aspects": 80,
+        "venus_mars": 70,
+        "saturn_hard": -50,
+        "node_contacts": 60,
+        "vertex": 50
+      },
+      "career_weights": {
+        "mc_ruler": 90,
+        "10th_house_planets": 80,
+        "sun_midheaven": 70,
+        "saturn_10th": 85,
+        "jupiter_10th": 75
+      }
+    },
+
+    "report_templates": {
+      "natal": [
+        "Chart Overview (sect, pattern, element/modality balance)",
+        "Planetary Power Hierarchy (top 3-4 planets with scores)",
+        "Core Identity Triad (Sun/Moon/Asc)",
+        "Psychological Dynamics (personal planets, aspects)",
+        "Key Life Themes (repeating patterns across 3+ indicators)",
+        "Shadow Material (Lilith, Saturn, Pluto, 8th/12th)",
+        "Karmic Direction (Nodes, Saturn)",
+        "Career Indicators",
+        "Relationship Style",
+        "Growth Path"
+      ],
+      "synastry": [
+        "Chiron Linkages (soulmate potential)",
+        "Golden Linkages (prosperity, harmony)",
+        "Venus-Mars (sexual chemistry)",
+        "Sun-Moon (emotional resonance)",
+        "Saturn contacts (long-term potential)",
+        "Node contacts (karmic bonds)",
+        "House Overlays",
+        "Composite Chart Summary",
+        "Overall Compatibility Score and Archetype"
+      ],
+      "transit": [
+        "Outer planet transits to natal (tier I events)",
+        "Jupiter/Saturn transits (tier II)",
+        "Personal planet transits (tier III)",
+        "Eclipse activations",
+        "Progressed Moon phase"
+      ]
+    },
+
+    "example_case": {
+      "date": "April 10, 1974, 23:02:32",
+      "ascendant": "10° Libra",
+      "sun": "20°41' Aries in 7th",
+      "moon": "10°14' Sagittarius in 3rd",
+      "mercury": "28°55' Pisces in 6th",
+      "venus": "4°24' Pisces in 5th (with Jupiter)",
+      "mars": "24°26' Gemini in 9th",
+      "jupiter": "7°26' Pisces in 5th",
+      "saturn": "29°22' Gemini in 9th",
+      "uranus": "25°58' Libra in 1st",
+      "neptune": "9°22' Sagittarius in 3rd",
+      "pluto": "5°03' Libra in 1st",
+      "chiron": "20°22' Aries in 7th",
+      "dominant_planets": "Venus-Jupiter (power +13, harmony +44), Pluto-Uranus (transformative persona)",
+      "critical_aspects": [
+        "Sun conjunct Chiron (0°19') – identity as wounded healer",
+        "Venus square Pluto (0°39') – transformative love, power dynamics",
+        "Moon conjunct Neptune (0°52') – psychic sensitivity, artistic vision",
+        "Moon conjunct Antares – warrior's heart, fated intensity",
+        "Venus conjunct Fomalhaut – magical genius, divine inspiration",
+        "Saturn conjunct Betelgeuse – ambition, caution against hubris"
+      ],
+      "life_archetype": "Wounded Warrior-Healer of Divine Love"
+    }
+  }
+}

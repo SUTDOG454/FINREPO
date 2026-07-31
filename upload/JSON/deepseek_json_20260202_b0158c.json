@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "data": {
+    "user": {
+      "id": 123,
+      "name": "John Doe",
+      "email": "john@example.com"
+    }
+  },
+  "verbose": {
+    "timestamp": "2024-01-15T10:30:00Z",
+    "processing_time_ms": 45,
+    "server": "api-01",
+    "cache_status": "miss",
+    "database_queries": 3,
+    "additional_info": "User preferences loaded from cache"
+  },
+  "debug": {
+    "request_id": "req_abc123",
+    "endpoint": "/api/v1/users/123",
+    "parameters": {"include": "profile,settings"}
+  }
+}

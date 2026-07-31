@@ -1,0 +1,466 @@
+{
+  "metadata": {
+    "version": "6.5.0",
+    "name": "Astro Master Reference",
+    "description": "Comprehensive astrological database with asteroids, fixed stars, aspects, archetypal framework, and meta-engine.",
+    "last_updated": "2026-03-28",
+    "author": "Astro Meta Engine v3.5"
+  },
+  "asteroids": {
+    "major": [
+      { "number": 1, "name": "Ceres", "keywords": ["nurturing", "mothering", "sustenance", "loss"], "meaning": "Nurturing, motherhood, and our need to be cared for", "synastry": "Shows how we nurture others and seek nourishment in relationships" },
+      { "number": 2, "name": "Pallas Athena", "keywords": ["wisdom", "strategy", "healing", "craftsmanship"], "meaning": "Wisdom, strategic thinking, creative problem-solving", "synastry": "Intellectual compatibility and mutual respect" },
+      { "number": 3, "name": "Juno", "keywords": ["commitment", "loyalty", "marriage", "fidelity"], "meaning": "Marriage, commitment, and what we seek in long-term partnerships", "synastry": "Marriage potential and commitment dynamics" },
+      { "number": 4, "name": "Vesta", "keywords": ["devotion", "focus", "service", "purity"], "meaning": "Devotion, focus, and what we dedicate ourselves to", "synastry": "Shared dedication and mutual service" },
+      { "number": 5, "name": "Astraea", "keywords": ["justice", "innocence", "discrimination", "order"], "meaning": "Justice, fairness, maintaining order", "synastry": "How we maintain fairness and balance" },
+      { "number": 6, "name": "Hebe", "keywords": ["youth", "rejuvenation", "service", "renewal"], "meaning": "Youth, vitality, and the ability to renew ourselves", "synastry": "Shared youthfulness and mutual rejuvenation" },
+      { "number": 7, "name": "Iris", "keywords": ["communication", "messages", "rainbow", "hope"], "meaning": "Communication, messages, bridging connections", "synastry": "Quality of communication and understanding" },
+      { "number": 8, "name": "Flora", "keywords": ["beauty", "flowers", "nature", "sensuality"], "meaning": "Natural beauty, sensuality, appreciation of aesthetics", "synastry": "Aesthetic compatibility and sensual attraction" },
+      { "number": 9, "name": "Metis", "keywords": ["wisdom", "counsel", "prudence", "strategy"], "meaning": "Wisdom, prudence, wise counsel", "synastry": "Intellectual support and wise guidance" },
+      { "number": 10, "name": "Hygeia", "keywords": ["health", "healing", "wellness", "prevention"], "meaning": "Health, healing, wholeness", "synastry": "Health compatibility and mutual wellness support" }
+    ],
+    "minor": [
+      { "number": 11, "name": "Parthenope", "keywords": ["beauty", "charm", "attraction", "song"], "meaning": "Charm, beauty, magnetic attraction", "synastry": "Physical attraction and mutual charm" },
+      { "number": 12, "name": "Victoria", "keywords": ["victory", "success", "triumph", "achievement"], "meaning": "Victory, success, achievement", "synastry": "Mutual support in achieving goals" },
+      { "number": 13, "name": "Egeria", "keywords": ["inspiration", "muse", "intuition", "guidance"], "meaning": "Inspiration, intuition, inner guidance", "synastry": "Mutual inspiration and intuitive understanding" },
+      { "number": 14, "name": "Irene", "keywords": ["peace", "harmony", "tranquility", "serenity"], "meaning": "Peace, harmony, tranquility", "synastry": "Peaceful coexistence and harmonious energy" },
+      { "number": 15, "name": "Eunomia", "keywords": ["order", "law", "harmony", "organization"], "meaning": "Order, law, harmonious organization", "synastry": "Maintaining order and structure together" },
+      { "number": 16, "name": "Psyche", "keywords": ["soul", "psychology", "transformation", "love"], "meaning": "Soul, psychology, spiritual transformation", "synastry": "Soul-level connections and psychological compatibility" },
+      { "number": 17, "name": "Tethys", "keywords": ["nurturing", "flow", "adaptation", "intuition"], "meaning": "Nurturing, emotional flow, adaptation", "synastry": "Emotional compatibility and intuitive bonding" },
+      { "number": 18, "name": "Melpomene", "keywords": ["tragedy", "drama", "emotion", "expression"], "meaning": "Emotional expression, drama, catharsis", "synastry": "Emotional intensity and dramatic expression" },
+      { "number": 19, "name": "Fortuna", "keywords": ["luck", "fortune", "fate", "destiny"], "meaning": "Luck, fortune, destiny", "synastry": "Fortunate connections and destined meetings" },
+      { "number": 20, "name": "Massalia", "keywords": ["commerce", "trade", "exchange", "communication"], "meaning": "Commerce, exchange, communication", "synastry": "Exchange of ideas and mutual benefit" }
+    ],
+    "trans_neptunian": [
+      { "number": 50000, "name": "Quaoar", "keywords": ["creation", "order", "law"], "meaning": "Tongva creator god; represents manifestation through structure", "synastry": "Shared sense of cosmic order and creation" },
+      { "number": 90377, "name": "Sedna", "keywords": ["cold", "grief", "survival"], "meaning": "Inuit sea goddess; survival through suffering", "synastry": "Karmic isolation, deep healing" },
+      { "number": 136199, "name": "Eris", "keywords": ["discord", "truth", "catalyst"], "meaning": "Goddess of discord; necessary chaos", "synastry": "Catalyst for truth, disruption of norms" },
+      { "number": 136108, "name": "Haumea", "keywords": ["fertility", "birth", "regeneration"], "meaning": "Hawaiian goddess of childbirth; manifestation", "synastry": "Creative fertility, renewal" },
+      { "number": 136472, "name": "Makemake", "keywords": ["creation", "fertility", "manifestation"], "meaning": "Rapanui creator god; ecological destiny", "synastry": "Manifesting abundance, environmental connection" },
+      { "number": 90482, "name": "Orcus", "keywords": ["oaths", "underworld", "justice"], "meaning": "Etruscan underworld god; keeper of oaths", "synastry": "Karmic contracts, promises kept" },
+      { "number": 28978, "name": "Ixion", "keywords": ["betrayal", "hubris", "repetition"], "meaning": "Greek figure bound to a wheel; cycles of transgression", "synastry": "Recurring patterns, karmic lessons" },
+      { "number": 20000, "name": "Varuna", "keywords": ["cosmic law", "truth", "order"], "meaning": "Vedic god of cosmic order; divine justice", "synastry": "Alignment with universal law" },
+      { "number": 19521, "name": "Chaos", "keywords": ["primordial void", "potential", "beginnings"], "meaning": "Primordial void; creation from chaos", "synastry": "Unlimited potential, beginnings" }
+    ]
+  },
+  "fixed_stars": [
+    { "name": "Aldebaran", "longitude": "9°47′ Gemini", "mag": 0.9, "nature": "Mars", "interpretation": "Honor, eloquence, integrity, popularity, often violence, danger, responsibility." },
+    { "name": "Antares", "longitude": "9°46′ Sagittarius", "mag": 1.0, "nature": "Mars-Jupiter", "interpretation": "Adventurous, stubborn, rash, destructive, commanding, leadership." },
+    { "name": "Regulus", "longitude": "29°50′ Leo", "mag": 1.4, "nature": "Mars-Jupiter", "interpretation": "Success, fame, leadership, but danger of violent fall." },
+    { "name": "Sirius", "longitude": "14°05′ Cancer", "mag": -1.5, "nature": "Venus-Jupiter", "interpretation": "Wealth, fame, high office, but also caution." },
+    { "name": "Vega", "longitude": "15°19′ Capricorn", "mag": 0.0, "nature": "Venus-Mercury", "interpretation": "Artistic talent, idealism, generosity, but possible vanity." },
+    { "name": "Arcturus", "longitude": "24°14′ Libra", "mag": -0.1, "nature": "Jupiter-Mars", "interpretation": "Prosperity, justice, protection, leadership." },
+    { "name": "Spica", "longitude": "23°50′ Libra", "mag": 1.0, "nature": "Venus-Mars", "interpretation": "Success, wealth, artistry, good fortune." },
+    { "name": "Betelgeuse", "longitude": "28°45′ Gemini", "mag": 0.5, "nature": "Mars-Mercury", "interpretation": "Great fortune but danger of sudden fall." },
+    { "name": "Rigel", "longitude": "16°50′ Gemini", "mag": 0.1, "nature": "Jupiter-Saturn", "interpretation": "Technical skill, ambition, but eventual downfall." },
+    { "name": "Capella", "longitude": "21°51′ Gemini", "mag": 0.1, "nature": "Mars-Mercury", "interpretation": "Curiosity, versatility, but restlessness." },
+    { "name": "Pollux", "longitude": "23°13′ Cancer", "mag": 1.1, "nature": "Mars", "interpretation": "Speculative nature, cunning, but danger." },
+    { "name": "Castor", "longitude": "20°14′ Cancer", "mag": 1.6, "nature": "Mars-Mercury", "interpretation": "Intellect, sudden fame or loss." },
+    { "name": "Algol", "longitude": "26°10′ Taurus", "mag": 2.1, "nature": "Saturn-Jupiter", "interpretation": "Violence, beheading, intense transformation." },
+    { "name": "Pleiades", "longitude": "29°58′ Taurus", "mag": 1.6, "nature": "Moon-Mars", "interpretation": "Weeping, sorrow, but also vision and inspiration." },
+    { "name": "Deneb", "longitude": "5°15′ Pisces", "mag": 1.3, "nature": "Venus-Mercury", "interpretation": "Creativity, psychic ability, but scattered." },
+    { "name": "Altair", "longitude": "1°45′ Aquarius", "mag": 0.8, "nature": "Mars-Jupiter", "interpretation": "Boldness, enterprise, but risk-taking." },
+    { "name": "Fomalhaut", "longitude": "3°52′ Pisces", "mag": 1.2, "nature": "Venus-Mercury", "interpretation": "Spiritual insight, but also addiction potential." },
+    { "name": "Acrux", "longitude": "23°46′ Scorpio", "mag": 0.8, "nature": "Mars-Jupiter", "interpretation": "Bold action, leadership, but can bring conflict." },
+    { "name": "Mimosa", "longitude": "8°14′ Scorpio", "mag": 1.3, "nature": "Mars-Venus", "interpretation": "Artistic fame, magnetic presence." },
+    { "name": "Gacrux", "longitude": "21°46′ Libra", "mag": 1.6, "nature": "Mars-Mercury", "interpretation": "Sharp tongue, legal matters." },
+    { "name": "Hadar", "longitude": "16°12′ Scorpio", "mag": 0.6, "nature": "Jupiter-Saturn", "interpretation": "Authority through discipline." },
+    { "name": "Shaula", "longitude": "23°54′ Sagittarius", "mag": 1.6, "nature": "Mars-Mercury", "interpretation": "Strategic insight, hidden danger." },
+    { "name": "Lesath", "longitude": "24°07′ Sagittarius", "mag": 2.7, "nature": "Mars-Mercury", "interpretation": "Hidden danger, poisoning." },
+    { "name": "Alnilam", "longitude": "23°15′ Gemini", "mag": 1.7, "nature": "Jupiter-Saturn", "interpretation": "Sudden fortune, fame." },
+    { "name": "Alnitak", "longitude": "22°52′ Gemini", "mag": 1.8, "nature": "Mars-Mercury", "interpretation": "Inventive thinking." },
+    { "name": "Mintaka", "longitude": "22°20′ Gemini", "mag": 2.2, "nature": "Mars-Mercury", "interpretation": "Decisive action." },
+    { "name": "Saiph", "longitude": "20°38′ Gemini", "mag": 2.1, "nature": "Saturn-Mars", "interpretation": "Delayed success." },
+    { "name": "Wezen", "longitude": "18°36′ Cancer", "mag": 1.8, "nature": "Mars-Mercury", "interpretation": "Strength, loyalty." },
+    { "name": "Adhara", "longitude": "19°30′ Cancer", "mag": 1.5, "nature": "Venus-Jupiter", "interpretation": "Artistic talent, fame." },
+    { "name": "Mirzam", "longitude": "15°42′ Cancer", "mag": 2.0, "nature": "Mars-Jupiter", "interpretation": "Proclamation, news." },
+    { "name": "Aludra", "longitude": "22°34′ Cancer", "mag": 2.4, "nature": "Mars", "interpretation": "Boldness, courage." },
+    { "name": "Navi", "longitude": "23°58′ Cancer", "mag": 2.5, "nature": "Mars-Mercury", "interpretation": "Navigation, direction." }
+  ],
+  "aspects": {
+    "interpretation_guidelines": {
+      "synthesis_principles": [
+        "Never interpret aspects in isolation—always consider sign, house, dignity.",
+        "Outer planet aspects are generational unless involving angles or luminaries.",
+        "Applying aspects are more dynamic than separating.",
+        "Exact aspects (within 1°) are most powerful.",
+        "Aspects from angular houses are stronger.",
+        "Multiple aspects to same planet create complex dynamics.",
+        "Aspect patterns (T-square, Grand Trine, etc.) override individual aspects."
+      ],
+      "positive_use_vs_shadow": "Every aspect has constructive and destructive expressions—choice and consciousness determine expression.",
+      "timing_considerations": "Aspects activate at different life stages based on progressions and transits.",
+      "free_will": "Aspects show potential dynamics, not fated outcomes."
+    },
+    "major_aspects": {
+      "conjunction": { "basic_meaning": "Fusion of energies, intensification.", "positive": "Combined power, focus, synergy.", "challenges": "Over-identification, merging, lack of objectivity." },
+      "opposition": { "basic_meaning": "Polarization, tension, awareness through conflict.", "positive": "Balance, perspective, complementary strengths.", "challenges": "Conflict, projection, seesaw dynamics." },
+      "trine": { "basic_meaning": "Harmony, flow, ease.", "positive": "Natural talent, effortless expression.", "challenges": "Complacency, taking gifts for granted." },
+      "square": { "basic_meaning": "Friction, challenge, growth through crisis.", "positive": "Motivation to overcome obstacles, ambition.", "challenges": "Frustration, conflict, tension." },
+      "sextile": { "basic_meaning": "Opportunity, potential for harmony.", "positive": "Openings, cooperation, skill development.", "challenges": "Opportunity missed without effort." }
+    },
+    "detailed_aspects": {
+      "mars_jupiter_conj": {
+        "pair": ["Mars", "Jupiter"],
+        "basic_meaning": "Expanded action, successful activity, abundant energy.",
+        "positive_expressions": ["Success through action", "Abundant energy and enthusiasm", "Lucky in pursuits", "Good at sports and competition", "Confident action", "Marriage indicator"],
+        "synastry_note": "High-energy relationships and mutual motivation."
+      },
+      "mars_saturn_conj": {
+        "pair": ["Mars", "Saturn"],
+        "basic_meaning": "Disciplined action, controlled energy, frustrated drive.",
+        "positive_expressions": ["Disciplined and persistent", "Controlled strength", "Endurance", "Strategic action"],
+        "challenges": ["Blocked or frustrated energy", "Difficulty asserting self", "Chronic obstacles", "Anger suppression"],
+        "synastry_note": "Binds through shared struggle; may feel heavy."
+      },
+      "mars_uranus_conj": {
+        "pair": ["Mars", "Uranus"],
+        "basic_meaning": "Explosive action, sudden energy bursts, rebellion.",
+        "positive_expressions": ["Innovative action", "Quick reflexes", "Revolutionary energy", "Breakthroughs"],
+        "challenges": ["Accident-prone", "Erratic energy", "Impulsive and unpredictable", "Rebellious actions"],
+        "synastry_note": "Electric, unstable chemistry; exciting but volatile."
+      },
+      "mars_neptune_conj": {
+        "pair": ["Mars", "Neptune"],
+        "basic_meaning": "Dissolved action, spiritual warrior, confused drive.",
+        "positive_expressions": ["Spiritual warrior", "Artistic action", "Compassionate assertiveness", "Dance, film, arts"],
+        "challenges": ["Weak will or follow-through", "Passive-aggressive", "Energy drains easily", "Susceptible to deception"],
+        "synastry_note": "Glamour and spiritual/erotic fantasy; risk of confusion."
+      },
+      "mars_pluto_conj": {
+        "pair": ["Mars", "Pluto"],
+        "basic_meaning": "Powerful action, compulsive drive, dangerous energy.",
+        "psychological_theme": "Intense willpower, potential for violence or profound transformation.",
+        "positive_expressions": ["Incredible willpower", "Transformative action", "Surgical precision", "Sexual power"],
+        "challenges": ["Dangerous impulses", "Compulsive behavior", "Power struggles", "Destructive anger"],
+        "synastry_note": "Intense physical/sexual connection; obsession, power struggles."
+      },
+      "jupiter_saturn_conj": {
+        "pair": ["Jupiter", "Saturn"],
+        "basic_meaning": "Expansion meets limitation, optimism meets realism.",
+        "positive_expressions": ["Balanced growth", "Philosophical realism", "Lasting expansion", "Wisdom from experience"],
+        "challenges": ["Alternating optimism and pessimism", "Growth blocked by limitations", "Opportunity timing off"],
+        "synastry_note": "Supportive for long-term cooperation; can cool romance."
+      },
+      "jupiter_uranus_conj": {
+        "pair": ["Jupiter", "Uranus"],
+        "basic_meaning": "Sudden expansion, breakthrough opportunities, revolutionary optimism.",
+        "positive_expressions": ["Unexpected opportunities", "Breakthrough success", "Revolutionary vision", "Freedom through growth"],
+        "synastry_note": "Liberating, future-oriented; can be erratic in commitment."
+      },
+      "jupiter_neptune_conj": {
+        "pair": ["Jupiter", "Neptune"],
+        "basic_meaning": "Spiritual expansion, mystical optimism, inspired vision.",
+        "positive_expressions": ["Spiritual growth", "Inspired creativity", "Compassionate expansion", "Mystical experiences"],
+        "challenges": ["Unrealistic expectations", "Spiritual bypassing", "Gullibility"],
+        "synastry_note": "High romantic/spiritual idealism; risk of illusion."
+      },
+      "jupiter_pluto_conj": {
+        "pair": ["Jupiter", "Pluto"],
+        "basic_meaning": "Powerful expansion, transformative success, intense growth.",
+        "positive_expressions": ["Powerful success", "Transformative growth", "Handle power well", "Regenerative success"],
+        "challenges": ["Fanaticism", "Power obsession", "Ethical tests"],
+        "synastry_note": "Power-couple vibe; shared influence, potential control issues."
+      },
+      "saturn_uranus_conj": {
+        "pair": ["Saturn", "Uranus"],
+        "basic_meaning": "Structure meets change, tradition vs. innovation.",
+        "positive_expressions": ["Reform systems", "Innovative engineering", "Bridging conservative and progressive"],
+        "challenges": ["Tension between old and new", "Sudden limitations or liberation", "Structural upheaval"],
+        "synastry_note": "Instability around commitments; breakups/breakthroughs."
+      },
+      "saturn_neptune_conj": {
+        "pair": ["Saturn", "Neptune"],
+        "basic_meaning": "Structure meets dissolution, reality vs. fantasy.",
+        "positive_expressions": ["Manifest spiritual ideals", "Disciplined creativity", "Grounded spirituality"],
+        "challenges": ["Depression from disillusionment", "Difficulty trusting", "Chronic anxiety"],
+        "synastry_note": "Reality-testing of shared dreams; one may carry confusion."
+      },
+      "saturn_pluto_conj": {
+        "pair": ["Saturn", "Pluto"],
+        "basic_meaning": "Limitation meets power, intense karmic lessons.",
+        "positive_expressions": ["Handle extreme pressure", "Transform through discipline", "Build real power"],
+        "challenges": ["Heavy karmic burdens", "Power through control", "Difficult transformations", "Oppressive structures"],
+        "synastry_note": "Karmic, weighty bonds; mutual empowerment or entrapment."
+      }
+    },
+    "outer_generational": {
+      "uranus_neptune": {
+        "pair": ["Uranus", "Neptune"],
+        "themes": "Revolution meets spirituality, innovation in consciousness, collective shifts in ideals."
+      },
+      "uranus_pluto": {
+        "pair": ["Uranus", "Pluto"],
+        "themes": "Revolutionary transformation, breakdown of structures, radical empowerment.",
+        "square_annotation": "Major generational challenge aspect (e.g., 2012–2015 exact square period); intensifies crisis and awakening."
+      },
+      "neptune_pluto": {
+        "pair": ["Neptune", "Pluto"],
+        "themes": "Spiritual transformation, deep shifts in the collective unconscious, myth and power reconfiguration."
+      }
+    }
+  },
+  "astro_meta_engine_v35": {
+    "metadata": {
+      "name": "AstroMetaEngine_v3.5",
+      "version": "3.5.1",
+      "description": "Unified astrology engine combining planetary strength scoring, midpoint detection, archetype classification, synastry modeling, predictive timing, and Jungian archetypal layers."
+    },
+    "engine_core": {
+      "strength_scoring": {
+        "description": "Hybrid strength system combining Shadbala-inspired factors, Western dignity, angularity, and aspect load.",
+        "weights": {
+          "angular_house_bonus": 1.5,
+          "succedent_house_bonus": 1.1,
+          "cadent_house_multiplier": 0.8,
+          "luminary_weight": 1.4,
+          "personal_planet_weight": 1.2,
+          "social_planet_weight": 1.1,
+          "outer_planet_weight": 1.0
+        }
+      },
+      "elemental_constitution": {
+        "elements": ["fire", "earth", "air", "water"],
+        "luminary_double_weight": true
+      },
+      "house_emphasis": {
+        "house_types": { "angular": [1,4,7,10], "succedent": [2,5,8,11], "cadent": [3,6,9,12] }
+      },
+      "midpoint_detection": {
+        "orb_default_degrees": 2.0,
+        "cluster_definition": "3 or more midpoints within a 3° orb band, or multiple midpoints and a personal planet/angle."
+      },
+      "predictive_timing": {
+        "methods": ["transits", "secondary_progressions", "solar_arcs", "returns", "nodal_cycles"]
+      }
+    },
+    "jungian_archetypal_framework": {
+      "schema": {
+        "name": "JungianArchetypalAstrologyFramework",
+        "version": "1.2",
+        "description": "Jungian, archetypal, natal & synastry scoring and protocol"
+      },
+      "individual_archetypes": [
+        {
+          "id": "SUN_SELF_HERO",
+          "planet": "Sun",
+          "jungian_archetype": "Self / Hero",
+          "keywords": ["identity", "vitality", "central purpose", "integration drive"],
+          "shadow_keywords": ["ego inflation", "narcissism", "burnout"],
+          "integration_questions": [
+            "Where am I over-identifying with my outer identity?",
+            "What would a more integrated version of me look like?",
+            "Where is life asking me to step into authentic leadership?"
+          ]
+        },
+        {
+          "id": "MOON_MOTHER_CHILD",
+          "planet": "Moon",
+          "jungian_archetype": "Mother / Inner Child",
+          "keywords": ["emotional security", "nurturing", "habit", "belonging"],
+          "shadow_keywords": ["neediness", "emotional regression", "caretaking as control"],
+          "integration_questions": [
+            "What actually nourishes me?",
+            "Where do I repeat early bonding patterns?",
+            "How can I re-parent the parts of me that still feel unmet?"
+          ]
+        },
+        {
+          "id": "MERCURY_TRICKSTER",
+          "planet": "Mercury",
+          "jungian_archetype": "Trickster / Messenger",
+          "keywords": ["communication", "curiosity", "adaptability", "intellect"],
+          "shadow_keywords": ["deception", "manipulation", "scattered thinking", "gossip"],
+          "integration_questions": [
+            "Do I use words to connect or to control?",
+            "Where do I need more intellectual humility?",
+            "How can I turn mental agility into genuine understanding?"
+          ]
+        },
+        {
+          "id": "VENUS_LOVER",
+          "planet": "Venus",
+          "jungian_archetype": "Lover / Artist",
+          "keywords": ["love", "beauty", "harmony", "values"],
+          "shadow_keywords": ["superficiality", "co-dependency", "vanity", "possessiveness"],
+          "integration_questions": [
+            "What do I truly value versus what I've been taught to value?",
+            "Where do I compromise my worth for approval?",
+            "How can I express love without losing myself?"
+          ]
+        },
+        {
+          "id": "MARS_WARRIOR",
+          "planet": "Mars",
+          "jungian_archetype": "Warrior",
+          "keywords": ["drive", "assertion", "anger", "sexual energy"],
+          "shadow_keywords": ["aggression", "violence", "self-sabotaging impulsivity"],
+          "integration_questions": [
+            "Where do I suppress anger instead of channeling it cleanly?",
+            "What does 'healthy aggression' look like for me?",
+            "Where am I fighting battles that are not mine?"
+          ]
+        },
+        {
+          "id": "JUPITER_SAGE",
+          "planet": "Jupiter",
+          "jungian_archetype": "Sage / Philosopher",
+          "keywords": ["expansion", "optimism", "wisdom", "meaning"],
+          "shadow_keywords": ["arrogance", "excess", "dogmatism", "false guru"],
+          "integration_questions": [
+            "Where do I seek meaning outside myself?",
+            "Am I using wisdom to grow or to feel superior?",
+            "What would it mean to trust life's abundance?"
+          ]
+        },
+        {
+          "id": "SATURN_AUTHORITY",
+          "planet": "Saturn",
+          "jungian_archetype": "Authority / Elder",
+          "keywords": ["structure", "discipline", "responsibility", "time"],
+          "shadow_keywords": ["fear", "control", "rigidity", "self-doubt"],
+          "integration_questions": [
+            "Where am I avoiding responsibility or taking too much?",
+            "What inner critic needs to be transformed into mentor?",
+            "How can I honor boundaries without becoming rigid?"
+          ]
+        },
+        {
+          "id": "URANUS_REBEL",
+          "planet": "Uranus",
+          "jungian_archetype": "Rebel / Revolutionary",
+          "keywords": ["innovation", "freedom", "awakening", "individuality"],
+          "shadow_keywords": ["chaos", "alienation", "destruction without rebuilding"],
+          "integration_questions": [
+            "Where do I rebel just to rebel?",
+            "How can I bring genuine innovation without rejecting all tradition?",
+            "What does authentic freedom mean to me?"
+          ]
+        },
+        {
+          "id": "NEPTUNE_MYSTIC",
+          "planet": "Neptune",
+          "jungian_archetype": "Mystic / Visionary",
+          "keywords": ["dreams", "spirituality", "compassion", "transcendence"],
+          "shadow_keywords": ["delusion", "escapism", "martyrdom", "addiction"],
+          "integration_questions": [
+            "Where do I use spirituality to avoid reality?",
+            "How can I stay grounded while remaining open to the transcendent?",
+            "What does true compassion ask of me?"
+          ]
+        },
+        {
+          "id": "PLUTO_TRANSFORMER",
+          "planet": "Pluto",
+          "jungian_archetype": "Transformer / Underworld",
+          "keywords": ["power", "death", "rebirth", "shadow"],
+          "shadow_keywords": ["obsession", "manipulation", "destructive power"],
+          "integration_questions": [
+            "What needs to die in me for new life to emerge?",
+            "How do I handle power over others?",
+            "What part of my shadow am I most afraid to face?"
+          ]
+        }
+      ],
+      "synastry_couple_archetypes": {
+        "SUN_MOON_CORE_POLARITY": {
+          "id": "SUN_MOON_CORE_POLARITY",
+          "description": "Core ego–feeling polarity between charts, mirroring Jung’s anima/animus dynamics.",
+          "conditions": ["PersonA_Sun_conj_or_opp_PersonB_Moon", "orb <= 6"],
+          "archetypal_contract": "You constellate each other’s basic story of 'who I am' and 'how I feel held.'",
+          "scores": { "bonding_score": 9, "projection_score": 8, "growth_potential_score": 8 },
+          "questions_for_couple": [
+            "Where do we expect the other to play a parental role?",
+            "How do our needs for recognition and safety support or clash?",
+            "What happens when one of us changes the script?"
+          ]
+        },
+        "MARS_PLUTO_SYNASTRY_CONJ": {
+          "id": "MARS_PLUTO_SYNASTRY_CONJ",
+          "description": "Mars of one conjunct Pluto of the other; intense erotic and power dynamics.",
+          "conditions": ["PersonA_Mars_conj_PersonB_Pluto OR PersonB_Mars_conj_PersonA_Pluto", "orb <= 4"],
+          "archetypal_contract": "Embodiment of intense, often obsessive erotic and power dynamics; crucible for shadow confrontation.",
+          "scores": { "bonding_score": 9, "obsession_score": 10, "volatility_score": 9, "transformative_potential_score": 10 }
+        },
+        "JUPITER_SATURN_COACH_CONTRACT": {
+          "id": "JUPITER_SATURN_COACH_CONTRACT",
+          "description": "One partner's Jupiter aspecting the other's Saturn; mentor/expander vs realist/critic.",
+          "conditions": ["PersonA_Jupiter_conj_or_trine_or_square_PersonB_Saturn OR PersonB_Jupiter_*_PersonA_Saturn", "orb <= 5"],
+          "archetypal_contract": "One plays mentor, the other realist; together they can build enduring growth or get stuck in tension.",
+          "scores": { "bonding_score": 7, "stability_score": 8, "friction_score": 6 }
+        },
+        "VENUS_MARS_ATTRACTION": {
+          "id": "VENUS_MARS_ATTRACTION",
+          "description": "Venus of one aspecting Mars of the other; classic attraction archetype.",
+          "conditions": ["PersonA_Venus_conj_or_trine_or_square_PersonB_Mars OR PersonB_Venus_*_PersonA_Mars", "orb <= 5"],
+          "archetypal_contract": "The Lover and Warrior meet; sexual chemistry, romantic pursuit, or creative synergy.",
+          "scores": { "attraction_score": 9, "creativity_score": 7, "conflict_score": 5 }
+        },
+        "MERCURY_TRICKSTER_DUET": {
+          "id": "MERCURY_TRICKSTER_DUET",
+          "description": "Mercury-Mercury aspects; communication style compatibility.",
+          "conditions": ["PersonA_Mercury_conj_or_trine_or_square_PersonB_Mercury", "orb <= 5"],
+          "archetypal_contract": "Intellectual play, shared language, or mental sparring.",
+          "scores": { "communication_score": 8, "humor_score": 7, "irritation_score": 5 }
+        }
+      },
+      "antiscia_layer": {
+        "description": "Antiscia/contra-antiscia contacts as hidden or mirrored archetypal links.",
+        "rules": {
+          "antiscia_axis": ["0° Cancer–0° Capricorn", "0° Leo–0° Aquarius", "0° Virgo–0° Pisces", "0° Libra–0° Aries"],
+          "interpretation": "Planets in antiscia behave like subtle conjunctions; contra-antiscia like subtle oppositions, often expressing through projection and shadow.",
+          "weighting": { "antiscia_as_conj_multiplier": 0.5, "contra_antiscia_as_opp_multiplier": 0.5 }
+        }
+      },
+      "shadow_work_protocol": {
+        "phases": [
+          {
+            "id": "SHADOW_PHASE_1_AWARENESS",
+            "name": "Awareness & Projection-Tracking",
+            "description": "Noticing projections, triggers, and recurring complexes.",
+            "entry_markers": [
+              "Strong emotional reactions to others",
+              "Dreams with recurring antagonists",
+              "Natal hard aspects involving Saturn, Pluto, Mars to luminaries/angles"
+            ],
+            "key_tasks": [
+              "Track emotional triggers daily and link to natal complexes.",
+              "Journal where you feel 'irrationally' reactive.",
+              "Name the shadow trait you most criticize in others."
+            ]
+          },
+          {
+            "id": "SHADOW_PHASE_2_DIALOGUE",
+            "name": "Active Imagination & Archetype Dialogue",
+            "description": "Turning towards shadow figures with curiosity and structured inner dialogue.",
+            "key_tasks": [
+              "Use active imagination to dialogue with a planet/archetype.",
+              "Write letters between ego and shadow figure.",
+              "Symbolically externalize the complex."
+            ]
+          },
+          {
+            "id": "SHADOW_PHASE_3_INTEGRATION",
+            "name": "Integration & Re-Patterning",
+            "description": "Consolidating insight into new behaviours and relational patterns.",
+            "key_tasks": [
+              "Design and practice new behaviours honouring both ego and shadow.",
+              "Create rituals to release old complexes.",
+              "Track new cycles as opportunities to solidify integration."
+            ]
+          }
+        ]
+      },
+      "multipliers": {
+        "natal": [
+          { "id": "ANGULAR_COMPLEX_MULTIPLIER", "condition": "planet_or_aspect_in_angular_house", "multiplier": 1.4 },
+          { "id": "LUMINARY_COMPLEX_MULTIPLIER", "condition": "aspect_involving_Sun_or_Moon", "multiplier": 1.3 }
+        ],
+        "synastry": [
+          { "id": "DOUBLE_WHAMMY_MULTIPLIER", "condition": "mutual_aspects_between_same_planets_or_axes", "multiplier": 1.5 },
+          { "id": "ANGLE_CONTACT_MULTIPLIER", "condition": "partner_planet_conjunct_angle", "multiplier": 1.4 }
+        ]
+      }
+    }
+  }
+}

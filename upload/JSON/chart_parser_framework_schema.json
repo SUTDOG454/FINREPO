@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/chart-parser.schema.json",
+  "title": "ChartParserFramework",
+  "type": "object",
+  "required": [
+    "inputFormat",
+    "timezoneSupport",
+    "verification",
+    "locking",
+    "recordLifecycle"
+  ],
+  "properties": {
+    "inputFormat": {
+      "type": "object",
+      "required": [
+        "pattern",
+        "example",
+        "components"
+      ],
+      "properties": {
+        "pattern": {
+          "type": "string"
+        },
+        "example": {
+          "type": "string"
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "timezoneSupport": {
+      "type": "object",
+      "required": [
+        "supportedAbbreviations",
+        "normalizationSteps"
+      ],
+      "properties": {
+        "supportedAbbreviations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "normalizationSteps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "sources",
+        "toleranceDegrees",
+        "consensusRules"
+      ],
+      "properties": {
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "toleranceDegrees": {
+          "type": "number"
+        },
+        "consensusRules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "locking": {
+      "type": "object",
+      "required": [
+        "statuses",
+        "metadata"
+      ],
+      "properties": {
+        "statuses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "metadata": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "recordLifecycle": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,1806 @@
+{
+  "metadata": {
+    "title": "Unified Astrological Master Dataset – Final Version",
+    "version": "6.0",
+    "description": "Complete synthesis of all astrological data from the entire conversation, including Liz Greene's 'The Astrology of Fate', Benson Bobrick's 'The Fated Sky', Chris Brennan's 'Hellenistic Astrology', H. Spencer Lewis's 'Self‑Mastery and Fate', Pluto in the 12th house article, psychic indicators studies, and Tycho Brahe analysis. Contains planetary keywords, Hellenistic techniques, fixed stars, eclipses, comets, time‑lord systems, philosophical issues, case studies, and more.",
+    "date_created": "2026-02-19",
+    "sources": [
+      "The Astrology of Fate – Liz Greene",
+      "The Fated Sky – Benson Bobrick",
+      "Hellenistic Astrology: The Study of Fate and Fortune – Chris Brennan",
+      "Pluto in the 12th house article",
+      "Self‑Mastery and Fate with the Cycles of Life – H. Spencer Lewis",
+      "Psychic Aspects in Astrology – ellie‑mae‑astrology (Tumblr, 2019)",
+      "Intuitive / Psychic Abilities in Natal Chart – hillarysss (Tumblr, 2021)",
+      "Hellenistic Astrology Looks through the Hands of the Fates in the Death and Life of Tycho Brahe – ASTROETERNITY (2016)"
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Moira",
+      "definition": "Primordial, feminine Fate. 'Allotment' or boundary. Blind, automatic natural law. Retributive justice. Associated with ancestral sin, the body, death, and the generational line.",
+      "astrological_correlation": "Pluto (specifically in difficult aspect to personal planets, angular, or in 4th/8th/12th houses). The Nodes of the Moon (Rahu/Ketu). The 12th House. Saturn when configured with Pluto. The Mother complex (4th/10th axis).",
+      "etymology": "Greek: 'share', 'portion'. Indo‑European root *mer- 'to die'.",
+      "mythological_figures": "Clotho, Lachesis, Atropos; Erinyes; Nemesis; Ananke; The Norns (Urd, Verdandi, Skuld)"
+    },
+    {
+      "term": "Daimon",
+      "definition": "Individual destiny. Teleological, purposeful spirit. The 'dispenser' of personal fate. Character as fate (Heraclitus). The inner vocation, the guiding spirit assigned at birth.",
+      "astrological_correlation": "The Sun (core identity). Chart Ruler (personal path). The Midheaven (vocation/telos). Jupiter (expansion of meaning). The Lot of Fortune. Fixed stars at the angles.",
+      "etymology": "Greek: 'dispenser', 'divider'.",
+      "mythological_figures": "Socrates' daimonion; Eros; the 'Genius' of Roman religion"
+    },
+    {
+      "term": "Heimarmene",
+      "definition": "Stoic concept of Fate; the 'fine thread' running through existence. Planetary compulsion. Cosmic order. The interconnected causal chain that binds all phenomena.",
+      "astrological_correlation": "The horoscope itself (as a static blueprint). The mathematical precision of the chart.",
+      "etymology": "Greek: 'connection', 'chain'.",
+      "mythological_figures": "Zeno, Chrysippos; the cosmic web"
+    },
+    {
+      "term": "Hubris",
+      "definition": "The transgression of Moira's boundaries. The 'sin' against natural law. The heroic flaw that invokes Nemesis. Overstepping one's allotted portion.",
+      "astrological_correlation": "Hard aspects (Square/Opposition) involving Mars, Sun, or Jupiter to Saturn/Pluto. Jupiter in hard aspect to the Nodes. The 1st house planets over‑reaching. Typically triggers the 'Furies' (Erinyes).",
+      "etymology": "Greek: 'insolence', 'outrage'.",
+      "mythological_figures": "Prometheus, Oedipus, Pentheus, Niobe, Tantalos, Ixion, Sisyphus"
+    },
+    {
+      "term": "Synchronicity",
+      "definition": "Acausal connecting principle. Meaningful coincidence linking inner psyche and outer event. The manifestation of archetypal activation in time and space.",
+      "astrological_correlation": "Transits & Progressions. Specifically, the qualitative resonance between a planetary movement and a life event. Transits of Jupiter and Uranus are classic 'kairos' markers. Horary astrology. Eclipses.",
+      "etymology": "Coined by C.G. Jung (Greek: 'syn' + 'chronos' – together in time).",
+      "mythological_figures": "Hermes; the 'daemonic' of Goethe"
+    },
+    {
+      "term": "Ananke",
+      "definition": "Necessity. The physical, oppressive tie to Fate. The 'tight circle.' The inescapable compulsion, often experienced as fetters, bonds, or chronic repetition.",
+      "astrological_correlation": "Saturn (limitation) combined with Pluto (inescapability). The 8th house. Saturn in hard aspect to Moon or Venus. Repetitive patterns in the chart (e.g., t‑squares, grand crosses).",
+      "etymology": "Greek: 'force', 'constraint'.",
+      "mythological_figures": "Ananke; the cosmic spindle; the fetters of Prometheus"
+    },
+    {
+      "term": "Kairos",
+      "definition": "The 'right moment.' The opportune time when the gods (or the unconscious) are accessible. The astrologically propitious moment for action or transformation.",
+      "astrological_correlation": "Elections; planetary hours; transits triggering natal points; progressed lunations; the moment of a question in horary.",
+      "etymology": "Greek: 'due measure', 'critical time'.",
+      "mythological_figures": "Hermes; the winged Kairos of Lysippos"
+    },
+    {
+      "term": "Uroboros",
+      "definition": "The serpent eating its tail. Symbol of the primal unity before the separation of opposites (conscious/unconscious, masculine/feminine). The Self in its undifferentiated state.",
+      "astrological_correlation": "The conjunction of Sun and Moon (New Moon). The 29th degree. Planets in mutual reception. Strong Cancer or Pisces emphasis. The ouroboric longing (regression to the womb).",
+      "etymology": "Greek: 'tail‑devourer'.",
+      "mythological_figures": "The World Serpent; Jormungandr; the alchemical Uroboros"
+    },
+    {
+      "term": "Pars Fortuna",
+      "definition": "The Lot of Fortune. An ancient Hellenistic point calculated from the positions of Sun, Moon, and Ascendant. Represents the point of 'incarnation' of the soul's purpose, the body's vitality, and the daimon's vehicle.",
+      "astrological_correlation": "Used extensively in medieval and Renaissance astrology. Saturn conjunct Pars Fortuna = threat to life.",
+      "etymology": "Latin: 'portion of fortune'.",
+      "mythological_figures": "Tyche; Fortuna"
+    },
+    {
+      "term": "Caput Draconis / Cauda Draconis",
+      "definition": "The North and South Nodes of the Moon. In Indian astrology, Rahu and Ketu, demons who swallow the sun and moon. Represent fated points, karmic direction, and ancestral inheritance.",
+      "astrological_correlation": "Caput (North Node) = point of increase, destiny to be developed. Cauda (South Node) = point of release, inherited karma, family fate. Saturn or Mars conjunct nodes = violent death (Firmicus Maternus).",
+      "etymology": "Latin: 'Dragon's Head', 'Dragon's Tail'.",
+      "mythological_figures": "Rahu, Ketu; the cosmic dragon"
+    },
+    {
+      "term": "Cacodaimon",
+      "definition": "The 'Evil Spirit.' In Firmicus Maternus, the 12th house. The place of hidden enemies, self‑undoing, and the daimon that works against the ego.",
+      "astrological_correlation": "The 12th house and its ruler. Planets placed here, especially malefics, indicate a 'fate' that must be met through surrender and spiritual work.",
+      "etymology": "Greek: 'kakos' (bad) + 'daimon'.",
+      "mythological_figures": "The Erinyes; the Adversary"
+    },
+    {
+      "term": "Mala Fortuna",
+      "definition": "The 'Bad Fortune.' In Firmicus Maternus, the 6th house. The place of illness, servitude, and the body's vulnerability to fate.",
+      "astrological_correlation": "The 6th house and its ruler. Saturn, Mars, or Pluto here indicate chronic health challenges as an expression of Moira.",
+      "etymology": "Latin: 'bad fortune'.",
+      "mythological_figures": "The Furies in their punishing aspect"
+    },
+    {
+      "term": "Great Conjunction",
+      "definition": "The periodic conjunction of Jupiter and Saturn, occurring approximately every 20 years. In mundane astrology, these mark significant historical epochs, especially when shifting triplicity (every 240 years) or completing a full cycle of all four triplicities (every 960 years).",
+      "astrological_correlation": "Jupiter‑Saturn conjunctions; shifts between elements (earth, air, fire, water) are associated with dynastic change; near‑millennial conjunctions with epochal change, natural disasters, and the rise of religions.",
+      "etymology": "From Arabic and Persian astrological traditions, developed by Masha'allah, Albumasar, and later Pierre d'Ailly.",
+      "mythological_figures": "The meeting of the two great chronocrators; associated with the Star of Bethlehem."
+    }
+  ],
+  "planets": {
+    "Sun": {
+      "general_keywords": {
+        "Basic Ideas": ["Acceptability","Achievement","Ambition","Autonomy","Capability","Certainty","Confidence","Decisiveness","Determination","Discrimination","Distinction","Domination","Encouragement","Effectiveness","Enthusiasm","Exuberance","Fortitude","Inspiration","Leadership","Mastery","Motivation","Originality","Resilience","Resourcefulness","Self‑Expression","Supremacy","Trustworthiness","Uniformity","Vigor","Willpower"],
+        "In Your Relationships": ["Bliss","Fidelity","Faithfulness","Furnishings, Style of","Games","Individuality","Living Space","Love, Capacity for","Motivation for Playfulness","Relationship, The Support of"],
+        "With Body or Mind": ["Body","Heart","Infection, Resistance to","Infections","Iodine","Magnesium","Mind","Stress","Well Being"],
+        "In Politics or Business": ["Authority","Character of Business","Character of Nation","Executives","Existence","Expression","Famous, The","Heads of State","Heat","Images","Individuality","Influence","Kings, Queens","Leaders","Leadership","Light","Men, In General","Necessities","Ornate Things","Political Leaders","Power","Presidents","Prime Ministers","Remarkable Showings","Reputation","Sovereigns","Symbolic Leaders"]
+      },
+      "hellenistic_significations": {
+        "valens": "All‑seeing, fiery and intelligent light, instrument of perception of the soul. Signifies kingship, authority, mind, intelligence, form, motion, height of fortune, dealings with the gods, judgment, being engaged in public affairs, action, leadership of crowds, father, master, friendship, notable figures, being honored by portraits, statues, and crowns of office, high‑priests of the fatherland. Rules head, right eye, heart, life‑breath, nerves. Diurnal sect, lemon‑yellow color, bitter taste."
+      },
+      "karmic_role": "Karma of the Soul, identity, and where the Sun has come through its path in the Universe.",
+      "esoteric_ruler": "Sun",
+      "exoteric_ruler": "Leo",
+      "sect": "Diurnal",
+      "orb_of_influence": "15° (aspects), 17° (combust limit)"
+    },
+    "Moon": {
+      "general_keywords": {
+        "Basic Ideas": ["Attitudes","Behavior","Caring","Collections","Compliance","Concern","Domesticity","Emotions","Fecundity","Feelings","Females","Fickleness","Harmony","Hesitation","Home","Imagination","Instinct","Instinctive Behavior","Intuition","Maternity","Melancholy","Nurturing","Obedience","Premonitions","Receptivity","Responses","Rhythm","Sentiments","Suspicions","Sympathy","Uncertainty","Vulnerability","Waywardness"],
+        "In Your Relationships": ["Comfort, Needs for","Emotional State","Emotions","Mothering, Attitudes of","Partner, Intuition to","Romance"],
+        "With Body or Mind": ["Acid/Alkaline Balance","Body Fluids, Pressure of","Emotions","Eyesight","Female Organs","Fertility","Fungus Infections","Glandular System","Health, Condition of","Lymphatic System","Operations, Medical","Stomach","Subconscious","Ulcers","Water Levels"],
+        "In Politics or Business": ["Agriculture, Food","Concerns, Causes for","Crowds","Daily Routine","Desires","Family","Females","Home, Housing","Ideas, Popularity of","Ideologies","Land Masses, The","Oceans, Lakes, etc.","Opinions","People","Population","Production","Real Estate","Styles","Symbols","Tradition","Water, Bodies of","Women, In General","Women, Attitude to"]
+      },
+      "hellenistic_significations": {
+        "valens": "Born from reflection of solar light, possessing a counterfeit light. Signifies man's physical life, body, mother, conception, form, appearance, goddess, living together or lawful marriage, nurse, older sibling, housekeeping, queen, mistress of the house, possessions, fortune, city, gathering of the masses, gains, expenditures, home, boats, travel, wanderings. Rules left eye, stomach, breasts, breath, spleen, membranes, marrow. Nocturnal sect, light green color, salty taste."
+      },
+      "karmic_role": "Emotional Karma, reward/punishment for past emotional expression, emotional lessons.",
+      "esoteric_ruler": "Neptune",
+      "exoteric_ruler": "Cancer",
+      "sect": "Nocturnal",
+      "orb_of_influence": "12°"
+    },
+    "Mercury": {
+      "general_keywords": {
+        "Basic Ideas": ["Accuracy","Adaptability","Agility","Alertness","Articulation","Cleverness","Comments","Communication","Comprehension","Craftiness","Curiosity","Discernment","Discussions","Dishonesty","Eloquence","Expression","Fabrication","Flexibility","Gestures","Information","Inquisitiveness","Interpretation","Mobility","Responses","Rumors","Speeches","Suitability","Swiftness","Thoughts","Trickery","Versatility","Wit","Writings"],
+        "In Your Relationships": ["Adaptability toward","Assessment of, One's","Communications","Discussions","Restlessness with","Thoughts about"],
+        "With Body or Mind": ["Brain","Bronchi","Eyes","Fats, Breakdown of","Fingers","Food, Assimilation of","Gas, Internal","Hands","Hormones","Intelligence","Lungs","Mental Attitudes","Nervous System","Pancreas","Ribs","Shoulders","Smell, Sense of","Sternum","Sugar Balance","Tension","Tongue"],
+        "In Politics or Business": ["Airlines","Bridges","Business","Commerce","Communication","Information, Data","Manufacturing","News","News Broadcasts","Newspapers","Press, The","Railroads","Roads","Trade","Transportation"]
+      },
+      "hellenistic_significations": {
+        "valens": "Signifies education, writings, disputation, speech, brotherhood, interpretation, the office of Herald, numbers, calculations, geometry, commerce, youth, play, theft, community, messages, service, profit, discoveries, following, contest, wrestling, declamation, sealing, sending messages, weighing, suspense, testing, hearing, versatility. Bestower of critical thinking and judgment, lord of brothers and younger children, author of all things pertaining to the market and banking. Makes temple builders, modelers, sculptors, doctors, teachers, lawyers, orators, philosophers, architects, musicians, diviners, sacrificers, augurs, dream interpreters, braiders, weavers, those who are methodical, managers of wars, those who utilize paradoxes and craftiness in calculations, performers, mime‑actors. Rules hands, shoulders, fingers, joints, belly, hearing, windpipe, intestines, tongue. Neutral sect, copper, all coinage."
+      },
+      "karmic_role": "Psychological Karma, mental illness, communication; how aspected tells of stability and mental karma.",
+      "esoteric_ruler": "Venus",
+      "exoteric_ruler": "Gemini, Virgo",
+      "sect": "Neutral",
+      "orb_of_influence": "10°"
+    },
+    "Venus": {
+      "general_keywords": {
+        "Basic Ideas": ["Admiration","Adornment","Affection","Affinity","Allure","Appeasement","Attachment","Attraction","Beauty","Charisma","Charm","Compliments","Composure","Contentment","Cooperation","Courtesy","Dance","Delight","Elegance","Flavors","Flirtation","Gain","Grace","Gratification","Jealousy","Joy","Loveliness","Luxury","Persuasion","Sensations","Sensuality","Smiles","Values"],
+        "In Your Relationships": ["Appreciation","Attraction","Enjoyment","Flirtation","Gratification","Love","Pleasure","Sensuality","Touching"],
+        "With Body or Mind": ["Blood Supply","Blood, Diseases of","Copper","Kidneys","Larynx","Muscle Toning","Relax, Ability to","Taste, Sense of","Throat","Thyroid","Tonsils","Veins"],
+        "In Politics or Business": ["Art","Beauty","Biology","Culture","Diplomacy","Economics","Economy","Fashion","Metals","Music","Peace","Plant Kingdom, The","Plants","Scenery","Social Trends","Society","Values","Wealth"]
+      },
+      "hellenistic_significations": {
+        "valens": "Desire and love. Signifies mother and nurse. Makes priesthoods, public benefactors, wearing of golden ornaments, wearing of crowns, merriment, friendships, companionship, acquisition of additional property, purchasing of ornaments, reconciliations for the good, marriages, refined arts, pleasant sounds, music‑making, sweet singing, beauty of form, painting, mixing of colors and embroidery, purple‑dyeing and perfume making, inventors and masters of these professions, artistic or commercial works involving emeralds and precious stones, ivory‑working, gold‑thread spinners, decorators with gold, haircutters, those fond of cleanliness and play. Grants office of market overseer, measures, weights, trades, shops, giving, receiving, laughter, rejoicing, order, aquatic animals. Gives assistance from royal women or relatives, secures remarkable reputation. Rules neck, face, lips, nose, front parts from foot to head, parts of intercourse, lungs. Nocturnal sect, white color, oily taste."
+      },
+      "karmic_role": "Karma with ourselves concerning money, women, and the feminine factor.",
+      "esoteric_ruler": "Uranus",
+      "exoteric_ruler": "Taurus, Libra",
+      "sect": "Nocturnal",
+      "orb_of_influence": "8°"
+    },
+    "Mars": {
+      "general_keywords": {
+        "Basic Ideas": ["Acceleration","Action, Activity","Adventures","Aggressiveness","Agitation","Anger","Attempts","Beginnings","Boisterousness","Boldness","Clamor","Commotion","Competition","Defiance","Discord","Endeavors","Forcefulness","Friction","Hatred","Immediacy","Initiative","Malice","Pursuit","Pushing","Rashness","Sexuality","Speed","Strength","Threats","Treachery","Unruliness","Uproar","Virility"],
+        "In Your Relationships": ["Anger","Conflicts","Energy","Fights","Noise","Sexual Activity"],
+        "With Body or Mind": ["Accidents","Acute Ailments","Adrenal Glands","Aggression","Anemia","Breaks, Rips, Tears","Energy Levels","Exhaustion","Fevers","Hatred","Hyper‑anything","Inflammation","Madness","Male Sex Organs","Muscles","Rashes","Surgery","Wounds"],
+        "In Politics or Business": ["Acids","Animal Kingdom, The","Armed Forces","Assertion","Bombs","Business Leaders","Energy","Explosions","Fires","Guns","Heat","Metals","Military Rule","Military, The","Rebellions","Strife","Threats","Violence","Warlike Conditions","Wars","Weaponry"]
+      },
+      "hellenistic_significations": {
+        "valens": "Violence, wars, robbery, screams, insolence, adultery, taking away of one's possessions, banishment, exile, estrangement from parents, captivity, rape of women, abortions, sexual intercourse, marriages, loss of good things, lies, hopeless situations, violent thefts, plundering, separations of friends, anger, fighting, verbal abuse, hatred, lawsuits. Brings about violent murders, wounds, bloodshed; attacks of fevers, ulcers, skin eruptions, inflammations; imprisonment, torture; masculinity, perjury, deception, those experienced in wrongdoing, those who work with fire or iron, hand workers, masons. Brings leaders and military service, high‑ranking officers, soldiers, sovereignty; hunting, chasing, falling from heights or from four‑footed animals, poor vision, apoplexy. Rules head, buttocks, genitals; internally, blood, seminal passages, bile, excretion of feces, back portion, walking backwards, falling on one's back. Nocturnal sect, red color, pungent taste."
+      },
+      "karmic_role": "Karma concerning overall life energy force, health of the body, and the male factor.",
+      "esoteric_ruler": "Mercury",
+      "exoteric_ruler": "Aries, Scorpio (traditional)",
+      "sect": "Nocturnal",
+      "orb_of_influence": "8°"
+    },
+    "Jupiter": {
+      "general_keywords": {
+        "Basic Ideas": ["Abundance","Advice","Amplification","Assumptions","Attainment","Beliefs","Benefit","Candor","Cheerfulness","Compliance","Confidence","Counsel","Doctrine","Ease","Elaboration","Encouragement","Enhancement","Ethics","Expectations","Extensions","Generosity","Judgment","Luck","Opinion","Optimism","Persuasion","Philosophy","Propositions","Rewards","Sincerity","Success","Supplements","Theory","Understanding","Wisdom"],
+        "In Your Relationships": ["Activities Together","Benefits","Dancing","Good Feelings","Socializing","Sports"],
+        "With Body or Mind": ["Acid Accumulations","Buttocks","Carbohydrate Processes","Cholesterol","Expansion","Glandular Systems","Hips","Jaundice","Lecithin","Liver","Overeating","Sciatica"],
+        "In Politics or Business": ["Churches","Clergy","Democrats","Expansion","Foreign, Anything","Foreigners","Increase","Integration","Justice","Laws","Lawyers","Legal Systems","Overviews","Publishing","Religion","Religious Leaders","Sky, The","Well Being, Sense of"]
+      },
+      "hellenistic_significations": {
+        "valens": "Begetting of children, child‑birth, desire, love, alliances, knowledge, friendship with great men, abundance, payments, large gifts, abundance of profits, justice, authorities, governments, honors, heads of holy places, arbitration of disputes, trusts, inheritances, brotherhood, fellowship, adoption, confirmation of good things, relief from bad things, release from bonds, freedom, entrustments, wealth, stewardship. Lord of outer thighs, feet (running in athletic contests), semen, womb, liver, parts on right side of body. Diurnal sect, grey/white color, sweet taste."
+      },
+      "karmic_role": "Philosophical Karma, the freedom factor; past‑life good deeds, sharing of knowledge, travel karma.",
+      "esoteric_ruler": "Earth (or Vulcan)",
+      "exoteric_ruler": "Sagittarius, Pisces (traditional)",
+      "sect": "Diurnal",
+      "orb_of_influence": "12°"
+    },
+    "Saturn": {
+      "general_keywords": {
+        "Basic Ideas": ["Abstinence","Affliction","Ambition","Annoyance","Austerity","Berating","Brevity","Burdens","Caution","Cessation","Conclusions","Constancy","Curtailment","Decisions","Dedication","Defense","Delays","Desire","Detours","Duty","Efficiency","Facts","Failure","Fault","Foundations","Impediments","Inadequacy","Inflexibility","Interference","Lack","Limitations","Old, Anything","Patience","Permanence","Reserve","Respect","Restrictions","Severity","Silence","Simplicity","Stability","Worries"],
+        "In Your Relationships": ["Break‑ups","Dedication","Honor","Reliability","Stability","Trust"],
+        "With Body or Mind": ["Bones","Breaks","Cartilage","Colds","Dryness","Dull Aches","Fingernails","Fungus Infections","Hair","Hearing","Hypo‑anything","Knees","Retardation","Rheumatism","Skin","Teeth","Tuberculosis","Warts"],
+        "In Politics or Business": ["Authority","Change","Discipline, National","Earth, The","Elderly People","FBI","Government, The","Limitations","Police","Republicans","Restraining Forces","Restrictions","Rocks","State, The","Warnings"]
+      },
+      "hellenistic_significations": {
+        "valens": "Petty, malicious, having many anxieties, those who bring themselves down, solitary, deceitful, those who conceal their deceit, austere, downcast, those who have a false appearance, sordid, those who are persistent, suffering, depressions, laziness, inaction, hindrances, long‑drawn‑out punishments, dismantlings of things, concealment, restraints, imprisonment, grief, mourning, exposures of children. Makes farmers and gardeners, hired workers of property, tax collectors, violent actions. Produces those who acquire great reputation, notable rank, guardianships, administration of others' property, fathers of other people's children. Rules legs, knees, tendons, watery parts of body, phlegm, bladder, kidneys, inner hidden parts. Illnesses from cold and moisture: dropsy, pain in tendons, gout, cough, dysentery, tumors, convulsions. Disorders: spirit possession, unnatural lusts, depravity. Unmarried and widowed, orphans, childlessness. Violent deaths by water, strangulation, imprisonment, dysentery. Falls on one's face. Star of Nemesis. Diurnal sect, dark brown color, astringent taste."
+      },
+      "karmic_role": "Lord of Karma. Signifies obstacles, limitations, major karmic debt. Indicates areas where one must work, build maturity, and face consequences.",
+      "esoteric_ruler": "Venus",
+      "exoteric_ruler": "Capricorn, Aquarius (traditional)",
+      "sect": "Diurnal",
+      "orb_of_influence": "10°",
+      "saturn_return": {
+        "first": "Ages 27–31, peak 29–30. Full adulthood, life restructuring, career/relationship commitments, karma checkpoint.",
+        "second": "Ages 56–60. Legacy assessment, mentorship, preparation for later life.",
+        "third": "Ages 84–90. Wisdom, acceptance, reflection on lifetime."
+      }
+    },
+    "Uranus": {
+      "general_keywords": {
+        "Basic Ideas": ["Abstinence","Agitation","Aloofness","Altruism","Breaches","Change","Contrariness","Detachment","Disarray","Discontent","Discovery","Disregard","Disrespect","Disruption","Disturbances","Eccentricity","Erratic Actions","Extremes","Freedom","Im politeness","Independence","Insolence","Invention","Liberation","Manipulation","Modernization","Modification","Novelty","Opposition","Peculiarity","Progress","Rebelliousness","Restyling","Science","Surprises","Unexpected, The"],
+        "In Your Relationships": ["Behavior","Discontent","Freedom","Friendship","Living Together","Uniqueness"],
+        "With Body or Mind": ["Ankles","Body Cramps","Deafness","Muscle Cramps","Nervousness","Onset, Sudden","Remission","Ruptures","Shins","Shock","Spasms","Stress Reactions"],
+        "In Politics or Business": ["Associations","Astrology","Civil Actions","Computers","Divisiveness","Freedom","Friends","Industrial Revolutions","Innovation","Legislatures","Machinery","National Ideas","Neutrality","Politics","Radicals","Reform","Revolutions","Science","Shock","Traitors","Troublemakers"]
+      },
+      "karmic_role": "Metaphysically karmic; awakener, shocker, instant karma. Rules accidents, sudden change.",
+      "esoteric_ruler": "Jupiter",
+      "exoteric_ruler": "Aquarius (modern)",
+      "sect": "Indifferent",
+      "orb_of_influence": "6°"
+    },
+    "Neptune": {
+      "general_keywords": {
+        "Basic Ideas": ["Absence","Abstraction","Alcohol","Ambiguity","Artificiality","Atonement","Avoidance","Camouflage","Capitulation","Carelessness","Compassion","Confinement","Confusion","Contrivance","Costumes","Counterfeits","Craziness","Daydreams","Deceit","Deception","Devotion","Dilapidation","Drugs","Escapes","Fantasy","Flimsiness","Folly","Garbles","Holiness","Illusions","Imperfections","Indiscretion","Inspiration","Make Believe","Myths","Redemption","Release","Shabbiness","Subtlety","Temptations","Weakness","Whimsy"],
+        "In Your Relationships": ["Abstract Ideas of","Avoidance","Dreams of","Drugs, Use of","Emotions, Heightened","True Love"],
+        "With Body or Mind": ["Atony","Atrophy","Conditioning, Lack of","Drugs, Reaction to","Fungus Infections","Insect Bites","Spleen","Symptoms, Vague","Thymus Gland","Tiredness","Unease, General","Weakness, In General"],
+        "In Politics or Business": ["Chemicals","Delusion","Dreams, National","Drug Policies","Drug Trafficking","Drugs","Glamor","Hospital Care","Ideals, Business","Ideals, National","Illicit Undertakings","Inflation","Occult Practices","Oil","Perfection","Resignations","Scandals","Spies","Subversion","Unplanned Ventures","Visions"]
+      },
+      "karmic_role": "Connection to higher mind, spiritual levels. If unclear, leads to self‑destruction, negativity. Allows evolution beyond karmic pain.",
+      "esoteric_ruler": "Pluto",
+      "exoteric_ruler": "Pisces (modern)",
+      "sect": "Indifferent",
+      "orb_of_influence": "5°"
+    },
+    "Pluto": {
+      "general_keywords": {
+        "Basic Ideas": ["Abnormalities","Accusation","Admonishment","Adulteration","Breakdowns","Catastrophe","Censure","Cessation","Cleansing","Completion","Compulsion","Concealment","Conclusion","Condemnation","Constraints","Contamination","Control","Conversion","Corruption","Crime","Death","Debasing","Decadence","Decay","Defamation","Denunciation","Destruction","Dishonesty","Extremes","Fanaticism","Morbidity","Perversion","Pursuit","Rancor","Rebirth","Rediscovery","Restitution","Ruthlessness","Suspicions","Termination","Transition","Wilfullness"],
+        "In Your Relationships": ["Divorce","Dominance","Love Extremes","Power Struggles","Retribution","Sexual Extremes"],
+        "With Body or Mind": ["Cell Formation","Cell Regeneration","Colon","Degenerative Diseases","Endocrine Glands","Hemorrhoids","Infection","Piles","Pituitary Gland","Pus","Rectum","Toxemia"],
+        "In Politics or Business": ["Agencies, Secretive","Catastrophe","Chaos","Contamination","Corruption","Destruction","Dismissal","Force, Use of","Funerals","Overthrows","Poisoning","Prosecution","Punishment","Renovation","Restitution","Rubble","Subversion","Tyranny","Vengeance","Violence","Waste Products"]
+      },
+      "karmic_role": "Transformation, rebirth. Asks us to serve or suffer. Brings change, anxiety, or freedom through letting go.",
+      "esoteric_ruler": "Mercury",
+      "exoteric_ruler": "Scorpio (modern)",
+      "sect": "Indifferent",
+      "orb_of_influence": "4°"
+    },
+    "North Node": {
+      "general_keywords": {
+        "Basic Ideas": ["Acquaintances","Acquisitions","Affiliations","Alliances","Annulment","Appointments","Apportionment","Assemblies","Associations","Cooperation","Criticism","Discovery","Divisions","Events","Evolution","Exchanges","Familiarity","Fate","Group Connections","Habit Patterns","Interchanges","Kinship","Life's Aim","Meetings","Obligations","Opportunities","Relinquishing","Sequences","Shows","Sources"],
+        "In Your Relationships": ["Attachment","Attraction","Bonding","Connections","Divorce","Familiarity","Finding Others","Groupings","Karmic Links","Marriage","Meeting Others","Partnerships","Relationships","Seeking Others","Ties to Another"],
+        "With Body or Mind": ["Air Passages","Arterial Walls","Attachments, Any","Conduits","Diseases, Karmic","Ducts, Saliva","Ducts, Tear","Habit Patterns","Intestinal Walls","Tubes, Attached","Tubes, Internal","Vein Walls"],
+        "In Politics or Business": ["Allies","Backers","Bureaucracy","Conferences","Conventions","Demonstrations","Episodes","Federations","Interviews","Joint Ventures","Kinship","Layoffs","Meetings","Mergers","Passageways","Pathways","Publicity","Relatives","Supporters","Treaties","Walls"]
+      },
+      "karmic_role": "Life's aim, soul's growth direction, karmic path to develop. South Node represents past‑life patterns to release."
+    },
+    "South Node": {
+      "general_keywords": {
+        "Basic Ideas": ["Acquaintances","Acquisitions","Affiliations","Alliances","Annulment","Appointments","Apportionment","Assemblies","Associations","Cooperation","Criticism","Discovery","Divisions","Events","Evolution","Exchanges","Familiarity","Fate","Group Connections","Habit Patterns","Interchanges","Kinship","Life's Aim","Meetings","Obligations","Opportunities","Relinquishing","Sequences","Shows","Sources"],
+        "In Your Relationships": ["Attachment","Attraction","Bonding","Connections","Divorce","Familiarity","Finding Others","Groupings","Karmic Links","Marriage","Meeting Others","Partnerships","Relationships","Seeking Others","Ties to Another"],
+        "With Body or Mind": ["Air Passages","Arterial Walls","Attachments, Any","Conduits","Diseases, Karmic","Ducts, Saliva","Ducts, Tear","Habit Patterns","Intestinal Walls","Tubes, Attached","Tubes, Internal","Vein Walls"],
+        "In Politics or Business": ["Allies","Backers","Bureaucracy","Conferences","Conventions","Demonstrations","Episodes","Federations","Interviews","Joint Ventures","Kinship","Layoffs","Meetings","Mergers","Passageways","Pathways","Publicity","Relatives","Supporters","Treaties","Walls"]
+      },
+      "karmic_role": "Past‑life patterns, innate talents, compulsive patterns; family or ancestral complex to be released."
+    }
+  },
+  "archetypes": {
+    "planets": [
+      {
+        "planet": "Pluto",
+        "numinous_identity": "Ereshkigal / Hades. The Invisible One. The Rapist. The Underground Lord. The Wealth that lies buried. Death and regeneration.",
+        "shadow_face_of_fate": "Hatred, Poison (Styx), Rape, Incurable wound, Enforced introversion, The Gorgon, The vampire, The black magician, The family curse, The incestuous father.",
+        "the_bridge_healing": "Enki's Mourners (Listening). Athene's Vote (Consciousness). Transformation via acceptance of Necessity. The voluntary descent. The integration of the shadow through bearing the unbearable.",
+        "generational_signature": "Pluto in Cancer: destruction of the family ideal; Pluto in Leo: death of the hero; Pluto in Virgo: health and service crisis; Pluto in Libra: relationship annihilation and rebirth.",
+        "house_manifestations": {
+          "1st": "Birth trauma, marked face/body, intense persona, charismatic authority.",
+          "4th": "Ancestral curse, powerful mother, family destruction, house haunted by ghosts.",
+          "7th": "Fated partner, marriage as death/transformation, the Other as Hades/Persephone.",
+          "8th": "Mastery of death, inheritance, psychological depth, occult power.",
+          "10th": "Public destruction/scapegoat, mother as devouring goddess, career as volcano.",
+          "12th": "Carrier of ancestral poison, psychotic episodes, incarceration, secret karma."
+        }
+      },
+      {
+        "planet": "Saturn",
+        "numinous_identity": "Kronos. The Terrible Father. The Senex. Time. The Sickle. The Judge. The Lord of Limits.",
+        "shadow_face_of_fate": "Devouring children, Castration, Rigidity, Guilt, Imprisonment, The 'Wasteland,' Depression, Chronic fear, The superego that never sleeps.",
+        "the_bridge_healing": "Voluntary consent to imprisonment. The King must die for the land to renew. The Saturn Return as Initiation. Finding the merciful Father within. 'Atonement with the Father'.",
+        "generational_signature": "Saturn in Capricorn: structural integrity vs. emotional starvation; Saturn in Aquarius: frozen utopias; Saturn in Libra: justice without mercy.",
+        "house_manifestations": {
+          "1st": "Premature aging, heavy demeanor, difficulty relaxing, body as prison.",
+          "4th": "Absent or oppressive father, family duty, late blooming, burden of tradition.",
+          "5th": "Fear of creativity, blocked self‑expression, guilt about pleasure, late children.",
+          "7th": "Delayed marriage, burdensome partner, karmic marriage, fear of commitment.",
+          "10th": "Ambition as compulsion, public shame, mother as Saturn, authoritarian career."
+        }
+      },
+      {
+        "planet": "Uranus",
+        "numinous_identity": "Prometheus / Ouranos. The Light‑Bringer. The Heaven‑Father. The Lightning. The Awakener.",
+        "shadow_face_of_fate": "Loneliness of the visionary. Being chained to the rock. The 'vulture' of self‑doubt. Intellectual pride. Arbitrary rebellion. Shock without meaning.",
+        "the_bridge_healing": "Accepting the price of fire. Wearing the ring of the chain. Service to the collective (Aquarius). Sudden insight that liberates, not merely disrupts.",
+        "generational_signature": "Uranus in Gemini: information explosion; Uranus in Cancer: disruption of home; Uranus in Leo: revolution of the individual; Uranus in Virgo: technological health.",
+        "house_manifestations": {
+          "3rd": "Brilliant but erratic mind, sudden travels, eccentric siblings.",
+          "8th": "Sudden death, occult shock, financial upheaval, sexual lightning.",
+          "11th": "Genius friends, sudden reform, utopian communities, divorce from the group.",
+          "12th": "Mad genius, sudden enlightenment in confinement, unpredictable karma."
+        }
+      },
+      {
+        "planet": "Neptune",
+        "numinous_identity": "Dionysos / The Devouring Fish. The androgyne. The victim/redeemer. The sea that dissolves all boundaries.",
+        "shadow_face_of_fate": "Dissolution, Addiction, Martyrdom, The mob (Maenads) tearing apart the self. Chaos. Vague dread. The savior complex. The seductive victim.",
+        "the_bridge_healing": "Compassion. Art. Allowing the dismemberment to be a creative sacrifice rather than a punishment. Sacrifice as sacred act. Mystical union.",
+        "generational_signature": "Neptune in Cancer: dissolution of family; Neptune in Leo: dissolution of ego; Neptune in Virgo: dissolution of health; Neptune in Libra: dissolution of relationship.",
+        "house_manifestations": {
+          "1st": "Chameleon identity, elusive persona, psychic sensitivity, body dysmorphia.",
+          "5th": "Romantic delusion, artistic genius, children as phantoms, addictive love.",
+          "6th": "Chronic mysterious illness, service martyrdom, workplace poisoning.",
+          "9th": "Spiritual deception, guru complexes, mystical transport.",
+          "12th": "Mastery of the collective unconscious, mediumship, transcendent art."
+        }
+      },
+      {
+        "planet": "Mars",
+        "numinous_identity": "Ares / The Mother's Son. The Phallus of the Great Mother. The Warrior. The Instinct.",
+        "shadow_face_of_fate": "Impotence, Rage, Bloodlust, Rape (externalized). Sadism. Self‑flagellation. Violence turned inward. The man who cannot be a man.",
+        "the_bridge_healing": "Individuation (Jung: Mars is the 'principle of individuation'). Controlled fire. The Warrior's discipline. Conscious assertion without domination.",
+        "generational_signature": "Mars in Cancer: passive aggression; Mars in Leo: dramatic assertion; Mars in Virgo: meticulous combat; Mars in Libra: indecisive attack.",
+        "house_manifestations": {
+          "2nd": "Financial warrior, body as weapon, value defended by force.",
+          "3rd": "Verbal rapier, road rage, intellectual combat.",
+          "4th": "Domestic violence (repressed), anger at mother.",
+          "5th": "Competitive lover, risk‑taker, sport as war.",
+          "8th": "Sexual aggression, death‑dealing, surgical precision."
+        }
+      },
+      {
+        "planet": "Venus",
+        "numinous_identity": "Aphrodite / Inanna. Sunlit Sexuality. The Harlot‑Virgin. The Goddess of Love and Strife.",
+        "shadow_face_of_fate": "Jealousy, Triangles, Possessiveness, The 'bitch‑goddess,' Seduction as power, The victim who seduces her own rape.",
+        "the_bridge_healing": "Descent to the Underworld (Inanna's journey). Relinquishing the ideal for the real. Loving the mortal man. Sacrifice for love.",
+        "generational_signature": "Venus in Aries: love as conquest; Venus in Taurus: love as possession; Venus in Gemini: love as discourse; Venus in Cancer: love as nurturing.",
+        "house_manifestations": {
+          "1st": "Beauty as fate, seductive persona, love of self.",
+          "4th": "Mother as Aphrodite, artistic home, inheritance of beauty.",
+          "7th": "Fated partner, mirror‑love, projection of anima/animus.",
+          "12th": "Secret love, sacrifice in love, transcendent eroticism."
+        }
+      },
+      {
+        "planet": "Mercury",
+        "numinous_identity": "Hermes / The Trickster. The Guide of Souls. The Messenger. The Thief. The Magician.",
+        "shadow_face_of_fate": "Theft, Lies, 'Accidents,' Meaningless wandering. Intellectual pride. Deceit. Cunning without wisdom.",
+        "the_bridge_healing": "Kairos (right timing). Binding Proteus. The Magician who serves the gods. Communication as sacrament.",
+        "generational_signature": "Mercury in Scorpio: psychological detective; Mercury in Sagittarius: prophetic; Mercury in Capricorn: strategic; Mercury in Aquarius: holographic.",
+        "house_manifestations": {
+          "3rd": "Gifted communicator, mental hyperactivity, sibling bonds.",
+          "6th": "Healer, diagnostic genius, work as craft.",
+          "9th": "Visionary, prophet, traveler.",
+          "12th": "Psychopomp, dream interpreter, silent knowledge."
+        }
+      },
+      {
+        "planet": "Moon",
+        "numinous_identity": "Selene / Hekate / The Great Mother. The container. The body. The unconscious. Heredity.",
+        "shadow_face_of_fate": "Maternal curse, emotional drowning, irrational fear, body dysphoria, cyclical madness, the womb as tomb.",
+        "the_bridge_healing": "Containment. Acceptance of dependency. Sacred cycles. Mother as inner resource, not outer tyrant.",
+        "generational_signature": "Moon in Capricorn: emotional austerity; Moon in Aquarius: detached nurturance; Moon in Pisces: oceanic feeling.",
+        "house_manifestations": {
+          "4th": "Roots, ancestry, homeland, mother.",
+          "10th": "Public mother, career as mother substitute.",
+          "12th": "Great unconscious, prenatal memory."
+        }
+      },
+      {
+        "planet": "Sun",
+        "numinous_identity": "Helios / Apollo. The Light. Consciousness. The individual. The hero.",
+        "shadow_face_of_fate": "Hubris, inflation, identification with the Self, ego tyranny, inability to receive life from the Father.",
+        "the_bridge_healing": "Individuation. Knowing thyself. Radiating without burning. The king who serves the Grail.",
+        "generational_signature": "Sun in Leo: creative destiny; Sun in Virgo: vocational destiny; Sun in Libra: relational destiny.",
+        "house_manifestations": {
+          "1st": "Strong identity, early self‑definition.",
+          "5th": "Creative purpose, love as expression.",
+          "9th": "Quest for meaning, spiritual father.",
+          "10th": "Vocation, the manifest Self."
+        }
+      },
+      {
+        "planet": "Jupiter",
+        "numinous_identity": "Zeus. The King of the Gods. The Thunderer. The Dispenser of Justice. Providence.",
+        "shadow_face_of_fate": "Hubris, inflation, excess, false prophecy, the tyrant, the seducer.",
+        "the_bridge_healing": "Magnanimity. True kingship. Faith. Expansion of meaning. The gift of the kairos.",
+        "generational_signature": "Jupiter in Sagittarius: true seeker; Jupiter in Pisces: cosmic compassion.",
+        "house_manifestations": {
+          "9th": "True belief, authentic faith.",
+          "12th": "Divine mercy, universal love."
+        }
+      }
+    ],
+    "zodiac": [
+      {
+        "sign": "Aries",
+        "element": "Fire",
+        "mode": "Cardinal",
+        "daimon": "Zeus, Ammon, The Ram, Ares, Athena (in her martial aspect)",
+        "core_wound_hubris": "The Terrible Father. Fear of impotence (non‑being). Need to prove existence through battle. The mother who did not want a son.",
+        "the_task_fate": "Slay the Father to find the Father. Discover legitimate kingship. Claim the golden fleece. Find the inner authority.",
+        "key_myth": "Jason & the Golden Fleece. Oedipus (The father‑slaying aspect). Theseus and the Minotaur (the son who succeeds).",
+        "heroic_virtue": "Courage. Initiative. Self‑assertion without cruelty.",
+        "shadow_manifestation": "Bullying, rage, constant warfare, inability to finish, Don Quixote.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Mars",
+          "exaltation": "Sun",
+          "depression": "Saturn",
+          "adversity": "Venus",
+          "gender": "Masculine",
+          "triplicity": "Fire",
+          "quadruplicity": "Movable"
+        }
+      },
+      {
+        "sign": "Taurus",
+        "element": "Earth",
+        "mode": "Fixed",
+        "daimon": "The Bull (Poseidon), Aphrodite, Hephaistos, Demeter, Persephone (the earthly maiden)",
+        "core_wound_hubris": "Covetousness. The Tyrant‑Hoarder (Minos). Splitting of Spirit (Apollonian) vs. Body (Dionysian). Fear of losing what one possesses.",
+        "the_task_fate": "The Taming of the Bull. Accepting the ugly/lame craftsman (Hephaistos) within. Sacred marriage of spirit and flesh.",
+        "key_myth": "Pasiphae & the Bull. Theseus & the Minotaur. The rape of Europa.",
+        "heroic_virtue": "Steadfastness. Patience. Craftsmanship. Sensual wisdom.",
+        "shadow_manifestation": "Gluttony, greed, sloth, possession, rigidity.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Venus",
+          "exaltation": "Moon",
+          "depression": "None",
+          "adversity": "Mars",
+          "gender": "Feminine",
+          "triplicity": "Earth",
+          "quadruplicity": "Fixed"
+        }
+      },
+      {
+        "sign": "Gemini",
+        "element": "Air",
+        "mode": "Mutable",
+        "daimon": "The Twins (Castor/Polydeuces). Hermes. Eros and Anteros. The Gemini as the 'Two'.",
+        "core_wound_hubris": "The Shadow. The hostile brother. 'I have no shadow.' Inability to choose. Flight from mortality.",
+        "the_task_fate": "Reconciliation of opposites. Accepting mortality (Castor) for immortality (Polydeuces). The alchemical coniunctio.",
+        "key_myth": "Castor & Pollux. Cain & Abel. Wagner's Ring (Siegfried and Hagen). Jesus and Judas.",
+        "heroic_virtue": "Versatility. Communication. Curiosity. Intellectual hospitality.",
+        "shadow_manifestation": "Duplicity, gossip, intellectual pride, rootlessness, the eternal adolescent.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Mercury",
+          "exaltation": "None",
+          "depression": "None",
+          "adversity": "Jupiter",
+          "gender": "Masculine",
+          "triplicity": "Air",
+          "quadruplicity": "Double‑bodied"
+        }
+      },
+      {
+        "sign": "Cancer",
+        "element": "Water",
+        "mode": "Cardinal",
+        "daimon": "The Crab, Thetis, Proteus, Hera, Artemis (Ephesian), the Moon in all her phases.",
+        "core_wound_hubris": "Uroboric incest. Clinging to the Mother/The Womb. Paralysis via emotional memory. The mother who will not let go.",
+        "the_task_fate": "The Nekyia. Binding Proteus. Accepting mortality (Achilles' choice of glory over long life). Becoming the mother of oneself.",
+        "key_myth": "Achilles. Herakles & the Hydra (The Crab as obstacle). The descent of Inanna.",
+        "heroic_virtue": "Nurturance. Emotional intelligence. Memory. Protection.",
+        "shadow_manifestation": "Clinging, smothering, moodiness, passive aggression, retreat.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Moon",
+          "exaltation": "Jupiter",
+          "depression": "Mars",
+          "adversity": "Saturn",
+          "gender": "Feminine",
+          "triplicity": "Water",
+          "quadruplicity": "Movable"
+        }
+      },
+      {
+        "sign": "Leo",
+        "element": "Fire",
+        "mode": "Fixed",
+        "daimon": "Helios/Apollo, The Nemean Lion, Parsifal, Herakles (the lion‑skin), the King.",
+        "core_wound_hubris": "Fatherlessness. The Wounded King. Emotionality (animal nature). Lack of compassion (Parsifal's sin). The king who cannot procreate.",
+        "the_task_fate": "The Quest for the Grail. Asking the question. Finding the Self/True King within. Healing the father.",
+        "key_myth": "Parsifal. Herakles & the Nemean Lion. The alchemical king and son.",
+        "heroic_virtue": "Generosity. Loyalty. Creative radiance. Nobility.",
+        "shadow_manifestation": "Arrogance, vanity, melodrama, narcissism, the perpetual child.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Sun",
+          "exaltation": "None",
+          "depression": "None",
+          "adversity": "Saturn",
+          "gender": "Masculine",
+          "triplicity": "Fire",
+          "quadruplicity": "Fixed"
+        }
+      },
+      {
+        "sign": "Virgo",
+        "element": "Earth",
+        "mode": "Mutable",
+        "daimon": "Persephone/Kore, Astraea, Atargatis, Demeter, Isis (in her searching aspect), the Virgin.",
+        "core_wound_hubris": "Refusal of life. Virginity as sterility. Disgust at disorder. Splitting of Whore/Madonna. Fear of contamination.",
+        "the_task_fate": "The Rape (forced incarnation). Turning Prostitute (open to life) while retaining inner integrity. The sacred marriage with the dark lord.",
+        "key_myth": "The Abduction of Persephone. The Thunder: Perfect Mind. The search of Isis for Osiris.",
+        "heroic_virtue": "Purity of intention. Discrimination. Service. Practical wisdom.",
+        "shadow_manifestation": "Criticism, hypochondria, obsessive ritual, frigidity, perfectionism.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Mercury",
+          "exaltation": "Mercury",
+          "depression": "Venus",
+          "adversity": "Jupiter",
+          "gender": "Feminine",
+          "triplicity": "Earth",
+          "quadruplicity": "Double‑bodied"
+        }
+      },
+      {
+        "sign": "Libra",
+        "element": "Air",
+        "mode": "Cardinal",
+        "daimon": "Themis/Dike, Maat, Paris, Teiresias, Athene (as judge), Eros (as mediator).",
+        "core_wound_hubris": "Indecision. The belief that one can please all gods. Moral cowardice. Avoidance of conflict at any cost.",
+        "the_task_fate": "The Judgement. Choosing a god and accepting the wrath of the others. Turning 'Choice' into ethics. Becoming the wise judge.",
+        "key_myth": "The Judgement of Paris. Teiresias' transformation and judgement. Orestes at Athens.",
+        "heroic_virtue": "Justice. Diplomacy. Aesthetics. Partnership.",
+        "shadow_manifestation": "Indecision, co‑dependence, superficiality, people‑pleasing, the scales ever tipping.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Venus",
+          "exaltation": "Saturn",
+          "depression": "Sun",
+          "adversity": "Mars",
+          "gender": "Masculine",
+          "triplicity": "Air",
+          "quadruplicity": "Movable"
+        }
+      },
+      {
+        "sign": "Scorpio",
+        "element": "Water",
+        "mode": "Fixed",
+        "daimon": "Hades/Pluto, The Gorgon, Faust, Medea, Hekate, the Phoenix.",
+        "core_wound_hubris": "Medusa's gaze (hatred/paralysis). Bitterness. The Faustian bargain (power for soul). The unhealable wound.",
+        "the_task_fate": "Killing the Gorgon via reflection (shield). Cauterizing the Hydra. Redeeming Mephistopheles. The voluntary death.",
+        "key_myth": "Perseus. Herakles & the Hydra. Goethe's Faust. The descent of Inanna.",
+        "heroic_virtue": "Depth. Intensity. Psychological courage. Regeneration.",
+        "shadow_manifestation": "Jealousy, obsession, manipulation, sadism, the vampire.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Mars",
+          "exaltation": "None",
+          "depression": "Moon",
+          "adversity": "Venus",
+          "gender": "Feminine",
+          "triplicity": "Water",
+          "quadruplicity": "Fixed"
+        }
+      },
+      {
+        "sign": "Sagittarius",
+        "element": "Fire",
+        "mode": "Mutable",
+        "daimon": "Zeus, Cheiron the Centaur, Artemis (as huntress), the Archer.",
+        "core_wound_hubris": "The incurable wound (poison of life). The animal body that cannot follow the spirit. Fanaticism. Restlessness.",
+        "the_task_fate": "Sacrifice of immortality. Turning wound into wisdom (Cheiron trades life for Prometheus). The aim of the arrow.",
+        "key_myth": "Cheiron. Zeus & Hera (the binding marriage contract). The centaur's sacrifice.",
+        "heroic_virtue": "Wisdom. Vision. Optimism. Faith.",
+        "shadow_manifestation": "Fanaticism, dogmatism, restlessness, irresponsibility, the hypocrite.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Jupiter",
+          "exaltation": "None",
+          "depression": "None",
+          "adversity": "Mercury",
+          "gender": "Masculine",
+          "triplicity": "Fire",
+          "quadruplicity": "Double‑bodied"
+        }
+      },
+      {
+        "sign": "Capricorn",
+        "element": "Earth",
+        "mode": "Cardinal",
+        "daimon": "Kronos/Saturn, Amaltheia, Pan, the Sea‑Goat, the Mountain.",
+        "core_wound_hubris": "The Terrible Father (Kronos) devouring his children. Fear of failure. Imprisonment. The belief that one must earn love.",
+        "the_task_fate": "The Voluntary Sacrifice. Consenting to the imprisonment. Finding the merciful Father. Building the temple.",
+        "key_myth": "The Kronos myth. The Crucifixion. The myth of Er.",
+        "heroic_virtue": "Discipline. Responsibility. Ambition in service. Mastery.",
+        "shadow_manifestation": "Coldness, pessimism, social climbing, fear, the workaholic.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Saturn",
+          "exaltation": "Mars",
+          "depression": "Jupiter",
+          "adversity": "Moon",
+          "gender": "Feminine",
+          "triplicity": "Earth",
+          "quadruplicity": "Movable"
+        }
+      },
+      {
+        "sign": "Aquarius",
+        "element": "Air",
+        "mode": "Fixed",
+        "daimon": "Prometheus, Ouranos, Ganymedes, Deucalion, the Water‑bearer.",
+        "core_wound_hubris": "The rejected shadow (Ouranos casts out the Titans). Loneliness of the visionary. The 'sin' of knowledge. Detachment that freezes.",
+        "the_task_fate": "Enduring the vulture. Wearing the ring. Civilizing without repressing. Pouring the waters of spirit.",
+        "key_myth": "Prometheus Bound. The Abduction of Ganymedes. The flood of Deucalion.",
+        "heroic_virtue": "Humanity. Friendship. Objectivity. Revolutionary love.",
+        "shadow_manifestation": "Alienation, perversion, cold intellect, anarchy, the mad scientist.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Saturn",
+          "exaltation": "None",
+          "depression": "None",
+          "adversity": "Sun",
+          "gender": "Masculine",
+          "triplicity": "Air",
+          "quadruplicity": "Fixed"
+        }
+      },
+      {
+        "sign": "Pisces",
+        "element": "Water",
+        "mode": "Mutable",
+        "daimon": "Dionysos, The Fish (Atargatis/Ichthys), Poseidon (as earth‑shaker), the sea.",
+        "core_wound_hubris": "Dismemberment. Martyrdom. Addiction. The devouring mother (Typhon). Drowning in the collective.",
+        "the_task_fate": "Redeeming the victim. Turning madness into mysticism. The sacrifice that saves.",
+        "key_myth": "The Death of Pentheus. The Dionysian rites. Jonah and the whale. The resurrection of Osiris.",
+        "heroic_virtue": "Compassion. Art. Mystical union. Surrender.",
+        "shadow_manifestation": "Addiction, escapism, delusion, victimhood, chaos.",
+        "hellenistic_properties": {
+          "domicile_ruler": "Jupiter",
+          "exaltation": "Venus",
+          "depression": "Mercury",
+          "adversity": "Mercury",
+          "gender": "Feminine",
+          "triplicity": "Water",
+          "quadruplicity": "Double‑bodied"
+        }
+      }
+    ],
+    "norns_fates": {
+      "clotho": {
+        "name": "Clotho",
+        "function": "The Spinner",
+        "astrological_correlate": "Ascendant, 1st House, New Moon, prenatal eclipses",
+        "phase_of_life": "Birth, initiation, the warp of destiny"
+      },
+      "lachesis": {
+        "name": "Lachesis",
+        "function": "The Measurer",
+        "astrological_correlate": "Sun, Midheaven, Part of Fortune, the course of life",
+        "phase_of_life": "Maturity, the weaving, allotment of length"
+      },
+      "atropos": {
+        "name": "Atropos",
+        "function": "The Cutter",
+        "astrological_correlate": "8th House, Saturn, Pluto, the Descendant, the 4th House cusp (IC)",
+        "phase_of_life": "Death, termination, the severing of the thread"
+      }
+    }
+  },
+  "houses": {
+    "1st": {
+      "name": "House of Self, Rising Sign, Childhood",
+      "karmic_meanings": "Karma with yourself, self‑esteem, appearance, identity, childhood. Planets here under stress (square, opposition, inconjunct) indicate personality karma, character karma, identity karma. Saturn in 1st is most karmic – painful childhood, inner security problems.",
+      "hellenistic_names": ["Horoskopos", "Helm", "Hour‑Marker", "Ascendant"],
+      "hellenistic_significations": {
+        "valens": "Life, helm, body, spirit (pneuma). Relative to the place of siblings this is the Good Spirit and the place of friends. Relative to the place of parents it is the place of occupation. Relative to the place of the spouse it is the marriage‑bringer. Relative to the place of children it is the ninth."
+      },
+      "natural_ruler": "Aries",
+      "natural_ruler_planet": "Mars",
+      "joy": "Mercury"
+    },
+    "2nd": {
+      "name": "House of Money, Values, Self‑Worth",
+      "karmic_meanings": "Karma concerning money, value, self‑worth, love, materialism. Often appear agnostic, lacking spiritual appreciation.",
+      "hellenistic_names": ["Gate of Hades", "Shaded", "Giving", "Receiving", "Sharing"],
+      "hellenistic_significations": {
+        "valens": "Livelihood, income from property. Relative to the place of siblings it is the Bad Spirit and the place of slaves and enemies and the cause of afflictions. Relative to the place of parents it is the Good Spirit and the place of friends. Relative to the place of children it concerns occupation and reputation. Relative to the place of the spouse it is the place of death."
+      },
+      "natural_ruler": "Taurus",
+      "natural_ruler_planet": "Venus",
+      "joy": null
+    },
+    "3rd": {
+      "name": "House of Mind, Communication, Siblings",
+      "karmic_meanings": "Karma with the mind, psychological karma, mental instability. Communication problems with brothers, sisters, neighbors. Not heard correctly, or misinterpreting.",
+      "hellenistic_names": ["Goddess", "Queen", "Place of the Moon"],
+      "hellenistic_significations": {
+        "valens": "Life of brothers. Relative to the place of parents, it concerns enemies and slaves. Relative to the place of the spouse it is the ninth place. Also the place of the Goddess and of the Queen."
+      },
+      "natural_ruler": "Gemini",
+      "natural_ruler_planet": "Mercury",
+      "joy": "Moon"
+    },
+    "4th": {
+      "name": "House of Home, Mother, Roots, Past Lives",
+      "karmic_meanings": "Karma with mother, feelings, residence, security. Saturn is detriment in Cancer → emotional walls. Past‑life triggers; unexplained reactions.",
+      "hellenistic_names": ["Subterraneous", "Anti‑Midheaven", "Imum Coeli"],
+      "hellenistic_significations": {
+        "valens": "Life of parents, mystical or secret matters, foundations, property, and discoveries. Relative to the place of siblings it concerns livelihood. Relative to the place of the spouse it concerns reputation and occupation."
+      },
+      "natural_ruler": "Cancer",
+      "natural_ruler_planet": "Moon",
+      "joy": null
+    },
+    "5th": {
+      "name": "House of Creativity, Children, Romance, Speculation",
+      "karmic_meanings": "Karma with family, creative endeavor, power, authority. Father karma, children, pets, enterprises.",
+      "hellenistic_names": ["Good Fortune", "Place of Venus"],
+      "hellenistic_significations": {
+        "valens": "Life of children, and the place of Good Fortune. Relative to the place of siblings it is the place of bastard‑ and half‑siblings. Relative to the place of the spouse it is the Good Spirit."
+      },
+      "natural_ruler": "Leo",
+      "natural_ruler_planet": "Sun",
+      "joy": "Venus"
+    },
+    "6th": {
+      "name": "House of Work, Health, Service",
+      "karmic_meanings": "Major karma concerning work situations, health, service, judgment, analytical ability.",
+      "hellenistic_names": ["Bad Fortune", "Place of Mars"],
+      "hellenistic_significations": {
+        "valens": "Injuries, illness, and afflicting causes. Relative to the place of parents it concerns siblings. Relative to the place of siblings it concerns step‑parents and guardians. Relative to the place of the spouse it concerns enemies and slaves."
+      },
+      "natural_ruler": "Virgo",
+      "natural_ruler_planet": "Mercury",
+      "joy": "Mars"
+    },
+    "7th": {
+      "name": "House of Partnerships, Marriage, Open Enemies",
+      "karmic_meanings": "Lessons in love, relationships. Lack of balance between self and partners. Obsession to marry, divorce. Persecution complex.",
+      "hellenistic_names": ["Setting", "Descendant"],
+      "hellenistic_significations": {
+        "valens": "Marriage‑bringer of the nativity; concerning the life of the spouse. Relative to the place of siblings it concerns children and is the place of Good Fortune. Relative to the place of parents it concerns parents, foundations, property, discoveries, and mystical matters."
+      },
+      "natural_ruler": "Libra",
+      "natural_ruler_planet": "Venus",
+      "joy": null
+    },
+    "8th": {
+      "name": "House of Sex, Death, Transformation, Shared Resources",
+      "karmic_meanings": "Major lesson in sensitivity, deep emotions, love, sex, intimacy, transformability. Emotions contracted, restricted. Celibacy, jealousy, obsessions with death.",
+      "hellenistic_names": ["Idle", "After‑Setting"],
+      "hellenistic_significations": {
+        "valens": "Death. Relative to the place of siblings it concerns injuries and sickness. Relative to the place of parents it concerns bastard children. Relative to the place of the spouse it concerns livelihood."
+      },
+      "natural_ruler": "Scorpio",
+      "natural_ruler_planet": "Pluto (modern), Mars (traditional)",
+      "joy": null
+    },
+    "9th": {
+      "name": "House of Philosophy, Travel, Higher Education, Religion",
+      "karmic_meanings": "Karma concerning philosophy, freedom, religion, justice, travel. Contraction of happiness; moody, depressed.",
+      "hellenistic_names": ["God", "Place of the Sun"],
+      "hellenistic_significations": {
+        "valens": "Travel, God, king, divination, and oracular dealings. Relative to the place of siblings it is the marriage‑bringer. Relative to the place of parents it concerns injuries, sickness, and afflicting causes. Relative to the place of the spouse it concerns siblings. Relative to the place of livelihood it concerns death."
+      },
+      "natural_ruler": "Sagittarius",
+      "natural_ruler_planet": "Jupiter",
+      "joy": "Sun"
+    },
+    "10th": {
+      "name": "House of Career, Public Status, Authority",
+      "karmic_meanings": "Karma with external aspects of life, career, authority, practicality, ambition.",
+      "hellenistic_names": ["Midheaven", "Peak"],
+      "hellenistic_significations": {
+        "valens": "Occupation and reputation. Relative to the place of the spouse it concerns foundations, property, mystical undertakings, and the place of parents."
+      },
+      "natural_ruler": "Capricorn",
+      "natural_ruler_planet": "Saturn",
+      "joy": null
+    },
+    "11th": {
+      "name": "House of Friends, Groups, Hopes, Wishes",
+      "karmic_meanings": "Karma concerning groups, friends, goals, organization, direction in life. Humanity or lack thereof.",
+      "hellenistic_names": ["Good Spirit", "Place of Jupiter"],
+      "hellenistic_significations": {
+        "valens": "Good Spirit, friends, desires, and acquisition. Relative to the place of siblings it concerns God, king, divination, and oracular dealings. Relative to the place of parents it concerns death. Relative to the place of children it is the marriage‑bringer. Relative to the place of the spouse it concerns step‑children."
+      },
+      "natural_ruler": "Aquarius",
+      "natural_ruler_planet": "Uranus (modern), Saturn (traditional)",
+      "joy": "Jupiter"
+    },
+    "12th": {
+      "name": "House of the Unconscious, Self‑Undoing, Hidden Enemies, Institutions",
+      "karmic_meanings": "Karma with oneself; own worst enemy. Emotional, self‑destructive, hidden events. Karma with enemies, mankind, institutions, hospitals. Saturn in 12th: enemies who want to hurt you.",
+      "fate_signature": "Pluto in 12th = carrier of ancestral poison, psychotic episodes, secret karma (Renee R., Ruth). Saturn in 12th = imprisonment, chronic depression, hidden enemies (including the self).",
+      "fate_themes": "The collective unconscious; the ghosts of the ancestors; the place of dissolution and transcendence.",
+      "hellenistic_names": ["Bad Spirit", "Pre‑ascension", "Place of Saturn"],
+      "hellenistic_significations": {
+        "valens": "Enemies, slaves, and afflicting causes. Relative to the place of siblings it concerns occupation and reputation. Relative to the place of parents it concerns travel, God, king. Relative to the place of children it concerns death. Relative to the place of the spouse it concerns injuries and sickness."
+      },
+      "natural_ruler": "Pisces",
+      "natural_ruler_planet": "Neptune (modern), Jupiter (traditional)",
+      "joy": "Saturn",
+      "pluto_in_12th_detailed": {
+        "natal": "Hidden depths, karmic patterns, need for transcendence. Compulsive escapism from pain. A life spent cleaning up one's spiritual closet. As always with Pluto, repulsion and attraction, obsessive and compulsive tendencies. This is a mission of spiritual cleansing.",
+        "transit": "Profound transformation and introspection. Buried emotions surface. Need for solitude and self‑examination. Heightened intuition and vivid dreams. Spiritual awakening. Release and healing. Endings and new beginnings. The veil between conscious and unconscious lifts, demanding acknowledgment and healing of past traumas and unresolved psychological wounds.",
+        "transit_events": [
+          "Unearthing past traumas",
+          "Intense psychological work (therapy, meditation)",
+          "Heightened intuition",
+          "Isolation and solitude",
+          "Release and healing",
+          "Spiritual awakening",
+          "Endings and new beginnings"
+        ],
+        "synastry": "Pluto person awakens hidden aspects in the 12th house person, catalyzing transformation and deep psychological healing. Intense, mysterious quality; hidden depths revealed. Can foster powerful spiritual connection but also bring challenges due to demanding psychological work. The relationship can have an intense, mysterious quality with secrets gradually revealed. May lead to shared experiences of profound personal growth and healing."
+      },
+      "fixed_star_correlations": [
+        {
+          "star": "Achernar",
+          "effect": "When culminating or on the 12th cusp, success in religious or occult matters, but danger from water; can indicate hidden spiritual gifts."
+        },
+        {
+          "star": "Deneb Algedi",
+          "effect": "Beneficial, charitable, but may involve secret sorrows or hidden enemies that ultimately prove helpful."
+        },
+        {
+          "star": "Algol",
+          "effect": "If on 12th cusp or with malefics in 12th, extreme danger from hidden enemies, violence, beheading; requires strong ethical grounding."
+        }
+      ],
+      "additional_techniques": {
+        "zodiacal_releasing": "The 12th place is one of the ‘bad’ places (apoklima). In releasing from the Lot of Spirit, the 12th often indicates periods of withdrawal, institutionalisation, or spiritual retreat. If the releasing period reaches the 12th sign from the Lot, hidden enemies or karmic debts may surface.",
+        "terms_bounds": "Planets in the 12th are greatly affected by the bounds (terms) they occupy. If in the bounds of a malefic, the hidden enemy may be the native’s own psyche; if in the bounds of a benefic, the isolation may be voluntarily chosen for spiritual work.",
+        "profections": "When the profected Ascendant reaches the 12th sign from the natal Ascendant, the year brings themes of seclusion, hidden enemies, hospitalisation, or intense spiritual introspection."
+      },
+      "modern_psychological_keywords": [
+        "Unconscious",
+        "Shadow",
+        "Repression",
+        "Mysticism",
+        "Karmic debt",
+        "Self‑undoing",
+        "Institutions",
+        "Sacrifice",
+        "Solitude",
+        "Compassion"
+      ]
+    }
+  },
+  "aspects": {
+    "conjunction": {
+      "symbol": "☌",
+      "angle": "0°",
+      "orb": "8‑10° for Sun/Moon, 6‑8° for planets",
+      "nature": "Fusion, blending of energies. Intensification.",
+      "karmic_interpretation": "Strong karma, merging of planetary functions. Can be either harmonious or challenging depending on planets involved.",
+      "delineation": "The two planets act as a single unit. Their combined energy dominates the area of life indicated by house/sign.",
+      "hellenistic_details": "Called 'copresence' (sumparousia) or 'adherence' (kollesis) when within 3°. The Moon's range for adherence is 13°."
+    },
+    "sextile": {
+      "symbol": "⚹",
+      "angle": "60°",
+      "orb": "4‑6°",
+      "nature": "Harmonious, opportunity, flow",
+      "karmic_interpretation": "Dharmic aspect; earned ease from past lives. Talent can be developed with effort.",
+      "delineation": "Opportunity for growth; requires conscious activation but flows naturally once initiated.",
+      "hellenistic_details": "Called 'hexagon' (hexagonon). Sign‑based: connects signs of same gender. Right‑sided aspects are stronger than left‑sided."
+    },
+    "square": {
+      "symbol": "□",
+      "angle": "90°",
+      "orb": "6‑8°",
+      "nature": "Dynamic tension, conflict, challenge",
+      "karmic_interpretation": "Indicates karmic debt, internal obstacle. You are your own worst enemy. Lessons failed in previous lives.",
+      "delineation": "Creates friction that forces growth. The planets involved are in signs of same modality but different element → incompatible styles requiring integration.",
+      "hellenistic_details": "Called 'tetragon' (tetragonon). Sign‑based: connects signs of same quadruplicity. Right‑sided squares are more powerful."
+    },
+    "trine": {
+      "symbol": "△",
+      "angle": "120°",
+      "orb": "6‑8°",
+      "nature": "Harmonious, flow, talent",
+      "karmic_interpretation": "Dharmic aspect; gifts and ease from past lives. Natural ability, little effort required.",
+      "delineation": "Energy flows easily; can lead to complacency if not consciously used.",
+      "hellenistic_details": "Called 'trine' (trigonon). Sign‑based: connects signs of same gender and triplicity (element). Right‑sided trines are stronger."
+    },
+    "opposition": {
+      "symbol": "☍",
+      "angle": "180°",
+      "orb": "6‑8°",
+      "nature": "Tension through polarity, projection",
+      "karmic_interpretation": "You create people in your life who make you miserable; catalyzing situations. Projection of inner conflict onto others.",
+      "delineation": "Two planets at odds; often manifests through relationships. Need to find balance between extremes.",
+      "hellenistic_details": "Called 'diameter' (diametros). Connects opposite signs, same quadruplicity and gender. Malefics are particularly harmful in opposition."
+    },
+    "quincunx": {
+      "symbol": "⚻",
+      "angle": "150°",
+      "orb": "3‑4°",
+      "nature": "Adjustment, irritation, awkwardness",
+      "karmic_interpretation": "Karmic debt requiring adaptation. No natural connection; must consciously integrate.",
+      "delineation": "Disparate elements that don't fit; life forces adjustments. Health, work, and relationship crises often trigger growth.",
+      "hellenistic_details": "Not a classical aspect in Hellenistic astrology; considered 'aversion'."
+    },
+    "semisextile": {
+      "symbol": "⚺",
+      "angle": "30°",
+      "orb": "2°",
+      "nature": "Minor tension, awareness",
+      "karmic_interpretation": "Slight friction; mild karmic nudge.",
+      "delineation": "Adjacent signs; energies are unfamiliar but can be integrated with awareness.",
+      "hellenistic_details": "Not a classical aspect; considered 'aversion'."
+    },
+    "sesquiquadrate": {
+      "symbol": "⚼",
+      "angle": "135°",
+      "orb": "2‑3°",
+      "nature": "Frustration, irritation",
+      "karmic_interpretation": "Obstinate karmic pattern; recurring minor crises.",
+      "delineation": "Halfway between square and opposition; nagging tension requiring release.",
+      "hellenistic_details": "Not a classical aspect."
+    }
+  },
+  "dignities": {
+    "essential": {
+      "domicile": "Planet in sign it rules. Maximum essential strength. Operates with confidence, autonomy.",
+      "exaltation": "Planet in sign where its nature is honored. Enhanced prestige, grace. Strength but less autonomous than domicile.",
+      "triplicity": "Rulership by element; day and night rulers. Moderate dignity; supportive team energy.",
+      "bounds": "Planet in its own 5°‑10° segment. Managerial competence; micro‑dignity even if in detriment.",
+      "peregrine": "No essential dignity; neutral, must adapt.",
+      "detriment": "Opposite domicile. Functions against grain; strain, awkwardness.",
+      "fall": "Opposite exaltation. Diminishment, vulnerability, frustration."
+    },
+    "accidental": {
+      "angularity": "Planet in 1st, 4th, 7th, 10th houses. Maximum accidental strength; visible, active, fateful.",
+      "succedent": "2nd, 5th, 8th, 11th houses. Moderate strength; resource‑building.",
+      "cadent": "3rd, 6th, 9th, 12th houses. Weakest; energy internalized, diffuse.",
+      "direct_motion": "Normal speed; effective expression.",
+      "retrograde": "Internalized, reviewed, subjective. Delayed outward manifestation.",
+      "stationary": "Extreme intensity; energy focused at a point.",
+      "swift_motion": "Faster than average; heightened expression.",
+      "slow_motion": "Slower than average; deliberate, constrained.",
+      "cazimi": "Within 0°17' of Sun. Exceptionally strong, purified. 'King in his throne.'",
+      "combust": "Within 8° of Sun, not cazimi. Weakened, obscured; voice burned up.",
+      "under_sunbeams": "Within 15° of Sun. Weakened, hidden, secret.",
+      "out_of_bounds": "Declination > 23°27' N/S. Unconventional, extreme, unbounded expression.",
+      "mutual_reception": "Planets in each other's dignities. Cooperation, resource‑sharing, powerful synergy.",
+      "final_dispositor": "Planet in its own domicile that rules a chain of planets. Ultimate motivator, power center."
+    },
+    "sect": {
+      "diurnal": "Sun above horizon (houses 7‑12). Jupiter = sect benefic, Mars = sect malefic. Saturn more constructive.",
+      "nocturnal": "Sun below horizon (houses 1‑6). Venus = sect benefic, Saturn = sect malefic. Mars more constructive.",
+      "principle": "Planets acting in accordance with sect have their beneficial nature amplified; against sect, difficult nature pronounced.",
+      "chart_example_day": "Tycho Brahe: day chart, Jupiter is benefic of sect, Saturn is malefic of sect.",
+      "chart_example_night": "Example: night chart, Venus benefic, Saturn malefic."
+    }
+  },
+  "chart_patterns": {
+    "bundle": "All planets within 120°. Intense specialization, focused energy, lack of perspective in other areas.",
+    "bucket": "Single planet opposite a cluster. The handle planet is the channel for the cluster's energy; life focus.",
+    "locomotive": "Planets within 240°, leading planet sets pace. Driven, purposeful, independent.",
+    "see_saw": "Two opposing clusters. Life of balance and choice; constant negotiation between poles.",
+    "splash": "Planets scattered evenly. Generalist, many interests; energy diffuse, difficulty focusing.",
+    "splay": "Planets in several groups with wide gaps. Independent, self‑motivated, resists conformity.",
+    "t_square": "Two planets opposition, both square a third. Focal planet is pressure point; sustained crisis demanding action.",
+    "grand_trine": "Three planets 120° apart. Flow of innate talent; ease, but potential complacency.",
+    "grand_cross": "Four planets forming two oppositions and four squares. Maximum tension; constant multi‑front pressure.",
+    "yod": "Two planets sextile, both quincunx a third. Fated adjustment; apex planet under karmic pressure; unique destiny.",
+    "mystic_rectangle": "Two oppositions connected by two trines and two sextiles. Talented tension management; productive solutions.",
+    "kite": "Grand Trine with one planet opposite a fourth. Focused talent; trine's flow channeled into specific conflict."
+  },
+  "predictive_techniques": {
+    "transits": {
+      "description": "Current planetary positions relative to natal chart. External events, environmental triggers.",
+      "outer_planets": "Jupiter–Pluto: weeks to years; fated, generational themes.",
+      "inner_planets": "Sun–Mars: days to weeks; daily triggers.",
+      "lunar_transits": "2‑4 hours; emotional fluctuations.",
+      "stationary": "Fated, prolonged, deeply impressed events.",
+      "retrograde_transits": "Internalized review; people from past resurface."
+    },
+    "secondary_progressions": {
+      "description": "One day after birth = one year of life. Inner psychological development, soul's maturation.",
+      "progressed_moon": "~1°/month; emotional focus; changes sign every 2.5 years.",
+      "progressed_sun": "~1°/year; identity shifts; changes sign every 30 years.",
+      "progressed_mercury_venus_mars": "~1°/year; mental, relational, assertive maturation.",
+      "progressed_new_moon": "Age ~0,29,58,87; rebirth of identity.",
+      "progressed_full_moon": "Age ~14,43,72; culmination of identity themes."
+    },
+    "primary_directions": {
+      "description": "Ancient Hellenistic technique directing the Ascendant, Midheaven, and planets in the zodiac by the Right Ascension of the Sun's motion after birth. One degree of Right Ascension equals approximately one year of life.",
+      "formula": "Arc of Direction = |RA(target) ‑ RA(promissor)|, where RA is Right Ascension. Directed point = Natal point + arc. Aspects formed indicate events.",
+      "orb": "Typically 1° for directions."
+    },
+    "solar_arc_directions": {
+      "description": "All points advanced by same arc (progressed Sun ‑ natal Sun). Fated, visible events.",
+      "orb": "1°",
+      "comparison": "Progressions = inner readiness; Solar Arc = outer manifestation."
+    },
+    "profections": {
+      "description": "Yearly progression where each year of life advances the Ascendant by one sign (30°) and each house by one sign. The lord of the profected sign and its house position become significant for the year.",
+      "calculation": "For age N, profected Ascendant = natal Ascendant + (N × 30°). Count signs forward. The house of the profected sign and its ruler are activated.",
+      "example": "Age 25: profected Ascendant = natal Ascendant + 25×30° = natal Ascendant + 750° = natal Ascendant + 30° (since 720° is two cycles) → one sign forward. So if natal Asc 15° Leo, profected Asc = 15° Virgo.",
+      "activation": "The profected sign becomes the 'yearly focus', and its ruler is the Lord of the Year (LoY).",
+      "tycho_brahe_example": "Tycho Brahe died in a 7th place profection (Libra). Moon in profected sign, opposing natal Asc within 1°, Moon in natal 8th house."
+    },
+    "zodiacal_releasing": {
+      "description": "A Hellenistic time‑lord technique using the Lot of Fortune and Lot of Spirit. Periods are measured by advancing the zodiacal signs in 30° increments, using the ascensional times of the signs (in years) for each sign. Major periods and subperiods reveal thematic chapters of life.",
+      "source": "Attributed to Abraham, cited by Valens.",
+      "calculation": "Starting from the Lot of Fortune (for bodily matters) or Lot of Spirit (for spiritual matters), move forward in zodiacal order. Each sign gives a number of years equal to its ascensional time (for the native's latitude). Subperiods are derived by the same method within the major period sign.",
+      "loosing_of_bond": "When a releasing period reaches a sign that is 180° from the starting lot, there is a 'loosing of the bond', marking a major transition.",
+      "tycho_brahe_example_1901": "Zodiacal Releasing from Fortune: major period Cancer (loosing of bond from Capricorn), subperiod Virgo (place of death). Ruler Mercury rules both places of death (8th and 12th). This period activated at the time of exhumation.",
+      "tycho_brahe_example_2010": "Same major and subperiods activated again at second exhumation."
+    },
+    "triplicity_rulers_of_the_sect_light": {
+      "description": "A technique using the triplicity rulers of the sect light (Sun in day charts, Moon in night charts) to determine the sequence of life periods. Each ruler takes control for a certain number of years, based on ascensional times.",
+      "source": "Dorotheus, Valens, Hephaestio.",
+      "calculation": "Identify the sect light (Sun for day, Moon for night). Find its triplicity rulers (day ruler, night ruler, cooperating ruler). Assign years based on ascensional times of the signs each ruler occupies (or other methods).",
+      "example_from_valens": "Valens gives examples in Anthology, Book II."
+    },
+    "returns": {
+      "solar_return": "1 year; annual theme.",
+      "lunar_return": "~27.3 days; monthly emotional forecast.",
+      "saturn_return": "~29, 58‑60, 88‑90; maturity, karma checkpoint, life restructuring.",
+      "jupiter_return": "~12 years; expansion, opportunity.",
+      "chiron_return": "~50 years; deep wound healing, midlife spiritual emergence.",
+      "nodal_return": "~18.6 years; fated encounters, karmic relationship cycles."
+    },
+    "firdaria": "Persian period system; life divided into planetary periods of varying lengths; each period colored by that planet's archetype.",
+    "decan_firdaria": "Alternative timing system using decans (36 periods of 10° each) – see Spencer Lewis."
+  },
+  "relationship_astrology": {
+    "synastry": {
+      "description": "Overlay of two natal charts; examines interpersonal dynamics.",
+      "key_aspects": {
+        "Sun_Moon": "Core emotional recognition, soulmate indicator.",
+        "Venus_Mars": "Sexual chemistry, romantic attraction.",
+        "Saturn_Venus": "Commitment, but also restriction; karmic bond.",
+        "Jupiter_Sun_Moon": "Expansion, generosity, mutual growth.",
+        "Pluto_Venus_Mars": "Intensity, obsession, transformation, control.",
+        "Node_conjunctions": "Fated, past‑life recognition.",
+        "Mercury_Mercury": "Intellectual rapport."
+      },
+      "house_overlay": "Person A's planet in Person B's house activates that life area.",
+      "reception_in_synastry": "Mutual reception between charts creates powerful exchange and understanding."
+    },
+    "composite": {
+      "description": "Midpoint chart; represents the relationship as an entity.",
+      "composite_sun": "Relationship's identity, ego, purpose.",
+      "composite_moon": "Emotional atmosphere, nurturance.",
+      "composite_venus": "What the relationship values, finds beautiful.",
+      "composite_mars": "How it asserts itself, fights, initiates.",
+      "composite_saturn": "Tests, responsibilities, longevity.",
+      "composite_ascendant": "Face the relationship shows the world."
+    },
+    "davison_chart": "Time/space midpoint chart; core karmic foundation, more fated than Composite.",
+    "karmic_relationship_indicators": [
+      "South Node contacts: familiarity, past‑life residue, potential stagnation.",
+      "Saturn contacts: contract, lesson, possible separation after lesson learned.",
+      "Chiron contacts: deep wounding and healing through the other.",
+      "Pluto contacts: transformation, power, obsession.",
+      "Vertex contacts: fated meeting, 'meant to be.'"
+    ],
+    "asteroids_in_relationships": {
+      "Juno": "Commitment, marriage, fidelity; conditions for lasting partnership.",
+      "Pallas": "Wisdom, creative intelligence, patterns; shared intellectual projects.",
+      "Ceres": "Nurturing, motherhood, loss; parenting and nurturing style.",
+      "Vesta": "Devotion, sexuality as sacred, focus; exclusivity, dedication.",
+      "Eros": "Romantic passion, erotic desire; chemistry.",
+      "Psyche": "Soul connection, vulnerability; deep soul‑level bonding."
+    }
+  },
+  "fixed_stars_table": {
+    "epoch": "J2000.0 (approximate)",
+    "stars": [
+      {
+        "name": "Pleiades",
+        "constellation": "Taurus",
+        "mag": "2.9‑5.5",
+        "longitude_2000": "29° Taurus 59'",
+        "declination": "+24° 06'",
+        "nature": "Moon/Mars",
+        "traditional_effect": "Blindness, accidents to the eyes, sorrow, violence, loss.",
+        "historical_examples": "King Henri II: Mars on Praesepe (Eyes of the Crab) associated with blindness; Charles I's chart? Not specifically, but cluster mentioned. In Assyrian tradition, associated with weeping."
+      },
+      {
+        "name": "Praesepe (The Eyes of the Crab)",
+        "constellation": "Cancer",
+        "mag": "3.7",
+        "longitude_2000": "6° Cancer 54'",
+        "declination": "+20° 00'",
+        "nature": "Moon/Mars",
+        "traditional_effect": "Danger to sight, blindness, injury to the eyes; adventurism, insolence, brutality, disgrace.",
+        "historical_examples": "King Henri II: Mars on this nebula, Nostradamus interpreted as head wound. George W. Bush: Ascendant on Praesepe, indicating coarseness, brutality, blindness to consequences."
+      },
+      {
+        "name": "Regulus (Cor Leonis)",
+        "constellation": "Leo",
+        "mag": "1.4",
+        "longitude_2000": "29° Leo 50'",
+        "declination": "+11° 58'",
+        "nature": "Mars/Jupiter",
+        "traditional_effect": "Royalty, nobility, success, but also violent downfall if afflicted.",
+        "historical_examples": "In U.S. horoscope, Regulus was setting at signing of Declaration, signifying end of royal power. In WWII omens, eclipse in Leo with Regulus signified terrifying aspect to emperors and kings."
+      },
+      {
+        "name": "Algol (Medusa's Head)",
+        "constellation": "Perseus",
+        "mag": "2.1",
+        "longitude_2000": "26° Taurus 10'",
+        "declination": "+40° 57'",
+        "nature": "Saturn/Jupiter",
+        "traditional_effect": "Violence, decapitation, horror, evil fate; associated with murder, mob violence, and beheading.",
+        "historical_examples": "Charles I: Mars approaching Caput Algol denoted beheading. In Byron's Conspiracy, Caput Algol in chart indicates beheading."
+      },
+      {
+        "name": "Antares",
+        "constellation": "Scorpio",
+        "mag": "1.0",
+        "longitude_2000": "09° Sagittarius 46'",
+        "declination": "-26° 25'",
+        "nature": "Mars/Jupiter",
+        "traditional_effect": "Violent death, danger, rashness, but also courage and honor.",
+        "historical_examples": "Charles I: Sun conjunct Antares indicated a rash, ravenous, head‑strong person, destructive to himself by his own obstinacy. In U.S. horoscope, opposite El Nath."
+      },
+      {
+        "name": "Aldebaran",
+        "constellation": "Taurus",
+        "mag": "0.9",
+        "longitude_2000": "09° Gemini 47'",
+        "declination": "+16° 31'",
+        "nature": "Mars",
+        "traditional_effect": "Famine, devastation, war. Military action fraught with danger.",
+        "historical_examples": "One of four Royal Stars; in 2002 conjunction with Saturn repeated aspect from 1914‑18. In Iraq War, Mars opposite Aldebaran indicated danger."
+      },
+      {
+        "name": "Sirius",
+        "constellation": "Canis Major",
+        "mag": "-1.5",
+        "longitude_2000": "14° Cancer 05'",
+        "declination": "-16° 43'",
+        "nature": "Jupiter/Mars",
+        "traditional_effect": "Honor and renown.",
+        "historical_examples": "Einstein's ascendant on Sirius gave honor and renown; in U.S. horoscope, Sun in Cancer conjunct Sirius gave success in war and business, faithfulness and devotion."
+      },
+      {
+        "name": "Canopus",
+        "constellation": "Carina",
+        "mag": "-0.7",
+        "longitude_2000": "15° Cancer 00'",
+        "declination": "-52° 42'",
+        "nature": "Saturn/Jupiter",
+        "traditional_effect": "Piety and conservatism; turning evil to good.",
+        "historical_examples": "George W. Bush's Sun conjunct Canopus gives hope of piety and conservatism."
+      },
+      {
+        "name": "Seginus",
+        "constellation": "Boötes",
+        "mag": "3.2",
+        "longitude_2000": "22° Libra 00'",
+        "declination": "+37° 45'",
+        "nature": "Saturn",
+        "traditional_effect": "Illegitimate preferment followed by ruin and disgrace.",
+        "historical_examples": "George W. Bush's Moon conjunct Seginus gives that potential."
+      }
+    ]
+  },
+  "eclipses": {
+    "solar_eclipse": {
+      "definition": "New Moon at a lunar node, partially or totally obscuring the Sun. Represents a 'darkening' of consciousness, the end of a cycle, the intrusion of fate, often death or dramatic change.",
+      "predictive_use": "Conjunct natal planets or angles, especially the Ascendant, indicates a major turning point. Often coincides with death of the father, loss of identity, or spiritual rebirth. Duration of eclipse in hours converts to years of effect.",
+      "examples": [
+        {
+          "subject": "David Bates",
+          "eclipse_position": "9 Libra on natal Ascendant",
+          "effect": "Death"
+        },
+        {
+          "subject": "King Henri II",
+          "eclipse_position": "Conjunct Sun‑Moon‑Venus in 12th house (Gauricus)",
+          "effect": "Death"
+        },
+        {
+          "subject": "Alexander the Great",
+          "eclipse_position": "Eclipse of Feb 29, 357 BC on Midheaven at Pella; path of totality swept through lands he later conquered.",
+          "effect": "Destiny to conquer those lands."
+        },
+        {
+          "subject": "Karl Marx",
+          "eclipse_position": "Eclipse on day of birth (May 5, 1818) path swept across Russian Empire.",
+          "effect": "Connection to Russia."
+        },
+        {
+          "subject": "World War I",
+          "eclipse_position": "Solar eclipse Aug 21, 1914 in last decanate of Leo with Regulus; path from Baltic through Eastern Europe, Asia, Africa.",
+          "effect": "Portended captivity, ransacking of towns, sacking of holy places, exile or murder of kings, discontent, armies, fires, pestilence."
+        },
+        {
+          "subject": "September 11, 2001",
+          "eclipse_position": "Eclipse July 1, 2000 exactly conjunct Mars in Cancer, in 9th house of foreign affairs; lasted 2h51m, effect 2y10m.",
+          "effect": "Attack from abroad within that period."
+        }
+      ],
+      "mythological_figure": "Rahu devouring the Sun"
+    },
+    "lunar_eclipse": {
+      "definition": "Full Moon at a lunar node, Earth's shadow obscuring the Moon. Represents emotional crises, hidden matters revealed, culmination of collective fate.",
+      "predictive_use": "Conjunct natal Moon, IC, or 4th house cusp; often coincides with events affecting home, mother, or emotional security. Duration in hours converts to months of effect.",
+      "examples": [
+        {
+          "subject": "Charles V",
+          "eclipse_position": "Lunar eclipse April 3, 1558",
+          "effect": "He died."
+        },
+        {
+          "subject": "Christian III of Denmark",
+          "eclipse_position": "Solar eclipse April 18, 1558 (effect delayed till year end)",
+          "effect": "He died."
+        },
+        {
+          "subject": "Brahe's predictions",
+          "eclipse_position": "Lunar eclipse Nov 7, 1565 near Pleiades",
+          "effect": "Torrential rain."
+        }
+      ],
+      "mythological_figure": "Ketu devouring the Moon"
+    }
+  },
+  "comets": {
+    "description": "In ancient and medieval astrology, comets were considered omens of significant events, often calamitous. Their shape, color, direction, and zodiacal position influenced interpretation.",
+    "interpretive_principles": [
+      "Comets in Earth signs: associated with drought.",
+      "In water signs: torrential rains and floods.",
+      "In air signs: mighty winds and pestilence.",
+      "In fire signs: war.",
+      "Color: white (Venus), orange (Jupiter), dusky/grey (Saturn), red (Mars), variable (Mercury), yellow (Sun), blue (Moon).",
+      "Tail direction points to region affected.",
+      "Comet appearing before the Sun: accelerates events; after the Sun: delays."
+    ],
+    "historical_examples": [
+      {
+        "year": "44 BCE",
+        "description": "Comet appeared after Julius Caesar's murder, interpreted as his soul ascending to heaven (Sidus Iulium)."
+      },
+      {
+        "year": "1066",
+        "description": "Comet (Halley's) appeared before Norman Conquest; depicted in Bayeux Tapestry."
+      },
+      {
+        "year": "1456",
+        "description": "Comet (Halley's) seen as omen of Turkish invasion; Pope Callistus III ordered prayers."
+      },
+      {
+        "year": "1577",
+        "description": "Great Comet observed by Tycho Brahe; he concluded it was beyond the Moon, not atmospheric."
+      },
+      {
+        "year": "1680",
+        "description": "Great Comet; Newton used its orbit to confirm his theories."
+      },
+      {
+        "year": "1910",
+        "description": "Halley's comet caused widespread panic; Earth passed through its tail."
+      }
+    ]
+  },
+  "lots": {
+    "Part_of_Fortune": {
+      "symbol": "⊕",
+      "description": "The most important lot, representing the body, health, and material fortune. Calculation: day charts: Asc + Moon – Sun; night charts: Asc + Sun – Moon. The resulting point falls in a sign; that sign and its ruler indicate the sphere of material well‑being.",
+      "derived_places": "The eleventh place from Fortune is called 'Good Spirit', the fifth 'Good Fortune', etc. Used in zodiacal releasing for bodily matters.",
+      "tycho_brahe_example": "Fortune in 10th sign (Scorpio), lord Mars in 3rd sign (Goddess). Despite being in its domicile, Mars is in aversion to Fortune, making the lot tricky for length of life."
+    },
+    "Part_of_Spirit": {
+      "symbol": "⚹",
+      "description": "Represents the mind, intellect, and spiritual inclination. Calculation: day charts: Asc + Sun – Moon; night charts: Asc + Moon – Sun.",
+      "derived_places": "Used in zodiacal releasing for matters of the soul and spirit."
+    },
+    "Part_of_Eros": {
+      "description": "A lot associated with desire, passion, and romantic attraction. Calculation: Asc + Venus – Jupiter? (Various formulas in Paulus and Rhetorius)."
+    },
+    "Part_of_Necessity": {
+      "description": "Associated with fate, compulsion, and unavoidable events. Calculation: Asc + Saturn – Mercury? (Variants exist)."
+    },
+    "Part_of_Injury": {
+      "description": "Used by Dorotheus to locate bodily injury. Calculation: Asc + Mars – Saturn (or Saturn – Mars) depending on sect.",
+      "interpretation": "The sign containing this lot indicates the body part that may be injured, according to zodiacal melothesia."
+    },
+    "Part_of_Death": {
+      "description": "Used to determine manner of death. Calculation: Asc + Saturn – Mercury? (Variants). Tycho Brahe's Part of Death: Saturn at 1° Capricorn."
+    },
+    "hermetic_lots": {
+      "source": "Paulus of Alexandria, from the Panaretus attributed to Hermes.",
+      "list": [
+        {"name": "Lot of Fortune", "formula": "Day: Asc + Moon – Sun; Night: Asc + Sun – Moon"},
+        {"name": "Lot of Spirit", "formula": "Day: Asc + Sun – Moon; Night: Asc + Moon – Sun"},
+        {"name": "Lot of Eros", "formula": "Asc + Venus – Jupiter"},
+        {"name": "Lot of Necessity", "formula": "Asc + Saturn – Mercury"},
+        {"name": "Lot of Victory", "formula": "Asc + Jupiter – Mars"},
+        {"name": "Lot of Courage", "formula": "Asc + Mars – Venus"},
+        {"name": "Lot of Nemesis", "formula": "Asc + Saturn – Venus"}
+      ]
+    }
+  },
+  "philosophical_issues": {
+    "fate_vs_free_will": "Hellenistic astrology generally deterministic, but with nuances. Stoic view: fate is unalterable; knowledge of it allows acceptance. Ptolemy: some influences can be mitigated by conscious choice. Valens: 'soldiers of fate' accept all. Firmicus: fate is fixed; any compromise is illogical.",
+    "signs_vs_causes": "Debate whether planets are signs (indicators) or causes. Mesopotamian view: signs. Ptolemy: causal via elemental qualities. Plotinus argued for signs only. Seneca mentions both views.",
+    "four_philosophical_positions": {
+      "diagram": "Vertical axis: signs vs causes; horizontal axis: full determinism vs partial determinism. Positions: (1) signs + full determinism (early Stoics, Manilius), (2) signs + partial determinism (Dorotheus?), (3) causes + full determinism (Firmicus), (4) causes + partial determinism (Ptolemy)."
+    },
+    "purpose_of_astrology": "To know fate in order to bear good with contentment and bad with steadfastness. Valens: 'They become established as soldiers of fate.' Firmicus: to despise what is considered evil or good. Ptolemy: foreknowledge trains the soul to accept events with peace."
+  },
+  "case_studies": [
+    {
+      "id": "Timothy_S",
+      "natal_configuration": "Sun in Scorpio. Mars‑Saturn‑Pluto conjunction in Leo. No ascendant/houses known. Mercury also likely involved.",
+      "transit": "Uranus in Scorpio over natal Sun (conj), squaring the Mars‑Saturn‑Pluto conjunction (exact within 1° at time of death).",
+      "fate_event": "Suicide by carbon monoxide poisoning. Carefully planned. No explicit warning.",
+      "inner_image_dream": "Mummy rising from bottomless black water (Osiris, the unintegrated death/rebirth archetype).",
+      "mythological_parallel": "Osiris dismembered by Set, awaiting Isis; but no Isis appeared. The mummy surfaces but is not greeted.",
+      "transit_orbs": "Uranus at 12° Scorpio, natal Sun at 11° Scorpio (conj 1° applying). Uranus square Mars‑Saturn‑Pluto at 12‑14° Leo (square 2°).",
+      "resolution": "Tragic. Failed to bridge inner/outer. Could not allow the mummy to surface.",
+      "family_background": "Parents described as 'pleasant, unassuming, simple, collective folk.' No capacity to contain the Plutonian depths.",
+      "psychological_profile": "Long history of depressive breakdown. ECT and drug therapy. No close relationships. Intense self‑loathing. Violent sexual fantasies.",
+      "astrological_commentary": "The Mars‑Saturn‑Pluto in Leo turned against the self. No container (no ascendant/house) to ground the volcanic energy. Uranus offered a breakthrough, but the ego was too weak to receive it."
+    },
+    {
+      "id": "Ruth",
+      "natal_configuration": "Mars square Pluto (3° orb). Sun opposition Pluto (2° orb). Grand Cross involving Sun, Mars, Jupiter, Pluto. Moon in Cancer 4th, Saturn in Capricorn 10th. Pluto 12th Virgo. Mercury chart ruler (Virgo ascendant) opposite Pluto.",
+      "transit": "Uranus in Scorpio opposition Mars (4°), square Pluto (3°). Transit Uranus also trine Saturn (out of sign).",
+      "fate_event": "Destructive relationship with violent man. Reenactment of father's covert violence and mother's unconscious collusion.",
+      "inner_image_dream_sequence": [
+        "Small boat with man steering toward rocks (ego fragile, animus dangerous).",
+        "Father with black horns kicks kitten (father's repressed sexuality as violence).",
+        "Man in hospital with syphilitic sores, mother gloats (inherited sexual shame).",
+        "Black man asks to be killed and eaten (integration of animus).",
+        "Black man emerges from cellar with miner's hat, offers safe passage (animus as guide).",
+        "Jeweler in underground shop gives gold ring (Pluto as 'riches,' inner marriage)."
+      ],
+      "mythological_parallel": "Inanna's descent: Ereshkigal strips Inanna of her regalia, hangs her corpse; Enki's mourners empathize; Inanna is reborn.",
+      "transit_orbs": "Uranus at 18° Scorpio opposition Mars at 22° Taurus (4°). Uranus square Pluto at 21° Leo (3°).",
+      "resolution": "Transformative. Internalization of the animus. Break from destructive relationship. Rebirth of vocational aspiration (medicine).",
+      "family_background": "Mother: illegitimate child, repressed rage. Father: retired army officer, covert violence. Parents' marriage: battlefield. Ruth identified as the 'carrier' of the family poison.",
+      "psychological_profile": "Gentle, introverted, idealistic. Suppressed rage turned inward. Animus figure projected onto lovers.",
+      "astrological_commentary": "Pluto in 12th (ancestral karma) square Mars (aggression) opposing Sun (identity). The family curse of suppressed Leo fire (generational rage) lands on Ruth. Uranus transit catalyzes integration of shadow. The alchemical ingestion of the black man (conscious assimilation of the animus)."
+    },
+    {
+      "id": "Renee_R",
+      "natal_configuration": "Sun in Leo (29°). Virgo ascendant (22°). Saturn in Scorpio 3rd (15°) square Pluto in Leo 12th (15°). Moon in Aquarius 5th opposite Uranus in Leo 11th (2° orb). Mercury in Virgo 1st square Saturn (6° orb). T‑square: Moon‑Uranus opposition square Neptune in Scorpio 2nd. Grand trine in air houses (Sun trine Uranus trine Moon).",
+      "transit": "N/A (diagnosed early, institutionalized age 5)",
+      "fate_event": "Autism. Refusal to develop ego. Extreme introversion. Ritualistic behavior. Violent rages when intruded upon.",
+      "inner_image_dream": "No recorded dreams from patient; the 'dream' is the frozen posture, the refusal of relationship. The family horoscopes are the dream.",
+      "mythological_parallel": "The uninitiated Persephone who never picks the flower; the child hidden in the cave of the Mother.",
+      "resolution": "Tragic. The scapegoat for the family complex. 'Decided not to incarnate.'",
+      "family_background": "Maternal line: grandmother unwanted child, mother unwanted child, mother's sister acting out. Leo and Virgo saturation. Unlived fire turns to poison. Mother denies autism, projects birth defect.",
+      "family_horoscopes": "Sun in Leo across three generations. Moon‑Uranus repeats (grandmother, mother, Renee). Sun‑Neptune repeats (grandmother, mother, Renee). The 'family curse' of unlived individuality.",
+      "psychological_profile": "Autistic. No speech. Frozen postures. Violent if disturbed. No ego development.",
+      "astrological_commentary": "The Plutonian twelfth house square to Saturn in third (speech) suggests a hypersensitivity to the family's collective shadow. The 'impossible task' of living in a field of suppressed Leo rage. The Virgo ascendant provides thin skin, ritual as defence. The grand trine remains unused; energy circulates within, never manifest."
+    },
+    {
+      "id": "King_Henri_II",
+      "natal_configuration": "Sun‑Venus in Aries 12th house (Gauricus). Moon in Aries 12th? (discrepancy). Grand cross: Sun square Saturn, Saturn square Mars, Mars square Jupiter, Jupiter opposite Sun. Ascendant near Pleiades (28° Taurus). Mars on Praesepe (Eyes of the Crab, 4° Cancer).",
+      "transit": "Saturn conjunct Caput Draconis (North Node) at 23°? (Gauricus chart). Solar eclipse at 9° Libra conjunct natal Ascendant? (modern calculation). Transiting Sun/Mercury in Cancer square natal Saturn, opposite natal Mars.",
+      "fate_event": "Jousting accident: lance splinters, pierces gold visor, enters both eyes and brain. Death after ten days.",
+      "inner_image_dream": "None recorded; the King was a 'literal man' with no apparent inner life.",
+      "mythological_parallel": "Oedipus – the king who cannot see his fate, the wound to the eyes, the father slain.",
+      "transit_orbs": "Saturn conjunct North Node within 1° (Gauricus). Solar eclipse at 9° Libra, natal Ascendant at 8° Libra (modern).",
+      "resolution": "Fated (Old Consciousness). Only one level of expression available. The prophecy of Gauricus and Nostradamus fulfilled literally.",
+      "family_background": "Hostage in Spanish dungeon in youth. Father (Francois I) disliked him. Mother died young. Forced marriage to woman he found repulsive. Depressed.",
+      "psychological_profile": "Depressed, passive, lacked introspection, identified completely with his role (persona).",
+      "astrological_commentary": "The Renaissance astrologer's dream: a chart that manifests literally because there is no psyche to mediate it. The 12th house Sun‑Venus: a life lived in 'cacodaimon.' Saturn square Sun: the father's rejection internalized as fate. The transits were read as death; there was no other language available."
+    },
+    {
+      "id": "Alison_J",
+      "natal_configuration": "Pluto conjunct Ascendant in Leo (1° orb). Sun‑Mercury in Capricorn 6th opposition Pluto (1° orb). Jupiter‑Saturn conjunct in Taurus 10th (2° orb). Moon in Cancer 12th conjunct Pluto (2° orb). Mars in Sagittarius 5th trine Pluto (3° orb). Venus in Aquarius 7th square Saturn? (not specified).",
+      "transit": "Uranus in Leo conjunct Ascendant/Pluto (exact April–June 1957). Neptune in Scorpio square Ascendant (2° orb). Pluto entering Virgo square Mars (3° orb). Saturn in Sagittarius conjunct Mars (1° orb).",
+      "fate_event": "Progressive blindness from birth (chronic uveitis, glaucoma, cataracts). Misdiagnosed until age 16. Gradual loss of sight.",
+      "inner_image_dream": "Dream of the Operating Table: descends to surgery, no outcome shown. Acceptance emerges after surgery fails to restore sight.",
+      "mythological_parallel": "Oedipus at Colonus – the blind king who at last sees; the Grail King whose wound becomes wisdom.",
+      "transit_orbs": "Uranus at 1‑2° Leo, natal Pluto at 1° Leo, Ascendant at 2° Leo (conj 0‑1°). Neptune at 2° Scorpio square Ascendant (2°). Saturn at 23° Sagittarius conjunct Mars at 24° Sagittarius (1°).",
+      "resolution": "Individuation. Acceptance of fate as vocation. Becomes counselor to blind and drug addicts. Singer. 'The visual loss gives me as much as it takes away.'",
+      "family_background": "Supportive parents. Mother an artist. Alison forced away from painting (mother's path) into social work. Maternal complex: Jupiter‑Saturn 10th suggests ambivalence about mother's values.",
+      "psychological_profile": "Capricornian practicality. Refuses self‑pity. Marxist phase, then Women's Movement, then Taoism. Seeks meaning not answers.",
+      "astrological_commentary": "The Plutonian rising is literalized in the body. The wound is the vocation. The 6th house Sun‑Mercury: healing work, daily discipline, the body as temple. The opposition to Pluto: consciousness born from suffering. The Uranus transit: the 'revealing' of the fate. The Neptune transit: dissolution of false hope. Alison consents to the imprisonment (Saturn) and becomes free."
+    },
+    {
+      "id": "David_Bates",
+      "natal_configuration": "Sun‑Venus in Virgo 11th (1° orb). Moon‑Neptune in Leo 10th (2° orb). Saturn MC Cancer (29°). Mars‑Saturn‑Pluto in Cancer 10th (all within 3°). Uranus in Cancer 4th (retrograde). Libra Ascendant (15°). Jupiter in Virgo? (not specified).",
+      "transit": "Progressed Sun square Uranus (3° orb, active 3 years). Progressed Sun square Moon's Nodes (1°). Progressed Mars opposite Nodes (2°). Transit Pluto square Saturn MC (2° orb, 4th pass). Transit Jupiter conjunct Moon (1°). Solar eclipse on Ascendant (9° Libra, natal Asc 15°? discrepancy – actual eclipse 9° Libra, David's Asc 15° Libra? Greene notes eclipse conjunct Asc, may be Gauricus‑style chart).",
+      "fate_event": "Sudden heart attack while playing tennis. Age 66.",
+      "inner_image_dream": "None recorded for David. His son's dream: father walks into sea, son washed ashore; father smiles, says goodbye.",
+      "mythological_parallel": "Cheiron – the wounded healer who cannot heal himself; the Fisher King; the father who passes the kingship to the son.",
+      "transit_orbs": "Transit Pluto at 13° Libra square natal Saturn MC at 14° Cancer (1°). Transit Jupiter at 24° Leo conjunct natal Moon at 24° Leo (1°). Solar eclipse at 9° Libra, natal Ascendant at 15° Libra (6° orb – may be older house system).",
+      "resolution": "Death as resolution of impossible conflict. Could not face the disintegration of persona (retirement). Could not confront wife's possessiveness. Heart attack as the 'way out.'",
+      "family_background": "Jean Bates: Venus opp Pluto, Mars in 4th square Pluto, Scorpio rising. Powerful, possessive wife. Marriage as enmeshment. Both had difficult mothers (Saturn 10th). Both had idealization of father (Sun‑Neptune).",
+      "psychological_profile": "Kind, gentle, passive, submissive. Respected headmaster. Felt impotent and unrecognized. Avoided conflict. Suppressed Mars‑Saturn‑Pluto rage.",
+      "astrological_commentary": "A textbook case of the 'unlived life' erupting as physical death. The solar square Uranus demanded individuation; the persona could not release. The Jupiter‑moon transit opened the heart; there was nowhere for the love to go. The eclipse on the Ascendant: the end of the incarnation. The death chart: Uranus on MC, four planets in 8th. The moment itself was 'death‑filled.'"
+    },
+    {
+      "id": "Jean_Bates",
+      "natal_configuration": "Venus in Libra 7th opposition Pluto in Aries 1st (2° orb). Mars in Aries 4th square Pluto (3° orb). Saturn in Capricorn 10th. Scorpio rising (12°). Neptune in Libra 9th. Sun in Leo? (not specified).",
+      "transit": "Progressed Mercury (4th) conjunct Mars (4th) at 14° Aries (1°). Progressed Sun square Pluto (1° orb, active 3 years). Eclipse in Libra 10th (9° Libra) triggering Venus‑Pluto opposition.",
+      "fate_event": "Husband's sudden death.",
+      "inner_image_dream": "None reported. Physical symptom: fainting fits (going unconscious) during the three years before death.",
+      "mythological_parallel": "Hera – the possessive wife who cannot release her husband; Klytaemnestra – the wife who loses her husband to death after his betrayal (retirement = abandonment).",
+      "resolution": "Unresolved. 'She has still not wholly digested this death.' Death as loss of a possession, a father figure, a battle she lost.",
+      "family_background": "Adored father, despised mother. David was father‑substitute. Sons emigrated to escape.",
+      "psychological_profile": "Aquarian idealism, 'perfect marriage' persona, repressed Plutonian rage, covert manipulation via illness.",
+      "astrological_commentary": "The death activated Jean's Venus‑Pluto opposition: the beloved is taken by Hades. Her fainting fits during David's progressed sun‑Uranus suggest she sensed his withdrawal. The eclipse on her MC: public identity (wife) shattered. Her inability to mourn (no lunar aspect) indicates the death is still unreal."
+    },
+    {
+      "id": "Trevor_Bates",
+      "natal_configuration": "Moon in Cancer 7th square Neptune in Libra 4th (3° orb). Sun in Pisces 12th opposition Pluto in Virgo 6th (2° orb). Mars in Virgo? Saturn in Virgo? (family signature). Venus‑Mercury in Aquarius 2nd. Jupiter in Sagittarius?",
+      "transit": "Saturn Return (exact 2 months before father's death, Saturn at 8° Virgo). Jupiter opposition Venus‑Mercury (8th cusp, 1°). Uranus square Pluto (8th, 2°). Pluto conjunct Neptune (9th, 1°).",
+      "fate_event": "Father's death. Simultaneously: career success, emigration, maturation.",
+      "inner_image_dream": "None recorded, but the Saturn Return marked a psychological 'hardening' and separation from the family.",
+      "mythological_parallel": "Telemachus – the son who searches for the father, only to find him in death.",
+      "resolution": "Transformation. The death freed him from the 'Terrible Father' complex. He became a father himself and successful in his field.",
+      "family_background": "Identified with father's sense of impotence (Mars‑Saturn). Moved to Australia to escape family enmeshment.",
+      "psychological_profile": "Researcher, scientist. Need to understand. Idealistic (Neptune 9th).",
+      "astrological_commentary": "The Saturn Return: the death of the boy, the birth of the man. The father's literal death synchronized with the son's internal separation. The Jupiter transit to 8th cusp: inheritance (literal and psychological)."
+    },
+    {
+      "id": "Brian_Bates",
+      "natal_configuration": "Mars‑Uranus conjunction in Gemini 7th square Moon in Virgo 10th (2° orb). Mercury in Capricorn 2nd opposition Pluto in Cancer 8th (3° orb). Moon in Virgo. Venus in Taurus 2nd?",
+      "transit": "Progressed Mercury opp Pluto (1°). Progressed Mars opp Venus (2°). Progressed Moon opp Mars‑Uranus (1°). Saturn transit over Moon (1°).",
+      "fate_event": "Father's death. Simultaneously: breakup of his marriage.",
+      "inner_image_dream": "Washed ashore from sea; father walks into water, says goodbye, implies 'your turn.'",
+      "mythological_parallel": "Theseus – the son who succeeds where the father failed; Parsifal – the innocent who redeems the wounded king.",
+      "resolution": "Transformative. The death of the father and the death of the marriage are synchronous. The dream shows the mythic passing of the kingship.",
+      "family_background": "Married a 'mother‑substitute.' The marriage mirrored parents' 'perfect' but empty union.",
+      "psychological_profile": "Solicitor. Need for order. The dream reveals deep connection to myth despite practical career.",
+      "astrological_commentary": "Brian was the only family member with a progressed lunar aspect at the time of death; he was the only one who truly felt it. The Mercury‑Pluto progression: encounter with the underworld through death. The Mars‑Venus opposition: the death of the relationship. The dream: the son inherits the kingship."
+    },
+    {
+      "id": "Augustus",
+      "natal_configuration": "Sun in Libra conjunct Ascendant. Moon in Capricorn 5th waxing toward Jupiter exalted in 10th. Mars and Saturn in 8th.",
+      "fate_event": "Rose to become the first Roman emperor; long and prosperous reign.",
+      "prediction": "Theogenes predicted he would rule the world after seeing his horoscope.",
+      "astrological_commentary": "Jupiter in his own house or exaltation in aspect with waxing Moon indicates unconquerable generals who govern the whole world.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Tiberius",
+      "natal_configuration": "Not specified, but Thrasyllus predicted his rise.",
+      "fate_event": "Became emperor after Augustus.",
+      "astrological_commentary": "Thrasyllus correctly foresaw his own life hanging by a thread, proving his skill.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Nero",
+      "natal_configuration": "Sunrise, December 15, 37 AD. Unaspected Mercury in Sagittarius, Mars conjunct Sun on Ascendant square Saturn in Virgo 10th, Moon in Leo square Jupiter in Scorpio.",
+      "fate_event": "Infamous tyrannical emperor; murdered his mother; eventually committed suicide.",
+      "prediction": "Balbillus predicted he would kill his mother.",
+      "astrological_commentary": "The configuration indicates inherent violence and a mind without anchor.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Domitian",
+      "natal_configuration": "Born with a horoscope showing the year, day, hour, and manner of his death.",
+      "fate_event": "Assassinated on September 18, 96 AD, as predicted.",
+      "astrological_commentary": "At the time of death, Mars was setting, Moon in Aquarius squared Mars and conjunct Saturn at the nadir.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Hadrian",
+      "natal_configuration": "Moon and Jupiter conjunct Ascendant, Venus exalted in Pisces, Mars and Saturn in their own signs, Mercury in Capricorn.",
+      "fate_event": "Became emperor, ruled 21 years, died at 62 as predicted.",
+      "prediction": "Hephaestio of Thebes calculated his life span to 62 years 6 months.",
+      "astrological_commentary": "A majestic chart indicating destiny to rule.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Wallenstein",
+      "natal_configuration": "Born September 24, 1583, 4:36 PM. Mars in Aries in 8th house.",
+      "fate_event": "Murdered on February 25, 1634.",
+      "prediction": "Kepler predicted a 'horrible event' around end of February 1634.",
+      "astrological_commentary": "Progressed Midheaven square to Mars at birth indicates sudden death by stabbing.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Charles_I",
+      "natal_configuration": "Sun at 8°03' Sagittarius conjunct Antares (malevolent fixed star).",
+      "fate_event": "Beheaded on January 30, 1649.",
+      "prediction": "Lilly saw Luna with Antares and Mars approaching Caput Algol, denoting beheading.",
+      "astrological_commentary": "The fixed star Antares gives a rash, head‑strong person destructive to himself.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Hitler",
+      "natal_configuration": "Born April 20, 1889. Libra rising; Sun, Venus, Mercury, Mars in Taurus; Moon and Jupiter in Capricorn; Saturn in Leo 10th; Saturn square Venus and Mars.",
+      "fate_event": "World War II, Holocaust, suicide in 1945.",
+      "traditional_reading": "Ptolemaic method gives a choleric temperament, degenerate, with all planets afflicted. Fixed stars: Sun, Moon, Midheaven conjunct malevolent fixed stars (piled‑up corpses, destruction by fire/war, violent death).",
+      "modern_reading": "Modern astrology gives an earthy, genial soul, ambitious, with crowd‑pleasing needs.",
+      "astrological_commentary": "The traditional interpretation aligns with the actual outcome; modern interpretation misses the mark.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Lincoln",
+      "natal_configuration": "Mars in Libra (cardinal sign) squared his Moon.",
+      "fate_event": "Assassinated April 14, 1865.",
+      "prediction": "Luke Broughton warned of assassination in mid‑April 1865.",
+      "astrological_commentary": "Ptolemy: if luminaries afflicted by Mars from cardinal signs and Mars elevated, violent death.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Napoleon",
+      "natal_configuration": "Saturn in his chart at the place where Wellington had Jupiter.",
+      "fate_event": "Defeated at Waterloo.",
+      "prediction": "Worsdale predicted Napoleon would lose if he met Wellington.",
+      "astrological_commentary": "Wellington's Jupiter in 10th conjunct Saturn in Napoleon's chart gave Wellington the advantage.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "George_W_Bush",
+      "natal_configuration": "Ascendant on Praesaepe (malevolent fixed star cluster). Sun conjunct Canopus (piety and conservatism). Moon conjunct Seginus (illegitimate preferment followed by ruin).",
+      "astrological_commentary": "Praesaepe causes adventurism, insolence, brutality, disgrace, and blindness to consequences.",
+      "source": "The Fated Sky"
+    },
+    {
+      "id": "Tycho_Brahe",
+      "natal_configuration": "December 14, 1546, 1:00 PM LMT, Knudstrup, Denmark. Ascendant 24° Sagittarius, Sun 22° Sagittarius, Moon 3° Libra, Mercury 2° Sagittarius, Venus 14° Scorpio, Mars 26° Virgo, Jupiter 22° Libra, Saturn 0° Capricorn, Uranus (not used), Neptune (not used), Pluto (not used). Lot of Fortune in 10th sign (Scorpio) at 8° Scorpio. Part of Death at 1° Capricorn (Saturn).",
+      "fate_event": "Death October 24, 1601, from bladder infection after banquet. Exhumed in 1901 and 2010.",
+      "transit": "Saturn return (second) at death; Mars ingress into 8th house; Moon in Libra (profected Asc) opposing natal Asc.",
+      "solar_revolution_1601": "4th house rising (death), Venus ruler of 8th in mutual negative reception with Jupiter, Saturn conjunct natal Fortune.",
+      "length_of_life_calculations": "Three methods gave 54‑56 years (actual 54y 10m).",
+      "zodiacal_releasing_1901": "Major period Cancer (loosing of bond), subperiod Virgo (place of death), ruler Mercury (rules both places of death).",
+      "zodiacal_releasing_2010": "Same major and subperiods activated again.",
+      "astrological_commentary": "The chart shows strong indications of violent/non‑natural death (Ptolemy, Book IV, ch. 9). Benefics mitigate somewhat. Moon in 8th, Saturn ruler of Asc in 12th combust, Mercury combust in 12th."
+    }
+  ],
+  "the_astrologers_fate": {
+    "the_burden": {
+      "definition": "The astrologer, like the seer of old, is the mouthpiece of fate. This role carries a numinous charge and a danger: identification with the archetype.",
+      "symptom": "Inflation, persecution complex, addiction to predictive accuracy, fear of being wrong.",
+      "cure": "Humility. Remembering that one is a vessel, not the god. Deo concedente – 'God willing.'"
+    },
+    "the_wound": {
+      "definition": "Many astrologers are drawn to the art because they themselves are 'marked' by fate (Plutonian, Saturnian). The astrologer's own fate is the crucible that forges the gift.",
+      "example": "Liz Greene: progressed Mercury conjunct Neptune, Jupiter transit Uranus – the 'fated' encounter that initiated her path."
+    },
+    "the_temptation": {
+      "definition": "The desire for certainty, for the 'literal' prediction, is a flight from the anxiety of fate. The astrologer who reduces the chart to statistics or dogmatic rules betrays the mystery.",
+      "greene's_critique": "The 'cosmobiologist' who apologizes for the word astrology, the statistician who throws the baby out with the bathwater, the fatalist who denies free will – all are defenses against the numinosum."
+    },
+    "the_initiation": {
+      "definition": "True astrological work is an initiation into the underworld. The astrologer must descend with the client, face the Gorgon, and return with the reflected image.",
+      "requirement": "Comfort with not knowing. Trust in the daimon. The ability to 'mourn with Ereshkigal' rather than offering premature solutions."
+    }
+  },
+  "vocation_and_daimon": {
+    "definition": "Vocation is the voice of the daimon, the 'calling' that distinguishes true personality from collective conformity. The horoscope's Midheaven and Sun are primary indicators of the daimon's intention.",
+    "midheaven": {
+      "role": "The point of 'manifestation' of the Self in the world. The MC sign and its ruler describe the arena in which fate becomes visible, the contribution the individual is born to make.",
+      "example": "David Bates: Cancer MC, Saturn conjunct MC = vocation as headmaster (father figure), but also the burden of the mother's expectations."
+    },
+    "sun": {
+      "role": "The daimon's identity. The sun sign describes the 'god' whose choir the soul joined before incarnation. The sun's house indicates the field in which the daimon seeks to individuate.",
+      "example": "Alison J.: Sun in Capricorn 6th house = individuation through the body, through service, through accepting limitation."
+    },
+    "chart_ruler": {
+      "role": "The personal daimon, the spirit that guides the individual through life. Its placement and aspects describe the nature of the journey.",
+      "example": "Ruth: Mercury (Virgo ascendant) opposite Pluto = the daimon forces consciousness through confrontation with the underworld."
+    }
+  },
+  "shadow_work_and_astrology": {
+    "the_shadow": {
+      "definition": "The repressed, disowned parts of the psyche. In astrology, the shadow is often carried by the planet in hard aspect to a luminary, or by the sign on the Descendant, or by the unaspected planet.",
+      "fate_mechanism": "What we do not bring to consciousness returns as fate. The shadow is projected onto others, who then act out the 'evil' we cannot own.",
+      "astrological_indicators": [
+        "Pluto in hard aspect to Sun/Moon",
+        "Saturn square Venus/Mars",
+        "Unaspected planets (especially outer planets)",
+        "12th house planets",
+        "South Node contacts"
+      ]
+    },
+    "the_animus_anima": {
+      "definition": "The inner contrasexual image. In a woman, the animus is the 'inner man' who can be a psychopomp or a rapist. In a man, the anima is the 'inner woman' who can be a guide or a seductress.",
+      "astrological_indicators": {
+        "animus": "Mars, Pluto, Saturn aspects in a woman's chart; often projected onto father, then lovers, then integrated as inner authority.",
+        "anima": "Venus, Moon, Neptune aspects in a man's chart; often projected onto mother, then lovers, then integrated as soul."
+      },
+      "fate_mechanism": "Until the animus/anima is consciously related to, it will be compulsively projected, creating 'fated' relationships that reenact the parental complex.",
+      "example": "Ruth: the violent black man in dreams = the unintegrated animus, first projected onto father, then onto lovers, finally internalized through the alchemical 'eating' of the image."
+    }
+  },
+  "karma_and_reincarnation": {
+    "greene's_position": "Acknowledged as a possible framework but not essential. The concept of 'family fate' and 'ancestral sin' provides a sufficient psychological model without requiring literal past lives. However, the recurrence of patterns across generations suggests a transpersonal inheritance that is functionally identical to karma.",
+    "astrological_indicators": {
+      "south_node": "The point of 'carry‑over,' innate talents, and compulsive patterns. Often indicates the family or ancestral complex that must be released.",
+      "saturn": "Karmic debt, lessons to be mastered, the 'return' of unresolved issues.",
+      "pluto_in_12th": "Carrier of ancestral poison, the 'sins of the fathers' visited upon the child."
+    },
+    "critique_of_popular_karma": "Greene is critical of glib karmic explanations ('you must have done something in a past life'). Such statements can dismiss real suffering and avoid the difficult work of integration. Karma, like fate, is not a moral accounting system but a natural law of cause and effect."
+  },
+  "the_role_of_the_astrologer": {
+    "as_seer": "The astrologer is the modern heir of the Delphic oracle, the prophet, the seer. This role requires attunement to the archetypal realm and the courage to speak what is seen.",
+    "as_priest": "The astrologer mediates between the human and the divine, between the ego and the Self. The consultation is a sacred ritual, a 'therapeia' of the soul.",
+    "as_mourner": "Like Enki's mourners, the astrologer's primary task is to witness and contain the grief of Ereshkigal. Not to fix, not to transcend, but to be present.",
+    "as_initiate": "The astrologer must have undergone his own descent. The chart is not an intellectual puzzle but a map of the underworld one has traversed. Without the wound, there is no healing.",
+    "ethical_principles": [
+      "Deo concedente – all work is done with humility, acknowledging that fate is ultimately beyond human manipulation.",
+      "Primun non nocere – first, do no harm. Avoid literal predictions that may frighten or paralyze the client.",
+      "Memento mori – remember death. The astrologer holds the space of mortality, reminding the client that fate is also grace.",
+      "Noli me tangere – do not cling. The astrologer is a vessel, not a guru. The client's fate is their own."
+    ]
+  },
+  "the_magic_of_images": {
+    "ficino's_legacy": {
+      "definition": "Marsilio Ficino taught that the imagination is the 'intermediate place' between the intelligible world (archetypes) and the material world (fate). By cultivating images—talismans, dreams, active imagination—one can 'persuade' the fates and transform the expression of the horoscope.",
+      "astrological_application": "Working with the symbolic images of the planets (e.g., meditating on the myth of Hades and Persephone for Venus‑Pluto) can alter the psychological relationship to the aspect, even if the 'fate' itself remains unchanged."
+    },
+    "active_imagination": {
+      "definition": "A Jungian technique of consciously entering into dialogue with the figures of the unconscious. It differs from passive fantasy in that the ego actively participates, asks questions, and responds.",
+      "astrological_application": "By consciously engaging with the planetary image (e.g., talking to Saturn, painting the Gorgon), the individual builds the 'bridge' between the archetype and the ego, allowing fate to be experienced as meaningful rather than merely compulsive.",
+      "example_ruth": "Ruth's dreams of the black man are spontaneous active imagination. She does not control the dreams, but she engages with the figure. When she asks, 'Why are you pursuing me?' he answers. This dialogue transforms the pursuer into a guide."
+    },
+    "talismans": {
+      "physical_talismans": "Objects inscribed with astrological symbols, created at the astrologically propitious moment (kairos). Ficino recommended images of Venus for love, Saturn for melancholy, etc. The material corresponds to the planetary nature (e.g., lead for Saturn, gold for Sun).",
+      "psychological_talismans": "Greene suggests that the horoscope chart itself, or a painting of a dream image, or a written dialogue with a planet, functions as a talisman. It is a physical container for the imaginal work.",
+      "warning": "Talismanic magic is not for everyone. It requires a disciplined imagination and a humble heart. The talisman can become an idol, the magic can become manipulation. Deo concedente."
+    }
+  },
+  "critique_of_pop_astrology": {
+    "sun_sign_columns": {
+      "target": "Newspaper astrology columns, magazine horoscopes, sun‑sign generalizations.",
+      "critique": "Reduces the profound mystery of fate to trivial entertainment. Ignores the house and aspect structure that constitutes individual fate. Reinforces the split between 'serious' psychology and 'frivolous' astrology. Creates a consumerist relationship to the numinous ('What's in it for me this week?')."
+    },
+    "the_trends_blueprint_school": {
+      "target": "Astrologers who speak only of 'potentials,' 'seed plans,' and 'choices' without acknowledging the weight of Moira.",
+      "critique": "A defense against the terror of fate. Evades the reality of unearned suffering, incurable wounds, and the tragic dimension of life. Leaves the client unprepared for genuine descent. Often rooted in a superficially positive thinking that denies the shadow.",
+      "representative_quote": "Margaret Hone's 'synchronisation with a planetary pattern' – Greene finds this an evasion."
+    },
+    "the_neoplatonic_escape": {
+      "target": "Astrologers who claim that 'fate affects the body but the spirit is free.'",
+      "critique": "A dissociation that denies the unity of psyche and soma. The 'spirit' is as colored by fate as the body (unconscious complexes, archetypal identifications). Such splitting often results in the body rebelling through illness or the unconscious erupting through projection. Ficino himself evolved beyond this position.",
+      "representative_figure": "Marsilio Ficino (early writings), Margaret Hone"
+    },
+    "the_statistical_defense": {
+      "target": "Astrologers who attempt to legitimize the art solely through empirical research, rejecting symbolism and myth.",
+      "critique": "Throws the baby out with the bathwater. Science is not the only mode of knowing; the numinous cannot be quantified. The attempt to 'prove' astrology through statistics alone betrays a deep insecurity and a loss of connection to the art's sacred origins. The obsession with 'respectability' is a form of collective shadow.",
+      "representative_movement": "Cosmobiology, some forms of statistical astrological research"
+    },
+    "the_fatalist": {
+      "target": "Astrologers who predict concrete events with certainty, denying free will entirely.",
+      "critique": "A regression to the archaic level, ignoring the evolution of consciousness and the psychological dimension of fate. Such astrologers often project their own fear of uncertainty onto the client.",
+      "representative_figure": "Luc Gauricus (in Greene's reading)"
+    }
+  },
+  "the_three_levels_of_fate": {
+    "level_1_literal": {
+      "name": "Literal Fate",
+      "epoch": "Renaissance / Archaic",
+      "consciousness": "No psyche; identification with persona; no inner container.",
+      "astrological_expression": "Transits manifest as concrete events: death, accident, marriage, illness.",
+      "predictability": "High. Gauricus could predict the death of a king.",
+      "example": "King Henri II"
+    },
+    "level_2_psychological": {
+      "name": "Psychological Fate",
+      "epoch": "Modern (Freud/Jung)",
+      "consciousness": "Psyche exists; inner world is real; symptoms and dreams are meaningful.",
+      "astrological_expression": "Transits manifest as psychic events: depression, breakdown, relationship crisis, insight.",
+      "predictability": "Medium. We can predict the 'pressure' but not the exact form.",
+      "example": "Ruth"
+    },
+    "level_3_transformed": {
+      "name": "Transformed Fate (Alchemical)",
+      "epoch": "Emerging / Individuated",
+      "consciousness": "Conscious relationship with the Self; fate is accepted as vocation; the wound becomes the gift.",
+      "astrological_expression": "Transits manifest as opportunities for deepening, meaning, and service.",
+      "predictability": "Low. Requires the 'consent' of the ego. The outcome is not determined, only the crucible.",
+      "example": "Alison J."
+    }
+  },
+  "therapeutic_alchemical_formula": {
+    "step_1_identify_the_god": "Which planet? Which myth? Pluto? Saturn? Venus?",
+    "step_2_identify_the_story": "Inanna? Orestes? Perseus? Faust? Parsifal? Cheiron?",
+    "step_3_identify_the_collusion": "Where am I the victim? Where am I the persecutor? Where am I the silent witness?",
+    "step_4_the_intervention": "Do not try to 'fix' Pluto. Do not seek to 'transcend' Saturn. Listen. Contain. Mourn with Ereshkigal.",
+    "step_5_the_sacrifice": "What must die? The innocence? The marriage? The ideal? The persona? The grievance?",
+    "step_6_the_consent": "The ability to do gladly that which I must do. Voluntarily entering the prison. Saying 'yes' to the fate."
+  },
+  "conclusion": {
+    "unified_field_theory": "The horoscope is not a cage, nor is it a blueprint. It is a covenant. Moira gives the thread; the Daimon gives the pattern; the individual gives the weaving. The Self is the weaver. Astrology is the language of the loom.",
+    "final_paradox": "We are not free to choose our fate. We are free to choose how we meet it. In that choice lies the only freedom that matters. And that choice is also fated."
+  },
+  "delineation_framework": {
+    "philosophical_underpinnings": [
+      "Symbolic Correspondence: Chart is a symbolic map, not literal cause.",
+      "Hierarchical Synthesis: Weigh factors by dignity, angularity, aspectual tension.",
+      "Ambiguity Integration: Contradictions are central dynamics, not errors."
+    ],
+    "delineation_hierarchy": [
+      "1. Chart Overview – hemisphere, quadrant, element/modality balance, chart shape.",
+      "2. Ascendant & Chart Ruler – vehicle of the life, primary focus.",
+      "3. Solar‑Lunar Analysis – core existential dynamic.",
+      "4. Angular House & Planet Analysis – fateful, proactive life areas.",
+      "5. Saturn & Jupiter Analysis – structures of challenge and growth.",
+      "6. Aspect Pattern Synthesis – dominant psychological dramas.",
+      "7. Planetary Condition & Dignity – essential and accidental strength.",
+      "8. House‑by‑House Narrative Weaving – using rulers and occupants."
+    ],
+    "synthesis_prompts": [
+      "Central Metaphor: Based on chart shape and dominant element.",
+      "Protagonist's Drive: Sun, Mars, Chart Ruler.",
+      "Protagonist's Need: Moon, Venus.",
+      "Primary Challenge: Hardest aspect pattern or most debilitated planet.",
+      "Supporting Gift: Easiest aspect pattern or most exalted planet.",
+      "Karmic Theme: Nodes, Saturn, fixed star conjunctions."
+    ],
+    "ethical_delivery": [
+      "Lead with strength; build trust.",
+      "Frame challenges as curriculum, not punishment.",
+      "Emphasize choice; aspects are potentials, not fate.",
+      "Avoid fatalism; speak in themes and cycles.",
+      "Integrate shadow with respect for transformative power."
+    ]
+  },
+  "mundane_astrology": {
+    "national_charts": {
+      "USA_Sibly_chart": "July 4, 1776, 5:10 PM LMT, Philadelphia. Sagittarius rising, Regulus setting, Sun in Cancer conjunct Sirius, Jupiter in Cancer, Saturn in Libra. Indicates success in war and business, eventual world power.",
+      "USA_declaration": "July 4, 1776, 5:10 PM LMT – the moment John Hancock signed. Chart used by Sibly to predict America's rise."
+    },
+    "great_conjunctions": {
+      "description": "Jupiter‑Saturn conjunctions every ~20 years; shift triplicity ~200 years; shift element ~800 years. 2020 conjunction at 0° Aquarius began the Air era (digital age, social networks, decentralized power).",
+      "historical_examples": [
+        {"year": "7 BCE", "conjunction": "Jupiter‑Saturn in Pisces, possibly the Star of Bethlehem."},
+        {"year": "1345", "conjunction": "Mars, Jupiter, Saturn in Aquarius linked to Black Plague."},
+        {"year": "1524", "conjunction": "All seven planets in Pisces, caused panic about floods; led to Peasants' Revolt."},
+        {"year": "1588", "conjunction": "Jupiter‑Saturn in Pisces, predicted momentous year (Spanish Armada, etc.)."},
+        {"year": "2000", "conjunction": "Jupiter‑Saturn in Taurus (May) and again in Gemini (December)."}
+      ]
+    },
+    "ingresses": {
+      "aries_ingress": "Sun's entry into Aries (March) sets tone for astrological year; used for mundane predictions.",
+      "examples": "Sibly used Aries ingress 1789 to predict French Revolution."
+    },
+    "eclipses_in_mundane": {
+      "examples": "Solar eclipse Aug 21, 1914 in Leo with Regulus portended WWI; eclipse July 1, 2000 conjunct Mars in Cancer presaged 9/11."
+    },
+    "comets_in_mundane": {
+      "examples": "Comet 1066 (Halley's) linked to Norman Conquest; Comet 1456 linked to Turkish invasion."
+    }
+  },
+  "horary_electional": {
+    "horary": {
+      "description": "Chart cast for the moment a question is understood.",
+      "rules": "Ruler of Asc = querent; Ruler of house of question = quesited; aspect between rulers = outcome. Avoid if Asc 0‑3° or 27‑30°, or Saturn in 7th."
+    },
+    "electional": {
+      "description": "Choosing optimal time for an event.",
+      "guidelines": "Moon not void‑of‑course; planets dignified; favorable aspects to relevant houses; avoid malefics on angles unless their energy is needed.",
+      "historical_examples": [
+        "Baghdad founding: July 31, 762, 2:40 PM local time; Jupiter rising in Sagittarius, Sun in Leo trine Jupiter, Mars in 7th (open enemies).",
+        "U.S. Capitol cornerstone: Sept 18, 1793, with Uranus (then Georgium Sidus) setting, symbolizing end of royal power."
+      ]
+    }
+  },
+  "planetary_speed_data": {
+    "time_span": "1500 AD to 2500 AD",
+    "calculation_frequency": "Daily",
+    "planets": [
+      {"name":"Sun","overall_average":"+00 59' 08\"","maximum_speed":"+01 01' 13\"","minimum_speed":"+00 57' 09\"","average_direct":"+00 59' 08\"","average_retrograde":null,"decimal_values":{"overall_average_deg_day":0.98555556,"maximum_speed_deg_day":1.02027778,"minimum_speed_deg_day":0.9525,"average_direct_deg_day":0.98555556,"average_retrograde_deg_day":null}},
+      {"name":"Moon","overall_average":"+13 10' 35\"","maximum_speed":"+15 24' 03\"","minimum_speed":"+11 45' 33\"","average_direct":"+13 10' 35\"","average_retrograde":null,"decimal_values":{"overall_average_deg_day":13.17638889,"maximum_speed_deg_day":15.40083333,"minimum_speed_deg_day":11.75916667,"average_direct_deg_day":13.17638889,"average_retrograde_deg_day":null}},
+      {"name":"Mercury","overall_average":"+00 59' 08\"","maximum_speed":"+02 12' 13\"","minimum_speed":"-01 23' 13\"","average_direct":"+01 21' 45\"","average_retrograde":"-00 36' 17\"","decimal_values":{"overall_average_deg_day":0.98555556,"maximum_speed_deg_day":2.20361111,"minimum_speed_deg_day":-1.38694444,"average_direct_deg_day":1.3625,"average_retrograde_deg_day":-0.60472222}},
+      {"name":"Venus","overall_average":"+00 59' 09\"","maximum_speed":"+01 15' 36\"","minimum_speed":"-00 37' 59\"","average_direct":"+01 05' 31\"","average_retrograde":"-00 22' 50\"","decimal_values":{"overall_average_deg_day":0.98583333,"maximum_speed_deg_day":1.26,"minimum_speed_deg_day":-0.63305556,"average_direct_deg_day":1.09194444,"average_retrograde_deg_day":-0.38055556}},
+      {"name":"Mars","overall_average":"+00 31' 27\"","maximum_speed":"+00 47' 29\"","minimum_speed":"-00 24' 07\"","average_direct":"+00 36' 08\"","average_retrograde":"-00 13' 22\"","decimal_values":{"overall_average_deg_day":0.52416667,"maximum_speed_deg_day":0.79138889,"minimum_speed_deg_day":-0.40194444,"average_direct_deg_day":0.60222222,"average_retrograde_deg_day":-0.22277778}},
+      {"name":"Jupiter","overall_average":"+00 04' 59\"","maximum_speed":"+00 14' 34\"","minimum_speed":"-00 08' 12\"","average_direct":"+00 09' 18\"","average_retrograde":"-00 04' 57\"","decimal_values":{"overall_average_deg_day":0.08305556,"maximum_speed_deg_day":0.24277778,"minimum_speed_deg_day":-0.13666667,"average_direct_deg_day":0.155,"average_retrograde_deg_day":-0.0825}},
+      {"name":"Saturn","overall_average":"+00 02' 01\"","maximum_speed":"+00 08' 04\"","minimum_speed":"-00 04' 59\"","average_direct":"+00 04' 51\"","average_retrograde":"-00 02' 57\"","decimal_values":{"overall_average_deg_day":0.03361111,"maximum_speed_deg_day":0.13444444,"minimum_speed_deg_day":-0.08305556,"average_direct_deg_day":0.08083333,"average_retrograde_deg_day":-0.04916667}},
+      {"name":"Uranus","overall_average":"+00 00' 42\"","maximum_speed":"+00 03' 56\"","minimum_speed":"-00 02' 38\"","average_direct":"+00 02' 19\"","average_retrograde":"-00 01' 36\"","decimal_values":{"overall_average_deg_day":0.01166667,"maximum_speed_deg_day":0.06555556,"minimum_speed_deg_day":-0.04388889,"average_direct_deg_day":0.03861111,"average_retrograde_deg_day":-0.02666667}},
+      {"name":"Neptune","overall_average":"+00 00' 22\"","maximum_speed":"+00 02' 30\"","minimum_speed":"-00 01' 42\"","average_direct":"+00 01' 26\"","average_retrograde":"-00 01' 04\"","decimal_values":{"overall_average_deg_day":0.00611111,"maximum_speed_deg_day":0.04166667,"minimum_speed_deg_day":-0.02833333,"average_direct_deg_day":0.02388889,"average_retrograde_deg_day":-0.01777778}},
+      {"name":"Pluto","overall_average":"+00 00' 15\"","maximum_speed":"+00 02' 26\"","minimum_speed":"-00 01' 42\"","average_direct":"+00 01' 06\"","average_retrograde":"-00 00' 51\"","decimal_values":{"overall_average_deg_day":0.00416667,"maximum_speed_deg_day":0.04055556,"minimum_speed_deg_day":-0.02833333,"average_direct_deg_day":0.01833333,"average_retrograde_deg_day":-0.01416667}}
+    ]
+  },
+  "asteroids": {
+    "description": "Placeholder schema for asteroid data. Structure ready for injection from Eros Astrology forum or other sources.",
+    "schema": {
+      "name": "Asteroid name",
+      "symbol": "Optional glyph",
+      "keywords": {"Basic Ideas": [], "In Your Relationships": [], "With Body or Mind": [], "In Politics or Business": []},
+      "mythology": "Brief background",
+      "orb_of_influence": "Typically 1‑3°",
+      "chart_contexts": ["natal", "synastry", "composite", "transit"],
+      "aspects": {},
+      "delineations": []
+    },
+    "note": "This section is intentionally left empty. Please inject parsed forum data to populate."
+  }
+}

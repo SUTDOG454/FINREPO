@@ -1,0 +1,958 @@
+import { useState } from "react";
+
+const PHASES = [
+  { id: "overview", label: "⬡ Overview", icon: "◈" },
+  { id: "natal", label: "I · Natal Foundation", icon: "☉" },
+  { id: "individual", label: "II · Individual Needs", icon: "☽" },
+  { id: "synastry", label: "III · Synastry Overlay", icon: "⚭" },
+  { id: "entities", label: "IV · Relationship Entities", icon: "◎" },
+  { id: "advanced", label: "V · Advanced Layers", icon: "✦" },
+  { id: "predictive", label: "VI · Predictive Timeline", icon: "⏳" },
+  { id: "compendium", label: "VII · Archetype Compendium", icon: "📜" },
+  { id: "schema", label: "⬡ Chart Schema", icon: "⬡" },
+];
+
+const CHART_SCHEMA = [
+  { id: "natal_chart", label: "Natal Chart", cat: "Radix", scope: "Individual", color: "#F4C542", tier: 1 },
+  { id: "synastry_chart", label: "Synastry Chart", cat: "Relationship Overlay", scope: "Dyadic", color: "#E07B54", tier: 2 },
+  { id: "composite_chart", label: "Composite (Midpoint)", cat: "Relationship Entity", scope: "Dyadic", color: "#E07B54", tier: 2 },
+  { id: "davison_relationship_chart", label: "Davison Chart", cat: "Relationship – Davison", scope: "Dyadic", color: "#E07B54", tier: 2 },
+  { id: "progressions_individual", label: "Secondary Progressions", cat: "Forecasting", scope: "Individual", color: "#7EC8C8", tier: 3 },
+  { id: "solar_arc_directions", label: "Solar Arc Directions", cat: "Forecasting – Directions", scope: "Any", color: "#7EC8C8", tier: 3 },
+  { id: "transit_chart", label: "Transit Chart", cat: "Forecasting – Transits", scope: "Any", color: "#7EC8C8", tier: 3 },
+  { id: "return_charts", label: "Return Charts", cat: "Cyclical Returns", scope: "Any", color: "#7EC8C8", tier: 3 },
+  { id: "progressed_davison_chart", label: "Progressed Davison", cat: "Progressions – Davison", scope: "Dyadic", color: "#A898D8", tier: 4 },
+  { id: "progressed_composite_chart", label: "Progressed Composite", cat: "Progressions – Composite", scope: "Dyadic", color: "#A898D8", tier: 4 },
+  { id: "solar_arc_davison_chart", label: "Solar Arc Davison", cat: "Directions – Davison", scope: "Dyadic", color: "#A898D8", tier: 4 },
+  { id: "draconic_natal_chart", label: "Draconic Natal", cat: "Nodal / Karmic", scope: "Individual", color: "#98D8A8", tier: 5 },
+  { id: "draconic_relationship_chart", label: "Draconic Synastry/Composite", cat: "Nodal / Karmic", scope: "Soul/Karmic", color: "#98D8A8", tier: 5 },
+  { id: "harmonic_charts", label: "Harmonic Charts", cat: "Numerical Harmonics", scope: "Any", color: "#98D8A8", tier: 5 },
+  { id: "coalescent_chart", label: "Coalescent Chart", cat: "Relationship Frequency", scope: "Dyadic", color: "#98D8A8", tier: 5 },
+  { id: "asteroid_chart", label: "Asteroid Chart", cat: "Supplementary Bodies", scope: "Any", color: "#D8A898", tier: 6 },
+  { id: "fixed_star_chart", label: "Fixed Star Chart", cat: "Stellar", scope: "Any", color: "#D8A898", tier: 6 },
+  { id: "persona_chart", label: "Persona Chart", cat: "Derived Natal", scope: "Individual", color: "#D8A898", tier: 6 },
+  { id: "arabic_parts_chart", label: "Arabic Parts / Lots", cat: "Calculated Points", scope: "Any", color: "#D8A898", tier: 6 },
+  { id: "antiscion_chart", label: "Antiscion Chart", cat: "Mirror Points", scope: "Any", color: "#D8A898", tier: 6 },
+  { id: "parans_chart", label: "Parans Chart", cat: "Local Space / Fixed Stars", scope: "Any", color: "#D8A898", tier: 6 },
+  { id: "davison_plus_natals_chart", label: "Davison + Natals Overlay", cat: "Relationship – Davison Overlay", scope: "Dyadic", color: "#D8C898", tier: 7 },
+  { id: "vedic_rasi_chart", label: "Rāśi Chart (D-1)", cat: "Vedic Radix", scope: "Individual", color: "#C8D898", tier: 7 },
+  { id: "navamsa_chart", label: "Navāṁśa Chart (D-9)", cat: "Vedic Divisional", scope: "Individual", color: "#C8D898", tier: 7 },
+  { id: "other_divisional_charts", label: "Other Varga Charts", cat: "Vedic Divisional", scope: "Individual", color: "#C8D898", tier: 7 },
+];
+
+const ARCHETYPES = {
+  sun: [
+    { sign: "Aries", archetype: "The Warrior Pioneer", theme: "Identity through action, courage, initiation; needs independence to thrive" },
+    { sign: "Taurus", archetype: "The Embodied Steward", theme: "Identity through value and tangible creation; needs stability and sensory richness" },
+    { sign: "Gemini", archetype: "The Mercurial Weaver", theme: "Identity through communication and connection; needs variety and mental stimulation" },
+    { sign: "Cancer", archetype: "The Lunar Guardian", theme: "Identity through nurturing and belonging; needs emotional security and home" },
+    { sign: "Leo", archetype: "The Solar Sovereign", theme: "Identity through self-expression and recognition; needs admiration and creative outlet" },
+    { sign: "Virgo", archetype: "The Sacred Craftsperson", theme: "Identity through service and refinement; needs order, purpose, and discernment" },
+    { sign: "Libra", archetype: "The Harmonic Diplomat", theme: "Identity through relationship and fairness; needs beauty, partnership, and balance" },
+    { sign: "Scorpio", archetype: "The Alchemical Transformer", theme: "Identity through depth and power; needs intensity, truth, and regeneration" },
+    { sign: "Sagittarius", archetype: "The Visionary Philosopher", theme: "Identity through wisdom and expansion; needs freedom, meaning, and adventure" },
+    { sign: "Capricorn", archetype: "The Architect of Legacy", theme: "Identity through achievement and mastery; needs structure, respect, and long-term purpose" },
+    { sign: "Aquarius", archetype: "The Revolutionary Visionary", theme: "Identity through innovation and community; needs freedom, ideals, and collective progress" },
+    { sign: "Pisces", archetype: "The Mystic Dreamer", theme: "Identity through transcendence and compassion; needs solitude, spiritual depth, and creative surrender" },
+  ],
+  moon: [
+    { sign: "Aries", archetype: "Instinctive Fighter", theme: "Reacts immediately; security through independence; emotional needs met through action" },
+    { sign: "Taurus", archetype: "Sensate Nurturer", theme: "Needs physical comfort and routine; emotional security through stability" },
+    { sign: "Gemini", archetype: "Chattering Intellect", theme: "Processes feelings through talk; needs mental stimulation for emotional comfort" },
+    { sign: "Cancer", archetype: "Primordial Feeler", theme: "Deeply intuitive; needs belonging, home, and safety; strongest Moon placement" },
+    { sign: "Leo", archetype: "Theatrical Heart", theme: "Needs recognition and warmth; emotional security through love and drama" },
+    { sign: "Virgo", archetype: "Anxious Servant", theme: "Needs order and purpose; processes emotion through analysis and helpfulness" },
+    { sign: "Libra", archetype: "Peacemaking Aesthete", theme: "Needs harmony and partnership; emotional security through balance" },
+    { sign: "Scorpio", archetype: "Oceanic Depth-Diver", theme: "Intense emotional life; needs merger, truth, and transformation" },
+    { sign: "Sagittarius", archetype: "Wandering Heart", theme: "Needs freedom and meaning; security through adventure and philosophy" },
+    { sign: "Capricorn", archetype: "Reserved Elder", theme: "Controlled emotions; needs achievement and respect for security" },
+    { sign: "Aquarius", archetype: "Detached Humanitarian", theme: "Processes emotion intellectually; needs ideals and community" },
+    { sign: "Pisces", archetype: "Boundless Empath", theme: "Absorbs all feeling; needs spiritual practice and creative outlet" },
+  ],
+};
+
+const SYNASTRY_ASPECTS = [
+  { aspect: "Sun ☌ Sun", orb: "5°", type: "Core", meaning: "Fundamental identity alignment — strong sense of 'seeing' each other; can become competitive without spaciousness" },
+  { aspect: "Sun ☌ Moon", orb: "5°", type: "Binding", meaning: "Solar identity meets lunar need — one person illuminates the other's emotional world; classic binding aspect for long-term bonds" },
+  { aspect: "Sun △ Moon", orb: "5°", type: "Harmony", meaning: "Complementary fire/water flow; natural ease between identity and emotional needs; deeply sustaining" },
+  { aspect: "Venus ☌ Mars", orb: "5°", type: "Attraction", meaning: "Magnetic sexual and creative pull; the quintessential desire archetype for any pairing" },
+  { aspect: "Venus △ Mars", orb: "5°", type: "Harmony", meaning: "Passionate harmony; effortless creative and erotic flow; sustaining long-term attraction" },
+  { aspect: "Moon ☌ Moon", orb: "3°", type: "Resonance", meaning: "Emotional mirroring; deeply comfortable but may lack growth friction; family-like bond" },
+  { aspect: "Sun □ Moon", orb: "5°", type: "Dynamic", meaning: "Tension between will and need; growth through conflict; activates both people's developmental edges" },
+  { aspect: "Saturn △ Sun", orb: "5°", type: "Stability", meaning: "Structural support archetype; one person's discipline grounds the other's identity; enduring bonds" },
+  { aspect: "Saturn □ Venus", orb: "3°", type: "Test", meaning: "Love under structural pressure; tests commitment; maturation-requiring aspect for any couple" },
+  { aspect: "Neptune ☌ Venus", orb: "3°", type: "Transcendent", meaning: "Idealized love and spiritual attraction; boundless romantic potential; risk of illusion or dissolution" },
+  { aspect: "Pluto ☌ Moon", orb: "3°", type: "Transformation", meaning: "Profound emotional transformation; compulsive and regenerative; power dynamics central to the bond" },
+  { aspect: "Jupiter △ Venus", orb: "5°", type: "Abundance", meaning: "Generosity, pleasure, and mutual growth; expands the love principle; deeply fortunate synastry" },
+  { aspect: "Mercury ☌ Mercury", orb: "3°", type: "Communication", meaning: "Mental synchrony; effortless understanding; intellectual bond and communicative ease" },
+  { aspect: "Moon △ Venus", orb: "5°", type: "Warmth", meaning: "Tender emotional nourishment; one nurtures what the other loves; domestic and affectionate bond" },
+  { aspect: "North Node ☌ Venus/Sun", orb: "3°", type: "Karmic", meaning: "Fated meeting archetype; the activated person feels the nodal person opens their destiny path" },
+];
+
+const STRENGTH_SCORING = [
+  { factor: "Essential Dignity – Domicile", points: "+5", description: "Planet in own sign (e.g., Sun in Leo, Venus in Taurus/Libra)" },
+  { factor: "Essential Dignity – Exaltation", points: "+4", description: "Planet in exaltation sign (e.g., Moon in Taurus, Jupiter in Cancer)" },
+  { factor: "Essential Dignity – Triplicity", points: "+3", description: "Planet in own element triplicity by day/night sect" },
+  { factor: "Essential Dignity – Term (Bounds)", points: "+2", description: "Planet within its Egyptian/Ptolemaic term" },
+  { factor: "Essential Dignity – Face (Decan)", points: "+1", description: "Planet in its own 10° face" },
+  { factor: "Essential Debility – Detriment", points: "−5", description: "Planet in sign opposite its domicile" },
+  { factor: "Essential Debility – Fall", points: "−4", description: "Planet in sign opposite its exaltation" },
+  { factor: "Accidental Dignity – Angular House", points: "+4", description: "Planet in 1st, 4th, 7th, or 10th house (strongest action)" },
+  { factor: "Accidental Dignity – Succedent House", points: "+2", description: "Planet in 2nd, 5th, 8th, or 11th house" },
+  { factor: "Accidental Debility – Cadent House", points: "−2", description: "Planet in 3rd, 6th, 9th, or 12th house" },
+  { factor: "Sect (Hayz) – Day/Night Alignment", points: "+3", description: "Diurnal planet above horizon by day; nocturnal below by night" },
+  { factor: "Direct Motion", points: "+2", description: "Planet moving direct (not retrograde)" },
+  { factor: "Retrograde", points: "−2", description: "Planet in retrograde motion (internalized, delayed expression)" },
+  { factor: "Cazimi (heart of Sun ±17')", points: "+5", description: "Planet within 17 arcminutes of the Sun — extremely powerful" },
+  { factor: "Combust (within 8° of Sun)", points: "−4", description: "Planet overwhelmed by solar rays — diminished or hidden" },
+  { factor: "Mutual Reception", points: "+3", description: "Two planets in each other's domicile or exaltation" },
+  { factor: "Chart Pattern – Angular Focal", points: "+2", description: "Planet at apex of T-square, yod, or as handle of bucket" },
+  { factor: "Aspects to Luminaries (tight ≤3°)", points: "+2", description: "Tight conjunction, trine, or sextile to Sun or Moon" },
+];
+
+const PREDICTIVE_LAYERS = [
+  { layer: "Transits", speed: "Real-time", duration: "Hours to years (outer planets)", orb: "1–3° applying", focus: "External events, environmental pressures, opportunities", weight: "High for outer planets" },
+  { layer: "Secondary Progressions", speed: "1 day = 1 year", duration: "2–3 year Moon sign cycles", orb: "1° for exact", focus: "Inner psychological evolution, identity maturation", weight: "Progressed Moon = monthly emotional climate" },
+  { layer: "Solar Arc Directions", speed: "All planets move Sun's arc ~1°/yr", duration: "Exact year windows", orb: "1° applying/separating", focus: "Visible outer events, identity milestones, turning points", weight: "Angles to natal planets extremely significant" },
+  { layer: "Primary Directions", speed: "Equatorial arc (Placidus)", duration: "Year-specific", orb: "±1° by time", focus: "Major fate-level events; classical highest-rank timing", weight: "Ascendant/MC directions = life events" },
+  { layer: "Return Charts – Solar", speed: "Annual (Sun returns natal degree)", duration: "1-year thematic window", orb: "N/A", focus: "Yearly themes, relationship focus, major patterns", weight: "Return chart house of nativity planets = year's priority" },
+  { layer: "Return Charts – Lunar", speed: "Monthly (~27.5 days)", duration: "Monthly emotional snapshot", orb: "N/A", focus: "Monthly relational and emotional climate", weight: "Moon return ASC/MC = month's activation points" },
+  { layer: "Venus Return", speed: "Annual or 18-month cycle", duration: "Venus cycle", orb: "N/A", focus: "Romantic themes, attraction, values for the cycle", weight: "Venus return 5th/7th/8th house emphasis = relationship year" },
+  { layer: "Progressed Composite", speed: "Progressed Davison/Composite key", duration: "Phase shifts over years", orb: "1°", focus: "Relationship entity's own internal developmental arc", weight: "Progressed Moon/Sun = relationship phase shifts" },
+];
+
+const METHODOLOGY_STEPS = [
+  {
+    step: 1, phase: "Natal Foundation", icon: "☉",
+    desc: "Read each person's natal chart independently before any comparison. Establish the raw individual.",
+    tasks: [
+      "Sun + Moon + Ascendant: Core identity, emotional needs, social mask",
+      "Dominant element + modality: temperament and change style",
+      "Angular planets (1st, 4th, 7th, 10th): What projects most powerfully",
+      "Chart ruler: The 'conductor' of the entire chart — its sign, house, and aspects",
+      "Planetary Strength Score (PSS) = E(P) + A(P) + D(P) + C(P) for each planet",
+      "Stellia, chart patterns (bundle, bowl, splash), and hemispheric emphasis",
+    ]
+  },
+  {
+    step: 2, phase: "Individual Needs & Relationship Readiness", icon: "☽",
+    desc: "Identify what each person needs from partnership and what they bring to it.",
+    tasks: [
+      "Venus sign + house + aspects: Love language, values, aesthetic, attraction style",
+      "Mars sign + house + aspects: Desire, drive, sexual archetype, assertion style",
+      "7th house ruler and its condition: The partner archetype they are drawn to or project",
+      "5th house: Romantic and creative expression, joy, pleasure",
+      "8th house: Capacity for intimacy, transformation, shared resources",
+      "Juno/Eros/Psyche asteroids: Commitment patterns and soulmate imprints",
+    ]
+  },
+  {
+    step: 3, phase: "Synastry Overlay", icon: "⚭",
+    desc: "Overlay both charts. Analyze inter-chart aspects and house activations.",
+    tasks: [
+      "Identify all aspects with orbs ≤5° (major) and ≤3° (minor/outer planet)",
+      "Weigh: Conjunctions > Oppositions > Squares > Trines > Sextiles",
+      "Mutual aspects (A→B AND B→A) carry highest relational weight",
+      "House overlays: Where does A's Sun/Moon/Venus land in B's chart?",
+      "Nodal contacts (A's node on B's planet): Karmic / fated meeting indicators",
+      "Compatibility score: Sum aspect weights; ≥20 points = strong; ≥35 = exceptional",
+    ]
+  },
+  {
+    step: 4, phase: "Relationship Entities", icon: "◎",
+    desc: "Build the Composite and Davison charts — what the relationship itself IS.",
+    tasks: [
+      "Composite: Midpoint of all planet pairs — abstract energetic field of the bond",
+      "Davison: Time/space midpoint — grounded, event-sensitive relationship entity",
+      "Read both as natal charts: ASC, MC, Sun, Moon, Venus, Saturn, nodes",
+      "Davison + Natals overlay: How does each partner fit the relationship entity?",
+      "Progressed Composite/Davison: Evolutionary phase the relationship is in now",
+      "Composite Moon sign: Emotional climate and shared bonding style of the 'we'",
+    ]
+  },
+  {
+    step: 5, phase: "Advanced Layers", icon: "✦",
+    desc: "Add harmonic, karmic, stellar, and asteroid depth for complete synthesis.",
+    tasks: [
+      "Draconic charts: Overlay draconic onto tropical — soul-level fated contacts",
+      "Harmonic 5th (creativity), 7th (fate/mysticism), 9th (spiritual resonance)",
+      "Coalescent chart: Vibrational field and transformational potential of the bond",
+      "Fixed stars: Planets conjunct Regulus, Spica, Algol, Antares, Fomalhaut etc.",
+      "Parans: Star-planet simultaneous horizon crossings — locational destiny",
+      "Asteroids: Juno (commitment), Eros (desire), Chiron (wound/healing), Ceres, Nessus",
+      "Arabic Parts: Part of Fortune, Part of Marriage, Part of Love in synastry",
+      "Antiscion contacts: Hidden magnetic bonds below standard aspect detection",
+    ]
+  },
+  {
+    step: 6, phase: "Predictive Timeline", icon: "⏳",
+    desc: "Time the relationship's activation windows across multiple layers.",
+    tasks: [
+      "Outer planet transits to composite/Davison angles: Turning points",
+      "Saturn transit to composite Venus/Sun: Commitment or crisis tests",
+      "Progressed Moon through Davison houses: Monthly-to-yearly emotional focus",
+      "Solar Arc to Davison ASC/MC: Peak milestone windows (±1°)",
+      "Individual progressions synced with composite progressions: Aligned growth phases",
+      "Stacking rule: When 3+ timing layers confirm the same window = most significant",
+    ]
+  },
+  {
+    step: 7, phase: "Universal Compendium Output", icon: "📜",
+    desc: "Synthesize all layers into a multi-paragraph universal interpretation.",
+    tasks: [
+      "Lead with core archetype summary (Sun/Moon/ASC triptych for each)",
+      "Relationship essence paragraph: What this bond IS in archetypal terms",
+      "Strengths narrative: Synastry harmony + composite gifts",
+      "Challenges narrative: Dynamic or hard aspects + growth edges",
+      "Growth arc: What evolutionary work this pairing calls forward",
+      "Predictive window summary: Key activation periods (now / 6mo / 1yr / 3yr)",
+      "Prescription: Universal guidance for this archetype pairing",
+    ]
+  },
+];
+
+const TIER_LABELS = [
+  "", "Radix Foundation", "Relationship Charts", "Timing – Core", 
+  "Timing – Entity Charts", "Karmic / Advanced", "Specialized Bodies & Points",
+  "Overlay & Vedic"
+];
+
+const TIER_COLORS = [
+  "", "#F4C542", "#E07B54", "#7EC8C8", "#A898D8", "#98D8A8", "#D8A898", "#D8C898"
+];
+
+export default function UniversalAstrologyMethodology() {
+  const [activePhase, setActivePhase] = useState("overview");
+  const [expandedAspect, setExpandedAspect] = useState(null);
+  const [expandedStep, setExpandedStep] = useState(null);
+  const [archetype, setArchetype] = useState("sun");
+  const [selectedTier, setSelectedTier] = useState(null);
+
+  const tierGroups = {};
+  CHART_SCHEMA.forEach(c => {
+    if (!tierGroups[c.tier]) tierGroups[c.tier] = [];
+    tierGroups[c.tier].push(c);
+  });
+
+  return (
+    <div style={{
+      minHeight: "100vh",
+      background: "linear-gradient(135deg, #0B0D1A 0%, #121630 40%, #1A1030 100%)",
+      color: "#E8E4D8",
+      fontFamily: "'Georgia', 'Times New Roman', serif",
+      position: "relative",
+      overflow: "hidden",
+    }}>
+      {/* Celestial background decoration */}
+      <div style={{
+        position: "fixed", top: 0, left: 0, right: 0, bottom: 0, pointerEvents: "none", zIndex: 0,
+        background: "radial-gradient(ellipse at 20% 20%, rgba(164,148,210,0.06) 0%, transparent 60%), radial-gradient(ellipse at 80% 80%, rgba(224,123,84,0.05) 0%, transparent 60%)",
+      }} />
+      <div style={{ position: "fixed", top: "5%", right: "3%", fontSize: 80, opacity: 0.04, color: "#F4C542", pointerEvents: "none", zIndex: 0 }}>☿</div>
+      <div style={{ position: "fixed", bottom: "8%", left: "2%", fontSize: 100, opacity: 0.04, color: "#A898D8", pointerEvents: "none", zIndex: 0 }}>♄</div>
+      <div style={{ position: "fixed", top: "40%", right: "1%", fontSize: 60, opacity: 0.04, color: "#7EC8C8", pointerEvents: "none", zIndex: 0 }}>♃</div>
+
+      <div style={{ position: "relative", zIndex: 1, maxWidth: 1100, margin: "0 auto", padding: "0 16px 80px" }}>
+        
+        {/* HEADER */}
+        <header style={{ textAlign: "center", padding: "48px 0 32px", borderBottom: "1px solid rgba(244,197,66,0.2)" }}>
+          <div style={{ fontSize: 13, letterSpacing: 6, color: "#9E8E6A", textTransform: "uppercase", marginBottom: 12 }}>
+            Universal Interpretation Methodology · v3.0
+          </div>
+          <h1 style={{
+            fontSize: "clamp(28px, 5vw, 52px)", fontWeight: 400, letterSpacing: 2, margin: "0 0 8px",
+            background: "linear-gradient(135deg, #F4C542 0%, #E8D88A 50%, #C8A840 100%)",
+            WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
+          }}>
+            The Celestial Compendium
+          </h1>
+          <p style={{ fontSize: 15, color: "#9E9A8A", letterSpacing: 1, marginTop: 8 }}>
+            Archetype-Based Astrology · 25+ Chart Types · Complete Synthesis Framework
+          </p>
+          <div style={{ display: "flex", justifyContent: "center", gap: 24, marginTop: 20, flexWrap: "wrap" }}>
+            {["25+ Chart Types", "7-Phase Methodology", "PSS Strength System", "Universal Archetypes", "Predictive Stacking"].map(tag => (
+              <span key={tag} style={{
+                fontSize: 11, letterSpacing: 2, color: "#B4A870", border: "1px solid rgba(180,168,112,0.3)",
+                padding: "4px 12px", borderRadius: 20, textTransform: "uppercase"
+              }}>{tag}</span>
+            ))}
+          </div>
+        </header>
+
+        {/* NAV */}
+        <nav style={{ 
+          display: "flex", flexWrap: "wrap", gap: 6, padding: "20px 0", 
+          borderBottom: "1px solid rgba(255,255,255,0.06)",
+          position: "sticky", top: 0, background: "rgba(11,13,26,0.95)", backdropFilter: "blur(12px)", zIndex: 10
+        }}>
+          {PHASES.map(p => (
+            <button key={p.id} onClick={() => setActivePhase(p.id)} style={{
+              background: activePhase === p.id 
+                ? "linear-gradient(135deg, rgba(244,197,66,0.2), rgba(244,197,66,0.08))" 
+                : "rgba(255,255,255,0.03)",
+              border: activePhase === p.id ? "1px solid rgba(244,197,66,0.5)" : "1px solid rgba(255,255,255,0.07)",
+              color: activePhase === p.id ? "#F4C542" : "#9E9A8A",
+              padding: "7px 14px", borderRadius: 6, fontSize: 12, cursor: "pointer",
+              letterSpacing: 0.5, fontFamily: "Georgia, serif", transition: "all 0.2s",
+            }}>{p.label}</button>
+          ))}
+        </nav>
+
+        {/* OVERVIEW */}
+        {activePhase === "overview" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle>Universal Astrology Interpretation System</SectionTitle>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 20, marginTop: 28 }}>
+              <InfoCard color="#F4C542" title="Core Philosophy">
+                This methodology strips all specific names and dates from chart data, converting concrete client profiles into universal archetype templates. Every planetary placement becomes a role in a cosmic drama: "Fixed Fire Sun" rather than a person's name. This universalization enables the framework to apply to any individual or relationship.
+              </InfoCard>
+              <InfoCard color="#E07B54" title="Relationship-Priority Weight">
+                70% interpretive weight is placed on relationship dynamics: synastry, composites, Davison charts, and their predictive layers. Individual natal analysis serves as essential ground for understanding what each person brings into the relational field — but the methodology's highest resolution is dyadic.
+              </InfoCard>
+              <InfoCard color="#A898D8" title="Source Hierarchy">
+                Primary sources: master_astrology_chart_types.json (v3.0, 25+ chart types with full interaction schemas), ScholarAI planetary strength calculation engine (PSS formula), somaticastrology.co placement methodology, classical dignities (Ptolemy/Raphael), and modern synthesis authorities.
+              </InfoCard>
+              <InfoCard color="#7EC8C8" title="Interpretation Sequence">
+                Seven sequential phases: Natal Foundation → Individual Needs → Synastry Overlay → Relationship Entities (Composite/Davison) → Advanced Layers (harmonics, karmic, stellar) → Predictive Timeline → Universal Compendium Output. No phase is skipped; each builds on the last.
+              </InfoCard>
+              <InfoCard color="#98D8A8" title="Predictive Stacking Rule">
+                When three or more independent timing layers (transits + progressions + solar arc + return chart) all converge on the same date window, that window carries maximum interpretive weight. Single-layer timing alone is noted but not elevated.
+              </InfoCard>
+              <InfoCard color="#D8A898" title="The PSS Formula">
+                Planetary Strength Score = E(P) + A(P) + D(P) + C(P). Essential dignity (E), Accidental dignity (A), Dispositor strength (D), and Contextual modifiers (C). Planets scoring ≥10 are powerfully expressive; ≤2 are compromised or latent. Full table in Phase I.
+              </InfoCard>
+            </div>
+            <div style={{ marginTop: 36, padding: "24px 28px", background: "rgba(244,197,66,0.04)", border: "1px solid rgba(244,197,66,0.15)", borderRadius: 12 }}>
+              <div style={{ fontSize: 12, letterSpacing: 3, color: "#9E8E6A", textTransform: "uppercase", marginBottom: 12 }}>How To Use This Compendium</div>
+              <p style={{ fontSize: 14, lineHeight: 1.8, color: "#C8C4B4" }}>
+                Navigate the seven phases in sequence for a full reading. Each phase contains universal templates, scoring rubrics, and archetype tables. When chart data is supplied (Sun in [sign], Moon in [house], etc.), locate the matching archetype and apply the interaction schema from the Chart Schema tab. For relationship readings, run Phases I–II for both individuals, then proceed through Phases III–VII. The Compendium tab provides instant archetype lookups for Sun and Moon placements.
+              </p>
+            </div>
+          </section>
+        )}
+
+        {/* PHASE I: NATAL FOUNDATION */}
+        {activePhase === "natal" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle phase="I">Natal Foundation</SectionTitle>
+            <p style={{ fontSize: 14, color: "#9E9A8A", lineHeight: 1.8, maxWidth: 760, marginBottom: 32 }}>
+              Every interpretation begins here. The natal chart is the root system from which all derived and relationship charts grow. Establish this completely before any comparative work.
+            </p>
+            
+            <SubTitle>The Natal Triptych (Core Identity Triangle)</SubTitle>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 16, marginBottom: 32 }}>
+              {[
+                { planet: "☉ Sun", function: "Core Identity", question: "What is this person's central life force and developmental drive?", formula: "Sun archetype = sign energy + house domain + aspect modifiers" },
+                { planet: "☽ Moon", function: "Emotional Foundation", question: "What does this person need to feel safe, nurtured, and emotionally whole?", formula: "Moon archetype = instinctive response style + security needs + memory imprinting" },
+                { planet: "↑ Ascendant", function: "Social Persona", question: "How does this person present to the world and initiate all experiences?", formula: "ASC archetype = first impression style + body language + environmental interface" },
+              ].map(t => (
+                <div key={t.planet} style={{
+                  background: "rgba(255,255,255,0.03)", border: "1px solid rgba(244,197,66,0.15)",
+                  borderRadius: 10, padding: "20px 18px"
+                }}>
+                  <div style={{ fontSize: 28, marginBottom: 8 }}>{t.planet}</div>
+                  <div style={{ fontSize: 13, color: "#F4C542", letterSpacing: 1, marginBottom: 8 }}>{t.function}</div>
+                  <div style={{ fontSize: 12, color: "#8E8A7A", fontStyle: "italic", marginBottom: 12 }}>{t.question}</div>
+                  <div style={{ fontSize: 11, color: "#A898D8", letterSpacing: 0.5, lineHeight: 1.6 }}>{t.formula}</div>
+                </div>
+              ))}
+            </div>
+
+            <SubTitle>Planetary Strength Score (PSS) — Full Rubric</SubTitle>
+            <p style={{ fontSize: 13, color: "#9E9A8A", marginBottom: 16 }}>
+              PSS(P) = E(P) + A(P) + D(P) + C(P) — Essential + Accidental + Dispositor + Contextual strength factors.
+              Scores ≥10: Powerfully dominant. 5–9: Moderately strong. 1–4: Present but limited. ≤0: Compromised expression.
+            </p>
+            <div style={{ overflowX: "auto", marginBottom: 32 }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13 }}>
+                <thead>
+                  <tr style={{ borderBottom: "1px solid rgba(244,197,66,0.3)" }}>
+                    {["Factor", "Points", "Description"].map(h => (
+                      <th key={h} style={{ padding: "10px 14px", textAlign: "left", color: "#F4C542", letterSpacing: 1, fontSize: 11, textTransform: "uppercase" }}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {STRENGTH_SCORING.map((row, i) => (
+                    <tr key={i} style={{ borderBottom: "1px solid rgba(255,255,255,0.04)", background: i % 2 === 0 ? "rgba(255,255,255,0.01)" : "transparent" }}>
+                      <td style={{ padding: "9px 14px", color: "#D8D4C4" }}>{row.factor}</td>
+                      <td style={{ padding: "9px 14px", color: row.points.includes("+") ? "#98D8A8" : "#E07B54", fontWeight: 600, fontSize: 14, whiteSpace: "nowrap" }}>{row.points}</td>
+                      <td style={{ padding: "9px 14px", color: "#9E9A8A" }}>{row.description}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            <SubTitle>Universal Natal Profile Template</SubTitle>
+            <div style={{ background: "rgba(164,148,216,0.06)", border: "1px solid rgba(164,148,216,0.2)", borderRadius: 10, padding: "24px 28px" }}>
+              <pre style={{ fontSize: 12, color: "#C8C4B4", lineHeight: 1.9, whiteSpace: "pre-wrap", margin: 0, fontFamily: "Georgia, serif" }}>
+{`INDIVIDUAL [A/B] — UNIVERSAL NATAL PROFILE
+
+Core Identity: [Element] [Modality] Sun in [Sign], House [N]
+→ Archetype: "[Sun Archetype Label]"
+→ Central drive: "[Theme from Sun sign table]"
+→ House domain: [House theme activates Sun's expression through X area of life]
+→ PSS(Sun): [Score] — [Dominant / Moderate / Compromised]
+
+Emotional Foundation: [Moon sign], House [N]
+→ Security needs: "[Moon archetype emotional needs]"
+→ Instinctive response: [Reaction style]
+
+Social Mask: [ASC sign]
+→ First impression: [ASC archetype]
+→ Chart ruler: [Ruling planet], House [N], sign [X], PSS: [Score]
+→ The ruler's condition colors ALL chart expression
+
+Dominant Element: [Fire/Earth/Air/Water] → Temperament: [description]
+Dominant Modality: [Cardinal/Fixed/Mutable] → Change style: [description]
+Strongest Planet (highest PSS): [Planet] — [Theme this dominates]
+Angular Planets (Houses 1/4/7/10): [List] → Most visible life expressions
+
+Relationship Signature:
+→ Venus: [Sign, House] — Loves through [archetype]
+→ Mars: [Sign, House] — Desires through [archetype]  
+→ 7th House: [Sign on cusp, ruler condition] — Partner archetype projected`}
+              </pre>
+            </div>
+          </section>
+        )}
+
+        {/* PHASE II */}
+        {activePhase === "individual" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle phase="II">Individual Needs & Relationship Readiness</SectionTitle>
+            <p style={{ fontSize: 14, color: "#9E9A8A", lineHeight: 1.8, maxWidth: 760, marginBottom: 32 }}>
+              Before comparing two charts, understand what each person uniquely needs from love, and what relational wounds or gifts they carry into any partnership.
+            </p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 18, marginBottom: 36 }}>
+              {[
+                { planet: "♀ Venus", color: "#E07B54", title: "Love Archetype", desc: "How this person expresses affection, what they find beautiful, what they value most in a partner. Venus sign = love language. Venus house = where love is sought. Venus aspects = how love is conditioned or complicated." },
+                { planet: "♂ Mars", color: "#E07B54", title: "Desire Archetype", desc: "How this person pursues what they want, including in romance and sexuality. Mars sign = assertive style. Mars house = where passion is directed. Mars aspects = how desire is channeled or blocked." },
+                { planet: "7H Ruler", color: "#F4C542", title: "Partner Projection", desc: "The 7th house and its ruler reveal the archetype a person unconsciously projects onto partners. Its sign = the partner's energy they seek (or attract). Its condition (PSS) = ease or struggle in partnership." },
+                { planet: "5H / 8H", color: "#A898D8", title: "Intimacy Spectrum", desc: "5th house = romantic play, courtship, joy, self-expression in love. 8th house = deep intimacy, vulnerability, transformation, shared power. Both must be read for a full intimacy profile." },
+                { planet: "⚷ Chiron", color: "#98D8A8", title: "Relational Wound/Gift", desc: "Chiron by sign and house reveals where this person carries a core wound — and potentially their greatest gift. In relationship, Chiron contacts between charts = healing and/or pain activations." },
+                { planet: "⚷ Juno", color: "#D8A898", title: "Commitment Signature", desc: "Asteroid Juno describes the specific qualities sought in a life partner and marriage. Juno sign = partner type desired. Juno house = context of commitment. Juno aspects = ease or tension around long-term bonding." },
+              ].map(item => (
+                <div key={item.planet} style={{ background: "rgba(255,255,255,0.02)", border: `1px solid ${item.color}30`, borderRadius: 10, padding: "18px 20px" }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 10 }}>
+                    <span style={{ fontSize: 22, color: item.color }}>{item.planet}</span>
+                    <span style={{ fontSize: 11, color: item.color, letterSpacing: 1, textTransform: "uppercase" }}>{item.title}</span>
+                  </div>
+                  <p style={{ fontSize: 12, color: "#9E9A8A", lineHeight: 1.7, margin: 0 }}>{item.desc}</p>
+                </div>
+              ))}
+            </div>
+
+            <SubTitle>Elements as Relationship Styles</SubTitle>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 14 }}>
+              {[
+                { el: "🔥 Fire", style: "Passionate, spontaneous, visionary", needs: "Inspiration, freedom, admiration", shadow: "Impulsivity, self-centeredness, burnout" },
+                { el: "🌍 Earth", style: "Loyal, sensual, dependable, grounded", needs: "Security, routine, tangible gestures", shadow: "Rigidity, materialism, resistance to change" },
+                { el: "💨 Air", style: "Communicative, intellectual, social", needs: "Mental stimulation, freedom, variety", shadow: "Detachment, inconstancy, over-analysis" },
+                { el: "💧 Water", style: "Empathic, intuitive, deeply feeling", needs: "Emotional safety, depth, merger", shadow: "Hypersensitivity, dependency, boundary issues" },
+              ].map(e => (
+                <div key={e.el} style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.07)", borderRadius: 8, padding: "14px 16px" }}>
+                  <div style={{ fontSize: 14, marginBottom: 8 }}>{e.el}</div>
+                  <div style={{ fontSize: 11, color: "#C8C4B4", marginBottom: 6 }}><strong>Style:</strong> {e.style}</div>
+                  <div style={{ fontSize: 11, color: "#98D8A8", marginBottom: 6 }}><strong>Needs:</strong> {e.needs}</div>
+                  <div style={{ fontSize: 11, color: "#E07B54" }}><strong>Shadow:</strong> {e.shadow}</div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* PHASE III: SYNASTRY */}
+        {activePhase === "synastry" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle phase="III">Synastry Overlay</SectionTitle>
+            <p style={{ fontSize: 14, color: "#9E9A8A", lineHeight: 1.8, maxWidth: 760, marginBottom: 32 }}>
+              Synastry shows 'how it feels between us' — the live energetic exchange. It reveals attraction, friction, growth, and the wounds and gifts each partner activates in the other.
+            </p>
+
+            <SubTitle>Orb Standards</SubTitle>
+            <div style={{ display: "flex", gap: 14, flexWrap: "wrap", marginBottom: 28 }}>
+              {[
+                { label: "Major Aspects (☌ □ △ ☍)", orb: "5° max", note: "3° for outer planets" },
+                { label: "Minor Aspects (⚺ ⚻)", orb: "2° max", note: "Tight only" },
+                { label: "Angles (ASC/MC)", orb: "3° max", note: "Highest priority" },
+                { label: "Nodal Contacts", orb: "3° max", note: "Karmic weight" },
+              ].map(o => (
+                <div key={o.label} style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 8, padding: "12px 18px", flex: "1 1 200px" }}>
+                  <div style={{ fontSize: 12, color: "#F4C542" }}>{o.label}</div>
+                  <div style={{ fontSize: 18, fontWeight: 600, color: "#E8E4D8", margin: "4px 0" }}>{o.orb}</div>
+                  <div style={{ fontSize: 11, color: "#7E7A6A" }}>{o.note}</div>
+                </div>
+              ))}
+            </div>
+
+            <SubTitle>Master Synastry Aspect Table</SubTitle>
+            <div style={{ overflowX: "auto", marginBottom: 32 }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13 }}>
+                <thead>
+                  <tr style={{ borderBottom: "1px solid rgba(244,197,66,0.3)" }}>
+                    {["Aspect Archetype", "Orb", "Type", "Universal Meaning"].map(h => (
+                      <th key={h} style={{ padding: "10px 14px", textAlign: "left", color: "#F4C542", letterSpacing: 1, fontSize: 11, textTransform: "uppercase" }}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {SYNASTRY_ASPECTS.map((row, i) => (
+                    <tr key={i} onClick={() => setExpandedAspect(expandedAspect === i ? null : i)}
+                      style={{ 
+                        borderBottom: "1px solid rgba(255,255,255,0.04)", 
+                        background: expandedAspect === i ? "rgba(244,197,66,0.05)" : i % 2 === 0 ? "rgba(255,255,255,0.01)" : "transparent",
+                        cursor: "pointer",
+                      }}>
+                      <td style={{ padding: "10px 14px", color: "#D8D4C4", fontWeight: expandedAspect === i ? 600 : 400 }}>{row.aspect}</td>
+                      <td style={{ padding: "10px 14px", color: "#9E9A8A", whiteSpace: "nowrap" }}>{row.orb}</td>
+                      <td style={{ padding: "10px 14px" }}>
+                        <span style={{
+                          fontSize: 10, letterSpacing: 1, padding: "3px 8px", borderRadius: 10, textTransform: "uppercase",
+                          background: { Binding: "rgba(244,197,66,0.15)", Harmony: "rgba(152,216,168,0.15)", Attraction: "rgba(224,123,84,0.15)", Dynamic: "rgba(168,152,216,0.15)", Karmic: "rgba(152,168,216,0.15)", Transformation: "rgba(216,168,152,0.15)", Core: "rgba(244,197,66,0.1)", Stability: "rgba(126,200,200,0.15)", Test: "rgba(224,123,84,0.1)", Transcendent: "rgba(168,152,216,0.1)", Abundance: "rgba(152,216,168,0.1)", Communication: "rgba(126,200,200,0.1)", Warmth: "rgba(244,197,66,0.08)", Resonance: "rgba(152,168,216,0.1)" }[row.type] || "rgba(255,255,255,0.05)",
+                          color: { Binding: "#F4C542", Harmony: "#98D8A8", Attraction: "#E07B54", Dynamic: "#A898D8", Karmic: "#98A8D8", Transformation: "#D8A898", Core: "#F4C542", Stability: "#7EC8C8", Test: "#E07B54", Transcendent: "#A898D8", Abundance: "#98D8A8", Communication: "#7EC8C8", Warmth: "#F4C542", Resonance: "#98A8D8" }[row.type] || "#9E9A8A",
+                        }}>{row.type}</span>
+                      </td>
+                      <td style={{ padding: "10px 14px", color: "#9E9A8A", fontSize: 12 }}>{row.meaning}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            <SubTitle>House Overlay Matrix (Universal)</SubTitle>
+            <p style={{ fontSize: 12, color: "#8E8A7A", marginBottom: 16 }}>Where Person A's planet lands in Person B's house activates that life domain for B. The house theme becomes the arena of the relationship's energy.</p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(6, 1fr)", gap: 8, marginBottom: 32 }}>
+              {[
+                "1H: Identity & Body", "2H: Resources & Values", "3H: Mind & Communication", "4H: Home & Roots",
+                "5H: Romance & Creativity", "6H: Service & Health", "7H: Partnership", "8H: Transformation",
+                "9H: Philosophy & Expansion", "10H: Career & Public", "11H: Community & Future", "12H: Soul & Hidden Realms"
+              ].map((h, i) => (
+                <div key={i} style={{
+                  background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)",
+                  borderRadius: 6, padding: "10px 12px", fontSize: 11, color: "#9E9A8A", lineHeight: 1.4,
+                  borderLeft: `2px solid ${["#F4C542","#98D8A8","#7EC8C8","#A898D8","#E07B54","#D8A898","#E07B54","#A898D8","#98D8A8","#F4C542","#7EC8C8","#D8A898"][i]}`,
+                }}>{h}</div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* PHASE IV: ENTITIES */}
+        {activePhase === "entities" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle phase="IV">Relationship Entities</SectionTitle>
+            <p style={{ fontSize: 14, color: "#9E9A8A", lineHeight: 1.8, maxWidth: 760, marginBottom: 32 }}>
+              Beyond how two people interact (synastry), relationship entity charts reveal what the relationship itself IS — its purpose, character, challenges, and fate.
+            </p>
+
+            {[
+              {
+                title: "Composite Chart — The Abstract Energy Field",
+                color: "#E07B54",
+                badge: "Midpoint Method",
+                desc: "Calculated by averaging the zodiacal midpoints of each pair of corresponding planets. The result is an abstract energy map of the bond — not anchored to real astronomical positions, but powerful for describing the relationship's core nature.",
+                reads: [
+                  "Composite Sun: The bond's central purpose and shared identity",
+                  "Composite Moon: Shared emotional climate and bonding style",
+                  "Composite Venus: How the couple expresses love and creates beauty together",
+                  "Composite Saturn: The bond's structural tests, duties, and long-term form",
+                  "Composite ASC/MC: How the relationship presents to the world + its public mission",
+                  "Composite nodal axis: Karmic direction of the relationship entity as a whole",
+                ],
+                timing: "Transit to composite is valid but slightly abstract. Progressed composite Moon = relationship emotional phases."
+              },
+              {
+                title: "Davison Chart — The Time/Space Entity",
+                color: "#A898D8",
+                badge: "Time-Space Midpoint",
+                desc: "Cast for the exact midpoint in time AND space between two births. Unlike the composite, the Davison is anchored in real planetary positions — a genuine astronomical moment. This makes it far more event-sensitive and reliably timed by transits and progressions.",
+                reads: [
+                  "Davison as natal: Read ASC, MC, Sun, Moon exactly as a birth chart",
+                  "Angular planets: Most powerful themes in the relationship's lived story",
+                  "Saturn + outer planets: The karmic tests and transformative arcs of the bond",
+                  "North Node: The evolutionary direction the relationship is meant to pursue",
+                  "Fixed star contacts: Mythic/destined themes woven into the relationship",
+                  "Progressed Davison Moon: Exact emotional phase the relationship is in (2.5yr cycles)",
+                ],
+                timing: "Transits to Davison = concrete events. Saturn return to Davison Saturn (~29yr) = major restructuring."
+              },
+              {
+                title: "Davison + Natals Overlay",
+                color: "#7EC8C8",
+                badge: "Bi-wheel Overlay",
+                desc: "Overlay each partner's natal chart onto the Davison inner wheel. This reveals how each person fits the relationship entity and which partner is more naturally aligned with the bond's purpose or carries more of its challenges.",
+                reads: [
+                  "Partner's natal planets on Davison angles: Strongest activation points",
+                  "Partner's natal Saturn on Davison Sun: One person grounds the relationship's identity",
+                  "Partner's Venus/Mars on Davison Moon: Deep emotional nourishment or tension",
+                  "Asymmetric experience: If A's planets harmonize Davison and B's don't, A feels more 'at home'",
+                ],
+                timing: "Each partner's individual transits and progressions to Davison factors = their personal role in the relationship's timeline."
+              },
+            ].map(card => (
+              <div key={card.title} style={{
+                background: "rgba(255,255,255,0.02)", border: `1px solid ${card.color}30`,
+                borderRadius: 12, padding: "24px 28px", marginBottom: 20
+              }}>
+                <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8, marginBottom: 12 }}>
+                  <h3 style={{ margin: 0, fontSize: 18, color: card.color, fontWeight: 400 }}>{card.title}</h3>
+                  <span style={{ fontSize: 10, color: card.color, border: `1px solid ${card.color}40`, padding: "3px 10px", borderRadius: 12, letterSpacing: 1, textTransform: "uppercase" }}>{card.badge}</span>
+                </div>
+                <p style={{ fontSize: 13, color: "#9E9A8A", lineHeight: 1.7, marginBottom: 16 }}>{card.desc}</p>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 8, marginBottom: 14 }}>
+                  {card.reads.map((r, i) => (
+                    <div key={i} style={{ fontSize: 12, color: "#C8C4B4", padding: "6px 10px", background: "rgba(255,255,255,0.02)", borderRadius: 4, borderLeft: `2px solid ${card.color}60` }}>
+                      {r}
+                    </div>
+                  ))}
+                </div>
+                <div style={{ fontSize: 11, color: "#8E8A7A", fontStyle: "italic", borderTop: `1px solid ${card.color}20`, paddingTop: 12 }}>
+                  ⏱ Timing: {card.timing}
+                </div>
+              </div>
+            ))}
+          </section>
+        )}
+
+        {/* PHASE V: ADVANCED */}
+        {activePhase === "advanced" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle phase="V">Advanced Layers</SectionTitle>
+            <p style={{ fontSize: 14, color: "#9E9A8A", lineHeight: 1.8, maxWidth: 760, marginBottom: 32 }}>
+              These layers add karmic depth, vibrational resonance, stellar destiny signatures, and hidden connections that standard planet-to-planet analysis cannot reveal.
+            </p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 18 }}>
+              {[
+                { title: "Draconic Charts", color: "#98D8A8", icon: "☊", desc: "Re-zeroes the zodiac on the natal North Node, exposing soul-level motivations and past-life contracts. When draconic positions align with another person's tropical positions, that contact carries maximum karmic weight — a soul recognizing a soul.", use: "Overlay draconic-to-tropical as synastry variant. Draconic composite reveals spiritual purpose of the 'we'." },
+                { title: "Harmonic Charts", color: "#A898D8", icon: "♭", desc: "Multiplies all positions by a harmonic number, turning aspects into conjunctions. H5 = creativity/creativity; H7 = fate/mysticism; H9 = spiritual gifts; H4 = developmental stress; H12 = unconscious drives.", use: "Harmonic synastry (5th, 7th, 9th) for subtle binding patterns explaining inexplicable attraction." },
+                { title: "Coalescent Chart", color: "#D8A898", icon: "◈", desc: "Portrays the unified spiritual frequency and transformational potential of the relationship. Treats the bond as a vibrational field. Acts as truth-test for whether intense synastry represents genuine soul-level work or temporary chemistry.", use: "Final confirmation layer. Confirm with Davison and Draconic composite before concluding soul-mate status." },
+                { title: "Fixed Stars", color: "#F4C542", icon: "★", desc: "Planets within 1° of major fixed stars carry mythic/destiny signatures. Key stars: Regulus (leadership/honor), Algol (intense transformation/crisis), Spica (gifts/artistry), Antares (extremism/heroism), Fomalhaut (idealism/inspiration).", use: "Check composite and Davison planets for star contacts. Parans deepen with locational dimension." },
+                { title: "Asteroid Overlay", color: "#7EC8C8", icon: "⚷", desc: "Key relationship asteroids: Juno (commitment), Eros (erotic imprinting), Psyche (soul-union), Amor (unconditional love), Chiron (wound/healer), Ceres (nurturing), Nessus (shadow/abuse), Karma (past-life threads).", use: "In synastry, A's Eros conjunct B's Psyche = classic soul-desire activation. A's Chiron on B's Venus = healing + wounding in love." },
+                { title: "Arabic Parts / Lots", color: "#D8C898", icon: "⊕", desc: "Sensitive calculated points condensing specific fate themes. Key lots: Part of Fortune (soul's prosperity path), Part of Marriage (commitment fate), Part of Love (eros and attraction), Part of Spirit (conscious will).", use: "Overlay synastry and transits to marriage-related lots for precise relationship fate timing." },
+                { title: "Antiscion Contacts", color: "#98A8D8", icon: "⊗", desc: "Mirror reflections over the solstitial axis (0°Cancer/0°Capricorn). Antiscion contacts reveal magnetic, below-conscious-awareness bonds. Accounts for 'inexplicable' deep attraction or aversion that standard aspects miss entirely.", use: "Apply in advanced synastry when standard aspects seem insufficient to explain the intensity of connection." },
+                { title: "Parans", color: "#C8D898", icon: "↑", desc: "When a planet and fixed star simultaneously cross the horizon or meridian at a specific location, they form a paran — a locational destiny contact far more powerful than mere ecliptic conjunction. The couple's combined parans identify their destined geography.", use: "Combined with Astrocartography for couple relocation and destiny mapping." },
+              ].map(item => (
+                <div key={item.title} style={{
+                  background: "rgba(255,255,255,0.02)", border: `1px solid ${item.color}25`,
+                  borderRadius: 10, padding: "18px 20px"
+                }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
+                    <span style={{ fontSize: 20, color: item.color }}>{item.icon}</span>
+                    <h3 style={{ margin: 0, fontSize: 15, color: item.color, fontWeight: 400 }}>{item.title}</h3>
+                  </div>
+                  <p style={{ fontSize: 12, color: "#9E9A8A", lineHeight: 1.7, margin: "0 0 12px" }}>{item.desc}</p>
+                  <div style={{ fontSize: 11, color: "#8E8A7A", borderTop: `1px solid ${item.color}20`, paddingTop: 10, fontStyle: "italic" }}>
+                    Use: {item.use}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* PHASE VI: PREDICTIVE */}
+        {activePhase === "predictive" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle phase="VI">Predictive Timeline</SectionTitle>
+            <p style={{ fontSize: 14, color: "#9E9A8A", lineHeight: 1.8, maxWidth: 760, marginBottom: 32 }}>
+              Timing is applied as layered stacking: the more independent methods converge on a single window, the more significant the predicted activation. Never rely on a single technique alone.
+            </p>
+
+            <SubTitle>The Stacking Rule</SubTitle>
+            <div style={{ display: "flex", gap: 12, marginBottom: 28, flexWrap: "wrap" }}>
+              {["1 Layer: Note it", "2 Layers: Mark it", "3+ Layers: ACT on it — Major life event window"].map((r, i) => (
+                <div key={i} style={{
+                  flex: "1 1 200px", background: ["rgba(255,255,255,0.03)", "rgba(244,197,66,0.05)", "rgba(244,197,66,0.12)"][i],
+                  border: `1px solid ${["rgba(255,255,255,0.1)", "rgba(244,197,66,0.2)", "rgba(244,197,66,0.4)"][i]}`,
+                  borderRadius: 8, padding: "14px 18px", textAlign: "center",
+                  color: ["#8E8A7A", "#B4A870", "#F4C542"][i], fontSize: 13,
+                }}>{r}</div>
+              ))}
+            </div>
+
+            <SubTitle>Predictive Layer Reference Table</SubTitle>
+            <div style={{ overflowX: "auto", marginBottom: 32 }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 12 }}>
+                <thead>
+                  <tr style={{ borderBottom: "1px solid rgba(244,197,66,0.3)" }}>
+                    {["Layer", "Speed", "Duration", "Orb", "Focus", "Weight"].map(h => (
+                      <th key={h} style={{ padding: "10px 12px", textAlign: "left", color: "#F4C542", letterSpacing: 1, fontSize: 11, textTransform: "uppercase" }}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {PREDICTIVE_LAYERS.map((row, i) => (
+                    <tr key={i} style={{ borderBottom: "1px solid rgba(255,255,255,0.04)", background: i % 2 === 0 ? "rgba(255,255,255,0.01)" : "transparent" }}>
+                      <td style={{ padding: "9px 12px", color: "#D8D4C4", fontWeight: 600, whiteSpace: "nowrap" }}>{row.layer}</td>
+                      <td style={{ padding: "9px 12px", color: "#9E9A8A", whiteSpace: "nowrap" }}>{row.speed}</td>
+                      <td style={{ padding: "9px 12px", color: "#9E9A8A" }}>{row.duration}</td>
+                      <td style={{ padding: "9px 12px", color: "#A898D8" }}>{row.orb}</td>
+                      <td style={{ padding: "9px 12px", color: "#9E9A8A" }}>{row.focus}</td>
+                      <td style={{ padding: "9px 12px", color: "#98D8A8", fontSize: 11 }}>{row.weight}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            <SubTitle>Planet Weights in Predictive Scoring</SubTitle>
+            <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginBottom: 28 }}>
+              {[
+                { p: "☉ Sun", w: "1.0" }, { p: "☽ Moon", w: "0.9" }, { p: "♂ Mars", w: "0.9" },
+                { p: "♀ Venus", w: "0.8" }, { p: "♄ Saturn", w: "0.8" }, { p: "☿ Mercury", w: "0.7" },
+                { p: "♃ Jupiter", w: "0.7" }, { p: "♅ Uranus", w: "0.6" }, { p: "♆ Neptune", w: "0.6" },
+                { p: "♇ Pluto", w: "0.6" }, { p: "☊ Nodes", w: "0.7" }, { p: "Angles ASC/MC", w: "1.0" },
+              ].map(item => (
+                <div key={item.p} style={{
+                  background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.08)",
+                  borderRadius: 6, padding: "8px 14px", textAlign: "center"
+                }}>
+                  <div style={{ fontSize: 14, color: "#E8E4D8" }}>{item.p}</div>
+                  <div style={{ fontSize: 16, color: "#F4C542", marginTop: 4 }}>{item.w}</div>
+                </div>
+              ))}
+            </div>
+
+            <SubTitle>Universal Predictive Output Template</SubTitle>
+            <div style={{ background: "rgba(126,200,200,0.04)", border: "1px solid rgba(126,200,200,0.2)", borderRadius: 10, padding: "20px 24px" }}>
+              <pre style={{ fontSize: 12, color: "#C8C4B4", lineHeight: 1.9, whiteSpace: "pre-wrap", margin: 0, fontFamily: "Georgia, serif" }}>
+{`PREDICTIVE TIMELINE — [Individual A / Couple A+B]
+
+NOW (Current Window):
+→ Active Transit: [Transiting Planet] [aspect] [Natal/Composite Planet]
+   Orb: [X°] | Duration: [date range] | Theme: [universal theme]
+   
+→ Progressed: [Prog Moon] in [Sign/House] | Phase: [theme]
+   
+→ Solar Arc: [SA Planet] [aspect] [Natal Planet] (±1°)
+   
+STACKING CHECK: [1/2/3] layers confirm [date window] → [Significance level]
+
+6-MONTH FORECAST:
+→ [Month]: [Transit/Progression event] → [Universal theme: e.g., "Identity clarification period"]
+
+12-MONTH FORECAST:
+→ [Quarter]: [Stacked activation] → [Universal relationship theme]
+→ Saturn/Outer planet transit to composite angle → [Turning point archetype]
+
+3-YEAR ARC:
+→ [Year range]: [Progressed Sun sign change / Saturn cycle phase] → [Long-term developmental arc]
+→ Major relationship milestone window: [date range] — convergence of [layers]`}
+              </pre>
+            </div>
+          </section>
+        )}
+
+        {/* PHASE VII: COMPENDIUM */}
+        {activePhase === "compendium" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle phase="VII">Archetype Compendium</SectionTitle>
+            <p style={{ fontSize: 14, color: "#9E9A8A", lineHeight: 1.8, maxWidth: 760, marginBottom: 24 }}>
+              Universal archetype tables for rapid lookup. Select a luminary to explore all 12 sign archetypes.
+            </p>
+            <div style={{ display: "flex", gap: 10, marginBottom: 28 }}>
+              {[["sun", "☉ Sun Archetypes"], ["moon", "☽ Moon Archetypes"]].map(([key, label]) => (
+                <button key={key} onClick={() => setArchetype(key)} style={{
+                  background: archetype === key ? "rgba(244,197,66,0.15)" : "rgba(255,255,255,0.03)",
+                  border: archetype === key ? "1px solid rgba(244,197,66,0.5)" : "1px solid rgba(255,255,255,0.1)",
+                  color: archetype === key ? "#F4C542" : "#9E9A8A",
+                  padding: "8px 20px", borderRadius: 6, cursor: "pointer", fontSize: 14, fontFamily: "Georgia, serif",
+                }}>{label}</button>
+              ))}
+            </div>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", gap: 14 }}>
+              {ARCHETYPES[archetype].map((a, i) => (
+                <div key={a.sign} style={{
+                  background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)",
+                  borderRadius: 10, padding: "16px 20px",
+                  borderLeft: `3px solid ${["#E07B54","#98D8A8","#7EC8C8","#A898D8","#F4C542","#D8A898","#E07B54","#A898D8","#98D8A8","#F4C542","#7EC8C8","#D8A898"][i]}`,
+                }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 8 }}>
+                    <span style={{ fontSize: 16, color: "#E8E4D8" }}>{a.sign}</span>
+                    <span style={{ fontSize: 11, color: "#9E9A8A", letterSpacing: 0.5 }}>
+                      {archetype === "sun" ? "☉" : "☽"} in {a.sign}
+                    </span>
+                  </div>
+                  <div style={{ fontSize: 13, color: "#F4C542", marginBottom: 8, fontStyle: "italic" }}>"{a.archetype}"</div>
+                  <div style={{ fontSize: 12, color: "#8E8A7A", lineHeight: 1.6 }}>{a.theme}</div>
+                </div>
+              ))}
+            </div>
+            <div style={{ marginTop: 40 }}>
+              <SubTitle>Universal 7-Phase Reading Sequence — Quick Reference</SubTitle>
+              <div style={{ position: "relative" }}>
+                {METHODOLOGY_STEPS.map((s, i) => (
+                  <div key={s.step} onClick={() => setExpandedStep(expandedStep === i ? null : i)} style={{
+                    borderLeft: "1px solid rgba(244,197,66,0.2)", marginLeft: 20, paddingLeft: 28, paddingBottom: 4, cursor: "pointer",
+                    position: "relative"
+                  }}>
+                    <div style={{
+                      position: "absolute", left: -11, top: 14, width: 22, height: 22,
+                      background: "linear-gradient(135deg, #F4C542, #C8A840)", borderRadius: "50%",
+                      display: "flex", alignItems: "center", justifyContent: "center",
+                      fontSize: 11, color: "#0B0D1A", fontWeight: 700
+                    }}>{s.step}</div>
+                    <div style={{
+                      background: expandedStep === i ? "rgba(244,197,66,0.06)" : "rgba(255,255,255,0.01)",
+                      border: `1px solid ${expandedStep === i ? "rgba(244,197,66,0.25)" : "rgba(255,255,255,0.05)"}`,
+                      borderRadius: 8, padding: "14px 18px", marginBottom: 10
+                    }}>
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+                          <span style={{ fontSize: 20 }}>{s.icon}</span>
+                          <div>
+                            <div style={{ fontSize: 14, color: "#E8E4D8" }}>Phase {s.step}: {s.phase}</div>
+                            <div style={{ fontSize: 11, color: "#8E8A7A", marginTop: 2 }}>{s.desc}</div>
+                          </div>
+                        </div>
+                        <span style={{ color: "#F4C542", fontSize: 12 }}>{expandedStep === i ? "▲" : "▼"}</span>
+                      </div>
+                      {expandedStep === i && (
+                        <div style={{ marginTop: 14, paddingTop: 14, borderTop: "1px solid rgba(255,255,255,0.06)" }}>
+                          {s.tasks.map((t, j) => (
+                            <div key={j} style={{ fontSize: 12, color: "#C8C4B4", padding: "5px 0 5px 14px", borderLeft: "2px solid rgba(244,197,66,0.3)", marginBottom: 5 }}>
+                              {t}
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* CHART SCHEMA */}
+        {activePhase === "schema" && (
+          <section style={{ paddingTop: 40 }}>
+            <SectionTitle>Master Chart Schema & Interaction Map</SectionTitle>
+            <p style={{ fontSize: 14, color: "#9E9A8A", lineHeight: 1.8, maxWidth: 760, marginBottom: 28 }}>
+              All 25+ chart types organized by tier, from foundational radix through advanced spiritual layers. Color coding indicates chart family; tier indicates reading priority and dependency sequence.
+            </p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 28 }}>
+              {[1,2,3,4,5,6,7].map(t => (
+                <button key={t} onClick={() => setSelectedTier(selectedTier === t ? null : t)} style={{
+                  background: selectedTier === t ? `${TIER_COLORS[t]}20` : "rgba(255,255,255,0.02)",
+                  border: `1px solid ${selectedTier === t ? TIER_COLORS[t] + "60" : "rgba(255,255,255,0.08)"}`,
+                  color: selectedTier === t ? TIER_COLORS[t] : "#8E8A7A",
+                  padding: "6px 14px", borderRadius: 20, fontSize: 12, cursor: "pointer", fontFamily: "Georgia, serif",
+                }}>Tier {t}: {TIER_LABELS[t]}</button>
+              ))}
+              {selectedTier && (
+                <button onClick={() => setSelectedTier(null)} style={{ background: "rgba(224,123,84,0.1)", border: "1px solid rgba(224,123,84,0.3)", color: "#E07B54", padding: "6px 14px", borderRadius: 20, fontSize: 12, cursor: "pointer" }}>
+                  ✕ Show All
+                </button>
+              )}
+            </div>
+            {[1,2,3,4,5,6,7].map(tier => {
+              if (selectedTier && selectedTier !== tier) return null;
+              const charts = tierGroups[tier] || [];
+              return (
+                <div key={tier} style={{ marginBottom: 28 }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 14 }}>
+                    <div style={{ width: 12, height: 12, borderRadius: "50%", background: TIER_COLORS[tier] }} />
+                    <span style={{ fontSize: 12, letterSpacing: 2, color: TIER_COLORS[tier], textTransform: "uppercase" }}>
+                      Tier {tier} — {TIER_LABELS[tier]}
+                    </span>
+                    <div style={{ flex: 1, height: 1, background: `${TIER_COLORS[tier]}30` }} />
+                  </div>
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))", gap: 10 }}>
+                    {charts.map(c => (
+                      <div key={c.id} style={{
+                        background: "rgba(255,255,255,0.02)", border: `1px solid ${c.color}25`,
+                        borderRadius: 8, padding: "14px 16px",
+                      }}>
+                        <div style={{ fontSize: 13, color: c.color, marginBottom: 4 }}>{c.label}</div>
+                        <div style={{ fontSize: 11, color: "#7E7A6A", marginBottom: 6 }}>{c.cat}</div>
+                        <span style={{
+                          fontSize: 10, color: "#9E9A8A", border: "1px solid rgba(255,255,255,0.1)",
+                          padding: "2px 8px", borderRadius: 10, letterSpacing: 0.5
+                        }}>{c.scope}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+            <div style={{ marginTop: 32, padding: "20px 24px", background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 10 }}>
+              <div style={{ fontSize: 12, letterSpacing: 2, color: "#9E8E6A", textTransform: "uppercase", marginBottom: 14 }}>Interaction Schema Key</div>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 12 }}>
+                {[
+                  { key: "derived_from", label: "Derived From", desc: "Direct computational inputs used to produce this chart" },
+                  { key: "feeds_into", label: "Feeds Into", desc: "Charts that take this as primary input for further derivation" },
+                  { key: "overlays_with", label: "Overlays With", desc: "Charts commonly combined or biwheeled together" },
+                  { key: "timing_with", label: "Timing With", desc: "Timing layers standardly applied to this base chart" },
+                  { key: "supports", label: "Supports", desc: "Charts this chart conceptually refines or validates" },
+                  { key: "alternative_to", label: "Alternative To", desc: "Charts serving a functionally similar role by different method" },
+                ].map(s => (
+                  <div key={s.key} style={{ fontSize: 12, padding: "10px 12px", background: "rgba(255,255,255,0.02)", borderRadius: 6 }}>
+                    <div style={{ color: "#F4C542", marginBottom: 4 }}>{s.label}</div>
+                    <div style={{ color: "#7E7A6A", fontSize: 11 }}>{s.desc}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* FOOTER */}
+        <footer style={{ marginTop: 60, paddingTop: 24, borderTop: "1px solid rgba(255,255,255,0.06)", textAlign: "center" }}>
+          <p style={{ fontSize: 11, color: "#5E5A4A", letterSpacing: 1 }}>
+            Universal Astrology Interpretation Methodology · Synthesized from master_astrology_chart_types.json v3.0 · 
+            ScholarAI Planetary Strength Engine · somaticastrology.co · Classical Western + Vedic Sources
+          </p>
+          <p style={{ fontSize: 11, color: "#4A4840", marginTop: 6 }}>
+            Apply to [chart data] → Generate full universal reading · 
+            All interpretations use archetypal templates: Individual A/B, not named persons
+          </p>
+        </footer>
+      </div>
+    </div>
+  );
+}
+
+// ─── Sub-components ─────────────────────────────────────────────────────────
+
+function SectionTitle({ children, phase }) {
+  return (
+    <div style={{ marginBottom: 8 }}>
+      {phase && (
+        <div style={{ fontSize: 11, letterSpacing: 3, color: "#9E8E6A", textTransform: "uppercase", marginBottom: 6 }}>
+          Phase {phase}
+        </div>
+      )}
+      <h2 style={{
+        fontSize: "clamp(20px, 3vw, 28px)", fontWeight: 400, margin: "0 0 8px",
+        background: "linear-gradient(135deg, #E8E4D8 0%, #C8C4B4 100%)",
+        WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
+        letterSpacing: 1,
+      }}>{children}</h2>
+      <div style={{ width: 60, height: 1, background: "linear-gradient(90deg, #F4C542, transparent)" }} />
+    </div>
+  );
+}
+
+function SubTitle({ children }) {
+  return (
+    <h3 style={{ fontSize: 14, fontWeight: 400, color: "#F4C542", letterSpacing: 2, textTransform: "uppercase", margin: "28px 0 14px", opacity: 0.85 }}>
+      {children}
+    </h3>
+  );
+}
+
+function InfoCard({ color, title, children }) {
+  return (
+    <div style={{
+      background: "rgba(255,255,255,0.02)", border: `1px solid ${color}25`,
+      borderRadius: 10, padding: "20px 22px",
+      borderTop: `2px solid ${color}80`,
+    }}>
+      <div style={{ fontSize: 12, color: color, letterSpacing: 2, textTransform: "uppercase", marginBottom: 10 }}>{title}</div>
+      <p style={{ fontSize: 13, color: "#9E9A8A", lineHeight: 1.7, margin: 0 }}>{children}</p>
+    </div>
+  );
+}

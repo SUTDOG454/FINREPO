@@ -1,0 +1,64 @@
+{
+  "framework": "Synastry Matrix - Role-Based Weighting System",
+  "normalization_rules": {
+    "primary_logic": "Differentiate planets by functional role over traditional hierarchy",
+    "differential_index": "Sun/Chiron variance is 4x within identical house contexts",
+    "base_unit": "Points (pts)"
+  },
+  "functional_roles": {
+    "role_1_identity_presence": {
+      "base_weight": 10.0,
+      "components": {
+        "sun": "Core self and ego projection",
+        "ascendant": "Physical and energetic presence",
+        "immum_coeli": "Deepest roots (9.0 pts)"
+      }
+    },
+    "role_2_emotional_connection": {
+      "base_weight": 9.0,
+      "components": {
+        "moon": "Emotional needs and instincts",
+        "descendant": "Relationship mirror (9.5 pts)",
+        "4th_house_ruler": "Home/family archetype (8.5 pts)"
+      }
+    },
+    "role_3_romantic_attraction": {
+      "base_weight": 8.5,
+      "components": {
+        "venus": "Love style and attraction",
+        "mars": "Sexual chemistry and pursuit",
+        "5th_house_ruler": "Romance and creativity (7.5 pts)"
+      }
+    },
+    "role_4_communication": {
+      "base_weight": 7.0,
+      "components": {
+        "mercury": "Mental rapport and conversation",
+        "3rd_9th_rulers": "Communication style (6.5 pts)"
+      }
+    },
+    "role_5_karma_destiny": {
+      "base_weight": 8.0,
+      "components": {
+        "north_node": "Soul growth direction",
+        "south_node": "Past life patterns (6.0 pts)",
+        "vertex": "Fated encounters (7.0 pts)"
+      }
+    },
+    "role_6_power_transformation": {
+      "base_weight": 6.5,
+      "components": {
+        "pluto": "Psychological depth",
+        "8th_house_ruler": "Intimacy and transformation (6.0 pts)"
+      }
+    },
+    "role_9_wounding_healing": {
+      "base_weight": 2.5,
+      "components": {
+        "chiron": "Deepest wound and healing gift",
+        "lilith": "Shadow self and taboo desires (3.0 pts)",
+        "12th_house_ruler": "Hidden matters (2.0 pts)"
+      }
+    }
+  }
+}

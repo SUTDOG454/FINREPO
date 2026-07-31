@@ -1,0 +1,294 @@
+{
+  "unified_astrology_methodology": {
+    "version": "5.0",
+    "date": "2026-03-25",
+    "description": "Complete unified astrological system integrating Swiss Ephemeris precision, multi‑tradition synthesis (Western, Vedic, Esoteric, Magi, Uranian), vocational/esoteric/Vedic layers, transit‑midpoint interpretations, professional consultation templates, relationship scoring rubrics (core + structural modifiers), dominant planet methods, angularity weighting, comprehensive chart strength scoring, and Magi Astrology concepts.",
+    "methodology": { ... },
+    "sample_birth_chart_generation": { ... },
+    "vocational_indicators": { ... },
+    "esoteric_astrology": { ... },
+    "vedic_astrology": { ... },
+    "transit_midpoint_interpretations": [ ... ],
+    "consultation_templates": { ... },
+    "relationship_scoring_rubric": {
+      "description": "Quantitative scoring system for synastry strength, soulmate potential, and overall relationship destiny, incorporating Magi Astrology principles.",
+      "categories": [
+        {
+          "name": "Romantic Super Linkages (Magi)",
+          "score_range": "0-10",
+          "calculation": "+2 for each linkage (Sun–Venus, Venus–Pluto, Moon–Jupiter, Sun–Mercury) within 1‑3° orb. Must include Chiron and at least three different planets. Only Magi aspects with Magi orbs count.",
+          "interpretation": "Deep mutual attraction, harmonic love, high compatibility; strong support for successful, joyous union and spiritual bond. One or more dramatically increases marriage/union probability.",
+          "example": "Jimmy’s Sun conjunct Jenny’s Venus (1.5°) with Jenny’s Chiron parallel Jimmy’s Neptune → +2"
+        },
+        {
+          "name": "Cinderella / Soulmate Linkages",
+          "score_range": "0-6",
+          "calculation": "+2 for each of: Chiron–Sun, Chiron–Venus, Chiron–Neptune, Chiron–Pluto, Chiron–Jupiter (enhancement aspects). Also Venus–Neptune, Vertex–Eros, North Node–Lilith, Venus biquintile Moon.",
+          "interpretation": "Romantic idealism, soul recognition, transformative love often marked by profound spiritual lessons or destiny. Indicates potential to 'marry up' or find exceptional partner.",
+          "example": "Chiron trine Venus → +2"
+        },
+        {
+          "name": "Moon–Sun and Venus–Jupiter Harmonies",
+          "score_range": "0-4",
+          "calculation": "+1 for each supportive aspect (trine, sextile, conjunction) between partners’ Moon, Sun, Venus, or Jupiter",
+          "interpretation": "Warm, affectionate, nurturing dynamic conducive to long‑term partnership.",
+          "example": "Moon trine Jupiter → +1"
+        },
+        {
+          "name": "Karmic and Destiny Indicators",
+          "score_range": "0-5",
+          "calculation": "+1 for each major aspect (conjunction, opposition, trine) between Nodes, Vertex, Chiron, Pluto and personal planets; +1 for fixed star conjunctions.",
+          "interpretation": "Soul contracts, past‑life connections, transformative karmic ties for spiritual growth and healing.",
+          "example": "North Node conjunct Pluto → +1"
+        },
+        {
+          "name": "Love Asteroids and Relationship Points",
+          "score_range": "0-3",
+          "calculation": "+1 for significant aspects (conjunction, opposition, sextile) involving Juno, Eros, Psyche, Amor",
+          "interpretation": "Nuanced layers of commitment, passion, spiritual romance, elevating the mundane to the sacred.",
+          "example": "Juno trine Sun → +1"
+        },
+        {
+          "name": "Transformational and Intense Dynamics",
+          "score_range": "0-3",
+          "calculation": "+1 for each supportive major aspect (trine, sextile, conjunction) of Pluto, Uranus, Neptune, Chiron",
+          "interpretation": "Intense emotional and psychological depth; potential for crises and breakthroughs.",
+          "example": "Pluto sextile Venus → +1"
+        },
+        {
+          "name": "Sexual Chemistry and Magnetism",
+          "score_range": "0-3",
+          "calculation": "+1 for each strong sextile, trine, conjunction of Venus–Mars, Venus–Eros, Mars–Lilith; +1 for Mars–Pluto, Mars–Juno, Pluto–Juno linkages.",
+          "interpretation": "Essential for physical chemistry; sustains attraction even through challenges.",
+          "example": "Venus sextile Mars → +1"
+        },
+        {
+          "name": "Communication & Mental Connection",
+          "score_range": "0-3",
+          "calculation": "+1 for each favorable Mercury aspect with Venus, Sun, Jupiter, or Moon",
+          "interpretation": "Intellectual rapport and ease of dialogue fortify emotional intimacy.",
+          "example": "Mercury conjunct Venus → +1"
+        },
+        {
+          "name": "Commitment and Stability",
+          "score_range": "0-3",
+          "calculation": "+1 for each enduring positive Saturn aspect to personal or angular planets",
+          "interpretation": "Potential for lasting commitment, responsibility, and maturity.",
+          "example": "Saturn sextile Venus → +1"
+        },
+        {
+          "name": "Declinations, Parallels, Contra‑Parallels",
+          "score_range": "0-2",
+          "calculation": "+1 for each exact parallel or contra‑parallel involving main planets or angles",
+          "interpretation": "Hidden connection on a subtle, energetic level, often below conscious awareness.",
+          "example": "Moon parallel Moon → +1"
+        },
+        {
+          "name": "House Overlay Influence",
+          "score_range": "0-2",
+          "calculation": "+1 for Sun, Moon, Venus, or Mars falling in partner’s 1st, 4th, 5th, 7th, or 10th house",
+          "interpretation": "Highlights areas of life focus and relational investment.",
+          "example": "Venus in partner’s 7th house → +1"
+        },
+        {
+          "name": "Harmonic Aspect Patterns & Angle Activation",
+          "score_range": "0-3",
+          "calculation": "+1 per pattern (kite, yod, stellium) and angle (Asc/MC) activation",
+          "interpretation": "Rare, often fated connections blessed by archetypal forces.",
+          "example": "Yod involving Sun, Moon, Pluto → +1"
+        },
+        {
+          "name": "Dispositor Chains & Final Dispositor Power",
+          "score_range": "0-2",
+          "calculation": "+2 if unbroken planetary disposition chains exist between core planets",
+          "interpretation": "Shared life themes and consolidated energies influencing the relationship destiny."
+        },
+        {
+          "name": "Midpoint Analysis",
+          "score_range": "0-2",
+          "calculation": "+1 for each planet within 1° of partner’s midpoints",
+          "interpretation": "Synthesis, blending of energies, and integration."
+        },
+        {
+          "name": "Negative: Heartbreak Clashes",
+          "score_range": "-3 per occurrence",
+          "calculation": "-3 for each turbulent aspect (square, opposition, quincunx, contra‑parallel) between Saturn and Chiron, or Saturn and other romance planets (Venus, Neptune).",
+          "interpretation": "Tests, obstacles, deep learning edges; can be neutralized by many positives but often leads to heartbreak.",
+          "example": "Saturn square Chiron → -3"
+        },
+        {
+          "name": "Negative: Nuclear Clashes",
+          "score_range": "-3 per occurrence",
+          "calculation": "-3 for each turbulent aspect (square, opposition, quincunx, contra‑parallel) between Saturn and Jupiter; also Saturn‑Jupiter midpoint to Sun or Earth.",
+          "interpretation": "Disempowering, risk of power struggle, fundamental opposition; must be compensated by multiple positives.",
+          "example": "Saturn opposition Jupiter → -3"
+        }
+      ],
+      "scoring_interpretation": {
+        "15+": "Exceptionally strong karmic, romantic, and soulmate bond with deep destiny significance. Very likely lifelong union and transformation.",
+        "10-14": "Very compatible and fated; strong soulful connection with occasional challenges.",
+        "5-9": "Moderate compatibility; potential growth through the relationship.",
+        "<5": "Weak or casual connection; may require effort or not destined for longevity."
+      },
+      "application_notes": [
+        "Double‑count aspects that fit multiple categories (e.g., Sun–Venus counts for both Romantic Super Linkage and Cinderella Linkage if applicable).",
+        "Tight orbs (≤3° for major aspects, ≤1° for asteroids/points) are assumed; ultra‑tight (≤1°) may be given extra weight in manual interpretation.",
+        "The presence of at least one Romantic Super Linkage is required for marriage probability according to the Magi system.",
+        "Negatives must be evaluated in context; a high positive score can outweigh them, but they still indicate areas for conscious work.",
+        "The rubric is designed to be used alongside composite chart analysis and timing techniques (transits, progressions) for forecasting."
+      ]
+    },
+    "magi_astrology": {
+      "description": "Complete integration of Magi Astrology concepts, developed by the Magi Society (1995‑1999) based on 35+ years of statistical research. Emphasizes planetary geometry, six dimensions of analysis, and Chiron as the key to love and marriage.",
+      "core_principles": [
+        "Planetary Geometry is supreme – symmetrical patterns are most powerful.",
+        "Six dimensions equally important (geocentric/helio, longitudes/declinations, Zodiac12/Zodiac7).",
+        "Exact birth time not required for competent analysis.",
+        "Aspects never cancel; all influences coexist.",
+        "Tight orbs (≤3° longitudes, ≤1.2° declinations, ≤0.3° latitudes).",
+        "Scientific validation through statistical research."
+      ],
+      "planetary_symbolisms": {
+        "Chiron": { "rulerships": ["true love", "soul mates", "marriage", "long‑term commitment", "charisma"], "notes": "Most important planet for romance; discoveries of Magi Society" },
+        "Juno": { "rulerships": ["lust", "sexual attraction without commitment", "affairs", "mistress"], "notes": "Anti‑marriage; impedes commitment" },
+        "Venus": { "rulerships": ["love", "beauty", "attraction", "pleasure"], "notes": "Traditional meanings largely retained" },
+        "Neptune": { "rulerships": ["dreams", "romance", "idealism", "spiritual love"], "notes": "Enduring romance" },
+        "Jupiter": { "rulerships": ["success", "expansion", "luck", "prosperity"], "notes": "Beneficial; clashes with Saturn are nuclear" },
+        "Saturn": { "rulerships": ["restriction", "limitation", "karma", "control", "power"], "notes": "The 'Controller' in captivations; creates Heartbreak and Nuclear Clashes" },
+        "Pluto": { "rulerships": ["transformation", "power", "intensity", "sexuality"], "notes": "Creates powerful bonds" },
+        "Uranus": { "rulerships": ["change", "adventure", "fame", "originality"], "notes": "Anti‑commitment in some contexts" },
+        "Mars": { "rulerships": ["energy", "drive", "sexuality", "assertion"], "notes": "Sexual planet" },
+        "Mercury": { "rulerships": ["mind", "communication", "business"], "notes": "" },
+        "Sun": { "rulerships": ["identity", "ego", "vitality"], "notes": "Important in wedding charts" },
+        "Moon": { "rulerships": ["emotions", "instincts", "public"], "notes": "Requires exact birth time" },
+        "Earth": { "rulerships": ["manifestation", "physical reality", "grounding"], "notes": "Used in heliocentric charts" },
+        "Midas": { "rulerships": ["money", "wealth", "financial success"], "notes": "Financial asteroid" },
+        "Ceres": { "rulerships": ["nurturing", "material wealth"], "notes": "" },
+        "Pallas": { "rulerships": ["wisdom", "strategy", "planning"], "notes": "" },
+        "Vesta": { "rulerships": ["focus", "dedication", "sacred sexuality"], "notes": "" },
+        "True Node": { "rulerships": ["destiny", "karmic path"], "notes": "Future orientation" }
+      },
+      "linkages_and_clashes": {
+        "linkages": {
+          "definition": "Enhancement inter‑aspects (conjunctions, trines, sextiles, parallels) between two charts.",
+          "types": {
+            "enhancement_linkages": "General harmony and compatibility.",
+            "cinderella_linkages": "Chiron with romance planets (Sun, Venus, Neptune, Pluto, Jupiter); soulmate potential.",
+            "sexual_linkages": "Mars–Pluto, Mars–Juno, Pluto–Juno, Venus–Mars, Venus–Pluto; sexual attraction.",
+            "marriage_linkages": "Chiron–Mars enhancement; increases marriage probability.",
+            "long_term_linkage": "Chiron–Juno enhancement; long‑term intimate relationship but not marriage."
+          }
+        },
+        "clashes": {
+          "definition": "Turbulent inter‑aspects (squares, oppositions, quincunxes with Saturn, contra‑parallels) between two charts.",
+          "types": {
+            "standard_clashes": "General tension, incompatibility.",
+            "saturn_clashes": "Any turbulent aspect involving Saturn; creates power imbalances.",
+            "quincunx_clashes": "Only turbulent if Saturn involved; otherwise neutral.",
+            "heartbreak_clash": "Saturn turbulent aspect to Chiron (or Venus/Neptune). Most reliable predictor of heartbreak.",
+            "nuclear_clash": "Saturn turbulent aspect to Jupiter; fundamental opposition, clash of wills.",
+            "nuclear_heartbreak_clash": "Saturn–Jupiter midpoint clashes with Chiron; most destructive."
+          }
+        }
+      },
+      "romantic_super_linkages": {
+        "definition": "Three‑planet pattern: Person A has a natal aspect (must include Chiron); Person B’s planet forms enhancement to one of those planets. Must involve 3+ different planets, and the Chiron aspect must be a linkage.",
+        "significance": "Strongest predictor of marriage. Couples who marry almost always have at least one RSL. Creates conditions necessary for marriage.",
+        "power_levels": "More RSLs = higher probability; tighter orbs = stronger; RSLs with Uranus or Saturn less favorable; RSLs with Venus, Neptune, Pluto, Jupiter, Sun most powerful."
+      },
+      "cinderella_transits_and_time": {
+        "definition": "When transiting Chiron (or transiting Jupiter/Chiron midpoint) forms enhancement aspects to natal romance planets (Sun, Moon, Earth, Venus, Jupiter, Neptune, Pluto), or when transiting romance planets form enhancement to natal Chiron.",
+        "effects": "Most likely time to meet soulmate; enables marriage; enhances charisma; creates opportunities; overcomes resistance.",
+        "duration": "Individual transit may last one month; multiple transits can create longer Cinderella Time.",
+        "using": "Mark on calendar; be open; actively pursue goals; listen to heart."
+      },
+      "chiron_rules": {
+        "rule1": "Any Chiron linkage increases marriage chances (except Chiron–Juno).",
+        "rule2": "Any Juno linkage reduces marriage chances (except Chiron–Juno).",
+        "rule3": "Chiron–Juno linkage creates long‑term intimate relationship (heterosexual) but does not increase marriage probability."
+      },
+      "ten_principles_of_love": [
+        { "number": 1, "name": "Cinderella Transits", "statement": "You are most likely to meet your true love during a Cinderella Transit." },
+        { "number": 2, "name": "Romantic Super Linkages for Marriage", "statement": "You are most likely to marry someone with whom you form at least one Romantic Super Linkage." },
+        { "number": 3, "name": "Heartbreak Transits", "statement": "If you meet someone during a Heartbreak Transit, the relationship will almost surely result in heartbreak." },
+        { "number": 4, "name": "Romantic Super Linkage Necessity", "statement": "Unless two lovers form at least one RSL, there is only a small chance they would ever marry." },
+        { "number": 5, "name": "Heartbreak Clash Danger", "statement": "If two persons form a Heartbreak Clash, their relationship is likely to be turbulent and end in heartbreak." },
+        { "number": 6, "name": "Linkages vs. Clashes Ratio", "statement": "If two persons form more Chiron Clashes than Chiron Linkages, the relationship will likely end in heartbreak." },
+        { "number": 7, "name": "Too Many Juno Linkages", "statement": "If two persons form more Juno Linkages than Chiron Linkages, they are unlikely to marry." },
+        { "number": 8, "name": "First Meeting Chart Matters", "statement": "The planetary alignments on the day two persons first meet is a powerful sign of the likely outcome." },
+        { "number": 9, "name": "CAC Compatibility Matters", "statement": "If two persons have a large number of Clashes in their CAC, they are incompatible and not suitable for marriage." },
+        { "number": 10, "name": "Perfect Wedding Day Essential", "statement": "Even perfect compatibility can be ruined by a horrible wedding date; happiness can be attained by choosing a perfect astrological day." }
+      ],
+      "combined_alignment_charts": {
+        "definition": "Overlay of two natal charts to analyze planetary interactions.",
+        "six_dimensions": [
+          "Geocentric Longitudes (Zodiac 12)",
+          "Geocentric Declinations",
+          "Heliocentric Longitudes (Zodiac 12)",
+          "Heliocentric Latitudes",
+          "Geocentric Longitudes (Zodiac 7)",
+          "Heliocentric Longitudes (Zodiac 7)"
+        ],
+        "interpretation": "Analyze linkages, clashes, Romantic Super Linkages, Saturn Balance, planetary geometry. More linkages than clashes = positive; presence of Heartbreak Clash or Nuclear Clash requires mitigation.",
+        "special_cac_types": ["Natal + Transit", "Natal + Progressed", "First Contact", "Three‑Person CAC"]
+      },
+      "marriage_charts": {
+        "definition": "Natal chart of the wedding (date, time, place).",
+        "importance": "Single most direct and powerful astrological sign of marriage quality; determines longevity, happiness, career success, finances, health, children.",
+        "essential_elements": [
+          "Chiron enhancements (especially with Sun)",
+          "Sun enhancements",
+          "Symmetrical planetary geometry (Sun–Jupiter–Chiron triangle)",
+          "No Heartbreak Clash (Saturn–Chiron)",
+          "No Nuclear Clash (Saturn–Jupiter)",
+          "Jupiter enhancements",
+          "Check all six dimensions"
+        ],
+        "dangerous_wedding_days": "Sun–Saturn opposition, Saturn–Chiron turbulent angles, Saturn–Jupiter turbulent angles, Sun–Chiron turbulent angles, Uranus–Chiron positive angles (anti‑commitment).",
+        "perfect_wedding_day": "Chiron trine/sextile/conjunct Sun, Chiron parallel/enhancement to romance planets, symmetrical geometry, Jupiter enhancements, no Saturn clashes, Venus–Neptune enhancements, all six dimensions checked."
+      },
+      "captivations": {
+        "definition": "When a Saturnian planet in one chart forms a linkage or clash with certain planets in the other, creating control and bondage.",
+        "types": {
+          "linkage_captivations": "Control without incompatibility; subtle bondage.",
+          "clash_captivations": "Control with incompatibility; obvious conflict."
+        },
+        "controller": "Saturn person holds power.",
+        "controlled": "Person whose planet receives Saturn aspect.",
+        "heartbreak_bondage": "Saturn/Chiron midpoint to other’s Sun or Earth (clash); holds people together despite problems, leads to heartbreak.",
+        "saturn_balance": "Roughly equal number of Saturn aspects per person mitigates captivation effects."
+      },
+      "planetary_geometry": {
+        "definition": "Geometric patterns formed by connecting lines between planetary positions.",
+        "symmetrical_patterns": ["Grand Trine", "Yod (Finger of God)", "Flying Eagle", "Fortress", "Spearhead", "Dragon", "Parallelogram", "Star of David", "Cradle"],
+        "asymmetrical_patterns": ["Mystical Triangle (Magi Triangle)", "T‑Square", "Grand Cross"],
+        "declination_patterns": "Parallels and contra‑parallels forming symmetrical or asymmetrical patterns.",
+        "significance": "Symmetry indicates significance; rarity equals power; more planets involved = stronger."
+      },
+      "midpoints_and_mid_degrees": {
+        "midpoints": "Point halfway between two planets (e.g., Saturn/Chiron).",
+        "mid_degrees": "Magi discovery; more powerful than midpoints; written with underscore (e.g., Saturn_Chiron).",
+        "major_midpoints": {
+          "Saturn/Chiron": "Heartbreak Midpoint – transit causes heartbreak.",
+          "Saturn/Jupiter": "Nuclear Midpoint – transit extremely problematic.",
+          "Jupiter/Chiron": "Cinderella Midpoint – equivalent to Cinderella Transit.",
+          "Neptune/Chiron": "Long‑term romance."
+        }
+      },
+      "advanced_concepts": {
+        "magi_quads": "Four planets forming two pairs of parallel lines; orb 2‑2.5° (longitudes) and 1.0° (declinations).",
+        "dragons": "Three‑planet pattern formed by quincunx + third planet at Dragon Point; Romantic Dragons involve Chiron, Venus, Neptune.",
+        "bi_level_aspects": "Same two planets aspect in both longitudes and declinations/latitudes; super powerful.",
+        "eclipse": "Conjunction in longitudes + parallel in declinations; most powerful conjunction.",
+        "three_planet_sexual_vortex": "Three Sexual Planets (Mars, Pluto, Juno, Venus) in mutual enhancement aspects.",
+        "zodiac_7": "Alternative zodiac dividing circle into 7 parts (51.43° per sign); reveals hidden patterns.",
+        "high_balance": "Optimal time when planetary energies balanced for success; orb 3.5 days.",
+        "planetary_synchronization": "Multiple planets aligning in meaningful patterns; indicates fated connection or major events."
+      }
+    },
+    "dominant_planet_methods": { ... },
+    "angularity_weighting_guide": { ... },
+    "chart_strength_scoring_algorithm": { ... },
+    "comprehensive_scoring_rubric": { ... }
+  }
+}

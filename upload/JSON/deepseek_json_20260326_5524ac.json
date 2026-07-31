@@ -1,0 +1,173 @@
+{
+  "alchemical_astrology_engine": {
+    "version": "6.0.0",
+    "date": "2026-03-25",
+    "description": "Expanded alchemical-mythic astrological engine integrating Magi astrology rules, activation archetypes, mythic pairs, and comprehensive body dataset for all chart types.",
+    "bodies": {
+      "centaurs": [
+        { "name": "Chiron", "number": 2060, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Wounded Healer", "Bridge", "Pain into Wisdom"], "magi_linkage": "Romantic Super Linkage core", "mythic_pair_affinity": "Chariklo (complementary)" },
+        { "name": "Pholus", "number": 5145, "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Rapid Release", "Small Cause Large Effect", "Catalyst"], "magi_linkage": "Heartbreak potential with Saturn", "mythic_pair_affinity": "Hylonome (tension)" },
+        { "name": "Nessus", "number": 7066, "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Poison into Medicine", "Abuse Cycle End", "Boundaries"], "magi_linkage": "Toxic entanglement; Juno clash", "mythic_pair_affinity": "Hylonome (shadow)" },
+        { "name": "Asbolus", "number": 8405, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Prophecy", "Intuition", "Seer"], "magi_linkage": "Enhances Cinderella Transits", "mythic_pair_affinity": "Apollo (ally)" },
+        { "name": "Chariklo", "number": 10199, "stage": "Solution (🜄)", "axis": "Water", "keywords": ["Grace under Pressure", "Healing Presence", "Loyal Companion"], "magi_linkage": "Cinderella linkage when aspecting Venus", "mythic_pair_affinity": "Chiron (complementary)" },
+        { "name": "Hylonome", "number": 10370, "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Devotion beyond Death", "Sacrificial Love", "Boundary Dissolution"], "magi_linkage": "Juno‑like; can reduce marriage chance if overactive", "mythic_pair_affinity": "Pholus (tension), Nessus (shadow)" },
+        { "name": "Cyllarus", "number": 52975, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Passion that Consumes", "Loyalty to Destruction", "Union in Fire"], "magi_linkage": "Romantic Super Linkage if with Venus/Pluto", "mythic_pair_affinity": "Hylonome (mythic pair)" },
+        { "name": "Crantor", "number": 83982, "stage": "Congelation (🜃)", "axis": "Earth", "keywords": ["Holding Grief", "Silent Endurance", "Frozen Wound"], "magi_linkage": "Heartbreak Clash with Saturn/Chiron", "mythic_pair_affinity": "Nessus (shadow pair)" },
+        { "name": "Elatus", "number": 31824, "stage": "Nigredo", "axis": "Earth", "keywords": ["Buried Anger", "Volcanic Eruption", "Earth‑Shaker"], "magi_linkage": "Nuclear Clash with Jupiter", "mythic_pair_affinity": "Mars (amplifying)" },
+        { "name": "Thereus", "number": 32532, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Hunter", "Pursuit of Truth", "Predator/Prey"], "magi_linkage": "Enhances Eros attraction", "mythic_pair_affinity": "Diana (ally)" },
+        { "name": "Amicus", "number": 38086, "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Friendship", "Treaty", "Non‑Aggression"], "magi_linkage": "Supports marriage when with Chiron", "mythic_pair_affinity": "Juno (collaborative)" }
+      ],
+      "tnos": [
+        { "name": "Pluto", "number": 134340, "stage": "Nigredo", "axis": "Fire", "keywords": ["Transformation", "Power", "Underworld"], "magi_linkage": "Romantic Super Linkage core", "mythic_pair_affinity": "Orcus (parallel)" },
+        { "name": "Eris", "number": 136199, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Discord", "Truth", "Catalyst"], "magi_linkage": "Enhances Cinderella Transits", "mythic_pair_affinity": "Typhon (mythic pair)" },
+        { "name": "Sedna", "number": 90377, "stage": "Congelation (🜃)", "axis": "Water", "keywords": ["Frozen Grief", "Ancestral Wound", "Ocean Depths"], "magi_linkage": "Cinderella linkage with Neptune", "mythic_pair_affinity": "Salacia (complementary)" },
+        { "name": "Makemake", "number": 136472, "stage": "Fixation (🜁)", "axis": "Earth", "keywords": ["Creation", "Fertility", "Shaping Form"], "magi_linkage": "Supports marriage when with Jupiter", "mythic_pair_affinity": "Varda (parallel)" },
+        { "name": "Haumea", "number": 136108, "stage": "Solution (🜄)", "axis": "Air", "keywords": ["Birth", "Regeneration", "Rapid Transformation"], "magi_linkage": "Cinderella transit trigger", "mythic_pair_affinity": "Ceres (ally)" },
+        { "name": "Quaoar", "number": 50000, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Law", "Order", "Creation through Structure"], "magi_linkage": "Nuclear Clash if square Saturn", "mythic_pair_affinity": "Jupiter (collaborative)" },
+        { "name": "Orcus", "number": 90482, "stage": "Nigredo", "axis": "Earth", "keywords": ["Underworld Oaths", "Keeper of Boundaries", "Justice"], "magi_linkage": "Heartbreak Clash with Saturn/Chiron", "mythic_pair_affinity": "Pluto (parallel)" },
+        { "name": "Salacia", "number": 120347, "stage": "Solution (🜄)", "axis": "Water", "keywords": ["Calm after Storm", "Hidden Depths", "Queen of Sea"], "magi_linkage": "Cinderella linkage with Venus", "mythic_pair_affinity": "Sedna (complementary)" },
+        { "name": "Gonggong", "number": 225088, "stage": "Nigredo", "axis": "Water", "keywords": ["Chaos Unleashed", "Deluge", "Primordial Rage"], "magi_linkage": "Nuclear Clash with Jupiter", "mythic_pair_affinity": "Eris (amplifying)" },
+        { "name": "Varda", "number": 174567, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Star‑light", "Creation from Void", "First Spark"], "magi_linkage": "Romantic Super Linkage with Sun", "mythic_pair_affinity": "Makemake (parallel)" },
+        { "name": "Ixion", "number": 28978, "stage": "Congelation (🜃)", "axis": "Earth", "keywords": ["Bound to Wheel", "Karma of Pride", "Endless Cycle"], "magi_linkage": "Heartbreak Clash with Saturn", "mythic_pair_affinity": "Saturn (intensifying)" },
+        { "name": "Typhon", "number": 42355, "stage": "Nigredo", "axis": "Fire", "keywords": ["Monster of Storms", "Overthrowing Order", "Sublime Destruction"], "magi_linkage": "Nuclear Clash with Jupiter", "mythic_pair_affinity": "Eris (mythic pair)" }
+      ],
+      "fixed_stars": [
+        { "name": "Regulus", "longitude": "29°50′ Leo", "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Royal Power", "Heart of Lion", "Success through Integrity"], "magi_linkage": "Enhances Sun in wedding charts", "mythic_pair_affinity": "Sun (amplifying)" },
+        { "name": "Aldebaran", "longitude": "9°47′ Gemini", "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Watcher", "Integrity", "Warrior’s Eye"], "magi_linkage": "Protects Cinderella Transits", "mythic_pair_affinity": "Mars (ally)" },
+        { "name": "Antares", "longitude": "9°56′ Sagittarius", "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Rivalry", "Passion", "Heart of Scorpion"], "magi_linkage": "Enhances Eros attraction", "mythic_pair_affinity": "Mars (amplifying)" },
+        { "name": "Fomalhaut", "longitude": "3°52′ Pisces", "stage": "Solution (🜄)", "axis": "Water", "keywords": ["Angelic Nature", "Spiritual Aspiration", "Sacred Art"], "magi_linkage": "Cinderella linkage with Neptune", "mythic_pair_affinity": "Neptune (complementary)" },
+        { "name": "Vega", "longitude": "15°19′ Capricorn", "stage": "Fixation (🜁)", "axis": "Earth", "keywords": ["Artistic Genius", "Lyre", "Harmony from Tension"], "magi_linkage": "Enhances Venus in composites", "mythic_pair_affinity": "Apollo (complementary)" },
+        { "name": "Spica", "longitude": "23°51′ Libra", "stage": "Solution (🜄)", "axis": "Air", "keywords": ["Fertility", "Reward", "Ear of Corn"], "magi_linkage": "Supports marriage when with Jupiter", "mythic_pair_affinity": "Ceres (ally)" },
+        { "name": "Arcturus", "longitude": "24°14′ Libra", "stage": "Calcination (🜂)", "axis": "Air", "keywords": ["Guardian", "Justice", "Bear‑keeper"], "magi_linkage": "Protects from Heartbreak", "mythic_pair_affinity": "Jupiter (collaborative)" }
+      ],
+      "asteroids": [
+        { "name": "Ceres", "number": 1, "stage": "Congelation (🜃)", "axis": "Earth", "keywords": ["Nurturing", "Harvest", "Loss and Return"], "magi_linkage": "Cinderella with Chiron", "mythic_pair_affinity": "Vesta (ally)" },
+        { "name": "Pallas", "number": 2, "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Strategic Wisdom", "Pattern Recognition", "Justice"], "magi_linkage": "Supports marriage contracts", "mythic_pair_affinity": "Sophia (parallel)" },
+        { "name": "Juno", "number": 3, "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Commitment", "Partnership", "Relational Contracts"], "magi_linkage": "Anti‑marriage if dominant; lust, affairs", "mythic_pair_affinity": "Amicus (collaborative)" },
+        { "name": "Vesta", "number": 4, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Devotion", "Sacred Focus", "Inner Flame"], "magi_linkage": "Cinderella with Chiron", "mythic_pair_affinity": "Ceres (ally)" },
+        { "name": "Hygeia", "number": 10, "stage": "Solution (🜄)", "axis": "Water", "keywords": ["Health", "Wellness", "Self‑care"], "magi_linkage": "Healing aspect for Cinderella Transits", "mythic_pair_affinity": "Chiron (ally)" },
+        { "name": "Psyche", "number": 16, "stage": "Solution (🜄)", "axis": "Water", "keywords": ["Soulmate Connection", "Deep Love", "Psychic Bond"], "magi_linkage": "Romantic Super Linkage with Venus", "mythic_pair_affinity": "Eros (mythic pair)" },
+        { "name": "Eros", "number": 433, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Passionate Desire", "Creative Attraction", "Erotic Love"], "magi_linkage": "Romantic Super Linkage core", "mythic_pair_affinity": "Psyche (mythic pair)" },
+        { "name": "Lilith", "number": 1181, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Shadow Feminine", "Raw Power", "Rebellion"], "magi_linkage": "Enhances Cinderella with Chiron", "mythic_pair_affinity": "Eris (ally)" },
+        { "name": "Amor", "number": 1221, "stage": "Solution (🜄)", "axis": "Water", "keywords": ["Loving and Being Loved", "Emotional Connection"], "magi_linkage": "Cinderella linkage with Venus", "mythic_pair_affinity": "Aphrodite (parallel)" },
+        { "name": "Aphrodite", "number": 1388, "stage": "Solution (🜄)", "axis": "Water", "keywords": ["Love", "Beauty", "Sensuality"], "magi_linkage": "Romantic Super Linkage core", "mythic_pair_affinity": "Amor (parallel)" },
+        { "name": "Bacchus", "number": 2063, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Hedonism", "Sensuality", "Unbridled Passion"], "magi_linkage": "Enhances Eros", "mythic_pair_affinity": "Dionysus (parallel)" },
+        { "name": "Pan", "number": 4450, "stage": "Nigredo", "axis": "Earth", "keywords": ["Nature", "Wildness", "Primal Instinct"], "magi_linkage": "Enhances Cinderella with Jupiter", "mythic_pair_affinity": "Dionysus (ally)" },
+        { "name": "Mnemnosyne", "number": 57, "stage": "Congelation (🜃)", "axis": "Water", "keywords": ["Memory", "Ancestral Patterns", "Recall"], "magi_linkage": "Karmic indicator", "mythic_pair_affinity": "Saturn (amplifying)" },
+        { "name": "Epimetheus", "number": 1810, "stage": "Nigredo", "axis": "Earth", "keywords": ["Afterthought", "Regret", "Learning Too Late"], "magi_linkage": "Heartbreak Clash with Saturn", "mythic_pair_affinity": "Prometheus (mythic pair)" },
+        { "name": "Prometheus", "number": 1809, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Forethought", "Rebellion", "Stolen Fire"], "magi_linkage": "Cinderella with Jupiter", "mythic_pair_affinity": "Epimetheus (mythic pair)" },
+        { "name": "Sophia", "number": 251, "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Wisdom", "Gnosis", "Holy Insight"], "magi_linkage": "Enhances marriage wisdom", "mythic_pair_affinity": "Pallas (parallel)" },
+        { "name": "Karma", "number": 3811, "stage": "Nigredo", "axis": "Earth", "keywords": ["Deed", "Effect", "Accountability"], "magi_linkage": "Heartbreak Clash with Saturn", "mythic_pair_affinity": "Saturn (amplifying)" },
+        { "name": "Dharma", "number": 2091, "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Right Action", "Duty", "Ethos"], "magi_linkage": "Supports marriage when with Jupiter", "mythic_pair_affinity": "Jupiter (collaborative)" },
+        { "name": "Kairos", "number": 5571, "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Opportune Moment", "Qualitative Time"], "magi_linkage": "Cinderella Transit trigger", "mythic_pair_affinity": "Mercury (complementary)" },
+        { "name": "Chronos", "number": 45822, "stage": "Congelation (🜃)", "axis": "Earth", "keywords": ["Sequential Time", "Aging", "Limitation"], "magi_linkage": "Heartbreak Clash with Saturn", "mythic_pair_affinity": "Saturn (amplifying)" },
+        { "name": "DNA", "number": 55555, "stage": "Fixation (🜁)", "axis": "Earth", "keywords": ["Genetics", "Unique Identity", "Soul Connections"], "magi_linkage": "Karmic indicator; past life ties", "mythic_pair_affinity": "Osiris (ally)" }
+      ],
+      "bindus": [
+        { "name": "red_bindu", "stage": "Calcination (🜂)", "axis": "Fire", "keywords": ["Will", "Desire", "Creative Seed"], "magi_linkage": "Romantic Super Linkage with Mars/Eros", "mythic_pair_affinity": "Mars (ally)" },
+        { "name": "white_bindu", "stage": "Congelation (🜃)", "axis": "Water", "keywords": ["Nectar", "Compassion", "Emotional Depth"], "magi_linkage": "Cinderella with Neptune", "mythic_pair_affinity": "Moon (ally)" },
+        { "name": "black_bindu", "stage": "Nigredo", "axis": "Earth", "keywords": ["Shadow", "Inert Potential", "Seed of Destruction"], "magi_linkage": "Nuclear Clash with Jupiter", "mythic_pair_affinity": "Pluto (ally)" },
+        { "name": "golden_bindu", "stage": "Fixation (🜁)", "axis": "Air", "keywords": ["Integration", "Embodied Wisdom", "Enlightenment"], "magi_linkage": "Romantic Super Linkage with Sun", "mythic_pair_affinity": "Sun (ally)" },
+        { "name": "silver_bindu", "stage": "Solution (🜄)", "axis": "Water", "keywords": ["Fluidity", "Adaptability", "Psychic Receptivity"], "magi_linkage": "Cinderella with Moon", "mythic_pair_affinity": "Neptune (ally)" }
+      ]
+    },
+    "activation_archetypes": [
+      {
+        "name": "The Catalyst",
+        "primary_triggers": ["Eris", "Mars", "Uranus", "red_bindu", "Chiron", "Prometheus"],
+        "alchemical_stages": ["Calcination (🜂)"],
+        "magi_linkage_integration": "Enhances Romantic Super Linkages; activates Cinderella Transits when aspecting Chiron or Venus.",
+        "interpretation": "This person ignites necessary conflict. They force you to claim your will and speak truth, often through disruption. Magi: high potential for soulmate recognition if the aspect includes Chiron and Venus."
+      },
+      {
+        "name": "The Mirror",
+        "primary_triggers": ["Nessus", "Saturn", "Pholus", "black_bindu", "Karma", "Ixion"],
+        "alchemical_stages": ["Nigredo", "Fixation (🜁)"],
+        "magi_linkage_integration": "Heartbreak Clash potential; if aspect includes Juno, reduces marriage chance. If Chiron also involved, can transform into healing.",
+        "interpretation": "They reflect your shadow and boundaries. The relationship becomes a crucible for healing toxic patterns or confronting accountability. Magi: high risk of heartbreak unless balanced by multiple Romantic Super Linkages."
+      },
+      {
+        "name": "The Ocean",
+        "primary_triggers": ["Sedna", "Neptune", "Moon", "white_bindu", "Chariklo", "Salacia"],
+        "alchemical_stages": ["Congelation (🜃)", "Solution (🜄)"],
+        "magi_linkage_integration": "Cinderella Transits; if aspect includes Chiron and Neptune, indicates long‑term romance.",
+        "interpretation": "They open emotional depths you may have frozen. Grief, compassion, and psychic attunement surface. Magi: ideal for soulmate connections when Chiron aspects are present."
+      },
+      {
+        "name": "The Sovereign",
+        "primary_triggers": ["Jupiter", "Sun", "golden_bindu", "Vulkanus", "Regulus", "Varda"],
+        "alchemical_stages": ["Calcination (🜂)", "Fixation (🜁)"],
+        "magi_linkage_integration": "Romantic Super Linkage with Sun, Jupiter; Cinderella Transits when Chiron involved.",
+        "interpretation": "They recognize and match your authority. Together you co‑create legacy, structures, or high‑status endeavors. Magi: highly favorable for marriage, especially if wedding chart has symmetrical geometry."
+      },
+      {
+        "name": "The Weaver",
+        "primary_triggers": ["Mercury", "Juno", "Pallas", "golden_bindu", "Mnemnosyne", "Dharma"],
+        "alchemical_stages": ["Fixation (🜁)"],
+        "magi_linkage_integration": "Supports marriage if Chiron linkages present; reduces Juno‑only linkages.",
+        "interpretation": "They help you weave memory into meaning. Past patterns become conscious tools. The relationship is a narrative repair. Magi: favorable for contracts and long‑term agreements."
+      },
+      {
+        "name": "The Storm",
+        "primary_triggers": ["Typhon", "Gonggong", "Pluto", "black_bindu", "Ixion", "Eris"],
+        "alchemical_stages": ["Nigredo"],
+        "magi_linkage_integration": "Nuclear Clash if Saturn/Jupiter involved; can be transformative if Chiron aspects balance.",
+        "interpretation": "They bring chaos that dismantles old forms. This can feel like crisis, but it clears ground for rebirth. Magi: high tension; may lead to breakup or profound transformation."
+      },
+      {
+        "name": "The Guardian",
+        "primary_triggers": ["Vesta", "Ceres", "Amicus", "Chariklo", "Hylonome"],
+        "alchemical_stages": ["Solution (🜄)", "Fixation (🜁)"],
+        "magi_linkage_integration": "Cinderella Transits with Chiron; protects from Heartbreak.",
+        "interpretation": "They offer steadfast support, often with protective or nurturing qualities. The bond is built on trust and service. Magi: strong indicator of lasting partnership if Juno not dominant."
+      },
+      {
+        "name": "The Muse",
+        "primary_triggers": ["Venus", "Eros", "Aphrodite", "red_bindu", "golden_bindu", "Psyche"],
+        "alchemical_stages": ["Calcination (🜂)"],
+        "magi_linkage_integration": "Romantic Super Linkage core; Cinderella Transits when Chiron aspects.",
+        "interpretation": "They awaken creative and erotic energy. The connection inspires art, beauty, and passionate expression. Magi: highest soulmate potential."
+      }
+    ],
+    "mythic_pairs": {
+      "complementary": [
+        { "pair": ["Chiron", "Chariklo"], "dynamic": "Wound & Grace", "magi_relevance": "Cinderella Transit when aspecting Venus; enhances marriage chances.", "interpretation": "The wound is held by a steady companion. One person’s pain is soothed by the other’s loyalty." },
+        { "pair": ["Prometheus", "Epimetheus"], "dynamic": "Forethought & Afterthought", "magi_relevance": "Heartbreak Clash if Saturn involved; but if Chiron joins, turns into healing.", "interpretation": "One brings vision, the other brings wisdom from experience. Together they create balanced action." },
+        { "pair": ["Sedna", "Salacia"], "dynamic": "Frozen Grief & Calm Depths", "magi_relevance": "Cinderella Transit; long‑term romance potential.", "interpretation": "One carries deep ancestral wound; the other offers containment and peace. A healing of collective trauma." },
+        { "pair": ["Eros", "Psyche"], "dynamic": "Desire & Soul", "magi_relevance": "Romantic Super Linkage; highest marriage indicator.", "interpretation": "Passion meets soul recognition. The relationship is fated for deep union." }
+      ],
+      "opposing": [
+        { "pair": ["Nessus", "Hylonome"], "dynamic": "Poison & Devotion", "magi_relevance": "Juno linkage; reduces marriage chance. Heartbreak Clash if Saturn aspects.", "interpretation": "Toxic patterns may be enacted through self‑sacrifice. The relationship can perpetuate cycles unless consciously broken." },
+        { "pair": ["Ixion", "Jupiter"], "dynamic": "Bound to Wheel & Expansion", "magi_relevance": "Nuclear Clash if square; can be mitigated by Chiron.", "interpretation": "One feels trapped by past mistakes; the other offers freedom. Can represent karma vs. forgiveness." },
+        { "pair": ["Orcus", "Ceres"], "dynamic": "Death & Renewal", "magi_relevance": "Cinderella Transit when Chiron aspects; can indicate fated cycles.", "interpretation": "Transformation through loss and return. Cycles of endings and new growth are intertwined." }
+      ],
+      "alchemical": [
+        { "pair": ["Calcination (🜂)", "Congelation (🜃)"], "dynamic": "Fire & Ice", "magi_relevance": "If Saturn and Chiron involved, Heartbreak Clash; if Venus and Jupiter, Romantic Super Linkage.", "interpretation": "Tension between passion and restraint. Can produce creative pressure or destructive stalemate." },
+        { "pair": ["Solution (🜄)", "Fixation (🜁)"], "dynamic": "Dissolution & Crystallization", "magi_relevance": "Enhances Cinderella Transits if Mercury and Neptune involved.", "interpretation": "Fluid adaptability meets structured thought. Yields practical intuition or rigid confusion." },
+        { "pair": ["Nigredo", "Albedo"], "dynamic": "Death & Rebirth", "magi_relevance": "Pluto and Chiron aspects indicate fated transformation.", "interpretation": "The darkest night before dawn. Essential for transformation." }
+      ]
+    },
+    "chart_types": {
+      "natal": {
+        "methodology": "Alchemical signature based on dominant stage(s) among angular planets, fixed stars, and most aspected alchemical bodies. Mythic thread identified via prominent mythic pairs. Integrated with unified methodology dignity scoring: alchemical bodies receive weight based on essential/accidental dignity."
+      },
+      "synastry": {
+        "methodology": "Activation archetype mapping for each person; mythic pairs between charts; Magi integration: Romantic Super Linkages (RSL) involving alchemical bodies are given highest weight. Cinderella Transits are flagged when Chiron aspects romance planets. Scoring uses relationship scoring rubric with modifiers from alchemical stages."
+      },
+      "transit": {
+        "methodology": "Alchemical weather: group transiting aspects to natal by stage. Cycle Forecast Engine (E4) outputs primary stage and themes. Mythic transits: when transiting body forms mythic pair with natal, highlight as fated window."
+      },
+      "composite": {
+        "methodology": "Shared alchemical signature; composite mythic pairs; Magi: composite RSLs are powerful marriage indicators. Composite stage modifies relationship scoring: +2 to Karmic Indicators if stage Nigredo, +2 to Romantic Super Linkages if stage Calcination."
+      },
+      "solar_return": {
+        "methodology": "Yearly alchemical theme based on solar return Ascendant ruler’s alchemical stage and any prominent fixed stars/TNOs. Mythic activation: if a mythic pair appears in solar return angles, expect that dynamic to manifest."
+      }
+    },
+    "integration_with_unified_methodology": {
+      "dignity_scoring": "Alchemical bodies are assigned dignity scores (domicile, exaltation, etc.) as per the unified methodology. Their prominence in chart strength is weighted accordingly.",
+      "relationship_scoring": "Magi categories (Romantic Super Linkages, Cinderella Linkages, Heartbreak/Nuclear Clashes) are directly integrated into activation archetypes and mythic pairs. Each archetype and pair carries a Magi relevance field that modifies the relationship scoring rubric.",
+      "magi_astrology": "All Magi principles (RSL, Cinderella Transits, Heartbreak Clashes, Juno rule, etc.) are embedded. Bodies with Magi significance (Chiron, Juno, Venus, Saturn, Jupiter, etc.) have magi_linkage fields. Activation archetypes reference Magi conditions for interpretation."
+    }
+  }
+}

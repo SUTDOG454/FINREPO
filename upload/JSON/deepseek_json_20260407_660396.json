@@ -1,0 +1,324 @@
+{
+  "document_title": "Ayanamshas with different precession rates",
+  "source": "Swiss Ephemeris documentation (version 2.09 and later)",
+  "overview": {
+    "problem_statement": "Some Hindu astrologers use ayanamshas based on a special precession rate different from the modern precession algorithm used by the Swiss Ephemeris. This approach only makes sense if the tropical ephemeris used is based on exactly the same precession model.",
+    "core_principle": "Modern ephemerides are generated relative to the sidereal reference frame ICRF (close to mean equinox on 1 Jan 2000, 12:00 TT). These sidereal 'raw' ephemerides are transformed into tropical ephemerides using a precession model. Different precession models yield slightly different tropical positions and ayanamsha values, but sidereal positions remain nearly constant if the ayanamsha is adjusted appropriately.",
+    "key_takeaway": "The ayanamsha is not an absolute value; it is only the difference between tropical and sidereal ephemerides. Changing the precession model changes both tropical positions and ayanamsha, but sidereal positions can be kept unchanged by applying a constant offset to the ayanamsha."
+  },
+  "precession_models": {
+    "Newcomb_1895": {
+      "description": "Older precession model by Simon Newcomb (1895). Used historically for many ayanamsha definitions.",
+      "status": "Obsolete for modern ephemerides"
+    },
+    "IAU_1976": {
+      "description": "Lieske model (1976). Still used by JPL Horizons for some purposes.",
+      "status": "Still in use but superseded"
+    },
+    "IAU_2006": {
+      "description": "Capitaine model (2006). Current IAU standard.",
+      "status": "Modern standard"
+    },
+    "Vondrak_2011": {
+      "description": "Precession model used by Swiss Ephemeris. Particularly good for very-long-term ephemerides.",
+      "status": "Current Swiss Ephemeris default"
+    }
+  },
+  "calculations_and_formulas": {
+    "fundamental_relation": {
+      "description": "The fundamental relation between tropical longitude, sidereal longitude, and ayanamsha.",
+      "formula": "sidereal_longitude = tropical_longitude - ayanamsha",
+      "alternative": "ayanamsha = tropical_longitude - sidereal_longitude",
+      "note": "All quantities are measured in degrees, arcminutes, arcseconds, or decimal degrees. Ayanamsha is usually positive in modern epochs (tropical ahead of sidereal)."
+    },
+    "precession_differences": {
+      "description": "When using two different precession models (e.g., Vondrák V and Newcomb N), the differences in tropical longitude, ayanamsha, and sidereal longitude are related.",
+      "formulas": {
+        "diff_tropical": "Δλ_trop(T) = λ_trop,V(T) - λ_trop,N(T)",
+        "diff_ayanamsha": "ΔA(T) = A_V(T) - A_N(T)",
+        "diff_sidereal": "Δλ_sid(T) = λ_sid,V(T) - λ_sid,N(T) = Δλ_trop(T) - ΔA(T)",
+        "observed_constancy": "Δλ_sid(T) ≈ constant (C) for a given ayanamsha definition when the zero point is fixed in one model."
+      },
+      "derivation": "From sidereal = tropical - ayanamsha, it follows that (tropical_V - ayanamsha_V) - (tropical_N - ayanamsha_N) = (tropical_V - tropical_N) - (ayanamsha_V - ayanamsha_N) = Δtropical - Δayanamsha = Δsidereal. The table shows Δsidereal remains nearly constant (≈ 17.65 arcsec) for the Krishnamurti zero-date definition."
+    },
+    "constant_offset_method": {
+      "description": "To keep sidereal positions unchanged when switching from an old precession model (e.g., Newcomb) to a new model (Vondrák), the ayanamsha must be adjusted by a constant offset equal to the difference in tropical longitude at the reference epoch (or the difference in ayanamsha values at any epoch).",
+      "formula": "A_new(T) = A_old(T) + ΔA_const",
+      "where": "ΔA_const = λ_trop,new(T0) - λ_trop,old(T0)   (if sidereal is fixed at T0)",
+      "alternative": "ΔA_const = A_old(T0) - A_new(T0)   (if zero ayanamsha date is fixed in old model)",
+      "result": "After correction, λ_sid,new(T) = λ_sid,old(T) for all T.",
+      "example_offset": "For the ayanamsha with zero date at equinox 291 CE (Krishnamurti), the constant offset from Newcomb to Vondrák is 17.650216 arcseconds. That is, A_V(T) = A_N(T) + 17.650216\"."
+    },
+    "precession_model_difference_approximation": {
+      "description": "The difference in tropical longitude between two precession models can be approximated by integrating the difference in precession rates over time.",
+      "formula_general": "Δλ_trop(T) = ∫_{T0}^{T} (p_new(t) - p_old(t)) dt",
+      "where": "p(t) is the precession rate (in arcsec per year) at time t.",
+      "note": "For the Newcomb vs. Vondrák models, the difference is not constant but varies slowly. The table values for Δλ_trop show this variation (e.g., 81.65\" at -3000, 0.000011\" at 2000)."
+    },
+    "ayanamsha_correction_for_specific_ayanamshas": {
+      "description": "For ayanamshas defined with an arbitrary value at an arbitrary epoch using an old precession model, a constant correction is applied in Swiss Ephemeris v2.09+ to keep sidereal positions consistent with the Vondrák model.",
+      "formula": "A_corrected(T) = A_old_algorithm(T) + C",
+      "where": "C is the correction constant (in arcseconds). Negative means subtract from old value.",
+      "correction_derivation": "C = λ_trop,V(T_ref) - λ_trop,old(T_ref)   where T_ref is the epoch at which the old ayanamsha definition was anchored (e.g., the zero ayanamsha date or the reference year for the arbitrary value).",
+      "table_of_corrections": [
+        { "ayanamsha": "Fagan-Bradley", "C_arcsec": 0.41256, "old_model": "Newcomb", "reference_epoch": "unknown (typically ~221 CE or 1 Jan 1950)" },
+        { "ayanamsha": "Lahiri (IAE style)", "C_arcsec": -0.13036, "old_model": "IAU 1976", "reference_epoch": "23 March 1956 (or 1 Jan 1950?)" },
+        { "ayanamsha": "Raman", "C_arcsec": 0.82800, "old_model": "Newcomb", "reference_epoch": "unknown" },
+        { "ayanamsha": "Krishnamurti", "C_arcsec": 0.82800, "old_model": "Newcomb", "reference_epoch": "equinox 291 CE" },
+        { "ayanamsha": "Lahiri (1967)", "C_arcsec": 0.82800, "old_model": "Newcomb", "reference_epoch": "unknown" }
+      ],
+      "note_on_krishnamurti": "The correction of 0.828\" for Krishnamurti is different from the 17.65\" offset mentioned earlier. Explanation: The 17.65\" offset is the difference between Newcomb and Vondrák at the zero ayanamsha date (291 CE). However, the Swiss Ephemeris implementation of Krishnamurti ayanamsha originally used Newcomb precession and had a specific value at J2000. To keep the sidereal positions unchanged while switching to Vondrák, the correction is not 17.65\" but 0.828\". This suggests that the reference epoch for the correction is not the zero date but some other epoch (likely J2000 or the epoch of the ayanamsha definition in the literature). The 17.65\" is a model difference at 291 CE; the 0.828\" is the difference at the effective anchoring epoch after considering the precession accumulated between 291 CE and J2000."
+    },
+    "example_calculation_using_formulas": {
+      "description": "Reproducing the table values for year -1000 using the constant offset method.",
+      "given": {
+        "T0": "equinox 291 CE (Julian calendar, 6:03 TT)",
+        "offset_constant": 17.650216,
+        "diff_sid_long_Sun_arcsec": "≈ 17.650216 - ε, where ε is very small"
+      },
+      "calculation": {
+        "for_year_minus_1000": {
+          "diff_trop_long_Sun_arcsec": 42.521677,
+          "diff_ayanamsha_arcsec": 24.875658,
+          "diff_sid_long_Sun_arcsec": 17.646019,
+          "expected_if_constant": 17.650216,
+          "residual": -0.004197,
+          "explanation": "The small residual (-0.0042\") arises because the sidereal longitude difference is not perfectly constant over 4000 years due to higher-order terms in precession models. The constant offset method is an approximation; exact equality would require a time-dependent correction."
+        }
+      }
+    },
+    "sidereal_unchanged_condition": {
+      "description": "For sidereal positions to remain identical after changing precession models, the ayanamsha must satisfy: A_new(T) = A_old(T) + (λ_trop,new(T) - λ_trop,old(T)). Since λ_trop,new(T) - λ_trop,old(T) is not constant, the required correction is time-dependent. However, the table shows that this difference is nearly constant (variation <0.02\" over 7000 years), so a constant offset is a good approximation.",
+      "exact_formula": "A_new(T) = A_old(T) + f(T), where f(T) = λ_trop,new(T) - λ_trop,old(T)",
+      "approximation": "f(T) ≈ C (constant) within ±0.02\" over historical epochs.",
+      "consequence": "Using a constant offset introduces a small error in sidereal positions (<0.02\") over millennia, which is negligible for most astrological purposes."
+    },
+    "true_chitra_paksha_calculation": {
+      "description": "For ayanamshas based on a fixed star (e.g., Chitra = Spica), the ayanamsha is defined as the tropical longitude of the star minus its sidereal longitude (usually 0° for Chitra Paksha).",
+      "formula": "A(T) = λ_trop_star(T) - λ_sid_star",
+      "where": "λ_sid_star is fixed (e.g., 0° for Chitra Paksha, or 180° for some definitions).",
+      "precession_independence": "When precession model changes, both λ_trop_star(T) and the calculated ayanamsha change in such a way that the sidereal longitude of the star remains constant. Thus, no additional correction is needed.",
+      "example": "For True Chitra Paksha, λ_sid_star = 0° (Chitra at 0° sidereal Libra). Then A(T) = λ_trop_Spica(T). The sidereal longitude of any other planet = tropical_longitude - A(T). This automatically keeps sidereal positions of all objects consistent with the fixed star."
+    },
+    "lahiri_1980_calculation": {
+      "description": "Lahiri's own definition (1980 preface) sets zero ayanamsha when the mean Sun is on the vernal equinox in the year 285 CE. This is an astronomical event, not an arbitrary value.",
+      "calculation_method": "Find the exact time T0 when λ_trop_mean_Sun(T0) = 0° (or 0° Aries). Then define A(T) = λ_trop_mean_Sun(T) - λ_sid_mean_Sun(T) with the condition that λ_sid_mean_Sun(T0) = 0°. This fixes the sidereal ephemeris at T0. When precession model changes, T0 changes slightly, and the entire sidereal ephemeris shifts slightly. No constant offset is applied; the zero date is recomputed.",
+      "formula": "Compute T0 such that λ_trop_mean_Sun_new_model(T0) = 0°. Then for any T, A_new(T) = λ_trop_mean_Sun_new_model(T) - λ_sid_mean_Sun_new_model(T), with λ_sid_mean_Sun_new_model(T0)=0°. This yields λ_sid_mean_Sun_new_model(T) = λ_trop_mean_Sun_new_model(T) - A_new(T)."
+    }
+  },
+  "example_analysis": {
+    "description": "Ayanamsha with zero date on the equinox of year 291 CE (21 March Julian, 6:03 TT). This corresponds to the Krishnamurti/Senthilathiban ayanamsha initial date.",
+    "constant_offset_arcsec": 17.650216,
+    "table_differences": {
+      "title": "Differences between precession models Vondrák (V) and Newcomb (N) over time",
+      "columns": [
+        { "name": "Year", "description": "Astronomical year (0 = 1 BC, negative = BC)" },
+        { "name": "diff_trop_long_Sun_arcsec", "description": "Difference in tropical longitude of the Sun (Vondrák minus Newcomb) in arcseconds" },
+        { "name": "diff_ayanamsha_arcsec", "description": "Difference in ayanamsha value (Vondrák minus Newcomb) in arcseconds" },
+        { "name": "diff_sid_long_Sun_arcsec", "description": "Difference in sidereal longitude of the Sun (Vondrák minus Newcomb) in arcseconds" },
+        { "name": "minus_constant_arcsec", "description": "Diff_sid_long_Sun minus 17.650216 (shows near-constant offset)" }
+      ],
+      "rows": [
+        { "Year": -3000, "diff_trop_long_Sun_arcsec": 81.648098, "diff_ayanamsha_arcsec": 64.059809, "diff_sid_long_Sun_arcsec": 17.588289, "minus_constant_arcsec": -0.061927 },
+        { "Year": -2500, "diff_trop_long_Sun_arcsec": 77.891205, "diff_ayanamsha_arcsec": 60.280286, "diff_sid_long_Sun_arcsec": 17.610918, "minus_constant_arcsec": -0.039297 },
+        { "Year": -2000, "diff_trop_long_Sun_arcsec": 67.756729, "diff_ayanamsha_arcsec": 50.128935, "diff_sid_long_Sun_arcsec": 17.627794, "minus_constant_arcsec": -0.022422 },
+        { "Year": -1500, "diff_trop_long_Sun_arcsec": 55.131415, "diff_ayanamsha_arcsec": 37.492205, "diff_sid_long_Sun_arcsec": 17.639210, "minus_constant_arcsec": -0.011006 },
+        { "Year": -1000, "diff_trop_long_Sun_arcsec": 42.521677, "diff_ayanamsha_arcsec": 24.875658, "diff_sid_long_Sun_arcsec": 17.646019, "minus_constant_arcsec": -0.004197 },
+        { "Year": -500, "diff_trop_long_Sun_arcsec": 31.328666, "diff_ayanamsha_arcsec": 13.679394, "diff_sid_long_Sun_arcsec": 17.649271, "minus_constant_arcsec": -0.000944 },
+        { "Year": 0, "diff_trop_long_Sun_arcsec": 22.109197, "diff_ayanamsha_arcsec": 4.458959, "diff_sid_long_Sun_arcsec": 17.650238, "minus_constant_arcsec": 0.000022 },
+        { "Year": 291, "diff_trop_long_Sun_arcsec": 17.650216, "diff_ayanamsha_arcsec": 0.000000, "diff_sid_long_Sun_arcsec": 17.650216, "minus_constant_arcsec": 0.000000 },
+        { "Year": 500, "diff_trop_long_Sun_arcsec": 14.821773, "diff_ayanamsha_arcsec": -2.828337, "diff_sid_long_Sun_arcsec": 17.650110, "minus_constant_arcsec": -0.000106 },
+        { "Year": 1000, "diff_trop_long_Sun_arcsec": 9.060393, "diff_ayanamsha_arcsec": -8.589402, "diff_sid_long_Sun_arcsec": 17.649795, "minus_constant_arcsec": -0.000421 },
+        { "Year": 1500, "diff_trop_long_Sun_arcsec": 4.277578, "diff_ayanamsha_arcsec": -13.372189, "diff_sid_long_Sun_arcsec": 17.649767, "minus_constant_arcsec": -0.000449 },
+        { "Year": 1700, "diff_trop_long_Sun_arcsec": 2.525093, "diff_ayanamsha_arcsec": -15.124766, "diff_sid_long_Sun_arcsec": 17.649859, "minus_constant_arcsec": -0.000357 },
+        { "Year": 1800, "diff_trop_long_Sun_arcsec": 1.671280, "diff_ayanamsha_arcsec": -15.978645, "diff_sid_long_Sun_arcsec": 17.649925, "minus_constant_arcsec": -0.000291 },
+        { "Year": 1900, "diff_trop_long_Sun_arcsec": 0.829937, "diff_ayanamsha_arcsec": -16.820066, "diff_sid_long_Sun_arcsec": 17.650003, "minus_constant_arcsec": -0.000213 },
+        { "Year": 2000, "diff_trop_long_Sun_arcsec": 0.000011, "diff_ayanamsha_arcsec": -17.650081, "diff_sid_long_Sun_arcsec": 17.650093, "minus_constant_arcsec": -0.000123 },
+        { "Year": 2100, "diff_trop_long_Sun_arcsec": -0.818850, "diff_ayanamsha_arcsec": -18.469044, "diff_sid_long_Sun_arcsec": 17.650194, "minus_constant_arcsec": -0.000022 },
+        { "Year": 2200, "diff_trop_long_Sun_arcsec": -1.626143, "diff_ayanamsha_arcsec": -19.276451, "diff_sid_long_Sun_arcsec": 17.650307, "minus_constant_arcsec": 0.000091 },
+        { "Year": 2300, "diff_trop_long_Sun_arcsec": -2.420577, "diff_ayanamsha_arcsec": -20.071012, "diff_sid_long_Sun_arcsec": 17.650435, "minus_constant_arcsec": 0.000219 },
+        { "Year": 2400, "diff_trop_long_Sun_arcsec": -3.199913, "diff_ayanamsha_arcsec": -20.850493, "diff_sid_long_Sun_arcsec": 17.650580, "minus_constant_arcsec": 0.000364 },
+        { "Year": 2500, "diff_trop_long_Sun_arcsec": -3.960945, "diff_ayanamsha_arcsec": -21.611692, "diff_sid_long_Sun_arcsec": 17.650747, "minus_constant_arcsec": 0.000531 },
+        { "Year": 3000, "diff_trop_long_Sun_arcsec": -7.300452, "diff_ayanamsha_arcsec": -24.952670, "diff_sid_long_Sun_arcsec": 17.652218, "minus_constant_arcsec": 0.002002 },
+        { "Year": 3500, "diff_trop_long_Sun_arcsec": -9.010479, "diff_ayanamsha_arcsec": -26.666760, "diff_sid_long_Sun_arcsec": 17.656281, "minus_constant_arcsec": 0.006065 },
+        { "Year": 4000, "diff_trop_long_Sun_arcsec": -7.165941, "diff_ayanamsha_arcsec": -24.832623, "diff_sid_long_Sun_arcsec": 17.666682, "minus_constant_arcsec": 0.016466 }
+      ],
+      "observation": "The difference in sidereal longitude remains nearly constant (around 17.65 arcsec) across all years, while tropical longitude and ayanamsha differences vary significantly. This demonstrates that sidereal positions are stable across precession models if the ayanamsha is offset appropriately."
+    },
+    "comparison_table": {
+      "title": "Comparison of tropical and sidereal Sun positions using Vondrák (V) and Newcomb (N) precession",
+      "columns": [
+        "epoch",
+        "tropical_Sun_V",
+        "tropical_Sun_N",
+        "sidereal_Sun_V",
+        "sidereal_Sun_N",
+        "ayanamsha_V",
+        "ayanamsha_N"
+      ],
+      "rows": [
+        {
+          "epoch": "-1000",
+          "tropical_Sun_V": "271°14'15.75001\"",
+          "tropical_Sun_N": "271°14'58.27229\"",
+          "sidereal_Sun_V": "289°05'52.63883\"",
+          "sidereal_Sun_N": "289°05'52.63457\"",
+          "ayanamsha_V": "342°08'23.11118\"",
+          "ayanamsha_N": "342°09'05.63773\""
+        },
+        {
+          "epoch": "eq291",
+          "tropical_Sun_V": "359°59'42.34978\"",
+          "tropical_Sun_N": "0°00'00.00000\"",
+          "sidereal_Sun_V": "0°00'00.00000\"",
+          "sidereal_Sun_N": "0°00'00.00000\"",
+          "ayanamsha_V": "359°59'42.34978\"",
+          "ayanamsha_N": "0°00'00.00000\""
+        },
+        {
+          "epoch": "1900",
+          "tropical_Sun_V": "280°08'54.75103\"",
+          "tropical_Sun_N": "280°08'55.58096\"",
+          "sidereal_Sun_V": "257°46'10.69049\"",
+          "sidereal_Sun_N": "257°46'10.69027\"",
+          "ayanamsha_V": "22°22'44.06054\"",
+          "ayanamsha_N": "22°22'44.89070\""
+        },
+        {
+          "epoch": "2000",
+          "tropical_Sun_V": "279°51'44.39186\"",
+          "tropical_Sun_N": "279°51'44.39187\"",
+          "sidereal_Sun_V": "256°05'12.79708\"",
+          "sidereal_Sun_N": "256°05'12.79695\"",
+          "ayanamsha_V": "23°46'31.59478\"",
+          "ayanamsha_N": "23°46'31.59492\""
+        }
+      ],
+      "observation": "Tropical positions and ayanamshas differ except at the initial epoch of JPL ephemeris (1 Jan 2000) where they coincide. Sidereal positions are practically identical (within 0.00013 arcsec) regardless of precession model."
+    }
+  },
+  "implications_for_sidereal_astrology": {
+    "common_misconception": "Sidereal astrologers often ask which ayanamsha (Lahiri, Krishnamurti, etc.) is 'correct', believing that the ayanamsha can be defined by a fixed value at some initial epoch. This is incorrect because the start value and the value on any other date depend on the precession model inherent in the tropical ephemeris used.",
+    "practical_advice": "When comparing ayanamsha values from different sources, one must know which precession model was used for the tropical ephemeris. Values from older literature based on Newcomb or IAU 1976 precession will differ from Swiss Ephemeris values, even for the same named ayanamsha."
+  },
+  "correction_method_in_swiss_ephemeris_v2_09": {
+    "description": "For ayanamshas that were defined using an older precession model (Newcomb or IAU 1976) and where the definition is based on an arbitrary value at an arbitrary epoch (not tied to a real astronomical object), a constant correction is applied to keep sidereal positions unchanged while using the modern Vondrák 2011 precession model.",
+    "corrections_applied": [
+      {
+        "ayanamsha_name": "Fagan-Bradley",
+        "correction_arcsec": 0.41256,
+        "original_precession_model": "Newcomb",
+        "reason": "Definition based on arbitrary epoch with Newcomb precession"
+      },
+      {
+        "ayanamsha_name": "Lahiri (IAE style)",
+        "correction_arcsec": -0.13036,
+        "original_precession_model": "IAU 1976",
+        "reason": "Definition based on arbitrary value at arbitrary epoch (Indian Astronomical Ephemeris style)"
+      },
+      {
+        "ayanamsha_name": "Raman",
+        "correction_arcsec": 0.82800,
+        "original_precession_model": "Newcomb",
+        "reason": "Definition based on arbitrary epoch with Newcomb precession"
+      },
+      {
+        "ayanamsha_name": "Krishnamurti",
+        "correction_arcsec": 0.82800,
+        "original_precession_model": "Newcomb",
+        "reason": "Definition based on arbitrary epoch with Newcomb precession"
+      },
+      {
+        "ayanamsha_name": "Lahiri (1967)",
+        "correction_arcsec": 0.82800,
+        "original_precession_model": "Newcomb",
+        "reason": "Definition based on arbitrary epoch with Newcomb precession"
+      }
+    ],
+    "note_on_other_ayanamshas": {
+      "no_correction_needed": [
+        {
+          "name": "True Chitra Paksha ayanamsha",
+          "reason": "Based on the real position of the fixed star Chitra (Spica). Updating precession model has practically no impact on sidereal positions or ayanamsha because the star's position is directly observed."
+        },
+        {
+          "name": "Lahiri ayanamsha (as defined by Lahiri himself in 1980 edition preface)",
+          "reason": "Zero ayanamsha defined as mean Sun on the equinox in year 285. This is an astronomical event; the zero date will be corrected when precession model updates, but no constant offset is applied. Some impact on sidereal positions is unavoidable but minimal."
+        }
+      ],
+      "correction_required_for": [
+        {
+          "name": "Lahiri ayanamsha (as used by Indian Astronomical Ephemeris)",
+          "reason": "Definition is not based on an astronomical object or event but on an arbitrary value at an arbitrary epoch, based on precession model IAU 1976. A small correction is required to provide identical sidereal positions while using Vondrák 2011."
+        }
+      ]
+    }
+  },
+  "summary_of_ayanamsha_handling": {
+    "table": [
+      {
+        "ayanamsha": "Fagan-Bradley",
+        "requires_correction": true,
+        "correction_arcsec": 0.41256,
+        "original_model": "Newcomb",
+        "current_model": "Vondrák 2011",
+        "sidereal_positions_unchanged": true
+      },
+      {
+        "ayanamsha": "Lahiri (IAE style)",
+        "requires_correction": true,
+        "correction_arcsec": -0.13036,
+        "original_model": "IAU 1976",
+        "current_model": "Vondrák 2011",
+        "sidereal_positions_unchanged": true
+      },
+      {
+        "ayanamsha": "Raman",
+        "requires_correction": true,
+        "correction_arcsec": 0.82800,
+        "original_model": "Newcomb",
+        "current_model": "Vondrák 2011",
+        "sidereal_positions_unchanged": true
+      },
+      {
+        "ayanamsha": "Krishnamurti",
+        "requires_correction": true,
+        "correction_arcsec": 0.82800,
+        "original_model": "Newcomb",
+        "current_model": "Vondrák 2011",
+        "sidereal_positions_unchanged": true
+      },
+      {
+        "ayanamsha": "Lahiri (1967)",
+        "requires_correction": true,
+        "correction_arcsec": 0.82800,
+        "original_model": "Newcomb",
+        "current_model": "Vondrák 2011",
+        "sidereal_positions_unchanged": true
+      },
+      {
+        "ayanamsha": "Lahiri (1980 definition, mean Sun on equinox 285)",
+        "requires_correction": false,
+        "correction_arcsec": null,
+        "original_model": "varies",
+        "current_model": "Vondrák 2011",
+        "sidereal_positions_unchanged": false,
+        "note": "Zero date is recalculated with new precession; sidereal positions may change slightly"
+      },
+      {
+        "ayanamsha": "True Chitra Paksha",
+        "requires_correction": false,
+        "correction_arcsec": null,
+        "original_model": "N/A (star-based)",
+        "current_model": "Vondrák 2011",
+        "sidereal_positions_unchanged": true,
+        "note": "Based on actual star position; precession model has negligible effect"
+      }
+    ]
+  },
+  "final_conclusion": {
+    "for_developers": "Swiss Ephemeris from version 2.09 handles ayanamsha corrections automatically. Users should not worry about precession models but should be aware that values may differ from older literature.",
+    "for_astrologers": "Do not compare ayanamsha values across different ephemeris sources without understanding the underlying precession model. The 'correct' ayanamsha is a matter of definition and consistency, not an absolute astronomical constant.",
+    "for_historians": "Older ayanamsha values were computed using Newcomb or IAU 1976 precession. To obtain equivalent sidereal positions with modern ephemerides, apply the corrections listed above."
+  }
+}

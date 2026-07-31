@@ -1,0 +1,165 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"aspects": {
+			"type": "object",
+			"properties": {
+				"harmonic": {
+					"type": "array",
+					"items": {
+						"oneOf": [
+							{
+								"type": "object",
+								"properties": {
+									"angle": {
+										"type": [ "integer", "number" ]
+									},
+									"detailed_meaning": {
+										"type": "string"
+									},
+									"keywords": {
+										"type": "array",
+										"items": {
+											"oneOf": [ { "type": "string" } ]
+										}
+									},
+									"name": {
+										"type": "string"
+									}
+								}
+							}
+						]
+					}
+				},
+				"major": {
+					"type": "array",
+					"items": {
+						"oneOf": [
+							{
+								"type": "object",
+								"properties": {
+									"angle": {
+										"type": "integer"
+									},
+									"detailed_meaning": {
+										"type": "string"
+									},
+									"keywords": {
+										"type": "array",
+										"items": {
+											"oneOf": [ { "type": "string" } ]
+										}
+									},
+									"name": {
+										"type": "string"
+									},
+									"nature": {
+										"type": "string"
+									}
+								}
+							}
+						]
+					}
+				},
+				"minor": {
+					"type": "array",
+					"items": {
+						"oneOf": [
+							{
+								"type": "object",
+								"properties": {
+									"angle": {
+										"type": "integer"
+									},
+									"detailed_meaning": {
+										"type": "string"
+									},
+									"keywords": {
+										"type": "array",
+										"items": {
+											"oneOf": [ { "type": "string" } ]
+										}
+									},
+									"name": {
+										"type": "string"
+									},
+									"nature": {
+										"type": "string"
+									}
+								}
+							}
+						]
+					}
+				}
+			}
+		},
+		"houses": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"detailed_meaning": {
+								"type": "string"
+							},
+							"keywords": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "string" } ]
+								}
+							},
+							"name": {
+								"type": "string"
+							},
+							"natural_ruler": {
+								"type": "string"
+							},
+							"number": {
+								"type": "integer"
+							}
+						}
+					}
+				]
+			}
+		},
+		"signs": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"detailed_meaning": {
+								"type": "string"
+							},
+							"element": {
+								"type": "string"
+							},
+							"keywords": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "string" } ]
+								}
+							},
+							"modality": {
+								"type": "string"
+							},
+							"name": {
+								"type": "string"
+							},
+							"rulers": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "string" } ]
+								}
+							}
+						}
+					}
+				]
+			}
+		}
+	}
+}

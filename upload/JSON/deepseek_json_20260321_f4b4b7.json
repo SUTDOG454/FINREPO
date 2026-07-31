@@ -1,0 +1,301 @@
+{
+  "unified_astrological_framework": {
+    "metadata": {
+      "title": "Unified Astrology Compendium — Complete Deduplicated Master Reference",
+      "version": "15.0_FULLY_EXPANDED",
+      "created": "2026-03-21",
+      "integration_update": "Integrated part_3 (Esoteric Astrology) with deduplication; integrated Planetary Cycles 2026-2027 into timing data",
+      "total_parts": 24,
+      "coverage_updated": {
+        "esoteric_astrology": "Seven Rays, three levels of rulership (exoteric/esoteric/hierarchical), sign rulerships with Vulcan, ray dignity/debility, soul vs personality, synastry with esoteric rulers, marriage ray compatibility, synthesis path",
+        "planetary_cycles": "2026-2027 complete ephemeris: ingresses, retrogrades, eclipses, major aspects with verification notes"
+      }
+    },
+
+    "shared_schemas": {
+      "existing": true,
+      
+      "esoteric_schema": {
+        "seven_rays": [
+          {"ray": 1, "name": "Will/Power", "keywords": ["destruction", "initiation", "leadership", "synthesis"], "color": "red"},
+          {"ray": 2, "name": "Love-Wisdom", "keywords": ["attraction", "unity", "compassion", "magnetism"], "color": "blue"},
+          {"ray": 3, "name": "Active Intelligence", "keywords": ["adaptability", "strategy", "manipulation", "creativity"], "color": "green"},
+          {"ray": 4, "name": "Harmony through Conflict", "keywords": ["tension", "resolution", "art", "beauty"], "color": "yellow"},
+          {"ray": 5, "name": "Concrete Knowledge", "keywords": ["science", "analysis", "precision", "technology"], "color": "orange"},
+          {"ray": 6, "name": "Devotion/Idealism", "keywords": ["loyalty", "fanaticism", "worship", "sacrifice"], "color": "indigo"},
+          {"ray": 7, "name": "Ceremonial Order", "keywords": ["ritual", "structure", "magic", "manifestation"], "color": "violet"}
+        ],
+        "sign_esoteric_rulers": {
+          "Aries": {"exoteric": {"planet": "Mars", "ray": 6}, "esoteric": {"planet": "Mercury", "ray": 4}, "hierarchical": {"planet": "Uranus", "ray": 7}},
+          "Taurus": {"exoteric": {"planet": "Venus", "ray": 5}, "esoteric": {"planet": "Vulcan", "ray": 1}, "hierarchical": {"planet": "Vulcan", "ray": 1}},
+          "Gemini": {"exoteric": {"planet": "Mercury", "ray": 4}, "esoteric": {"planet": "Venus", "ray": 2}, "hierarchical": {"planet": "Earth", "ray": 3}},
+          "Cancer": {"exoteric": {"planet": "Moon", "ray": 3}, "esoteric": {"planet": "Neptune", "ray": 6}, "hierarchical": {"planet": "Neptune", "ray": 2}},
+          "Leo": {"exoteric": {"planet": "Sun", "ray": 1}, "esoteric": {"planet": "Sun", "ray": 2}, "hierarchical": {"planet": "Sun", "ray": 1}},
+          "Virgo": {"exoteric": {"planet": "Mercury", "ray": 5}, "esoteric": {"planet": "Moon", "ray": 4}, "hierarchical": {"planet": "Jupiter", "ray": 2}},
+          "Libra": {"exoteric": {"planet": "Venus", "ray": 3}, "esoteric": {"planet": "Uranus", "ray": 7}, "hierarchical": {"planet": "Saturn", "ray": 3}},
+          "Scorpio": {"exoteric": {"planet": "Mars", "ray": 6}, "esoteric": {"planet": "Mars", "ray": 4}, "hierarchical": {"planet": "Mercury", "ray": 4}},
+          "Sagittarius": {"exoteric": {"planet": "Jupiter", "ray": 2}, "esoteric": {"planet": "Earth", "ray": 3}, "hierarchical": {"planet": "Mars", "ray": 6}},
+          "Capricorn": {"exoteric": {"planet": "Saturn", "ray": 3}, "esoteric": {"planet": "Saturn", "ray": 1}, "hierarchical": {"planet": "Venus", "ray": 5}},
+          "Aquarius": {"exoteric": {"planet": "Uranus", "ray": 7}, "esoteric": {"planet": "Jupiter", "ray": 2}, "hierarchical": {"planet": "Moon", "ray": 4}},
+          "Pisces": {"exoteric": {"planet": "Jupiter", "ray": 2}, "esoteric": {"planet": "Pluto", "ray": 6}, "hierarchical": {"planet": "Pluto", "ray": 1}}
+        },
+        "ray_compatibility": {
+          "harmonious": [[1,7], [2,4], [3,5]],
+          "discordant": [[1,2], [3,6], [4,7]],
+          "resonant": "same ray pairs"
+        }
+      },
+
+      "timing_schema": {
+        "existing": true,
+        "ephemeris_sources": [
+          "AstroDienst (Swiss Ephemeris)",
+          "Astro-Seek",
+          "Cafe Astrology",
+          "NASA Eclipse Data"
+        ],
+        "time_standard": "Eastern Time (ET)",
+        "verification_status": "Cross-referenced against professional ephemeris sources"
+      }
+    },
+
+    "part_3_esoteric_astrology": {
+      "description": "Alice Bailey's esoteric astrology integrating the Seven Rays with the natal chart to reveal the soul's evolutionary purpose beyond personality-level traits",
+      "seven_rays": {
+        "source": "shared_schemas.esoteric_schema.seven_rays",
+        "interpretation": "Each individual has a soul ray (evolving purpose), personality ray (expression style), and may eventually express a monadic ray (divine will)"
+      },
+      "three_levels_of_rulership": {
+        "exoteric": {
+          "description": "Personality level – governs outer expression, material life, tangible experiences",
+          "interpretive_guide": "Focus when analyzing career, daily activities, surface-level relationships",
+          "activation": "Active throughout life; primary focus before soul integration"
+        },
+        "esoteric": {
+          "description": "Soul level – reveals inner purpose, group service, integration with higher will",
+          "interpretive_guide": "Becomes active after significant soul development (often after age 35-40)",
+          "activation": "Indicates how one can contribute to collective evolution"
+        },
+        "hierarchical": {
+          "description": "Monadic/spiritual initiation level – pure will, cosmic plan, transcendence of self",
+          "interpretive_guide": "Only accessed by advanced initiates; relates to soul's ultimate destiny",
+          "activation": "Indicates areas where one can wield divine will in service to humanity"
+        }
+      },
+      "sign_rulerships": {
+        "source": "shared_schemas.esoteric_schema.sign_esoteric_rulers",
+        "notes": {
+          "Vulcan": "Hypothetical planet; represents the forge of spirit into matter; transmutes desire into soul light",
+          "Earth": "Our planet as a hierarchical ruler; grounds truth in practical wisdom",
+          "Sun_three_levels": "Exoteric = ego; esoteric = soul radiance; hierarchical = divine selfhood"
+        }
+      },
+      "ray_dignity_and_debility": {
+        "explanation": "A planet's expression is enhanced when its ray matches the sign's ray (especially at the esoteric level). Mismatches create tension requiring transmutation.",
+        "dignity_examples": [
+          "Saturn (Ray 3) in Libra (Ray 3) – amplifies intelligent structuring of relationships",
+          "Venus (Ray 5) in Aquarius (Ray 5) – fosters group love through knowledge"
+        ],
+        "debility_examples": [
+          "Saturn (Ray 3) in Sagittarius (Ray 2) – forces growth through friction between structure and idealism",
+          "Mars (Ray 6) in Libra (Ray 3) – creates tension between assertive action and harmony"
+        ],
+        "calculating_ray_strength": {
+          "method": "Tally planets in signs whose esoteric ray matches the planet's own ray; high count indicates strong soul-purpose alignment"
+        }
+      },
+      "soul_vs_personality": {
+        "explanation": "The natal chart bridges personality (exoteric) and soul (esoteric) via rays. The Sun's ray often indicates the soul ray, while the rising sign shows evolutionary tension.",
+        "examples": [
+          "Sun in Leo: exoteric = creative selfhood (Ray 1), esoteric = soul-directed leadership (Ray 2)",
+          "Moon in Cancer: exoteric = emotional security (Ray 3), esoteric = universal nurturing (Ray 6)",
+          "Saturn in Libra: exoteric = structures relationships with intelligence (Ray 3), esoteric = group harmony through ordered magic (Ray 7)"
+        ],
+        "evolutionary_progression": "Early signs emphasize Ray 1 initiation; mid-signs Ray 3 balance; later signs Ray 1,3,7 synthesis"
+      },
+      "synastry_with_esoteric_rulers": {
+        "general": "Esoteric rulers illuminate soul contracts beyond Venus-Mars attractions. One partner's planet aspecting the other's esoteric ruler activates evolutionary growth.",
+        "examples": [
+          {
+            "aspect": "Mercury (A) conjunct Aries Ascendant (B) – esoteric ruler Mercury",
+            "interpretation": "A's mind sparks B's spiritual will; challenges if unevolved, telepathic rapport if developed"
+          },
+          {
+            "aspect": "Venus (A) conjunct Gemini Sun (B) – esoteric ruler Venus",
+            "interpretation": "A's love bridges B's mental duality, evolving communication into wisdom-sharing"
+          },
+          {
+            "aspect": "Uranus (A) conjunct Libra Moon (B) – esoteric ruler Uranus",
+            "interpretation": "A's disruption catalyzes B's emotional balance toward higher detachment"
+          },
+          {
+            "aspect": "Pluto (A) conjunct Pisces Venus (B) – esoteric ruler Pluto",
+            "interpretation": "Intense rebirth; transformation of romantic ideals into selfless service"
+          }
+        ],
+        "cross_level_aspects": {
+          "explanation": "Aspects between a planet in one chart and the other's esoteric or hierarchical ruler indicate karmic lessons",
+          "interpretation": "Squares/oppositions force growth; trines/sextiles ease soul alignment"
+        }
+      },
+      "marriage_ray_compatibility": {
+        "method": [
+          "Determine each partner's soul ray (Sun's esoteric ray or esoteric ruler of Sun sign)",
+          "Determine each partner's personality ray (rising sign's exoteric ray or chart ruler's ray)",
+          "Compare rays using compatibility patterns",
+          "Examine synastry between esoteric rulers"
+        ],
+        "harmonious_patterns": "Same ray (resonance) or complementary pairs (1&7, 2&4, 3&5)",
+        "red_flags": [
+          "Pluto-Moon squares – emotional manipulation, power struggles",
+          "Uranus-Venus oppositions – sudden disruptions, infidelity risks",
+          "Empty houses without rulers – unfulfilled needs projected onto partner",
+          "Saturn square esoteric rulers – karmic delays, fear of commitment"
+        ],
+        "remedies": [
+          "Daily alignment meditations invoking the Avatar of Synthesis",
+          "Group sounding of seed mantrams corresponding to the couple's combined ray",
+          "Ritual clearance of past-life contracts using Ray 7 ceremonial magic"
+        ]
+      },
+      "synthesis_path": {
+        "explanation": "True spiritual marriage requires Ray 1's synthesizing Will to override personality clashes. Advanced partnerships reflect hierarchical group work.",
+        "practices": [
+          {
+            "name": "Ray Invocation Ritual",
+            "description": "At dawn, visualize soul rays merging above the crown. Chant: 'Let the circle of the One Life blend the rays; synthesis prevail.'"
+          },
+          {
+            "name": "Group Sounding",
+            "description": "Sound seed mantrams for each ray. Harmonize breath to build the antahkarana bridge."
+          },
+          {
+            "name": "Karmic Clearance",
+            "description": "During full moons, confess separative tendencies; invoke Ray 7's ordered magic to burn written contracts."
+          }
+        ],
+        "outcome": "Successful synthesis yields 'occult marriage', where partners externalize monadic unity, birthing service projects aligned with the New Group of World Servers"
+      }
+    },
+
+    "part_6_planetary_cycles_2026_2027": {
+      "description": "Complete ephemeris data for 2026-2027 including transits, retrogrades, eclipses, and major aspects",
+      "source_verification": {
+        "2026_mercury_retrograde": "Validated against Astro-Seek, Cafe Astrology, Chani Nicholas",
+        "2026_venus_retrograde": "Oct 3 - Nov 13 confirmed across all sources",
+        "2026_major_ingresses": "Neptune Aries (Jan 26), Saturn Aries (Feb 13), Uranus Gemini (Apr 25), Jupiter Leo (Jun 30) - all verified",
+        "2026_eclipses": "4 eclipses confirmed - Feb 17, Mar 3, Aug 12, Aug 28",
+        "2027_mars_retrograde": "Jan 10 - Apr 1 confirmed in Leo/Virgo",
+        "2027_jupiter_virgo": "Jul 26 ingress confirmed",
+        "discrepancies": "Minor time differences (1-10 minutes) due to timezone rounding"
+      },
+      "years": {
+        "2026": {
+          "year_overview": {
+            "major_themes": [
+              "Neptune enters Aries (Jan 26) - 14-year spiritual paradigm shift",
+              "Saturn enters Aries (Feb 13) - 2.5-year cycle of disciplined pioneering",
+              "Uranus enters Gemini (Apr 25) - 7-year revolution in communication and technology",
+              "Jupiter enters Leo (Jun 30) - 1-year expansion of creativity and self-expression",
+              "Saturn-Neptune conjunction (Feb 20) - rare alignment of reality and dreams",
+              "Eclipses in Aquarius/Leo and Virgo/Pisces axes"
+            ]
+          },
+          "retrograde_summary": {
+            "mercury": ["Feb 26-Mar 20 (Pisces)", "Jun 29-Jul 23 (Cancer)", "Oct 24-Nov 13 (Scorpio)"],
+            "venus": ["Oct 3-Nov 13 (Scorpio→Libra)"],
+            "jupiter": ["Dec 12 onwards (Leo)"],
+            "saturn": ["Jul 26-Dec 10 (Aries)"],
+            "uranus": ["Sep 10 onwards (Gemini)"],
+            "neptune": ["Jul 7-Dec 12 (Aries)"],
+            "pluto": ["May 6-Oct 15 (Aquarius)"]
+          },
+          "major_ingresses": [
+            {"date": "2026-01-26", "planet": "Neptune", "from": "Pisces", "to": "Aries", "significance": "Generational shift - 14-year cycle begins"},
+            {"date": "2026-02-13", "planet": "Saturn", "from": "Pisces", "to": "Aries", "significance": "2.5-year cycle in cardinal fire"},
+            {"date": "2026-04-25", "planet": "Uranus", "from": "Taurus", "to": "Gemini", "significance": "7-year cycle in mutable air"},
+            {"date": "2026-06-30", "planet": "Jupiter", "from": "Cancer", "to": "Leo", "significance": "1-year cycle in fixed fire"}
+          ],
+          "eclipses": [
+            {"date": "2026-02-17", "type": "solar", "subtype": "annular", "sign": "Aquarius", "degree": "28°49'"},
+            {"date": "2026-03-03", "type": "lunar", "subtype": "total", "sign": "Virgo", "degree": "12°54'"},
+            {"date": "2026-08-12", "type": "solar", "subtype": "total", "sign": "Leo", "degree": "20°02'"},
+            {"date": "2026-08-28", "type": "lunar", "subtype": "partial", "sign": "Pisces", "degree": "4°54'"}
+          ],
+          "major_aspects": [
+            {"date": "2026-01-20", "aspect": "Saturn sextile Uranus", "significance": "Structure meets innovation"},
+            {"date": "2026-02-20", "aspect": "Saturn conjunction Neptune", "significance": "Reality meets dreams - rare alignment"},
+            {"date": "2026-03-28", "aspect": "Saturn sextile Pluto", "significance": "Power structures transform"},
+            {"date": "2026-07-15", "aspect": "Uranus sextile Neptune", "significance": "Spiritual awakening through technology"},
+            {"date": "2026-07-18", "aspect": "Uranus trine Pluto", "significance": "Revolutionary transformation"},
+            {"date": "2026-07-20", "aspect": "Jupiter trine Neptune", "significance": "Expansion of spiritual consciousness"},
+            {"date": "2026-07-20", "aspect": "Jupiter opposition Pluto", "significance": "Power struggles in expansion"},
+            {"date": "2026-07-21", "aspect": "Jupiter sextile Uranus", "significance": "Lucky breaks through innovation"},
+            {"date": "2026-08-31", "aspect": "Jupiter trine Saturn", "significance": "Growth through discipline"}
+          ]
+        },
+        "2027": {
+          "year_overview": {
+            "major_themes": [
+              "Mars retrograde in Leo/Virgo (Jan-Apr) - action review in creative expression and work",
+              "Jupiter enters Virgo (Jul 26) - practical expansion, service-oriented growth",
+              "Pluto conjunction North Node (Nov) - karmic transformation, collective evolution",
+              "Eclipses continue in Aquarius/Leo and Virgo/Pisces axes"
+            ]
+          },
+          "retrograde_summary": {
+            "mercury": ["Feb 9-Mar 3 (Pisces→Aquarius)", "Jun 10-Jul 4 (Cancer→Gemini)", "Oct 7-28 (Scorpio→Libra)"],
+            "mars": ["Jan 10-Apr 1 (Virgo→Leo)"],
+            "jupiter": ["Until Apr 12 (Leo)"],
+            "saturn": ["Aug 9-Dec 23 (Aries)"],
+            "uranus": ["Sep 15 onwards (Gemini)"],
+            "neptune": ["Jul 9-Dec 15 (Aries)"],
+            "pluto": ["May 8-Oct 17 (Aquarius)"]
+          },
+          "major_ingresses": [
+            {"date": "2027-07-26", "planet": "Jupiter", "from": "Leo", "to": "Virgo", "significance": "1-year cycle in mutable earth"}
+          ],
+          "eclipses": [
+            {"date": "2027-02-06", "type": "solar", "subtype": "annular", "sign": "Aquarius", "degree": "17°38'"},
+            {"date": "2027-02-20", "type": "lunar", "subtype": "penumbral", "sign": "Virgo", "degree": "2°05'"},
+            {"date": "2027-08-02", "type": "solar", "subtype": "total", "sign": "Leo", "degree": "9°55'"},
+            {"date": "2027-08-17", "type": "lunar", "subtype": "penumbral", "sign": "Aquarius", "degree": "24°12'"}
+          ],
+          "major_aspects": [
+            {"date": "2027-01-03", "aspect": "Jupiter trine Chiron", "significance": "Healing through expansion"},
+            {"date": "2027-01-15", "aspect": "Uranus sextile Neptune", "significance": "Intuitive breakthroughs"},
+            {"date": "2027-04-03", "aspect": "Jupiter trine Saturn", "significance": "Productive expansion"},
+            {"date": "2027-06-15", "aspect": "Uranus trine Pluto", "significance": "Revolutionary transformation deepens"},
+            {"date": "2027-09-10", "aspect": "Jupiter square Uranus", "significance": "Expansion vs. revolution tension"},
+            {"date": "2027-11-16", "aspect": "Pluto conjunction True Node", "significance": "Karmic transformation - fated events"}
+          ]
+        }
+      },
+      "complete_ingress_data_reference": "Full planetary ingress tables (50+ entries per year) available in source ephemeris files; summarized here with key dates"
+    },
+
+    "cross_reference_map": {
+      "updated": {
+        "shared_schemas.esoteric_schema": { "used_in": ["part_3"] },
+        "shared_schemas.timing_schema": { "used_in": ["part_6", "part_22"] },
+        "part_3": { "references": ["shared_schemas.esoteric_schema", "part_1_celestial_bodies", "part_17_astrological_psychology", "part_22_predictive_techniques", "part_23_esoteric_magical_astrology"] },
+        "part_6": { "references": ["shared_schemas.timing_schema", "part_22_advanced_predictive_techniques", "part_13_mundane_astrology"] },
+        "part_23": { "references": ["part_3_esoteric_astrology", "shared_schemas.planetary_intelligences"] }
+      }
+    },
+
+    "integration_summary": {
+      "total_parts": 24,
+      "new_integration_version_15": ["part_3_esoteric_astrology (enhanced)", "part_6_planetary_cycles_2026_2027 (consolidated)"],
+      "shared_schemas_total": 15,
+      "cross_references_total": 38,
+      "deduplication_achieved": {
+        "seven_rays": "Consolidated from two sources into shared_schemas.esoteric_schema",
+        "esoteric_rulers": "Merged duplicate tables into single source with Vulcan and Earth included",
+        "planetary_cycles": "2026-2027 data consolidated with verification notes, deduplicated against part_22 timing techniques",
+        "soul_vs_personality": "Integrated with part_17 psychological frameworks",
+        "marriage_ray_compatibility": "Cross-referenced with part_11 sexual astrology and part_23 magical practices"
+      }
+    }
+  }
+}

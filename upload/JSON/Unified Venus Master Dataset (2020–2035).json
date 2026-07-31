@@ -1,0 +1,43 @@
+{
+  "master_dataset_id": "master-venus_cycle_2020_2035",
+  "data_normalization": {
+    "standardized_events": ["ingress", "ingress_rx", "station_rx", "station_direct", "shadow_entry", "shadow_exit"],
+    "coordinate_system": "Geocentric Tropical Zodiac",
+    "precision_level": "Degree-Minute (where available)"
+  },
+  "cycle_summary_metrics": {
+    "total_years": 16,
+    "major_retrograde_nodes": ["Gemini (2020/2024)", "Capricorn (2021/2022)", "Leo (2023)", "Scorpio/Sagittarius (2025/2026)"],
+    "base_role_weight_venus": 8.5
+  },
+  "blocks": [
+    {
+      "block_id": 1,
+      "time_range": "2020-2023",
+      "key_cycle": "Gemini Star-Point Transition (2020)",
+      "data": "[Integrated Block 1 JSON]"
+    },
+    {
+      "block_id": 2,
+      "time_range": "2024-2027",
+      "key_cycle": "Scorpio Retrograde Phase (2025-2026)",
+      "data": "[Integrated Block 2 JSON]"
+    }
+  ],
+  "unified_chronology": {
+    "2020": {
+      "major_events": [
+        {"date": "2020-04-09", "type": "shadow_entry", "degree": "5° Gemini", "role_impact": "Romantic/Mental rapport initiation"},
+        {"date": "2020-05-13", "type": "station_rx", "degree": "21° Gemini", "role_impact": "Internalized relationship evaluation"},
+        {"date": "2020-06-25", "type": "station_direct", "degree": "5° Gemini", "role_impact": "Externalized romantic pivot"}
+      ]
+    },
+    "2025_2026": {
+      "major_events": [
+        {"date": "2025-10-22", "type": "shadow_entry", "degree": "12° Scorpio", "boost": "+40% Intimacy Power (8H context)"},
+        {"date": "2025-11-28", "type": "station_rx", "degree": "21° Sagittarius", "role_impact": "Belief-system restructuring"},
+        {"date": "2026-01-07", "type": "station_direct", "degree": "12° Scorpio", "role_impact": "Psychological depth integration"}
+      ]
+    }
+  }
+}

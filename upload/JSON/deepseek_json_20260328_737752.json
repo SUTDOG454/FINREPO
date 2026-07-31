@@ -1,0 +1,154 @@
+{
+  "unified_astrology_framework": {
+    "version": "3.0",
+    "date_compiled": "2024-03-20",
+    "description": "Complete integrated framework combining synastry analysis, calculation formulas, chart types catalog, and specialized persona chart details.",
+    "synastry_system": {
+      "master_synastry_system": {
+        "version": "2.0",
+        "description": "Complete synastry and relationship analysis system - merged from standard scoring and advanced framework, with expanded planet pairs, asteroids, and API guidance",
+        "api_guidance": { /* ... as previously defined */ },
+        "scoring_system": { /* ... full from earlier */ },
+        "cross_aspect_synastry": { /* ... */ },
+        "house_overlay_synastry": { /* ... */ },
+        "composite_chart": { /* ... */ },
+        "davison_relationship_chart": { /* ... */ },
+        "magi_astrology": { /* ... */ },
+        "asteroid_synastry": { /* ... */ },
+        "nodal_synastry": { /* ... */ },
+        "vertex_synastry": { /* ... */ },
+        "red_flags": { /* ... */ },
+        "green_lights": { /* ... */ },
+        "interpretation_template": { /* ... */ },
+        "advanced_framework": {
+          "metadata": { /* ... */ },
+          "foundations": {},
+          "synastry": {
+            "angleReference": [ /* ... full list */ ],
+            "planetsInHouses": { /* ... full data */ },
+            "planetPairs": {
+              "Sun": { /* ... */ },
+              "Moon": { /* ... */ },
+              "Mercury": { /* ... */ },
+              "Venus": { /* ... */ },
+              "Mars": { /* ... */ },
+              "Jupiter": { /* ... */ },
+              "Saturn": { /* ... */ },
+              "Uranus": { /* ... */ },
+              "Neptune": { /* ... */ },
+              "Pluto": { /* ... */ },
+              "Asteroids": { /* ... full asteroid interpretations */ }
+            }
+          },
+          "composite": { /* ... populated */ },
+          "davison": { /* ... */ },
+          "cocktails": { /* ... */ },
+          "tables": { /* ... */ },
+          "example_interpretations": { /* ... samples */ }
+        }
+      }
+    },
+    "calculation_formulas": {
+      "fundamentals": { /* ... from formulas handbook */ },
+      "house_systems": { /* ... */ },
+      "planetary_positions": { /* ... */ },
+      "aspects": { /* ... */ },
+      "arabic_parts": { /* ... */ },
+      "midpoints": { /* ... */ },
+      "dignity_debility": { /* ... */ },
+      "progressions_directions": { /* ... */ },
+      "synastry_composite": { /* ... */ },
+      "special_calculations": { /* ... */ },
+      "mathematical_utilities": { /* ... */ },
+      "validation": { /* ... */ }
+    },
+    "chart_types_catalog": {
+      "categories": [
+        {
+          "name": "I. Foundational & Personal Blueprint",
+          "core_chart": "Natal (Birth) Chart",
+          "dependent_techniques": [
+            { "name": "Draconic Chart", "purpose": "Soul purpose & karmic path" },
+            { "name": "Prenatal Epoch", "purpose": "Pre-birth conditions (rectification)" }
+          ],
+          "analytical_techniques": [
+            { "name": "Harmonic Charts (H1-H32)", "purpose": "Thematic analysis & aspect refinement" },
+            { "name": "Arabic Parts/Lots", "purpose": "Sensitive points for specific life areas" },
+            { "name": "Fixed Star Analysis", "purpose": "Mythic depth via star conjunctions" }
+          ]
+        },
+        {
+          "name": "II. Relationship & Synergy",
+          "core_chart": "Synastry (Bi-Wheel)",
+          "dependent_techniques": [
+            { "name": "Composite Chart", "purpose": "The 'relationship entity' (Midpoint method)" },
+            { "name": "Davison Relationship Chart", "purpose": "The relationship's 'birth' chart (Time/Space midpoint)" },
+            { "name": "Draconic Synastry", "purpose": "Karmic & soul-level connections" },
+            { "name": "Progressed Synastry", "purpose": "Evolving dynamics between two progressed charts" },
+            { "name": "Progressed Composite", "purpose": "Evolution of the relationship entity over time" }
+          ]
+        },
+        {
+          "name": "III. Predictive & Cyclical Timing",
+          "core_chart": "Transit Chart",
+          "progressions": [
+            { "name": "Secondary Progressed Chart", "purpose": "Symbolic evolution of personality" },
+            { "name": "Solar Arc Directions", "purpose": "Maturation of the natal chart (1° per year)" }
+          ],
+          "returns": [
+            { "name": "Solar Return Chart", "purpose": "Yearly themes (birthday to birthday)" },
+            { "name": "Lunar Return Chart", "purpose": "Monthly emotional cycles" }
+          ],
+          "annual_time_lords": [
+            { "name": "Profection Chart", "purpose": "Primary focus for the year (traditional)" }
+          ]
+        },
+        {
+          "name": "IV. Event & Locational",
+          "core_charts": [
+            { "name": "Horary Chart", "purpose": "Chart for the moment a question is asked" },
+            { "name": "Electional Chart", "purpose": "Choosing auspicious start times" },
+            { "name": "Locational (e.g., AstroCartoGraphy)", "purpose": "Map of planetary lines over geography" }
+          ]
+        }
+      ],
+      "dependencies_note": "Most techniques require the Natal Chart as a foundational base (*). Analytical techniques (Harmonics, Arabic Parts, Fixed Stars) are applied to the base chart and not standalone."
+    },
+    "persona_charts_details": {
+      "name": "Nine Persona Charts",
+      "category": "Foundational & Personal Blueprint (derivative technique)",
+      "dependencies": "Natal Chart (required)",
+      "description": "A psychological technique where a separate, complete birth chart is calculated for each natal planet (excluding the Sun), representing distinct sub-personalities or archetypes within the individual.",
+      "calculation": "For each natal planet, the chart is cast for the exact date, time, and location of birth when the transiting Sun made its first exact conjunction to that natal planet's position after birth. All nine persona charts are 'born' within the first year.",
+      "archetypes": [
+        { "planet": "Moon", "role": "Feminine, feeling world, inner child, emotional security" },
+        { "planet": "Mercury", "role": "Communication, intellect, daily interaction, mental processes" },
+        { "planet": "Venus", "role": "Sensuality, pleasure, relationship style, values, aesthetics" },
+        { "planet": "Mars", "role": "Warrior, self-assertion, drive, aggression" },
+        { "planet": "Jupiter", "role": "Philosopher, search for meaning, faith, expansion, 'inner therapist'" },
+        { "planet": "Saturn", "role": "Law, discipline, responsibility, life lessons, structures" },
+        { "planet": "Uranus", "role": "Rebel, freedom, innovation, sudden change, liberation" },
+        { "planet": "Neptune", "role": "Mystic, dreams, illusion, spirituality, search for transcendent truth" },
+        { "planet": "Pluto", "role": "Transformer, power, obsession, subconscious demons, regeneration" }
+      ],
+      "interpretation_focus": [
+        "Ruler of the 1st House: The persona chart of the natal Ascendant ruler offers major insights.",
+        "Ascendant: What this sub-personality must bring from the unconscious into the light.",
+        "Sun: Core expression of this sub-personality (always in the same zodiac degree as the natal planet, but new house placement).",
+        "Midheaven: Potential fate, destiny, or conscious achievement for this sub-personality."
+      ],
+      "pros_cons": {
+        "pros": [
+          "Extraordinary depth for understanding specific psychological complexes and talents.",
+          "Gives a 'voice' to planetary energies overshadowed in the natal chart.",
+          "Can be used predictively (transits to a persona chart)."
+        ],
+        "cons": [
+          "Can lead to excessive fragmentation if not synthesized back into the whole natal chart.",
+          "Modern niche technique without long historical tradition.",
+          "Adds significant complexity."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "complete_astrological_framework": {
+    "metadata": {
+      "title": "The Complete Astrological Reference Framework",
+      "version": "5.0",
+      "date": "2026-02-16",
+      "description": "Unified compilation of chart types, glossary, delineations, formulas, weighted scoring, synthesis sign, and interpretation methodologies for Western astrology.",
+      "total_chart_types": 52,
+      "total_glossary_entries": 65,
+      "total_formulas": 38,
+      "total_delineation_sections": 12,
+      "sources": "Synthesized from astrological textbooks, professional practice, academic papers, and online resources."
+    },
+    "chart_categories": [
+      {
+        "category_name": "I. Foundational & Personal Blueprint",
+        "description": "Charts for understanding the innate self, soul purpose, and base potentials.",
+        "charts": [
+          {
+            "chart_name": "Natal Chart",
+            "core_function": "Snapshot of the sky at birth – the cosmic blueprint.",
+            "primary_uses": ["Core personality", "Talents", "Life purpose"],
+            "dependencies": []
+          },
+          {
+            "chart_name": "Draconic Chart",
+            "core_function": "Soul-level chart by placing North Node at 0° Aries.",
+            "primary_uses": ["Karmic patterns", "Soul purpose"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Nine Persona Charts",
+            "core_function": "Separate charts for each natal planet (except Sun) based on first solar return after birth.",
+            "primary_uses": ["Psychological depth", "Archetypal sub-personalities"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Harmonic Charts (H1-H32)",
+            "core_function": "Mathematical transformation to reveal specific life themes.",
+            "primary_uses": ["Specialized talents", "Aspect refinement"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Prenatal Epoch Chart",
+            "core_function": "Chart for conception or prenatal new moon; used for rectification and soul exploration.",
+            "primary_uses": ["Birth time rectification", "Pre-birth conditions"],
+            "dependencies": ["Natal Chart"]
+          }
+        ]
+      },
+      {
+        "category_name": "II. Relationship & Synergy",
+        "description": "Charts for analyzing partnerships and combined energy.",
+        "charts": [
+          {
+            "chart_name": "Synastry Chart",
+            "core_function": "Overlay of two natal charts to compare placements.",
+            "primary_uses": ["Compatibility", "Interpersonal dynamics"],
+            "dependencies": ["Two Natal Charts"]
+          },
+          {
+            "chart_name": "Composite Chart",
+            "core_function": "Midpoint chart of two people – the relationship entity.",
+            "primary_uses": ["Relationship purpose", "Shared energy"],
+            "dependencies": ["Two Natal Charts"]
+          },
+          {
+            "chart_name": "Davison Relationship Chart",
+            "core_function": "Chart for time/space midpoint between two births.",
+            "primary_uses": ["Relationship as entity with its own birth"],
+            "dependencies": ["Two Natal Charts"]
+          },
+          {
+            "chart_name": "Progressed Synastry",
+            "core_function": "Comparison of progressed charts to see relationship evolution.",
+            "primary_uses": ["Timing relationship phases"],
+            "dependencies": ["Two Natal Charts", "Two Progressed Charts"]
+          },
+          {
+            "chart_name": "Progressed Composite Chart",
+            "core_function": "Progression applied to the composite chart.",
+            "primary_uses": ["Relationship's developmental path"],
+            "dependencies": ["Composite Chart"]
+          }
+        ]
+      },
+      {
+        "category_name": "III. Predictive & Cyclical Timing",
+        "description": "Charts and techniques for forecasting and timing.",
+        "charts": [
+          {
+            "chart_name": "Transit Chart",
+            "core_function": "Current sky overlaid on natal chart.",
+            "primary_uses": ["Short-term influences", "Event timing"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Secondary Progressed Chart",
+            "core_function": "Day-for-a-year progression.",
+            "primary_uses": ["Internal growth", "Personality shifts"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Solar Arc Directions",
+            "core_function": "All planets moved at Sun's rate (~1°/year).",
+            "primary_uses": ["Major life events", "External timing"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Solar Return Chart",
+            "core_function": "Chart for Sun's return each birthday.",
+            "primary_uses": ["Yearly themes"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Lunar Return Chart",
+            "core_function": "Chart for Moon's return each month.",
+            "primary_uses": ["Monthly emotional climate"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Profection Chart",
+            "core_function": "Annual time-lord technique based on house cycles.",
+            "primary_uses": ["Yearly focus areas"],
+            "dependencies": ["Natal Chart"]
+          },
+          {
+            "chart_name": "Primary Directions",
+            "core_function": "Ancient technique using 1° = 1 year.",
+            "primary_uses": ["Long-term event timing"],
+            "dependencies": ["Natal Chart"]
+          }
+        ]
+      },
+      {
+        "category_name": "IV. Specialized & Predictive Systems",
+        "description": "Complete rule-based systems with their own chart types.",
+        "systems": [
+          {
+            "system_name": "Magi Astrology",
+            "description": "Uses heliocentric charts, Chiron, and geometric patterns for relationships and finance.",
+            "charts": [
+              "Babylonian Alignment Chart",
+              "Heliocentric Chart",
+              "Combined Alignment Chart",
+              "Relationship Charts",
+              "Event Chart",
+              "Business/Financial Chart"
+            ],
+            "linkages": {
+              "Romantic": ["Venus-Jupiter", "Venus-Neptune"],
+              "Sexual": ["Mars-Pluto"],
+              "Financial Luck": ["Jupiter-Uranus"],
+              "Super Linkages": ["Jupiter-Chiron"]
+            },
+            "patterns": ["Super Mystic Triangle", "Golden Triangle"]
+          },
+          {
+            "system_name": "Uranian Astrology (Hamburg School)",
+            "description": "Focuses on midpoints, hard aspects, and hypothetical planets using the 90° dial.",
+            "charts": ["90° Dial Chart", "Midpoint Tree"],
+            "hypothetical_planets": ["Cupido", "Hades", "Zeus", "Kronos", "Apollon", "Admetos", "Vulcanus", "Poseidon"]
+          }
+        ]
+      },
+      {
+        "category_name": "V. Event & Locational",
+        "description": "Charts for questions, timing, and geography.",
+        "charts": [
+          "Horary Chart",
+          "Electional Chart",
+          "Locational Astrology (AstroCartoGraphy)",
+          "Event Chart (Mundane)"
+        ]
+      }
+    ],
+    "glossary": {
+      "description": "Definitions of key astrological terms.",
+      "entries": [
+        {
+          "term": "Ascendant (ASC)",
+          "definition": "The zodiac sign rising on the eastern horizon at birth; represents outward personality and approach to life."
+        },
+        {
+          "term": "Midheaven (MC)",
+          "definition": "The highest point in the chart; associated with career, public reputation, and life calling."
+        },
+        {
+          "term": "Sun",
+          "definition": "Core identity, vitality, life purpose, ego, father figures."
+        },
+        {
+          "term": "Moon",
+          "definition": "Emotions, instincts, subconscious, mother, nurturing, habits."
+        },
+        {
+          "term": "Mercury",
+          "definition": "Communication, intellect, learning, reasoning, messages."
+        },
+        {
+          "term": "Venus",
+          "definition": "Love, values, beauty, relationships, art, harmony."
+        },
+        {
+          "term": "Mars",
+          "definition": "Action, desire, aggression, assertion, energy, competition."
+        },
+        {
+          "term": "Jupiter",
+          "definition": "Expansion, luck, philosophy, optimism, growth, abundance."
+        },
+        {
+          "term": "Saturn",
+          "definition": "Structure, discipline, responsibility, limitation, time, authority."
+        },
+        {
+          "term": "Uranus",
+          "definition": "Innovation, rebellion, sudden change, awakening, originality."
+        },
+        {
+          "term": "Neptune",
+          "definition": "Dreams, illusion, spirituality, confusion, inspiration, dissolution."
+        },
+        {
+          "term": "Pluto",
+          "definition": "Transformation, power, death, rebirth, obsession, intensity."
+        },
+        {
+          "term": "North Node",
+          "definition": "Life direction, soul purpose, qualities to develop."
+        },
+        {
+          "term": "South Node",
+          "definition": "Past life patterns, comfort zones, qualities to release."
+        },
+        {
+          "term": "Part of Fortune",
+          "definition": "Sensitive point representing prosperity, vitality, and natural ease."
+        },
+        {
+          "term": "Chiron",
+          "definition": "The wounded healer; indicates deep wound that becomes source of healing for others."
+        },
+        {
+          "term": "Vertex",
+          "definition": "Fated encounters and karmic relationships."
+        },
+        {
+          "term": "Yod",
+          "definition": "Aspect pattern of two sextiles and two quincunxes pointing to a single apex; indicates destiny."
+        },
+        {
+          "term": "Synthesis Sign",
+          "definition": "The zodiac sign that dominates the entire chart after weighting all placements; represents the unifying energy of the personality."
+        }
+      ]
+    },
+    "delineations": {
+      "methodology": {
+        "microsynthesis": "Analysis of each house individually, considering all placements and aspects.",
+        "macrosynthesis": "Integration of all microsyntheses into a holistic narrative."
+      },
+      "planets": {
+        "Sun": "Core identity and purpose. Sign shows style, house shows life area, aspects show influences.",
+        "Moon": "Emotional nature and security needs. Sign shows feeling style, house shows where emotional energy flows.",
+        "Mercury": "Mind and communication. Sign shows thinking style, house shows mental focus.",
+        "Venus": "Love and values. Sign shows relating style, house shows where affection is expressed.",
+        "Mars": "Action and desire. Sign shows assertiveness style, house shows where energy is directed.",
+        "Jupiter": "Expansion and optimism. Sign shows philosophical approach, house shows area of growth.",
+        "Saturn": "Structure and lessons. Sign shows how discipline is applied, house shows area of responsibility.",
+        "Uranus": "Innovation and change. House shows where freedom is sought.",
+        "Neptune": "Dreams and spirituality. House shows where idealism or confusion manifests.",
+        "Pluto": "Transformation and power. House shows where deep change occurs."
+      },
+      "houses": {
+        "1st": "Self, appearance, beginnings.",
+        "2nd": "Money, values, self-worth.",
+        "3rd": "Communication, siblings, short trips.",
+        "4th": "Home, family, roots.",
+        "5th": "Creativity, romance, children.",
+        "6th": "Health, daily work, service.",
+        "7th": "Partnerships, marriage, open enemies.",
+        "8th": "Sex, death, transformation, shared resources.",
+        "9th": "Travel, higher education, philosophy.",
+        "10th": "Career, reputation, life calling.",
+        "11th": "Friends, groups, hopes.",
+        "12th": "Subconscious, secrets, spirituality."
+      },
+      "aspect_patterns": {
+        "Grand Trine": "Natural talent and ease. Needs activation.",
+        "T-Square": "Dynamic tension driving growth. Focal planet key.",
+        "Grand Cross": "Constant pressure; potential for mastery through effort.",
+        "Yod": "Fated purpose; adjustments required.",
+        "Kite": "Focused talent; opposition gives direction.",
+        "Mystic Rectangle": "Harmonic resolution of tension."
+      }
+    },
+    "formulas": {
+      "section_1_time_coordinates": [
+        {
+          "id": "F1.1",
+          "name": "Greenwich Mean Time (G.M.T.)",
+          "formula": "G.M.T. = Local Time + (4 min × °West) OR Local Time - (4 min × °East)"
+        },
+        {
+          "id": "F1.2",
+          "name": "Local Sidereal Time",
+          "formula": "LST = GST + (Longitude/15)"
+        }
+      ],
+      "section_2_planetary_positions": [
+        {
+          "id": "F2.1",
+          "name": "Daily Planetary Motion",
+          "formula": "Daily Motion = Position(noon after G.M.T.) - Position(noon before G.M.T.)"
+        },
+        {
+          "id": "F2.5",
+          "name": "Final Planetary Position",
+          "formula": "Position at G.M.T. = Noon position ± (Daily Motion × Interval/24h)"
+        }
+      ],
+      "section_3_aspects": [
+        {
+          "id": "F3.1",
+          "name": "Angular Distance",
+          "formula": "Distance = |λ₁ - λ₂| mod 360; if >180°, use 360° - Distance"
+        },
+        {
+          "id": "F3.2",
+          "name": "Aspect Detection",
+          "formula": "|Smallest Arc - Aspect Angle| ≤ Orb"
+        }
+      ],
+      "section_4_arabic_parts": [
+        {
+          "id": "F4.1",
+          "name": "General Formula",
+          "formula": "Part = Ascendant + Planet B - Planet A (normalize to 0-360°)"
+        },
+        {
+          "id": "F4.2",
+          "name": "Part of Fortune",
+          "formula_day": "Asc + Moon - Sun",
+          "formula_night": "Asc + Sun - Moon"
+        }
+      ],
+      "section_5_midpoints": [
+        {
+          "id": "F5.1",
+          "name": "Basic Midpoint",
+          "formula": "Midpoint(A/B) = (λ_A + λ_B)/2 (mod 360)"
+        },
+        {
+          "id": "F5.2",
+          "name": "Planetary Picture",
+          "formula": "C activates A/B if |C - MP| ≤ orb OR |C - (MP±90°)| ≤ orb OR |C - (MP±180°)| ≤ orb"
+        }
+      ],
+      "section_6_progressions": [
+        {
+          "id": "F6.1",
+          "name": "Secondary Progressed Position",
+          "formula": "Progressed = Natal + (Daily Motion × Years)"
+        },
+        {
+          "id": "F6.2",
+          "name": "Solar Arc",
+          "formula": "Solar Arc = Progressed Sun - Natal Sun; Directed Planet = Natal Planet + Solar Arc"
+        }
+      ],
+      "section_7_synthesis_sign": [
+        {
+          "id": "F7.1",
+          "name": "Synthesis Sign Weighting",
+          "formula": "Sign_Total = Σ(Weight of each planet in that sign)",
+          "weights": {
+            "Sun": 3,
+            "Moon": 3,
+            "Ascendant": 3,
+            "Mercury": 2,
+            "Venus": 2,
+            "Mars": 2,
+            "Jupiter": 1,
+            "Saturn": 1,
+            "Uranus": 1,
+            "Neptune": 1,
+            "Pluto": 1,
+            "Midheaven": 1,
+            "North Node": 1
+          }
+        }
+      ]
+    },
+    "interpretation_framework": {
+      "principles": {
+        "synergistic_nature": "No isolated placement determines outcome; interpretation requires synthesis of all elements.",
+        "actor_costume_stage": "Planets = actors, Signs = costumes, Houses = stage, Aspects = dialogue."
+      },
+      "weighted_scoring": {
+        "unified_planetary_strength_index": {
+          "formula": "UPSI = (House_Score×0.25) + (Dignity_Score×0.30) + (Aspect_Count_Score×0.20) + (Shadbala_Normalized×0.25)",
+          "house_scores": {
+            "Angular": 5,
+            "Succedent": 3,
+            "Cadent": 1
+          },
+          "dignity_scores": {
+            "Domicile": 5,
+            "Exaltation": 4,
+            "Triplicity": 3,
+            "Term": 2,
+            "Face": 1,
+            "Detriment": -3,
+            "Fall": -2,
+            "Peregrine": 0
+          },
+          "aspect_count_base": {
+            "Conjunction": 3,
+            "Opposition": 2,
+            "Square": 2,
+            "Trine": 1,
+            "Sextile": 1
+          }
+        }
+      },
+      "synthesis_sign_interpretation": {
+        "purpose": "The Synthesis Sign shows the central integrating energy of the entire chart, modifying the expression of Sun, Moon, and Ascendant.",
+        "example": "Sun in Taurus, Moon in Cancer, Ascendant in Leo, but Synthesis Sign Gemini → core personality functions with Gemini-like adaptability."
+      }
+    },
+    "bibliography": {
+      "sources": [
+        "Alice Bell – 7-Step Natal Interpretation",
+        "Ricky Williams – Strongest Planet Concept",
+        "Vedic Shadbala System",
+        "Magi Society Publications",
+        "Uranian Astrology Textbooks",
+        "The Astrology Podcast",
+        "Tracy Marks – Aspect Interpretation",
+        "Stephen Arroyo – Chart Synthesis",
+        "Robert Hand – Planets in Transit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/micro_astrology_cuspal_interlinks.schema.json",
+  "title": "Micro Astrology Cuspal Interlinks Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_name",
+    "schema_version",
+    "schema_type",
+    "methodology",
+    "calculation_context",
+    "chart_metadata",
+    "event_request",
+    "house_quality_model",
+    "cusp_data",
+    "planetary_significators",
+    "promise_analysis",
+    "timing_model",
+    "scoring_model",
+    "special_rules",
+    "event_templates",
+    "prediction_output",
+    "audit"
+  ],
+  "properties": {
+    "schema_name": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "schema_type": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "created_for": {
+      "type": "string"
+    },
+    "methodology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tradition_name",
+        "system_family",
+        "attribution",
+        "core_principles",
+        "hierarchy"
+      ],
+      "properties": {
+        "tradition_name": {
+          "type": "string"
+        },
+        "system_family": {
+          "type": "string"
+        },
+        "attribution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "associated_with",
+            "reference_model"
+          ],
+          "properties": {
+            "associated_with": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "reference_model": {
+              "type": "string"
+            }
+          }
+        },
+        "core_principles": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "promise_before_timing",
+            "cusp_hierarchy",
+            "sub_sub_lord_decisive",
+            "dasha_transit_convergence",
+            "micro_timing_precision"
+          ],
+          "properties": {
+            "promise_before_timing": {
+              "type": "boolean"
+            },
+            "cusp_hierarchy": {
+              "type": "boolean"
+            },
+            "sub_sub_lord_decisive": {
+              "type": "boolean"
+            },
+            "dasha_transit_convergence": {
+              "type": "boolean"
+            },
+            "micro_timing_precision": {
+              "type": "boolean"
+            }
+          }
+        },
+        "hierarchy": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "level",
+              "key",
+              "function",
+              "role"
+            ],
+            "properties": {
+              "level": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "key": {
+                "type": "string",
+                "enum": [
+                  "star_lord",
+                  "sub_lord",
+                  "sub_sub_lord"
+                ]
+              },
+              "function": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "calculation_context": {
+      "type": "object"
+    },
+    "chart_metadata": {
+      "type": "object"
+    },
+    "event_request": {
+      "type": "object"
+    },
+    "house_quality_model": {
+      "type": "object"
+    },
+    "cusp_data": {
+      "type": "array"
+    },
+    "planetary_significators": {
+      "type": "array"
+    },
+    "promise_analysis": {
+      "type": "object"
+    },
+    "timing_model": {
+      "type": "object"
+    },
+    "scoring_model": {
+      "type": "object"
+    },
+    "special_rules": {
+      "type": "object"
+    },
+    "event_templates": {
+      "type": "array"
+    },
+    "prediction_output": {
+      "type": "object"
+    },
+    "audit": {
+      "type": "object"
+    }
+  }
+}

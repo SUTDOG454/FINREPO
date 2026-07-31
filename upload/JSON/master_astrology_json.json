@@ -1,0 +1,786 @@
+{
+  "master_astrological_framework": {
+    "metadata": {
+      "title": "Complete Unified Astrological Systems Framework with Persona Analysis",
+      "version": "6.0",
+      "created": "2024",
+      "last_updated": "2025-01-11",
+      "sources_integrated": [
+        "Arroyo-Based Western Astrology",
+        "Magi Astrology Delineation System",
+        "Traditional Rulership Systems",
+        "Arabic Parts & Interpretation Data",
+        "Asteroid Database",
+        "Comprehensive Transits & Timing Framework",
+        "Archetypal Pairs System",
+        "Advanced Points & Bodies System",
+        "Chart Synthesis Techniques (Tracy Marks)",
+        "Transit Strength Assessment",
+        "Cunningham Visual Gestalt Method",
+        "Persona Chart Analysis System",
+        "Computational Implementation Framework"
+      ],
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+      "keywords": [
+        "natal astrology",
+        "magi astrology",
+        "heliocentric",
+        "super aspects",
+        "essential dignities",
+        "transits",
+        "persona charts",
+        "chart synthesis",
+        "computational astrology"
+      ]
+    },
+
+    "core_systems": {
+      "western_traditional": {
+        "essential_dignities": {
+          "domicile": {
+            "score": 5,
+            "description": "Planet in its ruling sign; maximum authority and resource access",
+            "examples": ["Sun in Leo", "Moon in Cancer", "Mercury in Gemini/Virgo"]
+          },
+          "exaltation": {
+            "score": 4,
+            "description": "Planet in sign of honor; amplified influence and respect",
+            "examples": ["Sun in Aries", "Moon in Taurus", "Saturn in Libra"]
+          },
+          "triplicity": {
+            "score": 3,
+            "description": "Elemental harmony; community support",
+            "calculation": "Planet in same element as sign"
+          },
+          "term": {
+            "score": 2,
+            "description": "Specific degree ranges within signs; local jurisdiction"
+          },
+          "face": {
+            "score": 1,
+            "description": "Decan rulership; minimal but present dignity"
+          },
+          "peregrine": {
+            "score": 0,
+            "description": "No essential dignities; dependent on dispositor"
+          },
+          "detriment": {
+            "score": -4,
+            "description": "Planet opposite its ruling sign; conflicted operation",
+            "examples": ["Sun in Aquarius", "Moon in Capricorn", "Venus in Aries/Scorpio"]
+          },
+          "fall": {
+            "score": -5,
+            "description": "Planet opposite its exaltation; depressed function",
+            "examples": ["Sun in Libra", "Moon in Scorpio", "Saturn in Aries"]
+          }
+        },
+
+        "accidental_dignities": {
+          "house_strength": {
+            "angular": {
+              "houses": [1, 4, 7, 10],
+              "score": 5,
+              "description": "Maximum visibility and power; action-oriented"
+            },
+            "succedent": {
+              "houses": [2, 5, 8, 11],
+              "score": 3,
+              "description": "Stable, resource-building; sustaining energy"
+            },
+            "cadent": {
+              "houses": [3, 6, 9, 12],
+              "score": 1,
+              "description": "Preparatory, mental, transitional; background influence"
+            }
+          },
+          
+          "motion_factors": {
+            "direct": {
+              "score": 2,
+              "description": "Forward motion; clear manifestation"
+            },
+            "stationary_direct": {
+              "score": 4,
+              "description": "Turning direct; powerful focal point"
+            },
+            "retrograde": {
+              "score": -2,
+              "description": "Backward motion; internal focus, delays"
+            },
+            "stationary_retrograde": {
+              "score": -3,
+              "description": "Turning retrograde; crisis point"
+            }
+          },
+
+          "speed_factors": {
+            "swift": {
+              "score": 2,
+              "description": "Faster than average daily motion"
+            },
+            "slow": {
+              "score": -2,
+              "description": "Slower than average daily motion"
+            }
+          },
+
+          "combustion": {
+            "combust": {
+              "orb": "8 degrees from Sun",
+              "score": -5,
+              "description": "Overwhelmed by solar energy; weakened"
+            },
+            "cazimi": {
+              "orb": "17 minutes from Sun",
+              "score": 5,
+              "description": "In the heart of the Sun; empowered"
+            },
+            "under_beams": {
+              "orb": "15 degrees from Sun",
+              "score": -4,
+              "description": "Obscured but not fully combust"
+            }
+          }
+        },
+
+        "dispositor_analysis": {
+          "definition": "Chain of rulership leading to final dispositor",
+          "method": [
+            "Identify planet's sign ruler (dispositor)",
+            "Follow dispositor to its sign ruler",
+            "Continue until reaching planet in own sign or mutual reception",
+            "Final dispositor = organizational principle of chart"
+          ],
+          "mutual_reception": {
+            "definition": "Two planets in each other's signs",
+            "score_bonus": 4,
+            "interpretation": "Mutual support and resource sharing"
+          }
+        }
+      },
+
+      "magi_astrology": {
+        "philosophical_divergence": {
+          "purpose": "Identify and activate luck; forecast specific events (marriage, wealth)",
+          "basis": "Statistical research and geometric precision",
+          "focus": "Chart comparison (synastry) and super aspects",
+          "orbs": "Extremely tight (typically 1° or less for power)",
+          "planetary_emphasis": "Event-oriented meanings; Chiron as supreme enhancer"
+        },
+
+        "aspect_system": {
+          "magical_aspects": [
+            {
+              "aspect": "Conjunction",
+              "degrees": 0,
+              "orb": 1.0,
+              "interpretation": "Most powerful positive aspect; merges and amplifies energies"
+            },
+            {
+              "aspect": "Opposition",
+              "degrees": 180,
+              "orb": 1.0,
+              "interpretation": "Powerful attraction and opportunity; dynamic engagement"
+            },
+            {
+              "aspect": "Quincunx",
+              "degrees": 150,
+              "orb": 1.0,
+              "interpretation": "Fated, karmic connection; cannot be ignored"
+            }
+          ],
+
+          "weak_aspects": [
+            {
+              "aspect": "Trine",
+              "degrees": 120,
+              "status": "Nearly negligible in Magi system"
+            },
+            {
+              "aspect": "Sextile",
+              "degrees": 60,
+              "status": "Very weak; insufficient geometry"
+            }
+          ],
+
+          "negative_aspects": [
+            {
+              "aspect": "Square",
+              "degrees": 90,
+              "interpretation": "Harmful; causes conflict; blocks magical aspects"
+            }
+          ]
+        },
+
+        "planetary_classifications": {
+          "love_planets": {
+            "venus": "Women, love, beauty, attraction",
+            "mars": "Men, passion, pursuit, sexuality"
+          },
+          "money_planets": {
+            "jupiter": "Expansion, good fortune, wealth, opportunity",
+            "saturn": "Structure, business, long-term assets, discipline"
+          },
+          "fame_planet": {
+            "neptune": "Glamour, illusion, public recognition, mystique"
+          },
+          "super_planets": {
+            "chiron": {
+              "role": "Most powerful enhancer in Magi system",
+              "effect": "Creates 'Super Aspects' when conjunct other planets",
+              "example": "Venus-Chiron conjunction = ultimate fairy-tale love aspect"
+            },
+            "ceres": {
+              "role": "Secondary super planet",
+              "effect": "Nurturing and abundance enhancement"
+            }
+          }
+        },
+
+        "key_configurations": {
+          "magical_triangle": {
+            "definition": "Three planets all connected by super aspects (conjunction, opposition, or quincunx)",
+            "geometry": "Self-reinforcing closed circuit",
+            "interpretation": "Area of extraordinary blessing or fate",
+            "power_level": "Immense; life-defining in that area",
+            "example": "Person A Venus conjunct Person B Chiron + Person A Sun opposite Person B Mars + Person B Jupiter quincunx Person A Moon = magical triangle of love and fortune"
+          },
+
+          "activations": {
+            "definition": "Transiting/progressing planet forms super aspect to sensitive point",
+            "purpose": "Precise event timing prediction",
+            "orb": "1° or less for activation",
+            "example": "Transit Jupiter conjunct natal Venus-Mars midpoint activates relationship timing"
+          },
+
+          "cinderella_aspect": {
+            "gender": "Women",
+            "formula": "Natal Mars conjunct or trine Chiron",
+            "interpretation": "Destined partner recognition; irresistible aura",
+            "effect": "Grants magnetic quality that attracts ideal partner"
+          },
+
+          "prince_charming_aspect": {
+            "gender": "Men",
+            "formula": "Natal Venus conjunct or trine Chiron",
+            "interpretation": "Exceptional charm; ability to win ideal partner",
+            "effect": "Heart-winning magnetism and romantic success"
+          }
+        },
+
+        "synastry_patterns": {
+          "romantic_super_link": {
+            "definition": "3+ romance planets from one chart aspect 3+ romance planets in another chart",
+            "romance_planets": ["Venus", "Mars", "Chiron", "Sun", "Neptune"],
+            "interpretation": "Powerful magnetic attraction with karmic depth",
+            "orb": "1° maximum"
+          },
+
+          "financial_super_link": {
+            "primary_planets": ["Jupiter", "Venus", "Neptune"],
+            "secondary_planets": ["Sun", "Pluto", "Saturn"],
+            "aspects": ["Trine", "Sextile", "Conjunction to angles"],
+            "interpretation": "Exceptional financial potential together"
+          }
+        },
+
+        "super_aspects": {
+          "definition": "Aspects between geocentric and heliocentric planet positions",
+          "calculation": "Compare each geocentric planet with each heliocentric planet",
+          "orb_standard": 1.0,
+          "significance_levels": {
+            "minor": {
+              "orb": "1.0°",
+              "effect": "Noticeable but not life-defining"
+            },
+            "major": {
+              "orb": "0.5°",
+              "effect": "Life-shaping patterns"
+            },
+            "perfect": {
+              "orb": "0.1°",
+              "effect": "Fated, karmically significant"
+            }
+          }
+        }
+      },
+
+      "arroyo_synthesis": {
+        "core_philosophy": {
+          "premise": "Astrology as language of energy",
+          "focus": "Inner experience over event prediction",
+          "methodology": "Psychological dynamics and wholistic thinking",
+          "key_principles": [
+            "Speak the language of energy fluently",
+            "Focus on essentials; ignore confusing minor factors",
+            "Prioritize inner experience",
+            "Use guidelines, not rigid rules",
+            "Synthesis more valuable than analysis"
+          ]
+        },
+
+        "elemental_energy": {
+          "fire": {
+            "urge": "Self-expression, enthusiasm, vision",
+            "need": "Activity, freedom, inspiration",
+            "recharge": "Vigorous activity and new visions",
+            "shadow": "Burnout, recklessness, lack of follow-through"
+          },
+          "earth": {
+            "urge": "Manifestation, stability, sensory experience",
+            "need": "Security, tangible results, physical expression",
+            "recharge": "Working with physical world and feeding senses",
+            "shadow": "Materialism, rigidity, resistance to change"
+          },
+          "air": {
+            "urge": "Communication, connection, ideas",
+            "need": "Social interaction, mental stimulation, exchange",
+            "recharge": "Social involvement and intellectual activity",
+            "shadow": "Detachment, over-analysis, lack of feeling"
+          },
+          "water": {
+            "urge": "Emotional depth, intimacy, unity",
+            "need": "Emotional security, deep connection, belonging",
+            "recharge": "Intense emotional experience and intimacy",
+            "shadow": "Overwhelm, boundary issues, moodiness"
+          }
+        },
+
+        "16_point_scoring": {
+          "sun": 2,
+          "moon": 2,
+          "ascendant": 2,
+          "midheaven": 2,
+          "planets": 1,
+          "total": 16,
+          "interpretation": {
+            "balanced": "3-4 points per element",
+            "emphasis": "5+ points",
+            "deficiency": "0-1 points"
+          }
+        }
+      },
+
+      "cunningham_method": {
+        "visual_gestalt": {
+          "definition": "Immediate visual impression before detailed analysis",
+          "duration": "5-10 minutes",
+          "process": [
+            "Blink test: What jumps out immediately?",
+            "Note planet distributions and concentrations",
+            "Observe hemisphere emphasis",
+            "Identify obvious patterns before calculation"
+          ],
+          "trust_principle": "First impressions often reveal core themes"
+        },
+
+        "strength_factors": {
+          "angular_power": {
+            "orb": "10° from angle",
+            "score": 7,
+            "description": "Conjunction to ASC, IC, DSC, or MC"
+          },
+          "sun_moon_aspect": {
+            "score": 4,
+            "description": "Any major aspect between Sun and Moon"
+          },
+          "major_configuration": {
+            "score": 3,
+            "description": "Part of T-square, Grand Trine, Grand Cross, etc."
+          },
+          "singleton": {
+            "score": 3,
+            "description": "Only planet in element, mode, or hemisphere"
+          },
+          "stellium_member": {
+            "score": 2,
+            "description": "Part of 3+ planet cluster"
+          }
+        },
+
+        "rule_of_three": {
+          "principle": "Theme must appear 3+ independent ways to be major",
+          "application": "Confirm interpretations across sign, house, aspect, pattern",
+          "example": "Mars in Aries (sign) + Mars in 1st house + Mars conjunct ASC = confirmed Mars theme"
+        }
+      }
+    },
+
+    "computational_framework": {
+      "total_planetary_power": {
+        "formula": "Essential Dignity + Accidental Strength + Aspect Support + Cunningham Factors + Special Conditions",
+        "components": {
+          "essential_dignity": "Domicile(+5) + Exaltation(+4) + Triplicity(+3) + Term(+2) + Face(+1) - Detriment(-4) - Fall(-5)",
+          "accidental_strength": "House(Angular+5, Succedent+3, Cadent+1) + Motion(Direct+2, Retro-2) + Speed(Swift+2, Slow-2) + Combustion(-5 to +5)",
+          "cunningham_factors": "Angle(+7) + Sun/Moon Aspect(+4) + Config(+3) + Singleton(+3) + Stellium(+2)",
+          "aspect_support": "Sum of harmonious aspect scores - challenging aspect scores",
+          "special_conditions": "Chart Ruler(+5) + Final Dispositor(+4) + Elevated(+3) + Cazimi(+5)"
+        },
+        "interpretation": {
+          "very_strong": "15+ total points",
+          "strong": "10-14 points",
+          "moderate": "5-9 points",
+          "weak": "0-4 points",
+          "debilitated": "Negative points"
+        }
+      },
+
+      "shadbala_system": {
+        "components": {
+          "sthana_bala": "Positional strength (exaltation, house type)",
+          "dig_bala": "Directional strength (optimal house placement)",
+          "kala_bala": "Temporal strength (day/night appropriate)",
+          "chesta_bala": "Motional strength (retrograde = 60 virupas)",
+          "naisargika_bala": "Natural strength (inherent planetary power)",
+          "drik_bala": "Aspectual strength (aspects received)"
+        },
+        "minimum_required_virupas": {
+          "sun": 390,
+          "moon": 360,
+          "mars": 300,
+          "mercury": 420,
+          "jupiter": 390,
+          "venus": 330,
+          "saturn": 300
+        }
+      },
+
+      "python_implementation": {
+        "key_classes": [
+          "Planet (Enum)",
+          "Sign (Enum)",
+          "House (Enum)",
+          "Element (Enum)",
+          "Quality (Enum)",
+          "PlanetPosition (Dataclass)",
+          "Aspect (Dataclass)",
+          "AspectPattern (Dataclass)"
+        ],
+        "core_methods": {
+          "calculate_western_dignity_score": {
+            "input": "PlanetPosition object",
+            "output": "Dictionary with total score, breakdown, interpretation",
+            "components": "Essential + Accidental + Motion + Speed"
+          },
+          "calculate_planetary_strength": {
+            "formula": "Essential + Accidental + Configuration + Special",
+            "returns": "Total power score and ranking"
+          },
+          "calculate_life_area_emphasis": {
+            "method": "Score each life area based on planet/house occupation",
+            "max_scores": {
+              "self_identity": 50,
+              "home_family": 50,
+              "relationships": 50,
+              "career_public": 50,
+              "creativity": 40,
+              "transformation": 40,
+              "spirituality": 40
+            }
+          }
+        }
+      },
+
+      "scoring_rubric": {
+        "total_possible": 750,
+        "part_1_chart_components": {
+          "total": 300,
+          "core_identity": 60,
+          "angular_houses": 40,
+          "personal_planets": 50,
+          "outer_planets": 30,
+          "nodal_axis": 20,
+          "major_aspects": 50,
+          "chart_patterns": 30,
+          "remaining_houses": 20
+        },
+        "part_2_elemental_modal": {
+          "type": "qualitative_analysis",
+          "16_point_system": true
+        },
+        "part_3_interpretation": {
+          "total": 150,
+          "overview": 30,
+          "big_three": 20,
+          "chart_ruler": 10,
+          "personal_planets": 20,
+          "houses": 10,
+          "aspects": 20,
+          "outer_planets": 10,
+          "nodes": 20,
+          "synthesis": 10
+        },
+        "part_7_advanced": {
+          "total": 270,
+          "dignities": 25,
+          "aspect_patterns": 30,
+          "house_systems": 20,
+          "planetary_conditions": 25,
+          "arabic_parts": 15,
+          "special_features": 20,
+          "timing": 20,
+          "specialized": 25,
+          "synthesis_templates": 30,
+          "scoring_calculator": 30,
+          "integration_mastery": 40,
+          "checklist": 20
+        },
+        "proficiency_levels": {
+          "beginner": "0-200 points",
+          "intermediate": "201-400 points",
+          "advanced": "401-550 points",
+          "professional": "551-650 points",
+          "master": "651-750 points"
+        }
+      }
+    },
+
+    "persona_chart_system": {
+      "definition": "Specialized charts derived from planetary positions revealing sub-personalities and archetypal expressions",
+      
+      "chart_types": {
+        "solar_persona": {
+          "basis": "Sun's position and return cycle",
+          "archetype": "Hero, Leader, Authority Figure",
+          "reveals": "Conscious identity, creative expression, leadership style"
+        },
+        "lunar_persona": {
+          "basis": "Moon's cycle and phases",
+          "archetype": "Nurturer, Intuitive, Caretaker",
+          "reveals": "Emotional patterns, nurturing style, instinctive responses"
+        },
+        "mercurial_persona": {
+          "basis": "Mercury's position and cycle",
+          "archetype": "Messenger, Analyst, Communicator",
+          "reveals": "Communication patterns, mental processes, learning style"
+        },
+        "venusian_persona": {
+          "basis": "Venus cycle and position",
+          "archetype": "Artist, Lover, Diplomat",
+          "reveals": "Love patterns, aesthetic values, relationship style"
+        },
+        "martian_persona": {
+          "basis": "Mars return and position",
+          "archetype": "Warrior, Pioneer, Competitor",
+          "reveals": "Action patterns, assertion style, competitive drive"
+        },
+        "jupiterian_persona": {
+          "basis": "Jupiter cycle (12 years)",
+          "archetype": "Teacher, Explorer, Philosopher",
+          "reveals": "Belief systems, growth patterns, teaching style"
+        },
+        "saturnian_persona": {
+          "basis": "Saturn return cycle (29.5 years)",
+          "archetype": "Authority, Disciplinarian, Wise Elder",
+          "reveals": "Authority relationship, discipline patterns, structural needs"
+        }
+      },
+
+      "analysis_rubric": {
+        "part_1_delineation": {
+          "chart_construction": {
+            "points": 15,
+            "validation": [
+              "Correct chart type identification (3 pts)",
+              "Accurate astronomical calculation (3 pts)",
+              "Proper house system (2 pts)",
+              "Correct placements (3 pts)",
+              "Appropriate orbs (2 pts)",
+              "Arabic Parts inclusion (2 pts)"
+            ]
+          },
+          "planetary_relationships": {
+            "points": 25,
+            "essential_dignities": 8,
+            "house_strength": 7,
+            "aspect_patterns": 10
+          },
+          "chart_structure": {
+            "points": 20,
+            "elemental_balance": 6,
+            "modality_distribution": 6,
+            "hemisphere_emphasis": 4,
+            "quadrant_activity": 4
+          }
+        },
+
+        "part_2_interpretation": {
+          "persona_theme": {
+            "points": 30,
+            "recognition": "1-10 scale",
+            "integration_with_natal": 10,
+            "consistency_over_time": 10
+          },
+          "dynamic_expression": {
+            "points": 25,
+            "sun_moon_asc": 8,
+            "dominant_complexes": 7,
+            "relationship_patterns": 5,
+            "shadow_integration": 5
+          },
+          "developmental_assessment": {
+            "points": 25,
+            "development_stage": 8,
+            "adaptability": 6,
+            "purpose_alignment": 6,
+            "authenticity_index": 5
+          }
+        },
+
+        "part_3_strength_calculation": {
+          "structural_integrity": {
+            "max": 40,
+            "chart_validity": 10,
+            "planetary_strength": 12,
+            "aspect_coherence": 8,
+            "elemental_support": 6,
+            "chart_ruler_condition": 4
+          },
+          "expressive_potency": {
+            "max": 35,
+            "persona_clarity": 10,
+            "natal_consistency": 8,
+            "developmental_stage": 7,
+            "adaptability": 5,
+            "shadow_integration": 5
+          },
+          "functional_effectiveness": {
+            "max": 25,
+            "social_functioning": 6,
+            "purpose_alignment": 5,
+            "authenticity": 5,
+            "psychological_integration": 5,
+            "evolutionary_potential": 4
+          }
+        },
+
+        "scoring_formula": {
+          "calculation": "(Structural × 0.4) + (Expressive × 0.35) + (Functional × 0.25)",
+          "interpretation": {
+            "master_persona": "90-100: Exceptionally integrated, highly effective",
+            "strong_persona": "80-89: Clear expression, generally effective",
+            "developed_persona": "70-79: Functional, some rigidity",
+            "emerging_persona": "60-69: Developing, inconsistent",
+            "conflicted_persona": "50-59: Internal conflicts, poor integration",
+            "fragmented_persona": "Below 50: Poorly developed, contradictory"
+          }
+        },
+
+        "weighting_by_type": {
+          "solar": {"structural": 0.40, "expressive": 0.40, "functional": 0.20},
+          "lunar": {"structural": 0.35, "expressive": 0.40, "functional": 0.25},
+          "mercurial": {"structural": 0.30, "expressive": 0.35, "functional": 0.35},
+          "venusian": {"structural": 0.35, "expressive": 0.40, "functional": 0.25},
+          "martian": {"structural": 0.40, "expressive": 0.35, "functional": 0.25},
+          "jupiterian": {"structural": 0.35, "expressive": 0.40, "functional": 0.25},
+          "saturnian": {"structural": 0.45, "expressive": 0.35, "functional": 0.20}
+        }
+      },
+
+      "development_stages": {
+        "formative": {
+          "points": "1-2",
+          "characteristics": "Early development, exploring expression",
+          "age_typical": "Youth and early adulthood"
+        },
+        "crystallized": {
+          "points": "3-5",
+          "characteristics": "Established but rigid, habitual patterns",
+          "age_typical": "Midlife without conscious work"
+        },
+        "integrated": {
+          "points": "6-8",
+          "characteristics": "Flexible, authentic, conscious expression",
+          "age_typical": "Mature development or conscious integration"
+        }
+      },
+
+      "application_guidelines": [
+        "Step 1: Construct persona chart correctly for type",
+        "Step 2: Initial analysis (patterns, house emphasis, signatures)",
+        "Step 3: Interpretation (archetype, development, natal integration)",
+        "Step 4: Scoring (structural, expressive, functional)",
+        "Step 5: Recommendations (strengths, development areas, integration)"
+      ],
+
+      "ethical_framework": {
+        "principles": [
+          "Empowering, not limiting",
+          "All personas valuable in context",
+          "Goal is integration, not elimination",
+          "Respect developmental timing",
+          "Avoid pathologizing"
+        ],
+        "therapeutic_use": "Insight tool, not diagnostic; support evolution"
+      }
+    },
+
+    "celestial_bodies": {
+      "planets": {
+        "sun": {
+          "arroyo": "Vitality, individuality, creative energy, essential values",
+          "magi": "Conscious will, essential self, the Gold",
+          "traditional": "Rulership: Leo | Exaltation: Aries | Detriment: Aquarius | Fall: Libra",
+          "cycle": "365 days",
+          "keywords": ["identity", "vitality", "purpose", "consciousness"]
+        },
+        "moon": {
+          "arroyo": "Subconscious, emotional patterns, self-image, conditioned responses",
+          "magi": "Unconscious patterning, soul memory, the Silver",
+          "traditional": "Rulership: Cancer | Exaltation: Taurus | Detriment: Capricorn | Fall: Scorpio",
+          "cycle": "28 days",
+          "keywords": ["emotions", "instincts", "habits", "nurturing"]
+        },
+        "mercury": {
+          "arroyo": "Communication, conscious mind, logical thinking",
+          "magi": "Mediation, differentiation, translation",
+          "traditional": "Rulership: Gemini, Virgo | Exaltation: Aquarius | Detriment: Sagittarius, Pisces | Fall: Leo",
+          "cycle": "88 days",
+          "keywords": ["communication", "intellect", "analysis", "adaptability"]
+        },
+        "venus": {
+          "arroyo": "Values, tastes, exchange of energy, love urge",
+          "magi": "Valuation, attraction, harmony, the uniting principle",
+          "traditional": "Rulership: Taurus, Libra | Exaltation: Pisces | Detriment: Scorpio, Aries | Fall: Virgo",
+          "cycle": "~1 year",
+          "keywords": ["love", "values", "beauty", "harmony"],
+          "magi_role": "Primary love planet (women)"
+        },
+        "mars": {
+          "arroyo": "Will toward action, initiative, physical energy, drive",
+          "magi": "Direction, assertion, purification, the sword",
+          "traditional": "Rulership: Aries, Scorpio | Exaltation: Capricorn | Detriment: Libra, Taurus | Fall: Cancer",
+          "cycle": "2.5 years",
+          "keywords": ["action", "desire", "assertion", "sexuality"],
+          "magi_role": "Primary love planet (men)"
+        },
+        "jupiter": {
+          "arroyo": "Expansion, grace, faith, optimism",
+          "magi": "Expansion, meaning, grace, abundance",
+          "traditional": "Rulership: Sagittarius, Pisces | Exaltation: Cancer | Detriment: Gemini, Virgo | Fall: Capricorn",
+          "cycle": "12 years",
+          "keywords": ["expansion", "wisdom", "opportunity", "faith"],
+          "magi_role": "Primary money planet"
+        },
+        "saturn": {
+          "arroyo": "Contraction, effort, discipline, structure",
+          "magi": "Structure, limitation, crystallization, the vessel",
+          "traditional": "Rulership: Capricorn, Aquarius | Exaltation: Libra | Detriment: Cancer, Leo | Fall: Aries",
+          "cycle": "29.5 years",
+          "keywords": ["structure", "limitation", "discipline", "karma"],
+          "magi_role": "Secondary money planet (long-term assets)"
+        },
+        "uranus": {
+          "arroyo": "Individualistic freedom, originality, independence",
+          "magi": "Awakening, individuation, revolution, Promethean fire",
+          "modern": "Rulership: Aquarius | Detriment: Leo",
+          "cycle": "84 years",
+          "keywords": ["innovation", "rebellion", "awakening", "freedom"]
+        },
+        "neptune": {
+          "arroyo": "Transcendent freedom, unification, ego dissolution",
+          "magi": "Dissolution, unity, transcendence, mystic ocean",
+          "modern": "Rulership: Pisces | Detriment: Virgo",
+          "cycle": "165 years",
+          "

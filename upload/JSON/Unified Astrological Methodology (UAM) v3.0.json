@@ -1,0 +1,204 @@
+{
+  "unified_astrological_methodology": {
+    "metadata": {
+      "name": "Unified Astrological Methodology (UAM) v1.0",
+      "derived_from": ["PDW", "CDAF", "UAIA", "SolarReturnProfection v3.0", "SwissEphemeris workflows"],
+      "purpose": "End-to-end natal delineation, dominance scoring, archetypal synthesis, and timing integration across traditions and chart types",
+      "authoring_note": "Combines hierarchical weighting, signal recurrence filtering, dispositorship flow, and timing activation layers"
+    },
+
+    "ingestion_layer": {
+      "inputs": ["birth_data", "chart_image/pdf", "raw_placements", "custom_orbs"],
+      "birth_data_schema": {
+        "date_utc": "YYYY-MM-DD",
+        "time_utc": "HH:MM:SS",
+        "location": {"lat": 0.0, "lon": 0.0, "tz": "UTC±HH:MM"},
+        "rodden_rating": "[AA|A|B|C|DD]"
+      },
+      "ephemeris_settings": {
+        "engine": "SwissEphemeris-compatible",
+        "precision_deg": 0.001,
+        "zodiac": ["tropical","sidereal"],
+        "ayanamsa_options": ["Lahiri","Raman","FaganBradley"]
+      },
+      "points_to_extract": ["Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn","Uranus","Neptune","Pluto","TrueNode","Lilith_mean","Chiron","Vertex","Fortune","CustomPoints"],
+      "house_systems_supported": ["Placidus","Koch","Regiomontanus","Campanus","Equal","WholeSign","Morinus"]
+    },
+
+    "normalization_layer": {
+      "zodiac_standard": "tropical default; sidereal optional via ayanamsa",
+      "orb_table": {
+        "major": {"conjunction": 10, "opposition": 8, "square": 7, "trine": 5, "sextile": 4},
+        "minor": {"quincunx": 3, "semi": 2, "novile": 3}
+      },
+      "orb_normalization_formula": "strength = (1 - orb/max_orb) * type_weight * dignity_multiplier",
+      "dignity_table": {"rulership": 4, "exaltation": 3, "triplicity": 2, "fall": -2, "detriment": -3, "peregrine": 0},
+      "declination_rules": {"OOB_threshold_deg": 23.437, "OOB_multiplier": 1.1},
+      "motion_rules": {"retrograde_penalty": -0.35, "stationary_penalty": -0.5}
+    },
+
+    "chart_orientation": {
+      "reliability_checks": {"birth_time_verified": true, "timezone_checked": true, "house_system_consistent": true},
+      "sect_detection": {"type": "[diurnal|nocturnal]", "sun_above_horizon": true},
+      "global_distribution": {"element_counts": {"fire":0,"earth":0,"air":0,"water":0}, "modality_counts": {"cardinal":0,"fixed":0,"mutable":0}, "hemisphere_bias": {"eastern":0.0,"western":0.0,"upper":0.0,"lower":0.0}},
+      "pattern_recognition": {"distribution_type": "[bowl|splash|bucket|locomotive|seesaw|bundle]", "pattern_strength": 0.0}
+    },
+
+    "planetary_authority_matrix": {
+      "description": "CDAF core: compute multi-signal vectors per planet and normalize to chart context",
+      "planet_template": {
+        "planet": "[name]",
+        "position": {"lon": 0.0, "sign": "[sign]", "house": 1, "declination": 0.0, "velocity": 0.0, "retrograde": false},
+        "essential_dignity": {"condition": "[rulership|exalt|triplicity|fall|detriment|peregrine]", "score": 0},
+        "accidental_dignity": {"angularity": 0, "house_type": "[angular|succedent|cadent]", "speed_score": 0, "combustion": false, "cazimi": false},
+        "aspect_influence": {"total_aspects": 0, "major_count": 0, "minor_count": 0, "benefic_weight": 0.0, "malefic_weight": 0.0, "aspect_list": []},
+        "configuration_membership": {"clusters": [], "config_density": 0.0},
+        "dispositor_chain": {"rulership_path": [], "final_dispositor": null, "dispositor_depth_index": 0},
+        "temporal_dynamics": {"solar_phase_angle": 0.0, "speed_ratio": 1.0, "progressed_position": null},
+        "composite_metrics": {"core_metric": 0.0, "accidental_metric": 0.0, "aspect_metric": 0.0, "configuration_metric": 0.0},
+        "composite_score": 0.0,
+        "normalized_influence": 0.0,
+        "symbolic_classification": {"archetype_tags": [], "element": "[Fire|Earth|Air|Water]", "polarity": "[active|receptive|integrative]"}
+      },
+      "weight_spectrum": {
+        "angularity": 2.0,
+        "essential_dignity": 1.5,
+        "sect_coherence": 1.2,
+        "aspect_density": 1.2,
+        "dispositor_link": 1.3,
+        "configuration_participation": 1.4,
+        "motion_state": 1.1,
+        "combustion_cazimi_mod": 0.4,
+        "benefic_malefic_mod": 0.5
+      },
+      "normalization_method": "normalized_influence = composite_score / sum_all_planet_scores",
+      "dominance_thresholds": {"top_tier_pct": 0.25, "governing_triad_count": 3}
+    },
+
+    "identity_core": {
+      "ascendant_profile": {"sign": "[sign]", "ruler": "[planet]", "house": 1, "aspects": [], "temperament_index": 0.0},
+      "solar_profile": {"sign": "[sign]", "house": 10, "sect_alignment": true, "core_drive": ""},
+      "lunar_profile": {"sign": "[sign]", "house": 4, "emotional_style": ""},
+      "sun_moon_phase": "[new|waxing|full|waning]",
+      "identity_equilibrium_index": 0.0
+    },
+
+    "aspect_network": {
+      "major_aspects": {"conjunctions": [], "oppositions": [], "squares": [], "trines": [], "sextiles": []},
+      "minor_aspects": {"quincunx": [], "semi": [], "novile": []},
+      "pattern_clusters": [],
+      "cluster_distribution_map": {"cardinal_tension": 0.0, "mutable_adaptability": 0.0, "fixed_endurance": 0.0},
+      "harmonic_resonance": {"midpoints": [], "90_dial": []}
+    },
+
+    "house_emphasis_map": {
+      "houses": {
+        "1": {"planet_count": 0, "weight_sum": 0.0},
+        "2": {"planet_count": 0, "weight_sum": 0.0},
+        "3": {"planet_count": 0, "weight_sum": 0.0},
+        "4": {"planet_count": 0, "weight_sum": 0.0},
+        "5": {"planet_count": 0, "weight_sum": 0.0},
+        "6": {"planet_count": 0, "weight_sum": 0.0},
+        "7": {"planet_count": 0, "weight_sum": 0.0},
+        "8": {"planet_count": 0, "weight_sum": 0.0},
+        "9": {"planet_count": 0, "weight_sum": 0.0},
+        "10": {"planet_count": 0, "weight_sum": 0.0},
+        "11": {"planet_count": 0, "weight_sum": 0.0},
+        "12": {"planet_count": 0, "weight_sum": 0.0}
+      },
+      "dominant_houses": [],
+      "life_focus_summary": ""
+    },
+
+    "generational_overlay": {
+      "outer_planets": {
+        "uranus": {"sign": "[sign]", "house": 0, "innovation_vector": 0.0},
+        "neptune": {"sign": "[sign]", "house": 0, "transcendence_vector": 0.0},
+        "pluto": {"sign": "[sign]", "house": 0, "transformative_vector": 0.0}
+      },
+      "personalization_rules": "outer planets become personal when angular, conjunct personal planets, or strongly aspected",
+      "collective_signature": ""
+    },
+
+    "shadow_evolution": {
+      "shadow_indicators": {"saturn_aspects": [], "pluto_contacts": [], "lilith_placements": [], "8th_house_concentration": false},
+      "karmic_indicators": {"north_node": {}, "south_node": {}, "saturn_complex": {}, "jupiter_growth": {}},
+      "integration_focus": ""
+    },
+
+    "symbolic_synthesis_engine": {
+      "three_signal_rule": {"min_recurrence": 3},
+      "theme_detection": [
+        {
+          "theme_name": "",
+          "supporting_signals": [],
+          "signal_density": 0
+        }
+      ],
+      "archetypal_signature": {"primary": "", "secondary": "", "blend_weights": {}}
+    },
+
+    "archetypal_command_signature": {
+      "primary_archetype": "",
+      "elemental_bias": "",
+      "operational_mode": "",
+      "shadow_polarity": "",
+      "integration_path": "",
+      "evolutionary_tier": ""
+    },
+
+    "predictive_activation_layer": {
+      "transits_engine": {
+        "transit_list": [],
+        "activation_rules": {"transit_to_dominant": 1.0, "transit_to_time_lord": 1.2},
+        "next_key_triggers": []
+      },
+      "progressions_engine": {
+        "secondary_progressions": {"moon_phase": "", "psychological_tone": ""},
+        "solar_arc": {},
+        "tertiary": {}
+      },
+      "annual_timing": {
+        "profection": {
+          "method": "age_mod_12",
+          "profected_house": 1,
+          "time_lord": {"planet": "", "expression": ""},
+          "use_both_rulers_for_dual": true
+        },
+        "solar_return": {
+          "sr_cusp_map": {},
+          "sr_time_lord_position": {},
+          "sr_house_emphasis": {}
+        }
+      },
+      "zodiacal_releasing": {"lot_of_spirit": {"current_period": "", "years_remaining": 0}}
+    },
+
+    "reporting_and_outputs": {
+      "delineation_rules": {"dominant_threshold": 7.0, "moderate_threshold": 5.0, "weak_threshold": 3.0},
+      "report_structure": ["chart_overview","personality_core","psychological_dynamics","relationship_style","talents","challenges","life_direction","growth_work","timing_summary"],
+      "export_formats": ["json","markdown","html_snippet","visual_heatmap"],
+      "visuals": {"aspect_grid": true, "strength_heatmap": true, "house_field_map": true}
+    },
+
+    "extensions_and_traditions": {
+      "vedic": {"dashas_supported": ["Vimshottari"], "yogas_detection": true, "sidereal_mode": true},
+      "magi": {"golden_linkages": true, "linkage_score": {"thresholds": {"gold": 90, "silver": 75}}},
+      "uranian": {"midpoints": true, "90_dial": true},
+      "esoteric": {"soul_rulers": true, "bailey_rays": true},
+      "karmic": {"past_life_markers": ["12th","south_node","saturn_complex"]}
+    },
+
+    "validation_and_quality": {
+      "rodden_crosscheck": {"expected_rating": "AA", "delta_threshold_deg": 0.5},
+      "accuracy_score_components": {"ephemeris": 30, "data_integrity": 30, "interpretation_confidence": 40},
+      "audit_trail": {"calculation_steps": [], "versioned_inputs": []}
+    },
+
+    "implementation_notes": {
+      "recommended_stack": {"calculation": "pyswisseph or SwissEphemeris binding", "backend": "Python/Node", "frontend": "React/D3 for visuals"},
+      "performance": {"parallel_planet_calc": true, "cache_ephemeris": true},
+      "extensibility": {"custom_points": true, "user_orb_profiles": true, "plugin_hooks": ["interpretation_filter","archetype_mapper","timing_scheduler"]}
+    }
+  }
+}

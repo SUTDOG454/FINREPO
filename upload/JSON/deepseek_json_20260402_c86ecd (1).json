@@ -1,0 +1,762 @@
+{
+  "progressions_calculation_system": {
+    "metadata": {
+      "module_name": "Secondary Progressions & Solar Arc Directions",
+      "version": "3.0",
+      "purpose": "Internal psychological development, soul evolution timing, and external manifestation prediction",
+      "last_updated": "2026-04-02",
+      "author": "Astrological Synthesis Engine"
+    },
+
+    "secondary_progressions": {
+      "core_principle": "Day-for-year progression: Day X after birth = Age X",
+      "calculation_method": {
+        "formula": "Birth_Date + Age_in_Days = Progressed_Date",
+        "example": "Born Jan 1, 2000 at noon → Age 25 progression = Jan 26, 2000 at noon ephemeris",
+        "precision_note": "Use exact birth time for accurate progressed Moon and angles"
+      },
+      "time_units": {
+        "1_day": "1_year_of_life",
+        "1_hour": "~15_days_of_development",
+        "4_minutes": "~1_day_of_progression"
+      },
+
+      "progressed_sun": {
+        "movement_rate": "~0.9856° per year (59'08\" annually)",
+        "sign_change_frequency": "Every 28-30 years",
+        "house_change_frequency": "Variable based on house size, every 20-30 years",
+        "meaning": "Life chapter evolution, core identity development, vitality shifts",
+        "interpretation_by_sign": {
+          "progressing_into_Aries": {
+            "age_example": "If natal Sun in late Pisces, ~age 27-29",
+            "theme": "New identity chapter, courage, independence, pioneering",
+            "duration": "30 years in Aries energy",
+            "life_stage": "Young adulthood initiation, career beginnings, self-assertion",
+            "shadow": "Impulsiveness, selfishness, burnout from over-assertion"
+          },
+          "progressing_into_Taurus": {
+            "age_example": "~age 57-59",
+            "theme": "Grounding chapter, stability, sensory embodiment, resource building",
+            "duration": "30 years",
+            "life_stage": "Midlife consolidation, financial focus, body awareness",
+            "shadow": "Stubbornness, materialism, resistance to change"
+          },
+          "progressing_into_Gemini": {
+            "age_example": "~age 87-89",
+            "theme": "Communication chapter, learning, networking, versatility",
+            "duration": "30 years",
+            "life_stage": "Elder wisdom sharing, lifelong learning, curiosity",
+            "shadow": "Scattered focus, superficiality, restlessness"
+          },
+          "progressing_into_Cancer": {
+            "age_example": "~age 117-119 (rare in lifetime)",
+            "theme": "Emotional chapter, family, nesting, nurturing, security",
+            "duration": "30 years",
+            "life_stage": "Family focus, home establishment, emotional maturity",
+            "shadow": "Over-protectiveness, moodiness, clinging"
+          },
+          "progressing_into_Leo": {
+            "age_example": "If progressed Sun entered Leo at birth, ~age 0-30",
+            "theme": "Creative chapter, self-expression, leadership, recognition",
+            "duration": "30 years",
+            "life_stage": "Youthful expression, creativity blooming, seeking recognition",
+            "shadow": "Ego inflation, drama-seeking, need for applause"
+          },
+          "progressing_into_Virgo": {
+            "theme": "Service chapter, health, refinement, skill mastery",
+            "duration": "30 years",
+            "life_stage": "Career refinement, health awareness, skill development",
+            "shadow": "Perfectionism, criticism, worry"
+          },
+          "progressing_into_Libra": {
+            "theme": "Relationship chapter, balance, beauty, partnership",
+            "duration": "30 years",
+            "life_stage": "Partnership focus, marriage potential, diplomatic skills",
+            "shadow": "Indecision, people-pleasing, codependency"
+          },
+          "progressing_into_Scorpio": {
+            "theme": "Transformation chapter, depth, power, intimacy",
+            "duration": "30 years",
+            "life_stage": "Midlife transformation, shadow work, deep healing",
+            "shadow": "Control issues, jealousy, obsession"
+          },
+          "progressing_into_Sagittarius": {
+            "theme": "Expansion chapter, philosophy, adventure, meaning",
+            "duration": "30 years",
+            "life_stage": "Wisdom years, travel, higher education, purpose seeking",
+            "shadow": "Dogmatism, restlessness, over-optimism"
+          },
+          "progressing_into_Capricorn": {
+            "theme": "Achievement chapter, mastery, legacy, authority",
+            "duration": "30 years",
+            "life_stage": "Career peak, legacy building, elder statesman role",
+            "shadow": "Workaholism, coldness, status obsession"
+          },
+          "progressing_into_Aquarius": {
+            "theme": "Innovation chapter, community, humanitarian ideals",
+            "duration": "30 years",
+            "life_stage": "Humanitarian focus, unique contribution, mentorship",
+            "shadow": "Detachment, rebellion without cause, alienation"
+          },
+          "progressing_into_Pisces": {
+            "theme": "Dissolution chapter, spirituality, compassion, transcendence",
+            "duration": "30 years",
+            "life_stage": "Spiritual focus, artistic expression, letting go",
+            "shadow": "Escapism, martyrdom, boundary dissolution"
+          }
+        },
+        "house_progression": {
+          "rate": "Progressed Sun moves through houses based on house sizes",
+          "interpretation": "Life focus area evolves; pay attention to house themes",
+          "examples": {
+            "Sun_progressing_into_10th_house": "Career becomes central life focus, public recognition sought",
+            "Sun_progressing_into_7th_house": "Relationships become identity-defining, partnership focus",
+            "Sun_progressing_into_4th_house": "Home and family become life foundation, inner security focus"
+          }
+        },
+        "aspects_to_natal_planets": {
+          "orb": "1° maximum for major events",
+          "timing": "Active for ~1 year approaching and separating",
+          "examples": {
+            "Prog_Sun_conjunct_natal_Venus": "Major love or creative year; identity aligns with values",
+            "Prog_Sun_conjunct_natal_Jupiter": "Expansion, success, recognition year; optimism peaks",
+            "Prog_Sun_conjunct_natal_Saturn": "Maturity year; responsibility and achievement focus",
+            "Prog_Sun_square_natal_Pluto": "Identity crisis; transformation required; power struggles",
+            "Prog_Sun_trine_natal_Uranus": "Breakthrough year; liberation; unique self-expression"
+          }
+        }
+      },
+
+      "progressed_moon": {
+        "movement_rate": "~12-13° per year (average 13°10'35\" annually)",
+        "daily_movement": "~0°02'10\" per day of progression",
+        "complete_cycle": "27-28 years through all 12 signs",
+        "sign_change_frequency": "Every ~2.3-2.5 years",
+        "house_change_frequency": "Every ~2-3 months (varies by house size)",
+        "meaning": "Emotional climate, soul needs, unconscious focus for 2.5-year periods",
+        
+        "lunar_phase_progression": {
+          "progressed_new_moon": {
+            "definition": "Progressed Moon conjunct Progressed Sun",
+            "frequency": "Every 27-28 years",
+            "meaning": "New 28-year emotional cycle begins; fresh start in life",
+            "ages": "Variable based on natal phase, but typically around ages 27, 54, 81",
+            "duration": "Active for ~1 year",
+            "themes": "Beginnings, fresh emotional start, new life direction"
+          },
+          "progressed_crescent": {
+            "phase": "45° ahead of Progressed Sun",
+            "meaning": "Emergence, building, growth phase",
+            "themes": "Taking action on new beginnings, building momentum"
+          },
+          "progressed_first_quarter": {
+            "phase": "90° ahead of Progressed Sun",
+            "meaning": "Crisis of action, push forward, obstacles overcome",
+            "themes": "Challenges to new direction, need to push through resistance"
+          },
+          "progressed_gibbous": {
+            "phase": "135° ahead",
+            "meaning": "Refinement, preparation, analysis",
+            "themes": "Fine-tuning, adjusting course, preparation for culmination"
+          },
+          "progressed_full_moon": {
+            "phase": "180° - Progressed Moon opposite Progressed Sun",
+            "frequency": "Midpoint of 28-year cycle (~age 13-14, 40-42, 68-70)",
+            "meaning": "Culmination, illumination, external achievement, awareness peak",
+            "duration": "Active for ~1 year",
+            "themes": "Harvest, recognition, relationship focus, peak experiences"
+          },
+          "progressed_disseminating": {
+            "phase": "225° ahead",
+            "meaning": "Teaching, sharing, communication of wisdom",
+            "themes": "Sharing what you've learned, mentoring, teaching"
+          },
+          "progressed_last_quarter": {
+            "phase": "270° ahead",
+            "meaning": "Crisis of consciousness, release, letting go",
+            "themes": "Releasing what no longer serves, preparing for new cycle"
+          },
+          "progressed_balsamic": {
+            "phase": "315° ahead",
+            "meaning": "Completion, surrender, preparation for new cycle",
+            "themes": "Closure, rest, inner preparation for new beginning"
+          }
+        },
+
+        "sign_interpretation": {
+          "Progressed_Moon_in_Aries": {
+            "duration": "2.5 years",
+            "themes": "Emotional independence, courage, initiative, self-focus",
+            "shadow": "Impulsiveness, anger issues, selfishness",
+            "life_areas": "New beginnings, assertiveness training, personal projects"
+          },
+          "Progressed_Moon_in_Taurus": {
+            "duration": "2.5 years",
+            "themes": "Emotional security, sensory pleasure, stability, grounding",
+            "shadow": "Stubbornness, possessiveness, resistance to change",
+            "life_areas": "Financial focus, home improvement, body work, gardening"
+          },
+          "Progressed_Moon_in_Gemini": {
+            "duration": "2.5 years",
+            "themes": "Emotional curiosity, communication, learning, social connection",
+            "shadow": "Scattered emotions, gossip, superficiality",
+            "life_areas": "Education, writing, social media, networking"
+          },
+          "Progressed_Moon_in_Cancer": {
+            "duration": "2.5 years",
+            "themes": "Emotional nesting, family focus, nurturing, deep feeling",
+            "shadow": "Moodiness, clinging, emotional manipulation",
+            "life_areas": "Family, home, cooking, therapy, parenting"
+          },
+          "Progressed_Moon_in_Leo": {
+            "duration": "2.5 years",
+            "themes": "Emotional expressiveness, creativity, romance, recognition needs",
+            "shadow": "Drama, ego sensitivity, need for applause",
+            "life_areas": "Creative projects, romance, children, performance"
+          },
+          "Progressed_Moon_in_Virgo": {
+            "duration": "2.5 years",
+            "themes": "Emotional refinement, health focus, service, analysis",
+            "shadow": "Worry, criticism, hypochondria",
+            "life_areas": "Health routines, organization, service work, detail projects"
+          },
+          "Progressed_Moon_in_Libra": {
+            "duration": "2.5 years",
+            "themes": "Emotional balance, relationship focus, beauty, harmony",
+            "shadow": "Indecision, people-pleasing, conflict avoidance",
+            "life_areas": "Partnerships, design, law, counseling"
+          },
+          "Progressed_Moon_in_Scorpio": {
+            "duration": "2.5 years",
+            "themes": "Emotional depth, transformation, intimacy, power",
+            "shadow": "Jealousy, obsession, control issues",
+            "life_areas": "Therapy, research, intimate relationships, finance"
+          },
+          "Progressed_Moon_in_Sagittarius": {
+            "duration": "2.5 years",
+            "themes": "Emotional expansion, adventure, meaning-seeking, freedom",
+            "shadow": "Restlessness, recklessness, dogmatism",
+            "life_areas": "Travel, higher education, publishing, spirituality"
+          },
+          "Progressed_Moon_in_Capricorn": {
+            "duration": "2.5 years",
+            "themes": "Emotional maturity, responsibility, achievement, discipline",
+            "shadow": "Coldness, workaholism, pessimism",
+            "life_areas": "Career advancement, elder care, long-term planning"
+          },
+          "Progressed_Moon_in_Aquarius": {
+            "duration": "2.5 years",
+            "themes": "Emotional detachment, innovation, community, ideals",
+            "shadow": "Alienation, rebellion, emotional unavailability",
+            "life_areas": "Community involvement, technology, friendships, activism"
+          },
+          "Progressed_Moon_in_Pisces": {
+            "duration": "2.5 years",
+            "themes": "Emotional dissolution, spirituality, compassion, transcendence",
+            "shadow": "Escapism, martyrdom, boundary issues",
+            "life_areas": "Art, music, meditation, spiritual practice, healing"
+          }
+        },
+
+        "progressed_moon_aspects": {
+          "to_natal_sun": {
+            "conjunction": "Identity and emotions align; clarity of purpose",
+            "opposition": "Relationship between self and emotions highlighted; partnership focus",
+            "square": "Emotional-identity crisis; growth through discomfort"
+          },
+          "to_natal_venus": {
+            "conjunction": "Romantic fulfillment; love focus; creative peak",
+            "opposition": "Relationship challenges; value clashes",
+            "square": "Love lessons; emotional-romantic growth edges"
+          },
+          "to_natal_mars": {
+            "conjunction": "Assertion of emotional needs; passion peak",
+            "opposition": "Anger or desire projected onto others",
+            "square": "Frustration; need for healthy emotional expression"
+          },
+          "to_natal_jupiter": {
+            "conjunction": "Emotional expansion; optimism; growth opportunities",
+            "opposition": "Over-optimism; emotional excess",
+            "square": "Growth through emotional challenge"
+          },
+          "to_natal_saturn": {
+            "conjunction": "Emotional maturity; responsibility; commitment",
+            "opposition": "Emotional restriction projected; fear of intimacy",
+            "square": "Emotional lessons; maturity through difficulty"
+          }
+        }
+      },
+
+      "progressed_mercury": {
+        "movement": "Can be retrograde, stationary, or direct in progressions",
+        "average_rate": "~0.9856° per year (same as Sun)",
+        "retrograde_periods": "Progressed Mercury retrograde lasts ~3 weeks per year of progression",
+        "progressed_mercury_stationary": {
+          "meaning": "Major shift in thinking, communication, learning style",
+          "rarity": "Occurs if natal Mercury is near station point",
+          "duration": "Active for ~6 months",
+          "themes": "Mental breakthrough, new communication style, changed perspective"
+        },
+        "progressed_mercury_turning_direct": {
+          "meaning": "Mental breakthrough, external communication amplifies",
+          "impact": "Significant if natal Mercury is retrograde",
+          "themes": "Moving from internal processing to external expression"
+        },
+        "progressed_mercury_turning_retrograde": {
+          "meaning": "Internal mental shift, reflection period, learning from past",
+          "themes": "Going within for answers, reviewing past communications"
+        },
+        "sign_interpretation": {
+          "Prog_Mercury_into_Aries": "Direct, assertive communication; quick thinking",
+          "Prog_Mercury_into_Taurus": "Practical, deliberate thinking; slow but thorough",
+          "Prog_Mercury_into_Gemini": "Versatile, curious communication; multiple interests",
+          "Prog_Mercury_into_Cancer": "Emotional, memory-based thinking; intuitive communication",
+          "Prog_Mercury_into_Leo": "Creative, dramatic expression; confident speaking",
+          "Prog_Mercury_into_Virgo": "Analytical, detailed thinking; precise communication",
+          "Prog_Mercury_into_Libra": "Diplomatic, balanced communication; social thinking",
+          "Prog_Mercury_into_Scorpio": "Penetrating, investigative thinking; deep communication",
+          "Prog_Mercury_into_Sagittarius": "Philosophical, expansive thinking; truth-seeking",
+          "Prog_Mercury_into_Capricorn": "Structured, strategic thinking; authoritative communication",
+          "Prog_Mercury_into_Aquarius": "Innovative, original thinking; unconventional ideas",
+          "Prog_Mercury_into_Pisces": "Imaginative, intuitive thinking; poetic communication"
+        }
+      },
+
+      "progressed_venus": {
+        "movement": "~1.2° per year average",
+        "sign_change": "Every 20-25 years",
+        "retrograde_period": "Rare but significant (~40 days per year of progression)",
+        "meaning": "Evolution of values, love style, aesthetic preferences, relationship patterns",
+        "progressed_venus_turning_retrograde_or_direct": {
+          "rarity": "Rare but powerful",
+          "meaning": "Major shift in love values, relationship approach",
+          "themes": "Re-evaluation of what you value in love, change in relationship needs"
+        },
+        "sign_interpretation": {
+          "Prog_Venus_into_Aries": "Love becomes more direct, passionate, independent",
+          "Prog_Venus_into_Taurus": "Love becomes more sensual, stable, possessive",
+          "Prog_Venus_into_Gemini": "Love becomes more playful, curious, non-committal",
+          "Prog_Venus_into_Cancer": "Love becomes more nurturing, protective, moody",
+          "Prog_Venus_into_Leo": "Love becomes more dramatic, romantic, generous",
+          "Prog_Venus_into_Virgo": "Love becomes more practical, service-oriented, critical",
+          "Prog_Venus_into_Libra": "Love becomes more harmonious, partnership-focused, indecisive",
+          "Prog_Venus_into_Scorpio": "Love becomes more intense, transformative, possessive",
+          "Prog_Venus_into_Sagittarius": "Love becomes more adventurous, freedom-loving, philosophical",
+          "Prog_Venus_into_Capricorn": "Love becomes more serious, committed, structured",
+          "Prog_Venus_into_Aquarius": "Love becomes more detached, experimental, friendly",
+          "Prog_Venus_into_Pisces": "Love becomes more spiritual, romantic, boundaryless"
+        },
+        "aspects_to_natal": {
+          "Prog_Venus_conjunct_natal_Sun": "Major love/creative year; identity aligns with values",
+          "Prog_Venus_conjunct_natal_Mars": "Passionate love year; sexual and romantic alignment",
+          "Prog_Venus_square_natal_Saturn": "Love lessons; relationship tests; commitment challenges"
+        }
+      },
+
+      "progressed_mars": {
+        "movement": "~0.5-0.7° per year",
+        "sign_change": "Every 40-60 years (often once or twice in lifetime)",
+        "meaning": "Evolution of drive, anger expression, sexual energy, assertion style",
+        "interpretation": "Major shift in how you assert yourself and pursue desires",
+        "sign_interpretation": {
+          "Prog_Mars_into_Aries": "Assertion becomes direct, impulsive, pioneering",
+          "Prog_Mars_into_Taurus": "Assertion becomes steady, persistent, sensual",
+          "Prog_Mars_into_Gemini": "Assertion becomes verbal, curious, scattered",
+          "Prog_Mars_into_Cancer": "Assertion becomes indirect, emotional, protective",
+          "Prog_Mars_into_Leo": "Assertion becomes dramatic, creative, proud",
+          "Prog_Mars_into_Virgo": "Assertion becomes practical, critical, detailed",
+          "Prog_Mars_into_Libra": "Assertion becomes diplomatic, passive-aggressive, balanced",
+          "Prog_Mars_into_Scorpio": "Assertion becomes intense, strategic, powerful",
+          "Prog_Mars_into_Sagittarius": "Assertion becomes enthusiastic, blunt, adventurous",
+          "Prog_Mars_into_Capricorn": "Assertion becomes disciplined, ambitious, controlled",
+          "Prog_Mars_into_Aquarius": "Assertion becomes detached, innovative, rebellious",
+          "Prog_Mars_into_Pisces": "Assertion becomes passive, spiritual, artistic"
+        },
+        "aspects_to_natal": {
+          "Prog_Mars_conjunct_natal_Venus": "Passionate year; sexual energy and love align",
+          "Prog_Mars_square_natal_Saturn": "Frustration; need for disciplined action; blockages"
+        }
+      },
+
+      "progressed_ascendant": {
+        "movement_rate": "~1° per year (varies by house system and latitude)",
+        "sign_change_frequency": "Every 20-30 years",
+        "meaning": "Personality evolution, how you present to world shifts, new life direction",
+        "interpretation": "When progressed ASC changes signs, entire self-presentation transforms",
+        "sign_interpretation": {
+          "Prog_ASC_into_Aries": "You become more direct, assertive, pioneering in presentation",
+          "Prog_ASC_into_Taurus": "You become more stable, grounded, sensual in presentation",
+          "Prog_ASC_into_Gemini": "You become more communicative, curious, versatile",
+          "Prog_ASC_into_Cancer": "You become more nurturing, protective, emotional",
+          "Prog_ASC_into_Leo": "You become more dramatic, creative, confident",
+          "Prog_ASC_into_Virgo": "You become more analytical, service-oriented, modest",
+          "Prog_ASC_into_Libra": "You become more diplomatic, charming, relationship-focused",
+          "Prog_ASC_into_Scorpio": "You become more intense, magnetic, private",
+          "Prog_ASC_into_Sagittarius": "You become more optimistic, adventurous, philosophical",
+          "Prog_ASC_into_Capricorn": "You become more serious, responsible, authoritative",
+          "Prog_ASC_into_Aquarius": "You become more unique, humanitarian, detached",
+          "Prog_ASC_into_Pisces": "You become more compassionate, artistic, boundaryless"
+        },
+        "aspects_to_natal_planets": {
+          "Prog_ASC_conjunct_natal_Sun": "Major identity year; you become more yourself publicly",
+          "Prog_ASC_conjunct_natal_Pluto": "Transformation of persona; powerful presence emerges",
+          "Prog_ASC_square_natal_Saturn": "Public challenges; reputation tests"
+        }
+      },
+
+      "progressed_midheaven": {
+        "movement_rate": "~1° per year",
+        "sign_change_frequency": "Every 20-30 years",
+        "meaning": "Career calling evolution, public image shift, life direction",
+        "interpretation": "Life direction and professional identity transform",
+        "sign_interpretation": {
+          "Prog_MC_into_Aries": "Career becomes more pioneering, independent, competitive",
+          "Prog_MC_into_Taurus": "Career becomes more stable, financial, sensual",
+          "Prog_MC_into_Gemini": "Career becomes more communicative, versatile, networking",
+          "Prog_MC_into_Cancer": "Career becomes more nurturing, home-based, emotional",
+          "Prog_MC_into_Leo": "Career becomes more creative, public, leadership-focused",
+          "Prog_MC_into_Virgo": "Career becomes more service-oriented, detailed, health-focused",
+          "Prog_MC_into_Libra": "Career becomes more partnership-focused, diplomatic, aesthetic",
+          "Prog_MC_into_Scorpio": "Career becomes more transformative, research-focused, powerful",
+          "Prog_MC_into_Sagittarius": "Career becomes more expansive, educational, travel-focused",
+          "Prog_MC_into_Capricorn": "Career becomes more ambitious, structured, authoritative",
+          "Prog_MC_into_Aquarius": "Career becomes more innovative, technological, humanitarian",
+          "Prog_MC_into_Pisces": "Career becomes more artistic, spiritual, healing-focused"
+        }
+      },
+
+      "progressed_aspects": {
+        "orb_tolerance": "1° maximum (tighter = more powerful)",
+        "timing": "Active for ~1 year (approaching and separating)",
+        "interpretation_priority": {
+          "Tier_1": "Progressed Moon to natal or progressed planets (most personal, emotional)",
+          "Tier_2": "Progressed Sun to natal planets (identity shifts, life direction)",
+          "Tier_3": "Progressed personal planets to natal planets (Mercury, Venus, Mars)",
+          "Tier_4": "Progressed angles to natal planets (personality, career evolution)",
+          "Tier_5": "Progressed outer planets to natal planets (generational themes)"
+        },
+        "example_progressions": {
+          "Progressed_Moon_conjunct_natal_Venus": {
+            "timing": "Active for ~1 month",
+            "meaning": "Emotional focus on love, beauty, relationships; prime time for romance",
+            "frequency": "Every 2.5 years (when Moon in Venus-ruled signs)"
+          },
+          "Progressed_Sun_trine_natal_Jupiter": {
+            "timing": "Active for ~1 year",
+            "meaning": "Expansion of identity, optimism, growth opportunities",
+            "frequency": "Once per lifetime for each Jupiter aspect"
+          },
+          "Progressed_Venus_square_natal_Saturn": {
+            "timing": "Active for ~1 year",
+            "meaning": "Relationship tests, value clarification, love lessons",
+            "frequency": "Rare (when Venus progression forms aspect to natal Saturn)"
+          },
+          "Progressed_Mars_conjunct_natal_MC": {
+            "timing": "Active for ~2 years",
+            "meaning": "Career drive amplified, public assertion, leadership",
+            "frequency": "Once per lifetime"
+          },
+          "Progressed_Sun_conjunct_natal_Ascendant": {
+            "timing": "Active for ~1 year",
+            "meaning": "Major identity shift; public persona transforms; new life chapter",
+            "frequency": "Once per lifetime (around age 27-30)"
+          },
+          "Progressed_Moon_opposite_natal_Sun": {
+            "timing": "Active for ~1 month",
+            "meaning": "Relationship focus; partnership highlighted; emotional awareness peak",
+            "frequency": "Every 14 years (half of lunar cycle)"
+          }
+        }
+      },
+
+      "progressed_outer_planets": {
+        "progressed_jupiter": {
+          "movement": "~0.083° per year (1° every 12 years)",
+          "sign_change": "Every ~144 years (rare in lifetime)",
+          "meaning": "Expansion of philosophy, wisdom development, belief system evolution"
+        },
+        "progressed_saturn": {
+          "movement": "~0.033° per year (1° every 30 years)",
+          "sign_change": "Every ~360 years (essentially fixed in lifetime)",
+          "meaning": "Structure of life, maturity development, karmic lessons"
+        },
+        "progressed_uranus": {
+          "movement": "~0.011° per year (1° every 84 years)",
+          "meaning": "Very slow; generational shifts"
+        },
+        "progressed_neptune": {
+          "movement": "~0.006° per year (1° every 165 years)",
+          "meaning": "Extremely slow; spiritual evolution across lifetimes"
+        },
+        "progressed_pluto": {
+          "movement": "~0.003° per year (1° every 248 years)",
+          "meaning": "Generational; collective transformation"
+        }
+      }
+    },
+
+    "solar_arc_directions": {
+      "core_principle": "Move ALL planets and points by the same arc as the progressed Sun",
+      "calculation_method": {
+        "formula": "Solar_Arc = Progressed_Sun_position - Natal_Sun_position",
+        "application": "Add Solar_Arc to every natal planet and point",
+        "rate": "~0.9856° per year for all bodies simultaneously",
+        "example": "Age 30: Solar_Arc = ~29.5°, add 29.5° to all natal planets"
+      },
+
+      "interpretation_philosophy": {
+        "meaning": "External life events and manifestations (vs progressions = internal)",
+        "orb": "1° maximum",
+        "duration": "Active ~1-2 years",
+        "priority": "Solar Arc to angles and personal planets = major life events",
+        "key_concept": "Solar Arc shows what LIFE does TO you; progressions show how you FEEL about it"
+      },
+
+      "key_solar_arc_directions": {
+        "SA_Sun_conjunct_natal_planet": {
+          "meaning": "Planetary energy becomes central to identity and life focus",
+          "examples": {
+            "SA_Sun_conjunct_natal_Venus": "Love becomes central; marriage or major relationship year",
+            "SA_Sun_conjunct_natal_Mars": "Action, courage, assertion becomes life focus",
+            "SA_Sun_conjunct_natal_Jupiter": "Expansion, success, recognition year",
+            "SA_Sun_conjunct_natal_Saturn": "Maturity, responsibility, achievement year",
+            "SA_Sun_conjunct_natal_Uranus": "Breakthrough, liberation, sudden change",
+            "SA_Sun_conjunct_natal_Neptune": "Spiritual awakening, artistic inspiration, dissolution",
+            "SA_Sun_conjunct_natal_Pluto": "Transformation year; death/rebirth; power emergence"
+          }
+        },
+        "SA_Moon_conjunct_natal_planet": {
+          "meaning": "Emotional fulfillment and security needs activated externally",
+          "examples": {
+            "SA_Moon_conjunct_natal_Venus": "Emotional-romantic fulfillment; often marriage/pregnancy",
+            "SA_Moon_conjunct_natal_Jupiter": "Emotional expansion; family growth; travel",
+            "SA_Moon_conjunct_natal_Saturn": "Emotional responsibility; family obligations"
+          }
+        },
+        "SA_Ascendant_to_natal_planet": {
+          "meaning": "Personality integrates planet's energy; visible transformation",
+          "examples": {
+            "SA_ASC_conjunct_natal_Pluto": "Powerful persona emergence; phoenix year",
+            "SA_ASC_conjunct_natal_Neptune": "Spiritual or artistic identity blooms",
+            "SA_ASC_conjunct_natal_Uranus": "Unique persona emerges; individuality expressed",
+            "SA_ASC_conjunct_natal_Saturn": "Serious, mature persona; responsibility visible"
+          }
+        },
+        "SA_Midheaven_to_natal_planet": {
+          "meaning": "Career and public life activates planet",
+          "examples": {
+            "SA_MC_conjunct_natal_Jupiter": "Career expansion, promotion, public success",
+            "SA_MC_conjunct_natal_Saturn": "Career responsibility, authority position",
+            "SA_MC_conjunct_natal_Uranus": "Career breakthrough, unconventional path goes public",
+            "SA_MC_conjunct_natal_Pluto": "Career transformation; power position; complete change"
+          }
+        },
+        "SA_planet_to_natal_angles": {
+          "meaning": "Planet's energy becomes life-shaping force",
+          "examples": {
+            "SA_Venus_conjunct_natal_ASC": "Love and beauty transform self-image; often relationship",
+            "SA_Mars_conjunct_natal_MC": "Career action year; drive becomes public",
+            "SA_Saturn_conjunct_natal_ASC": "Maturity initiation; serious year of responsibility",
+            "SA_Jupiter_conjunct_natal_DSC": "Partnership expansion; marriage or business partnership"
+          }
+        },
+        "SA_planet_to_natal_planet": {
+          "meaning": "External manifestation of planetary combination",
+          "examples": {
+            "SA_Venus_conjunct_natal_Mars": "Passionate love year; romance and sexuality combine",
+            "SA_Saturn_conjunct_natal_Venus": "Relationship commitment or restriction; love lessons",
+            "SA_Jupiter_conjunct_natal_Mercury": "Expanded learning; publishing; teaching opportunities"
+          }
+        }
+      },
+
+      "hard_aspects_in_solar_arc": {
+        "squares": "Crisis and growth through challenge; external obstacles",
+        "oppositions": "External confrontation requiring integration; relationship tests",
+        "orb": "1° only - must be very tight",
+        "examples": {
+          "SA_Saturn_square_natal_Venus": "Love obstacles; commitment tests; value challenges",
+          "SA_Uranus_square_natal_Sun": "Identity crisis; sudden changes; liberation through disruption",
+          "SA_Pluto_opposite_natal_Moon": "Emotional transformation; power dynamics in relationships"
+        }
+      },
+
+      "solar_arc_timing_methods": {
+        "naibod_arc": {
+          "rate": "0.985647° per year (mean motion of Sun)",
+          "use": "Alternative to standard solar arc"
+        },
+        "converse_solar_arc": {
+          "method": "Subtract solar arc instead of adding",
+          "meaning": "Past influences and historical patterns"
+        }
+      }
+    },
+
+    "integration_progressions_and_solar_arcs": {
+      "double_whammy_years": {
+        "definition": "When progressions AND solar arcs activate same theme",
+        "example": "Progressed Moon in 7th + SA Venus conjunct DSC = guaranteed relationship year",
+        "intensity": "10/10 - life-changing events almost certain",
+        "examples": {
+          "career_double_whammy": "Prog Sun in 10th + SA MC conjunct Jupiter = major career advancement",
+          "love_double_whammy": "Prog Venus conjunct DSC + SA Venus conjunct DSC = marriage or major relationship"
+        }
+      },
+      "combined_interpretation": {
+        "progressions": "How you're feeling internally, soul evolution, psychological shifts",
+        "solar_arcs": "What's manifesting externally, life events, fate patterns",
+        "transits": "Cosmic weather triggering both; timing of events"
+      },
+      "triple_whammy": {
+        "definition": "Progressions + Solar Arcs + Transits all activate same theme",
+        "intensity": "11/10 - fated, unavoidable, life-changing events",
+        "frequency": "Rare (every 10-20 years)",
+        "example": "Prog Moon conjunct DSC + SA Venus conjunct DSC + Transit Jupiter conjunct DSC = destined marriage"
+      }
+    },
+
+    "tertiary_progressions": {
+      "method": "Day-for-lunar-month (1 day = 1 lunar month ~27.3 days)",
+      "calculation": "Progressed_date = Birth_date + (Age_in_years × 27.3 days)",
+      "use": "Faster timing, monthly resolution",
+      "less_common": "Not used as frequently as secondary progressions",
+      "applications": "Short-term planning, monthly themes, event timing refinement"
+    },
+
+    "age_harmonics": {
+      "definition": "Divide chart by current age to find harmonic chart",
+      "calculation": "Harmonic_number = Age; Harmonic_position = Natal_position × Harmonic_number mod 360",
+      "use": "Advanced technique for age-specific themes",
+      "example": "Age 33 Harmonic = divide all positions by 33; look for conjunctions with natal planets",
+      "significance": "Each age has unique harmonic signature; age 33, 37, 41 often significant"
+    },
+
+    "progression_worksheet_template": {
+      "current_age": "__",
+      "progressed_date": "Birth_date + age in days = ____",
+      
+      "progressed_positions": {
+        "Progressed_Sun": {
+          "sign": "___",
+          "house": "___",
+          "aspects_to_natal": "___",
+          "interpretation": "Current identity focus for this year"
+        },
+        "Progressed_Moon": {
+          "sign": "___",
+          "house": "___",
+          "lunar_phase": "___",
+          "aspects_to_natal_this_month": "___",
+          "interpretation": "Emotional climate for current 2.5-year period"
+        },
+        "Progressed_Mercury": {
+          "sign": "___",
+          "house": "___",
+          "station_retrograde_direct": "___",
+          "interpretation": "Communication and learning style"
+        },
+        "Progressed_Venus": {
+          "sign": "___",
+          "house": "___",
+          "aspects": "___",
+          "interpretation": "Values, love style, relationships"
+        },
+        "Progressed_Mars": {
+          "sign": "___",
+          "house": "___",
+          "aspects": "___",
+          "interpretation": "Drive, assertion, sexuality"
+        },
+        "Progressed_Ascendant": {
+          "sign": "___",
+          "interpretation": "How personality is evolving"
+        },
+        "Progressed_MC": {
+          "sign": "___",
+          "interpretation": "Career calling evolution"
+        }
+      },
+
+      "solar_arc_positions": {
+        "solar_arc_value": "Progressed_Sun - Natal_Sun = ___°",
+        "SA_Sun_aspects": "___",
+        "SA_Moon_aspects": "___",
+        "SA_Mercury_aspects": "___",
+        "SA_Venus_aspects": "___",
+        "SA_Mars_aspects": "___",
+        "SA_ASC_aspects": "___",
+        "SA_MC_aspects": "___",
+        "interpretation": "External life events manifesting"
+      },
+
+      "major_events_this_year": {
+        "progressions_exact": "List all exact progressed aspects within 1° orb",
+        "solar_arcs_exact": "List all SA directions within 1° orb",
+        "double_whammies": "Themes activated by both systems",
+        "combined_themes": "Synthesize internal (prog) + external (SA) story",
+        "life_areas_affected": ["love", "career", "family", "health", "spirituality"]
+      },
+
+      "monthly_breakdown": {
+        "january": {"prog_moon_activity": "", "transit_highlights": ""},
+        "february": {},
+        "march": {},
+        "april": {},
+        "may": {},
+        "june": {},
+        "july": {},
+        "august": {},
+        "september": {},
+        "october": {},
+        "november": {},
+        "december": {}
+      }
+    },
+
+    "case_studies": {
+      "marriage_year": {
+        "age": 28,
+        "progressions": ["Prog Moon in 7th house", "Prog Venus conjunct DSC (1° orb)"],
+        "solar_arcs": ["SA Venus conjunct DSC (0.5° orb)", "SA Sun conjunct Jupiter (0.8° orb)"],
+        "transits": ["Jupiter conjunct DSC", "Saturn trine Venus"],
+        "outcome": "Marriage at age 28, 6 months"
+      },
+      "career_breakthrough": {
+        "age": 35,
+        "progressions": ["Prog Sun in 10th house", "Prog Mars conjunct MC (0.7° orb)"],
+        "solar_arcs": ["SA MC conjunct Jupiter (0.3° orb)", "SA Sun conjunct Saturn (0.9° orb)"],
+        "transits": ["Uranus sextile MC", "Pluto trine Sun"],
+        "outcome": "Promotion to leadership position, age 35"
+      },
+      "spiritual_awakening": {
+        "age": 42,
+        "progressions": ["Prog Moon in 12th house", "Prog Neptune conjunct Ascendant (0.8° orb)"],
+        "solar_arcs": ["SA Sun conjunct Neptune (0.4° orb)", "SA Ascendant conjunct Pluto (0.9° orb)"],
+        "transits": ["Neptune square Neptune (1st return)", "Pluto sextile Pluto"],
+        "outcome": "Midlife spiritual crisis leading to meditation practice and career change"
+      }
+    },
+
+    "software_integration": {
+      "calculation_engines": [
+        "Swiss Ephemeris (default)",
+        "JPL DE431 (high precision)",
+        "Solar Fire (commercial)",
+        "Astrolog (open source)"
+      ],
+      "api_endpoints": {
+        "/v3/progressions": {
+          "method": "POST",
+          "parameters": ["natal_data", "age", "include_solar_arc", "include_tertiary"],
+          "response": "full_progression_report"
+        },
+        "/v3/solar_arc": {
+          "method": "POST",
+          "parameters": ["natal_data", "age"],
+          "response": "solar_arc_directions"
+        }
+      }
+    }
+  }
+}

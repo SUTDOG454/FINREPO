@@ -1,0 +1,383 @@
+{
+  "master_synastry_system": {
+    "version": "2.0",
+    "description": "Complete synastry and relationship analysis system - merged from standard scoring and advanced framework, with expanded planet pairs, asteroids, and API guidance",
+    "api_guidance": {
+      "backend": {
+        "endpoints": [
+          { "method": "POST", "path": "/api/synastry", "description": "Accepts two birth data objects, returns full analysis." },
+          { "method": "GET", "path": "/api/synastry/{id}", "description": "Retrieve a stored analysis by ID." },
+          { "method": "GET", "path": "/api/interpretations", "description": "Serve the static interpretation texts (this JSON) for client‑side lookups." }
+        ],
+        "data_flow": "1. Client sends birth data (date, time, place, coordinates). 2. Backend computes planetary positions and aspects (using libraries like swisseph). 3. Backend matches aspects and house overlays against this JSON to generate scores and interpretations. 4. Backend returns structured result (score, thresholds, interpretations, red/green flags). 5. Frontend renders using the interpretation template.",
+        "recommendations": "Use a database (PostgreSQL JSONB, MongoDB) to store calculations and results. Cache frequent requests. Consider using a queue for heavy calculations."
+      },
+      "frontend": {
+        "implementation": "Build a form for two birth dates/times/locations. Send to API and display result using a component that maps JSON fields to readable text. Use the `interpretation_template` and `example_interpretations.samples` as guides for layout.",
+        "performance": "Pre‑compute aspects in backend to reduce client‑side complexity. Use lazy loading for detailed breakdowns."
+      }
+    },
+    "scoring_system": { ... },  // (unchanged, present from previous merge)
+    "cross_aspect_synastry": { ... }, // (unchanged)
+    "house_overlay_synastry": { ... }, // (unchanged)
+    "composite_chart": { ... }, // (unchanged)
+    "davison_relationship_chart": { ... }, // (unchanged)
+    "magi_astrology": { ... }, // (unchanged)
+    "asteroid_synastry": { ... }, // (unchanged)
+    "nodal_synastry": { ... }, // (unchanged)
+    "vertex_synastry": { ... }, // (unchanged)
+    "red_flags": { ... }, // (unchanged)
+    "green_lights": { ... }, // (unchanged)
+    "interpretation_template": { ... }, // (unchanged)
+    "advanced_framework": {
+      "metadata": { ... }, // (unchanged)
+      "foundations": {},
+      "synastry": {
+        "angleReference": [ ... ], // (unchanged)
+        "planetsInHouses": { ... }, // (unchanged)
+        "planetPairs": {
+          // ---- Sun section (existing) ----
+          "Sun": {
+            "Sun": { ... },
+            "Moon": { ... },
+            "Mercury": { ... },
+            "Venus": { ... },
+            "Mars": { ... },
+            "Jupiter": { ... },
+            "Saturn": { ... },
+            "Uranus": { ... },
+            "Neptune": { ... },
+            "Pluto": { ... },
+            "Ascendant": { ... },
+            "Midheaven": { ... },
+            "Vertex": { ... },
+            "Node": { ... },
+            "Selene": { ... },
+            "Lilith": { ... },
+            "Fortune": { ... },
+            "Ceres": { ... },
+            "Chiron": { ... },
+            "Vesta": { ... },
+            "Pallas": { ... },
+            "Juno": { ... },
+            "Hera": { ... },
+            "Eros": { ... },
+            "Bacchus": { ... }
+          },
+          // ---- Moon section (expanded with outer planets) ----
+          "Moon": {
+            "Moon": { ... },
+            "Mercury": { ... },
+            "Venus": { ... },
+            "Mars": { ... },
+            "Jupiter": {
+              "youToThem": "You encourage them to broadcast their emotional world outward, or to build up their confidence. You fertilize their ability to feel expansive.",
+              "themToYou": "Your emotional needs are nurtured by their optimistic attitude. They help you feel secure in your growth.",
+              "self": "You encourage your own emotional growth by staying optimistic and open to new experiences."
+            },
+            "Saturn": {
+              "youToThem": "You provide emotional structure and discipline, helping them stabilize their feelings. In harsh aspects, you may come across as cold.",
+              "themToYou": "They offer emotional security through reliability. You may feel restricted but also safe.",
+              "self": "You balance your emotional needs with a sense of responsibility."
+            },
+            "Uranus": {
+              "youToThem": "You encourage them to break free from emotional patterns. You may be the catalyst for their emotional independence.",
+              "themToYou": "They bring excitement and unpredictability to your emotional life. You learn to embrace change.",
+              "self": "Your emotional world is constantly evolving through new experiences."
+            },
+            "Neptune": {
+              "youToThem": "You bring a dreamy, compassionate quality to their emotions. You may idealize their feelings or get lost in them.",
+              "themToYou": "They inspire you to connect with your deeper intuition. There is a spiritual dimension to your emotional bond.",
+              "self": "Your emotions are fluid and connected to a larger spiritual reality."
+            },
+            "Pluto": {
+              "youToThem": "You help them transform their emotional landscape, often through intense experiences that force release.",
+              "themToYou": "They challenge you to confront your deepest emotional fears, leading to profound healing.",
+              "self": "Your emotions are a source of power and transformation."
+            },
+            // ... other existing Moon aspects (Mercury, Venus, Mars, Ascendant, etc.) remain
+          },
+          // ---- Jupiter section (expanded with all cross‑pairs) ----
+          "Jupiter": {
+            "Sun": { ... },  // already added in previous expansion
+            "Moon": { ... }, // already added
+            "Mercury": { ... },
+            "Venus": { ... },
+            "Mars": { ... },
+            "Jupiter": {
+              "youToThem": "You both share a similar philosophy of growth and optimism. Together you encourage each other to expand your horizons. You see each other as fortunate and inspiring.",
+              "themToYou": "Mutual – you both feel a sense of abundance and good fortune in each other’s company.",
+              "self": "Your own sense of expansion is magnified when you are aligned with someone who shares your vision."
+            },
+            "Saturn": {
+              "youToThem": "You help them ground their expansion, turning grand ideas into practical achievements. You provide structure for their growth.",
+              "themToYou": "They offer a reality check on your optimism, helping you build sustainable success. Their discipline supports your ambitions.",
+              "self": "You balance enthusiasm with practicality to achieve lasting results."
+            },
+            "Uranus": {
+              "youToThem": "You encourage them to expand in unconventional ways, supporting their unique talents and innovative ideas.",
+              "themToYou": "They inspire you to break free from limiting beliefs, opening up new opportunities for growth.",
+              "self": "Your own growth is fueled by originality and a willingness to experiment."
+            },
+            "Neptune": {
+              "youToThem": "You help them connect their growth to a higher purpose, infusing their ambitions with idealism and compassion.",
+              "themToYou": "They inspire you to dream big, but may also blur the line between aspiration and illusion.",
+              "self": "Your expansion is guided by a spiritual or artistic vision."
+            },
+            "Pluto": {
+              "youToThem": "You help them transform their understanding of success, often through intense experiences that require letting go of old ambitions.",
+              "themToYou": "They challenge you to evolve beyond superficial goals, pushing you toward deep, meaningful growth.",
+              "self": "Your own growth is a continuous process of death and rebirth."
+            }
+          },
+          // ---- Saturn section (expanded) ----
+          "Saturn": {
+            "Sun": { ... },
+            "Moon": { ... },
+            "Mercury": { ... },
+            "Venus": { ... },
+            "Mars": { ... },
+            "Jupiter": { ... },
+            "Saturn": {
+              "youToThem": "You both approach responsibility and structure in a similar, disciplined way. Together you build lasting foundations.",
+              "themToYou": "Mutual – you respect each other’s boundaries and work ethic.",
+              "self": "Your own sense of responsibility is grounded and reliable."
+            },
+            "Uranus": {
+              "youToThem": "You help them integrate innovation into their structures, or you may challenge their rigid methods.",
+              "themToYou": "They bring fresh perspectives to your responsibilities, sometimes causing disruption but ultimately leading to better systems.",
+              "self": "You balance order with freedom to create sustainable change."
+            },
+            "Neptune": {
+              "youToThem": "You help them bring structure to their dreams, turning vague ideals into practical plans.",
+              "themToYou": "They inspire you to see the spiritual dimension of your duties, softening your approach to discipline.",
+              "self": "Your responsibilities are guided by a compassionate vision."
+            },
+            "Pluto": {
+              "youToThem": "You help them transform their power structures, often through confronting deep fears about control.",
+              "themToYou": "They force you to examine the foundations of your authority, leading to profound change in how you handle responsibility.",
+              "self": "Your sense of duty is forged through trials that require letting go of old patterns."
+            }
+          },
+          // ---- Uranus section (expanded) ----
+          "Uranus": {
+            "Sun": { ... },
+            "Moon": { ... },
+            "Mercury": { ... },
+            "Venus": { ... },
+            "Mars": { ... },
+            "Jupiter": { ... },
+            "Saturn": { ... },
+            "Uranus": {
+              "youToThem": "You both value freedom and originality. Your connection is exciting and unconventional, but may lack stability.",
+              "themToYou": "Mutual – you inspire each other to be authentic and embrace change.",
+              "self": "Your own individuality is expressed freely and without apology."
+            },
+            "Neptune": {
+              "youToThem": "You help them connect their unique vision to a higher purpose, infusing their originality with inspiration.",
+              "themToYou": "They inspire you to see the magic in your individuality, blending innovation with spirituality.",
+              "self": "Your uniqueness is tied to your dreams and ideals."
+            },
+            "Pluto": {
+              "youToThem": "You help them transform their rebellious energy into a force for deep change, channeling disruption into renewal.",
+              "themToYou": "They challenge you to confront the power dynamics in your social circles, leading to a radical transformation of your identity.",
+              "self": "Your individuality is constantly reborn through cycles of destruction and creation."
+            }
+          },
+          // ---- Neptune section (expanded) ----
+          "Neptune": {
+            "Sun": { ... },
+            "Moon": { ... },
+            "Mercury": { ... },
+            "Venus": { ... },
+            "Mars": { ... },
+            "Jupiter": { ... },
+            "Saturn": { ... },
+            "Uranus": { ... },
+            "Neptune": {
+              "youToThem": "You both share a deep spiritual or artistic resonance. This can create a powerful sense of unity or mutual confusion.",
+              "themToYou": "Mutual – you inspire each other’s dreams and compassion.",
+              "self": "Your own inner world is rich with imagination and empathy."
+            },
+            "Pluto": {
+              "youToThem": "You help them transform their illusions into deeper truths, often through intense experiences that strip away deception.",
+              "themToYou": "They force you to confront your own fantasies, leading to profound changes in how you perceive reality.",
+              "self": "Your dreams are constantly being refined through life’s challenges."
+            }
+          },
+          // ---- Pluto section (expanded) ----
+          "Pluto": {
+            "Sun": { ... },
+            "Moon": { ... },
+            "Mercury": { ... },
+            "Venus": { ... },
+            "Mars": { ... },
+            "Jupiter": { ... },
+            "Saturn": { ... },
+            "Uranus": { ... },
+            "Neptune": { ... },
+            "Pluto": {
+              "youToThem": "You both share an intense, transformative connection. This can be deeply healing or obsessively controlling depending on other aspects.",
+              "themToYou": "Mutual – you are catalysts for each other’s evolution.",
+              "self": "Your own power is constantly being refined through death and rebirth."
+            }
+          },
+          // ---- Asteroids group (expanded with Ceres, Pallas, Vesta, Chiron) ----
+          "Asteroids": {
+            "Juno": { ... }, // existing
+            "Eros_Psyche": { ... }, // existing
+            "Union": { ... }, // existing
+            "Destinn": { ... }, // existing
+            "Karma": { ... }, // existing
+            "Nessus_Dejanira": { ... }, // existing
+            "Vertex": { ... }, // existing
+            "Ceres": {
+              "Sun": {
+                "youToThem": "Your Ceres conjunct their Sun: you nurture their identity, encouraging them to shine. You see their potential and want to help them grow.",
+                "themToYou": "Their Ceres conjunct your Sun: they take care of your ego, helping you feel confident and worthy.",
+                "self": "You nurture your own sense of self by caring for others."
+              },
+              "Moon": {
+                "youToThem": "Your Ceres conjunct their Moon: you provide emotional security and nurturing, making them feel safe.",
+                "themToYou": "Their Ceres conjunct your Moon: they nurture your emotional needs, helping you feel grounded.",
+                "self": "You nurture your own emotional well‑being through caring for others."
+              },
+              "Venus": {
+                "youToThem": "Your Ceres conjunct their Venus: you nurture their capacity to love, helping them feel beautiful and valued.",
+                "themToYou": "Their Ceres conjunct your Venus: they show you love through acts of care and devotion.",
+                "self": "You nurture your own ability to love by being attentive to others."
+              },
+              "Mars": {
+                "youToThem": "Your Ceres conjunct their Mars: you encourage their assertiveness, helping them channel their energy constructively.",
+                "themToYou": "Their Ceres conjunct your Mars: they support your actions, giving you the confidence to pursue your goals.",
+                "self": "You nurture your own drive by supporting others in theirs."
+              },
+              "Ascendant": {
+                "youToThem": "Your Ceres conjunct their Ascendant: you nurture their public persona, helping them feel comfortable in their own skin.",
+                "themToYou": "Their Ceres conjunct your Ascendant: they support your self‑expression, making you feel accepted.",
+                "self": "You nurture your own image by caring for others’ self‑presentation."
+              }
+            },
+            "Pallas": {
+              "Sun": {
+                "youToThem": "Your Pallas conjunct their Sun: you help them strategize and solve problems related to their identity. You see their wisdom.",
+                "themToYou": "Their Pallas conjunct your Sun: they offer you insightful solutions to personal challenges. Their intelligence impresses you.",
+                "self": "You apply wisdom to your own identity and self‑expression."
+              },
+              "Moon": {
+                "youToThem": "Your Pallas conjunct their Moon: you help them navigate emotional challenges with logic and strategy.",
+                "themToYou": "Their Pallas conjunct your Moon: they offer you emotional intelligence and practical support for your feelings.",
+                "self": "You use wisdom to understand and manage your emotions."
+              },
+              "Venus": {
+                "youToThem": "Your Pallas conjunct their Venus: you help them make wise choices in love and values. You see the intelligence in their aesthetics.",
+                "themToYou": "Their Pallas conjunct your Venus: they bring strategy to your relationships, helping you navigate love with clarity.",
+                "self": "Your love life is guided by wisdom and discernment."
+              },
+              "Mars": {
+                "youToThem": "Your Pallas conjunct their Mars: you help them channel their energy strategically, guiding their actions toward effective outcomes.",
+                "themToYou": "Their Pallas conjunct your Mars: they offer tactical support for your goals, helping you win.",
+                "self": "Your actions are guided by strategic thinking."
+              }
+            },
+            "Vesta": {
+              "Sun": {
+                "youToThem": "Your Vesta conjunct their Sun: you focus your devotion on their identity, dedicated to supporting who they are.",
+                "themToYou": "Their Vesta conjunct your Sun: they are devoted to your personal growth, focusing their energy on you.",
+                "self": "You dedicate yourself to your own purpose and identity."
+              },
+              "Moon": {
+                "youToThem": "Your Vesta conjunct their Moon: you are devoted to their emotional well‑being, giving your all to nurture them.",
+                "themToYou": "Their Vesta conjunct your Moon: they focus their care on your emotional needs, offering unwavering support.",
+                "self": "You are deeply committed to your own emotional health."
+              },
+              "Venus": {
+                "youToThem": "Your Vesta conjunct their Venus: you are devoted to loving them, making your relationship a sacred priority.",
+                "themToYou": "Their Vesta conjunct your Venus: they dedicate their love to you, showing commitment through acts of devotion.",
+                "self": "Your love is a sacred, focused commitment."
+              },
+              "Mars": {
+                "youToThem": "Your Vesta conjunct their Mars: you focus your energy on supporting their drive, helping them achieve their goals.",
+                "themToYou": "Their Vesta conjunct your Mars: they are devoted to your actions, providing steady support for your initiatives.",
+                "self": "You are single‑minded in pursuing your ambitions."
+              }
+            },
+            "Chiron": {
+              "Sun": {
+                "youToThem": "Your Chiron conjunct their Sun: you help them heal wounds related to identity and self‑expression. Your vulnerability teaches them.",
+                "themToYou": "Their Chiron conjunct your Sun: they help you heal your ego wounds, showing you where you need to grow.",
+                "self": "Your own healing journey is tied to your sense of self."
+              },
+              "Moon": {
+                "youToThem": "Your Chiron conjunct their Moon: you help them heal emotional wounds, offering a safe space for their feelings.",
+                "themToYou": "Their Chiron conjunct your Moon: they help you process old emotional pain, nurturing your inner child.",
+                "self": "Your emotional healing is a key part of your journey."
+              },
+              "Venus": {
+                "youToThem": "Your Chiron conjunct their Venus: you help them heal wounds around love and self‑worth, teaching them to love authentically.",
+                "themToYou": "Their Chiron conjunct your Venus: they help you heal your heart, showing you what true love can be.",
+                "self": "Your capacity to love is shaped by your healing experiences."
+              },
+              "Mars": {
+                "youToThem": "Your Chiron conjunct their Mars: you help them heal issues around assertiveness and anger, guiding them to use their power wisely.",
+                "themToYou": "Their Chiron conjunct your Mars: they help you heal your drive, showing you where you have been wounded in your ambitions.",
+                "self": "Your willpower is strengthened through healing."
+              }
+            }
+          }
+        }
+      },
+      "composite": { ... }, // already populated
+      "davison": { ... },   // already populated
+      "cocktails": { ... }, // already populated
+      "tables": { ... },    // already populated
+      "example_interpretations": {
+        "template": "The relationship has a total score of {score} out of 100, which falls into the {threshold} category.\n\n{scoring_breakdown}\n\nUsing the advanced framework, key synastry aspects include:\n- Sun‑Moon: {sun_moon_interpretation}\n- Venus‑Mars: {venus_mars_interpretation}\n- House overlays: {house_overlay_summary}\n\nComposite Sun in {composite_sun_sign} {composite_sun_house}: {composite_sun_meaning}\n\nRed flags: {red_flags}\nGreen lights: {green_lights}\n\nOverall, this relationship shows {overall_assessment}.",
+        "samples": {
+          "soulmate_sample": {
+            "score": 85,
+            "threshold": "Highly compatible - Strong foundation for long-term relationship",
+            "scoring_breakdown": "Romantic Attraction: 22/25, Emotional Compatibility: 18/20, Intellectual Connection: 12/15, Long‑Term Stability: 16/20, Spiritual Connection: 12/15, Growth Potential: 5/5",
+            "sun_moon_interpretation": "Your Sun trine their Moon indicates easy emotional flow and natural comfort. You understand each other’s needs without effort.",
+            "venus_mars_interpretation": "Venus conjunct Mars creates classic romantic‑sexual attraction. There is magnetic chemistry between you.",
+            "house_overlay_summary": "Your Moon in their 4th house creates deep emotional security; their Venus in your 7th house makes them your ideal partner archetype.",
+            "composite_sun_sign": "Libra",
+            "composite_sun_house": "7th",
+            "composite_sun_meaning": "Balance, beauty, partnership mastery. The relationship is about partnership itself.",
+            "red_flags": "None of the tier‑1 serious warnings are present. There is a Moon square Moon (tier‑2 caution) indicating occasional emotional friction, but it is balanced by many harmonious aspects.",
+            "green_lights": "Sun‑Moon trine (soulmate indicator), Venus‑Mars conjunction (classic romance), composite Sun‑Moon harmony, and North Node connections.",
+            "overall_assessment": "exceptional compatibility with strong soulmate potential. With effort in understanding emotional differences, this relationship can thrive long‑term."
+          },
+          "karmic_sample": {
+            "score": 62,
+            "threshold": "Challenging - Requires significant compromise and growth",
+            "scoring_breakdown": "Romantic Attraction: 15/25, Emotional Compatibility: 10/20, Intellectual Connection: 8/15, Long‑Term Stability: 12/20, Spiritual Connection: 12/15, Growth Potential: 5/5",
+            "sun_moon_interpretation": "Sun square Moon creates emotional friction and different needs. Growth comes through learning to accommodate each other’s rhythms.",
+            "venus_mars_interpretation": "Venus square Mars gives intense attraction but frequent conflict over desires and approaches to love.",
+            "house_overlay_summary": "Your Saturn in their 7th house adds a karmic responsibility; their Pluto in your 8th house brings deep transformation through power dynamics.",
+            "composite_sun_sign": "Scorpio",
+            "composite_sun_house": "8th",
+            "composite_sun_meaning": "Transformation, depth, intimacy. The relationship is about profound change and merging.",
+            "red_flags": "Pluto hard aspects (obsessive potential), Saturn conjunct Moon (emotional restriction).",
+            "green_lights": "North Node connections (fated growth), Eros‑Psyche aspects (soulmate undertones).",
+            "overall_assessment": "intense and challenging, but with high growth potential. This relationship may serve a karmic purpose, pushing both to evolve."
+          },
+          "friendship_sample": {
+            "score": 78,
+            "threshold": "Compatible - Workable with effort, good potential",
+            "scoring_breakdown": "Romantic Attraction: 10/25, Emotional Compatibility: 15/20, Intellectual Connection: 14/15, Long‑Term Stability: 18/20, Spiritual Connection: 11/15, Growth Potential: 10/5 (bonus)",
+            "sun_moon_interpretation": "Sun sextile Moon offers easy emotional understanding and support.",
+            "venus_mars_interpretation": "Venus trine Mars gives harmonious romantic‑sexual flow if romance develops, but also supports creative collaboration.",
+            "house_overlay_summary": "Mercury in 3rd house overlays enhance communication; Jupiter in 11th house supports shared social circles.",
+            "composite_sun_sign": "Gemini",
+            "composite_sun_house": "11th",
+            "composite_sun_meaning": "Communication, learning, versatility. The relationship is about sharing ideas and connecting with communities.",
+            "red_flags": "Minimal; minor squares in Mercury that can be overcome with clear communication.",
+            "green_lights": "Strong Mercury aspects, Jupiter aspects, and shared values.",
+            "overall_assessment": "an excellent intellectual and social partnership with potential for a lasting friendship or creative collaboration."
+          }
+        }
+      }
+    }
+  }
+}

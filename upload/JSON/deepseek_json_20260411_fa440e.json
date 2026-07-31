@@ -1,0 +1,684 @@
+{
+  "master_astrology_system_unified": {
+    "title": "Master Unified Astrology System — Financial Engine, Psychological Integration, Asteroid Database, and Complete Framework v7.2",
+    "version": "7.2",
+    "compiled": "2026-04-11",
+    "description": "Single integrated JSON combining: Financial Astrology Engine v2 (5-score pipeline with transit multipliers and TNO integration), Master Astrology Framework v7.2 (dominants, midpoints, Uranian, aspects, dignities, life themes, Jungian integration, asteroid database, TNOs with financial roles, medical midpoints), and Expansions & Enrichments v6.2. Now includes TNO financial modifiers: Eris (volatility multiplier), Haumea (creativity/fertility bonus), Sedna (risk/transformation factor).",
+    "orb_maximum": "2.0° for all aspects, activations, and pictures; partile <0°15' for life-defining events",
+    "core_philosophy": "Every chart is a consciousness command center. Tight orbs (<1°) and midpoint tree activations reveal life purpose with mathematical certainty. All extra points (asteroids, TNOs, Lilith, angles) are normalized into keyword sets and included in dominant scoring. The psychological journey from Shadow to Self is mirrored in midpoint trees and planetary pictures. Financial potential is encoded in the same architecture — wealth, career, and speculative scores emerge from the same planetary weight matrix as psychological scoring.",
+
+    "financial_astrology_engine": {
+      "title": "Financial Astrology Engine v2 — with TNO Integration",
+      "system": {
+        "mode": "deterministic_multi_layer_scoring",
+        "architecture": "pipeline",
+        "output_range": "0-100 normalized scores",
+        "core_outputs": ["wealth_score", "career_score", "business_score", "speculative_score", "timing_score"],
+        "design_principle": "Converts natal planetary placements, aspects, house positions, dignity states, asteroid injections, fixed star activations, TNO modifiers, and transit multipliers into normalized 0-100 scores across five financial domains."
+      },
+      "input_layer": {
+        "supported_formats": [
+          "natal_chart.csv",
+          "natal_chart.json",
+          "natal_chart.xlsx",
+          "transits.csv",
+          "transits.json",
+          "astro_data_sheet.pdf (structured extraction required)"
+        ],
+        "required_schema": {
+          "planet_row": {
+            "planet": "string — planet or point name",
+            "sign": "string — zodiac sign",
+            "degree": "float — degree within sign (0.0–29.99)",
+            "house": "int — house number (1–12)"
+          },
+          "aspect_row": {
+            "planet_a": "string",
+            "planet_b": "string",
+            "aspect_type": "conjunction | sextile | square | trine | opposition",
+            "orb": "float — degrees of separation from exact"
+          },
+          "optional_layers": {
+            "asteroids": ["Pallas", "Juno", "Vesta", "Ceres", "Fortuna"],
+            "fixed_stars": ["Regulus", "Spica", "Aldebaran", "Sirius"],
+            "points": ["Part_of_Fortune", "Vertex", "North_Node", "South_Node"],
+            "tnos": ["Eris", "Sedna", "Haumea"]
+          }
+        }
+      },
+      "normalization_engine": {
+        "orb_weighting": {
+          "0_to_2_degrees": { "multiplier": 1.0, "description": "Full weight — partile or near-partile; maximum activation" },
+          "2_to_5_degrees": { "multiplier": 0.8, "description": "Strong weight — clearly within orb" },
+          "5_to_8_degrees": { "multiplier": 0.5, "description": "Moderate weight — present but reduced" },
+          "8_to_12_degrees": { "multiplier": 0.2, "description": "Weak weight — background influence only" }
+        },
+        "dignity_modifiers": {
+          "domicile": { "multiplier": 1.3, "description": "Planet in its own sign — comfortable, expressive, well-resourced" },
+          "exaltation": { "multiplier": 1.5, "description": "Planet in its sign of exaltation — maximum strength and favorable expression" },
+          "fall": { "multiplier": 0.7, "description": "Planet in its sign of fall — weakened, inhibited, below peak capacity" },
+          "detriment": { "multiplier": 0.6, "description": "Planet in its sign of detriment — uncomfortable, working against its nature" },
+          "peregrine": { "multiplier": 1.0, "description": "No dignity or debility — neutral expression" },
+          "triplicity": { "multiplier": 1.1, "description": "Element ruler — moderate dignity boost" },
+          "term": { "multiplier": 1.05, "description": "Bound ruler — minor dignity boost" },
+          "face": { "multiplier": 1.02, "description": "Decan ruler — minimal dignity boost" }
+        }
+      },
+      "weight_matrix": {
+        "planets": {
+          "Jupiter": { "weight": 10, "financial_role": "Primary wealth significator — expansion, abundance, luck, opportunity, growth" },
+          "Venus": { "weight": 9, "financial_role": "Value, pleasure, money flow, aesthetics, what attracts wealth" },
+          "Sun": { "weight": 8, "financial_role": "Leadership, visibility, career identity, vitality driving success" },
+          "Mercury": { "weight": 7, "financial_role": "Commerce, communication, contracts, information as currency" },
+          "Pluto": { "weight": 7, "financial_role": "Transformation of wealth, inheritance, power through resources, deep financial change" },
+          "Saturn": { "weight": 6, "financial_role": "Stability, long-term structure, earned wealth through discipline and time" },
+          "Uranus": { "weight": 6, "financial_role": "Sudden windfalls, innovative income streams, disruption and reinvention of financial patterns" },
+          "Mars": { "weight": 5, "financial_role": "Drive to earn, entrepreneurial initiative, execution and competitive effort" },
+          "Moon": { "weight": 5, "financial_role": "Public success, mass appeal, emotional relationship to money, cyclical financial patterns" },
+          "Neptune": { "weight": 4, "financial_role": "Intangible assets, creative income, spiritual economy, risk of financial illusion or dissolution" }
+        },
+        "houses": {
+          "2nd": { "weight": 10, "description": "Primary house of personal wealth, earned income, values, material resources" },
+          "8th": { "weight": 9, "description": "Shared resources, inheritance, investment returns, transformation of wealth, other people's money" },
+          "10th": { "weight": 9, "description": "Career, public reputation, professional authority, status-based earning" },
+          "5th": { "weight": 6, "description": "Speculative investments, gambling, creative enterprise, risk-taking for gain" },
+          "11th": { "weight": 7, "description": "Groups, networks, income from career, goals and wishes fulfilled, collective financial participation" }
+        },
+        "aspects": {
+          "conjunction": { "weight": 9, "modifier": "positive", "description": "Planets fused — maximum combined influence, intensified for better or worse depending on planets" },
+          "trine": { "weight": 8, "modifier": "positive", "description": "Natural flow — easeful wealth expression, talent comes without forcing" },
+          "sextile": { "weight": 6, "modifier": "positive", "description": "Opportunity — wealth available with effort; doors open when approached" },
+          "square": { "weight": -6, "modifier": "negative", "description": "Friction — obstacles to wealth expression; tension requires resolution before gains flow" },
+          "opposition": { "weight": -7, "modifier": "negative", "description": "Polarization — wealth pulled in opposing directions; external conflicts around resources" }
+        },
+        "asteroids": {
+          "Pallas": { "weight": 6, "financial_role": "Strategic pattern recognition in business; seeing opportunities others miss" },
+          "Juno": { "weight": 5, "financial_role": "Partnership-based wealth; financial dynamics in committed relationships and business alliances" },
+          "Vesta": { "weight": 4, "financial_role": "Focused dedication that builds wealth; the craft or practice that generates income through devotion" },
+          "Ceres": { "weight": 5, "financial_role": "Agricultural cycles of wealth; nurturing enterprises; food, land, and natural resources" },
+          "Fortuna": { "weight": 7, "financial_role": "The wheel of fortune; cyclical luck; where natural abundance flows without forced effort" }
+        },
+        "fixed_stars": {
+          "Regulus": { "weight": 8, "description": "Royal star — great fame and financial prominence; success can be lost if revenge is taken" },
+          "Spica": { "weight": 7, "description": "The most fortunate star — gifts, talent, and luck in abundance; natural blessing" },
+          "Aldebaran": { "weight": 6, "description": "Wealth and honor through integrity; material success that depends on moral foundation" },
+          "Sirius": { "weight": 7, "description": "Fame, ambition, and wealth through visible achievement; the star of worldly success" }
+        },
+        "points": {
+          "Part_of_Fortune": { "weight": 10, "description": "Primary Arabic Lot of abundance — the body's natural luck and the meeting point of Sun, Moon, and Ascendant for material joy" },
+          "Vertex": { "weight": 7, "description": "Fated encounters that bring financial change; destiny-activated financial turning points" },
+          "North_Node": { "weight": 6, "description": "Evolutionary direction for wealth — where soul-aligned financial growth lies" },
+          "South_Node": { "weight": -5, "description": "Karmic financial patterns to release; past-life wealth defaults that may no longer serve" }
+        },
+        "tnos": {
+          "Eris": { "weight": 6, "financial_role": "Volatility multiplier — disruption, whistleblowing, market chaos, gains from exposing hidden value" },
+          "Sedna": { "weight": 5, "financial_role": "Risk factor & transformation catalyst — scarcity programming, inheritance curses, wealth through descent" },
+          "Haumea": { "weight": 7, "financial_role": "Creativity/fertility bonus — rapid manifestation, multiple income streams, regenerative business models" }
+        }
+      },
+      "scoring_kernel": {
+        "natal_score_formula": {
+          "formula": "Σ(planet_weight × house_weight × aspect_weight × orb_modifier × dignity_modifier) + Σ(tno_modifiers)",
+          "description": "Core scoring function. Each planetary placement contributes to the financial score through multiplicative combination of its intrinsic weight, the house it occupies, any aspects it forms, the tightness of those aspects, and its dignity state. TNOs add supplementary modifiers (penalties or bonuses) based on their archetypal role."
+        },
+        "asteroid_injection": {
+          "formula": "asteroid_weight × house_weight × aspect_modifier",
+          "description": "Asteroids add supplementary financial signal — lighter than planets but meaningful when conjunct key house cusps or aspecting wealth significators within 2°"
+        },
+        "fixed_star_injection": {
+          "formula": "fixed_star_weight × angle_conjunction_bonus",
+          "condition": "Only applied if fixed star is within <2° orb of a natal planet or angle",
+          "angle_bonus": 1.5,
+          "description": "Fixed stars dramatically amplify natal planets when conjunct — Spica conjunct Venus is a different signature than Spica alone"
+        },
+        "point_system": {
+          "formula": "point_weight × house_multiplier × aspect_context",
+          "description": "Part of Fortune, Vertex, and Nodes are scored by their house placement and the aspects they receive"
+        },
+        "tno_financial_modifiers": {
+          "title": "TNO Integration into Financial Scoring",
+          "description": "Eris, Sedna, and Haumea are not primary wealth significators but act as modifiers that adjust raw scores. They are evaluated during Step 5 (apply extras) and modify wealth_score, speculative_score, and business_score.",
+          "modifiers": [
+            {
+              "tno": "Eris (136199)",
+              "role": "Volatility Multiplier",
+              "rules": [
+                {
+                  "condition": "Eris conjunct, square, or opposition to Jupiter, Venus, or Part of Fortune within 2°",
+                  "effect_on_wealth_score": "Multiply raw wealth_score by 1.2 (positive volatility) — gains from disruption, whistleblowing, or exposing hidden assets",
+                  "effect_on_speculative_score": "Multiply raw speculative_score by 1.4 — high-risk, high-reward scenarios where chaos creates profit",
+                  "risk_note": "Adds extreme volatility; gains may be followed by losses if not managed."
+                },
+                {
+                  "condition": "Eris in 2nd, 5th, or 8th house within 2° of cusp",
+                  "effect_on_wealth_score": "+10 points (if no hard aspects to Jupiter/Venus) — independent wealth through outsider status",
+                  "effect_on_speculative_score": "+15 points — natural talent for contrarian investments"
+                },
+                {
+                  "condition": "Eris conjunct South Node within 1°",
+                  "effect_on_wealth_score": "-20 points — karmic pattern of being excluded from wealth; requires conscious justice work to unlock"
+                }
+              ]
+            },
+            {
+              "tno": "Sedna (90377)",
+              "role": "Risk Factor & Transformation Catalyst",
+              "rules": [
+                {
+                  "condition": "Sedna in hard aspect (conjunction, square, opposition, quincunx) to 2nd or 8th house ruler within 2°",
+                  "effect_on_wealth_score": "-15 points — financial vulnerability from betrayal or scarcity programming",
+                  "effect_on_speculative_score": "-20 points — all-or-nothing gambling that mirrors emotional wounds"
+                },
+                {
+                  "condition": "Sedna in 2nd or 8th house (orb ≤ 2° to cusp)",
+                  "effect_on_wealth_score": "-10 points, but +5 if trine or sextile Jupiter (redemption path)",
+                  "effect_on_speculative_score": "-15 points"
+                },
+                {
+                  "condition": "Sedna conjunct Venus or Jupiter within 1°",
+                  "effect_on_wealth_score": "0 net (‑20 penalty +20 bonus) — extreme polarization; wealth through transformation of betrayal into art or healing",
+                  "description": "The native may attract and lose wealth repeatedly until they consciously integrate the Sedna wound."
+                },
+                {
+                  "condition": "Sedna in flowing aspect (trine, sextile) to 2nd house ruler",
+                  "effect_on_wealth_score": "+5 (mitigation of penalty) — conscious descent yields resilience and ocean-related income"
+                }
+              ]
+            },
+            {
+              "tno": "Haumea (136108)",
+              "role": "Creativity/Fertility Bonus",
+              "rules": [
+                {
+                  "condition": "Haumea conjunct, trine, or sextile Venus, Jupiter, or Part of Fortune within 2°",
+                  "effect_on_wealth_score": "+15 points — rapid manifestation of wealth through creative projects, fertility industries, or regenerative businesses",
+                  "effect_on_business_score": "+20 points — high efficiency in bringing ideas to market; multiple income streams born from one source"
+                },
+                {
+                  "condition": "Haumea in 5th, 10th, or 11th house (orb ≤ 2° to cusp)",
+                  "effect_on_wealth_score": "+10 points — prolific output in career or creative networks",
+                  "effect_on_speculative_score": "+10 points — luck in speculative ventures related to children, entertainment, or tech"
+                },
+                {
+                  "condition": "Haumea in hard aspect (square, opposition) to Saturn or Pluto",
+                  "effect_on_wealth_score": "0 net (bonus blocked) — creative fertility is present but delayed or burdened by responsibility; requires overcoming structural blocks"
+                }
+              ]
+            }
+          ],
+          "integration_note": "TNO modifiers are applied after the base natal scores are computed, before normalization. They do not replace the weight matrix but adjust raw scores multiplicatively or additively as specified. For transit engine, TNOs are not used as transiting bodies (except generational studies), but their natal positions are fixed."
+        }
+      },
+      "transit_engine": {
+        "allowed_transiting_bodies": ["Jupiter", "Saturn", "Uranus", "Neptune", "Pluto", "Eclipses"],
+        "excluded": ["Sun", "Moon", "Mercury", "Venus", "Mars — too fast-moving for sustained financial timing; use for short-term tactical timing only"],
+        "activation_rules": {
+          "conjunction": { "multiplier": 1.0, "description": "Maximum activation — transiting body fused with natal point" },
+          "opposition": { "multiplier": 0.8, "description": "High activation — external pressure that forces financial action or reckoning" },
+          "trine": { "multiplier": 0.7, "description": "Flowing activation — opportunities presented with ease" },
+          "square": { "multiplier": 0.6, "description": "Challenging activation — obstacles that nevertheless force financial movement" },
+          "sextile": { "multiplier": 0.5, "description": "Mild activation — background opportunity that rewards initiative" }
+        },
+        "timing_multipliers": {
+          "Jupiter_return": { "multiplier": 1.4, "period": "Every ~12 years", "description": "The most reliable financial expansion window — Jupiter returns to its natal position, opening a new prosperity cycle. The 12-year period begins its new chapter." },
+          "Saturn_return": { "multiplier": 1.2, "period": "Ages 29-30, 58-60", "description": "Financial restructuring — what was built is tested; what survives is solid. The second Saturn return brings financial consolidation and legacy." },
+          "Eclipse_window": { "multiplier": 1.3, "period": "Two eclipse seasons per year", "description": "Eclipses near natal wealth points (2H, 8H, 10H rulers, Venus, Jupiter, POF) indicate major financial change — endings that clear space or beginnings that change trajectory." },
+          "Pluto_hit_2nd_or_10th": { "multiplier": 1.5, "period": "Once in a generation; years-long", "description": "The most transformational financial event. Pluto through the 2nd house permanently transforms the relationship to money and values. Through the 10th, career undergoes irreversible restructuring toward authentic power." },
+          "Uranus_trigger": { "multiplier": 1.25, "period": "Approximately every 7 years for major contacts", "description": "Sudden, unexpected financial breakthroughs or disruptions. The pattern that Uranus activates either liberates or uproots — sometimes both simultaneously." }
+        }
+      },
+      "score_buckets": {
+        "wealth_score": {
+          "domain": "Personal wealth accumulation and financial magnetism",
+          "components": ["2nd_house planets and cusp", "Venus sign/house/aspects", "Jupiter sign/house/aspects", "Fortuna asteroid", "Part_of_Fortune", "TNO modifiers (Eris, Sedna, Haumea)"],
+          "formula": "Normalized weighted sum of all 2nd-house, Venus, Jupiter, Fortuna, and POF contributions, adjusted by TNO modifiers",
+          "high_score_indicators": ["Jupiter in 2nd in domicile/exaltation", "Venus trine Jupiter", "Fortuna conjunct ASC", "POF in 2nd or 8th", "Spica conjunct Venus", "Haumea trine Venus"],
+          "low_score_indicators": ["Saturn in 2nd afflicted", "Neptune square Venus/Jupiter", "South Node in 2nd", "Venus in detriment/fall with hard aspects", "Sedna square 2nd ruler"]
+        },
+        "career_score": {
+          "domain": "Professional trajectory, authority, public recognition, and career satisfaction",
+          "components": ["10th_house planets and MC sign", "Sun sign/house/aspects", "Saturn sign/house/aspects", "Jupiter in 10th or aspecting MC"],
+          "formula": "Leadership index + stability index = career score",
+          "leadership_index": "Sun weight × house weight × aspect quality × dignity",
+          "stability_index": "Saturn weight × house weight × aspect quality",
+          "high_score_indicators": ["Sun in 10th", "Saturn trine MC", "Regulus conjunct MC", "Jupiter conjunct Sun", "Kronos = MC midpoint"],
+          "low_score_indicators": ["Neptune square MC", "Saturn square Sun (in detriment)", "Uranus conjunct 10th in hard aspect to ruler"]
+        },
+        "business_score": {
+          "domain": "Entrepreneurial capacity, commercial intelligence, innovation, and execution",
+          "components": ["Mercury sign/house/aspects", "Mars sign/house/aspects", "11th_house emphasis", "Uranus aspects to Mercury or Mars", "Haumea aspects to Mercury or Venus"],
+          "formula": "Commerce factor + innovation factor + execution power + Haumea efficiency bonus",
+          "high_score_indicators": ["Mercury in 3rd or 10th in dignity", "Mars trine Mercury", "Uranus sextile Mercury", "11th house stellium", "Haumea trine Mercury"],
+          "low_score_indicators": ["Mercury retrograde in detriment square Saturn", "Mars in fall square Mercury", "Neptune square Mercury"]
+        },
+        "speculative_score": {
+          "domain": "Investment risk appetite, speculation, gambling, and creative enterprise returns",
+          "components": ["5th_house planets and cusp", "Uranus aspects", "Neptune aspects", "Jupiter aspects", "Eris volatility multiplier", "Sedna risk penalty"],
+          "formula": "Risk tolerance + expansion capacity + volatility index + TNO speculative adjustments",
+          "high_score_indicators": ["Uranus in 5th", "Jupiter trine Uranus", "Sun in 5th with positive aspects", "North Node in 5th", "Eris trine Jupiter"],
+          "low_score_indicators": ["Saturn in 5th in fall", "Neptune square 5th ruler", "South Node in 5th with hard aspects", "Sedna square 5th ruler"]
+        },
+        "timing_score": {
+          "domain": "Current financial activation level based on transits, eclipses, and returns",
+          "components": ["Outer planet transits to wealth houses and points", "Eclipse contacts to natal financial indicators", "Jupiter/Saturn returns"],
+          "formula": "Σ(transit_activation_multiplier × natal_resonance_score) = timing_score",
+          "description": "The timing score indicates HOW ACTIVE the financial potential currently is, regardless of the underlying natal score. A person with a moderate wealth score but extreme timing score is in a peak window. A high wealth score with low timing score indicates potential not yet activated.",
+          "peak_window_indicators": ["Jupiter transit over natal 2nd or POF", "Eclipse on natal Venus or Jupiter", "Pluto entering natal 2nd or 10th", "Jupiter return active"],
+          "low_window_indicators": ["Saturn transit over natal Venus or Jupiter (delay period)", "Neptune over natal 2nd (confusion period)", "Post-eclipse quiet period"]
+        }
+      },
+      "computation_pipeline": {
+        "step_1_parse_input": { "action": "Extract all planets, houses, aspects, asteroids, fixed stars, points, and TNOs from input data", "output": "Structured internal representation of the chart" },
+        "step_2_normalize_orbs": { "action": "Apply orb_weighting multipliers to all aspect scores", "output": "Orb-adjusted aspect weights" },
+        "step_3_apply_dignities": { "action": "Look up each planet's sign position in the dignity table and apply the appropriate modifier", "output": "Dignity-adjusted planet weights" },
+        "step_4_compute_natal_scores": { "action": "Apply the core scoring kernel: planet_weight × house_weight × aspect_weight × orb_modifier × dignity_modifier for each relevant planetary placement", "output": "Raw natal contribution scores per planet" },
+        "step_5_apply_extras": { "action": "Inject asteroid scores, fixed star bonuses (if within 2° orb), point scores, AND TNO modifiers (Eris, Sedna, Haumea) according to tno_financial_modifiers rules", "output": "Total raw score pool with all contributions and TNO adjustments" },
+        "step_6_apply_transits": { "action": "Identify active outer planet transits and apply timing multipliers to the relevant natal score components", "output": "Transit-activated score components" },
+        "step_7_compute_subscores": { "action": "Sum and weight contributions for each of the five score buckets: wealth, career, business, speculative, timing", "output": "Raw subscore values" },
+        "step_8_normalize_0_100": { "action": "Apply sigmoid scaling or linear clamp to normalize raw scores to the 0-100 range", "normalization_method": { "option_a_sigmoid": "score_normalized = 100 / (1 + e^(-k * (raw_score - midpoint)))", "option_b_linear_clamp": "score_normalized = clamp(raw_score / max_possible * 100, 0, 100)" }, "output": "Normalized 0-100 scores per bucket" },
+        "step_9_output_json": { "action": "Compile final structured JSON output with all scores and diagnostics", "output": "Final output schema (see output_schema)" }
+      },
+      "output_schema": {
+        "final_scores": { "wealth_score": "integer 0-100", "career_score": "integer 0-100", "business_score": "integer 0-100", "speculative_score": "integer 0-100", "timing_score": "integer 0-100" },
+        "diagnostics": { "dominant_planets": "array of strings", "dominant_houses": "array of ints", "wealth_signatures": "array of strings", "risk_factors": "array of strings", "high_activation_periods": "array of strings" },
+        "example_output": {
+          "wealth_score": 82,
+          "career_score": 74,
+          "business_score": 68,
+          "speculative_score": 55,
+          "timing_score": 91,
+          "diagnostics": {
+            "dominant_planets": ["Jupiter (2H, domicile)", "Venus (10H, trine Jupiter)", "Sun (11H, sextile MC)"],
+            "dominant_houses": [2, 10, 11],
+            "wealth_signatures": ["Jupiter in 2H Pisces (domicile) trine Venus in 10H Cancer — primary wealth signature", "Part of Fortune in 2H conjunct Jupiter — natural abundance marker", "Spica conjunct Venus within 1° — fortunate fixed star boost"],
+            "risk_factors": ["Neptune square 2H ruler — potential for financial confusion or idealization of money", "Saturn in 8th opposing Venus — delayed returns from investments"],
+            "high_activation_periods": ["Jupiter return active (March 2026 – June 2026) — peak abundance window", "Eclipse conjunct natal POF (April 2026) — financial turning point", "Pluto sextile natal Venus (2025-2027) — sustained wealth transformation"]
+          }
+        }
+      },
+      "interpretation_thresholds": {
+        "90_to_100": { "label": "Extreme Financial Magnetism", "description": "Multiple wealth channels simultaneously active. Near-perfect alignment of natal potential and timing. Rare — perhaps 2-5% of charts in any given year. Financial opportunities arise with minimal effort; the challenge is managing abundance rather than creating it.", "action": "Maximize — expand aggressively within ethical and practical limits" },
+        "75_to_89": { "label": "Strong Earning Potential", "description": "Stable upward trajectory with multiple financial assets active. Clear career or wealth strengths with manageable challenges. The majority of the top financial performers fall in this range.", "action": "Optimize — refine strategy, reduce friction, build on existing strengths" },
+        "50_to_74": { "label": "Moderate Functional Financial Path", "description": "Basic financial functionality with room for development. Some wealth indicators present but not fully activated. The middle range — comfortable but not exceptional without deliberate effort.", "action": "Develop — identify specific weak indicators and address them through timing and strategy" },
+        "30_to_49": { "label": "Volatile — Structure and Timing Required", "description": "Significant financial challenges with some assets present. Volatility is likely without conscious management. This range often indicates the classic 'up and down' financial pattern — brilliant peaks and difficult troughs.", "action": "Stabilize — prioritize Saturn/2nd-house grounding; avoid speculation; build structure before expansion" },
+        "0_to_29": { "label": "Challenging Pattern — Heavy Restructuring Needed", "description": "Multiple financial impediments active simultaneously. Debt, instability, or fundamental misalignment between values and income are likely. This range calls for fundamental reassessment.", "action": "Restructure — Saturn work (discipline, delayed gratification, professional support); heal the psychological relationship to money before pursuing financial goals" }
+      }
+    },
+
+    "master_framework_v7_2": {
+      "title": "Complete Unified Astrology System v7.2",
+      "description": "Dominants, midpoints, Uranian 8-point system, aspects, dignities, life themes, Unicode symbols, mythic asteroids, Jungian integration, medical midpoints, and TNOs with financial roles.",
+      "angles_and_mathematical_points": {
+        "ASC": { "full": "Ascendant", "keywords": ["identity", "mask", "first impressions", "body", "ego"], "weight_in_dominants": 0.8, "house": 1, "financial_relevance": "House 1 ruler condition affects overall chart vitality and earning capacity expression" },
+        "DSC": { "full": "Descendant", "keywords": ["partnership", "mirror", "open enemies", "marriage"], "weight_in_dominants": 0.8, "house": 7, "financial_relevance": "Partnership house — business partnerships, marriage as financial vehicle" },
+        "MC": { "full": "Medium Coeli", "keywords": ["career", "fame", "vocation", "public reputation"], "weight_in_dominants": 1.0, "house": 10, "financial_relevance": "Primary career angle — highest financial authority point; MC sign and ruler are critical for career scoring" },
+        "IC": { "full": "Imum Coeli", "keywords": ["roots", "home", "family", "private self"], "weight_in_dominants": 0.7, "house": 4, "financial_relevance": "Inherited patterns around money; real estate; family wealth" },
+        "EQ": { "full": "Equatorial Ascendant", "keywords": ["primal instinct", "survival", "untamed self"], "weight_in_dominants": 0.6 },
+        "AP": { "full": "Aries Point (0° Aries)", "keywords": ["collective cycles", "new beginnings", "global initiation"], "weight_in_dominants": 0.4 },
+        "Galactic_Center": { "longitude_tropical": "27° Sagittarius", "keywords": ["cosmic consciousness", "starseed", "enlightenment", "mass awakening"], "weight_in_dominants": 0.9, "orb": 1.5 },
+        "Great_Attractor": { "longitude_tropical": "~14° Sagittarius", "keywords": ["destiny", "magnetism", "collective pull", "unknown", "attraction"], "weight_in_dominants": 0.7, "orb": 2.0 },
+        "ARMC": { "full": "Armillary / Aries Point variant", "keywords": ["armillary", "equator", "celestial sphere", "measurement", "axis"], "weight_in_dominants": 0.3 },
+        "Isis_Transpluto": { "full": "Isis-Transpluto (hypothetical)", "keywords": ["beyond Pluto", "hidden power", "transformation", "mystery", "collective unconscious"], "weight_in_dominants": 0.5, "orb": 1.5 }
+      },
+      "essential_dignities_table": {
+        "domicile": { "Sun": "Leo", "Moon": "Cancer", "Mercury": ["Gemini", "Virgo"], "Venus": ["Taurus", "Libra"], "Mars": ["Aries", "Scorpio"], "Jupiter": ["Sagittarius", "Pisces"], "Saturn": ["Capricorn", "Aquarius"], "Uranus": "Aquarius", "Neptune": "Pisces", "Pluto": "Scorpio" },
+        "exaltation": { "Sun": "Aries", "Moon": "Taurus", "Mercury": "Virgo", "Venus": "Pisces", "Mars": "Capricorn", "Jupiter": "Cancer", "Saturn": "Libra", "Uranus": "Scorpio", "Neptune": "Cancer", "Pluto": "Aries" },
+        "detriment": { "Sun": "Aquarius", "Moon": "Capricorn", "Mercury": ["Sagittarius", "Pisces"], "Venus": ["Aries", "Scorpio"], "Mars": ["Libra", "Taurus"], "Jupiter": ["Gemini", "Virgo"], "Saturn": ["Cancer", "Leo"], "Uranus": "Leo", "Neptune": "Virgo", "Pluto": "Taurus" },
+        "fall": { "Sun": "Libra", "Moon": "Scorpio", "Mercury": "Pisces", "Venus": "Virgo", "Mars": "Cancer", "Jupiter": "Capricorn", "Saturn": "Aries", "Uranus": "Taurus", "Neptune": "Capricorn", "Pluto": "Libra" }
+      },
+      "asteroid_theme_groups": {
+        "Love_and_Relationship": { "asteroids": [433, 16, 1221, 763, 1388, 80], "keywords": ["love", "romance", "desire", "attraction"], "archetype_link": "Anima/Animus", "financial_note": "Relationship wealth — what is gained or lost through partnership" },
+        "Healing_and_Health": { "asteroids": [2060, 10, 2878, 4581], "keywords": ["healing", "medicine", "wound", "remedy"], "archetype_link": "Wounded Healer", "financial_note": "Health-sector career indicators; healing as vocation" },
+        "Creativity_and_Arts": { "asteroids": [30, 81, 22, 62, 27, 33, 84, 18, 443], "keywords": ["art", "music", "muse", "creativity"], "archetype_link": "Anima", "financial_note": "Creative income streams; artistic enterprise capacity" },
+        "Fate_and_Destiny": { "asteroids": [97, 120, 273, 128, 3811, 140], "keywords": ["fate", "karma", "destiny", "thread"], "archetype_link": "Fates / Self", "financial_note": "Fated financial cycles — timing of karmic wealth events" },
+        "Kink_and_Taboo": { "asteroids": [80, 1181, 430], "keywords": ["taboo", "kink", "shadow", "rebellion"], "archetype_link": "Shadow (dark feminine)" },
+        "Friendship": { "asteroids": [367, 58], "keywords": ["friendship", "social", "alliance"], "archetype_link": "Persona", "financial_note": "Network as wealth source; social capital" },
+        "Wealth": { "asteroids": [5, 15], "keywords": ["wealth", "abundance", "prosperity"], "archetype_link": "Self (material expression)" },
+        "Wisdom_and_Strategy": { "asteroids": [2, 93, 896], "keywords": ["wisdom", "strategy", "riddle", "craft"], "archetype_link": "Wise Old Man / Animus", "financial_note": "Strategic intelligence applied to career and financial planning" },
+        "Shadow_and_Trauma": { "asteroids": [71, 75, 171, 157, 407, 430, 1566, 1866, 2102, 28978, 37117, 42355, 7066, 90377, 136199], "keywords": ["grief", "loss", "pride", "hubris", "abuse", "isolation", "chaos"], "archetype_link": "Shadow", "financial_note": "Financial shadow patterns — self-sabotage, hubris-driven losses" },
+        "Magic_and_Occult": { "asteroids": [34, 42, 100, 1181, 1198], "keywords": ["magic", "witchcraft", "heka", "occult", "mystery"], "archetype_link": "Shadow / Anima" }
+      },
+      "mythic_asteroids_and_points_database": {
+        "title": "Mythic Asteroids, Centaurs, TNOs & Extra Points — Complete Database",
+        "version": "1.2",
+        "total_entries": 88,
+        "description": "Comprehensive list of mythologically named asteroids, centaurs, trans-Neptunian objects, and astronomical points with keywords, categories, Jungian archetype cross-references, and financial relevance notes. Enhanced with evolutionary TNO archetypes (Eris, Sedna, Haumea).",
+        "asteroids": [
+          { "number": 1, "name": "Ceres", "keywords": ["nurturing", "motherhood", "agriculture", "cycles", "loss"], "category": "Feminine/Nurturing", "archetype_link": "Great Mother", "mythology": "Roman goddess of the harvest whose grief at daughter Persephone's abduction created the seasons. Her myth encodes the cycles of loss and return, and the emotional cost of productivity.", "financial_note": "Agricultural cycles; food and land investments; business nurturing" },
+          { "number": 2, "name": "Pallas", "keywords": ["wisdom", "strategy", "patterns", "justice", "craftsmanship"], "category": "Wisdom/Strategy", "archetype_link": "Wise Old Man / Animus", "mythology": "Pallas Athena — born fully armored from Zeus's head. The strategic mind, the pattern recognizer, the mentor in the realm of craft and intelligent warfare.", "financial_note": "Strategic pattern recognition in business; investment strategy; legal acumen" },
+          { "number": 3, "name": "Juno", "keywords": ["marriage", "commitment", "jealousy", "partnership", "power"], "category": "Relationships", "archetype_link": "Anima/Animus", "mythology": "Roman queen of the gods, wife of Jupiter. Endlessly betrayed, fiercely committed. Juno in the chart describes the soul-mate pattern sought and the wound of betrayal within commitment.", "financial_note": "Partnership dynamics; what is gained or lost through committed alliances" },
+          { "number": 4, "name": "Vesta", "keywords": ["focus", "devotion", "sacred fire", "home", "purity"], "category": "Spiritual/Dedication", "archetype_link": "Self", "mythology": "Roman goddess of the sacred hearth flame tended by the Vestal Virgins. Represents the center — the thing that is kept burning when all else changes.", "financial_note": "Career devotion; craft that generates income through focused dedication" },
+          { "number": 5, "name": "Astraea", "keywords": ["justice", "innocence", "cosmic order", "virgin", "balance"], "category": "Justice/Karma", "archetype_link": "Shadow (projected justice)", "mythology": "The last Olympian to leave earth at the end of the Golden Age — goddess of justice and starry innocence who mourned the world's corruption. Her ascent became the constellation Virgo." },
+          { "number": 6, "name": "Hebe", "keywords": ["service", "youth", "cupbearer", "rejuvenation", "helping"], "category": "Service/Youth", "archetype_link": "Persona (social role)", "mythology": "Goddess of youth, cupbearer to the gods on Olympus. She poured the nectar of the divine — youth freely given in service." },
+          { "number": 7, "name": "Iris", "keywords": ["messages", "rainbows", "communication", "bridges", "divine messenger"], "category": "Communication", "archetype_link": "Trickster / Messenger", "mythology": "Rainbow goddess and divine messenger — she could travel between heaven, earth, and the underworld carrying messages across realms." },
+          { "number": 10, "name": "Hygiea", "keywords": ["health", "hygiene", "prevention", "cleanliness", "wellness"], "category": "Health/Healing", "archetype_link": "Healer (Chironic)", "mythology": "Daughter of Asclepius, goddess of health and hygiene. She represents the preventive principle — maintaining wellness rather than curing illness.", "financial_note": "Health-sector career; wellness as vocation" },
+          { "number": 16, "name": "Psyche", "keywords": ["soul", "mind", "psychological depth", "love", "trust"], "category": "Soul/Psychology", "archetype_link": "Anima/Animus (inner soul)", "mythology": "A mortal woman whose love for Eros led to trials set by Aphrodite, culminating in immortality and divine union. She represents the soul's journey through hardship to wholeness — consciousness earned through love.", "psychological_stage": "Albedo (Anima/Animus dialogue)" },
+          { "number": 30, "name": "Urania", "keywords": ["astronomy", "astrology", "cosmic order", "muse", "celestial"], "category": "Muse/Arts", "archetype_link": "Anima (inspiration)", "mythology": "Muse of astronomy and celestial mysteries — she who inspires the study of the stars and their meaning." },
+          { "number": 34, "name": "Circe", "keywords": ["magic", "transformation", "enchantment", "witchcraft", "power"], "category": "Magic/Occult", "archetype_link": "Shadow (dark feminine)", "mythology": "Sorceress daughter of Helios who transformed Odysseus's men into pigs. Neither purely evil nor benign — she is power incarnate, capable of both transformation and restoration depending on whether one approaches her with respect or contempt." },
+          { "number": 42, "name": "Isis", "keywords": ["magic", "motherhood", "resurrection", "devotion", "protection"], "category": "Feminine/Spiritual", "archetype_link": "Great Mother / Anima", "mythology": "Supreme Egyptian sorceress and devoted wife — she gathered the dismembered pieces of Osiris and resurrected him through magical devotion. The most complete feminine archetype: lover, mother, healer, magician, and queen." },
+          { "number": 55, "name": "Pandora", "keywords": ["curiosity", "consequences", "hope", "release", "creation"], "category": "Fate/Karma", "archetype_link": "Shadow (unleashing)", "mythology": "The first woman, created by Hephaistos at Zeus's command and given a jar containing all the world's evils. Her curiosity opened it — releasing suffering into the world. But Hope remained inside.", "key_insight": "Pandora is the archetype of innocent curiosity triggering irreversible consequence — and of Hope preserved at the bottom of catastrophe." },
+          { "number": 71, "name": "Niobe", "keywords": ["grief", "pride", "loss", "petrification", "mourning"], "category": "Shadow/Grief", "archetype_link": "Shadow (unprocessed grief)", "mythology": "Queen who boasted that her fourteen children surpassed those of Leto — her hubris caused all fourteen to be killed by Artemis and Apollo. She wept until she turned to stone — still weeping." },
+          { "number": 75, "name": "Eurydike", "keywords": ["lost love", "descent", "retrieval", "looking back", "death"], "category": "Love/Death", "archetype_link": "Anima (lost soul)", "mythology": "Wife of Orpheus — bitten by a serpent on her wedding day, dragged to Hades. Orpheus descended for her and nearly succeeded in bringing her back, but looked back at the last moment." },
+          { "number": 78, "name": "Diana", "keywords": ["hunt", "moon", "independence", "wild", "protection"], "category": "Feminine/Wild", "archetype_link": "Anima (independent)", "mythology": "Roman twin of Apollo — goddess of the hunt, the moon, and wild nature. Fierce protector of the vulnerable, sovereign in her independence." },
+          { "number": 80, "name": "Sappho", "keywords": ["poetry", "female love", "passion", "lyric", "beauty"], "category": "Arts/Love", "archetype_link": "Anima (romantic)", "mythology": "Historical Greek lyric poet of Lesbos whose love poetry — often addressed to women — represents the highest expression of emotional and erotic feeling in verse." },
+          { "number": 81, "name": "Terpsichore", "keywords": ["dance", "movement", "rhythm", "muse", "expression"], "category": "Muse/Arts", "archetype_link": "Anima (creative)", "mythology": "Muse of dance and choral song — she who inspires movement as the language of the soul." },
+          { "number": 93, "name": "Minerva", "keywords": ["wisdom", "craft", "strategy", "weaving", "invention"], "category": "Wisdom/Strategy", "archetype_link": "Animus (wise)", "mythology": "Roman Athena — born fully armored, goddess of wisdom, craft, and intelligent warfare. She invented the arts of civilization.", "financial_note": "Strategic business intelligence; craft as career" },
+          { "number": 97, "name": "Klotho", "keywords": ["spinner of fate", "birth", "beginning", "destiny", "thread"], "category": "Fate/Karma", "archetype_link": "Fates / Self", "mythology": "First of the three Moirai — she spins the thread of life at the moment of birth. Nothing begins without Clotho's spinning." },
+          { "number": 100, "name": "Hekate", "keywords": ["crossroads", "magic", "witchcraft", "torches", "underworld"], "category": "Magic/Occult", "archetype_link": "Shadow (dark feminine) / Anima", "mythology": "Triple goddess of the crossroads — torchbearer between worlds, guide of souls through liminal space, patron of witchcraft. She stands at every threshold where a choice must be made." },
+          { "number": 103, "name": "Hera", "keywords": ["marriage", "jealousy", "queen", "power", "vengeance"], "category": "Relationships", "archetype_link": "Anima (jealous)", "mythology": "Queen of the Greek gods, wife of Zeus — endlessly betrayed and fiercely retaliatory. Hera represents the wound of infidelity within committed partnership and the power dynamics of institutional marriage." },
+          { "number": 114, "name": "Kassandra", "keywords": ["prophet", "unheeded warning", "tragedy", "truth", "madness"], "category": "Shadow/Tragedy", "archetype_link": "Shadow (unheard truth)", "mythology": "Trojan prophetess cursed by Apollo to speak truth that no one believed. She foresaw the fall of Troy and could not prevent it — the archetype of the truth-teller dismissed." },
+          { "number": 120, "name": "Lachesis", "keywords": ["measurer of fate", "life length", "destiny", "allotment", "past"], "category": "Fate/Karma", "archetype_link": "Fates / Self", "mythology": "Middle Moirai — the Measurer. She draws the lot and determines the length of the life-thread. Between Clotho's beginning and Atropos's cut, Lachesis determines HOW LONG.", "financial_note": "Timing of financial cycles — how long a wealth window is allotted" },
+          { "number": 128, "name": "Nemesis", "keywords": ["retribution", "justice", "karma", "punishment", "balance"], "category": "Justice/Karma", "archetype_link": "Shadow (avenger)", "mythology": "Originally 'she who distributes in due proportion' — balance was her first nature. She became the force that corrects hubris and excessive fortune; the inescapable reckoning.", "financial_note": "Financial nemesis patterns — the correction that follows over-expansion" },
+          { "number": 140, "name": "Siwa", "keywords": ["oracle", "prophecy", "desert wisdom", "divine legitimation"], "category": "Wisdom/Spiritual", "archetype_link": "Great Mother", "mythology": "The Oracle of Siwa in the Libyan desert — consulted by Alexander the Great who was declared son of Amun there. Desert wisdom, prophetic vision, divine legitimation of worldly ambition." },
+          { "number": 157, "name": "Dejanira", "keywords": ["jealousy", "vengeance", "poison", "betrayal", "destruction"], "category": "Shadow/Destruction", "archetype_link": "Shadow (vengeful)", "mythology": "Wife of Hercules who unknowingly gave him a poisoned cloak — the gift of jealousy that killed the greatest hero. Unintended destruction through love." },
+          { "number": 171, "name": "Ophelia", "keywords": ["madness", "drowning", "fragility", "tragic love", "flower"], "category": "Shadow/Tragedy", "archetype_link": "Anima (drowned)", "mythology": "Shakespeare's Ophelia — the innocent young woman driven to madness by circumstances beyond her control, who drowned in a brook. Victimized innocence dissolved by grief." },
+          { "number": 273, "name": "Atropos", "keywords": ["cutter of fate", "death", "endings", "inevitable", "scissors"], "category": "Fate/Karma", "archetype_link": "Fates / Self", "mythology": "Third and eldest Moirai — 'the Inflexible.' She who cannot be turned. Her scissors cut the thread of life spun by Clotho and measured by Lachesis. Absolute, irrevocable.", "financial_note": "Fated financial endings; the cut that cannot be reversed" },
+          { "number": 318, "name": "Magdalena", "keywords": ["repentance", "witness", "transformation", "devotion", "oil"], "category": "Spiritual/Healing", "archetype_link": "Anima (redeemed)", "mythology": "Mary Magdalene — devoted follower of Jesus, first witness to the resurrection. The redeemed one, the devoted witness, the anointer." },
+          { "number": 389, "name": "Industria", "keywords": ["industry", "hard work", "craftsmanship", "diligence", "effort"], "category": "Work/Material", "archetype_link": "Persona (worker)", "financial_note": "Work ethic as financial foundation; diligence indicators" },
+          { "number": 399, "name": "Persephone", "keywords": ["descent", "underworld", "seasonal cycle", "abduction", "renewal"], "category": "Feminine/Transformation", "archetype_link": "Anima (underworld journey)", "mythology": "Daughter of Demeter abducted by Hades — now Queen of the Dead. She spends half the year above (spring/summer) and half below (autumn/winter), creating the seasons through her cycle." },
+          { "number": 407, "name": "Arachne", "keywords": ["weaving", "pride", "challenge", "transformation", "spider"], "category": "Shadow/Pride", "archetype_link": "Shadow (hubris)", "mythology": "A mortal weaver who challenged Athena and was transformed into a spider. Pride in craft elevated to the point of hubris against the divine — and the eternal creative compulsion that followed." },
+          { "number": 430, "name": "Hybris", "keywords": ["hubris", "pride", "downfall", "arrogance", "offense"], "category": "Shadow/Pride", "archetype_link": "Shadow (hubris)", "mythology": "Personification of hubris — the Greek concept of dangerous pride that offends the divine and invites nemesis. The companion to Ares in battle.", "financial_note": "Financial hubris — over-expansion that invites correction" },
+          { "number": 433, "name": "Eros", "keywords": ["erotic love", "desire", "passion", "attraction", "life force"], "category": "Love/Sex", "archetype_link": "Anima/Animus (romantic)", "mythology": "Greek primordial god of love and desire — later son of Aphrodite. The creative force of eros underlies all generation. Without Eros, nothing is drawn toward anything." },
+          { "number": 443, "name": "Photographica", "keywords": ["photography", "light", "image", "memory", "art"], "category": "Arts/Technology", "archetype_link": "Creativity" },
+          { "number": 588, "name": "Achilles", "keywords": ["vulnerability", "warrior", "fatal flaw", "immortal", "rage"], "category": "Hero/Warrior", "archetype_link": "Hero / Shadow", "mythology": "Greatest Greek warrior — invulnerable everywhere except his heel. His rage drove the Iliad; his fatal flaw destroyed him. The archetype of supreme strength with one critical weakness." },
+          { "number": 896, "name": "Sphinx", "keywords": ["riddles", "mystery", "wisdom", "guardian", "threshold"], "category": "Wisdom/Occult", "archetype_link": "Self (riddle of existence)", "mythology": "The Sphinx of Thebes asked travelers: 'What goes on four legs in the morning, two at noon, and three in the evening?' Oedipus answered correctly — Man. The guardian of the threshold asks what you are before letting you pass." },
+          { "number": 944, "name": "Hidalgo", "keywords": ["nobility", "chivalry", "quest", "adventure", "idealism"], "category": "Hero/Quest", "archetype_link": "Hero", "mythology": "Named for Miguel Hidalgo y Costilla — father of Mexican independence. The principled revolutionary who charges for a cause regardless of personal cost." },
+          { "number": 1170, "name": "Siva", "keywords": ["destruction", "transformation", "dance", "ascetic", "cosmic"], "category": "Spiritual/Transformation", "archetype_link": "Self (destroyer/creator)", "mythology": "Hindu destroyer and transformer — as Nataraja (Lord of Dance) he dances the cosmos in and out of existence. His destruction is not malevolent but necessary — clearing space for new creation." },
+          { "number": 1181, "name": "Lilith", "keywords": ["dark feminine", "rebellion", "shadow", "sexuality", "outcast"], "category": "Shadow/Feminine", "archetype_link": "Shadow (dark feminine)", "mythology": "In Jewish tradition, the first wife of Adam who refused to be subordinate and was cast out. She represents the autonomous, uncontainable feminine that refuses suppression." },
+          { "number": 1198, "name": "Atlantis", "keywords": ["lost civilization", "hidden knowledge", "fall", "utopia", "memory"], "category": "Myth/Legend", "archetype_link": "Shadow (collective)", "mythology": "Plato's lost civilization — a golden age destroyed by hubris and perhaps divine intervention. Represents collective memories of a higher civilization, the misuse of advanced knowledge, and the fall that results.", "financial_note": "Collective financial hubris; the golden age that collapsed" },
+          { "number": 1221, "name": "Amor", "keywords": ["love", "affection", "romantic desire", "cupid", "heart"], "category": "Love/Sex", "archetype_link": "Anima/Animus (romantic)", "mythology": "Roman name for Eros — pure, idealized, heart-centered love. The arrow that strikes and transforms." },
+          { "number": 1247, "name": "Memoria", "keywords": ["memory", "remembrance", "past", "ancestors", "record"], "category": "Mind/History", "archetype_link": "Shadow (repressed memory)" },
+          { "number": 1388, "name": "Aphrodite", "keywords": ["love", "beauty", "sexuality", "desire", "fertility"], "category": "Love/Sex", "archetype_link": "Anima (love goddess)", "mythology": "Born from sea-foam, irresistible to all. The distilled feminine principle of attraction, beauty, and erotic love." },
+          { "number": 1488, "name": "Aura", "keywords": ["breeze", "subtle energy", "atmosphere", "air", "lightness"], "category": "Nature/Elements", "archetype_link": "Anima (ethereal)", "mythology": "Goddess of the morning breeze — Titaness of cool air. Represents the subtle energetic atmosphere that surrounds and precedes." },
+          { "number": 1566, "name": "Icarus", "keywords": ["ambition", "hubris", "fall", "sun", "wings"], "category": "Shadow/Pride", "archetype_link": "Hero (tragic flaw)", "mythology": "Son of Daedalus who flew too close to the sun with wax wings and fell into the sea. The archetype of ambition that exceeds preparation — brilliant ascent, catastrophic fall.", "financial_note": "Speculative hubris; financial over-extension leading to dramatic loss" },
+          { "number": 1685, "name": "Toro", "keywords": ["bull", "strength", "aggression", "charge", "earth"], "category": "Nature/Animal", "archetype_link": "Shadow (brute force)", "mythology": "Named for the bull — raw physical power, the force that charges forward regardless of subtlety or consequence." },
+          { "number": 1862, "name": "Apollo", "keywords": ["arts", "prophecy", "healing", "sun", "order"], "category": "Arts/Healing", "archetype_link": "Animus (light)", "mythology": "The solar deity of light, reason, music, poetry, healing, and prophecy. Represents the ordered, beautiful, rational masculine at its most luminous." },
+          { "number": 1866, "name": "Sisyphus", "keywords": ["futile labor", "repetition", "perseverance", "rock", "eternal"], "category": "Shadow/Torment", "archetype_link": "Shadow (endless task)", "mythology": "King condemned to roll his boulder up a hill for eternity, only to watch it roll back down. Camus's insight: 'one must imagine Sisyphus happy' — meaning is found within the repetition itself." },
+          { "number": 1923, "name": "Osiris", "keywords": ["death", "rebirth", "afterlife", "resurrection", "green"], "category": "Spiritual/Transformation", "archetype_link": "Self (dying/rising)", "mythology": "Egyptian god of death and resurrection — murdered and dismembered by Set, resurrected by Isis, then became ruler of the underworld and judge of the dead. The voluntary descent that enables renewal." },
+          { "number": 2060, "name": "Chiron", "keywords": ["wounded healer", "bridge", "teaching", "mentorship", "pain"], "category": "Healing", "archetype_link": "Wounded Healer / Self", "mythology": "Son of Kronos (Saturn) — unlike other centaurs, civilized and wise. Teacher of Achilles, Jason, and Asclepius. He carried an incurable wound from a poisoned arrow and eventually gave up his immortality to free Prometheus.", "psychological_stage": "Wounded Healer (bridge between Shadow and Self)" },
+          { "number": 2063, "name": "Bacchus", "keywords": ["ecstasy", "wine", "ritual madness", "liberation", "theater"], "category": "Ecstasy/Spiritual", "archetype_link": "Shadow (intoxication)", "mythology": "Roman Dionysus — the liberating wine god, patron of theater and ritual madness. His rites involved controlled ecstatic dissolution of the ego, enabling direct contact with the divine." },
+          { "number": 2102, "name": "Tantalus", "keywords": ["temptation", "frustration", "unattainable", "hunger", "thirst"], "category": "Shadow/Torment", "archetype_link": "Shadow (desire unfulfilled)", "mythology": "King condemned to stand in water beneath fruit trees — water receded when he bent to drink, branches rose when he reached for fruit. Eternal frustration of desire just out of reach.", "financial_note": "Wealth perpetually out of reach despite proximity to it" },
+          { "number": 2212, "name": "Hephaistos", "keywords": ["forge", "craftsmanship", "fire", "smith", "technology"], "category": "Craft/Technology", "archetype_link": "Animus (craftsman)", "mythology": "Lame god of the forge — rejected by his mother Hera, cast from Olympus, yet the supreme craftsman of the gods. He created Achilles' armor, Hermes' sandals, and Pandora herself. Genius born from rejection and limitation." },
+          { "number": 2254, "name": "Requiem", "keywords": ["rest", "death", "mourning", "mass", "peace"], "category": "Death/Mourning", "archetype_link": "Shadow (grief)", "mythology": "Named for the Catholic Mass for the dead ('Requiem aeternam dona eis') — the container of grief after death. The mourning vessel, the ceremonial space between death and the next life." },
+          { "number": 2878, "name": "Panacea", "keywords": ["universal cure", "healing", "remedy", "health", "solution"], "category": "Healing", "archetype_link": "Healer", "mythology": "Daughter of Asclepius — goddess of universal remedy. She represents the idealized cure that heals all conditions." },
+          { "number": 2938, "name": "Hopi", "keywords": ["indigenous wisdom", "prophecy", "peace", "tradition", "earth"], "category": "Wisdom/Spiritual", "archetype_link": "Wise Old Man", "mythology": "Named for the Hopi people of the American Southwest — known for their sacred ceremonies, prophecies, and absolute commitment to peace and balance with the earth." },
+          { "number": 3200, "name": "Phaethon", "keywords": ["recklessness", "solar crash", "burning", "pride", "fall"], "category": "Shadow/Pride", "archetype_link": "Hero (tragic)", "mythology": "Son of Helios who begged to drive the solar chariot and lost control — scorching the earth. Zeus killed him with a thunderbolt to save the world. Ambition beyond capacity.", "financial_note": "Speculative over-reach; driving forces too powerful to control" },
+          { "number": 3361, "name": "Orpheus", "keywords": ["music", "poetry", "descent", "loss", "looking back"], "category": "Arts/Love", "archetype_link": "Anima/Animus (artist)", "mythology": "Greatest musician in myth — his music moved stones and rivers. He descended to Hades for his dead wife and nearly succeeded but looked back at the last moment, losing her forever. Grief transformed into art." },
+          { "number": 3671, "name": "Dionysus", "keywords": ["ecstasy", "liberation", "theater", "wine", "madness"], "category": "Ecstasy/Spiritual", "archetype_link": "Shadow (ecstatic)", "mythology": "Greek god of wine, theater, and ritual madness — the twice-born god who liberates through intoxication and dissolves the boundaries of the ordinary self." },
+          { "number": 3811, "name": "Karma", "keywords": ["cause-effect", "destiny", "justice", "consequence", "reap what you sow"], "category": "Fate/Karma", "archetype_link": "Self (karmic law)", "financial_note": "Financial karma — the harvest of past financial decisions" },
+          { "number": 4227, "name": "Kaali", "keywords": ["time", "destruction", "goddess", "death", "liberation"], "category": "Feminine/Dark", "archetype_link": "Shadow (dark feminine)", "mythology": "Finnish goddess of the underworld and end of cycles — not to be confused with the Hindu Kali (different etymology). Represents the completion of things, necessary death, and the transition between great cycles." },
+          { "number": 4580, "name": "Child", "keywords": ["innocence", "new beginnings", "youth", "potential", "vulnerability"], "category": "Archetypal", "archetype_link": "Divine Child", "mythology": "Jungian archetype of the Divine Child — that which begins new, the nascent Self, the pure potential before conditioning." },
+          { "number": 4581, "name": "Asclepius", "keywords": ["healing", "medicine", "resurrection", "snake", "staff"], "category": "Healing", "archetype_link": "Healer", "mythology": "Son of Apollo — god of medicine who could resurrect the dead. His rod with serpent is still the symbol of medicine." },
+          { "number": 4946, "name": "Askalaphus", "keywords": ["informer", "underworld", "bound", "punishment", "betrayal"], "category": "Shadow/Betrayal", "archetype_link": "Shadow (informer)", "mythology": "The gardener of Hades who told the other gods that Persephone had eaten pomegranate seeds — condemning her to spend half the year below. Punished with a great rock for his role." },
+          { "number": 5011, "name": "Ptah", "keywords": ["creator god", "craftsmanship", "speech", "architect", "mummification"], "category": "Creation/Craft", "archetype_link": "Creator", "mythology": "Egyptian creator god of Memphis — he thought and then spoke the world into existence. Patron of all craftsmen and architects." },
+          { "number": 5143, "name": "Heracles", "keywords": ["strength", "labors", "hero", "endurance", "madness"], "category": "Hero", "archetype_link": "Hero", "mythology": "Greatest of Greek heroes — whose twelve labors represent the soul's work of purification. He descended to Hades, killed monsters, and eventually achieved apotheosis." },
+          { "number": 5145, "name": "Pholus", "keywords": ["centaur", "wisdom", "sacrifice", "wine", "healing"], "category": "Centaur/Wisdom", "archetype_link": "Wise Old Man", "mythology": "The centaur who opened the sacred communal wine jar and triggered an enormous chain reaction — small act, massive irreversible consequence. He died accidentally touching Chiron's poisoned arrow out of curiosity." },
+          { "number": 5335, "name": "Damocles", "keywords": ["looming threat", "power's danger", "sword", "anxiety", "fate"], "category": "Shadow/Threat", "archetype_link": "Shadow (fear of power)", "mythology": "A courtier who praised the king's life — given the throne for a day but discovered a sword hanging above by a single hair. The constant precariousness of power.", "financial_note": "Financial anxiety beneath apparent success; the sword that hangs over wealth" },
+          { "number": 7066, "name": "Nessus", "keywords": ["centaur", "poison", "abuse", "betrayal", "deception"], "category": "Centaur/Shadow", "archetype_link": "Shadow (abusive)", "mythology": "The centaur who attempted to rape Dejanira and was killed by Hercules. Dying, he gave Dejanira his blood as a 'love potion' — which killed Hercules. The cycle of abuse perpetuated through generations.", "psychological_stage": "Nigredo (shadow abuse cycle)" },
+          { "number": 8405, "name": "Asbolus", "keywords": ["centaur", "prophecy", "ink", "divination", "warning"], "category": "Centaur/Wisdom", "archetype_link": "Wise Old Man", "mythology": "The centaur-diviner who read the flight of birds for omens. His name means 'carbon dust' — the medium of ancient writing. Hypervigilant perception of approaching danger." },
+          { "number": 10199, "name": "Chariklo", "keywords": ["wife of Chiron", "grace", "healing", "rings", "nurturing"], "category": "Healing/Feminine", "archetype_link": "Anima (healing)", "mythology": "Chiron's devoted wife who remained through his endless suffering. She who holds space invisibly. In 2013 her rings were discovered — the first rings found around a body other than the four giant planets." },
+          { "number": 10370, "name": "Hylonome", "keywords": ["centaur", "grief", "love", "loss", "suicide"], "category": "Centaur/Shadow", "archetype_link": "Shadow (grief)", "mythology": "The most beautiful centaur, who threw herself on the spear that killed her beloved Cyllarus. The archetype of grief so total it cannot survive its beloved." },
+          { "number": 19521, "name": "Chaos", "keywords": ["primordial void", "disorder", "creation", "abyss", "potential"], "category": "Primordial", "archetype_link": "Self (pre-creation)", "mythology": "Greek — the primordial void before creation. Not disorder but the formless state from which all things emerge. The unmanifest potential of everything." },
+          { "number": 20000, "name": "Varuna", "keywords": ["cosmic order", "sky", "justice", "water", "law"], "category": "Cosmic", "archetype_link": "Self (order)", "mythology": "Vedic supreme deity of cosmic law and truth — he sees all deeds and binds oath-breakers with invisible fetters. The inescapable moral order of the universe." },
+          { "number": 28978, "name": "Ixion", "keywords": ["punished for lust", "wheel of fire", "hubris", "torture"], "category": "Shadow/Torment", "archetype_link": "Shadow (lust)", "mythology": "First murderer, invited to Olympus and there attempted to violate Hera. Tricked by a cloud-copy, he was bound to a spinning wheel of fire for eternity.", "financial_note": "Pattern of violating sacred trust for gain — and the eternal consequence" },
+          { "number": 31824, "name": "Elatus", "keywords": ["centaur", "mountaintop", "wild", "nature"], "category": "Centaur", "archetype_link": "Shadow (wild)" },
+          { "number": 32532, "name": "Thereus", "keywords": ["centaur", "hunter", "animal", "instinct"], "category": "Centaur", "archetype_link": "Shadow (instinct)" },
+          { "number": 37117, "name": "Narcissus", "keywords": ["self-love", "reflection", "vanity", "echo", "flower"], "category": "Shadow/Pride", "archetype_link": "Shadow (narcissism)", "mythology": "The beautiful youth who fell in love with his own reflection and could not look away — wasting away and transforming into the flower that bears his name." },
+          { "number": 38083, "name": "Rhadamanthus", "keywords": ["judge of dead", "fairness", "law", "underworld", "justice"], "category": "Justice/Karma", "archetype_link": "Self (judge)", "mythology": "Son of Zeus, judge of the dead in Elysium — renowned for perfect fairness and impartial justice. The archetype of incorruptible judgment." },
+          { "number": 38628, "name": "Huya", "keywords": ["rain god", "sky", "fertility", "water"], "category": "Nature", "archetype_link": "Great Father", "mythology": "Named for the god of rain in the Wayuu people of Venezuela and Colombia. Rain as divine gift — the sky's generosity sustaining life." },
+          { "number": 42355, "name": "Typhon", "keywords": ["monster", "storms", "chaos", "destruction", "father of monsters"], "category": "Shadow/Chaos", "archetype_link": "Shadow (chaos)", "mythology": "The last great monster of Greek mythology — father of Cerberus, the Hydra, and the Sphinx. Even Zeus was temporarily overwhelmed by his chaos before defeating him." },
+          { "number": 49036, "name": "Pelion", "keywords": ["mountain", "centaur home", "nature", "wild"], "category": "Place", "archetype_link": null, "mythology": "Mount Pelion in Greece — home of Chiron and site of his school where heroes were educated. The archetype of the isolated mountaintop where concentrated learning occurs." },
+          { "number": 50000, "name": "Quaoar", "keywords": ["Tongva creator god", "dance", "creation", "song", "sky"], "category": "Cosmic", "archetype_link": "Creator", "mythology": "Tongva creation deity who sang and danced the world into existence. Creation as music and movement — the universe called into being through vibration.", "psychological_stage": "Self (creator archetype)" },
+          { "number": 52872, "name": "Okyrhoe", "keywords": ["centaur", "truth-teller", "horse", "prophecy", "punishment"], "category": "Centaur/Wisdom", "archetype_link": "Wise Old Man", "mythology": "Daughter of Chiron — she prophesied the fates of those around her and was transformed into a horse for revealing divine secrets." },
+          { "number": 52975, "name": "Cyllarus", "keywords": ["centaur", "love", "beauty", "loyalty"], "category": "Centaur/Love", "archetype_link": "Anima/Animus (loyal)", "mythology": "The most handsome centaur — beloved of Hylonome. He died in the centaur-Lapith battle; she impaled herself on the same spear. Perfect devoted love that cannot survive the beloved." },
+          { "number": 53311, "name": "Deucalion", "keywords": ["flood survivor", "rebirth", "Pyrrha", "stones", "humanity"], "category": "Myth/Rebirth", "archetype_link": "Hero (survivor)", "mythology": "Greek Noah — with his wife Pyrrha survived the flood sent by Zeus by building an ark. Afterward they repopulated the earth by throwing stones (the 'bones of their mother,' the earth) over their shoulders, which became humans." },
+          { "number": 54598, "name": "Bienor", "keywords": ["centaur", "boar", "hunter", "wild", "strength"], "category": "Centaur", "archetype_link": "Shadow (animal)", "mythology": "A centaur whose name means 'strong' or 'mighty' — the brute force of nature, strength without finesse." },
+          { "number": 55576, "name": "Amycus", "keywords": ["giant", "boxing", "violence", "compulsion"], "category": "Shadow/Violence", "archetype_link": "Shadow (brute)", "mythology": "The giant who forced all travelers to box him and killed them when they lost. Killed by Polydeuces (Pollux) — the archetypal bully defeated by skill rather than force." },
+          { "number": 58534, "name": "Logos", "keywords": ["word", "reason", "divine principle", "logic", "communication"], "category": "Mind/Spirit", "archetype_link": "Animus (logic)", "mythology": "Greek philosophical concept — the divine reason that orders the cosmos; 'In the beginning was the Logos.' The rational principle underlying all creation." },
+          { "number": 65489, "name": "Ceto", "keywords": ["sea monster", "primordial chaos", "mother of monsters", "deep"], "category": "Primordial", "archetype_link": "Shadow (primordial)", "mythology": "Greek primordial sea goddess — mother of the Gorgons, the Graeae, and other sea-monsters. The oceanic depth from which chaos emerges." },
+          { "number": 69230, "name": "Hermes", "keywords": ["messenger", "trickster", "guide", "travel", "alchemy"], "category": "Trickster", "archetype_link": "Trickster / Animus", "mythology": "Messenger of the gods, guide of souls, patron of travelers and thieves, and inventor of alchemy. He could cross all boundaries — including between life and death.", "financial_note": "Commerce through cunning; alchemical transformation of resources" },
+          { "number": 79360, "name": "Sila-Nunam", "keywords": ["Inuit creator", "sky", "spirit", "breath"], "category": "Cosmic", "archetype_link": "Creator", "mythology": "Named for the Inuit concept of Sila — the spirit of air, breath, and consciousness that animates all living things." },
+          { "number": 83982, "name": "Crantor", "keywords": ["centaur", "impact", "asteroid", "collision"], "category": "Centaur", "archetype_link": "Shadow (impact)", "mythology": "A centaur killed at the centaur-Lapith wedding battle — crushed by a boulder thrown by Peleus. The archetype of being caught in collateral damage." },
+          { "number": 90377, "name": "Sedna", "keywords": ["deep_time", "evolution", "victimization", "betrayal", "transcendence", "sovereignty", "abandonment", "oceanic", "abyss", "forgiveness", "surrender", "environment", "coldness", "sustenance", "immersion", "transformation", "ancestral_healing", "letting_go", "primordial", "resurrection", "mastery", "vulnerability", "mythology", "isolation", "limitless", "cycles", "glaciation", "preservation", "depths", "soul-retrieval"], "category": "Feminine/Transformation", "archetype_link": "Shadow (abandonment) / Self", "mythology": "Inuit sea goddess whose father cut off her fingers as she clung to the side of a boat — creating all the sea creatures from her severed digits. She sank to the ocean bottom and became its ruler. The ultimate archetype of betrayal by a trusted figure transformed into profound sovereignty.", "psychological_stage": "Nigredo (shadow abandonment)", "verbose_delineation": "Sedna, with its massive 11,400-year orbit, represents the 'Deep Time' perspective of the soul. Named after the Inuit goddess of the sea who was betrayed by her father and cast into the icy depths, Sedna signifies the process of victimization leading to ultimate empowerment and transcendence. In the natal chart, Sedna points to a 'primal betrayal' or a point of extreme vulnerability where the native must learn to 'let go' of the shore (egoic security) to become a master of the unconscious depths. It is associated with global climate shifts and the collective 'thawing' of human consciousness. Sedna represents the path from suffering to sovereignty, where the native stops being a victim of their circumstances and becomes the 'sustainer' of their own spiritual ecosystem. It is the furthest frontier of the psyche, dealing with themes of abandonment, coldness, and the eventual abundance found in the abyss.", "financial_note": "Scarcity programming, fear of poverty, wealth that comes with emotional strings, inheritance curses, difficulty receiving help. Healing involves conscious descent and using money as a tool for sovereignty." },
+          { "number": 90482, "name": "Orcus", "keywords": ["underworld punisher", "oath keeper", "death", "justice"], "category": "Underworld", "archetype_link": "Shadow (punisher)", "mythology": "Etruscan/Roman underworld deity who specifically punished oath-breakers. Orcus enforces what was promised — the weight of broken vows.", "psychological_stage": "Shadow (karmic punishment)" },
+          { "number": 99942, "name": "Apophis", "keywords": ["chaos serpent", "destruction", "near earth", "fear"], "category": "Shadow/Chaos", "archetype_link": "Shadow (destruction)", "mythology": "Named for the Egyptian chaos serpent who threatened to swallow Ra's solar barque each night — the eternal enemy of cosmic order, defeated each dawn." },
+          { "number": 120347, "name": "Salacia", "keywords": ["Roman goddess of salt water", "calm", "serenity", "sea"], "category": "Nature", "archetype_link": "Anima (calm)", "mythology": "Wife of Neptune — goddess of the sunlit surface of the sea. She represents the serene, shimmering surface of the ocean rather than its depths." },
+          { "number": 134340, "name": "Pluto-Charon", "keywords": ["underworld", "transformation", "companion", "binary", "death"], "category": "Underworld", "archetype_link": "Self (shadow self)", "mythology": "Pluto-Charon as a binary system — Charon (the ferryman of the dead) locked in gravitational embrace with Pluto. The self and its shadow in inseparable orbit." },
+          { "number": 136108, "name": "Haumea", "keywords": ["birth", "regeneration", "fertility", "creativity", "matrix", "manifestation", "speed", "efficiency", "rejuvenation", "abundance", "earth-wisdom", "sacred_feminine", "multiplicity", "prolific", "vitality", "form", "sculpting", "cycles", "nature", "miracle", "nourishment", "growth", "sustainability", "instinct", "renewal", "organic", "blossoming", "rhythm", "harvest", "origins"], "category": "Feminine/Nurturing", "archetype_link": "Great Mother / Creative Matrix", "mythology": "Hawaiian goddess of fertility and childbirth, said to have created the Hawaiian islands. She gave birth so easily she could pluck children from parts of her own body.", "psychological_stage": "Rubedo (embodiment of creation)", "verbose_delineation": "Haumea represents the principle of 'perpetual birth' and the regenerative power of the Earth itself. Named after the Hawaiian goddess of fertility and childbirth, Haumea in the chart shows where the native has the capacity for rapid, almost miraculous, regeneration and creativity. It is the 'higher octave' of Venus, moving from personal attraction to the universal flow of creation. Haumea is unique due to its elongated shape and rapid rotation, signifying 'speed' and 'efficiency' in bringing ideas into physical form. Its placement indicates where the native can 'give birth' to new versions of themselves or their projects with ease. It is the archetype of the 'Eternal Mother' who recreates herself through her children (or creations), representing the sacredness of the physical body and the cyclical nature of all material manifestation.", "financial_note": "Rapid manifestation of wealth through creative projects; fertility industries; efficiency-based business models. May indicate multiple income streams born from a single source." },
+          { "number": 136199, "name": "Eris", "keywords": ["discord", "disruption", "marginalization", "uninvited", "justice", "whistle-blower", "revolutionary", "strife", "rebellion", "inclusion", "shaking_foundations", "provocation", "radicalization", "authenticity", "fury", "resilience", "exposure", "inequality", "chaos_theory", "catalyst", "transformation", "assertion", "vocalness", "outsider", "vindication", "truth-telling", "upheaval", "subversion", "persistence", "grit"], "category": "Shadow/Chaos", "archetype_link": "Shadow (discord)", "mythology": "Goddess of discord whose golden apple 'for the fairest' triggered the Trojan War. Modern interpretation: the truth-teller who disrupts comfortable illusions and forces what was hidden into the open.", "psychological_stage": "Shadow (collective disruption)", "verbose_delineation": "Eris represents the principle of 'strife' not as mere chaos, but as the necessary disruption required to expose systemic rot and hidden inequalities. Named after the goddess of discord who threw the Golden Apple, Eris in the natal chart signifies where a person feels fundamentally 'uninvited' or marginalized, yet possesses the fierce strength to demand justice and recognition. It is the archetype of the whistle-blower and the revolutionary. Eris functions as a 'higher octave' of Pluto, dealing not just with death and rebirth, but with the visceral, slow-burning battle for soul-integrity against social exclusion. Its placement indicates where the native will encounter their most significant 'battle for existence' and where they refuse to be silenced. It represents the 'Guerilla' spirit within the psyche that fights for the truth even when it is inconvenient or destructive to the status quo.", "financial_note": "Provocative financial moves that cause market disruption; whistleblowing; earning through chaos or controversy. May gain wealth after a public fight." },
+          { "number": 136472, "name": "Makemake", "keywords": ["Rapa Nui creator god", "humanity", "birdman", "fertility"], "category": "Cosmic", "archetype_link": "Creator", "mythology": "Creator deity of the Rapa Nui (Easter Island) people — also the chief god of the Birdman cult. He created humanity and is associated with the harvest season." },
+          { "number": 174567, "name": "Varda", "keywords": ["Tolkien", "queen of stars", "light", "holy", "distant"], "category": "Myth/Legend", "archetype_link": "Anima (light)", "mythology": "From Tolkien's mythology — Queen of the Valar, she who created the stars and whose light is most holy. The most distant and luminous of feminine archetypes." },
+          { "number": 225088, "name": "Gonggong", "keywords": ["Chinese water god", "chaos", "floods", "serpent", "rebellion"], "category": "Shadow/Chaos", "archetype_link": "Shadow (chaos)", "mythology": "Chinese water deity of chaos and floods — in his battles he damaged the pillar of heaven, causing the earth to tilt and all the waters to flow east. The rebellious force that tilts the cosmic axis." },
+          { "number": 341520, "name": "Mors-Somnus", "keywords": ["Roman death/sleep pair", "twins", "rest", "death"], "category": "Underworld", "archetype_link": "Shadow (death/sleep)", "mythology": "Mors (Death) and Somnus (Sleep) — twin brothers in Roman mythology, sons of Nox (Night). They represent the inseparability of sleep and death — each night a rehearsal for the final rest." },
+          { "number": 385446, "name": "Manwe", "keywords": ["Tolkien", "king of Valar", "wind", "sky", "wisdom"], "category": "Myth/Legend", "archetype_link": "Wise Old Man", "mythology": "From Tolkien's mythology — King of the Valar, ruler of winds and sky, the wisest and holiest of Tolkien's divine beings." },
+          { "number": 420356, "name": "Praamzius", "keywords": ["Lithuanian god of time", "eternity", "creation"], "category": "Cosmic", "archetype_link": "Self (time)", "mythology": "Lithuanian supreme deity of time and eternity — he who existed before creation and will endure after it." },
+          { "number": 471143, "name": "Dziewanna", "keywords": ["Slavic goddess of hunt", "wilderness", "forest", "moon"], "category": "Feminine/Wild", "archetype_link": "Anima (wild)", "mythology": "Polish/Slavic goddess of the hunt, wilderness, and forests — equivalent to Diana/Artemis. The wild, moon-connected feminine." },
+          { "number": 472235, "name": "Zhulong", "keywords": ["Chinese torch dragon", "light", "sun", "torch", "dragon"], "category": "Myth/Animal", "archetype_link": "Shadow (dragon)", "mythology": "The Chinese torch dragon — a divine being with a human face and dragon body whose eyes create day and night, and whose breath creates wind." },
+          { "number": 486958, "name": "Arrokoth", "keywords": ["Native American word for sky", "contact binary", "primitive"], "category": "Cosmic", "archetype_link": "Self (primordial)", "mythology": "Named from a Powhatan/Algonquian word for 'sky' — the most distant and primitive solar system body visited by spacecraft (New Horizons, 2019). Two lobes that gently merged in the earliest solar system." },
+          { "number": 541132, "name": "Leleakuhonua", "keywords": ["Hawaiian", "wandering", "place of refuge", "escape"], "category": "Other", "archetype_link": "Hero (refuge)", "mythology": "Named from Hawaiian — 'wandering place of refuge.' The most distant known solar system body, discovered 2018." }
+        ],
+        "extra_points": [
+          { "name": "Isis-Transpluto", "type": "hypothetical planet", "keywords": ["beyond Pluto", "hidden power", "transformation", "mystery", "collective unconscious"], "category": "Trans-Saturnian", "archetype_link": "Self (transcendent)" },
+          { "name": "Galactic_Center", "type": "astronomical point", "longitude_tropical": "27° Sagittarius", "keywords": ["cosmic consciousness", "enlightenment", "starseed", "mass awakening", "source"], "category": "Cosmic", "archetype_link": "Self (cosmic)" },
+          { "name": "Great_Attractor", "type": "gravitational anomaly", "longitude_tropical": "~14° Sagittarius", "keywords": ["destiny", "magnetism", "collective pull", "unknown", "attraction"], "category": "Cosmic", "archetype_link": "Self (attractor)" },
+          { "name": "ARMC", "type": "astrological point", "keywords": ["armillary", "equator", "celestial sphere", "measurement", "axis"], "category": "Calculated point", "archetype_link": null }
+        ]
+      },
+      "medical_astrology_midpoints": {
+        "title": "Biological Signatures & Physiological Indicators",
+        "version": "1.0",
+        "description": "Medical astrology midpoint combinations based on Ebertin-Witte Cosmobiology methodology. Each signature indicates potential physiological vulnerabilities and strengths when activated by transit, progression, or natal hard aspect.",
+        "methodology": "Ebertin-Witte Cosmobiology Integration",
+        "midpoints": [
+          {
+            "midpoint": "Sun/Saturn",
+            "signature": "Structural Integrity / Chronic Low Vitality",
+            "delineation": "This midpoint combination primarily governs the skeletal system, the teeth, and the overall 'durability' of the physical vessel. When activated by hard aspects or transits, it indicates a period of diminished vitality, calcification processes, or issues related to the spinal column and joints. In medical astrology, it represents the 'hardening' of the body—where flexibility is lost to structure. It is the primary indicator for chronic conditions that require long-term discipline to manage. It also relates to the heart's endurance and the salt balance within the cells. Positively, it provides the 'grit' to survive harsh conditions, but negatively, it suggests blockages in the flow of life force (Prana) due to rigid habit patterns or physical constriction.",
+            "keywords": ["bone_density", "calcification", "vitality", "fatigue", "skeletal", "structure", "constriction", "chronic", "spine", "joints", "teeth", "mineralization", "resistance", "endurance", "hardening", "stiffness", "atrophy", "limitation", "stamina", "preservation", "blockage", "restriction", "depletion", "coldness", "dryness", "vertebrae", "knees", "dermatology", "longevity", "form"],
+            "activation_orb": "1.5°",
+            "financial_relevance": "Chronic health conditions that impact earning capacity; need for long-term health investment; careers in orthopedics, dentistry, or gerontology."
+          },
+          {
+            "midpoint": "Mars/Neptune",
+            "signature": "Immune System Vulnerability / Toxemia / Infectious Processes",
+            "delineation": "The Mars/Neptune signature is the hallmark of 'the invisible enemy' within the body. It governs the immune system's ability to distinguish between self and other. Activation often coincides with infections that are difficult to diagnose, allergic reactions, or the 'leaking' of vital energy. It represents the 'poisoning' of the blood or the weakening of the muscular system through toxicity. In modern practice, it is associated with autoimmune responses where the body's 'Mars' (defensive energy) is confused by 'Neptune' (diffusion/blurring). It also relates to chemical sensitivities, drug reactions, and the need for extreme purity in diet. It is the signature of the 'Weakened Warrior,' indicating a need for spiritual or psychic protection to maintain physical health.",
+            "keywords": ["immune_system", "infection", "toxemia", "allergy", "lethargy", "poisoning", "autoimmune", "anemia", "sensitivity", "weakness", "diffusion", "viruses", "bacteria", "lymphatic", "blood_purity", "sepsis", "exhaustion", "misdiagnosis", "chemicals", "drugs", "fluid_imbalance", "vulnerability", "inflammation", "insidious", "debility", "contamination", "paralysis", "hidden_illness", "toxicity", "healing_crisis"],
+            "activation_orb": "1.5°",
+            "financial_relevance": "Medical expenses from hard-to-diagnose conditions; careers in immunology, pharmacology, or holistic healing; need for health insurance with broad coverage."
+          },
+          {
+            "midpoint": "Jupiter/Pluto",
+            "signature": "Abnormal Growth / Cellular Proliferation / Metabolic Overdrive",
+            "delineation": "This combination represents the 'expansion of the hidden'—specifically cellular regeneration and the potential for abnormal growth (tumors or hypertrophy). It governs the regenerative powers of the liver and the massive metabolic shifts within the body. When active, it signifies a 'doubling down' of biological processes, which can lead to incredible healing or, if misdirected, to the uncontrolled proliferation of cells. It is the signature of 'Extreme Transformation' within the tissues. It also relates to the endocrine system and the 'power' of the blood. In psychological-medical terms, it is where suppressed trauma (Pluto) manifests as physical expansion or excess (Jupiter).",
+            "keywords": ["growth", "proliferation", "hypertrophy", "tumors", "regeneration", "liver", "metabolism", "transformation", "excess", "cells", "mutation", "expansion", "power", "hormones", "endocrine", "blood_pressure", "renewal", "intensity", "reconstruction", "surge", "magnitude", "abnormality", "healing_power", "tissue", "mass", "vital_force", "genetic", "synthesis", "multiplication", "overdrive"],
+            "activation_orb": "1.5°",
+            "financial_relevance": "High medical costs for growth-related conditions; careers in oncology, endocrinology, or regenerative medicine; potential for wealth through biotech or pharmaceutical investments."
+          }
+        ]
+      },
+      "psychological_alchemical_integration": {
+        "title": "Jungian Individuation System — Five Stages Mapped to Astrology",
+        "description": "Complete mapping of Jung's individuation process to astrological indicators, midpoint activations, transit triggers, and planetary pictures. The psychological journey from Shadow to Self is encoded in the same weight matrix as financial scoring.",
+        "five_stages": {
+          "Nigredo": {
+            "alchemical_stage": "The Blackening",
+            "jungian_name": "Shadow Encounter",
+            "description": "The encounter with the repressed, rejected parts of the self. The descent into darkness before transformation can begin. The prima materia before it is refined.",
+            "midpoint_activations": ["Pluto = Sun/Moon", "Hades = ASC", "Saturn/Node", "Chiron/Pluto"],
+            "planetary_pictures": ["The Devil (Saturn/Pluto = Mars + Hades)", "The Tower (Uranus/Pluto = Mars + Vulkanus)"],
+            "transit_triggers": "Pluto square personal planets, Saturn return, Chiron square Chiron",
+            "shadow_asteroids": ["Sedna (90377)", "Eris (136199)", "Nessus (7066)", "Dejanira (157)", "Hybris (430)", "Icarus (1566)"],
+            "journaling_prompt": "What part of myself do I most fear others seeing? When have I acted out of shame? Write a letter from my Shadow to my Ego.",
+            "ritual": "Light a black candle. Write a shadow trait on paper, then burn it as a symbol of releasing shame — not destroying the trait, but transforming its hold.",
+            "financial_shadow": "Financial self-sabotage, unconscious money wounds, hubris-driven losses are Nigredo financial expressions"
+          },
+          "Albedo": {
+            "alchemical_stage": "The Whitening",
+            "jungian_name": "Anima/Animus Dialogue",
+            "description": "The encounter with the contrasexual archetype — the inner feminine (Anima) in a man's psyche, the inner masculine (Animus) in a woman's. Integration of the opposite requires relationship.",
+            "midpoint_activations": ["Venus/Mars = Moon", "Eros/Psyche = ASC", "Sun/Moon = Venus"],
+            "planetary_pictures": ["The Lovers (Venus/Mars = Sun + Moon)", "The Star (Sun/Neptune = Jupiter + Poseidon)"],
+            "transit_triggers": "Venus/Mars conjunction, Jupiter sextile Moon, Neptune sextile Venus",
+            "anima_asteroids": ["Psyche (16)", "Eurydike (75)", "Sappho (80)", "Diana (78)"],
+            "animus_asteroids": ["Apollo (1862)", "Hermes (69230)", "Heracles (5143)"],
+            "journaling_prompt": "What qualities do I admire or despise in the opposite sex? How do those live in me? Dialogue with my inner Anima/Animus.",
+            "ritual": "Take a ritual bath with white candles and sea salt. Visualize meeting your inner opposite in the water.",
+            "financial_shadow": "Partnership wealth dynamics; financial patterns through romantic relationships; earning through one's Anima/Animus archetype career"
+          },
+          "Coniunctio": {
+            "alchemical_stage": "The Sacred Marriage",
+            "jungian_name": "Integration of Opposites",
+            "description": "The sacred marriage of the masculine and feminine within — the royal wedding of the alchemists. Opposites are not just tolerated but united into a higher synthesis.",
+            "midpoint_activations": ["Sun/Moon = MC/ASC", "Venus/Mars = Jupiter", "Galactic Center = personal point"],
+            "planetary_pictures": ["The World (Jupiter/Saturn = Sun + Moon + MC)", "The Sun (Sun/Mercury = Apollo + Zeus)"],
+            "transit_triggers": "Sun/Moon midpoint activated, Uranus trine Venus, July 2026 Magic Triangle (July 7-31, 2026)",
+            "self_asteroids": ["Vesta (4)", "Sphinx (896)", "Quaoar (50000)"],
+            "journaling_prompt": "Describe a moment when I felt whole, beyond conflict. What would the marriage of my masculine and feminine feel like in my body?",
+            "ritual": "Create a mandala with gold and purple. Place a ring or symbolic wedding band at the center.",
+            "key_window": "July 7-31, 2026 — Uranus sextile Neptune trine Pluto Magic Triangle is the peak Coniunctio window for this generation",
+            "financial_note": "Coniunctio in financial terms: when inner alignment produces external abundance without forcing — the wealth that flows from integrated self-expression"
+          },
+          "Rubedo": {
+            "alchemical_stage": "The Reddening",
+            "jungian_name": "Embodiment of the Self",
+            "description": "The integration finds form in the world. The Self begins to express through the personality in concrete creative and vocational acts. The gold is tested in fire and holds.",
+            "midpoint_activations": ["Jupiter/Apollon = Sun", "Sun = MC", "Fixed star Regulus conjunct ASC"],
+            "planetary_pictures": ["The Emperor (Mars/Saturn = Sun + MC)", "The Sun (Sun/Mercury = Apollo + Zeus)"],
+            "transit_triggers": "Jupiter trine natal Sun/Moon midpoint, progressed Sun conjunct MC",
+            "embodiment_indicators": ["Regulus conjunct ASC or Sun within 1°", "Jupiter in 10th in dignity", "Sun trine MC"],
+            "journaling_prompt": "How can I serve my community with the gifts I've uncovered? What creative project wants to be born?",
+            "ritual": "Plant a seed or start a small creative project (write one page, paint a stroke). Commit to nurturing it for 40 days.",
+            "financial_note": "Rubedo in financial terms: peak earning and achievement periods; the career expressing the authentic Self; Jupiter/Kronos = MC activations"
+          },
+          "Unus_Mundus": {
+            "alchemical_stage": "The One World",
+            "jungian_name": "The Self — Unity of All",
+            "description": "The final stage — the experience of the undivided world, where inner and outer are recognized as one. The Self is not the ego but the totality — the archetype of wholeness.",
+            "midpoint_activations": ["Sun/Moon = MC/ASC/Node", "Galactic Center = Sun/Moon", "Uranus/Kronos = ASC"],
+            "planetary_pictures": ["The World (culminating)", "The Star of David (grand sextile)"],
+            "transit_triggers": "Neptune conjunct Galactic Center (2026-2028), Pluto trine Sun/Moon midpoint",
+            "self_asteroids": ["Vesta (4)", "Sphinx (896)", "Quaoar (50000)", "Varuna (20000)", "Galactic Center"],
+            "journaling_prompt": "Write about a synchronicity that felt guided. What does the universe want me to know?",
+            "ritual": "Walk a labyrinth (physical or traced with finger). At the center, say: 'I am one with all that is.' On the way out, say: 'I carry this wholeness into the world.'",
+            "financial_note": "Unus Mundus in financial terms: wealth as spiritual service; money as energy rather than object; the economy of abundance that flows from Self-expression"
+          }
+        },
+        "midpoint_tree_to_stage_mapping": {
+          "description": "Complete table mapping 90° dial midpoint activations to the five individuation stages",
+          "entries": [
+            { "stage": "Nigredo", "midpoint_activations": ["Pluto = Sun/Moon", "Hades = ASC", "Saturn/Node", "Chiron/Pluto"], "planetary_pictures": ["Saturn/Pluto = Mars + Hades", "Uranus/Pluto = Mars + Vulkanus"], "transits": "Pluto square personal planets, Saturn return, Chiron square Chiron" },
+            { "stage": "Albedo", "midpoint_activations": ["Venus/Mars = Moon", "Eros/Psyche = ASC", "Sun/Moon = Venus"], "planetary_pictures": ["Venus/Mars = Sun + Moon", "Sun/Neptune = Jupiter + Poseidon"], "transits": "Venus/Mars conjunction, Jupiter sextile Moon, Neptune sextile Venus" },
+            { "stage": "Coniunctio", "midpoint_activations": ["Sun/Moon = MC/ASC", "Venus/Mars = Jupiter", "Galactic Center = personal point"], "planetary_pictures": ["Jupiter/Saturn = Sun + Moon + MC", "Sun/Mercury = Apollo + Zeus"], "transits": "Sun/Moon midpoint activated, Uranus trine Venus, July 2026 Magic Triangle" },
+            { "stage": "Rubedo", "midpoint_activations": ["Jupiter/Apollon = Sun", "Sun = MC", "Regulus conjunct ASC"], "planetary_pictures": ["Mars/Saturn = Sun + MC", "Sun/Mercury = Apollo + Zeus"], "transits": "Jupiter trine natal Sun/Moon midpoint, progressed Sun conjunct MC" },
+            { "stage": "Unus Mundus", "midpoint_activations": ["Sun/Moon = MC/ASC/Node", "Galactic Center = Sun/Moon", "Uranus/Kronos = ASC"], "planetary_pictures": ["Jupiter/Saturn = Sun + Moon + MC (culminating)", "Grand sextile Star of David"], "transits": "Neptune conjunct Galactic Center (2026-2028), Pluto trine Sun/Moon midpoint" }
+          ]
+        }
+      },
+      "transit_timing_windows": {
+        "title": "Major Transit Windows 2026-2028",
+        "description": "Key upcoming collective transits and their astrological and psychological significance",
+        "windows": [
+          {
+            "label": "Saturn conjunct Neptune at 0° Aries",
+            "date": "February 20, 2026",
+            "affected_stages": "Nigredo — seed of Shadow work",
+            "psychological_significance": "The conjunction of structure (Saturn) and dissolution (Neptune) at the World Axis (0° Aries) marks a generational moment of confronting the shadow of collective ideals. Structures built on illusion dissolve; new spiritual architecture begins.",
+            "practice": "Shadow journaling; facing collective and personal fears",
+            "financial_significance": "Financial structures built on illusion (Neptune) are restructured by Saturn. Real estate, debt, and intangible assets come under scrutiny. A reset of the relationship between money and ideals."
+          },
+          {
+            "label": "Magic Triangle — Uranus sextile Neptune trine Pluto",
+            "date_range": "July 7-31, 2026",
+            "affected_stages": "Coniunctio, Rubedo",
+            "psychological_significance": "A rare harmonic alignment of the three modern transcendental planets forming a flowing trine-sextile triangle. The innovative (Uranus), the inspirational (Neptune), and the transformative (Pluto) flow together. A once-per-generation window for profound collective evolution.",
+            "practice": "Active imagination of sacred marriage; major creative projects; visioning the embodied Self",
+            "financial_significance": "Peak speculative and innovative financial opportunity window. Breakthrough technologies (Uranus), spiritual economy (Neptune), and transformational wealth shifts (Pluto) converge."
+          },
+          {
+            "label": "Neptune conjunct Galactic Center",
+            "year_range": "2026-2028",
+            "galactic_center_position": "27° Sagittarius",
+            "affected_stages": "Unus Mundus, Coniunctio",
+            "psychological_significance": "Neptune at the Galactic Center dissolves the boundaries between individual consciousness and cosmic awareness. Mass spiritual awakening, collective yearning for unity, the dissolution of separateness into cosmic identity.",
+            "practice": "Meditation on cosmic unity; journaling synchronicities; artistic expression of universal themes",
+            "financial_significance": "The spiritual economy becomes relevant at scale — creative, healing, and consciousness-related enterprises peak. The material economy may appear secondary to meaning-based work."
+          },
+          {
+            "label": "Pluto in Aquarius",
+            "year_range": "2024-2044 (ongoing)",
+            "affected_stages": "Nigredo, Self (depending on natal aspects)",
+            "psychological_significance": "Generational transformation through community, technology, and collective systems. The shadow of technology, AI, and collective identity are surfaced for integration.",
+            "practice": "Power transformation through community; shadow work around belonging and alienation",
+            "financial_significance": "Technology-based wealth transformation; collective economic models; distributed finance; AI's economic disruption."
+          }
+        ],
+        "secondary_progressions_key": {
+          "progressed_Sun_conjunct_MC": { "stage": "Rubedo", "meaning": "Career embodiment of Self — the peak expression of authentic vocation" },
+          "progressed_Moon_conjunct_South_Node": { "stage": "Nigredo", "meaning": "Emotional shadow emergence — karmic emotional patterns surfacing for release" },
+          "progressed_Venus_conjunct_Chiron": { "stage": "Albedo", "meaning": "Healing through relationship — the wound in love becomes the teacher" },
+          "progressed_Sun_conjunct_Jupiter": { "stage": "Rubedo", "meaning": "Year of expansion — opportunities for creative and financial abundance" },
+          "progressed_Moon_conjunct_natal_Sun": { "stage": "Coniunctio", "meaning": "Internal sacred marriage — emotions and identity temporarily align" }
+        }
+      },
+      "practical_enrichments": {
+        "title": "Client-Facing Practical Tools",
+        "description": "Journaling prompts, ritual suggestions, and session frameworks for each individuation stage. For use in astrological counseling practice.",
+        "journaling_prompts_by_stage": {
+          "Nigredo": "What part of myself do I most fear others seeing? When have I acted out of shame? Write a letter from my Shadow to my Ego.",
+          "Albedo": "What qualities do I admire or despise in the opposite sex? How do those live in me? Dialogue with my inner Anima/Animus.",
+          "Coniunctio": "Describe a moment when I felt whole, beyond conflict. What would the marriage of my masculine and feminine feel like in my body?",
+          "Rubedo": "How can I serve my community with the gifts I've uncovered? What creative project wants to be born?",
+          "Unus_Mundus": "Write about a synchronicity that felt guided. What does the universe want me to know?"
+        },
+        "ritual_suggestions_by_stage": {
+          "Nigredo": { "material": "Black candle, paper, fire", "action": "Write a shadow trait on paper, then burn it as a symbol of releasing shame — not destroying the trait, but transforming its hold.", "intention": "I release the shame; I reclaim the power within this shadow." },
+          "Albedo": { "material": "White candles, sea salt, bath", "action": "Take a ritual bath with white candles and sea salt. Visualize meeting your inner opposite in the water.", "intention": "I open to the other within me. I invite the inner beloved." },
+          "Coniunctio": { "material": "Gold and purple, mandala supplies, ring or symbol", "action": "Create a mandala with gold and purple. Place a ring or symbolic wedding band at the center.", "intention": "I unite within myself. I am the marriage I have been seeking." },
+          "Rubedo": { "material": "Seeds or creative materials, 40-day commitment", "action": "Plant a seed or start a small creative project (write one page, paint a stroke). Commit to nurturing it for 40 days.", "intention": "I bring the gold into form. I commit to what has been revealed." },
+          "Unus_Mundus": { "material": "Labyrinth (physical or finger-traced)", "action": "Walk a labyrinth. At the center, say: 'I am one with all that is.' On the way out, say: 'I carry this wholeness into the world.'", "intention": "I am the universe experiencing itself. I return to the world as a carrier of wholeness." }
+        },
+        "three_step_client_session_outline": {
+          "step_1": "Review midpoint tree activations in natal chart — identify which stage is currently active based on transits and natal patterns",
+          "step_2": "Explain the psychological stage in accessible language — name what the client is experiencing in both astrological and psychological terms",
+          "step_3": "Assign a practical exercise (journaling prompt, ritual, creative project) calibrated to the active stage"
+        },
+        "example_enhanced_report": {
+          "client_scenario": "Client has Sedna (90377) conjunct IC (4th house) at 14° Taurus, and transiting Pluto is squaring their Sun/Moon midpoint during the July 2026 Magic Triangle window.",
+          "interpretation": "Sedna's myth of betrayal by the father and isolation in the cold sea indicates deep family trauma (IC) that has been repressed in the shadow. The Pluto transit + Magic Triangle activates the Nigredo stage, making this an exceptionally potent time for conscious descent into that wound. The Magic Triangle simultaneously opens the Coniunctio window, meaning the shadow work done now is directly fed into the integration phase. This is not only a descent but a descent with a visible exit — the sacred marriage is waiting after the shadow encounter.",
+          "recommended_practice": "Sedna ritual: journal about abandonment themes in the family lineage (IC = family roots). Create a small ocean shrine with sea water, sea glass, and figures of sea creatures (Sedna's children). Write a letter to the father-figure (literal or archetypal) expressing what was never expressed.",
+          "potential_outcome": "Integration of the 'gold' of Sedna — profound empathy for others who have been cast out, deep oceanic emotional authority, the capacity to rule the depths rather than be drowned by them.",
+          "astrological_certainty_level": "Exceptional (Sedna conjunct IC within 1°, Pluto transit exact, Magic Triangle active — triple confirmation across three independent systems)",
+          "financial_note": "Sedna on the IC also indicates family real estate or inherited financial patterns around scarcity and betrayal. This period may also see a reckoning with those inherited financial wound patterns — and the potential for their transformation."
+        }
+      },
+      "unified_keyword_dictionary": {
+        "title": "Complete Master Keyword List v7.2",
+        "description": "All normalized keywords from every category — planets, houses, asteroids, fixed stars, mythology, Jungian archetypes, financial indicators, TNOs, and medical midpoints — deduplicated and alphabetized.",
+        "total_keywords": 312,
+        "master_list": [
+          "abandonment", "abduction", "abnormality", "abundance", "abyss", "acceptance", "action", "activism", "addiction", "aesthetics", "alchemy", "allergy", "ancestral", "ancestors", "androgyny", "anemia", "anger", "anxiety", "apotheosis", "architect", "arrogance", "art", "ascetic", "assertion", "atrophy", "attraction", "attractor", "authority", "autoimmune", "autonomy", "awakening", "balance", "beauty", "beginning", "betrayal", "binding", "birdman", "birth", "black sun", "blockage", "blood_pressure", "blood_purity", "blossoming", "bonds", "bone_density", "boundaries", "breakthrough", "bride", "bull", "calcification", "calm", "camaraderie", "career", "caution", "centaur", "chanting", "chaos", "chaos serpent", "chaos_theory", "chemicals", "chivalry", "chronic", "clarity", "cleansing", "cliques", "codependency", "coldness", "collaboration", "collective pull", "commitment", "communication", "community", "companion", "compassion", "competition", "completion", "confidence", "conflict", "connection", "consequences", "consciousness", "constriction", "contact binary", "contamination", "control", "corn", "cosmic consciousness", "cosmic dance", "cosmic order", "courage", "craftsmanship", "creation", "creator", "creativity", "crisis", "crossroads", "cupbearer", "curiosity", "cycles", "dark feminine", "death", "death/sleep", "debility", "debt", "deep transformation", "deep_time", "delusion", "depletion", "depths", "dermatology", "descent", "description", "desire", "desire unfulfilled", "destiny", "destruction", "devotion", "dharma", "diffusion", "discord", "discoverer", "disruption", "dreams", "drive", "drowning", "drugs", "dryness", "earth diver", "earth-wisdom", "ecstasy", "edge", "efficiency", "effort", "ego", "emotion", "empathy", "endings", "endocrine", "endurance", "enlightenment", "envy", "environment", "erosion", "eroticism", "esoteric", "eternal", "eternity", "ethics", "evolution", "excess", "exhaustion", "expansion", "exposure", "expression", "fame", "family", "fate", "fatigue", "fear", "female love", "feminine", "fertility", "fetish", "financial", "fire", "first impressions", "flood survivor", "flow", "fluid_imbalance", "focus", "forge", "forgiveness", "form", "freedom", "friendship", "fulfillment", "fusion", "generosity", "genetic", "genius", "gentleness", "gift", "glaciation", "goddess", "gold", "grace", "gratitude", "greed", "grief", "grit", "grounding", "growth", "hardening", "harmony", "harvest", "healing", "healing_crisis", "health", "heart", "hearth", "heritage", "hero", "hidden_illness", "hierarchy", "home", "hope", "hormones", "horse", "hubris", "humor", "hunt", "hygiene", "hypertrophy", "idealism", "identity", "image", "imagination", "immersion", "immortal", "immune_system", "impulse", "inclusion", "independence", "indigenous wisdom", "industry", "inequality", "inevitability", "infinity", "inflammation", "inheritance", "initiation", "ink", "innocence", "innovation", "insecurity", "insidious", "inspiration", "instinct", "integration", "integrity", "intensity", "intention", "intimacy", "intuition", "invention", "investment", "isolation", "jealousy", "jewel", "joints", "joy", "judge of dead", "judgment", "justice", "karma", "karmic law", "kink", "king", "knees", "labors", "law", "leadership", "legacy", "lethargy", "letting_go", "liberation", "light", "limitation", "limitless", "liver", "longevity", "looking back", "looming threat", "lost civilization", "lost love", "love", "luck", "lust", "lymphatic", "madness", "magic", "magnetism", "magnitude", "manifestation", "marginalization", "marriage", "martyrdom", "mask", "mass", "mastery", "materialism", "matrix", "maturity", "measurement", "medicine", "meditation", "memory", "merging", "messenger", "metabolism", "mindfulness", "mineralization", "miracle", "mirror", "misdiagnosis", "money", "monster", "moon", "motherhood", "mountaintop", "mourning", "multiplicity", "multiplication", "music", "mutation", "mystery", "mysticism", "mythology", "narcissism", "nature", "networking", "new beginnings", "nobility", "nourishment", "nurturing", "oath keeper", "obsession", "occult", "oceanic", "oil", "opposition", "optimism", "oracle", "order", "organic", "orgasm", "origins", "outcast", "outsider", "overdrive", "pain", "paralysis", "partnership", "passion", "past lives", "patience", "patterns", "peace", "perfection", "perpetual", "persistence", "persona", "petrification", "philosophy", "photography", "place of refuge", "pleasure", "poetry", "poison", "poisoning", "potential", "power", "practicality", "prayer", "precision", "presence", "preservation", "prevention", "pride", "primitive", "primordial", "projection", "proliferation", "prolific", "prophecy", "prosperity", "protection", "provocation", "psyche", "psychic", "punisher", "purity", "purpose", "quest", "radiance", "radicalization", "rage", "rain", "rainbows", "reason", "rebellion", "rebirth", "recognition", "reconstruction", "record", "red", "refinement", "reflection", "regeneration", "rejection", "rejuvenation", "relationships", "release", "religion", "remembrance", "remedy", "renewal", "repentance", "repetition", "resilience", "resistance", "responsibility", "restriction", "resurrection", "retribution", "retrieval", "revelation", "revolution", "revolutionary", "rhythm", "riddles", "rings", "ritual", "ritual madness", "rock", "romance", "roots", "sacred feminine", "sacred fire", "sacrifice", "safety", "salt water", "scarcity", "sculpting", "sea monster", "seasonal cycle", "secrets", "security", "self", "sensitivity", "sensuality", "separation", "sepsis", "serpent", "service", "sexuality", "shadow", "shaking_foundations", "shamanism", "shame", "shape", "shelter", "skeletal", "skill", "sky", "smith", "snake", "social", "social role", "solitude", "song", "soul", "soul-retrieval", "sovereignty", "speed", "spider", "spine", "spinner of fate", "spirit", "spiritual", "stability", "staff", "stamina", "starseed", "stiffness", "stones", "storms", "strategy", "strength", "strife", "structure", "subversion", "suffering", "sun", "surge", "surrender", "survival", "survivor", "sustainability", "sustenance", "synchronicity", "synthesis", "taboo", "talent", "technology", "teeth", "temptation", "tenderness", "tension", "theater", "thread", "threshold", "time", "tissue", "tolerance", "torches", "torment", "torture", "toxemia", "toxicity", "tradition", "tragedy", "transcendence", "transformation", "trauma", "trust", "truth", "truth-teller", "truth-telling", "tumors", "twin flame", "unconventional", "underworld", "understanding", "unheeded warning", "uninvited", "unity", "universal cure", "unknown", "unus mundus", "upheaval", "utopia", "values", "vanity", "vengeance", "vertebrae", "vibration", "vicious", "victimization", "victory", "violence", "virgin", "viruses", "vision", "vital_force", "vitality", "vocation", "void", "volatility", "vulnerability", "warrior", "water", "wealth", "weaving", "wheel of fire", "whistle-blower", "wholeness", "wild", "wilderness", "will", "wine", "wings", "wisdom", "witchcraft", "witness", "wound", "youth", "zen"
+        ]
+      },
+      "system_integration_notes": {
+        "how_the_systems_connect": {
+          "financial_to_psychological": "The same planetary weight matrix drives both financial scoring and psychological stage identification. Jupiter in the 2nd house in domicile scores high on wealth AND on the Rubedo stage of career-Self embodiment. Saturn transiting the 10th scores on career restructuring AND on Nigredo shadow-of-authority work. The systems are not separate — they are the same language read at different frequencies. TNOs (Eris, Sedna, Haumea) add nuance: Eris activates Albedo (truth-telling), Sedna activates Nigredo (abandonment), Haumea activates Rubedo (creative embodiment).",
+          "asteroid_database_to_scoring": "Asteroid theme groups feed into both the financial engine (e.g., Industria in 2H increases work-ethic financial score; Fortuna near ASC boosts Part of Fortune weight) and the psychological stage engine (e.g., Sedna on IC confirms Nigredo abandonment theme; Vesta on MC confirms Rubedo career-Self embodiment). TNOs are now integrated into financial scoring as modifiers and into psychological stages as archetypal indicators.",
+          "lachesis_timing_integration": "The Lachesis midpoint analysis (from the relationship astrology compendium) feeds timing data into the financial engine's timing_score. When Lachesis is applying to Venus/Kronos or Fortune/Zeus, the timing_score is boosted — fate is measuring a peak period toward. When Lachesis is separating from Sedna/Sisyphus, the timing_score reflects a pattern moving past its peak.",
+          "composite_chart_to_financial": "Relationship charts feed financial scoring when a business partnership is being assessed. Composite 2H planets, composite Venus/Jupiter aspects, and composite Vertex contacts all contribute to partnership financial potential using the same weight matrix."
+        },
+        "computation_priority_order": [
+          "1. Parse natal chart (planets, houses, aspects, dignities)",
+          "2. Inject asteroids, fixed stars, points, and TNOs",
+          "3. Apply TNO financial modifiers (Eris, Sedna, Haumea) to raw scores",
+          "4. Apply transit engine for timing scores",
+          "5. Run financial scoring pipeline (5 scores)",
+          "6. Run psychological stage identification (Nigredo → Unus Mundus)",
+          "7. Cross-reference Lachesis midpoint data for timing confirmation",
+          "8. Apply keyword thesaurus for report generation",
+          "9. Output structured JSON with all scores, diagnostics, and interpretations"
+        ],
+        "version_notes": "This unified v7.2 compilation supersedes Financial Engine v1, Master Framework v6.2, and Expansions v6.2. It integrates TNO financial modifiers (Eris volatility, Sedna risk, Haumea bonus) and medical midpoints. All content is integrated into a single queryable JSON. The asteroid database contains 88 fully described entries with mythology, keywords, Jungian archetype cross-references, and financial notes where applicable. TNOs (Eris, Sedna, Haumea) have verbose delineations and financial roles."
+      }
+    }
+  }
+}

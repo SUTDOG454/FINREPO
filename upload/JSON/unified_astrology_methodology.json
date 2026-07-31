@@ -1,0 +1,517 @@
+{
+  "unified_astrology_methodology": {
+    "metadata": {
+      "name": "Unified Astrological Methodology (UAM)",
+      "version": "4.0",
+      "date": "2026-03-25",
+      "description": "Complete unified astrological system integrating Swiss Ephemeris precision, multi-tradition synthesis (Western, Vedic, Esoteric, Magi, Uranian), vocational/esoteric/Vedic layers, transit-midpoint interpretations, professional consultation templates, relationship scoring rubrics (core + structural modifiers), dominant planet methods, angularity weighting, and comprehensive chart strength scoring algorithm.",
+      "sources": [
+        "Astro.com (Swiss Ephemeris)",
+        "AstroDatabank (Rodden Ratings)",
+        "Magi Society principles",
+        "Classical and modern Western astrology",
+        "Vedic (sidereal) techniques",
+        "Esoteric (Bailey rays, soul rulers)",
+        "Uranian midpoint methods",
+        "Professional Delineation Workflow (PDW)",
+        "Chart Dominance Algorithm Framework (CDAF)"
+      ],
+      "purpose": "Provide a single machine-readable, implementable JSON schema for natal, synastry, composite, predictive, and archetypal analysis with scoring, reporting, and timing modules."
+    },
+
+    "ingestion_layer": {
+      "inputs": ["birth_data", "chart_image_pdf", "raw_placements", "custom_orbs"],
+      "birth_data_schema": {
+        "date_utc": "YYYY-MM-DD",
+        "time_utc": "HH:MM:SS",
+        "location": {"lat": 0.0, "lon": 0.0, "tz": "UTC±HH:MM"},
+        "rodden_rating": "[AA|A|B|C|DD]"
+      },
+      "ephemeris_settings": {
+        "engine": "SwissEphemeris-compatible",
+        "precision_deg": 0.001,
+        "zodiac": ["tropical", "sidereal"],
+        "ayanamsa_options": ["Lahiri", "Raman", "FaganBradley"]
+      },
+      "points_to_extract": [
+        "Sun",
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune",
+        "Pluto",
+        "TrueNode",
+        "Lilith_mean",
+        "Chiron",
+        "Vertex",
+        "Fortune",
+        "CustomPoints"
+      ],
+      "house_systems_supported": [
+        "Placidus",
+        "Koch",
+        "Regiomontanus",
+        "Campanus",
+        "Equal",
+        "WholeSign",
+        "Morinus"
+      ]
+    },
+
+    "normalization_layer": {
+      "zodiac_standard": "tropical default; sidereal optional via ayanamsa",
+      "orb_table": {
+        "major": {"conjunction": 10, "opposition": 8, "square": 7, "trine": 5, "sextile": 4},
+        "minor": {"quincunx": 3, "semi": 2, "novile": 3}
+      },
+      "orb_normalization_formula": "strength = (1 - orb/max_orb) * type_weight * dignity_multiplier",
+      "dignity_table": {"rulership": 4, "exaltation": 3, "triplicity": 2, "term": 1, "face": 1, "fall": -2, "detriment": -3, "peregrine": 0},
+      "declination_rules": {"OOB_threshold_deg": 23.437, "OOB_multiplier": 1.1},
+      "motion_rules": {"retrograde_penalty": -0.35, "stationary_penalty": -0.5}
+    },
+
+    "professional_delineation_workflow": {
+      "phase_1_chart_orientation": {
+        "reliability_checks": {"birth_time_verified": true, "timezone_checked": true, "house_system_consistent": true},
+        "sect_detection": {"type": "[diurnal|nocturnal]", "sun_above_horizon": true},
+        "global_distribution": {"element_counts": {"fire": 0, "earth": 0, "air": 0, "water": 0}, "modality_counts": {"cardinal": 0, "fixed": 0, "mutable": 0}, "hemisphere_bias": {"eastern": 0.0, "western": 0.0, "upper": 0.0, "lower": 0.0}},
+        "pattern_recognition": {"distribution_type": "[bowl|splash|bucket|locomotive|seesaw|bundle]", "pattern_strength": 0.0}
+      },
+      "phase_2_chart_power_hierarchy": {
+        "angularity_priority": {"angular_houses": [1, 4, 7, 10], "weights": {"angular": 4, "succedent": 2, "cadent": 1}},
+        "chart_ruler_analysis": {"ascendant_ruler_priority": true, "rulership_chain_trace": true},
+        "essential_and_accidental_dignity": true,
+        "final_dispositor_analysis": true
+      },
+      "phase_3_identity_core_analysis": {"ascendant": {}, "sun": {}, "moon": {}},
+      "phase_4_personal_function_analysis": {"mercury": {}, "venus": {}, "mars": {}},
+      "phase_5_structural_aspect_analysis": {"major_aspects": true, "dominant_configurations": true, "planet_clusters": true},
+      "phase_6_house_emphasis_analysis": {"dominant_houses_detection": true},
+      "phase_7_outer_planet_context": {"personalization_rules": "outer planets become personal when angular or conjunct personal planets"},
+      "phase_8_shadow_evolutionary_material": {"saturn_aspects": [], "pluto_contacts": [], "lilith_placements": []},
+      "phase_9_karmic_developmental_indicators": {"north_node": {}, "south_node": {}, "saturn_complex": {}},
+      "phase_10_symbolic_synthesis": {"three_signal_rule_min_recurrence": 3},
+      "phase_11_narrative_construction": {"report_order": ["overview", "personality_core", "psych_dynamics", "relationships", "talents", "challenges", "timing"]},
+      "phase_12_timing_integration": {"transits": true, "secondary_progressions": true, "solar_arcs": true, "annual_profections": true}
+    },
+
+    "chart_dominance_algorithm": {
+      "metadata": {"method": "CDAF v1.0", "source_framework": "PDW + Archetypal Integration Model"},
+      "planetary_conditions_template": {
+        "essential_dignity": {"condition": "[domicile|exaltation|detriment|fall|triplicity|term|face|peregrine]", "score": 0},
+        "positional_power": {"house_type": "[angular|succedent|cadent]", "score": 0},
+        "motion_state": {"speed": 0.0, "retrograde": false, "score": 0},
+        "sect_alignment": {"in_sect": true, "score": 0},
+        "aspect_influence": {"total_aspects": 0, "benefic_weight": 0.0, "malefic_weight": 0.0},
+        "dispositor_chain": {"rulership_path": [], "final_dispositor": null},
+        "configuration_membership": [],
+        "aggregate_score": 0.0,
+        "normalized_influence": 0.0
+      },
+      "weight_spectrum": {
+        "angularity": 2.0,
+        "essential_dignity": 1.5,
+        "sect_coherence": 1.2,
+        "aspect_density": 1.2,
+        "dispositor_link": 1.3,
+        "configuration_participation": 1.4,
+        "motion_state": 1.1,
+        "combustion_cazimi_mod": 0.4,
+        "benefic_malefic_mod": 0.5
+      },
+      "normalization_method": "normalized_influence = composite_score / sum_all_planet_scores",
+      "dominance_thresholds": {"top_tier_pct": 0.25, "governing_triad_count": 3},
+      "archetypal_authority_calculation": {
+        "identify_dominant_core": "top ~25% normalized power index",
+        "synthesize_archetypal_fusion": "map dominant triad to archetype labels (e.g., Sun-Mars-Pluto => Warrior-Transformer)",
+        "trace_power_flow_network": "dispositor chains treated as archetypal circuits"
+      }
+    },
+
+    "identity_core": {
+      "ascendant_profile": {"sign": "", "ruler": "", "house": 1, "aspect_network": [], "temperamental_style": ""},
+      "solar_profile": {"sign": "", "house": 10, "sect_alignment": true, "core_drive": ""},
+      "lunar_profile": {"sign": "", "house": 4, "emotional_style": ""},
+      "core_synergy": {"sun_moon_phase": "", "ascendant_dispositor_linkage": "", "identity_equilibrium_index": 0.0}
+    },
+
+    "aspect_network": {
+      "major_aspects": {"conjunctions": [], "squares": [], "oppositions": [], "trines": [], "sextiles": []},
+      "minor_aspects": {"quincunx": [], "semi": [], "novile": []},
+      "pattern_clusters": [],
+      "cluster_distribution_map": {"cardinal_tension": 0.0, "mutable_adaptability": 0.0, "fixed_endurance": 0.0},
+      "harmonic_resonance": {"midpoints": [], "90_dial": []}
+    },
+
+    "house_emphasis_map": {
+      "houses": {
+        "1": {"planet_count": 0, "weight_sum": 0.0},
+        "2": {"planet_count": 0, "weight_sum": 0.0},
+        "3": {"planet_count": 0, "weight_sum": 0.0},
+        "4": {"planet_count": 0, "weight_sum": 0.0},
+        "5": {"planet_count": 0, "weight_sum": 0.0},
+        "6": {"planet_count": 0, "weight_sum": 0.0},
+        "7": {"planet_count": 0, "weight_sum": 0.0},
+        "8": {"planet_count": 0, "weight_sum": 0.0},
+        "9": {"planet_count": 0, "weight_sum": 0.0},
+        "10": {"planet_count": 0, "weight_sum": 0.0},
+        "11": {"planet_count": 0, "weight_sum": 0.0},
+        "12": {"planet_count": 0, "weight_sum": 0.0}
+      },
+      "dominant_houses": [],
+      "life_focus_summary": ""
+    },
+
+    "generational_overlay": {
+      "outer_planets": {
+        "uranus": {"sign": "", "house": 0, "innovation_vector": 0.0},
+        "neptune": {"sign": "", "house": 0, "transcendence_vector": 0.0},
+        "pluto": {"sign": "", "house": 0, "transformative_vector": 0.0}
+      },
+      "outer_generational": {
+        "uranus_neptune": {
+          "pair": ["Uranus", "Neptune"],
+          "note": "Generational aspect, affects entire cohorts unless strongly tied to personal points.",
+          "themes": "Revolution meets spirituality, innovation in consciousness, collective shifts in ideals."
+        },
+        "uranus_pluto": {
+          "pair": ["Uranus", "Pluto"],
+          "note": "Generational aspect, shapes eras of upheaval.",
+          "themes": "Revolutionary transformation, breakdown of structures, radical empowerment.",
+          "square_annotation": "Major generational challenge aspect; intensifies crisis and awakening processes."
+        },
+        "neptune_pluto": {
+          "pair": ["Neptune", "Pluto"],
+          "note": "Very long-term generational aspect.",
+          "themes": "Spiritual transformation, deep shifts in the collective unconscious, myth and power reconfiguration."
+        }
+      },
+      "collective_signature": ""
+    },
+
+    "shadow_evolution": {
+      "shadow_indicators": {"saturn_aspects": [], "pluto_contacts": [], "lilith_placements": [], "8th_house_concentration": false},
+      "karmic_indicators": {"north_node": {}, "south_node": {}, "saturn_complex": {}, "jupiter_growth": {}},
+      "integration_focus": ""
+    },
+
+    "symbolic_synthesis_engine": {
+      "three_signal_rule": {"min_recurrence": 3},
+      "theme_detection": [],
+      "archetypal_signature": {"primary": "", "secondary": "", "blend_weights": {}}
+    },
+
+    "archetypal_command_signature": {
+      "primary_archetype": "",
+      "elemental_bias": "",
+      "operational_mode": "",
+      "shadow_polarity": "",
+      "integration_path": "",
+      "evolutionary_tier": ""
+    },
+
+    "predictive_activation_layer": {
+      "transits_engine": {
+        "transit_list": [],
+        "activation_rules": {"transit_to_dominant": 1.0, "transit_to_time_lord": 1.2},
+        "next_key_triggers": []
+      },
+      "progressions_engine": {
+        "secondary_progressions": {"moon_phase": "", "psychological_tone": ""},
+        "solar_arc": {},
+        "tertiary": {}
+      },
+      "annual_timing": {
+        "profection": {
+          "method": "age_mod_12",
+          "profected_house": 1,
+          "time_lord": {"planet": "", "expression": ""},
+          "use_both_rulers_for_dual": true
+        },
+        "solar_return": {"sr_cusp_map": {}, "sr_time_lord_position": {}, "sr_house_emphasis": {}}
+      },
+      "zodiacal_releasing": {"lot_of_spirit": {"current_period": "", "years_remaining": 0}}
+    },
+
+    "transit_midpoint_interpretations": {
+      "description": "Condensed transit-midpoint interpretation library. Full dataset available as compressed resource.",
+      "examples": [
+        {
+          "id": "TR_Mars_Neptune_Asc",
+          "transit": "Mars",
+          "midpoint_planets": ["Neptune", "Ascendant"],
+          "interpretation": "Susceptibility and gullibility; fluctuating self-motivation; hidden agendas."
+        },
+        {
+          "id": "TR_Mars_Pluto_Asc",
+          "transit": "Mars",
+          "midpoint_planets": ["Pluto", "Ascendant"],
+          "interpretation": "Intense and dynamic personality; power struggles; dominating or being dominated."
+        },
+        {
+          "id": "TR_Jupiter_Sun_Moon",
+          "transit": "Jupiter",
+          "midpoint_planets": ["Sun", "Moon"],
+          "interpretation": "High expectations; optimism; fruitful and advantageous connections."
+        },
+        {
+          "id": "TR_Saturn_Sun_Moon",
+          "transit": "Saturn",
+          "midpoint_planets": ["Sun", "Moon"],
+          "interpretation": "A serious nature; establishing self-reliance; separative influences."
+        },
+        {
+          "id": "TR_Pluto_Node_Asc",
+          "transit": "Pluto",
+          "midpoint_planets": ["Moon's North Node", "Ascendant"],
+          "interpretation": "Concentrates intense relational forces; domination themes; power plays."
+        }
+      ]
+    },
+
+    "relationship_scoring_rubric": {
+      "description": "Quantitative scoring system for synastry strength, soulmate potential, and overall relationship destiny.",
+      "core_components": [
+        {"name": "Linkages (Enhancement Inter-Aspects)", "weight": 5, "range": "0-10+", "notes": "Conjunctions, trines, sextiles, parallels; Magi linkages scored separately."},
+        {"name": "Clashes (Turbulent Inter-Aspects)", "weight": 5, "range": "-10 to 0", "notes": "Squares, oppositions, Saturn-involved quincunxes, contra-parallels."},
+        {"name": "Magi Romantic Super Linkages", "weight": 6, "range": "0-100", "notes": "Chiron-based multi-planet RSLs; gold/silver thresholds."},
+        {"name": "House Overlays & Rulers", "weight": 4, "range": "-5 to +5", "notes": "Overlay strength of planets in partner houses."},
+        {"name": "Karmic/Destiny Points", "weight": 4, "range": "0-5 per influence", "notes": "Nodes, Vertex, Lilith, Chiron, fixed stars."},
+        {"name": "Sexual Chemistry Indicators", "weight": 5, "range": "0-10", "notes": "Mars/Pluto/Juno/Venus interaspects and Magi sexual linkages."},
+        {"name": "Emotional Compatibility", "weight": 4, "range": "0-10", "notes": "Moon aspects, Venus-Moon, Moon-Node contacts."},
+        {"name": "Communication & Intellect", "weight": 3, "range": "0-10", "notes": "Mercury interaspects, shared midpoints."},
+        {"name": "Progressed/Composite Integration", "weight": 4, "range": "0-10", "notes": "Composite midpoints, progressed contacts."},
+        {"name": "Challenging Factor Penalties", "weight": 5, "range": "-3 to -10", "notes": "Heartbreak clashes, nuclear clashes, Saturn domination."}
+      ],
+      "structural_strength_modifiers": {
+        "description": "Structural components that support or challenge the relationship foundation. Added as a separate modifier (±10 max) to the core synastry score.",
+        "max_total": 10,
+        "categories": [
+          {"name": "Rulership, Dispositors, Chart Ruler", "score_range": "-4 to +4"},
+          {"name": "Essential & Accidental Dignity, Sect, Joy", "score_range": "-4 to +4"},
+          {"name": "House Overlays & Rulers in Houses", "score_range": "-5 to +5"},
+          {"name": "Modes, Elements, Triplicity, Temperament", "score_range": "-3 to +3"},
+          {"name": "Motion, Aspect Direction, Retrogrades, Combustion/Cazimi", "score_range": "-3 to +3"},
+          {"name": "Orbs, Patterns, Shapes, Quadrant & Hemisphere", "score_range": "-5 to +5"},
+          {"name": "Dominants, Mode of Expression, Overall Weight", "score_range": "-3 to +3"}
+        ],
+        "integration_guidance": "Apply structural modifiers after core synastry calculation; cap combined modifier to ±10; document rationale for each sub-score."
+      },
+      "scoring_interpretation": {
+        "procedure": [
+          "1. Compute raw component scores for linkages, clashes, chemistry, karmic points, and communication.",
+          "2. Normalize component scores to chart context (min-max 0-1).",
+          "3. Multiply normalized scores by component weights and sum to core synastry total.",
+          "4. Apply structural_strength_modifiers (±10 max).",
+          "5. Apply penalties for nuclear clashes and Saturn-dominant afflictions.",
+          "6. Map final score to interpretation bands."
+        ],
+        "bands": {
+          "40_plus": "Exceptional / Soulmate / High marriage probability",
+          "30_39": "Strong / High compatibility",
+          "20_29": "Moderate / Potential with work",
+          "below_20": "Weaker / Challenging compatibility"
+        }
+      }
+    },
+
+    "dominant_planet_methods": {
+      "methods": [
+        {"name": "Ascendant Ruler (Chart Ruler) Method", "description": "Planet ruling the Ascendant sign is primary; validated by dignity and aspects."},
+        {"name": "Angular Houses and Placement Scoring", "description": "Planets in 1,4,7,10 receive highest angular weight."},
+        {"name": "Essential and Accidental Dignity Scoring", "description": "Combine essential dignity and accidental placement points to determine dominance."},
+        {"name": "Element and Mode Balance Approach", "description": "Dominant element/mode points to ruling planetary archetype."},
+        {"name": "Multiple Dominants Concept", "description": "Allow multiple dominants when several planets score similarly high."},
+        {"name": "Advanced Classical Methods (Almuten, Rex, Miles)", "description": "Compute almuten for Ascendant and luminaries; separate essential vs accidental dominance."},
+        {"name": "CDAF Algorithmic Determination", "description": "Use weighted scoring matrix to compute composite planetary power and normalized influence."}
+      ],
+      "summary": "Chart ruler primarily from Ascendant; dominance validated by dignity, house, aspects, dispositorship, and CDAF composite scoring."
+    },
+
+    "angularity_weighting_guide": {
+      "principles": [
+        "Angular Houses (1,4,7,10) carry highest weight.",
+        "Proximity to house cusps (especially angles) enhances power.",
+        "Angular planets often become chart rulers or key dominants.",
+        "Succedent houses (2,5,8,11) have moderate influence.",
+        "Cadent houses (3,6,9,12) have least influence.",
+        "Planets ruling angular houses gain additional strength.",
+        "Aspects to angles increase a planet’s dominant role.",
+        "Point systems assign highest points to angular placements.",
+        "Thematic reinforcement: angular planets aligned with chart signature are strongly dominant."
+      ],
+      "weighting_table": {
+        "Angular Houses": {"houses": [1, 4, 7, 10], "weight": 4},
+        "Succedent Houses": {"houses": [2, 5, 8, 11], "weight": 2},
+        "Cadent Houses": {"houses": [3, 6, 9, 12], "weight": 1}
+      }
+    },
+
+    "chart_strength_scoring_algorithm": {
+      "description": "Step-by-step algorithm to compute an overall chart strength score based on weighted multi-dimensional factors.",
+      "dimensions": [
+        {"name": "Essential Dignity", "weight": 0.20, "scoring": {"domicile": 5, "exaltation": 4, "triplicity": 3, "term": 2, "face": 1, "peregrine": 0, "detriment": -3, "fall": -2}},
+        {"name": "House Weight", "weight": 0.20, "scoring": {"angular": 4, "succedent": 2, "cadent": 1}},
+        {"name": "Proximity to Angles", "weight": 0.10, "scoring": {"<=3deg": 2, "<=5deg": 1}},
+        {"name": "Aspect Strength", "weight": 0.15, "scoring": "Sum of (aspect_weight × orb_factor), normalized to 0-5"},
+        {"name": "Retrograde / Motion", "weight": 0.05, "scoring": {"retrograde": -1, "stationary": 1, "direct": 0, "fast": 1, "slow": -1}},
+        {"name": "Combustion / Cazimi", "weight": 0.05, "scoring": {"cazimi": 3, "under_beams": -1, "combust": -2}},
+        {"name": "Sect / Hayz", "weight": 0.05, "scoring": {"benefic_of_sect_well_placed": 2, "malefic_of_sect_in_hayz": 1, "out_of_sect_malefic_afflicting": -1}},
+        {"name": "Karmic Indicators", "weight": 0.10, "scoring": {"conj_North_Node": 2, "South_Node": 1, "Vertex": 1.5, "Royal_stars": 2, "bright_stars": 1}},
+        {"name": "Midpoint Activation", "weight": 0.05, "scoring": {"per_key_midpoint_<=1deg": 1, "max": 3}},
+        {"name": "Harmonic Patterns", "weight": 0.05, "scoring": {"stellium": 2, "T-square": 1, "Grand_Trine": 2, "Yod": 1, "Kite": 2, "Mystic_Rectangle": 2}}
+      ],
+      "steps": [
+        "1. For each planet, collect raw scores for all dimensions.",
+        "2. Normalize each dimension’s raw scores across all planets using min-max (0-1).",
+        "3. Multiply each normalized dimension score by its weight and sum per planet.",
+        "4. Aggregate per-planet scores (average or sum) for a chart-level base score.",
+        "5. Apply final adjustments based on global chart characteristics (e.g., all planets cadent –0.10).",
+        "6. Output final overall chart strength score between 0 and 1."
+      ]
+    },
+
+    "comprehensive_scoring_rubric": {
+      "description": "Complete rubric for evaluating astrological chart strength, integrating all components, raw metrics, and interpretive weights.",
+      "components": [
+        {"component": "Essential Dignity", "metrics": "Domicile (5), Exaltation (4), Triplicity (3), Term (2), Face (1), Peregrine (0)", "range": "0-5 per planet", "weight": 4},
+        {"component": "House Placement", "metrics": "Angular (4), Succedent (2), Cadent (1)", "range": "1-4 per planet", "weight": 4},
+        {"component": "Aspect Quality & Tightness", "metrics": "Major aspects scored 0-10 based on type and orb", "range": "0-10 per aspect", "weight": 3},
+        {"component": "Harmonic & Minor Aspects", "metrics": "Quintiles, biquintiles, septiles, etc.", "range": "0-3 per aspect", "weight": 2},
+        {"component": "Magi Astrology Linkages", "metrics": "Magical, Romantic, Soulmate, Cinderella, Sexual, Enhancement linkages", "range": "0-10+ total", "weight": 5},
+        {"component": "Karmic/Destiny Points", "metrics": "Nodes, Vertex, Lilith, Chiron aspects, fixed star contacts", "range": "0-5 per influence", "weight": 4},
+        {"component": "Midpoints & Sensitive Points", "metrics": "Midpoints, Part of Fortune, etc.", "range": "0-3 per significant contact", "weight": 3},
+        {"component": "Planetary Motion", "metrics": "Retrograde (±1), combustion/cazimi penalties", "range": "±1 per planet", "weight": 2},
+        {"component": "Progressed/Composite Chart Scores", "metrics": "Integration of evolved positions and composite signatures", "range": "0-10", "weight": 4},
+        {"component": "Challenging Factor Penalties", "metrics": "Nuclear clashes, heartbreak squares", "range": "-3 to -10", "weight": 5},
+        {"component": "Element & Mode Balance", "metrics": "Harmony or imbalance in elements and modalities", "range": "0-5", "weight": 2},
+        {"component": "Hemisphere & Quadrant Focus", "metrics": "Concentration indicating direction", "range": "0-3", "weight": 1}
+      ],
+      "scoring_procedure": [
+        "1. Assign raw scores per component for each planet, aspect, or chart feature.",
+        "2. Normalize scores across the chart (min-max) for comparability.",
+        "3. Multiply normalized scores by weight factors.",
+        "4. Sum weighted scores to a grand total.",
+        "5. Apply penalties for challenging aspects and configurations.",
+        "6. Interpret overall score: 40+ Exceptional/soulmate; 30-39 Strong; 20-29 Moderate; <20 Weaker."
+      ]
+    },
+
+    "consultation_templates": {
+      "intake_form": {"fields": ["name", "dob", "tob", "place", "reason_for_consult", "prior_astrology_experience"]},
+      "session_structure": ["orientation", "dominant_themes", "relationship_dynamics", "timing_summary", "actionable_recommendations"],
+      "report_sections": ["Executive Summary", "Dominant Archetypes", "Strength Scores", "Relationship Analysis", "Timing & Forecast", "Remedies & Practices"]
+    },
+
+    "vocational_indicators": {
+      "method": "Combine house emphasis, Midheaven ruler, vocational planets (Mercury, Venus, Mars, Jupiter), vocational midpoints, and vocational Magi linkages.",
+      "scoring": {"MC_strength": 0.4, "10th_house_weight": 0.3, "Mercury_Venus_Mars_scores": 0.3},
+      "outputs": ["Suggested career fields", "Strengths & challenges", "Timing windows for vocational moves"]
+    },
+
+    "esoteric_astrology": {
+      "soul_rulers": {"method": "Bailey rays mapping; esoteric rulerships override personality rulerships for soul-level themes"},
+      "bailey_rays": {"detection": true, "mapping_rules": {"Sun": "ray1/2 variants", "Moon": "ray4 variants"}},
+      "remedies": {"meditation_protocols": true, "color_work": true, "mantra_suggestions": true}
+    },
+
+    "vedic_astrology": {
+      "sidereal_support": true,
+      "dashas_supported": ["Vimshottari"],
+      "yogas_detection": true,
+      "muhurta_integration": true,
+      "notes": "Use dual-ruler approach for signs with traditional and modern rulers (Scorpio, Sagittarius, Aquarius, Pisces)."
+    },
+
+    "magi_astrology_module": {
+      "six_dimensions": [
+        "geocentric_longitudes_12",
+        "geocentric_declinations",
+        "heliocentric_longitudes_12",
+        "heliocentric_latitudes",
+        "geocentric_longitudes_7",
+        "heliocentric_longitudes_7"
+      ],
+      "planetary_geometry": {"symmetry_priority": true, "rarity_power_factor": true},
+      "linkages_and_clashes": {"romantic_super_linkages": true, "cinderella_linkages": true, "sexual_linkages": true},
+      "orbs": {"geocentric_longitudes": 3.0, "declinations": 1.2, "heliocentric_latitudes": 0.3, "magi_super_linkage_orb": 4.0}
+    },
+
+    "solar_return_and_annual_profection_system": {
+      "metadata": {"module_name": "Solar Return & Annual Profection - Complete Annual Timing System", "version": "3.0"},
+      "annual_profection": {
+        "definition": "Each year activates a specific natal house; profection year begins on birthday.",
+        "calculation": {"method": "age_mod_12", "house_by_age": {"1st": [0,12,24,36,48,60,72,84], "2nd": [1,13,25,37,49,61,73,85], "3rd": [2,14,26,38,50,62,74,86], "4th": [3,15,27,39,51,63,75,87], "5th": [4,16,28,40,52,64,76,88], "6th": [5,17,29,41,53,65,77,89], "7th": [6,18,30,42,54,66,78,90], "8th": [7,19,31,43,55,67,79,91], "9th": [8,20,32,44,56,68,80,92], "10th": [9,21,33,45,57,69,81,93], "11th": [10,22,34,46,58,70,82,94], "12th": [11,23,35,47,59,71,83,95]}}
+      },
+      "time_lord_system": {"definition": "Ruler of profected house becomes Time Lord for the year", "use_both_rulers_for_dual": true},
+      "integration": {"use_with_solar_return": true, "time_lord_activation_rules": {"transits_to_time_lord": true, "sr_time_lord_position": true}}
+    },
+
+    "engines_frameworks_modules": {
+      "validation_and_quality": {
+        "rodden_crosscheck": {"expected_rating": "AA", "delta_threshold_deg": 0.5},
+        "accuracy_score_components": {"ephemeris": 30, "data_integrity": 30, "interpretation_confidence": 40},
+        "audit_trail": {"calculation_steps": [], "versioned_inputs": []}
+      },
+      "implementation_notes": {
+        "recommended_stack": {"calculation": "pyswisseph or SwissEphemeris binding", "backend": "Python/Node", "frontend": "React/D3"},
+        "performance": {"parallel_planet_calc": true, "cache_ephemeris": true},
+        "extensibility": {"custom_points": true, "user_orb_profiles": true, "plugin_hooks": ["interpretation_filter", "archetype_mapper", "timing_scheduler"]}
+      }
+    },
+
+    "reference_aspect_entries": {
+      "saturn_pluto_conj": {
+        "pair": ["Saturn", "Pluto"],
+        "aspect_type": "conjunction",
+        "axis": "structure_power",
+        "basic_meaning": "Limitation meets power, intense karmic lessons.",
+        "positive_expressions": ["Can handle extreme pressure", "Transforms through discipline", "Builds real, lasting power"],
+        "challenges": ["Heavy karmic burdens", "Power through control and fear", "Difficult, sometimes harsh transformations", "Oppressive structures"],
+        "synastry_note": "Karmic, weighty bonds; potential for mutual empowerment or entrapment."
+      }
+    },
+
+    "outer_generational": {
+      "uranus_neptune": {
+        "pair": ["Uranus", "Neptune"],
+        "note": "Generational aspect, affects entire cohorts unless strongly tied to personal points.",
+        "themes": "Revolution meets spirituality, innovation in consciousness, collective shifts in ideals."
+      },
+      "uranus_pluto": {
+        "pair": ["Uranus", "Pluto"],
+        "note": "Generational aspect, shapes eras of upheaval.",
+        "themes": "Revolutionary transformation, breakdown of structures, radical empowerment.",
+        "square_annotation": "Major generational challenge aspect; intensifies crisis and awakening processes."
+      },
+      "neptune_pluto": {
+        "pair": ["Neptune", "Pluto"],
+        "note": "Very long-term generational aspect.",
+        "themes": "Spiritual transformation, deep shifts in the collective unconscious, myth and power reconfiguration."
+      }
+    },
+
+    "magi_concepts_summary": {
+      "core_principles": [
+        "Planetary geometry and symmetry are primary.",
+        "Six dimensions of analysis strengthen predictive power.",
+        "Exact birth time less critical; planet-to-planet linkages prioritized.",
+        "No aspect cancellation: all aspects contribute to dynamics.",
+        "Tight orbs and multi-dimensional agreement increase reliability."
+      ],
+      "romantic_super_linkages": {
+        "definition": "Chiron-including multi-planet inter-aspect patterns across charts that strongly predict marriage/soulmate connections.",
+        "criteria": ["Includes Chiron", "Three or more different planets", "Inter-aspect enhancement (not clash)", "Magi orbs applied"],
+        "significance": "Highest predictor of marriage in Magi methodology; quality depends on orb tightness and dimensional agreement."
+      },
+      "heartbreak_and_nuclear_clashes": {
+        "definition": "Saturn-involved turbulent inter-aspects and contra-parallels that reliably predict relationship failure or severe hardship.",
+        "mitigation": "Saturn balance via benefic contacts, maturity, and structural supports."
+      }
+    }
+  }
+}

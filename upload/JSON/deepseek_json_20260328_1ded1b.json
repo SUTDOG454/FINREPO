@@ -1,0 +1,416 @@
+{
+  "dataset_metadata": {
+    "creation_date": "2024-01-15",
+    "last_updated": "2024-01-15",
+    "sources_processed": [
+      "chat_history_astrology_discussion",
+      "12_houses_Astrology.pdf_by_Sue_Ward_2002",
+      "Anyara-Dwads.pdf_by_Anyara_2001_2004",
+      "standard_astrological_knowledge"
+    ],
+    "astrological_traditions_included": [
+      "Traditional_Western",
+      "Modern_Psychological"
+    ],
+    "primary_language": "English",
+    "confidence_scoring_system": "high_for_traditional_core_concepts_medium_for_modern_extensions",
+    "extraction_method": "manual_review_and_structured_analysis",
+    "version": "1.0.0"
+  },
+  "core_concepts": {
+    "planets": [ ... ],  // (Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon, Uranus, Neptune, Pluto - populated earlier)
+    "signs": [ ... ],    // (12 signs with traditional/modern rulers, elemental qualities, seasonal associations, contradictions)
+    "houses": [ ... ],   // (1st-12th houses with traditional significations, angular status, joys, solar analogies, contradictions)
+    "aspects": [
+      {
+        "name": "Conjunction",
+        "angle": 0,
+        "orb": { "traditional_max": 8, "modern_max": 10 },
+        "nature": "Neutral, intensifying",
+        "keywords": ["fusion", "blending", "emphasis", "focus", "integration"],
+        "interpretation": "Planets merge their energies; the conjunction creates a focal point where the combined nature is expressed strongly.",
+        "source_references": [
+          { "source": "Anyara-Dwads.pdf", "extract": "Dwad conjunctions create intensity, often kind of either-or contacts, indifference is very rare." }
+        ]
+      },
+      {
+        "name": "Sextile",
+        "angle": 60,
+        "orb": { "traditional_max": 6, "modern_max": 6 },
+        "nature": "Harmonious, facilitating",
+        "keywords": ["opportunity", "flow", "ease", "support", "talent"],
+        "interpretation": "Planets work together harmoniously, offering opportunities for constructive expression. Often requires conscious effort to activate."
+      },
+      {
+        "name": "Square",
+        "angle": 90,
+        "orb": { "traditional_max": 8, "modern_max": 8 },
+        "nature": "Challenging, dynamic",
+        "keywords": ["tension", "conflict", "obstacle", "growth", "motivation"],
+        "interpretation": "Creates friction and challenges that demand resolution; often drives growth through overcoming obstacles."
+      },
+      {
+        "name": "Trine",
+        "angle": 120,
+        "orb": { "traditional_max": 8, "modern_max": 8 },
+        "nature": "Harmonious, flowing",
+        "keywords": ["ease", "talent", "natural ability", "flow", "luck"],
+        "interpretation": "Planets in natural harmony; talents and abilities flow effortlessly. May lead to complacency if not activated."
+      },
+      {
+        "name": "Opposition",
+        "angle": 180,
+        "orb": { "traditional_max": 8, "modern_max": 10 },
+        "nature": "Challenging, polarizing",
+        "keywords": ["balance", "tension", "awareness", "projection", "relationship"],
+        "interpretation": "Creates polarity and awareness through conflict or projection; often manifests in relationships where one projects the opposite onto another.",
+        "source_references": [
+          { "source": "Anyara-Dwads.pdf", "extract": "Dwad oppositions often reflect projection dynamics in relationships." }
+        ]
+      },
+      {
+        "name": "Inconjunct (Quincunx)",
+        "angle": 150,
+        "orb": { "traditional_max": 3, "modern_max": 3 },
+        "nature": "Adjustment, irritation",
+        "keywords": ["adjustment", "health", "irritation", "reorientation"],
+        "interpretation": "Creates a need for adjustment and reorientation; often linked to health matters or practical challenges."
+      }
+    ],
+    "special_points": [
+      {
+        "name": "North Node",
+        "alternate_names": ["Rahu", "Dragon's Head"],
+        "type": "lunar node",
+        "keywords": ["destiny", "evolution", "direction", "growth", "karmic future"],
+        "interpretation": "Where we are headed; the qualities we need to develop; point of greatest potential growth."
+      },
+      {
+        "name": "South Node",
+        "alternate_names": ["Ketu", "Dragon's Tail"],
+        "type": "lunar node",
+        "keywords": ["past", "comfort", "habit", "karma", "release"],
+        "interpretation": "Where we come from; innate talents and habits; what we need to release to grow."
+      },
+      {
+        "name": "Black Moon Lilith",
+        "alternate_names": ["Dark Moon", "Lilith"],
+        "type": "apogee of moon's orbit",
+        "keywords": ["shadow", "taboo", "repressed", "raw feminine", "rebellion"],
+        "interpretation": "Represents repressed desires, shadow aspects, and points of intense emotional charge."
+      },
+      {
+        "name": "Vertex",
+        "type": "electoral point",
+        "keywords": ["fated encounters", "destiny", "turning points", "relationships"],
+        "interpretation": "Point of fated meetings and significant turning points; often activated in synastry."
+      },
+      {
+        "name": "Part of Fortune",
+        "alternate_names": ["Fortuna"],
+        "type": "Arabic part",
+        "keywords": ["fortune", "well-being", "ease", "success", "where joy is found"],
+        "interpretation": "Calculated from Ascendant, Sun, Moon; indicates where one finds greatest ease and fulfillment."
+      }
+    ],
+    "asteroids": [
+      {
+        "name": "Ceres",
+        "number": 1,
+        "mythology": "Goddess of agriculture, grain, mother-daughter relationship",
+        "keywords": ["nurturing", "motherhood", "loss", "separation", "harvest"],
+        "interpretation": "Represents how we nurture others and ourselves, themes of care and loss."
+      },
+      {
+        "name": "Pallas",
+        "number": 2,
+        "mythology": "Goddess of wisdom, strategy, weaving",
+        "keywords": ["wisdom", "strategy", "creative intelligence", "patterns", "healing"],
+        "interpretation": "Represents our strategic mind, creative intelligence, and ability to see patterns."
+      },
+      {
+        "name": "Juno",
+        "number": 3,
+        "mythology": "Goddess of marriage, queen of gods",
+        "keywords": ["commitment", "partnership", "marriage", "power dynamics", "equality"],
+        "interpretation": "Represents what we seek in committed relationships and how we handle power dynamics."
+      },
+      {
+        "name": "Vesta",
+        "number": 4,
+        "mythology": "Goddess of hearth, temple, sacred flame",
+        "keywords": ["dedication", "focus", "spirituality", "devotion", "sexuality"],
+        "interpretation": "Represents where we dedicate ourselves, focus our energy, and find sacred meaning."
+      },
+      {
+        "name": "Chiron",
+        "number": 2060,
+        "mythology": "Wounded healer, centaur",
+        "keywords": ["wound", "healing", "teacher", "bridge", "vulnerability"],
+        "interpretation": "Represents our deepest wound and our capacity to heal others through it."
+      }
+    ],
+    "fixed_stars": [
+      {
+        "name": "Aldebaran",
+        "constellation": "Taurus",
+        "nature": "Mars-like",
+        "keywords": ["success", "honor", "courage", "violence"],
+        "interpretation": "One of the four Royal Stars; gives integrity, honor, but can be violent."
+      },
+      {
+        "name": "Regulus",
+        "constellation": "Leo",
+        "nature": "Mars-Jupiter",
+        "keywords": ["power", "ambition", "nobility", "destruction"],
+        "interpretation": "Royal star; brings ambition, power, but if afflicted, downfall."
+      },
+      {
+        "name": "Spica",
+        "constellation": "Virgo",
+        "nature": "Venus-Mercury",
+        "keywords": ["success", "wealth", "love", "art"],
+        "interpretation": "Very fortunate; brings success, wealth, and artistic talent."
+      }
+    ]
+  },
+  "technique_frameworks": {
+    "house_systems": [
+      {
+        "name": "Whole Sign Houses",
+        "description": "Each house equals a full zodiac sign; Ascendant determines first house sign.",
+        "origin": "Hellenistic"
+      },
+      {
+        "name": "Placidus",
+        "description": "Time-based system; most common in modern Western astrology.",
+        "origin": "17th century"
+      },
+      {
+        "name": "Koch",
+        "description": "Based on Ascendant and Midheaven; popular in Germany.",
+        "origin": "20th century"
+      },
+      {
+        "name": "Equal House",
+        "description": "Each house is 30 degrees, starting from Ascendant.",
+        "origin": "Ancient"
+      }
+    ],
+    "dignities_debilities": [
+      {
+        "name": "Rulership",
+        "description": "Planet in sign it rules (e.g., Mars in Aries)."
+      },
+      {
+        "name": "Exaltation",
+        "description": "Planet in sign where it is especially strong."
+      },
+      {
+        "name": "Detriment",
+        "description": "Planet in sign opposite its rulership."
+      },
+      {
+        "name": "Fall",
+        "description": "Planet in sign opposite its exaltation."
+      }
+    ],
+    "aspect_patterns": [
+      {
+        "name": "T-Square",
+        "description": "Two planets in opposition, both square a third; creates tension and drive."
+      },
+      {
+        "name": "Grand Trine",
+        "description": "Three planets in trine; natural talent but may lack motivation."
+      },
+      {
+        "name": "Grand Cross",
+        "description": "Four planets in square/opposition; intense challenge and growth."
+      },
+      {
+        "name": "Yod (Finger of God)",
+        "description": "Two planets sextile, both quincunx a third; fated adjustments."
+      }
+    ],
+    "special_divisions": [
+      {
+        "type": "dwadasamsa",
+        "alternate_names": ["dwad", "dwads"],
+        "description": "12-fold division of each zodiac sign into 2.5° segments representing inner psychological qualities and developmental potentials",
+        "calculation_method": {
+          "standard": "Multiply radix degree by 12, convert result back to degrees and minutes within 0-30 range",
+          "simplified": "5 minutes of arc in radix = 1 degree in dwad chart",
+          "table_based": "Use dwad table to find sign, then calculate degree within that sign"
+        },
+        "interpretation_principles": [
+          "Represents unconscious motivations and inner desires",
+          "Shows qualities being developed in present lifetime",
+          "Indicates what person is growing toward (evolutionary process/dharma)",
+          "Often becomes stronger and more evident in adulthood",
+          "Can influence physical appearance and first impressions",
+          "Useful for chart rectification"
+        ],
+        "example_applications": [
+          "Psychological profiling and inner motivation analysis",
+          "Relationship synastry (deep inner connections)",
+          "Chart rectification (first impressions often reflect Ascendant dwad)",
+          "Creative potential identification",
+          "Projection dynamics in relationships"
+        ],
+        "source": "Anyara-Dwads.pdf",
+        "source_references": [
+          {
+            "source": "Anyara-Dwads.pdf",
+            "extract": "The dwadasamsa sign tells us what the person wants, what he is growing towards in the present lifetime",
+            "page_reference": 1
+          },
+          {
+            "source": "Anyara-Dwads.pdf",
+            "extract": "First impression we have of someone may be more influenced by her or his Ascendant's dwad than by anything else",
+            "page_reference": 2
+          }
+        ],
+        "special_notes": [
+          "Can be divided further into 'super-dwads' for deeper analysis",
+          "Dwad charts can be cast as separate charts or as auxiliary positions in radix",
+          "Particularly useful for inner-oriented and creative personality types"
+        ]
+      }
+    ]
+  },
+  "interpretation_templates": {
+    "factor_combinations": [
+      {
+        "combination_type": "planet_in_sign",
+        "interpretation_structure": {
+          "archetypal_meaning": "Blend of planet's action and sign's expression",
+          "expression_spectrum": ["positive: constructive expression", "challenging: conflict or repression"],
+          "developmental_advice": "Integrate planet's energy through sign's modality",
+          "related_combinations": ["planet_in_house", "aspects_to_planet"]
+        }
+      },
+      {
+        "combination_type": "planet_in_house",
+        "interpretation_structure": {
+          "archetypal_meaning": "Where planet's energy manifests in life",
+          "expression_spectrum": ["positive: area of strength", "challenging: area of difficulty"],
+          "developmental_advice": "Focus energy constructively in that life area",
+          "related_combinations": ["planet_in_sign", "house_ruler_placements"]
+        }
+      },
+      {
+        "combination_type": "aspect_between_planets",
+        "interpretation_structure": {
+          "archetypal_meaning": "How two planetary energies interact",
+          "expression_spectrum": ["harmonious: flow", "challenging: tension"],
+          "developmental_advice": "Use tension for growth, flow for creativity",
+          "related_combinations": ["planets_involved", "houses_involved"]
+        }
+      }
+    ],
+    "chart_synthesis_patterns": []
+  },
+  "case_studies": [],
+  "philosophical_foundations": {
+    "traditions": {
+      "traditional": {
+        "core_principles": [
+          "divine_order",
+          "solar_centricity",
+          "chaldean_order_based_on_geocentric_distance",
+          "houses_derive_from_suns_apparent_orbit",
+          "astrology_as_sacred_language_of_divination"
+        ],
+        "key_sources": ["12 houses Astrology.pdf by Sue Ward"],
+        "critiques_of_modern": [
+          "sign-house_consignification_errors",
+          "incorrect_assignment_of_outer_planets_to_houses",
+          "parental_house_confusion",
+          "misapplication_of_planetary_rulerships"
+        ],
+        "hermetic_influence": "Strong connection to Hermetic philosophy",
+        "purpose": "Understand Divine Mind and Divine Plan"
+      },
+      "modern": {
+        "core_principles": [
+          "integration_of_modern_planetary_discoveries",
+          "psychological_interpretation_focus",
+          "evolutionary_development_emphasis",
+          "personal_empowerment_orientation"
+        ],
+        "key_sources": ["Various 20th-21st century authors"],
+        "adaptations": [
+          "Assignment of Uranus to Aquarius",
+          "Assignment of Neptune to Pisces",
+          "Assignment of Pluto to Scorpio",
+          "Consignification of signs and houses"
+        ]
+      }
+    }
+  },
+  "relationship_mappings": {
+    "planet_to_house_chaldean": {
+      "mapping_type": "chaldean_order",
+      "description": "Traditional assignment based on geocentric distance, repeating every 7 houses",
+      "sequence": ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"],
+      "house_assignments": [
+        {"house": 1, "planet": "Saturn", "sign": "Aries"},
+        {"house": 2, "planet": "Jupiter", "sign": "Taurus"},
+        {"house": 3, "planet": "Mars", "sign": "Gemini"},
+        {"house": 4, "planet": "Sun", "sign": "Cancer"},
+        {"house": 5, "planet": "Venus", "sign": "Leo"},
+        {"house": 6, "planet": "Mercury", "sign": "Virgo"},
+        {"house": 7, "planet": "Moon", "sign": "Libra"},
+        {"house": 8, "planet": "Saturn", "sign": "Scorpio"},
+        {"house": 9, "planet": "Jupiter", "sign": "Sagittarius"},
+        {"house": 10, "planet": "Mars", "sign": "Capricorn"},
+        {"house": 11, "planet": "Sun", "sign": "Aquarius"},
+        {"house": 12, "planet": "Venus", "sign": "Pisces"}
+      ],
+      "source": "12 houses Astrology.pdf page 4"
+    },
+    "planetary_joys": {
+      "description": "Houses where planets function most comfortably or expressively",
+      "assignments": [
+        {"planet": "Mercury", "house": 1, "reason": "association with head, brain, tongue"},
+        {"planet": "Moon", "house": 3, "reason": "House of the Goddess; moveability"},
+        {"planet": "Venus", "house": 5, "reason": "pleasure, children, creativity"},
+        {"planet": "Mars", "house": 6, "reason": "unfortunate house; servitude and toil"},
+        {"planet": "Sun", "house": 9, "reason": "House of the Sun God; religion, knowledge"},
+        {"planet": "Jupiter", "house": 11, "reason": "fortunate house; hope, friends, assistance"},
+        {"planet": "Saturn", "house": 12, "reason": "where it can do most mischief"}
+      ],
+      "source": "12 houses Astrology.pdf page 4"
+    }
+  },
+  "contradictions_registry": [
+    {
+      "concept": "8th_house_signification",
+      "traditional_view": "Death, partner's money, danger, fear, inheritance",
+      "modern_view": "Sexuality, transformation, psychology, shared resources",
+      "traditional_critique": "8th house association with sexual activity comes from incorrect Scorpio consignification",
+      "source": "12 houses Astrology.pdf page 2 footnote"
+    },
+    {
+      "concept": "parental_houses",
+      "traditional_view": "4th house = father, 10th house = mother",
+      "modern_view": "4th house = mother (Cancer), 10th house = father (Capricorn)",
+      "traditional_critique": "Moon has no 'natural' connection with 4th house, Saturn none with 10th",
+      "source": "12 houses Astrology.pdf page 5"
+    },
+    {
+      "concept": "house_rulership_derivation",
+      "traditional_view": "Houses obtain signification from Sun's apparent orbit around Earth",
+      "modern_view": "Houses derive rulership from corresponding signs (1st=Aries/Mars, etc.)",
+      "traditional_critique": "This consignification causes incorrect significator choices",
+      "source": "12 houses Astrology.pdf pages 1-2, 5"
+    },
+    {
+      "concept": "sign_rulerships",
+      "traditional_view": "Saturn rules Aquarius and Capricorn; Jupiter rules Pisces and Sagittarius; Mars rules Scorpio and Aries",
+      "modern_view": "Uranus co-rules Aquarius; Neptune co-rules Pisces; Pluto co-rules Scorpio",
+      "source": "12 houses Astrology.pdf page 2"
+    }
+  ]
+}

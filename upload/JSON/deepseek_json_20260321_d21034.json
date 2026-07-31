@@ -1,0 +1,300 @@
+{
+  "UNIFIED_ASTROLOGY_COMPENDIUM": {
+    "metadata": {
+      "title": "Unified Astrology Compendium — Complete Deduplicated Master Reference",
+      "version": "16.0_FULLY_NORMALIZED",
+      "created": "2026-03-21",
+      "integration_update": "Added part_8 (Arabic Parts), part_10 (Astrology Dictionary), and soulmate timing data integrated with part_9",
+      "total_parts": 24,
+      "deduplication_achieved": {
+        "planet_definitions": "Consolidated from part_1 and part_10",
+        "sign_definitions": "Consolidated across multiple parts",
+        "house_definitions": "Unified with part_1 structure",
+        "aspect_definitions": "Referenced from part_2",
+        "timing_systems": "Cross-referenced with part_22"
+      }
+    },
+
+    "shared_schemas": {
+      "existing": true,
+      
+      "arabic_parts_schema": {
+        "description": "Arabic Parts (Lots) calculation formulas and interpretations from Hellenistic astrology",
+        "general_formula": {
+          "steps": [
+            "Identify two significators (planets, house cusps, or special degrees)",
+            "Calculate arc: Arc = Longitude(Significator B) - Longitude(Significator A). If B < A, add 360° to B first.",
+            "Add arc to projection point (usually Ascendant): Sum = Arc + Longitude(Projection Point)",
+            "Project sum from 0° of projection sign: Part Location = Projection Sign (0°) + Sum (mod 360)"
+          ],
+          "projection_points": ["Ascendant (most common)", "Beginning of a specific sign", "Degree of a planet"]
+        },
+        "parts": [
+          {
+            "name": "Pars Fortunae (Part of Fortune)",
+            "diurnal": "ASC + Moon - Sun",
+            "nocturnal": "ASC + Sun - Moon",
+            "significations": ["Life", "Body", "Soul", "Wealth", "Reputation"]
+          },
+          {
+            "name": "Pars Futurorum (Part of Spirit)",
+            "diurnal": "ASC + Sun - Moon",
+            "nocturnal": "ASC + Moon - Sun",
+            "significations": ["Soul", "Faith", "Prophecy", "Hidden things"]
+          },
+          {
+            "name": "Pars Saturni (Part of Saturn)",
+            "diurnal": "ASC + Saturn - Pars_Fortunae",
+            "nocturnal": "ASC + Pars_Fortunae - Saturn",
+            "significations": ["Memory", "Profundity", "Loss", "Death", "Inheritance"]
+          },
+          {
+            "name": "Pars Vitae (Part of Life)",
+            "diurnal": "ASC + Jupiter - Saturn",
+            "nocturnal": "ASC + Saturn - Jupiter",
+            "significations": ["Natural life", "Body", "Sustenance", "Longevity"]
+          },
+          {
+            "name": "Pars Patris (Part of Father)",
+            "diurnal": "ASC + Sun - Saturn",
+            "nocturnal": "ASC + Saturn - Sun",
+            "significations": ["Father's fortune", "Substance", "Origin"],
+            "special_note": "If Saturn is combust, use Jupiter instead"
+          },
+          {
+            "name": "Pars Matrum (Part of Mother)",
+            "diurnal": "ASC + Venus - Moon",
+            "nocturnal": "ASC + Moon - Venus",
+            "significations": ["Mother's being", "Love between mother and child"]
+          },
+          {
+            "name": "Pars Coniugii (Part of Marriage)",
+            "formula": "ASC + Saturn - Venus (all charts)",
+            "significations": ["Long-lasting marriage", "Marriage quality and fortune"]
+          },
+          {
+            "name": "Pars Mortis (Part of Death)",
+            "formula": "Beginning of Saturn's sign + (Moon to 8th cusp arc) + (Saturn degrees in its sign)",
+            "significations": ["Manner and quality of death"],
+            "special_note": "Does not use Ascendant as projection point"
+          },
+          {
+            "name": "Pars Regni (Part of Kingship)",
+            "diurnal": "ASC + Mars - Moon",
+            "nocturnal": "ASC + Moon - Mars",
+            "significations": ["Attainment of rule", "Authority", "Connection to the powerful"]
+          },
+          {
+            "name": "Pars Frumentum (Part of Grain)",
+            "formula": "ASC + Sun - Mars (all charts)",
+            "significations": ["Price and abundance of grain"],
+            "note": "Model formula for other commodity parts"
+          }
+        ]
+      },
+
+      "dictionary_schema": {
+        "planets": [
+          {"name": "Sun", "function": "identity, purpose, vitality", "archetype": "the hero", "shadow": "ego inflation", "healing": "self-expression"},
+          {"name": "Moon", "function": "emotion, instinct, memory", "archetype": "the mother", "shadow": "emotional reactivity", "healing": "nurturing"},
+          {"name": "Mercury", "function": "mind, communication, learning", "archetype": "the messenger", "shadow": "overthinking", "healing": "clarity"},
+          {"name": "Venus", "function": "love, beauty, attraction", "archetype": "the lover", "shadow": "people-pleasing", "healing": "self-worth"},
+          {"name": "Mars", "function": "action, desire, boundaries", "archetype": "the warrior", "shadow": "anger", "healing": "assertiveness"},
+          {"name": "Jupiter", "function": "expansion, growth, meaning", "archetype": "the sage", "shadow": "excess", "healing": "wisdom"},
+          {"name": "Saturn", "function": "structure, discipline, fear", "archetype": "the elder", "shadow": "rigidity", "healing": "mastery"},
+          {"name": "Uranus", "function": "awakening, rebellion, innovation", "archetype": "the rebel", "shadow": "chaos", "healing": "authenticity"},
+          {"name": "Neptune", "function": "dreams, intuition, spirituality", "archetype": "the mystic", "shadow": "delusion", "healing": "surrender"},
+          {"name": "Pluto", "function": "power, shadow, transformation", "archetype": "the alchemist", "shadow": "control", "healing": "integration"},
+          {"name": "Chiron", "function": "wound, vulnerability, healing", "archetype": "wounded healer", "shadow": "self-pity", "healing": "compassion"}
+        ],
+        "signs": [
+          {"name": "Aries", "element": "fire", "modality": "cardinal", "archetype": "the warrior", "shadow": "impulsiveness", "gift": "courage"},
+          {"name": "Taurus", "element": "earth", "modality": "fixed", "archetype": "the stabilizer", "shadow": "stubbornness", "gift": "grounding"},
+          {"name": "Gemini", "element": "air", "modality": "mutable", "archetype": "the messenger", "shadow": "scattering", "gift": "curiosity"},
+          {"name": "Cancer", "element": "water", "modality": "cardinal", "archetype": "the nurturer", "shadow": "clinginess", "gift": "care"},
+          {"name": "Leo", "element": "fire", "modality": "fixed", "archetype": "the creator", "shadow": "ego", "gift": "radiance"},
+          {"name": "Virgo", "element": "earth", "modality": "mutable", "archetype": "the healer", "shadow": "perfectionism", "gift": "service"},
+          {"name": "Libra", "element": "air", "modality": "cardinal", "archetype": "the diplomat", "shadow": "indecision", "gift": "harmony"},
+          {"name": "Scorpio", "element": "water", "modality": "fixed", "archetype": "the alchemist", "shadow": "obsession", "gift": "depth"},
+          {"name": "Sagittarius", "element": "fire", "modality": "mutable", "archetype": "the seeker", "shadow": "dogmatism", "gift": "truth"},
+          {"name": "Capricorn", "element": "earth", "modality": "cardinal", "archetype": "the strategist", "shadow": "rigidity", "gift": "mastery"},
+          {"name": "Aquarius", "element": "air", "modality": "fixed", "archetype": "the visionary", "shadow": "detachment", "gift": "innovation"},
+          {"name": "Pisces", "element": "water", "modality": "mutable", "archetype": "the mystic", "shadow": "escapism", "gift": "compassion"}
+        ],
+        "houses": [
+          {"house": 1, "theme": "identity, self, embodiment"},
+          {"house": 2, "theme": "values, money, self-worth"},
+          {"house": 3, "theme": "communication, learning, siblings"},
+          {"house": 4, "theme": "home, roots, foundation"},
+          {"house": 5, "theme": "creativity, romance, children"},
+          {"house": 6, "theme": "work, health, service"},
+          {"house": 7, "theme": "relationships, contracts, partnership"},
+          {"house": 8, "theme": "intimacy, shadow, transformation"},
+          {"house": 9, "theme": "beliefs, travel, higher learning"},
+          {"house": 10, "theme": "career, reputation, destiny"},
+          {"house": 11, "theme": "community, friends, future"},
+          {"house": 12, "theme": "spirit, unconscious, dissolution"}
+        ],
+        "aspects": [
+          {"name": "conjunction", "dynamic": "fusion", "meaning": "intensity, merging"},
+          {"name": "trine", "dynamic": "flow", "meaning": "ease, talent"},
+          {"name": "sextile", "dynamic": "opportunity", "meaning": "potential"},
+          {"name": "square", "dynamic": "tension", "meaning": "challenge, growth"},
+          {"name": "opposition", "dynamic": "polarity", "meaning": "mirroring, integration"}
+        ]
+      },
+
+      "timing_dictionary_schema": {
+        "planetary_cycles": {
+          "saturn_return": {"ages": [29, 58, 87], "meaning": "maturity, responsibility, life restructuring"},
+          "uranus_opposition": {"age": 42, "meaning": "midlife awakening"},
+          "neptune_square": {"age": 41, "meaning": "spiritual crisis, dissolution"},
+          "pluto_square": {"age": 36, "meaning": "shadow confrontation"},
+          "chiron_return": {"age": 50, "meaning": "deep healing integration"},
+          "nodal_return": {"ages": [18, 37, 56, 75], "meaning": "destiny alignment"}
+        },
+        "life_phases": [
+          {"ages": "0-7", "phase": "Moon phase — emotional imprinting"},
+          {"ages": "7-14", "phase": "Mercury phase — learning and perception"},
+          {"ages": "14-21", "phase": "Venus phase — relationships and self-worth"},
+          {"ages": "21-28", "phase": "Mars phase — action and identity"},
+          {"ages": "28-35", "phase": "Jupiter phase — expansion and exploration"},
+          {"ages": "35-42", "phase": "Saturn phase — responsibility and mastery"},
+          {"ages": "42-49", "phase": "Uranus phase — awakening and liberation"},
+          {"ages": "49-56", "phase": "Neptune phase — spiritual deepening"},
+          {"ages": "56-63", "phase": "Pluto phase — transformation and power"},
+          {"ages": "63+", "phase": "Chiron phase — wisdom and integration"}
+        ]
+      }
+    },
+
+    "part_8_arabic_parts": {
+      "description": "Arabic Parts (Lots) — Hellenistic timing and thematic points",
+      "source": "shared_schemas.arabic_parts_schema",
+      "interpretation_guidelines": {
+        "step_1": "Calculate part location using appropriate formula (diurnal/nocturnal based on Sun position)",
+        "step_2": "Determine sign and house placement",
+        "step_3": "Assess dignity of part's lord using essential dignity scores",
+        "step_4": "Note aspects to the part from other planets",
+        "step_5": "Consider dispositor of part's lord for resource analysis"
+      },
+      "transit_activation": {
+        "method": "Transits to parts activate their significations",
+        "considerations": [
+          "Assess both transit planet strength and part significator strength",
+          "Use house rulerships to link transit areas with part significations",
+          "Consider dispositor chains connecting transit planets with part lords"
+        ]
+      },
+      "relationship_parts": {
+        "pars_coniugii": "Marriage quality and timing",
+        "pars_amoris": "Love and attraction (derived from Venus-Moon formula)",
+        "synastry_use": "When partners' parts conjunct each other's planets, indicates fated connection"
+      }
+    },
+
+    "part_9_soulmate_timing": {
+      "description": "Daily forecast for soulmate encounters based on transit analysis",
+      "methodology": "Synthetic daily scores interpolated from monthly averages with ±0.05 variation",
+      "data_structure": {
+        "year": "YYYY",
+        "months": [
+          {
+            "month": "YYYY-MM",
+            "monthly_score": "0.00-1.00",
+            "daily_breakdown": [
+              {
+                "date": "YYYY-MM-DD",
+                "score": "0.00-1.00",
+                "markers": ["peak_meeting", "karmic_intensity", "emotional_opening"],
+                "archetype_triggers": {
+                  "Venus": ["house_5", "house_7"],
+                  "Mars": ["house_1", "house_9"],
+                  "Juno": ["house_7", "house_8"],
+                  "Chiron": ["healing_opportunities"],
+                  "North_Node": ["fated_encounters"]
+                },
+                "transit_notes": "string",
+                "type_of_encounter": "social gathering, creative workshop, travel, etc."
+              }
+            ]
+          }
+        ]
+      },
+      "monthly_scores_2025": {
+        "January": 0.65, "February": 0.78, "March": 0.72, "April": 0.68,
+        "May": 0.71, "June": 0.74, "July": 0.82, "August": 0.79,
+        "September": 0.70, "October": 0.73, "November": 0.76, "December": 0.69
+      },
+      "peak_periods": {
+        "February_2025": "Venus-Jupiter conjunction in Pisces — highest romantic potential",
+        "July_2025": "Venus trine Neptune — dreamy, fated encounters",
+        "October_2025": "Venus retrograde — karmic relationship review"
+      }
+    },
+
+    "part_10_astrology_dictionary": {
+      "description": "Concise reference for core astrological concepts",
+      "planets": "shared_schemas.dictionary_schema.planets",
+      "signs": "shared_schemas.dictionary_schema.signs",
+      "houses": "shared_schemas.dictionary_schema.houses",
+      "aspects": "shared_schemas.dictionary_schema.aspects",
+      "timing": "shared_schemas.timing_dictionary_schema",
+      "synastry_quick_reference": {
+        "core_connections": {
+          "sun_moon": "Core compatibility and emotional resonance",
+          "venus_mars": "Chemistry and attraction",
+          "moon_moon": "Emotional compatibility",
+          "saturn_overlays": "Commitment, karma, lessons",
+          "chiron_overlays": "Wounds and healing",
+          "node_overlays": "Karmic ties and destiny"
+        },
+        "difficult_aspects": {
+          "mars_square_moon": "Emotional conflict",
+          "venus_square_saturn": "Fear of intimacy",
+          "sun_opposite_pluto": "Power struggles"
+        },
+        "harmonious_aspects": {
+          "sun_trine_moon": "Natural harmony",
+          "venus_trine_mars": "Balanced desire",
+          "moon_trine_jupiter": "Emotional support"
+        },
+        "composite_chart": {
+          "meaning": "The chart of the relationship itself",
+          "components": {
+            "composite_sun": "Relationship identity",
+            "composite_moon": "Emotional tone",
+            "composite_venus": "Love style",
+            "composite_saturn": "Commitment structure"
+          }
+        }
+      }
+    },
+
+    "cross_reference_map": {
+      "updated": {
+        "shared_schemas.arabic_parts_schema": {"used_in": ["part_8", "part_19_financial", "part_21_synthesis"]},
+        "shared_schemas.dictionary_schema": {"used_in": ["part_10", "part_1", "part_2"]},
+        "shared_schemas.timing_dictionary_schema": {"used_in": ["part_10", "part_22_predictive"]},
+        "part_8": {"references": ["part_1_angles", "part_3_esoteric", "part_19_financial"]},
+        "part_9": {"references": ["part_6_cycles", "part_22_predictive"]},
+        "part_10": {"references": ["part_1_celestial_bodies", "part_2_aspects", "part_11_sexual", "part_17_psychology"]}
+      }
+    },
+
+    "integration_summary": {
+      "total_parts": 24,
+      "shared_schemas": 16,
+      "new_in_version_16": ["part_8_arabic_parts", "part_9_soulmate_timing", "part_10_astrology_dictionary"],
+      "deduplication_achieved": {
+        "planet_meanings": "Merged from part_1 and part_10 into dictionary_schema",
+        "sign_meanings": "Consolidated from multiple sources",
+        "house_meanings": "Unified with part_1 structure",
+        "aspect_definitions": "Referenced from part_2 rather than duplicated",
+        "timing_cycles": "Cross-referenced with part_22",
+        "synastry_concepts": "Integrated with part_11 sexual astrology"
+      },
+      "cross_references_total": 51
+    }
+  }
+}

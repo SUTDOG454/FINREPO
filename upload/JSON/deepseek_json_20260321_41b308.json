@@ -1,0 +1,286 @@
+{
+  "master_astrological_reference": {
+    "version": "5.0",
+    "description": "Universal machine‑readable reference consolidated from multiple astrological traditions. Extended with harmonic charts, composite charts, lunar phase analysis, eclipse activation, return charts, Arabic parts, mundane astrology, medical astrology, and AI report generation templates.",
+    "extensions": {
+      "harmonic_charts": {
+        "description": "Harmonic charts divide the zodiac into a number of equal segments (harmonics) to emphasize specific themes. Each harmonic amplifies the aspects that are multiples of that harmonic number.",
+        "calculation": {
+          "method": "Multiply each planetary longitude (in degrees from 0° Aries) by the harmonic number, then reduce modulo 360° to obtain the harmonic chart position.",
+          "formula": "harmonic_longitude = (natal_longitude * h) mod 360",
+          "house_system": "Often use equal houses starting from 0° Aries (Aries 0° as Ascendant) for simplicity."
+        },
+        "harmonic_significance": [
+          { "harmonic": 5, "name": "Quintile", "themes": "Creativity, talent, individuality, genius, artistic expression." },
+          { "harmonic": 7, "name": "Septile", "themes": "Inspiration, spirituality, fate, inner guidance, obsession." },
+          { "harmonic": 9, "name": "Novile", "themes": "Spiritual realization, idealistic vision, artistic refinement, completion." },
+          { "harmonic": 11, "name": "Undecile", "themes": "Breakthroughs, higher consciousness, innovation, collective awareness." },
+          { "harmonic": 12, "name": "Duodecile", "themes": "Karmic patterns, recurring cycles, group karma." }
+        ],
+        "example_jimmy_5th_harmonic": {
+          "natal_sun": 20.689,
+          "5H_sun": (20.689 * 5) mod 360 = 103.445° = 13°26′ Cancer,
+          "interpretation": "Creativity expressed through nurturing, home, and emotional depth. Artistic work may focus on family themes."
+        }
+      },
+      "composite_davison_charts": {
+        "description": "Charts created from the midpoints of two individuals' birth data to represent the relationship itself.",
+        "composite_chart": {
+          "calculation": "For each planet, compute the midpoint between the two natal longitudes. For angles, use the same method but with careful handling of 0°/360° boundaries.",
+          "formula": "composite_longitude = (longitude_A + longitude_B) / 2",
+          "house_system": "Use the same house system as natal, calculated for the midpoint location (usually the average of latitudes and longitudes, or at the midpoint of birth times).",
+          "use": "Represents the relationship as a third entity; its identity, dynamics, and purpose."
+        },
+        "davison_relationship_chart": {
+          "calculation": "Calculate the exact midpoint date, time, and location between two birth data, then cast a chart for that moment and place.",
+          "formula": "midpoint_date = birth_date_A + (birth_date_B - birth_date_A) / 2, similarly for time and location.",
+          "use": "Represents the relationship as a distinct event with its own birth chart, often showing external circumstances and the relationship's 'life'."
+        },
+        "example_jimmy_partner": {
+          "note": "Without partner data, generic example: composite Sun in Aries 7th would indicate the relationship's identity is assertive and partnership‑focused."
+        }
+      },
+      "lunar_phase_analysis": {
+        "description": "Analysis based on the phase of the Moon at birth, representing the soul's evolutionary journey.",
+        "phases": [
+          { "phase": "New Moon", "range": "0°–45° behind Sun", "meaning": "Initiation, new beginnings, pioneering spirit, soul embarking on new cycle." },
+          { "phase": "Crescent", "range": "45°–90° behind Sun", "meaning": "Building momentum, overcoming obstacles, growth through challenge." },
+          { "phase": "First Quarter", "range": "90°–135° behind Sun", "meaning": "Action, decision, crisis of action, first major test." },
+          { "phase": "Gibbous", "range": "135°–180° behind Sun", "meaning": "Refinement, adjustment, seeking improvement, teaching." },
+          { "phase": "Full Moon", "range": "180°–225° behind Sun", "meaning": "Illumination, culmination, relationships, peak expression." },
+          { "phase": "Disseminating", "range": "225°–270° behind Sun", "meaning": "Sharing, communication, teaching, spreading influence." },
+          { "phase": "Third Quarter", "range": "270°–315° behind Sun", "meaning": "Reassessment, letting go, crisis of consciousness, completion." },
+          { "phase": "Balsamic", "range": "315°–360° behind Sun", "meaning": "Surrender, release, karmic completion, spiritual preparation." }
+        ],
+        "example_jimmy": {
+          "sun_longitude": 20.689,
+          "moon_longitude": 10.230,
+          "difference": (10.230 + 360 - 20.689) mod 360 = 349.541°,
+          "phase": "Balsamic (349.5°)",
+          "interpretation": "Jimmy's soul is in a phase of completion and spiritual preparation. This suggests a deep karmic purpose in relationships, with a need to release old patterns before new cycles begin. The current Saturn/Neptune transits in the 7th house align with this Balsamic Moon phase, indicating a life‑period of karmic relationship completion."
+        }
+      },
+      "eclipse_activation_charts": {
+        "description": "Solar and lunar eclipses activate natal points; their house placement and aspects show areas of life affected for approximately six months.",
+        "calculation": {
+          "solar_eclipse": "New Moon where Sun and Moon are within 18° of a lunar node (ascending or descending).",
+          "lunar_eclipse": "Full Moon where Sun and Moon are within 12° of a lunar node.",
+          "activation": "The eclipse degree falls in a house; planets within 1–3° orb receive activation."
+        },
+        "example_2026_eclipses": {
+          "eclipses": [
+            { "date": "2026-03-03", "type": "Lunar", "degree": "11° Virgo", "house_jimmy": "12th (if 11° Virgo in 12th house)", "meaning": "Subconscious release; hidden enemies or secrets surface; spiritual breakthroughs." },
+            { "date": "2026-03-18", "type": "Solar", "degree": "27° Pisces", "house_jimmy": "6th", "meaning": "Health, work, daily routines; a new beginning in service or healing." },
+            { "date": "2026-08-28", "type": "Lunar", "degree": "5° Pisces", "house_jimmy": "6th", "meaning": "Culmination in work or health; emotional release regarding service." },
+            { "date": "2026-09-12", "type": "Solar", "degree": "19° Virgo", "house_jimmy": "12th", "meaning": "New beginning in spirituality, solitude, or healing; confronting subconscious patterns." }
+          ]
+        }
+      },
+      "return_charts": {
+        "description": "Charts cast for the exact moment a planet returns to its natal position; used to forecast themes for the coming period.",
+        "templates": [
+          {
+            "return": "Solar Return",
+            "calculation": "Moment when transiting Sun returns to natal Sun longitude. Usually within one day of birthday.",
+            "use": "Year‑ahead forecast. Focus on house position of returned Sun, aspects to it, and the chart's angles.",
+            "interpretation_template": "Your Solar Return for [year] has the Sun in [house]. This indicates a year where [theme] is central. The most significant aspects are [aspects], suggesting [events]. The Ascendant of the return is [sign], coloring your approach to new opportunities."
+          },
+          {
+            "return": "Lunar Return",
+            "calculation": "Moment when transiting Moon returns to natal Moon longitude. Approximately every 27.3 days.",
+            "use": "Monthly themes; emotional focus.",
+            "interpretation_template": "This lunar return highlights [house] and aspects to [planets], suggesting that over the next month, your emotional focus will be on [theme]."
+          },
+          {
+            "return": "Saturn Return",
+            "calculation": "Moment when transiting Saturn returns to natal Saturn longitude. Occurs at ages ~29–30 and ~58–60.",
+            "use": "Major life transition, maturity, karmic lessons, structure building.",
+            "interpretation_template": "Your Saturn Return marks a period of consolidation. The house of the return indicates the area of life where you must build lasting structures. Expect challenges in [house theme], with the reward of greater stability."
+          },
+          {
+            "return": "Jupiter Return",
+            "calculation": "Moment when transiting Jupiter returns to natal Jupiter longitude. Occurs every ~12 years.",
+            "use": "Expansion, growth, opportunity, optimism.",
+            "interpretation_template": "Your Jupiter Return brings opportunities for growth in [house theme]. This is a favorable time for [activities]. Embrace [virtue] and avoid [vice]."
+          }
+        ],
+        "example_jimmy_2026_solar_return": {
+          "birth_date": "1974-04-10",
+          "2026_solar_return_date": "2026-04-10 approx",
+          "return_sun_house": "Calculated from ephemeris, likely 7th or 8th house (depending on location).",
+          "interpretation": "The year ahead centers on partnerships and transformation. With the Solar Return Sun in the 7th, relationships are highlighted; if also in the 8th, deeper intimacy and shared resources are key."
+        }
+      },
+      "arabic_parts": {
+        "description": "Hellenistic and Arabic lots (parts) derived from planetary positions; each lot reveals a specific area of life's fortune or challenge.",
+        "calculation": "Part_longitude = (point_A + point_B - point_C) mod 360, where points are longitudes of planets or angles.",
+        "common_parts": [
+          {
+            "name": "Part of Fortune",
+            "formula": "Ascendant + Moon - Sun (day births) or Ascendant + Sun - Moon (night births)",
+            "meaning": "Physical well‑being, material fortune, health, what brings contentment.",
+            "example_jimmy": "Day birth (Sun above horizon? Jimmy's birth 19:02 in April, sunset around 19:15, so likely day). Part of Fortune = Asc + Moon - Sun = 190.811° + 250.230° - 20.689° = 420.352° mod 360 = 60.352° = 0°21′ Gemini, in 8th house (since 8th cusp 7°46′ Taurus). Interpretation: Fortune through shared resources, intimacy, transformation."
+          },
+          {
+            "name": "Part of Spirit",
+            "formula": "Ascendant + Sun - Moon (day births) or Ascendant + Moon - Sun (night births)",
+            "meaning": "Soul purpose, spiritual path, character, inner drive.",
+            "example_jimmy": "Asc + Sun - Moon = 190.811 + 20.689 - 250.230 = -38.73 + 360 = 321.27° = 21°15′ Aquarius, in 5th house. Interpretation: Spiritual path through creativity, romance, self‑expression."
+          },
+          {
+            "name": "Part of Eros",
+            "formula": "Ascendant + Venus - Mars",
+            "meaning": "Sexual attraction, creative passion, desire nature.",
+            "example_jimmy": "Asc + Venus - Mars = 190.811 + 4.412 - 24.436 = 170.787° = 20°47′ Libra, in 1st house (since Asc is 10°48′ Libra, 20°47′ falls in 1st). Interpretation: Sexual attraction is expressed through identity; the self is eroticized; partners are attracted to the persona."
+          },
+          {
+            "name": "Part of Necessity",
+            "formula": "Ascendant + Saturn - Sun",
+            "meaning": "Challenges, obstacles, karmic debts, limitations.",
+            "example_jimmy": "190.811 + 29.377 - 20.689 = 199.499° = 19°30′ Libra, in 1st house. Interpretation: Karmic challenges related to self‑identity and appearance; need to overcome self‑limitation."
+          },
+          {
+            "name": "Part of Marriage",
+            "formula": "Ascendant + Descendant - Venus",
+            "meaning": "Nature of spouse, marriage timing, relationship dynamics.",
+            "example_jimmy": "Ascendant (190.811) + Descendant (190.811 + 180 = 10.811° Aries = 10.811) - Venus (4.412) = 190.811 + 10.811 - 4.412 = 197.21° = 17°13′ Libra, in 1st house. Interpretation: The spouse or partner is experienced as a reflection of self; marriage merges with identity."
+          }
+        ]
+      },
+      "mundane_astrology": {
+        "description": "Astrology applied to world events, nations, and collective trends.",
+        "templates": [
+          {
+            "name": "Ingress Chart",
+            "description": "Chart for the moment the Sun enters Aries (Vernal Equinox) or other cardinal signs. Used for seasonal forecasts.",
+            "interpretation_template": "The [sign] ingress chart shows [themes] for the season. With [planets] in [houses], expect [events]."
+          },
+          {
+            "name": "Lunar Eclipse Mundane",
+            "description": "Lunar eclipses affect collective emotions and culminations. The house position in the national chart indicates affected areas.",
+            "example": "A lunar eclipse in the 4th house of a nation’s chart may indicate home, housing, or leadership changes."
+          },
+          {
+            "name": "Solar Eclipse Mundane",
+            "description": "Solar eclipses mark new beginnings; in mundane charts, they indicate shifts in governance, economy, or social focus."
+          },
+          {
+            "name": "Saturn Return of a Nation",
+            "description": "When transiting Saturn returns to the nation’s natal Saturn (every ~30 years), major structural shifts, crises, and reforms occur.",
+            "example": "The US Saturn Return in the 1780s (Constitution), 1810s (War of 1812), 1840s (Mexican‑American War), 1870s (Reconstruction), 1900s (Progressive Era), 1930s (Great Depression), 1960s (Civil Rights), 1990s (End of Cold War), 2020s (current political polarization)."
+          }
+        ]
+      },
+      "medical_astrology": {
+        "description": "Correspondences between planets, signs, houses, and parts of the body. Used for understanding health predispositions.",
+        "planet_body_correspondences": [
+          { "planet": "Sun", "body_parts": ["heart", "spine", "vitality", "eyes (right)"], "functions": "Life force, circulation, overall constitution." },
+          { "planet": "Moon", "body_parts": ["stomach", "breasts", "lymphatics", "body fluids"], "functions": "Digestion, absorption, emotional health." },
+          { "planet": "Mercury", "body_parts": ["lungs", "nervous system", "thyroid", "speech"], "functions": "Breathing, coordination, communication." },
+          { "planet": "Venus", "body_parts": ["kidneys", "throat", "reproductive organs", "skin"], "functions": "Hormonal balance, beauty, elimination." },
+          { "planet": "Mars", "body_parts": ["muscles", "blood", "adrenals", "head"], "functions": "Inflammation, fever, energy, sexuality." },
+          { "planet": "Jupiter", "body_parts": ["liver", "thighs", "fatty tissue", "pancreas"], "functions": "Growth, assimilation, optimism, detoxification." },
+          { "planet": "Saturn", "body_parts": ["bones", "joints", "teeth", "skin", "gallbladder"], "functions": "Structure, aging, restriction, chronic conditions." },
+          { "planet": "Uranus", "body_parts": ["nervous system", "spine (sudden)", "calves"], "functions": "Sudden changes, spasms, electrical imbalances." },
+          { "planet": "Neptune", "body_parts": ["pineal gland", "feet", "immune system"], "functions": "Psychosomatic, allergies, addictions, psychic susceptibility." },
+          { "planet": "Pluto", "body_parts": ["reproductive organs", "bowel", "cellular regeneration"], "functions": "Transformation, elimination, deep healing." }
+        ],
+        "sign_body_correspondences": [
+          { "sign": "Aries", "body_parts": ["head", "face", "brain"] },
+          { "sign": "Taurus", "body_parts": ["neck", "throat", "thyroid"] },
+          { "sign": "Gemini", "body_parts": ["lungs", "arms", "hands", "nervous system"] },
+          { "sign": "Cancer", "body_parts": ["stomach", "breasts", "chest"] },
+          { "sign": "Leo", "body_parts": ["heart", "spine", "back"] },
+          { "sign": "Virgo", "body_parts": ["intestines", "pancreas", "digestive system"] },
+          { "sign": "Libra", "body_parts": ["kidneys", "lower back", "skin"] },
+          { "sign": "Scorpio", "body_parts": ["reproductive organs", "bowel", "bladder"] },
+          { "sign": "Sagittarius", "body_parts": ["liver", "hips", "thighs"] },
+          { "sign": "Capricorn", "body_parts": ["bones", "joints", "knees"] },
+          { "sign": "Aquarius", "body_parts": ["circulatory system", "calves", "ankles"] },
+          { "sign": "Pisces", "body_parts": ["feet", "lymphatics", "immune system"] }
+        ],
+        "house_6_12": {
+          "6th_house": "Acute illness, daily health, habits, work‑related health.",
+          "12th_house": "Chronic illness, hidden conditions, hospitalization, psychosomatic patterns."
+        },
+        "example_jimmy_medical": {
+          "mars_in_gemini_9th": "High nervous energy; tendency toward nervous tension; respiratory issues possible; need for mental stimulation and physical activity.",
+          "saturn_in_gemini_9th": "Potential for lung or bronchial restrictions; disciplined breathing practices helpful.",
+          "venus_jupiter_in_pisces_5th": "Good liver function; potential for overindulgence; need for kidney health awareness.",
+          "pluto_in_libra_12th": "Hidden kidney or elimination issues; deep‑seated psychosomatic patterns; need for detoxification and transformational healing."
+        }
+      },
+      "mundane_aspects": {
+        "description": "Aspects involving fixed stars, asteroids, and other points, often used in mundane (world) astrology and for deepening personal interpretations.",
+        "fixed_star_conjunctions": {
+          "method": "When a planet or angle is within 1° of a fixed star's ecliptic longitude, the star's influence is activated.",
+          "examples": [
+            { "star": "Regulus", "effect": "Success, leadership, pride, potential fall from grace." },
+            { "star": "Algol", "effect": "Intensity, transformation, beheading of ego, violent endings." },
+            { "star": "Antares", "effect": "Warrior energy, passion, danger, protection." },
+            { "star": "Spica", "effect": "Good fortune, artistic talent, happiness." }
+          ]
+        },
+        "asteroid_conjunctions": {
+          "method": "When a planet or angle is within 2–3° of an asteroid's ecliptic longitude.",
+          "examples": [
+            { "asteroid": "Kaali", "effect": "Kundalini activation, liberation, transformative relationships." },
+            { "asteroid": "Eros", "effect": "Erotic passion, creative drive, attraction." },
+            { "asteroid": "Psyche", "effect": "Soul connection, psychological depth, sacred union." }
+          ]
+        },
+        "node_conjunctions": {
+          "method": "When a planet or angle is within 3° of the North or South Node.",
+          "meaning": "North Node: destiny, growth, lessons. South Node: past lives, release, comfort zones."
+        },
+        "example_jimmy_mundane_aspects": {
+          "moon_conjunct_fixed_star_Antares": "Jimmy's Moon at 10°14′ Sagittarius is 0.5° from Antares (9.9° Sagittarius). This adds emotional intensity, a warrior spirit, and potential for passionate protection of loved ones. It also indicates a karmic connection with the star's themes of courage and risk."
+        }
+      },
+      "ai_report_generation": {
+        "description": "Templates and algorithms for generating natural language astrological reports using structured data and rules.",
+        "components": [
+          {
+            "component": "Data input",
+            "description": "Accept birth data, current date, and optional relationship data. Compute positions, aspects, progressions, transits, etc. using the calculation methods above."
+          },
+          {
+            "component": "Interpretation rules",
+            "description": "Apply the delineation templates and weighting guidelines to produce coherent sentences.",
+            "rules": [
+              "Start with Sun, Moon, and Ascendant.",
+              "Then describe Mercury, Venus, Mars.",
+              "Add Jupiter and Saturn for long‑term themes.",
+              "Incorporate outer planets and asteroids.",
+              "Add timing sections: transits, progressions, solar arc, Firdaria, returns.",
+              "If relationship data, add composite/davison and synastry.",
+              "Include relevant fixed stars and nakshatras.",
+              "Close with integrated summary and actionable advice."
+            ]
+          },
+          {
+            "component": "Natural language generation",
+            "description": "Use templates (see delineation_templates) with variables filled from computed data. Ensure coherence by linking related topics.",
+            "example": "Your Sun in [sign] in the [house] house reveals a core identity that is [adjective]. With your Moon in [sign] in the [house], your emotions are expressed through [theme]. This combination suggests that [synthesis]. Currently, transiting Saturn is conjunct your natal Sun, indicating a time of [event]. Meanwhile, your progressed Moon is conjunct your natal Chiron, bringing healing to [area]. You are in the [Firdaria] period, which emphasizes [theme]."
+          },
+          {
+            "component": "Customization",
+            "description": "Allow user to select level of detail (basic, intermediate, advanced), preferred traditions (modern, traditional, esoteric, Vedic), and focus areas (career, relationships, health, spirituality).",
+            "options": {
+              "detail_level": ["basic", "intermediate", "advanced"],
+              "traditions": ["modern", "traditional", "esoteric", "vedic"],
+              "focus": ["general", "career", "relationships", "health", "spirituality", "timing"]
+            }
+          }
+        ],
+        "example_report_fragment": {
+          "title": "Your Personal Astrological Profile",
+          "introduction": "Your birth chart is a snapshot of the sky at the moment you took your first breath. It reveals your soul’s purpose, your emotional nature, and the areas of life where you will find both challenge and reward.",
+          "sun_section": "Your Sun in Aries in the 7th house means your identity is expressed through partnerships. You are a natural initiator in relationships, often leading the way. Your life purpose involves learning to balance self‑assertion with cooperation.",
+          "moon_section": "Your Moon in Sagittarius in the 3rd house gives you an emotionally expansive, truth‑seeking mind. You communicate with optimism and a desire to explore ideas. Your emotional security comes from learning and sharing wisdom.",
+          "current_transits": "Currently, Saturn is conjunct your Sun and Chiron, bringing a karmic reckoning in relationships. This is a time for serious commitment or letting go. Jupiter trine your Midheaven expands your career opportunities, while Uranus conjunct Mars awakens your intellectual drive. Use this energy to pursue bold new ideas."
+        }
+      }
+    }
+  }
+}

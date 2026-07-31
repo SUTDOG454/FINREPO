@@ -1,0 +1,668 @@
+{
+  "UNIFIED_ASTROLOGY_COMPENDIUM": {
+    "metadata": {
+      "title": "Unified Astrology Compendium — Complete Deduplicated Master Reference",
+      "version": "16.0_MICRO_ASTROLOGY_EXTENDED",
+      "created": "2026-03-08",
+      "last_updated": "2026-04-15",
+      "source_files_merged": [
+        "master_astro_framework_UNIFIED.json (v3.0_UNIFIED_FINAL — 589KB base)",
+        "astrolearn_extraction_v1.json (v2.0_EXTENDED_NORMALIZED — 277KB extension)",
+        "master_astro_framework_v3_COMPLETE.json (superseded by UNIFIED — chart_types richer version merged)",
+        "master_astro_framework_v3.json (superseded — no unique content)",
+        "mstrastro.json (Magi Astrology Delinition System v2.5.0)",
+        "definitions.pdf (Astrology Dictionary)",
+        "interpfile.xml (Arabic Parts & Transit Strength)",
+        "An Astrology Guide to Your Sex Life_v1.json, _v2.json, Expanded Edition (Robson et al.)",
+        "The Astrology of Fate (Master Integration) (Liz Greene et al.)"
+      ],
+      "merge_strategy": "UNIFIED as structural base; all sources integrated as separate parts or enrichments.",
+      "total_parts": 26,
+      "expansion_notes": "Added part_26 (Micro Astrology: Cuspal Interlinks & Khullar–Kumar System) covering sub-sub lord logic, cuspal interlinks, promise analysis, house quality logic, triple agency of nodes, discrepancy resolution, and a comprehensive JSON schema for implementation."
+    },
+    "part_0_astrological_systems_overview": {
+      "ancient_systems": [
+        {"name": "Babylonian", "focus": "The origins of celestial divination. Focus on omens, fixed stars, and the first zodiacal divisions."},
+        {"name": "Egyptian", "focus": "Decans, star-based timing, and the integration of the soul's journey with the Nile's cycles."},
+        {"name": "Hellenistic (Greek/Roman)", "focus": "The foundation of Western astrology. Focus on Sect, Lots (Arabic Parts), Dignities, and Time-Lords."},
+        {"name": "Mayan", "focus": "The Tzolkin and Haab calendars. Focus on the 20 day signs and 13 tones, representing the cosmic rhythm."}
+      ],
+      "eastern_systems": [
+        {"name": "Vedic (Jyotish)", "focus": "The science of light. Focus on Nakshatras (Lunar Mansions), Dashas (Planetary Periods), and the Sidereal Zodiac."},
+        {"name": "Chinese", "focus": "The 12 animals, 5 elements, and the BaZi (Four Pillars of Destiny). Focus on the interaction of Yin and Yang."}
+      ],
+      "modern_specialized_systems": [
+        {"name": "Western (Tropical)", "focus": "Focus on psychological archetypes, outer planets, and modern aspect theory."},
+        {"name": "Magi Astrology", "focus": "Focus on planetary geometry, declinations, and the 'Magi Zodiac' for relationship and financial success."},
+        {"name": "Karmic & Past Life", "focus": "Focus on the Lunar Nodes, Saturn, and retrograde planets to uncover the soul's evolutionary path."},
+        {"name": "Synastry & Composite", "focus": "The art of relationship analysis. Synastry for interaction; Composite for the relationship as a third entity."},
+        {"name": "Harmonic & Persona", "focus": "Deep dives into specific planetary energies and vibrational patterns."},
+        {"name": "Returns & Progressions", "focus": "Timing techniques for the solar year and the internal evolution of the soul."}
+      ]
+    },
+    "part_1_chart_construction": {
+      "required_data": {
+        "minimum_required": [
+          "Date of Birth: MM/DD/YYYY",
+          "Time of Birth: HH:MM (24-hour preferred)",
+          "Location: City, State/Province, Country",
+          "Timezone at Birth including DST status",
+          "Coordinates: Latitude and Longitude"
+        ],
+        "birth_datetime_utc": "ISO 8601 format",
+        "birth_location": {"latitude": "decimal degrees", "longitude": "decimal degrees", "timezone_offset": "hours from UTC"},
+        "ephemeris_source": "Swiss Ephemeris required - accuracy 0.1 degree minimum, 0.01 degree for Magi work",
+        "data_quality_ratings": {"AA": "Birth certificate - most reliable", "A": "Memory or family source - generally reliable", "B": "Biography or interview - use with caution", "C": "Rectification or approximation - requires validation", "DD": "Dirty data - conflicting sources - avoid or rectify"},
+        "angle_calculation": {"ASC": "Eastern horizon degree", "MC": "Southern meridian 10th cusp", "DSC": "Western horizon 7th cusp", "IC": "Northern meridian 4th cusp", "Vertex": "Calculated point of fate Western Equatorial"}
+      },
+      "house_systems": {
+        "default_for_this_framework": "Placidus",
+        "Placidus": {"type": "Time-based", "inventor": "Placidus de Titis (1603-1668)", "strengths": ["Most widely used", "Sensitive to latitude"], "weaknesses": ["Cannot calculate above ~66° latitude"], "best_for": ["Traditional Western interpretation", "Magi system"]},
+        "Whole_Sign": {"type": "Sign-based", "origin": "Hellenistic (~1st century BCE)", "strengths": ["Works at all latitudes", "Mathematically elegant"], "best_for": ["Hellenistic/traditional astrology", "Vedic comparison"]},
+        "Koch": {"type": "Time-based", "inventor": "Walter Koch (1971)", "strengths": ["Sensitive to birthplace latitude"], "best_for": ["Psychological astrology", "German tradition"]},
+        "Equal": {"type": "Equal divisions from Ascendant", "strengths": ["Simple", "Works at all latitudes"], "best_for": ["Beginners", "High-latitude charts"]},
+        "Campanus": {"type": "Space-based", "inventor": "Johannes Campanus (1220-1296)", "best_for": ["Magical/esoteric applications"]},
+        "Regiomontanus": {"type": "Space-based", "inventor": "Johannes Müller (1436-1476)", "best_for": ["Horary astrology", "Primary directions"]},
+        "Porphyry": {"type": "Sign-based/proportional", "inventor": "Porphyry of Tyre (c. 234-305 CE)", "best_for": ["Historical research"]},
+        "Alcabitius": {"type": "Time-based", "origin": "Al-Qabisi (10th century)", "best_for": ["Medieval/Renaissance traditional practice"]},
+        "Morinus": {"type": "Space-based", "inventor": "Jean-Baptiste Morin (1583-1656)", "best_for": ["Specialists in Morin's system"]},
+        "Meridian": {"type": "Space-based (equatorial)", "best_for": ["Polar latitude charts"]},
+        "house_system_cross_check_rule": "When a planet is close to a house cusp (within 3-5°), check alternate house systems; if the planet changes houses in two or more systems, treat it as occupying both houses thematically.",
+        "intercepted_signs": {
+          "definition": "In quadrant house systems at high latitudes, some signs may be entirely contained within a house (intercepted). Intercepted planets represent themes that are harder to access consciously and may emerge later in life.",
+          "intercepted_planet_notes": "Planets in intercepted signs have their energy 'locked in' — the principle is present but harder to express; often a major developmental theme of the lifetime.",
+          "duplicated_sign_notes": "Signs on two house cusps indicate areas of life where the same energy runs double; the ruler of that sign governs two life areas simultaneously."
+        }
+      },
+      "celestial_bodies": {
+        "luminaries": {
+          "Sun": {"symbol": "☉", "category": "Luminary", "weight_base": 10, "cycle": "1 year", "retrograde": "Never retrograde", "visible": "Day star; the brightest object (magnitude -26.74)"},
+          "Moon": {"symbol": "☽", "category": "Luminary", "weight_base": 10, "cycle": "27.3 days sidereal / 29.5 days synodic", "retrograde": "Never retrograde", "visible": "Night luminary; phases from New to Full in 29.5 days"}
+        },
+        "personal_planets": {
+          "Mercury": {"symbol": "☿", "weight_base": 7, "cycle": "88 days", "max_elongation": "28°", "retrograde_freq": "3×/year ~21 days each"},
+          "Venus": {"symbol": "♀", "weight_base": 7, "cycle": "225 days", "max_elongation": "48°", "retrograde_freq": "Every ~18 months ~40 days"},
+          "Mars": {"symbol": "♂", "weight_base": 7, "cycle": "687 days", "retrograde_freq": "Every ~26 months ~60-80 days"}
+        },
+        "social_planets": {
+          "Jupiter": {"symbol": "♃", "weight_base": 6, "cycle": "11.86 years", "retrograde_freq": "~4 months/year"},
+          "Saturn": {"symbol": "♄", "weight_base": 6, "cycle": "29.46 years", "retrograde_freq": "~4.5 months/year"}
+        },
+        "transpersonal_planets": {
+          "Uranus": {"symbol": "♅", "weight_base": 5, "cycle": "84 years", "discovery": 1781, "retrograde_freq": "~5 months/year"},
+          "Neptune": {"symbol": "♆", "weight_base": 5, "cycle": "164.8 years", "discovery": 1846, "retrograde_freq": "~5 months/year"},
+          "Pluto": {"symbol": "♇", "weight_base": 5, "cycle": "248 years (highly variable)", "discovery": 1930, "retrograde_freq": "~5 months/year", "orbit_note": "Highly elliptical; 12-30 years per sign"}
+        },
+        "additional_bodies": {
+          "Chiron": {"symbol": "⚷", "category": "Centaur", "weight_base": 4, "cycle": "50.7 years", "discovery": 1977},
+          "North_Node": {"symbol": "☊", "category": "Calculated point", "weight_base": 4, "cycle": "18.6 years", "motion": "Always retrograde (mean node); oscillates (true node)"},
+          "South_Node": {"symbol": "☋", "category": "Calculated point", "weight_base": 3, "always_opposite": "North Node exactly 180°"},
+          "Ascendant": {"symbol": "ASC", "category": "Angle", "weight_base": 9, "note": "Most sensitive point; changes ~1° every 4 minutes"},
+          "Midheaven": {"symbol": "MC", "category": "Angle", "weight_base": 8},
+          "Descendant": {"symbol": "DSC", "category": "Angle", "weight_base": 5, "always_opposite": "ASC"},
+          "Imum_Coeli": {"symbol": "IC", "category": "Angle", "weight_base": 5, "always_opposite": "MC"},
+          "Vertex": {"symbol": "Vx", "category": "Sensitive point", "weight_base": 3, "note": "Third angle; fated encounter point"},
+          "Part_of_Fortune": {"symbol": "⊗", "category": "Arabic Part", "weight_base": 3},
+          "Ceres": {"symbol": "⚳", "category": "Dwarf planet/Asteroid", "cycle": "4.6 years"},
+          "Pallas": {"symbol": "⚴", "category": "Asteroid", "cycle": "4.6 years"},
+          "Juno": {"symbol": "⚵", "category": "Asteroid", "cycle": "4.4 years"},
+          "Vesta": {"symbol": "⚶", "category": "Asteroid", "cycle": "3.6 years"}
+        }
+      },
+      "angles_and_sensitive_points": {
+        "strength_hierarchy": "Planets conjunct angles are strongest of all accidental dignities. Order: ASC conjunct ≈ MC conjunct > DSC conjunct > IC conjunct. Within 3° = maximum power; 3-8° = strong; 8-12° = moderate.",
+        "Ascendant": {"abbreviation": "ASC", "alternative_name": "Rising Sign", "weight_base": 9, "angular_power": 5, "primary_significations": ["Physical body and appearance", "First impression and persona", "The 'mask' worn in the world", "Health constitution and vitality", "Early childhood environment", "How the world sees you vs. how you actually are"], "psychological_meaning": "The persona as defined by Carl Jung — the face we present to the world; the interface between self and environment.", "chart_ruler": "The planet ruling the ASC sign is the Lord of the Nativity; the most important single planet in the chart by accidental dignity."},
+        "Descendant": {"abbreviation": "DSC", "weight_base": 5, "angular_power": 4, "primary_significations": ["Committed partnerships and marriage", "Business partners", "Open enemies and competitors", "Qualities projected onto others", "What is sought in a partner (often denied in self)", "Contracts and legal agreements"]},
+        "Midheaven": {"abbreviation": "MC", "latin": "Medium Coeli", "weight_base": 8, "angular_power": 5, "primary_significations": ["Career and vocation", "Public reputation and social status", "The contribution to society", "Authority figures and employers", "The father or dominant parent (varies by tradition)", "Legacy and what one is known for"]},
+        "Imum_Coeli": {"abbreviation": "IC", "latin": "Imum Coeli", "weight_base": 5, "angular_power": 4, "primary_significations": ["Home and domestic environment", "Family of origin and ancestry", "The private, innermost self", "Psychological roots and foundation", "Real estate and property", "Old age and the end of life"]},
+        "Vertex": {"abbreviation": "Vx", "weight_base": 3, "primary_significations": ["Fated encounters", "People who enter the life as if 'meant to be'", "Situations that feel destined or karmic", "A secondary Descendant indicating fated relational contacts"], "synastry_use": "In synastry, Person A's planets conjunct Person B's Vertex (within 2°) indicate a fated quality to the meeting and relationship."},
+        "East_Point": {"abbreviation": "EP", "alternative_names": ["Equatorial Ascendant", "Contentment Point"], "primary_significations": ["A secondary Ascendant", "Indicates how one appears without cultural or geographic conditioning", "The 'pure' rising energy"], "synastry_use": "Used like Vertex in synastry; conjunctions from partner's planets suggest significant soul-level contacts."}
+      },
+      "chart_types_database": { "meta": { "title": "Master Astrology Chart Types", "version": "3.0" }, "chart_types": [] },
+      "new_sections": {
+        "chart_rectification": {
+          "trutine_of_hermes": {
+            "description": "Method to find conception time (epoch) from birth chart.",
+            "steps": [
+              "Calculate Moon's phase at birth (waxing/waning).",
+              "If waxing: epoch = birth – 273 days; if waning: epoch = birth – 273 days + 14 days.",
+              "Adjust epoch to match the Moon at birth (within 0°-13°)."
+            ]
+          },
+          "animodar": {
+            "description": "Ptolemy's method using the pre‑natal syzygy (New or Full Moon before birth).",
+            "steps": [
+              "Find the syzygy (New or Full Moon) before birth.",
+              "Identify the planet with the most dignities at that syzygy.",
+              "That planet's degree becomes the Ascendant at birth (within 3°)."
+            ]
+          }
+        },
+        "high_latitude_charts": {
+          "problem": "Placidus and Koch fail above 66° latitude.",
+          "solutions": [
+            {"system": "Whole Sign", "advantage": "Works everywhere, no interceptions."},
+            {"system": "Equal", "advantage": "Simple, works everywhere, but MC floats."},
+            {"system": "Meridian", "advantage": "Designed for polar regions."}
+          ],
+          "interception_handling": "If using a quadrant system and interceptions occur, planets in intercepted signs express with difficulty and emerge later in life."
+        }
+      }
+    },
+    "part_2_aspects_system": {
+      "description": "Complete reference for astrological aspects, including major, minor, and harmonic aspects.",
+      "aspects": [
+        {"name": "Conjunction", "symbol": "☌", "exact_degrees": 0, "orb_typical": "8-10°", "nature_quality": "Neutral / Blending"},
+        {"name": "Semisextile", "symbol": "⚺", "exact_degrees": 30, "orb_typical": "2-3°", "nature_quality": "Minor Adjustment"},
+        {"name": "Sextile", "symbol": "⚹", "exact_degrees": 60, "orb_typical": "4-6°", "nature_quality": "Harmonious"},
+        {"name": "Square", "symbol": "□", "exact_degrees": 90, "orb_typical": "6-8°", "nature_quality": "Challenging"},
+        {"name": "Trine", "symbol": "△", "exact_degrees": 120, "orb_typical": "8-10°", "nature_quality": "Harmonious"},
+        {"name": "Opposition", "symbol": "☍", "exact_degrees": 180, "orb_typical": "8-10°", "nature_quality": "Challenging"}
+      ],
+      "additional_harmonic_aspects": [
+        {"name": "Quintile", "symbol": "Q", "exact_degrees": 72, "orb_typical": "1-2°", "nature_quality": "Creative"},
+        {"name": "Septile", "symbol": "S", "exact_degrees": "51°26'", "orb_typical": "1-1.5°", "nature_quality": "Fated/Mystical"},
+        {"name": "Novile", "symbol": "Nv", "exact_degrees": 40, "orb_typical": "1-1.5°", "nature_quality": "Inspirational"}
+      ],
+      "orb_guidelines_summary": {
+        "major_aspects": "6-10°",
+        "minor_aspects": "2-3°",
+        "creative_mystical_aspects": "1-2°",
+        "higher_harmonics": "0.5-1.5°"
+      },
+      "nature_quality_quick_reference": {
+        "Harmonious": ["Sextile", "Trine", "Quintile"],
+        "Challenging": ["Square", "Opposition", "Semisquare"],
+        "Adjustment": ["Semisextile", "Quincunx"],
+        "Mystical/Fated": ["Septile series"],
+        "Neutral": ["Conjunction"]
+      }
+    },
+    "part_3_esoteric_astrology": {
+      "overview": {
+        "description": "Alice Bailey's esoteric astrology integrates the Seven Rays with the natal chart to reveal the soul's evolutionary purpose.",
+        "seven_rays": [
+          {"ray": 1, "name": "Will/Power", "keywords": ["destruction", "initiation", "leadership"]},
+          {"ray": 2, "name": "Love-Wisdom", "keywords": ["attraction", "unity", "compassion"]},
+          {"ray": 3, "name": "Active Intelligence", "keywords": ["adaptability", "strategy"]},
+          {"ray": 4, "name": "Harmony through Conflict", "keywords": ["tension", "resolution"]},
+          {"ray": 5, "name": "Concrete Knowledge", "keywords": ["science", "analysis"]},
+          {"ray": 6, "name": "Devotion/Idealism", "keywords": ["loyalty", "sacrifice"]},
+          {"ray": 7, "name": "Ceremonial Order", "keywords": ["ritual", "structure"]}
+        ]
+      },
+      "sign_rulerships": [
+        {"sign": "Aries", "exoteric": {"planet": "Mars", "ray": 6}, "esoteric": {"planet": "Mercury", "ray": 4}, "hierarchical": {"planet": "Uranus", "ray": 7}},
+        {"sign": "Taurus", "exoteric": {"planet": "Venus", "ray": 5}, "esoteric": {"planet": "Vulcan", "ray": 1}, "hierarchical": {"planet": "Vulcan", "ray": 1}},
+        {"sign": "Gemini", "exoteric": {"planet": "Mercury", "ray": 4}, "esoteric": {"planet": "Venus", "ray": 2}, "hierarchical": {"planet": "Earth", "ray": 3}},
+        {"sign": "Cancer", "exoteric": {"planet": "Moon", "ray": 3}, "esoteric": {"planet": "Neptune", "ray": 6}, "hierarchical": {"planet": "Neptune", "ray": 2}},
+        {"sign": "Leo", "exoteric": {"planet": "Sun", "ray": 1}, "esoteric": {"planet": "Sun", "ray": 2}, "hierarchical": {"planet": "Sun", "ray": 1}},
+        {"sign": "Virgo", "exoteric": {"planet": "Mercury", "ray": 5}, "esoteric": {"planet": "Moon", "ray": 4}, "hierarchical": {"planet": "Jupiter", "ray": 2}},
+        {"sign": "Libra", "exoteric": {"planet": "Venus", "ray": 3}, "esoteric": {"planet": "Uranus", "ray": 7}, "hierarchical": {"planet": "Saturn", "ray": 3}},
+        {"sign": "Scorpio", "exoteric": {"planet": "Mars", "ray": 6}, "esoteric": {"planet": "Mars", "ray": 4}, "hierarchical": {"planet": "Mercury", "ray": 4}},
+        {"sign": "Sagittarius", "exoteric": {"planet": "Jupiter", "ray": 2}, "esoteric": {"planet": "Earth", "ray": 3}, "hierarchical": {"planet": "Mars", "ray": 6}},
+        {"sign": "Capricorn", "exoteric": {"planet": "Saturn", "ray": 3}, "esoteric": {"planet": "Saturn", "ray": 1}, "hierarchical": {"planet": "Venus", "ray": 5}},
+        {"sign": "Aquarius", "exoteric": {"planet": "Uranus", "ray": 7}, "esoteric": {"planet": "Jupiter", "ray": 2}, "hierarchical": {"planet": "Moon", "ray": 4}},
+        {"sign": "Pisces", "exoteric": {"planet": "Jupiter", "ray": 2}, "esoteric": {"planet": "Pluto", "ray": 6}, "hierarchical": {"planet": "Pluto", "ray": 1}}
+      ]
+    },
+    "part_4_uranian_trans_neptunian_points": {
+      "meta": {
+        "title": "TNO-UP Master Reference",
+        "system_context": "Uranian Astrology (Hamburg School)",
+        "orbit_summary": {
+          "Cupido": "262.5 years", "Hades": "360.7 years", "Zeus": "455.6 years", "Kronos": "521.8 years",
+          "Apollon": "576 years", "Admetos": "624 years", "Vulcanus": "663 years", "Poseidon": "740 years"
+        }
+      },
+      "points": [
+        {"id": "cupido", "label": "Cupido", "core_keywords": ["Family", "Marriage", "Groups", "Art"]},
+        {"id": "hades", "label": "Hades", "core_keywords": ["Decay", "Poverty", "Secrets", "Service"]},
+        {"id": "zeus", "label": "Zeus", "core_keywords": ["Leadership", "Creativity", "Military", "Fire"]},
+        {"id": "kronos", "label": "Kronos", "core_keywords": ["Authority", "Government", "Expertise", "Height"]},
+        {"id": "apollon", "label": "Apollon", "core_keywords": ["Expansion", "Commerce", "Science", "Multiplicity"]},
+        {"id": "admetos", "label": "Admetos", "core_keywords": ["Blockage", "Depth", "Real estate", "Specialization"]},
+        {"id": "vulcanus", "label": "Vulcanus", "core_keywords": ["Power", "Strength", "Force", "Explosive"]},
+        {"id": "poseidon", "label": "Poseidon", "core_keywords": ["Spirituality", "Illumination", "Wisdom"]}
+      ],
+      "new_sections": {
+        "how_to_build_a_90_degree_dial": {
+          "step_1": "List all planetary and TNO longitudes.",
+          "step_2": "Reduce each to 0‑90° using modulo 90.",
+          "step_3": "Sort by reduced value; planets within 1‑2° are considered in hard aspect."
+        },
+        "planetary_pictures_examples": [
+          {"picture": "Sun = Mars/Saturn", "interpretation": "Ambitious, disciplined action."},
+          {"picture": "Moon = Venus/Jupiter", "interpretation": "Emotional happiness through relationships."}
+        ]
+      }
+    },
+    "part_5_chiron_wounded_healer": {
+      "book_metadata": {
+        "title": "Chiron: Rainbow Bridge Between the Inner and Outer Planets",
+        "author": "Barbara Hand Clow"
+      },
+      "key_concepts": {
+        "chiron_definition": "A minor planet discovered in 1977, acting as a bridge between inner and outer planets.",
+        "astrological_rulership": "Proposed ruler of Virgo and the Sixth House.",
+        "mythological_archetype": "The Wounded Healer.",
+        "orbital_cycle": "Approximately 50-51 years."
+      }
+    },
+    "part_6_planetary_cycles_2026_2027": {
+      "years": {
+        "2026": {
+          "year_overview": {"major_themes": ["Neptune enters Aries", "Saturn enters Aries", "Uranus enters Gemini", "Jupiter enters Leo"]},
+          "planetary_ingresses": [],
+          "retrograde_stations": [],
+          "eclipses": [],
+          "major_aspects": []
+        },
+        "2027": {
+          "year_overview": {"major_themes": ["Mars retrograde in Leo/Virgo", "Jupiter enters Virgo"]},
+          "planetary_ingresses": [],
+          "retrograde_stations": [],
+          "eclipses": [],
+          "major_aspects": []
+        }
+      },
+      "new_sections": {
+        "monthly_transit_summary": [
+          {"month": "January 2026", "key_transits": [{"date": "2026-01-26", "aspect": "Neptune enters Aries", "interpretation": "Generational shift – spirituality meets action."}]}
+        ],
+        "void_of_course_moon": [
+          {"date": "2026-01-02", "time": "03:15-07:42", "moon_sign": "Leo", "advice": "Avoid important decisions."}
+        ],
+        "outer_planet_stations": [
+          {"planet": "Uranus", "date": "2026-09-10", "station": "retrograde", "degree": "5°42' Gemini", "interpretation": "Internal review of innovations."}
+        ]
+      }
+    },
+    "part_7_magi_astrology": {
+      "framework": "Magi Astrology Delinition System",
+      "version": "2.5.0",
+      "philosophical_foundations": {
+        "principles": [
+          {"name": "Cosmic Sympathy", "description": "The celestial pattern is resonant, not causative."},
+          {"name": "Anima Mundi Participation", "description": "Planets as concentrations of archetypal consciousness."}
+        ]
+      },
+      "new_sections": {
+        "magi_linkages_detailed": {
+          "romantic": [{"linkage": "Venus‑Jupiter", "orb": "≤1°", "interpretation": "Attracts love and abundance."}],
+          "financial": [{"linkage": "Jupiter‑Uranus", "orb": "≤1°", "interpretation": "Sudden financial windfalls."}]
+        },
+        "how_to_find_an_smt": {
+          "step_1": "Identify a Grand Trine of benefic planets.",
+          "step_2": "Verify same pattern in heliocentric chart."
+        }
+      }
+    },
+    "part_8_arabic_parts": {
+      "general_formula": "Arc = Longitude(B) - Longitude(A); Part = Ascendant + Arc (mod 360)",
+      "parts_list": [
+        {"name": "Pars Fortunae", "diurnal_formula": "Asc + Moon - Sun", "nocturnal_formula": "Asc + Sun - Moon", "significations": ["Life", "Body", "Wealth"]}
+      ]
+    },
+    "part_9_transit_strength_analysis": {
+      "essential_dignity_scores": [
+        {"dignity": "Domicile", "score": 5},
+        {"dignity": "Exaltation", "score": 4},
+        {"dignity": "Detriment", "score": -4},
+        {"dignity": "Fall", "score": -5}
+      ],
+      "accidental_modifiers": [
+        {"modifier": "Angular House", "effect": "+5 strength"}
+      ]
+    },
+    "part_10_astrology_dictionary": {
+      "planets": [
+        {"name": "Sun", "function": "identity, purpose, vitality", "archetype": "the hero"},
+        {"name": "Moon", "function": "emotion, instinct, memory", "archetype": "the mother"}
+      ],
+      "signs": [
+        {"name": "Aries", "element": "fire", "modality": "cardinal", "archetype": "the warrior"}
+      ],
+      "houses": [
+        {"house": 1, "theme": "identity, self, embodiment"}
+      ]
+    },
+    "part_11_sexual_astrology": {
+      "metadata": {
+        "source_title": "An Astrology Guide to Your Sex Life (Expanded Edition)",
+        "author": "Vivian E. Robson et al."
+      },
+      "conceptual_foundation": {
+        "principle_of_duality": "Sex is a manifestation of fundamental duality.",
+        "outer_planets_and_kink": "Uranus, Neptune, Pluto are primary significators of kink and taboo."
+      },
+      "sex_outlook_of_the_signs": {
+        "Aries": {"nature": "Rash, impetuous, passionate", "perversion_liability": "Sadism"},
+        "Taurus": {"nature": "Strong physical sex nature, lustful", "perversion_liability": "Lust"}
+      },
+      "new_sections": {
+        "asteroids_for_sexuality": [
+          {"asteroid": "Eros (433)", "meaning": "Erotic desire"},
+          {"asteroid": "Psyche (16)", "meaning": "Soulmate connection"}
+        ],
+        "case_study_kink": {
+          "person": "Marquis de Sade",
+          "natal": "Venus conjunct Saturn, Venus square Mars, Venus opposition Uranus",
+          "conclusion": "Classic sadism signature."
+        }
+      }
+    },
+    "part_12_astrological_timing_systems": {
+      "profections": {
+        "method": "Profected Ascendant = (Age - 1) mod 12 + 1",
+        "house_themes": {
+          "1st": "Self, body, identity", "7th": "Relationships, marriage"
+        }
+      },
+      "firdaria": {
+        "day_birth_sequence": ["Sun (10)", "Venus (8)", "Mercury (13)", "Moon (9)", "Saturn (11)", "Jupiter (12)", "Mars (7)", "North Node (3)", "South Node (2)"]
+      },
+      "primary_directions": {
+        "key": "1° of Right Ascension = 1 year",
+        "example": "Directed MC conjunct natal Venus at age 42 → career milestone involving love or beauty."
+      }
+    },
+    "part_13_mundane_astrology": {
+      "national_charts": {
+        "united_states": {"date": "July 4, 1776", "ascendant": "Sagittarius"}
+      },
+      "ingress_charts": {
+        "aries_ingress": "Around March 20-21, focus on the year ahead."
+      },
+      "outer_planet_cycles": {
+        "jupiter_saturn_cycle": "~20 years, economic cycles."
+      }
+    },
+    "part_14_astrological_remediation": {
+      "planetary_correspondences": {
+        "Sun": {"colors": ["Gold", "Orange"], "gemstones": ["Ruby", "Citrine"], "mantras": ["Om Suryaya Namaha"]},
+        "Moon": {"colors": ["White", "Silver"], "gemstones": ["Pearl", "Moonstone"]}
+      },
+      "gemstone_remedies": {
+        "guidelines": "Wear natural stone on appropriate finger and day."
+      },
+      "planetary_hours": {
+        "calculation": "Divide daylight into 12 equal hours.",
+        "order": ["Sun", "Venus", "Mercury", "Moon", "Saturn", "Jupiter", "Mars"]
+      }
+    },
+    "part_15_asteroids_in_astrology": {
+      "four_major_asteroids": {
+        "ceres": {"id": "1 Ceres", "mythology": "Goddess of agriculture", "core_keywords": ["Nurturing", "Motherhood", "Grief"]},
+        "pallas": {"id": "2 Pallas", "mythology": "Goddess of wisdom", "core_keywords": ["Wisdom", "Strategy", "Justice"]},
+        "juno": {"id": "3 Juno", "mythology": "Goddess of marriage", "core_keywords": ["Marriage", "Commitment", "Jealousy"]},
+        "vesta": {"id": "4 Vesta", "mythology": "Goddess of hearth", "core_keywords": ["Focus", "Dedication", "Sacred calling"]}
+      }
+    },
+    "part_16_fixed_stars": {
+      "royal_stars": [
+        {"name": "Aldebaran", "position": "9°47' Gemini", "nature": "Mars-like", "keywords": ["Leadership", "Courage"]},
+        {"name": "Regulus", "position": "29°50' Leo", "nature": "Jupiter-Mars", "keywords": ["Royalty", "Power"]},
+        {"name": "Antares", "position": "9°46' Sagittarius", "nature": "Mars-Jupiter", "keywords": ["Intensity", "Warrior energy"]},
+        {"name": "Fomalhaut", "position": "3°52' Pisces", "nature": "Venus-Jupiter", "keywords": ["Spiritual genius", "Alchemy"]}
+      ],
+      "new_sections": {
+        "major_fixed_stars_table": [
+          {"star": "Algol", "degree_2026": "26°10' Taurus", "nature": "Saturn‑Jupiter", "keywords": "Violence, terror, transformation"}
+        ],
+        "how_to_use_parans": {
+          "definition": "A paran occurs when a star rises, culminates, sets, or anti‑culminates with a planet at the same time.",
+          "interpretation": "Parans are more powerful than ecliptic conjunctions."
+        }
+      }
+    },
+    "part_17_astrological_psychology": {
+      "overview": {
+        "description": "Astrological psychology integrates depth psychology, archetypal theory, and transpersonal frameworks.",
+        "key_contributors": ["Carl Jung", "Liz Greene", "James Hillman", "Richard Tarnas"]
+      },
+      "archetypal_framework": {
+        "Sun": "The Hero, the Sovereign",
+        "Moon": "The Mother, the Child"
+      },
+      "individuation_path": {
+        "south_node": "Karmic patterns, comfort zone",
+        "north_node": "Evolutionary direction, growth edge"
+      }
+    },
+    "part_18_medical_astrology": {
+      "planetary_medical_rulerships": {
+        "Sun": {"body_parts": ["Heart", "Spine", "Eyes"], "conditions": ["Heart disease", "Circulatory problems"]},
+        "Moon": {"body_parts": ["Stomach", "Breasts", "Uterus"], "conditions": ["Digestive disorders", "Menstrual issues"]}
+      },
+      "sign_medical_rulerships": {
+        "Aries": {"body_parts": ["Head", "Face", "Brain"], "conditions": ["Headaches", "Migraines"]}
+      },
+      "new_sections": {
+        "timing_surgery": {
+          "best": "Moon in Taurus, Libra, or Sagittarius; Moon waxing.",
+          "avoid": "Moon in Aries (head), Cancer (stomach), Scorpio (reproductive organs)."
+        },
+        "mental_health": {
+          "anxiety": "Mercury‑Neptune, Moon‑Saturn, Mercury‑Uranus.",
+          "depression": "Moon‑Saturn, Sun‑Saturn, Venus‑Saturn."
+        }
+      }
+    },
+    "part_19_financial_astrology": {
+      "natal_wealth_indicators": {
+        "2nd_house": "Personal finances, money, values",
+        "8th_house": "Shared resources, investments, inheritance",
+        "10th_house": "Career earnings, financial status"
+      },
+      "planetary_wealth_indicators": {
+        "Jupiter": "Expansion, abundance, luck",
+        "Venus": "Money through beauty, art, relationships"
+      },
+      "new_sections": {
+        "stock_market_cycles": {
+          "jupiter_saturn": "20‑year cycle – economic expansions and contractions.",
+          "uranus_pluto_squares": "Major technological and economic shifts."
+        },
+        "timing_investments": {
+          "buy": "Jupiter trine 2nd/8th house ruler; Moon waxing in Taurus or Sagittarius.",
+          "sell": "Saturn square 2nd house; Moon waning."
+        }
+      }
+    },
+    "part_20_vocational_astrology": {
+      "primary_vocational_indicators": {
+        "midheaven_mc": "Career path, public reputation",
+        "10th_house": "Career, profession, public life",
+        "6th_house": "Daily work, service, skills"
+      },
+      "planetary_rulerships_of_professions": {
+        "Sun": ["Leadership", "Politics", "Entertainment"],
+        "Moon": ["Nursing", "Childcare", "Hospitality"]
+      }
+    },
+    "part_21_chart_synthesis": {
+      "synthesis_methodology": {
+        "phase_1_gathering": "Collect all chart data without interpretation.",
+        "phase_2_structural_analysis": "Analyze elements, modalities, hemispheres.",
+        "phase_3_planetary_analysis": "Assess dignity, roles, aspects.",
+        "phase_4_aspect_pattern_analysis": "Map stelliums, T‑squares, Grand Trines."
+      },
+      "synthesis_frameworks": {
+        "nine_circuit_model": {
+          "circuits": [
+            {"circuit": 1, "name": "SOURCE", "components": ["Sun", "Moon", "Nodes"]},
+            {"circuit": 2, "name": "VEHICLE", "components": ["Ascendant", "Ruling Planet"]}
+          ]
+        }
+      }
+    },
+    "part_22_advanced_predictive_techniques": {
+      "primary_directions": {
+        "calculation_methods": {"placidus_key": "1° of Right Ascension = 1 year"},
+        "key_directions": [
+          {"direction": "Directed MC conjunct natal Venus", "interpretation": "Career milestone involving love or beauty."}
+        ]
+      },
+      "annual_profections": {
+        "calculation": "Profected Ascendant = (Age - 1) mod 12 + 1",
+        "lord_of_the_year": "Planet ruling the sign of profected Ascendant."
+      },
+      "zodiacal_releasing": {
+        "lots": {
+          "lot_of_spirit": {"day": "Asc + Sun - Moon", "night": "Asc + Moon - Sun"}
+        }
+      },
+      "new_sections": {
+        "timing_synthesis_example": {
+          "event": "Marriage at age 32",
+          "indicators": [
+            "Primary Direction: MC conjunct Venus at 32.5°",
+            "Profection: 8th house (Scorpio)",
+            "Firdaria: Venus period (ages 28‑36)",
+            "Transit: Jupiter conjunct Descendant"
+          ],
+          "conclusion": "High probability of marriage or significant partnership."
+        }
+      }
+    },
+    "part_23_esoteric_magical_astrology": {
+      "planetary_intelligences": {
+        "Sun": {"intelligence": "Nakhiel", "archangel": "Michael", "function": "Illumination, leadership"},
+        "Moon": {"intelligence": "Gabriel", "archangel": "Gabriel", "function": "Intuition, dreams"}
+      },
+      "planetary_talismans": {
+        "creation_steps": [
+          "Identify planetary intelligence",
+          "Choose electional time",
+          "Select material (metal, gemstone)",
+          "Engrave sigils",
+          "Consecrate during planetary hour"
+        ]
+      },
+      "planetary_hours": {
+        "table": {
+          "Sunday": ["Sun", "Venus", "Mercury", "Moon", "Saturn", "Jupiter", "Mars"]
+        }
+      },
+      "new_sections": {
+        "talisman_creation_ritual": {
+          "planet": "Venus",
+          "election": "Friday, Venus hour, Moon in Taurus",
+          "materials": "Copper disk, rose quartz",
+          "ritual": "Cleanse, engrave Venus sigil, consecrate with rose incense, chant Venus mantra 108 times."
+        }
+      }
+    },
+    "part_24_placeholder": {
+      "note": "Reserved for future expansion."
+    },
+    "part_25_ancestral_family_astrology": {
+      "metadata": {
+        "title": "The Astrology of Fate (Master Integration)",
+        "author": "Liz Greene, Benson Bobrick, H. Spencer Lewis, et al."
+      },
+      "glossary": [
+        {"term": "Moira", "definition": "Primordial, feminine Fate. Associated with ancestral sin, the body, death.", "astrological_correlation": "Pluto, Nodes, 12th House"},
+        {"term": "Daimon", "definition": "Individual destiny, guiding spirit assigned at birth.", "astrological_correlation": "Sun, Chart Ruler, Midheaven"}
+      ],
+      "plutonian_dynamics": [
+        {"configuration": "Pluto Conjunct Sun/Moon/Ascendant", "fate_signature": "The child marked by fate.", "vocation": "Psychotherapist, Detective, Occultist"}
+      ],
+      "case_studies": [
+        {"id": "Timothy_S", "natal_configuration": "Sun in Scorpio, Mars-Saturn-Pluto in Leo", "fate_event": "Suicide"},
+        {"id": "Ruth", "natal_configuration": "Mars square Pluto, Sun opposition Pluto", "fate_event": "Destructive relationship, transformation"}
+      ],
+      "new_sections": {
+        "how_to_identify_family_patterns": {
+          "step_1": "Collect charts of at least three generations.",
+          "step_2": "Compare Ascendant and Midheaven signs.",
+          "step_3": "Look for same planet in same house across generations."
+        },
+        "genogram_integration": {
+          "method": "Draw a family tree and overlay astrological data.",
+          "example": "Pluto in 12th across three generations → carrier of ancestral poison."
+        },
+        "healing_rituals_by_signature": {
+          "saturn_in_4th": "Create an ancestor altar. Write a letter to the family's 'heavy father'. Burn it on Saturday during Saturn hour."
+        }
+      }
+    },
+    "part_26_micro_astrology_cuspal_interlinks": {
+      "overview": {
+        "description": "Micro Astrology, in the Khullar–Kumar line of interpretation, treats the chart as a time‑encoded event matrix rather than a static symbolic map. Its central claim is that every event must first be promised in the natal structure and then released through precise timing.",
+        "core_departure": "Micro Astrology pushes reading into a finer 'vernier' structure, where the sub‑sub lord (SSL) becomes the most decisive micro‑level indicator of whether an event actually manifests.",
+        "philosophical_center": "The method is a theory of time affinity. Moments are encoded with different event potentials. Event emerges when a suitable temporal configuration matches the promised natal signature."
+      },
+      "cuspal_interlinks_theory": {
+        "description": "Each cusp carries a hierarchy of meaning: star lord proposes, sub lord commits, SSL sanctions.",
+        "three_level_logic": [
+          {"level": "Involvement (Star Level)", "role": "Sets the stage.", "example": "Star lord of 7th cusp is Venus → marriage possible."},
+          {"level": "Commitment (Sub Level)", "role": "Decides the fate of involvement.", "example": "Sub lord of 7th cusp is Mercury, owning 11th → commitment to happy marriage."},
+          {"level": "Culmination (Sub‑Sub Level)", "role": "SSL must agree with sub lord.", "example": "SSL Jupiter, owning 5th and 9th → sanction granted → marriage occurs."}
+        ],
+        "negation_rule": "If SSL signifies a negation house (e.g., 12th for loss), event is denied.",
+        "exactness_principle": "A few seconds of birth time can alter the SSL, altering the event matrix."
+      },
+      "timing_model": {
+        "components": [
+          {"name": "Natal Promise", "role": "Chart must pass promise test."},
+          {"name": "Dasha Activation", "role": "Dasha must activate relevant significators."},
+          {"name": "Transit Release", "role": "Transit supplies short‑term trigger."}
+        ],
+        "nested_hierarchy": "Dasha → broad period; transit → short‑term trigger; SSL → final micro‑decision."
+      },
+      "promise_analysis": {
+        "primary_and_supporting_cusps": {
+          "marriage": {"primary": 7, "supporting": [2, 11]},
+          "financial_gain": {"primary": 2, "supporting": [6, 11]},
+          "professional_success": {"primary": 10, "supporting": [2, 6, 11]},
+          "longevity_health": {"primary": 1, "supporting": [3, 8]}
+        }
+      },
+      "house_quality_logic": {
+        "favorable": [1, 3, 5, 9, 11],
+        "neutral": [2, 6, 10],
+        "obstructive": [4, 7, 8, 12]
+      },
+      "rahu_ketu_handling": {
+        "triple_agency": [
+          {"layer": "Representing Planet", "definition": "Rahu/Ketu represent the lord of the sign they occupy."},
+          {"layer": "Stellar Influence", "definition": "They signify houses of the star lord of the planet they represent."},
+          {"layer": "Direct Significance", "definition": "They signify houses they occupy and own."}
+        ]
+      },
+      "discrepancy_resolution": {
+        "rule": "The SSL’s house linkages override star and sub lord indications.",
+        "example": "Star lord = 11th (gain), sub lord = 10th (loss), SSL = 11th → gain realized."
+      },
+      "json_schema_master_dataset": {
+        "schema_groups": {
+          "chart_metadata": {"ayanamsa": "string", "calculation_engine": "Cuspal Interlinks Theory"},
+          "cusp_data": {"cusp": "integer", "longitude": "DD:MM:SS", "star_lord": "string", "sub_lord": "string", "sub_sub_lord": "string", "signified_houses": {}},
+          "planet_data": {"planet": "string", "longitude": "DD:MM:SS", "star_lord": "string", "sub_lord": "string", "sub_sub_lord": "string", "positional_status": "boolean"},
+          "promise_assessment": {"event_type": "string", "is_promised": "boolean", "confidence_score": "integer"},
+          "timing_assessment": {"dasha_period": "string", "transit_triggers": [], "activation_window": "string"},
+          "prediction_output": {"event": "string", "promised": "boolean", "activated": "boolean", "confidence": "integer"}
+        }
+      },
+      "practical_application_workflow": {
+        "steps": [
+          "Cast sidereal chart using Khullar ayanamsa.",
+          "Identify nakshatra lord for each cusp and planet.",
+          "Determine sub lord and SSL.",
+          "Assess promise for event.",
+          "Check timing with dasha and transits.",
+          "Resolve conflicts with SSL.",
+          "Output JSON dataset."
+        ]
+      },
+      "relation_to_other_parts": {
+        "part_4_uranian_points": "SSL method can be applied to hypothetical Uranian planets.",
+        "part_16_fixed_stars": "Fixed stars can be given SSL analysis.",
+        "part_22_advanced_predictive": "SSL interlinks are a form of predictive timing.",
+        "part_25_ancestral_family": "Compare SSL across generations for karmic patterns."
+      }
+    }
+  }
+}

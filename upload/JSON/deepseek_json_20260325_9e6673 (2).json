@@ -1,0 +1,1049 @@
+{
+  "methodology": {
+    "name": "Astrological Fate Synthesis Methodology",
+    "version": "1.0",
+    "description": "A comprehensive step‑by‑step process for analyzing, weighting, synthesizing, and interpreting astrological data, with a focus on fate and destiny indicators.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Data Ingestion & Chart Calculation",
+        "substeps": [
+          {
+            "title": "Birth Data Validation",
+            "description": "Verify accuracy of birth date, time, and location. Use official time zone databases and correct for Daylight Saving Time if necessary."
+          },
+          {
+            "title": "Chart Calculation",
+            "description": "Compute planetary positions, house cusps, and angles using the chosen house system (default: Placidus). Include all bodies from the knowledge base (planets, asteroids, centaurs, TNOs, fixed stars, sensitive points)."
+          },
+          {
+            "title": "Aspect Calculation",
+            "description": "Generate all major, minor, and harmonic aspects using the orbs defined in the knowledge base. Store aspects with orb values and status (applying/separating)."
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Strength & Weighting Calculation",
+        "substeps": [
+          {
+            "title": "Essential Dignity Score",
+            "description": "For each planet, assign points based on dignity table: Domicile +5, Exaltation +4, Triplicity +3, Term +2, Face +1. Subtract points for Detriment (-5) and Fall (-4)."
+          },
+          {
+            "title": "Angularity Weight",
+            "description": "Add weight based on house type: Angular houses (1,4,7,10) +3, Succedent (2,5,8,11) +2, Cadent (3,6,9,12) +1."
+          },
+          {
+            "title": "Aspect Influence",
+            "description": "Increase weight for tight aspects: Conjunction +3, Opposition +2, Square +2, Trine +1, Sextile +1. Apply additional weight for harmonic aspects (Quintile, Septile) when present."
+          },
+          {
+            "title": "Final Planetary Weight",
+            "description": "Sum the three scores. The highest weighted planet(s) become the dominant forces in the chart. Retrogrades reduce outward expression but intensify inner experience (weight adjusted -1 for interpretation, not calculation)."
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Fate Layer Synthesis",
+        "substeps": [
+          {
+            "title": "Layer 1 – Incarnational Intent",
+            "analysis": "Examine North Node sign, house, and aspects; Part of Spirit; Sun sign and house; dispositor chain. Synthesize these to articulate the soul’s primary purpose."
+          },
+          {
+            "title": "Layer 2 – Karmic Inheritance",
+            "analysis": "Analyze South Node, Saturn placement and aspects, 12th house planets, and asteroids like Karma (3811), Astraea (5), Ixion (28978). Identify repeating patterns."
+          },
+          {
+            "title": "Layer 3 – Soul Contracts",
+            "analysis": "Inspect Vertex, Chiron, Ceres, and asteroids such as Amor (1221), Cupido (763), Eros (433). Look for tight aspects to personal planets and angles to reveal soul‑level agreements."
+          },
+          {
+            "title": "Layer 4 – Destiny Manifestation",
+            "analysis": "Evaluate Midheaven, Part of Fortune, Jupiter, and the final dispositor. Consider the career/legacy houses and any fixed stars conjunct angles."
+          },
+          {
+            "title": "Layer 5 – Relationship Fate",
+            "analysis": "Synthesize 7th house, Descendant, Vertex, and asteroids like Juno (3), Valentine (447). Use synastry and composite charts when comparing two charts."
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Aspect Pattern Analysis",
+        "substeps": [
+          {
+            "title": "Identify Patterns",
+            "description": "Scan for T‑Squares, Grand Trines, Grand Crosses, Yods, Kites, and Mystic Rectangles. Note the focal planets (apex of Yod, missing leg of T‑Square, etc.)."
+          },
+          {
+            "title": "Interpret Pattern Role",
+            "description": "Determine how the pattern channels energy: T‑Squares create pressure for growth; Yods indicate fated turning points; Grand Trines give effortless talent that may need external activation."
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "title": "Asteroid, Fixed Star & Sensitive Point Integration",
+        "substeps": [
+          {
+            "title": "Asteroid Prioritization",
+            "description": "Focus on asteroids with tight orbs (<3°) to personal planets, angles, or the lunar nodes. Use the knowledge base keywords and fate meanings for interpretation."
+          },
+          {
+            "title": "Fixed Stars & Deep Space",
+            "description": "Apply a 1° orb for fixed stars. Note especially the Royal Stars and major fate stars (Spica, Algol, etc.). The Galactic Center adds collective dimension."
+          },
+          {
+            "title": "Sensitive Points",
+            "description": "Incorporate the Vertex (fated encounters), Part of Fortune (natural success), and Part of Destiny (life purpose) into the synthesis. Arabic parts can add nuance for specific life domains."
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "title": "Timing Techniques (Transits, Progressions, Eclipses)",
+        "substeps": [
+          {
+            "title": "Transit Analysis",
+            "description": "Identify current and upcoming outer planet transits to natal points. Prioritize conjunctions to angles, Nodes, and the Vertex. Use the 'fate probability' levels (High: 0° orb, Medium: 1‑3°, Low: >3°)."
+          },
+          {
+            "title": "Secondary Progressions",
+            "description": "Calculate progressed positions. Note progressed Moon phases (every ~7 years), progressed Sun sign changes, and progressed angles. Look for aspects from progressed planets to natal fate points."
+          },
+          {
+            "title": "Eclipse Activation",
+            "description": "Track eclipses that hit natal planets or angles. Determine the Saros series to understand the thematic thread. Eclipses often mark turning points lasting 6‑12 months."
+          },
+          {
+            "title": "Timing Synthesis",
+            "description": "When a transit, progression, and eclipse simultaneously activate the same natal point, it signifies a major destiny event (Triple Whammy). Use harmonic cycles (7‑year, 19‑year) to map long‑term arcs."
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "title": "Synastry & Composite Fate",
+        "substeps": [
+          {
+            "title": "Synastry Analysis",
+            "description": "Score connections using the tiers: Tier 1 (Sun‑Moon, Vertex‑Venus, etc.) as core soulmate indicators. Include house overlays, especially 8th and 12th house overlays for past‑life resonance."
+          },
+          {
+            "title": "Composite Chart Synthesis",
+            "description": "Interpret the composite Sun (relationship identity), composite Moon (emotional nature), and composite Vertex (fated purpose). Look for Yods and Grand Trines in the composite to define the relationship’s destiny."
+          },
+          {
+            "title": "Timing of Relationship Fate",
+            "description": "Use composite progressions and transits to Saturn, Uranus, Pluto, and the Vertex to pinpoint commitment, crisis, or transformation points."
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "title": "Interpretation & Reporting",
+        "substeps": [
+          {
+            "title": "Narrative Synthesis",
+            "description": "Weave together the five fate layers, dominant planets, aspect patterns, and timing into a coherent story. Use non‑fatalistic language, emphasizing potentials and choices."
+          },
+          {
+            "title": "Report Structure",
+            "description": "Organize the report into sections: Core Identity & Purpose, Karmic Background, Fated Relationships, Career & Public Destiny, Timing & Transits, and Actionable Guidance."
+          },
+          {
+            "title": "Visualization",
+            "description": "Include a chart wheel with highlighted fate points, aspect patterns, and a timeline of major transits and progressions."
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "title": "Ethical Guidelines & Best Practices",
+        "substeps": [
+          {
+            "guideline": "Empower, not predict",
+            "text": "Frame insights as potentials, not inevitabilities. Highlight the role of free will in responding to transits."
+          },
+          {
+            "guideline": "Client‑centered language",
+            "text": "Use compassionate, accessible language. Avoid jargon overload; explain concepts when needed."
+          },
+          {
+            "guideline": "Cultural sensitivity",
+            "text": "Respect that fate concepts vary across traditions. Do not impose one worldview; acknowledge multiple frameworks."
+          },
+          {
+            "guideline": "Continuous learning",
+            "text": "Stay updated with astronomical corrections, new asteroid discoveries, and evolving interpretive methods."
+          }
+        ]
+      }
+    ],
+    "formulas": {
+      "vertex": "Vx = arctan[cos(ε) * sin(ASC) / (cos(ASC) + sin(ε) * tan(φ))] where ε = 23.44°, φ = geographic latitude",
+      "part_of_fortune_day": "PoF = ASC + Moon - Sun (mod 360°)",
+      "part_of_fortune_night": "PoF = ASC + Sun - Moon (mod 360°)",
+      "part_of_spirit_day": "PoS = ASC + Sun - Moon (mod 360°)",
+      "part_of_spirit_night": "PoS = ASC + Moon - Sun (mod 360°)",
+      "solar_arc_direction": "Natal longitude + (age × 0.9856°)",
+      "secondary_progression": "Positions at birth + (days after birth = age in years)"
+    }
+  },
+  "astrological_data": {
+    "metadata": {
+      "title": "COMPLETE ASTROLOGICAL REFERENCE ARCHIVE - FINAL INTEGRATED VERSION",
+      "version": "6.1",
+      "description": "Complete synthesis of all astrological data from comprehensive multi-thread discussion. Includes core planets, all asteroids from the official deity list, centaurs, TNOs, dwarf planets, Uranian planets, fixed stars, Arabic parts, lunar mansions, duads, decans, sensitive points, aspects, synastry, composite charts, transits, progressions, fate and destiny indicators, karma and past life markers, magic asteroids, house systems, essential dignities, chart analysis techniques, interpretive frameworks, and detailed aspect interpretations.",
+      "total_entries": 4387,
+      "categories": 53,
+      "date_compiled": "2026-03-24",
+      "compiler": "AI Astrological Database - Final Integration + Aspect Interpretations",
+      "source_material": "Complete chat history with Empress Atlantis and all subsequent expansions; Depth Astrology Volumes 2 & 4 (Gargatholil)",
+      "verification_note": "All asteroid mythologies verified against standard references. Kaali (4227) corrected to Finnish origin. Aspect interpretations integrated from Depth Astrology framework."
+    },
+    "core_foundations": { ... },
+    "asteroid_database": { ... },
+    "sensitive_points": { ... },
+    "arabic_parts": { ... },
+    "fixed_stars": { ... },
+    "lunar_mansions_nakshatras": [ ... ],
+    "decans": { ... },
+    "duads": { ... },
+    "aspects": { ... },
+    "aspect_interpretations": {
+      "source": "Depth Astrology Volumes 2 & 4 by Gargatholil",
+      "framework_purpose": "Comprehensive astrological interpretation system providing psychological dynamics for planetary aspects",
+      "planets": {
+        "sun": {
+          "mercury": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with mental/communicative function",
+              "positive": "Sharp mind, articulates self well",
+              "negative": "Talks too much, ego attached to ideas",
+              "transcendent": "Divine mind, inspired speech"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities to integrate ego/identity with mental/communicative function",
+              "positive": "Opportunities for self-expression through communication",
+              "negative": "Over-intellectualizes, misses deeper meaning"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function in conflict with mental/communicative function",
+              "positive": "Develops clear thinking, learns to communicate",
+              "negative": "Confused thinking, ego conflicts with ideas",
+              "transcendent": "Higher mind guides ego, truth expressed"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and mental/communicative functions in harmony",
+              "positive": "Expresses self easily, intelligent",
+              "negative": "Complacent, relies on intellect over intuition"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and mental/communicative functions in critical relationship",
+              "positive": "Crisis brings integration of thought and self",
+              "negative": "Feels misunderstood, mental strain"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and mental/communicative functions at polar extremes",
+              "positive": "Balance self and communication, sees both sides",
+              "negative": "Projection of ego onto others, arguments"
+            }
+          },
+          "venus": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with evaluative/relationship function",
+              "positive": "Attractive, values self, harmonious",
+              "negative": "Vanity, ego attached to relationships",
+              "transcendent": "Divine love, selfless appreciation"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for identity/ego to express values and relationship function",
+              "positive": "Opportunities for love and self-expression",
+              "negative": "Uses charm to manipulate"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function in conflict with evaluative/relationship function",
+              "positive": "Develops self-worth, learns to relate",
+              "negative": "Ego conflicts with relationships, vanity",
+              "transcendent": "Balanced self-love, universal love"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and evaluative/relationship functions in harmony",
+              "positive": "Attractive, values self, loves easily",
+              "negative": "Self-indulgent, expects admiration"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and evaluative/relationship functions in critical relationship",
+              "positive": "Crisis brings integration of self and values",
+              "negative": "Feels unlovable, values disconnected from self"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and evaluative/relationship functions at polar extremes",
+              "positive": "Balance self and other, healthy relationships",
+              "negative": "Projection of self-worth onto others, relationship conflicts"
+            }
+          },
+          "mars": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with desire/action function",
+              "positive": "Assertive, energetic, self-motivated",
+              "negative": "Aggressive, ego-driven actions",
+              "transcendent": "Spiritual warrior, will aligned with soul"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities to express identity/ego through action and desire",
+              "positive": "Opportunities for assertive self-expression",
+              "negative": "Impulsive, acts without thought"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function in conflict with desire/action function",
+              "positive": "Develops courage, learns to assert",
+              "negative": "Ego conflicts with actions, anger issues",
+              "transcendent": "Will aligned with higher purpose"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and desire/action functions in harmony",
+              "positive": "Confident, energetic, effective action",
+              "negative": "Reckless, ego-driven aggression"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and desire/action functions in critical relationship",
+              "positive": "Crisis brings integration of will and self",
+              "negative": "Acts against own interests, frustrated"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and desire/action functions at polar extremes",
+              "positive": "Balance self-assertion and cooperation",
+              "negative": "Conflict with others over identity, projection of anger"
+            }
+          },
+          "jupiter": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with expansion, beneficence, understanding",
+              "positive": "Optimistic, generous, confident",
+              "negative": "Arrogant, overconfident, excessive",
+              "transcendent": "Wisdom, philosophical self"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for identity/ego to expand and benefit",
+              "positive": "Opportunities for growth and success",
+              "negative": "Takes too many risks, overextends"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function challenged by expansion and beneficence",
+              "positive": "Growth through challenge, develops optimism",
+              "negative": "Ego inflation, overreach, disappointment",
+              "transcendent": "Humble wisdom, true generosity"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and expansive/understanding functions in harmony",
+              "positive": "Lucky, confident, expansive",
+              "negative": "Complacent, expects luck, overindulges"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and expansive/understanding functions in critical relationship",
+              "positive": "Crisis brings integration of self and meaning",
+              "negative": "Feels undeserving, struggles with meaning"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and expansive/understanding functions at polar extremes",
+              "positive": "Balance self and expansion, healthy optimism",
+              "negative": "Projection of grandiosity, others' beliefs conflict"
+            }
+          },
+          "saturn": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with limitation, structure, discipline",
+              "positive": "Disciplined, responsible, mature",
+              "negative": "Insecure, repressed, overly serious",
+              "transcendent": "Mastery, self-discipline for higher purpose"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for identity/ego to develop structure and discipline",
+              "positive": "Opportunities for maturity and responsibility",
+              "negative": "Avoids responsibility, fears failure"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function in conflict with limitation, structure, discipline",
+              "positive": "Develops discipline, overcomes obstacles",
+              "negative": "Self-doubt, fear of authority, delays",
+              "transcendent": "True authority, spiritual maturity"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and structuring/disciplining functions in harmony",
+              "positive": "Responsible, disciplined, achieves goals",
+              "negative": "Rigid, overly conventional, emotionally repressed"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and structuring/disciplining functions in critical relationship",
+              "positive": "Crisis brings integration of self and responsibility",
+              "negative": "Struggles with authority, feels inadequate"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and structuring/disciplining functions at polar extremes",
+              "positive": "Balance self and responsibility, healthy boundaries",
+              "negative": "Projects authority onto others, feels controlled"
+            }
+          },
+          "uranus": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with change and transformation through revelation",
+              "positive": "Independent, original, open to change",
+              "negative": "Rebellious, erratic, unstable self-image",
+              "transcendent": "Awakened self, channel for higher truth"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for identity/ego to experience change and revelation",
+              "positive": "Opportunities for independence and growth",
+              "negative": "Resists change, clings to stability"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function challenged by change and transformation through revelation",
+              "positive": "Develops individuality, breaks free",
+              "negative": "Identity crisis, rebellion, instability",
+              "transcendent": "Liberated self, unique expression"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and change/transformation through revelation in harmony",
+              "positive": "Comfortable with change, unique self-expression",
+              "negative": "Eccentric, uses change to avoid commitment"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and change/transformation through revelation in critical relationship",
+              "positive": "Crisis brings integration of individuality",
+              "negative": "Resists authentic self, unpredictable"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and change/transformation through revelation at polar extremes",
+              "positive": "Balance self and freedom, progressive relationships",
+              "negative": "Conflict between self and freedom, rebellion against others"
+            }
+          },
+          "neptune": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with transformation through transcendence",
+              "positive": "Compassionate, creative, spiritually attuned",
+              "negative": "Confused identity, escapism, self-deception",
+              "transcendent": "Divine self, unconditional love"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for identity/ego to experience transcendence and compassion",
+              "positive": "Opportunities for spiritual growth, creativity",
+              "negative": "Escapes into fantasy, avoids reality"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function challenged by transformation through transcendence",
+              "positive": "Develops compassion, spiritual seeking",
+              "negative": "Identity confusion, victimization, addiction",
+              "transcendent": "Selflessness, union with divine"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and transcendent/compassionate functions in harmony",
+              "positive": "Artistic, compassionate, spiritually connected",
+              "negative": "Delusional, avoids reality, self-sacrificing"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and transcendent/compassionate functions in critical relationship",
+              "positive": "Crisis brings integration of self and compassion",
+              "negative": "Identity dissolution, unrealistic ideals"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and transcendent/compassionate functions at polar extremes",
+              "positive": "Balance self and transcendence, healthy spirituality",
+              "negative": "Projects ideals onto others, self-sacrifice without boundaries"
+            }
+          },
+          "pluto": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with power and transformation through crisis",
+              "positive": "Powerful, transformative, regenerates self",
+              "negative": "Obsessive, controlling, self-destructive",
+              "transcendent": "Aligned with source power, authentic self"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for identity/ego to experience transformation and power",
+              "positive": "Opportunities for deep change, empowerment",
+              "negative": "Resists change, power struggles"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function challenged by power and transformation through crisis",
+              "positive": "Develops inner power, transforms self",
+              "negative": "Power struggles, identity crisis, obsession",
+              "transcendent": "Death of ego, rebirth into true self"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego and transformative/power functions in harmony",
+              "positive": "Intense, transformative, magnetic",
+              "negative": "Manipulative, power-hungry, obsessive"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego and transformative/power functions in critical relationship",
+              "positive": "Crisis brings integration of power and self",
+              "negative": "Avoids personal power, feels victimized"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego and transformative/power functions at polar extremes",
+              "positive": "Balance self and transformation, healthy power",
+              "negative": "Projects power onto others, attracts power struggles"
+            }
+          },
+          "moon_nodes": {
+            "north_node_conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with sense of destiny",
+              "positive": "Ego aligned with destiny, purposeful",
+              "negative": "Ego attached to lower destiny, fears higher calling"
+            },
+            "north_node_sextile": {
+              "core_dynamic": "Identity/ego function provides opportunities to pursue destiny",
+              "positive": "Opportunities for self-expression aligned with destiny"
+            },
+            "north_node_trine": {
+              "core_dynamic": "Identity/ego function in harmony with pursuit of destiny",
+              "positive": "Ego supports destiny, natural alignment"
+            },
+            "north_node_quincunx": {
+              "core_dynamic": "Identity/ego function and pursuit of destiny in critical relationship",
+              "positive": "Crisis brings integration of ego and destiny"
+            },
+            "south_node_conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with predispositions and innate qualities",
+              "positive": "Ego aligned with innate gifts",
+              "negative": "Ego attached to past patterns"
+            },
+            "south_node_sextile": {
+              "core_dynamic": "Identity/ego function provides opportunities to develop innate qualities",
+              "positive": "Opportunities to build on past-life strengths"
+            },
+            "south_node_trine": {
+              "core_dynamic": "Identity/ego function in harmony with innate qualities",
+              "positive": "Easily expresses past-life gifts"
+            },
+            "south_node_quincunx": {
+              "core_dynamic": "Identity/ego function and innate qualities in critical relationship",
+              "positive": "Crisis brings integration of past gifts"
+            },
+            "nodes_square": {
+              "core_dynamic": "Sense of destiny and predispositions/innate qualities are both challenged by identity/ego function",
+              "positive": "Ego growth through destiny challenges"
+            }
+          },
+          "part_of_fortune": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with good fortune",
+              "positive": "Self-confidence brings luck",
+              "negative": "Ego attached to fortune, fears loss"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for identity/ego to experience good fortune",
+              "positive": "Opportunities for success through self-expression"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function challenged by prospect of good fortune",
+              "positive": "Develops self-worth through challenges"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego function in harmony with experience of good fortune",
+              "positive": "Naturally lucky, confident"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego function and sense of good fortune in critical relationship",
+              "positive": "Crisis brings integration of self and fortune"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego function and sense of good fortune at polar extremes",
+              "positive": "Balance self and fortune, shared success"
+            }
+          },
+          "ascendant": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function expressed through persona",
+              "positive": "Authentic self-presentation",
+              "negative": "Ego dominates persona, self-centered"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities to project identity/ego through persona",
+              "positive": "Opportunities for authentic expression"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function challenged in projecting persona",
+              "positive": "Develops authentic self-expression",
+              "negative": "Ego conflicts with how others see you"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego function harmoniously expressed through persona",
+              "positive": "Projects self confidently, authentic"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego function and persona in critical relationship",
+              "positive": "Crisis brings integration of self and image"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego function oriented toward others",
+              "positive": "Balances self and others in relationships"
+            }
+          },
+          "midheaven": {
+            "conjunction": {
+              "core_dynamic": "Identity/ego function closely identified with ego/super-ego complex",
+              "positive": "Ego aligned with career, ambitious",
+              "negative": "Ego attached to status, workaholic"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for identity/ego to advance through career",
+              "positive": "Opportunities for career success through self-expression"
+            },
+            "square": {
+              "core_dynamic": "Identity/ego function challenged by ego/super-ego complex",
+              "positive": "Develops career through self-development",
+              "negative": "Conflict between self and career, identity tied to status"
+            },
+            "trine": {
+              "core_dynamic": "Identity/ego function in harmony with ego/super-ego complex",
+              "positive": "Career supports self-expression, successful"
+            },
+            "quincunx": {
+              "core_dynamic": "Identity/ego function and ego/super-ego complex in critical relationship",
+              "positive": "Crisis brings integration of self and career"
+            },
+            "opposition": {
+              "core_dynamic": "Identity/ego function oriented toward rootedness",
+              "positive": "Balance home and career, grounded identity"
+            }
+          }
+        },
+        "moon": {
+          "mercury": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with mental/communicative function",
+              "positive": "Understands emotions, communicates feelings well",
+              "negative": "Emotions cloud thinking, over-analytical of feelings",
+              "transcendent": "Both functions serve spirit, integrated wisdom"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for positive interaction between emotional/subconscious and mental/communicative functions",
+              "positive": "Opportunities to understand emotions, communicate feelings",
+              "negative": "Over-analyzes emotions, blurts feelings"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function in conflict with mental/communicative function",
+              "positive": "Develops emotional intelligence",
+              "negative": "Head vs heart conflict, communication problems",
+              "transcendent": "Transcends both, clarity and devotion"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious and mental/communicative functions in harmony",
+              "positive": "Thinks and feels in harmony, communicates feelings well",
+              "negative": "Indulges in excessive talk or analysis"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious and mental/communicative functions in critical relationship",
+              "positive": "Crisis brings integration",
+              "negative": "Confused communication, emotional contradictions"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious and mental/communicative functions at polar extremes",
+              "positive": "Balance intellect and emotion",
+              "negative": "Internal conflict, confusion, projects one side",
+              "transcendent": "Both as tools of soul, higher perspective"
+            }
+          },
+          "venus": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with evaluative/relationship function",
+              "positive": "Harmonious emotional life, nurturing relationships",
+              "negative": "Overly attached, bound by conditioning",
+              "transcendent": "Emotional balance, universal love"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for positive interaction between emotional/subconscious and evaluative/relationship functions",
+              "positive": "Emotional harmony in relationships",
+              "negative": "Emotional problems affect relationships"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function in conflict with evaluative/relationship function",
+              "positive": "Develops emotional independence",
+              "negative": "Family vs partner conflict, emotional guilt",
+              "transcendent": "Detached love, compassion without possession"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious and evaluative/relationship functions in harmony",
+              "positive": "Emotional balance, harmonious relationships",
+              "negative": "Uses relationships to avoid emotional work"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious and evaluative/relationship functions in critical relationship",
+              "positive": "Crisis brings integration",
+              "negative": "Values disconnected from emotions"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious and evaluative/relationship functions at polar extremes",
+              "positive": "Balance personal and relational needs",
+              "negative": "Torn between family and partner, emotional conflict"
+            }
+          },
+          "mars": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with desire/action function",
+              "positive": "Emotionally passionate, motivated, intuitive action",
+              "negative": "Emotionally reactive, moody, aggressive",
+              "transcendent": "Devotion, courageous sensitivity"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for positive interaction between emotional/subconscious and desire/action functions",
+              "positive": "Motivation from emotions, passionate action",
+              "negative": "Negative emotions drive actions"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function in conflict with desire/action function",
+              "positive": "Develops emotional control",
+              "negative": "Guilt over desires, frustration, anger",
+              "transcendent": "Spiritual warrior, right action"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious and desire/action functions in harmony",
+              "positive": "Emotionally motivated, passionate, effective",
+              "negative": "Slave to passions, undisciplined"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious function in critical relationship with desire/action function",
+              "positive": "Crisis brings integration",
+              "negative": "Actions disconnected from feelings"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious and desire/action functions at polar extremes",
+              "positive": "Balance feeling and action",
+              "negative": "Inner conflict, guilt over actions"
+            }
+          },
+          "jupiter": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with expansion, beneficence and understanding",
+              "positive": "Emotionally optimistic, generous, expansive feelings",
+              "negative": "Exaggerated emotions, emotional extravagance",
+              "transcendent": "Emotional wisdom, universal love"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities to derive benefit from emotional/subconscious function",
+              "positive": "Emotional growth opportunities",
+              "negative": "Emotional manipulation, shallow feelings"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function challenged by expansion and beneficence",
+              "positive": "Emotional growth through challenge",
+              "negative": "Emotional excess, unrealistic optimism",
+              "transcendent": "Emotional balance, true optimism"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious function in harmony with expansion and beneficence",
+              "positive": "Naturally optimistic, emotionally expansive",
+              "negative": "Complacent, expects good feelings"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious function in critical relationship with functions of expansion and understanding",
+              "positive": "Crisis brings integration",
+              "negative": "Optimism disconnected from reality"
+            },
+            "opposition": {
+              "core_dynamic": "Emotions and conditioned behavior and expansive/understanding function at polar extremes",
+              "positive": "Balance personal and expansive",
+              "negative": "Conflict between comfort and growth"
+            }
+          },
+          "saturn": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with limitation/structure/discipline",
+              "positive": "Emotionally disciplined, responsible, stable",
+              "negative": "Emotionally cold, insecure, depressed",
+              "transcendent": "Emotional mastery, compassionate strength"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities to limit/structure/discipline emotional/subconscious function",
+              "positive": "Opportunities for emotional discipline",
+              "negative": "Uses control to manipulate"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function conflicts with limiting/structuring/disciplining function",
+              "positive": "Develops emotional strength",
+              "negative": "Emotionally repressed, guilt, depression",
+              "transcendent": "Higher law, emotional purification"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious function in harmony with discipline/structure/limitation",
+              "positive": "Emotionally disciplined, stable, responsible",
+              "negative": "Emotionally distant, repressed"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious function and discipline/structure/limitation in critical relationship",
+              "positive": "Crisis brings integration",
+              "negative": "Swings between extremes"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious and discipline/structure/limitation functions at polar extremes",
+              "positive": "Balance emotion and discipline",
+              "negative": "Emotion vs reason conflict, guilt"
+            }
+          },
+          "uranus": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with change and transformation through revelation",
+              "positive": "Emotionally independent, intuitive, open to change",
+              "negative": "Emotionally unstable, erratic, detached",
+              "transcendent": "Emotional freedom, higher intuition"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for change and transformation through revelation with respect to emotional/subconscious function",
+              "positive": "Opportunities for emotional growth through change",
+              "negative": "Erratic emotions, unstable"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function challenged by change and transformation through revelation",
+              "positive": "Quest for emotional individuation",
+              "negative": "Fear of change, emotional outbursts",
+              "transcendent": "Emotional freedom, transformed feelings"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious function in harmony with change/transformation through revelation",
+              "positive": "Comfortable with emotional change, intuitive",
+              "negative": "Uses change to avoid emotional depth"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious function and change and transformation through revelation in critical relationship",
+              "positive": "Crisis brings integration",
+              "negative": "Resists change, emotional rigidity"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious function and change and transformation through revelation at polar extremes",
+              "positive": "Balance emotion and change",
+              "negative": "Torn between security and freedom"
+            }
+          },
+          "neptune": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with transformation through transcendence",
+              "positive": "Emotionally sensitive, compassionate, intuitive",
+              "negative": "Emotionally confused, escapist, self-destructive",
+              "transcendent": "Divine love, emotional transcendence"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for integration of basic and finer emotions, particularly through transformation through transcendence",
+              "positive": "Opportunities for emotional refinement",
+              "negative": "Emotional confusion, escapism"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function challenged by transformation through transcendence",
+              "positive": "Spiritual longing, emotional depth",
+              "negative": "Emotional chaos, addiction, victimization",
+              "transcendent": "Compassion, transcendence"
+            },
+            "trine": {
+              "core_dynamic": "Basic and finer emotions/subconsciousness influences in harmony",
+              "positive": "Emotionally intuitive, compassionate, artistic",
+              "negative": "Emotional escapism, self-destructive"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious function and function of transformation through transcendence in critical relationship",
+              "positive": "Crisis brings integration",
+              "negative": "Emotional confusion, refuses spiritual growth"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious function and function of transformation through transcendence at polar extremes",
+              "positive": "Balance personal and transcendent emotion",
+              "negative": "Conflict between attachment and transcendence"
+            }
+          },
+          "pluto": {
+            "conjunction": {
+              "core_dynamic": "Emotional/conditioning function closely identified with power and transformation through crisis",
+              "positive": "Emotionally powerful, intuitive, transformative",
+              "negative": "Emotionally obsessive, controlling, destructive",
+              "transcendent": "Emotional union with Source"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for transformation of emotional/subconscious function, particularly through crisis",
+              "positive": "Opportunities for emotional transformation",
+              "negative": "Uses emotion to manipulate"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function challenged by power and transformation through crisis",
+              "positive": "Emotional strength through crisis",
+              "negative": "Power struggles, emotional abuse",
+              "transcendent": "Emotional truth, inner power"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious function in harmony with transformative forces",
+              "positive": "Emotionally intense, transformative, powerful",
+              "negative": "Emotionally obsessive, controlling"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious function and function of transformation through crisis in critical relationship",
+              "positive": "Crisis brings integration",
+              "negative": "Avoids emotional truth, repeats patterns"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious function and function of transformation through crisis at polar extremes",
+              "positive": "Balance emotion and power",
+              "negative": "Emotional turmoil, power struggles"
+            }
+          },
+          "moon_nodes": {
+            "north_node_conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with sense of destiny",
+              "positive": "Emotionally drawn to destiny, intuitive about purpose",
+              "negative": "Emotional attachment to lower destiny, fears higher calling"
+            },
+            "north_node_sextile": {
+              "core_dynamic": "Emotional/subconscious function provides opportunities to pursue destiny",
+              "positive": "Emotional opportunities for growth",
+              "negative": "Avoids emotional challenges of destiny"
+            },
+            "north_node_trine": {
+              "core_dynamic": "Emotional/subconscious function in harmony with pursuit of destiny",
+              "positive": "Emotionally aligned with destiny",
+              "negative": "Complacent, ignores destiny"
+            },
+            "north_node_quincunx": {
+              "core_dynamic": "Emotional/subconscious functions and pursuit of destiny in critical relationship",
+              "positive": "Crisis brings emotional alignment with destiny"
+            },
+            "south_node_conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with predispositions and innate qualities",
+              "positive": "Emotionally connected to innate gifts",
+              "negative": "Emotionally attached to negative patterns"
+            },
+            "south_node_sextile": {
+              "core_dynamic": "Emotional/subconscious function provides opportunities to follow predispositions and develop innate qualities",
+              "positive": "Emotional opportunities to develop gifts"
+            },
+            "south_node_trine": {
+              "core_dynamic": "Emotional/subconscious function in harmony with predispositions and innate qualities",
+              "positive": "Emotionally aligned with innate gifts"
+            },
+            "south_node_quincunx": {
+              "core_dynamic": "Emotional/subconscious functions and predispositions/innate qualities in critical relationship",
+              "positive": "Crisis brings emotional integration of gifts"
+            },
+            "nodes_square": {
+              "core_dynamic": "Sense of destiny and predispositions/innate qualities are both challenged by emotional/subconscious function",
+              "positive": "Emotional growth through challenge"
+            }
+          },
+          "part_of_fortune": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with good fortune",
+              "positive": "Emotionally connected to fortune, feels lucky",
+              "negative": "Emotionally attached to fortune, fears loss"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities to experience good fortune through emotional/subconscious function",
+              "positive": "Emotional opportunities for fortune"
+            },
+            "square": {
+              "core_dynamic": "Subconscious/emotional function challenged by prospect of good fortune",
+              "positive": "Emotional growth through fortune challenges"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious function in harmony with experience of good fortune",
+              "positive": "Emotionally enjoys fortune"
+            },
+            "quincunx": {
+              "core_dynamic": "Subconscious/emotional function in critical relationship with experience of good fortune",
+              "positive": "Crisis brings emotional appreciation of fortune"
+            },
+            "opposition": {
+              "core_dynamic": "Subconscious/emotional function and sense of good fortune at polar extremes",
+              "positive": "Balance emotion and fortune"
+            }
+          },
+          "ascendant": {
+            "conjunction": {
+              "core_dynamic": "Projection of emotions/integration of the subconscious",
+              "positive": "Projects emotional warmth, integrated",
+              "negative": "Emotionally defensive, withdrawn"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities to integrate/project emotional/subconscious function",
+              "positive": "Emotional expression opportunities"
+            },
+            "square": {
+              "core_dynamic": "Challenged to integrate and project emotional/subconscious function",
+              "positive": "Emotional growth through expression challenges"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious function harmoniously projected and integrated",
+              "positive": "Projects emotional warmth easily"
+            },
+            "quincunx": {
+              "core_dynamic": "Persona and psychological integration in critical relationship with emotional/subconscious function",
+              "positive": "Crisis brings emotional authenticity"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious orientation toward other",
+              "positive": "Emotionally connected in relationships"
+            }
+          },
+          "midheaven": {
+            "conjunction": {
+              "core_dynamic": "Emotional/subconscious function closely identified with ego/super-ego complex",
+              "positive": "Emotionally invested in success",
+              "negative": "Emotionally insecure about achievement"
+            },
+            "sextile": {
+              "core_dynamic": "Opportunities for emotional/subconscious function to assist ego/super-ego complex",
+              "positive": "Emotional support for success"
+            },
+            "square": {
+              "core_dynamic": "Emotional/subconscious function challenged by ego/super-ego complex",
+              "positive": "Emotional growth through success challenges"
+            },
+            "trine": {
+              "core_dynamic": "Emotional/subconscious function in harmony with ego/super-ego complex",
+              "positive": "Emotionally supports success"
+            },
+            "quincunx": {
+              "core_dynamic": "Emotional/subconscious function and ego/super-ego complex in critical relationship",
+              "positive": "Crisis brings emotional alignment with goals"
+            },
+            "opposition": {
+              "core_dynamic": "Emotional/subconscious orientation toward rootedness",
+              "positive": "Emotionally grounded"
+            }
+          }
+        }
+      },
+      "note": "For brevity, only Sun and Moon aspects are fully expanded in this snapshot. The framework is designed to include all planet–planet, planet–node, and planet–angle combinations following the same schema. Additional planets (Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, etc.) can be added with identical structure."
+    },
+    "magi_astrology": { ... },
+    "synastry_fate": { ... },
+    "composite_fate": { ... },
+    "transit_fate": { ... },
+    "progression_fate": { ... },
+    "integrated_timing": { ... },
+    "house_systems": [ ... ],
+    "essential_dignities": { ... },
+    "chart_analysis": { ... },
+    "karma_past_life": { ... },
+    "fate_synthesis_protocols": { ... },
+    "dispositors_and_rulership": { ... },
+    "chart_ruler": { ... },
+    "dominant_planet": { ... },
+    "singleton": { ... },
+    "eclipse_saros_series": { ... },
+    "primary_directions": { ... },
+    "astro_cartography": { ... },
+    "harmonic_charts_destiny": { ... },
+    "fate_equation_method": { ... },
+    "biological_timing_correlations": { ... },
+    "quantum_fate_models": { ... },
+    "ai_fate_recognition": { ... },
+    "case_studies": [ ... ],
+    "vedic_correspondences": { ... },
+    "chinese_correspondences": { ... },
+    "mayan_correspondences": { ... },
+    "mathematical_formulas": { ... },
+    "final_philosophical_treatise": { ... }
+  }
+}

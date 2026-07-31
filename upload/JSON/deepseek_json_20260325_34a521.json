@@ -1,0 +1,291 @@
+{
+  "master_astrology_system": {
+    "version": "1.0",
+    "description": "Unified framework combining Professional Delineation Workflow (PDW), Chart Dominance Algorithm Framework (CDAF), Unified Astrology Interpretation Architecture (UAIA), and the enriched JSON data schema for relationship astrology.",
+    "delineation_framework": {
+      "name": "Professional Delineation Workflow (PDW)",
+      "phases": [
+        {
+          "phase": 1,
+          "title": "Chart Orientation (Macro Diagnosis)",
+          "steps": [
+            "Verify chart reliability (birth time accuracy, timezone, house system, zodiac system, Ascendant sensitivity)",
+            "Determine chart sect (diurnal/nocturnal)",
+            "Scan global distribution: element balance, modality balance, hemisphere dominance",
+            "Recognize chart pattern (bowl, bucket, locomotive, splash, seesaw, bundle)"
+          ],
+          "purpose": "Establish baseline temperamental topology before detailed analysis."
+        },
+        {
+          "phase": 2,
+          "title": "Chart Power Hierarchy",
+          "steps": [
+            "Identify angular planets (houses 1,4,7,10) — they are most influential",
+            "Analyze chart ruler (Ascendant's dispositor) and its condition",
+            "Assess essential dignity (domicile, exaltation, detriment, fall)",
+            "Assess accidental dignity (angularity, speed, retrograde, combustion, cazimi)",
+            "Trace dispositor chains to find final dispositor(s)"
+          ],
+          "purpose": "Determine which planets govern the chart's expression."
+        },
+        {
+          "phase": 3,
+          "title": "Identity Core Analysis",
+          "steps": [
+            "Interpret Ascendant: sign, ruler, planets in 1st, aspects to Ascendant",
+            "Interpret Sun: house, sign, aspects, sect condition",
+            "Interpret Moon: house, sign, aspects, emotional patterns"
+          ],
+          "purpose": "Form the psychological root system."
+        },
+        {
+          "phase": 4,
+          "title": "Personal Function Analysis",
+          "steps": [
+            "Mercury: thinking style, perception bias, learning pattern",
+            "Venus: relationship style, values, attraction pattern",
+            "Mars: drive, conflict expression, energy deployment"
+          ],
+          "purpose": "Understand how the person engages with the world."
+        },
+        {
+          "phase": 5,
+          "title": "Structural Aspect Analysis",
+          "steps": [
+            "List major aspects (conjunction, opposition, square, trine, sextile) with tight orbs",
+            "Identify dominant configurations (T‑square, Grand Trine, Grand Cross, Yod, Kite, Mystic Rectangle)",
+            "Note planet clusters (within 30–40°)"
+          ],
+          "purpose": "Map dynamic tension and flow patterns."
+        },
+        {
+          "phase": 6,
+          "title": "House Emphasis Analysis",
+          "steps": [
+            "Count planets per house",
+            "Assess strength of house rulers",
+            "Note angular house activity",
+            "Determine dominant life areas (e.g., 10th house = career focus)"
+          ],
+          "purpose": "Identify where life energy concentrates."
+        },
+        {
+          "phase": 7,
+          "title": "Outer Planet & Generational Context",
+          "steps": [
+            "Evaluate Uranus: innovation, disruption",
+            "Evaluate Neptune: transcendence, illusion",
+            "Evaluate Pluto: transformation, power",
+            "Assess personalization: angularity, conjunction to personal planets, strong aspects"
+          ],
+          "purpose": "Add collective archetypal context."
+        },
+        {
+          "phase": 8,
+          "title": "Shadow and Evolutionary Material",
+          "steps": [
+            "Examine Saturn aspects: where maturity is tested",
+            "Examine Pluto contacts: power dynamics, regeneration",
+            "Examine Lilith placements: taboo, raw instinct",
+            "Check 8th house concentration: psychological depth"
+          ],
+          "purpose": "Locate areas requiring psychological integration."
+        },
+        {
+          "phase": 9,
+          "title": "Karmic and Developmental Indicators",
+          "steps": [
+            "North Node: growth direction",
+            "Saturn: maturation path",
+            "10th house: public purpose",
+            "Jupiter: expansion themes"
+          ],
+          "purpose": "Map soul evolution and life lessons."
+        },
+        {
+          "phase": 10,
+          "title": "Symbolic Synthesis",
+          "steps": [
+            "Apply the Three-Signal Rule: a theme must appear in at least three independent chart factors",
+            "Integrate findings from all previous phases into coherent archetypal themes"
+          ],
+          "purpose": "Distill dominant life narratives."
+        },
+        {
+          "phase": 11,
+          "title": "Narrative Construction",
+          "steps": [
+            "Organize findings into: chart overview, personality core, psychological dynamics, relationship style, talents, challenges, life direction, growth work"
+          ],
+          "purpose": "Produce a structured, readable interpretation."
+        },
+        {
+          "phase": 12,
+          "title": "Timing Integration",
+          "steps": [
+            "Apply transits, secondary progressions, solar arcs, annual profections, zodiacal releasing",
+            "Identify when natal potentials activate"
+          ],
+          "purpose": "Add temporal dimension to static chart."
+        }
+      ],
+      "expert_insights": {
+        "signal_filtering": "A chart may contain 300+ possible interpretations, but only 10–15 themes truly dominate.",
+        "hierarchical_reading": "Always start with chart structure, then dominant planets, then identity core, then details."
+      }
+    },
+    "chart_dominance_algorithm": {
+      "name": "Chart Dominance Algorithm Framework (CDAF)",
+      "input_layer": {
+        "description": "Extract raw data for each planet: position, aspect network, house, essential/accidental dignity, angularity, speed, retrograde, sect, combustion, aspect density, dispositor chain, configuration participation."
+      },
+      "weighted_scoring_matrix": {
+        "weights": {
+          "angularity": 2.0,
+          "essential_dignity": 1.5,
+          "sect_coherence": 1.2,
+          "aspect_density": 1.2,
+          "dispositor_chain_length": 1.3,
+          "configuration_participation": 1.4,
+          "speed_retrograde": 1.1,
+          "benefic_malefic_modulation": 0.5,
+          "combustion_cazimi_modulation": 0.4
+        },
+        "base_formula": "Power_planet = Σ(factor_i × weight_i)",
+        "normalization": "Normalized_power = Power_planet / ΣPower_all"
+      },
+      "archetypal_authority_calculation": {
+        "steps": [
+          "Identify governing triad (planets in top 25% of normalized power)",
+          "Synthesize archetypal fusion from the triad (e.g., Sun‑Mars‑Pluto = Warrior‑Transformer)",
+          "Trace power flow network: final dispositors accumulate weight from subordinates",
+          "Cross-validate with PDW phases 3–9 (identity, outer planets, shadow, karmic material)",
+          "Apply Three-Signal Rule: only archetypes appearing repeatedly gain narrative dominance"
+        ]
+      },
+      "output": {
+        "final_dispositor": "planet",
+        "chart_ruler": "planet",
+        "angular_dominants": ["planet1", "planet2"],
+        "governing_triad": ["planet1", "planet2", "planet3"],
+        "archetypal_signature": "e.g., Strategist-Transformer",
+        "normalized_power_distribution": {"planet1": 0.32, "planet2": 0.27, "planet3": 0.18}
+      }
+    },
+    "unified_interpretation_architecture": {
+      "name": "Unified Astrology Interpretation Architecture (UAIA)",
+      "design_laws": [
+        "Hierarchical Primacy Law: All interpretive signals flow from chart structure (angles, sect, pattern) before personal planets.",
+        "Signal Recurrence Law: Only repeating symbols across three or more categories gain narrative dominance.",
+        "Energetic Flow Law: Rulership and dispositorship create power circuits guiding life themes.",
+        "Shadow Polarity Law: Every dominant planetary pattern contains its antithetical developmental polarity."
+      ],
+      "layers": {
+        "structural_root": "Chart orientation (reliability, sect, distribution, pattern)",
+        "planetary_authority_matrix": "CDAF results with inheritance and networks",
+        "identity_core_fusion": "Ascendant, Sun, Moon with synergy metrics",
+        "aspect_network": "Dynamic tension grids and configuration clusters",
+        "house_emphasis_map": "Life area activation weighted by planet power",
+        "generational_overlay": "Uranus, Neptune, Pluto as transpersonal catalysts",
+        "shadow_evolutionary_axis": "North/South Node, Saturn, Pluto, Lilith as integration zones",
+        "symbolic_synthesis_engine": "Three-Signal Rule → dominant themes and archetypal signature",
+        "predictive_activation_layer": "Mapping transits/progressions to power nodes"
+      },
+      "output": {
+        "archetypal_command_signature": {
+          "primary_archetype": "e.g., Strategist-Transformer",
+          "elemental_bias": "Fire–Water balance",
+          "operational_mode": "fixed cardinal hybrid",
+          "shadow_polarity": "control vs. vulnerability",
+          "integration_path": "embodied leadership through surrender",
+          "evolutionary_tier": "Tier 3 – reconstructive consciousness"
+        }
+      }
+    },
+    "data_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "UnifiedRelationshipAstrologySchemaEnriched",
+      "type": "object",
+      "description": "Unified, weighted schema for relationship astrology: traditional, Magi (including Romantic Super Linkages and geometry), and Lilith.",
+      "properties": {
+        "meta": {
+          "type": "object",
+          "properties": {
+            "version": { "type": "string" },
+            "created_utc": { "type": "string", "format": "date-time" },
+            "house_system": { "type": "string" },
+            "zodiac_type": { "type": "string" },
+            "coordinate_system": { "type": "string" },
+            "source_software": { "type": "string" },
+            "notes": { "type": "string" }
+          }
+        },
+        "global_weighting": {
+          "type": "object",
+          "description": "Centralized default weights for planets, aspects, and geometry.",
+          "properties": {
+            "planet_priority": { "type": "object" },
+            "interaspect_weighting": { "type": "object" },
+            "romance_linkage_bonus": { "type": "object" },
+            "geometry_weighting": { "type": "object" },
+            "lilith_weighting": { "type": "object" }
+          }
+        },
+        "person_a": { "$ref": "#/$defs/PersonChartEnriched" },
+        "person_b": { "$ref": "#/$defs/PersonChartEnriched" },
+        "relationship": {
+          "type": "object",
+          "properties": {
+            "synastry": { "type": "object" },
+            "combined_geometry": { "type": "object" },
+            "forecasting": { "type": "object" },
+            "interpretation": { "type": "object" }
+          }
+        }
+      },
+      "$defs": {
+        "PersonChartEnriched": { "type": "object" },
+        "BaseChartEnriched": { "type": "object" },
+        "BodyEnriched": { "type": "object" },
+        "AspectEnriched": { "type": "object" },
+        "SynastryAspectEnriched": { "type": "object" },
+        "MagiInteraspectEnriched": { "type": "object" },
+        "SuperLinkageEnriched": { "type": "object" },
+        "GeometryFigureEnriched": { "type": "object" },
+        "DerivedChartEnriched": { "type": "object" },
+        "TransitEventEnriched": { "type": "object" },
+        "DeclinationBody": { "type": "object" },
+        "DeclinationAspectEnriched": { "type": "object" },
+        "House": { "type": "object" },
+        "EssentialDignity": { "type": "object" },
+        "AccidentalDignity": { "type": "object" },
+        "BirthData": { "type": "object" }
+      }
+    },
+    "system_architecture": {
+      "backend": {
+        "framework": "FastAPI",
+        "services": ["ephemeris_service", "chart_calculation_engine", "interpretation_engine", "ML_inference_service"],
+        "api_endpoints": ["/chart/generate", "/synastry/analyze", "/predict/daily", "/transit/alerts", "/midpoint/clusters"],
+        "realtime": "WebSockets for transit alerts"
+      },
+      "frontend": {
+        "framework": "React (Next.js)",
+        "features": ["interactive chart wheel", "aspect graph visualization", "probability timeline graphs", "relationship dashboard", "midpoint cluster visualization"],
+        "components": ["ChartWheel", "AspectGrid", "ProbabilityGraph", "SynastryPanel", "MidpointClusterMap"]
+      },
+      "infrastructure": {
+        "ml_training": "PyTorch + CUDA",
+        "deployment": "Docker + Kubernetes",
+        "database": "PostgreSQL + vector DB (FAISS)",
+        "cache": "Redis",
+        "monitoring": "Prometheus + Grafana"
+      },
+      "data_ingestion": {
+        "ephemeris": "NASA JPL DE440 + Swiss Ephemeris fallback",
+        "chart_data": "astro.com format, custom JSON",
+        "synthetic_generation": "rule-based chart generator"
+      }
+    }
+  }
+}

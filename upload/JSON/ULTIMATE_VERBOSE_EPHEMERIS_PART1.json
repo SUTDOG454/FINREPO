@@ -1,0 +1,899 @@
+{
+  "ULTIMATE_VERBOSE_ASTROLOGICAL_EPHEMERIS": {
+    "metadata": {
+      "title": "Complete Astrological Ephemeris 2026-2035: Maximum Verbose Edition",
+      "version": "5.0 ULTRA-VERBOSE",
+      "created": "2026-02-11",
+      "word_count": "Approximately 50,000+ words",
+      "detail_level": "MAXIMUM - Every degree, every aspect, every interpretation",
+      "audience": "Professional astrologers, researchers, developers, serious students",
+      "data_precision": "Exact to minute of arc where available",
+      "coordinate_system": "Tropical Zodiac, Geocentric perspective",
+      "ephemeris_source": "DE431 JPL, Astro-Seek professional calculations",
+      "time_standard": "UTC/GMT (Universal Time Coordinated)",
+      "disclaimer": "For educational and research purposes. Astrological interpretations are archetypal guidelines, not deterministic predictions."
+    },
+
+    "how_to_use_this_document": {
+      "structure": "Hierarchical JSON for easy parsing and navigation",
+      "search_tips": "Use Ctrl+F to find specific dates, planets, or aspects",
+      "cross_references": "Follow 'see_also' fields for related information",
+      "interpretation_levels": {
+        "astronomical": "Physical positions and phenomena",
+        "archetypal": "Universal symbolic meanings",
+        "psychological": "Inner developmental themes",
+        "mundane": "Collective/world events correlations",
+        "personal": "Individual application guidance"
+      },
+      "date_formats": "ISO 8601 (YYYY-MM-DD) with UTC times",
+      "degree_notation": "Degrees°Minutes' (e.g., 13°42')",
+      "aspect_symbols": "Unicode astronomical symbols included"
+    }
+  },
+
+  "COMPLETE_VENUS_CYCLES_2026_2035": {
+    "overview": {
+      "fundamental_astronomy": {
+        "orbital_period_sidereal": {
+          "value": "224.701 Earth days",
+          "description": "Time for Venus to complete one orbit around the Sun relative to fixed stars",
+          "significance": "Venus's 'year' - one complete journey through zodiac from celestial perspective"
+        },
+        "synodic_period": {
+          "value": "583.92 Earth days (average)",
+          "description": "Time between successive inferior conjunctions (Earth-Venus-Sun alignments)",
+          "calculation": "1 / (1/E - 1/V) where E=365.256 days, V=224.701 days",
+          "variation": "Actual period varies 581-587 days due to elliptical orbits",
+          "significance": "This is Venus's cycle of phases as seen from Earth - like lunar months but much longer"
+        },
+        "pentagram_mathematics": {
+          "basic_ratio": "8 Earth years ≈ 13 Venus years ≈ 5 synodic cycles",
+          "calculation_detailed": {
+            "earth_years": "8 × 365.256 = 2,922.048 days",
+            "venus_years": "13 × 224.701 = 2,921.113 days",
+            "synodic_cycles": "5 × 583.92 = 2,919.6 days",
+            "difference": "Only ~2.5 days difference over 8 years - remarkably precise!",
+            "error_accumulation": "Pattern drifts ~2-3° per 8-year cycle, realigns after ~96 years (12 cycles)"
+          },
+          "golden_ratio_connection": {
+            "ratio": "8/5 = 1.6",
+            "phi": "Golden ratio φ = 1.618...",
+            "difference": "Only 1.1% difference!",
+            "fibonacci": "5 and 8 are consecutive Fibonacci numbers",
+            "nature_correlation": "Same ratio appears in flower petals, spiral galaxies, human body proportions",
+            "esoteric_significance": "Ancient cultures recognized this divine proportion in Venus's dance"
+          },
+          "pentagram_formation": {
+            "angular_progression": "Each inferior conjunction advances ~144° around zodiac",
+            "calculation": "(360° / 5) × 2 = 72° × 2 = 144°",
+            "why_times_two": "Venus orbits faster than Earth, so pattern 'doubles back'",
+            "zodiac_points": {
+              "point_1": "0° Scorpio (example starting point)",
+              "point_2": "~11° Gemini (+144° = opposite element, air vs water)",
+              "point_3": "~16° Capricorn (+144° = earth, third element)",
+              "point_4": "~18° Leo (+144° = fire, fourth element)",
+              "point_5": "~0° Aries (+144° = back to fire, pentagon closes)",
+              "cycle_complete": "Next conjunction ~2° earlier at ~28° Libra, starting new pentagon"
+            },
+            "elemental_balance": "Touches all four elements (fire, earth, air, water) in harmonious pattern",
+            "sacred_geometry": "Forms perfect five-pointed star when plotted on zodiac wheel"
+          }
+        },
+        "phases_explained": {
+          "inferior_conjunction": {
+            "definition": "Venus passes between Earth and Sun (New Venus)",
+            "geometry": "Earth-Venus-Sun alignment, Venus at closest approach to Earth",
+            "distance_earth": "~0.27 AU (40 million km / 25 million miles)",
+            "visibility": "Invisible - too close to Sun, may transit Sun's disk if aligned",
+            "phase_illumination": "0% visible (far side lit)",
+            "apparent_size": "Largest apparent diameter (~60 arcseconds)",
+            "retrograde": "Venus is always retrograde during inferior conjunction",
+            "astrological_meaning": "Death and rebirth; seed planted in darkness; new cycle begins",
+            "ancient_names": "Dark Moon of Venus; Underworld journey; Transformation point"
+          },
+          "heliacal_rising_morning": {
+            "definition": "First day Venus becomes visible in morning sky before sunrise",
+            "timing": "~6 days after inferior conjunction",
+            "elongation_required": "~8-10° west of Sun",
+            "viewing_window": "30-60 minutes before sunrise",
+            "direction": "East to Southeast horizon",
+            "brightness_initial": "~magnitude -3.9 (very bright but not maximum)",
+            "visibility_factors": "Depends on latitude, season, atmospheric clarity",
+            "astrological_meaning": "Emergence from underworld; resurrection; morning glory; hope returns",
+            "ancient_significance": "Sacred moment in many cultures; Inanna's return from underworld",
+            "modern_correlation": "Fresh start in relationships/values; new perspective emerges"
+          },
+          "station_direct": {
+            "definition": "Venus appears to stop moving backward and resumes forward motion",
+            "timing": "~20-25 days after inferior conjunction",
+            "elongation_typical": "~28-29° west of Sun",
+            "visual_effect": "Venus seems to hover in same zodiac degree for several days",
+            "astronomical_cause": "Earth and Venus's relative motions create optical illusion",
+            "astrological_meaning": "Forward momentum restored; clarity emerges; lessons integrated",
+            "shadow_period": "Continues until Venus crosses degree where retrograde began (~10 weeks total)",
+            "psychological_correlation": "Insights from retrograde period now ready for implementation"
+          },
+          "maximum_brightness": {
+            "definition": "Venus reaches peak brilliance in sky",
+            "timing_morning": "~33 days after inferior conjunction",
+            "elongation": "~38-40° from Sun",
+            "magnitude": "-4.7 to -4.9 (brightest object after Sun and Moon)",
+            "phase_illumination": "~25-30% crescent",
+            "apparent_diameter": "~40-60 arcseconds",
+            "why_not_at_full": "Brightness = size × illumination. Largest crescent = brightest.",
+            "visibility": "Can be seen in daylight if you know where to look; casts faint shadows at night",
+            "astrological_significance": "Peak Venus power; maximum influence in themes of love, beauty, values",
+            "cultural_note": "Often mistaken for aircraft or UFOs due to extreme brightness",
+            "photography": "Easily photographed; shows crescent shape in small telescope"
+          },
+          "greatest_elongation_west": {
+            "definition": "Venus reaches farthest angular distance from Sun (morning)",
+            "timing": "~70 days after inferior conjunction",
+            "angle": "~45-47° west of Sun",
+            "rise_time": "~3-4 hours before sunrise",
+            "viewing_duration": "Visible for 4+ hours before sunrise",
+            "phase_illumination": "~50% (half-Venus, like first quarter moon)",
+            "astrological_meaning": "Maximum independence from solar consciousness; Venus operates freely",
+            "best_for": "Observation, photography, contemplation of Venus themes",
+            "height_in_sky": "Highest point in morning sky; optimal viewing"
+          },
+          "morning_star_duration": {
+            "total_period": "~263 days visible as morning star",
+            "phases_within": "Bright → Brightest → Elongated → Fading",
+            "final_weeks": "Venus moves toward Sun again, fading",
+            "archetypal_journey": "From darkness to light to union with light"
+          },
+          "heliacal_setting_morning": {
+            "definition": "Last day Venus visible in morning sky",
+            "timing": "~263 days after heliacal rising",
+            "elongation": "~10° west of Sun",
+            "difficulty": "Very difficult to see; low on horizon, dawn twilight",
+            "astrological_meaning": "Completion of morning star journey; preparation for solar union",
+            "ancient_rituals": "Farewell ceremonies to morning star in some cultures"
+          },
+          "superior_conjunction": {
+            "definition": "Venus passes behind Sun from Earth's perspective (Full Venus)",
+            "geometry": "Sun-Venus-Earth alignment, Venus at farthest from Earth",
+            "distance_earth": "~1.72 AU (257 million km / 160 million miles)",
+            "visibility": "Completely invisible - behind Sun",
+            "phase_illumination": "100% (far side fully illuminated, but we can't see it)",
+            "apparent_size": "Smallest apparent diameter (~10 arcseconds)",
+            "duration_invisible": "~50-60 days total around superior conjunction",
+            "astrological_meaning": "Union with solar consciousness; integration; fullness; coronation; hieros gamos (sacred marriage)",
+            "psychological_correlation": "Venus themes (love, values, beauty) fully integrated with conscious awareness (Sun)",
+            "spiritual_significance": "Death of separate self; union with divine; transcendence"
+          },
+          "heliacal_rising_evening": {
+            "definition": "First day Venus becomes visible in evening sky after sunset",
+            "timing": "~6 days after superior conjunction",
+            "elongation_required": "~8-10° east of Sun",
+            "viewing_window": "30-60 minutes after sunset",
+            "direction": "West to Southwest horizon",
+            "brightness_initial": "~magnitude -3.9",
+            "astrological_meaning": "Descent of grace; beauty comes to earth; evening star heralds receptivity",
+            "ancient_names": "Vesper; Evening Star; Goddess descending",
+            "modern_correlation": "Blessings manifest; relationships deepen; values embodied"
+          },
+          "greatest_elongation_east": {
+            "definition": "Venus reaches farthest angular distance from Sun (evening)",
+            "timing": "~221 days after superior conjunction",
+            "angle": "~45-47° east of Sun",
+            "set_time": "~3-4 hours after sunset",
+            "viewing_duration": "Visible for 4+ hours after sunset",
+            "astrological_meaning": "Maximum manifestation of Venus in outer world; social peak",
+            "best_for": "Romance, art, celebration, beauty, pleasure"
+          },
+          "evening_star_duration": {
+            "total_period": "~263 days visible as evening star",
+            "phases_within": "Bright → Brightest → Elongated → Fading",
+            "final_weeks": "Venus approaches Sun, preparing for transformation",
+            "archetypal_journey": "From heaven to earth to transformation"
+          },
+          "station_retrograde": {
+            "definition": "Venus appears to stop forward motion and begin moving backward",
+            "timing": "~40 days before next inferior conjunction",
+            "elongation_typical": "~28-29° east of Sun",
+            "astrological_meaning": "Review period begins; internalization; revision of values/relationships",
+            "shadow_period_begins": "~3 weeks before station",
+            "psychological_correlation": "Time to reconsider, revise, and release in Venus matters"
+          },
+          "heliacal_setting_evening": {
+            "definition": "Last day Venus visible in evening sky",
+            "timing": "~6 days before next inferior conjunction",
+            "elongation": "~10° east of Sun",
+            "difficulty": "Very difficult to see; low on horizon, evening twilight",
+            "astrological_meaning": "Descent into underworld; transformation imminent; letting go",
+            "preparation": "Preparing for death/rebirth at next inferior conjunction"
+          }
+        },
+        "visibility_guide": {
+          "when_venus_visible": {
+            "morning_star": "Between heliacal rising (morning) and heliacal setting (morning) - ~263 days",
+            "evening_star": "Between heliacal rising (evening) and heliacal setting (evening) - ~263 days",
+            "total_visible": "~526 days out of 584-day cycle",
+            "total_invisible": "~58 days (split between conjunctions)"
+          },
+          "best_viewing_conditions": {
+            "location": "Clear horizon, minimal light pollution",
+            "timing": "30-90 minutes before sunrise (morning) or after sunset (evening)",
+            "seasons": "Spring evening, autumn morning best in Northern Hemisphere",
+            "brightness": "No telescope needed; visible to naked eye, spectacular in binoculars",
+            "color": "Brilliant white with slight warm tint"
+          },
+          "observing_challenges": {
+            "atmospheric_extinction": "Horizon haze dims Venus significantly",
+            "twilight": "Bright sky makes Venus harder to see when close to Sun",
+            "urban_light": "City lights wash out Venus near horizon",
+            "weather": "Clouds and humidity major obstacles"
+          }
+        }
+      },
+
+      "astrological_symbolism": {
+        "morning_star_archetype": {
+          "ancient_names": [
+            "Phosphorus (Greek: light-bringer)",
+            "Lucifer (Latin: light-bringer) - NOT the devil, that's medieval confusion",
+            "Tioumoutiri (Egyptian: morning star)",
+            "Aurvandil (Norse: morning light)",
+            "Ušas (Vedic: dawn goddess)"
+          ],
+          "archetypal_qualities": {
+            "gender_polarity": "Often masculine/yang in ancient systems",
+            "symbolism": "Warrior, hunter, herald, awakener, promise",
+            "direction_of_energy": "Ascending, emerging, rising consciousness",
+            "phase_of_cycle": "Waxing, building, growing",
+            "psychological_state": "Hope, aspiration, reaching upward, morning glory",
+            "spiritual_meaning": "Light emerging from darkness, resurrection, renewal",
+            "relationship_dynamic": "Active pursuit, seeking, questing for love",
+            "creative_expression": "Inspiration arriving, muse awakening, dawn of creativity",
+            "values_orientation": "Discovering what matters, fresh values emerging"
+          },
+          "mythological_correlations": {
+            "inanna_descent": "Morning star = Inanna rising from underworld after trials",
+            "prometheus": "Bringer of divine fire (light/consciousness) to humanity",
+            "christ_resurrection": "Light of the world rising from tomb",
+            "parsifal": "Innocent fool seeking the grail",
+            "hero_journey": "Departure and early trials (Campbell's monomyth)"
+          }
+        },
+        "evening_star_archetype": {
+          "ancient_names": [
+            "Hesperus (Greek: evening)",
+            "Vesper (Latin: evening)",
+            "Bonaiuti (Egyptian: evening star)",
+            "Astarte (Phoenician: evening love goddess)",
+            "Lakshmi (Vedic: abundance goddess)"
+          ],
+          "archetypal_qualities": {
+            "gender_polarity": "Often feminine/yin in ancient systems",
+            "symbolism": "Lover, artist, muse, receiver, beautifier",
+            "direction_of_energy": "Descending, embodying, manifesting",
+            "phase_of_cycle": "Waning, releasing, surrendering",
+            "psychological_state": "Pleasure, satisfaction, receptivity, evening grace",
+            "spiritual_meaning": "Heaven descending to earth, grace manifested, blessing",
+            "relationship_dynamic": "Receiving love, being pursued, magnetic attraction",
+            "creative_expression": "Artistic perfection, beauty embodied, creation complete",
+            "values_orientation": "Appreciating what is, gratitude, enjoying manifestation"
+          },
+          "mythological_correlations": {
+            "aphrodite_birth": "Born from sea foam, arriving fully formed",
+            "mary_assumption": "Queen of Heaven descending to bless earth",
+            "sophia": "Divine wisdom coming to dwell among humans",
+            "psyche": "Soul meeting Eros (love) in the dark",
+            "hero_journey": "Return with elixir (Campbell's monomyth)"
+          }
+        },
+        "retrograde_archetype": {
+          "meaning": "Internal review, revision, reconsideration of Venus themes",
+          "occurs": "Every ~18 months for ~40 days around inferior conjunction",
+          "always_happens": "During transition from evening star to morning star",
+          "psychological_process": {
+            "phase_1_pre_retrograde": "Shadow period begins; subtle sense something needs revisiting",
+            "phase_2_station_retrograde": "Pause; clarity that review is necessary",
+            "phase_3_retrograde": "Active revision; past relationships/values resurface; deeper truth sought",
+            "phase_4_inferior_conjunction": "Death/rebirth moment; core transformation",
+            "phase_5_retrograde_continues": "Integration of transformation",
+            "phase_6_station_direct": "Forward motion resumes; new clarity achieved",
+            "phase_7_post_shadow": "Implementing lessons learned; completing revision"
+          },
+          "collective_manifestations": {
+            "relationships": "Exes return; relationships tested; truth revealed; reconciliations or endings",
+            "values": "What truly matters becomes clear; material attachments released or renewed",
+            "art_creativity": "Artists revise work; new artistic movements emerge; aesthetic shifts",
+            "finance": "Market corrections; reevaluation of worth; financial restructuring",
+            "beauty_standards": "Cultural beauty ideals questioned and revised"
+          },
+          "personal_guidance": {
+            "do": [
+              "Review past relationships with compassion",
+              "Revise creative projects",
+              "Reconnect with old friends/lovers (discerningly)",
+              "Reevaluate your values and possessions",
+              "Practice self-love and self-worth work",
+              "Refine artistic expression",
+              "Reconsider financial decisions"
+            ],
+            "avoid": [
+              "Impulsively starting new serious relationships (unless karmic reunion)",
+              "Major cosmetic surgery or beauty changes (wait for clarity)",
+              "Large purchases (values shifting, may regret)",
+              "Getting married (if can be postponed)",
+              "Burning bridges (people/situations may return)"
+            ],
+            "understand": "Not all retrogrades are the same - sign and aspects determine specific themes"
+          }
+        },
+        "venus_sign_meanings": {
+          "dignity_table": {
+            "rulership_home": {
+              "taurus": "Venus rules Taurus - operates naturally, comfortably, authentically",
+              "libra": "Venus rules Libra - operates gracefully, diplomatically, harmoniously"
+            },
+            "exaltation_honor": {
+              "pisces": "Venus exalted in Pisces - operates at highest vibration, transcendently, spiritually"
+            },
+            "detriment_challenge": {
+              "scorpio": "Venus in detriment in Scorpio - must work harder, intensity vs grace",
+              "aries": "Venus in detriment in Aries - must work harder, assertion vs receptivity"
+            },
+            "fall_difficulty": {
+              "virgo": "Venus in fall in Virgo - critical vs appreciative, analysis vs enjoyment"
+            }
+          },
+          "through_twelve_signs": {
+            "aries_venus": {
+              "dates_example": "2027-02-20 to 2027-03-17",
+              "element": "Fire",
+              "modality": "Cardinal",
+              "ruler": "Mars",
+              "dignity": "Detriment (Venus naturally uncomfortable here)",
+              "themes": "Passionate, direct, competitive, adventurous, pioneering love",
+              "love_style": "Chase, conquest, spontaneous, bold gestures, loves challenge",
+              "values": "Independence, courage, authenticity, excitement, self-expression",
+              "aesthetics": "Bold colors, sharp lines, athletic beauty, action art",
+              "challenges": "Impatience, selfishness, conflicts, impulsiveness in love",
+              "gifts": "Passionate ardor, brave vulnerability, exciting romance",
+              "celebrities_example": "Lady Gaga, Marilyn Monroe (passionate performers)"
+            },
+            "taurus_venus": {
+              "dates_example": "2027-03-17 to 2027-04-10",
+              "element": "Earth",
+              "modality": "Fixed",
+              "ruler": "Venus (rulership - home sign)",
+              "dignity": "Rulership (Venus operates perfectly here)",
+              "themes": "Sensual, stable, luxurious, natural, embodied love",
+              "love_style": "Slow-building, loyal, physical affection, sensory pleasure, commitment",
+              "values": "Beauty, comfort, nature, security, quality over quantity",
+              "aesthetics": "Natural beauty, textures, earth tones, classical art, gardens",
+              "challenges": "Stubbornness, possessiveness, materialism, resistance to change",
+              "gifts": "Enduring love, sensory mastery, appreciation of beauty, grounded pleasure",
+              "celebrities_example": "George Clooney, Audrey Hepburn (classic beauty, lasting relationships)"
+            },
+            "gemini_venus": {
+              "dates_example": "2027-04-10 to 2027-05-05",
+              "element": "Air",
+              "modality": "Mutable",
+              "ruler": "Mercury",
+              "dignity": "Neutral",
+              "themes": "Playful, communicative, curious, versatile, intellectual love",
+              "love_style": "Witty banter, mental stimulation, variety, friendship-based, flirtatious",
+              "values": "Communication, learning, variety, cleverness, connections",
+              "aesthetics": "Eclectic mix, wordplay, geometric patterns, pop art, duality themes",
+              "challenges": "Restlessness, superficiality, commitment-phobia, scattered affections",
+              "gifts": "Sparkling conversation, adaptability, youthful playfulness, intellectual connection",
+              "celebrities_example": "Angelina Jolie, Johnny Depp (multifaceted, communicative artists)"
+            },
+            "cancer_venus": {
+              "dates_example": "2027-05-05 to 2027-05-31",
+              "element": "Water",
+              "modality": "Cardinal",
+              "ruler": "Moon",
+              "dignity": "Neutral",
+              "themes": "Nurturing, emotional, protective, domestic, sentimental love",
+              "love_style": "Caring, mothering, moody, intuitive, home-focused, devoted",
+              "values": "Family, emotional security, memories, tradition, belonging",
+              "aesthetics": "Soft curves, silver tones, vintage, family photos, cozy interiors",
+              "challenges": "Moodiness, clinging, defensiveness, emotional manipulation",
+              "gifts": "Deep emotional attunement, nurturing capacity, creating sanctuary, loyalty",
+              "celebrities_example": "Princess Diana, Tom Hanks (nurturing public personas)"
+            },
+            "leo_venus": {
+              "dates_example": "2027-05-31 to 2027-06-26",
+              "element": "Fire",
+              "modality": "Fixed",
+              "ruler": "Sun",
+              "dignity": "Neutral",
+              "themes": "Dramatic, generous, romantic, creative, regal love",
+              "love_style": "Grand gestures, loyalty, playful, wants to be adored, generous",
+              "values": "Creativity, recognition, joy, authenticity, celebration",
+              "aesthetics": "Gold, drama, royal colors, theatrical, bold statements",
+              "challenges": "Pride, need for attention, drama, demanding admiration",
+              "gifts": "Warmhearted generosity, creative expression, loyal devotion, radiant joy",
+              "celebrities_example": "Barack Obama, Madonna (charismatic, creative leaders)"
+            },
+            "virgo_venus": {
+              "dates_example": "2027-06-26 to 2027-07-22",
+              "element": "Earth",
+              "modality": "Mutable",
+              "ruler": "Mercury",
+              "dignity": "Fall (Venus struggles here)",
+              "themes": "Analytical, service-oriented, modest, health-conscious, practical love",
+              "love_style": "Acts of service, helpful, shy, cautious, perfectionistic",
+              "values": "Usefulness, improvement, health, order, craftsmanship",
+              "aesthetics": "Clean lines, muted colors, minimalism, functional beauty",
+              "challenges": "Criticism, inability to receive, perfectionism, worry, inhibition",
+              "gifts": "Devoted service, attention to detail, healing touch, practical care",
+              "celebrities_example": "Mother Teresa (service), Keanu Reeves (humble service)"
+            },
+            "libra_venus": {
+              "dates_example": "2027-07-22 to 2027-08-17",
+              "element": "Air",
+              "modality": "Cardinal",
+              "ruler": "Venus (rulership - home sign)",
+              "dignity": "Rulership (Venus operates perfectly here)",
+              "themes": "Harmonious, diplomatic, aesthetic, partnership-oriented, balanced love",
+              "love_style": "Romantic, fair, charming, relationship-focused, seeks equality",
+              "values": "Beauty, harmony, justice, partnership, refinement",
+              "aesthetics": "Symmetry, pastels, art deco, romantic art, balanced composition",
+              "challenges": "Indecisiveness, people-pleasing, superficiality, codependency",
+              "gifts": "Natural grace, diplomatic skill, aesthetic mastery, relationship harmony",
+              "celebrities_example": "Gwyneth Paltrow, Will Smith (charming, partnership-focused)"
+            },
+            "scorpio_venus": {
+              "dates_example": "Oct 23, 2026 (inferior conjunction sign)",
+              "element": "Water",
+              "modality": "Fixed",
+              "ruler": "Mars/Pluto",
+              "dignity": "Detriment (Venus uncomfortable with Scorpio intensity)",
+              "themes": "Intense, transformative, passionate, psychological, soul-merging love",
+              "love_style": "All-or-nothing, jealous, loyal, sexually magnetic, depth-seeking",
+              "values": "Depth, truth, transformation, power, intimacy",
+              "aesthetics": "Dark colors, mystery, sexual imagery, occult symbolism, intensity",
+              "challenges": "Jealousy, control, obsession, power struggles, fear of betrayal",
+              "gifts": "Transformative intimacy, emotional courage, psychic connection, loyalty",
+              "celebrities_example": "Leonardo DiCaprio, Demi Moore (intense, transformative)"
+            },
+            "sagittarius_venus": {
+              "dates_example": "2027-09-11 to 2027-10-06",
+              "element": "Fire",
+              "modality": "Mutable",
+              "ruler": "Jupiter",
+              "dignity": "Neutral",
+              "themes": "Adventurous, philosophical, optimistic, freedom-loving, expansive love",
+              "love_style": "Needs freedom, fun-loving, honest, exploratory, culturally curious",
+              "values": "Freedom, truth, adventure, meaning, growth",
+              "aesthetics": "Ethnic patterns, bright colors, travel photography, eclectic mix",
+              "challenges": "Commitment-phobia, bluntness, restlessness, over-promising",
+              "gifts": "Joyful optimism, philosophical depth, cultural appreciation, adventurous spirit",
+              "celebrities_example": "Brad Pitt, Britney Spears (adventurous, freedom-seeking)"
+            },
+            "capricorn_venus": {
+              "dates_example": "2027-10-06 to 2027-10-31",
+              "element": "Earth",
+              "modality": "Cardinal",
+              "ruler": "Saturn",
+              "dignity": "Neutral",
+              "themes": "Mature, responsible, traditional, ambitious, enduring love",
+              "love_style": "Slow to commit but loyal, practical, status-conscious, traditional",
+              "values": "Achievement, status, tradition, quality, lasting worth",
+              "aesthetics": "Classic, expensive, monochrome, architectural, timeless",
+              "challenges": "Coldness, using people, status-obsession, fear of vulnerability",
+              "gifts": "Mature commitment, building lasting love, practical devotion, patience",
+              "celebrities_example": "Dolly Parton, Denzel Washington (disciplined, enduring)"
+            },
+            "aquarius_venus": {
+              "dates_example": "Feb 6-10, 2026 and Oct 31-Nov 24, 2027",
+              "element": "Air",
+              "modality": "Fixed",
+              "ruler": "Saturn/Uranus",
+              "dignity": "Neutral",
+              "themes": "Unconventional, friendship-based, humanitarian, detached, innovative love",
+              "love_style": "Needs space, friendship first, unconventional, intellectual, group-oriented",
+              "values": "Freedom, equality, innovation, friendship, humanity",
+              "aesthetics": "Futuristic, electric colors, geometric, technological, avant-garde",
+              "challenges": "Emotional detachment, fear of intimacy, rebellious for sake of it",
+              "gifts": "Accepting differences, innovative relating, humanitarian love, authentic friendship",
+              "celebrities_example": "Oprah Winfrey, Harry Styles (humanitarian, unconventional)"
+            },
+            "pisces_venus": {
+              "dates_example": "Feb 10 - Mar 7, 2026",
+              "element": "Water",
+              "modality": "Mutable",
+              "ruler": "Jupiter/Neptune",
+              "dignity": "Exaltation (Venus operates at highest vibration)",
+              "themes": "Unconditional, spiritual, artistic, compassionate, transcendent love",
+              "love_style": "Romantic, sacrificial, empathic, boundary-less, mystical, all-loving",
+              "values": "Spirituality, compassion, creativity, transcendence, unity",
+              "aesthetics": "Ethereal, watercolors, mystical imagery, flow, dreamlike",
+              "challenges": "Martyrdom, boundary loss, idealizing, escapism, victimhood",
+              "gifts": "Unconditional love, artistic genius, spiritual devotion, divine beauty",
+              "celebrities_example": "Rihanna, Kurt Cobain (artistic, transcendent)",
+              "spiritual_apex": "Venus in Pisces = love as spiritual practice, art as prayer, beauty as path to divine"
+            }
+          }
+        }
+      }
+    },
+
+    "CYCLE_2026_2028_ULTRA_DETAILED": {
+      "cycle_identification": {
+        "cycle_number": "Based on starting year 1974, this is approximately Cycle 7 of modern observation",
+        "inferior_conjunction_date": "2026-10-23T00:00:00Z",
+        "inferior_conjunction_position": "Scorpio 0°00'00\"",
+        "superior_conjunction_date": "2027-08-11T00:00:00Z",
+        "superior_conjunction_position": "Leo 19°00'00\"",
+        "next_inferior_conjunction": "2028-06-01T00:00:00Z Gemini 11°",
+        "duration_days": 586,
+        "pentagram_petal": "Petal 1 of new 5-petal cycle starting 2026"
+      },
+
+      "PHASE_1_INFERIOR_CONJUNCTION": {
+        "date_time": "2026-10-23T00:00:00Z",
+        "event_name": "New Venus - Inferior Conjunction",
+        "event_type": "conjunction_inferior",
+        
+        "astronomical_data": {
+          "venus_position": {
+            "zodiac_sign": "Scorpio",
+            "zodiac_degree": "0°00'00\"",
+            "zodiac_degree_decimal": 0.0,
+            "ecliptic_longitude": "210°00'00\" (absolute)",
+            "ecliptic_latitude": "-6°30'00\" (below ecliptic)",
+            "right_ascension": "~14h 00m",
+            "declination": "~-10°"
+          },
+          "sun_position": {
+            "zodiac_sign": "Scorpio",
+            "zodiac_degree": "0°00'00\"",
+            "ecliptic_longitude": "210°00'00\" (absolute)",
+            "note": "Perfect alignment with Venus"
+          },
+          "earth_position": "Opposite at ~0° Taurus from heliocentric perspective",
+          "distances": {
+            "venus_earth_km": 40634000,
+            "venus_earth_au": 0.2717,
+            "venus_earth_miles": 25246000,
+            "venus_sun_km": 108208000,
+            "venus_sun_au": 0.7233,
+            "earth_sun_au": 1.0
+          },
+          "angles": {
+            "elongation": "0°00' W (west of Sun)",
+            "phase_angle": "~180° (Earth-Venus-Sun)",
+            "illuminated_fraction": "0% (night side toward Earth)"
+          },
+          "apparent_properties": {
+            "apparent_diameter_arcsec": 60.2,
+            "apparent_diameter_comparison": "Largest Venus ever appears (~100x larger than at superior conjunction)",
+            "apparent_magnitude": "Not visible (too close to Sun)",
+            "magnitude_if_visible": "Would be ~-6.0 (extraordinarily bright if we could see it)"
+          },
+          "motion": {
+            "daily_motion_longitude": "-0°36' (retrograde - moving backward through zodiac)",
+            "daily_motion_comparison": "Normal direct motion is ~+1°12', so this is 3x slower and backward",
+            "retrograde_since": "2026-09-08 (approximately)",
+            "goes_direct": "2026-11-13"
+          }
+        },
+
+        "visibility": {
+          "visible": false,
+          "reason": "Too close to Sun - only 0° elongation",
+          "can_we_see_it": "Absolutely not - would require looking directly at Sun",
+          "transit_possibility": {
+            "will_transit_sun": "NOT in 2026",
+            "next_venus_transits": "2117 and 2125",
+            "last_venus_transits": "2004 and 2012",
+            "why_rare": "Venus's orbit tilted 3.4° to Earth's, so usually passes above or below Sun at inferior conjunction",
+            "this_conjunction_latitude": "-6°30' means Venus passes well below Sun's disk"
+          }
+        },
+
+        "astrological_interpretation": {
+          "archetypal_meaning": {
+            "phase": "New Moon of Venus - Dark Night",
+            "symbolism": "Death, rebirth, transformation, seed in darkness, cocoon state",
+            "mythological_correlation": "Inanna in underworld; Persephone with Hades; Christ in tomb; Hero in belly of whale",
+            "tarot_correspondence": "Death card, Hanged Man (suspension), Moon (unconscious)",
+            "i_ching": "Hexagram 24 - Fu (Return, Turning Point)"
+          },
+          
+          "scorpio_themes": {
+            "sign_meaning": "Fixed water - emotional intensity, transformation, death/rebirth, power, sexuality, psychology, occult",
+            "venus_in_scorpio": "Venus in detriment - uncomfortable but powerful. Love becomes intense, possessive, transformative, all-or-nothing",
+            "0_degree_significance": "Pure initiation point - raw, unmodified Scorpio energy. New beginning in intensity.",
+            "traditional_rulership": "Mars (action, passion, war, sex)",
+            "modern_rulership": "Pluto (transformation, underworld, rebirth, power)",
+            "combined_meaning": "Passionate transformation of values and relationships"
+          },
+
+          "collective_manifestations": {
+            "relationships": [
+              "Intense attractions begin",
+              "Power dynamics in relationships surface",
+              "Sexual chemistry heightened",
+              "Jealousy and possessiveness themes",
+              "Transformative encounters",
+              "Soul-level connections initiated",
+              "Hidden affairs may surface",
+              "Relationship deaths and rebirths"
+            ],
+            "values_money": [
+              "Deep questioning of what truly matters",
+              "Financial transformations",
+              "Shared resources and power issues",
+              "Inheritance matters",
+              "Investment in transformation (therapy, healing)",
+              "Letting go of material attachments",
+              "Value of psychological work recognized"
+            ],
+            "cultural_aesthetic": [
+              "Dark aesthetic emerges in fashion/art",
+              "Fascination with taboo subjects",
+              "Gothic, occult, mysterious themes popular",
+              "Depth psychology in mainstream",
+              "True crime, mystery, thriller entertainment peaks",
+              "Sexual liberation or controversy",
+              "Shadow work becomes cultural conversation"
+            ]
+          },
+
+          "personal_guidance": {
+            "if_venus_conjuncts_your_planet": {
+              "sun": "Identity transformation; who you are becoming; ego death and rebirth",
+              "moon": "Emotional intensity; feeling everything deeply; mother/home transformation",
+              "mercury": "Transformative communications; therapy/depth psychology; taboo conversations",
+              "venus": "Venus return in Scorpio - intense 584-day cycle begins; relationship/value transformation",
+              "mars": "Passionate desires surface; sexual intensity; power in relationships",
+              "jupiter": "Expansive transformation; philosophical crisis leading to growth; optimism through darkness",
+              "saturn": "Serious transformation; karmic relationships; commitment through crisis",
+              "uranus": "Sudden, shocking changes in relationships; unconventional attractions; liberation through intensity",
+              "neptune": "Spiritual/psychological dissolution; mystical union; confused boundaries in relationships",
+              "pluto": "Ultimate transformation; death/rebirth of relationship self; total regeneration",
+              "nodes": "Fated relationships; soul contracts; karmic love encounters",
+              "angles": "Public transformation (MC), relationship transformation (DSC), identity rebirth (ASC), inner transformation (IC)"
+            },
+            
+            "general_guidance": {
+              "meditate_on": "What needs to die in your relationships/values? What wants to be reborn?",
+              "journal_prompts": [
+                "What do I truly desire at the deepest level?",
+                "What am I possessive of, and why?",
+                "Where do I need to surrender control?",
+                "What relationship patterns am I ready to transform?",
+                "How can I embrace intensity without being consumed?"
+              ],
+              "ritual_suggestions": [
+                "Write down old relationship patterns, burn them (safely), plant seeds in the ashes",
+                "Create altar to transformation: black candles, obsidian, images of phoenix",
+                "Practice shadow work: acknowledge and integrate rejected parts of self",
+                "Scorpio meditation: descend into inner underworld, retrieve lost treasures",
+                "Sexual magic/tantra: transform sexual energy into spiritual power (with consenting partner)"
+              ],
+              "avoid": [
+                "Power struggles and manipulation",
+                "Jealous, possessive behavior",
+                "Becoming obsessed with person/outcome",
+                "Using sexuality manipulatively",
+                "Staying in toxic situations out of intensity addiction"
+              ],
+              "embrace": [
+                "Authentic vulnerability",
+                "Therapeutic transformation",
+                "Deep emotional intimacy",
+                "Sexual healing",
+                "Psychological insight",
+                "Letting go and trusting the process"
+              ]
+            }
+          },
+
+          "mundane_astrology": {
+            "collective_events_possible": [
+              "Political power struggles intensify",
+              "Financial scandals or transformations",
+              "Sexual harassment/power issues surface publicly",
+              "Espionage or secret revelations",
+              "Psychological healing movements gain power",
+              "Death of public figures (Venus-ruled: artists, diplomats, women leaders)",
+              "Taboo subjects enter mainstream conversation",
+              "Plutocratic power challenged"
+            ],
+            "historical_note": "Previous Scorpio inferior conjunctions often correlate with revelations of hidden corruption, intense political dramas, financial crises revealing deeper issues"
+          }
+        },
+
+        "sabian_symbol": {
+          "degree": "Scorpio 1°",
+          "symbol": "A sight-seeing bus filled with tourists",
+          "keynote": "The curious and adventurous mind exploring beyond its usual environment",
+          "interpretation": "Despite the dark transformative energy of Scorpio 0°, the very first degree (1°) suggests curiosity about the shadows, willingness to tour the underworld, exploring taboo territory safely. Perhaps transformation begins with observation, with witnessing the depths.",
+          "modern_application": "Virtual tourism of intense experiences; safely exploring shadow through therapy, art, entertainment; observing transformation before experiencing it"
+        },
+
+        "associated_fixed_stars": {
+          "nearby_stars": "No major fixed stars at exactly 0° Scorpio, but approaching:",
+          "zubenelgenubi": "~15° Scorpio - 'The Southern Claw' - associated with social reform, human rights",
+          "note": "At 0° Scorpio, we're more in pure sign energy than fixed star influence"
+        }
+      },
+
+      "PHASE_2_HELIACAL_RISING_MORNING": {
+        "date_time": "2026-10-29T00:00:00Z",
+        "event_name": "Morning Rise - Heliacal Rising",
+        "event_type": "first_visibility_morning",
+        "days_after_inferior": 6,
+
+        "astronomical_data": {
+          "venus_position": {
+            "zodiac_sign": "Scorpio",
+            "zodiac_degree": "27°00'",
+            "note": "Venus still in Scorpio, but has moved backward 27° from starting point (retrograde motion)"
+          },
+          "elongation": {
+            "angle": "8°23' W (west of Sun)",
+            "why_visible_now": "Far enough from Sun that morning twilight doesn't overwhelm Venus's light",
+            "minimum_for_visibility": "Usually need 5-10° depending on latitude and time of year"
+          },
+          "distances": {
+            "venus_earth_au": 0.273,
+            "venus_earth_km": 40850000,
+            "note": "Slightly farther than at conjunction, but still very close"
+          },
+          "apparent_properties": {
+            "apparent_magnitude": -3.9,
+            "brightness_comparison": "About 15x brighter than Sirius (brightest star), but not yet at maximum",
+            "apparent_diameter": "~58 arcseconds (still very large)",
+            "phase": "Extremely thin crescent (~2% illuminated)",
+            "phase_angle": "~170°"
+          },
+          "motion": {
+            "daily_motion": "-0°33' (still retrograde)",
+            "ecliptic_latitude": "-5°28' (still well below ecliptic)"
+          }
+        },
+
+        "visibility_details": {
+          "visible": true,
+          "when_to_look": "45-60 minutes before local sunrise",
+          "where_to_look": {
+            "direction": "East to East-Southeast",
+            "elevation": "Low on horizon (5-15° altitude depending on latitude and season)",
+            "landmarks": "Below and to the right of rising Sun's position"
+          },
+          "viewing_conditions": {
+            "required": [
+              "Clear eastern horizon",
+              "Minimal light pollution",
+              "Clear weather",
+              "Know exactly when/where to look"
+            ],
+            "challenging_because": [
+              "Very low on horizon - atmospheric extinction dims it",
+              "Twilight beginning - sky getting brighter",
+              "Small window of visibility",
+              "Easy to miss if you don't know it's there"
+            ],
+            "best_locations": [
+              "Ocean shores facing east",
+              "Flat plains with unobstructed horizons",
+              "Mountain tops looking east",
+              "Rural areas away from city lights"
+            ]
+          },
+          "binoculars_view": {
+            "recommended": "Yes! Will show beautiful thin crescent",
+            "magnification": "7x50 or 10x50 binoculars ideal",
+            "what_youll_see": "Delicate hairline crescent, 'horns' pointing up and away from Sun",
+            "artistic_beauty": "One of the most beautiful sights in astronomy"
+          },
+          "telescope_view": {
+            "magnification": "30-50x ideal",
+            "what_youll_see": "Large, thin crescent. Can see arc shape clearly. May see 'ashen light' (controversial - possibly Venus's night side faintly lit by unknown source)"
+          },
+          "photography": {
+            "camera_phone": "Difficult - need to know exact location and use night mode",
+            "DSLR": "Possible with telephoto lens and tripod. Expose for Venus, not sky",
+            "settings": "ISO 400-800, f/4-5.6, 1/125-1/250 sec, 200-400mm lens",
+            "composition": "Include foreground for artistic effect; tree line, ocean, mountains"
+          }
+        },
+
+        "astrological_interpretation": {
+          "archetypal_meaning": {
+            "phase": "Emergence from Underworld - Resurrection",
+            "symbolism": "First light after darkness; hope returns; life after death; morning glory",
+            "mythological_correlation": [
+              "Inanna emerging from underworld with new wisdom",
+              "Persephone beginning to return to surface (though months still to go)",
+              "Christ's resurrection - first appearance to disciples",
+              "Phoenix first visible rising from ashes",
+              "Butterfly emerging from chrysalis (though still wet-winged)"
+            ],
+            "tarot_correspondence": "The Star (hope after tower's destruction), Ace of Cups (new emotional beginning)",
+            "i_ching": "Still Hexagram 24 Fu (Return), but now in motion"
+          },
+
+          "scorpio_27_degrees": {
+            "degree_meaning": "Late Scorpio - the transformation is well underway, approaching completion",
+            "decan": "Third decan of Scorpio (20-30°) ruled by Moon - emotional intensity peaks",
+            "dwad": "Scorpio dwad of Scorpio - pure, concentrated Scorpio energy",
+            "note": "This is transformation at its deepest, just before crossing into philosophical Sagittarius"
+          },
+
+          "collective_manifestations": {
+            "relationship_realm": [
+              "Transformed relationships start to become visible to others",
+              "What was hidden now can be spoken about",
+              "Healing begins to show results",
+              "New attraction patterns emerge after transformation",
+              "People emerge from relationship intensive work changed",
+              "Support groups/therapy starts to help - light at end of tunnel"
+            ],
+            "cultural_aesthetic": [
+              "Art addressing shadow themes becomes more accessible",
+              "Taboo subjects discussed more openly",
+              "Dark beauty becomes mainstream rather than underground",
+              "Psychological healing modalities gain visibility",
+              "Morning routine culture emphasized - dawn, sunrise, fresh starts"
+            ],
+            "collective_mood": [
+              "Hope emerges after intense period",
+              "Willingness to try again after painful endings",
+              "Fresh perspective on dark situations",
+              "Recognition that transformation is possible",
+              "Morning energy - possibility, awakening, renewal"
+            ]
+          },
+
+          "personal_guidance": {
+            "this_is_when": [
+              "You first sense you'll survive the transformation",
+              "Small signs of hope appear",
+              "You can speak about what you've been through",
+              "New patterns start to emerge",
+              "Energy begins to return after intensive period",
+              "First glimmer of who you're becoming"
+            ],
+            "practices": [
+              "Wake before sunrise on this day specifically - witness Venus rising",
+              "Morning meditation/prayer - set intentions for new Venus cycle",
+              "Journal: 'What has died in me? What is being born?'",
+              "Begin new morning routine - Venus is morning star for next 9 months",
+              "Reach out to someone after period of isolation/transformation",
+              "Create art expressing emergence from darkness"
+            ],
+            "affirmations": [
+              "I am emerging transformed",
+              "Light follows darkness as surely as dawn follows night",
+              "I carry the wisdom of the depths into the light",
+              "My transformation is becoming visible",
+              "I am ready to be seen again"
+            ]
+          },
+
+          "mundane_astrology": {
+            "collective_visibility": [
+              "Hidden matters start to come to light",
+              "First leaks/whistleblowers after scandal",
+              "Recovery visible after crisis",
+              "Leaders who went underground emerge",
+              "Solutions to problems start appearing",
+              "Morning hope after dark night collectively"
+            ]
+          }
+        },
+
+        "sabian_symbol": {
+          "degree": "Scorpio 27°",
+          "symbol": "A military band marches noisily through the city streets",
+          "keynote": "The release of collective energy in a form appealing to the popular taste",
+          "interpretation": "After the deep internal transformation (Scorpio), energy needs outlet. The band is loud, public, organized - transformation energy channeled into visible expression. No longer hidden.",
+          "modern_application": "Social movements emerging from underground; transformed individuals finding their tribe; trauma survivors speaking out collectively; power of organized expression after individual transformation"
+        }
+      }
+
+    }
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "astrology_delineation_framework": {
+    "meta": {
+      "version": "2.1.0",
+      "author": "Astrological Synthesis Engine",
+      "created_utc": "2026-04-01T00:00:00Z",
+      "description": "Extended framework with transit, solar return, and horary pipelines, plus comprehensive interpretation text library and synthesis engine.",
+      "source_methods": [
+        "Traditional (Sect, Dignities, Lordships)",
+        "Modern Psychological (Marks, Arroyo)",
+        "Esoteric & Archetypal (Oreate, Kundalini, Shadow Work)",
+        "Predictive (Transits, Returns, Horary)"
+      ]
+    },
+    
+    "chart_types": [
+      {
+        "id": "natal_chart",
+        "label": "Natal Chart",
+        "category": "core",
+        "pipeline_ref": "#/pipelines/natal_chart"
+      },
+      {
+        "id": "synastry_chart",
+        "label": "Synastry",
+        "category": "relationship",
+        "pipeline_ref": "#/pipelines/synastry_chart"
+      },
+      {
+        "id": "composite_chart",
+        "label": "Composite",
+        "category": "relationship",
+        "pipeline_ref": "#/pipelines/composite_chart"
+      },
+      {
+        "id": "progressed_chart",
+        "label": "Progressed Chart",
+        "category": "timing",
+        "pipeline_ref": "#/pipelines/progressed_chart"
+      },
+      {
+        "id": "transit_chart",
+        "label": "Transit Chart",
+        "category": "predictive",
+        "pipeline_ref": "#/pipelines/transit_chart"
+      },
+      {
+        "id": "solar_return_chart",
+        "label": "Solar Return",
+        "category": "predictive",
+        "pipeline_ref": "#/pipelines/solar_return_chart"
+      },
+      {
+        "id": "horary_chart",
+        "label": "Horary Chart",
+        "category": "divinatory",
+        "pipeline_ref": "#/pipelines/horary_chart"
+      }
+    ],
+
+    "shared_libraries": {
+      "signs": { ... },
+      "houses": { ... },
+      "planets": { ... },
+      "bodies_and_points": { ... },
+      "archetype_domains": { ... },
+      
+      "transit_orbs": {
+        "fast_planets": { "Sun": 1, "Moon": 1.5, "Mercury": 1, "Venus": 1, "Mars": 1 },
+        "social_planets": { "Jupiter": 2, "Saturn": 2 },
+        "slow_planets": { "Uranus": 1.5, "Neptune": 1.5, "Pluto": 1.5 }
+      },
+      
+      "return_themes": {
+        "solar_return": {
+          "houses": {
+            "1": "Year of self-development and new beginnings",
+            "2": "Year focused on finances and self-worth",
+            "3": "Year of learning, communication, and siblings",
+            "4": "Year of home, family, and emotional foundations",
+            "5": "Year of creativity, romance, and self-expression",
+            "6": "Year of work, health, and daily routines",
+            "7": "Year of partnerships and significant relationships",
+            "8": "Year of transformation, shared resources, and intimacy",
+            "9": "Year of travel, education, and spiritual expansion",
+            "10": "Year of career, reputation, and public status",
+            "11": "Year of friendships, groups, and aspirations",
+            "12": "Year of closure, spirituality, and inner work"
+          }
+        }
+      },
+      
+      "horary_rules": {
+        "houses": {
+          "1": "Querent (the person asking the question)",
+          "2": "Querent's finances, possessions",
+          "3": "Communication, short trips, siblings",
+          "4": "Home, parents, land, hidden things",
+          "5": "Children, romance, speculation, pleasure",
+          "6": "Health, work, servants, small animals",
+          "7": "Quesited (the person asked about), partners, open enemies",
+          "8": "Death, taxes, inheritances, other's money",
+          "9": "Travel, law, religion, education",
+          "10": "Career, public image, government",
+          "11": "Friends, hopes, wishes",
+          "12": "Hidden enemies, prisons, secrets"
+        },
+        "significators": {
+          "querent": "Ruler of Ascendant and Moon",
+          "quesited": "Ruler of house of question and planetary ruler of matter"
+        },
+        "judgment": {
+          "peregrine": "Planet with no essential dignity",
+          "combust": "Within 8.5° of Sun, weakened",
+          "cazimi": "Within 0.17° of Sun, strengthened",
+          "retrograde": "Delays, reversals"
+        }
+      },
+      
+      "interpretation_blocks": {
+        "planet_in_house": {
+          "sun_in_1": { "summary": "Your identity is front and center; you shine when you take initiative.", "strength_tone": "powerful self-expression", "growth_tasks": ["learn to receive feedback", "balance self with others"] },
+          "moon_in_4": { "summary": "Emotional security is found in home and family; you are deeply nurturing.", "strength_tone": "protective and caring", "growth_tasks": ["establish healthy boundaries", "create safe inner sanctuary"] }
+        },
+        "love_delineations": {
+          "high": "You are a natural romantic with a deep capacity for love and commitment. Your chart indicates strong Venus-Juno aspects, suggesting a desire for lasting partnership. You attract love through your warmth and genuine affection.",
+          "medium": "You have a balanced approach to love. While you appreciate romance, you also value your independence. Your ideal partner is someone who respects your space while sharing your core values.",
+          "low": "Your chart suggests challenges in romantic expression. There may be a tendency toward self-protection or fear of vulnerability. Your growth lies in learning to trust and open your heart gradually."
+        },
+        "lust_kink_delineations": {
+          "high": "Your sexuality is intense and transformative. You have a natural understanding of power dynamics and taboo subjects. Your journey involves integrating these powerful energies with heart-centered awareness.",
+          "medium": "You have a healthy, exploratory approach to sexuality. You are curious but grounded, willing to experiment within safe boundaries. Your sexuality is an important but not all-consuming part of your identity.",
+          "low": "Your sexual energy may be somewhat restrained or disconnected. This could be due to past conditioning or a focus on other life areas. Exploring your desires in a safe, gradual way could bring healing."
+        },
+        "wealth_delineations": {
+          "high": "You have significant wealth potential indicated by Jupiter-Fortuna contacts and strong 2nd/8th/11th house placements. Financial abundance is likely, especially through investments, partnerships, or creative ventures.",
+          "medium": "Your financial life will have ups and downs but overall stability. Focus on developing practical money management skills and leveraging your Jupiter placements for growth opportunities.",
+          "low": "Your chart shows challenges around material security. There may be a pattern of loss or scarcity thinking. Growth involves shifting mindset toward abundance and seeking guidance on financial planning."
+        },
+        "kundalini_delineations": {
+          "high": "Your chart shows strong markers for kundalini awakening. Kaali, Union, or Pluto aspects to personal planets suggest a natural path of spiritual-physical integration. This may manifest as spontaneous energy experiences, intense meditation states, or sacred sexuality.",
+          "medium": "You have the capacity for subtle energy awareness and spiritual intimacy. With practice and proper guidance, you can develop your kundalini potential. Focus on grounding and body awareness first.",
+          "low": "Your spiritual path may be more mental or devotional than energy-focused. Kundalini experiences are not a central theme in your chart, though any path that brings presence and embodiment is valuable."
+        },
+        "shadow_abuse_delineations": {
+          "high": "Your chart indicates significant shadow material related to power, control, or past trauma. There may be a family pattern of abuse or intense emotional wounding. Conscious shadow work, therapy, and gentle self-care are essential. Healing will be profound and transformative.",
+          "medium": "You have some unresolved shadow patterns that may surface in intimate relationships or during times of stress. Awareness and conscious communication can prevent these from becoming destructive.",
+          "low": "Your chart shows no strong indicators of deep-seated shadow issues. The wounds you carry are likely to be more manageable and surface-level, allowing for relatively straightforward growth and healing."
+        },
+        "soulmate_twinflame_delineations": {
+          "high": "Your chart shows multiple indicators of a fated, soul-level connection. Eros-Psyche contacts, Sun-Moon conjunctions, or Vertex to personal planets suggest you will encounter a significant mirroring relationship that catalyzes deep growth. This person will feel familiar, almost like a remembered self.",
+          "medium": "Your chart shows potential for meaningful, karmic relationships. You are likely to attract partners who reflect important aspects of your own soul journey. These connections will be growth-oriented and transformative.",
+          "low": "Your relationships tend to be less about fated connections and more about conscious choice and compatibility. This allows for greater freedom in partnership selection and fewer intense, destabilizing experiences."
+        }
+      }
+    },
+
+    "pipelines": {
+      "natal_chart": { ... },
+      "synastry_chart": { ... },
+      "composite_chart": { ... },
+      "progressed_chart": { ... },
+      
+      "transit_chart": {
+        "input_schema": {
+          "required": ["natal_chart_data", "transit_datetime", "location"],
+          "properties": {
+            "natal_chart_data": { "$ref": "#/pipelines/natal_chart/input_schema" },
+            "transit_datetime": { "type": "string", "format": "date-time" },
+            "location": { "type": "object" }
+          }
+        },
+        "steps": [
+          {
+            "id": "T01_compute_transit_positions",
+            "label": "Compute Transit Positions",
+            "operations": [
+              {
+                "name": "calculate_transit_planets",
+                "inputs": ["transit_datetime", "location"],
+                "logic": "Calculate all planet positions for the transit date/time.",
+                "outputs": ["transit_planets"]
+              },
+              {
+                "name": "calculate_transit_houses",
+                "inputs": ["transit_datetime", "location"],
+                "logic": "Calculate house cusps for the transit location.",
+                "outputs": ["transit_houses"]
+              }
+            ],
+            "outputs": ["transit_planets", "transit_houses"]
+          },
+          {
+            "id": "T02_transit_to_natal_aspects",
+            "label": "Transit-to-Natal Aspects",
+            "operations": [
+              {
+                "name": "compute_transit_natal_aspects",
+                "inputs": ["transit_planets", "natal_chart_data.planets", "shared_libraries.transit_orbs"],
+                "logic": "Calculate all aspects between transit planets and natal planets within allowed orbs.",
+                "outputs": ["transit_natal_aspects"]
+              },
+              {
+                "name": "compute_transit_to_angles",
+                "inputs": ["transit_planets", "natal_chart_data.houses"],
+                "logic": "Calculate aspects from transit planets to natal Asc, MC, IC, Desc.",
+                "outputs": ["transit_angle_aspects"]
+              },
+              {
+                "name": "compute_transit_house_overlay",
+                "inputs": ["transit_planets", "natal_chart_data.houses"],
+                "logic": "Determine which natal houses each transit planet is moving through.",
+                "outputs": ["transit_house_overlays"]
+              }
+            ],
+            "outputs": ["transit_natal_aspects", "transit_angle_aspects", "transit_house_overlays"]
+          },
+          {
+            "id": "T03_transit_classification",
+            "label": "Classify Transits by Impact",
+            "operations": [
+              {
+                "name": "classify_by_speed_and_planet",
+                "inputs": ["transit_natal_aspects"],
+                "logic": "Categorize transits: fast (Moon/Mercury/Venus/Mars), medium (Jupiter/Saturn), slow (Uranus/Neptune/Pluto).",
+                "outputs": ["transit_categories"]
+              },
+              {
+                "name": "assign_transit_weights",
+                "inputs": ["transit_natal_aspects", "natal_chart_data.planet_strength_table"],
+                "logic": "Weight = orb_quality * transit_planet_importance * natal_planet_strength.",
+                "outputs": ["transit_weights"]
+              },
+              {
+                "name": "identify_major_transits",
+                "inputs": ["transit_weights"],
+                "logic": "Select top transits with weight > threshold for narrative focus.",
+                "outputs": ["major_transits"]
+              }
+            ],
+            "outputs": ["transit_categories", "transit_weights", "major_transits"]
+          },
+          {
+            "id": "T04_transit_archetype_triggers",
+            "label": "Archetype-Specific Transit Triggers",
+            "operations": [
+              {
+                "name": "trigger_love_events",
+                "inputs": ["transit_natal_aspects", "shared_libraries.archetype_domains.love_romance"],
+                "logic": "Flag transits of Venus, Juno, Eros, Psyche to natal Venus, Sun, Moon, Asc, Desc, 5th/7th rulers.",
+                "outputs": ["transit_love_triggers"]
+              },
+              {
+                "name": "trigger_lust_events",
+                "inputs": ["transit_natal_aspects", "shared_libraries.archetype_domains.lust_taboo_kink"],
+                "logic": "Flag transits of Mars, Pluto, Lilith, Lust, Nessus to natal Mars, Venus, Pluto, 8th/12th rulers.",
+                "outputs": ["transit_lust_triggers"]
+              },
+              {
+                "name": "trigger_wealth_events",
+                "inputs": ["transit_natal_aspects", "shared_libraries.archetype_domains.wealth_finance"],
+                "logic": "Flag transits of Jupiter, Fortuna, Midas to natal 2nd/8th/10th/11th rulers.",
+                "outputs": ["transit_wealth_triggers"]
+              },
+              {
+                "name": "trigger_kundalini_events",
+                "inputs": ["transit_natal_aspects", "shared_libraries.archetype_domains.kundalini_sacred_sex"],
+                "logic": "Flag transits of Kaali, Union, Isis, Osiris, Pluto to natal Moon, Asc, IC, 8th/12th.",
+                "outputs": ["transit_kundalini_triggers"]
+              },
+              {
+                "name": "trigger_shadow_events",
+                "inputs": ["transit_natal_aspects", "shared_libraries.archetype_domains.shadow_abuse_rage"],
+                "logic": "Flag transits of Nessus, Dejanira, Saturn, Pluto to natal Moon, Asc, IC, 4th/8th/12th.",
+                "outputs": ["transit_shadow_triggers"]
+              }
+            ],
+            "outputs": ["transit_love_triggers", "transit_lust_triggers", "transit_wealth_triggers", "transit_kundalini_triggers", "transit_shadow_triggers"]
+          },
+          {
+            "id": "T05_transit_narrative",
+            "label": "Transit Narrative Construction",
+            "operations": [
+              {
+                "name": "compose_transit_overview",
+                "inputs": ["major_transits", "transit_categories"],
+                "logic": "Summarize the overall transit period: which planets are active, general tone.",
+                "outputs": ["transit_text_overview"]
+              },
+              {
+                "name": "compose_transit_love_section",
+                "inputs": ["transit_love_triggers", "transit_house_overlays"],
+                "logic": "Describe romantic and relationship developments expected during this period.",
+                "outputs": ["transit_text_love"]
+              },
+              {
+                "name": "compose_transit_career_section",
+                "inputs": ["transit_natal_aspects", "transit_house_overlays"],
+                "logic": "Focus on transits to MC, 10th house, Saturn, Jupiter, and career points.",
+                "outputs": ["transit_text_career"]
+              },
+              {
+                "name": "compose_transit_shadow_section",
+                "inputs": ["transit_shadow_triggers", "transit_kundalini_triggers"],
+                "logic": "Describe shadow work opportunities, potential triggers, and healing windows.",
+                "outputs": ["transit_text_shadow"]
+              },
+              {
+                "name": "compose_transit_timing_advice",
+                "inputs": ["major_transits", "transit_weights"],
+                "logic": "Provide practical timing guidance: when to act, when to reflect, when to rest.",
+                "outputs": ["transit_text_timing"]
+              }
+            ],
+            "outputs": ["transit_text_overview", "transit_text_love", "transit_text_career", "transit_text_shadow", "transit_text_timing", "transit_full_report"]
+          }
+        ]
+      },
+      
+      "solar_return_chart": {
+        "input_schema": {
+          "required": ["natal_chart_data", "return_year", "return_location"],
+          "properties": {
+            "natal_chart_data": { "$ref": "#/pipelines/natal_chart/input_schema" },
+            "return_year": { "type": "integer" },
+            "return_location": { "type": "object" }
+          }
+        },
+        "steps": [
+          {
+            "id": "SR01_compute_solar_return",
+            "label": "Compute Solar Return Chart",
+            "operations": [
+              {
+                "name": "calculate_solar_return_date",
+                "inputs": ["natal_chart_data.birth_datetime", "return_year"],
+                "logic": "Find exact moment Sun returns to natal degree position.",
+                "outputs": ["solar_return_datetime"]
+              },
+              {
+                "name": "calculate_solar_return_chart",
+                "inputs": ["solar_return_datetime", "return_location"],
+                "logic": "Calculate full chart for the return moment at the specified location.",
+                "outputs": ["solar_return_planets", "solar_return_houses", "solar_return_angles"]
+              }
+            ],
+            "outputs": ["solar_return_planets", "solar_return_houses", "solar_return_angles"]
+          },
+          {
+            "id": "SR02_solar_return_to_natal",
+            "label": "Solar Return to Natal Comparison",
+            "operations": [
+              {
+                "name": "compute_return_house_overlay",
+                "inputs": ["solar_return_planets", "natal_chart_data.houses"],
+                "logic": "Determine which natal houses solar return planets fall into.",
+                "outputs": ["return_house_overlay"]
+              },
+              {
+                "name": "compute_return_to_natal_aspects",
+                "inputs": ["solar_return_planets", "natal_chart_data.planets"],
+                "logic": "Calculate aspects between solar return planets and natal planets.",
+                "outputs": ["return_natal_aspects"]
+              },
+              {
+                "name": "identify_angular_planets",
+                "inputs": ["solar_return_planets", "solar_return_houses"],
+                "logic": "Highlight planets conjunct solar return Asc, MC, IC, Desc.",
+                "outputs": ["return_angular_planets"]
+              }
+            ],
+            "outputs": ["return_house_overlay", "return_natal_aspects", "return_angular_planets"]
+          },
+          {
+            "id": "SR03_solar_return_themes",
+            "label": "Extract Yearly Themes",
+            "operations": [
+              {
+                "name": "determine_ascendant_theme",
+                "inputs": ["solar_return_angles.asc_sign", "shared_libraries.signs"],
+                "logic": "Apply traditional ascendant meanings to the year's self-development focus.",
+                "outputs": ["year_ascendant_theme"]
+              },
+              {
+                "name": "determine_house_emphasis",
+                "inputs": ["return_house_overlay"],
+                "logic": "Identify which natal houses are activated by solar return planets.",
+                "outputs": ["year_focus_houses"]
+              },
+              {
+                "name": "determine_planetary_rulers",
+                "inputs": ["solar_return_angles.asc_sign", "solar_return_angles.mc_sign"],
+                "logic": "Identify the rulers of the return Asc and MC for year themes.",
+                "outputs": ["year_rulers"]
+              }
+            ],
+            "outputs": ["year_ascendant_theme", "year_focus_houses", "year_rulers"]
+          },
+          {
+            "id": "SR04_solar_return_narrative",
+            "label": "Solar Return Narrative",
+            "operations": [
+              {
+                "name": "compose_year_overview",
+                "inputs": ["year_ascendant_theme", "year_focus_houses", "return_angular_planets"],
+                "logic": "Describe the overall tone and primary focus of the year ahead.",
+                "outputs": ["sr_text_overview"]
+              },
+              {
+                "name": "compose_monthly_guidance",
+                "inputs": ["solar_return_planets", "natal_chart_data"],
+                "logic": "Provide rough timing guidance based on Moon and personal planet transits relative to return chart.",
+                "outputs": ["sr_text_monthly"]
+              },
+              {
+                "name": "compose_opportunity_areas",
+                "inputs": ["return_natal_aspects", "return_angular_planets"],
+                "logic": "Highlight specific areas of opportunity based on beneficial configurations.",
+                "outputs": ["sr_text_opportunities"]
+              },
+              {
+                "name": "compose_challenge_areas",
+                "inputs": ["return_natal_aspects"],
+                "logic": "Identify potential challenges and growth edges for the year.",
+                "outputs": ["sr_text_challenges"]
+              }
+            ],
+            "outputs": ["sr_text_overview", "sr_text_monthly", "sr_text_opportunities", "sr_text_challenges", "solar_return_full_report"]
+          }
+        ]
+      },
+      
+      "horary_chart": {
+        "input_schema": {
+          "required": ["question_datetime", "question_location", "question_text"],
+          "properties": {
+            "question_datetime": { "type": "string", "format": "date-time" },
+            "question_location": { "type": "object" },
+            "question_text": { "type": "string" },
+            "questioner_coords": { "type": "object", "optional": true }
+          }
+        },
+        "steps": [
+          {
+            "id": "H01_compute_horary_chart",
+            "label": "Compute Horary Chart",
+            "operations": [
+              {
+                "name": "calculate_horary_positions",
+                "inputs": ["question_datetime", "question_location"],
+                "logic": "Calculate full chart for the moment the question is asked.",
+                "outputs": ["horary_planets", "horary_houses", "horary_angles"]
+              }
+            ],
+            "outputs": ["horary_planets", "horary_houses", "horary_angles"]
+          },
+          {
+            "id": "H02_interpret_question",
+            "label": "Interpret Horary Question",
+            "operations": [
+              {
+                "name": "identify_querent_significator",
+                "inputs": ["horary_houses", "shared_libraries.horary_rules"],
+                "logic": "Ruler of the 1st house = Querent's significator; Moon also signifies Querent.",
+                "outputs": ["querent_significator", "querent_moon"]
+              },
+              {
+                "name": "identify_quesited_significator",
+                "inputs": ["question_text", "horary_houses", "shared_libraries.horary_rules"],
+                "logic": "Parse question to determine house of matter, then ruler of that house = Quesited's significator.",
+                "outputs": ["quesited_significator", "house_of_matter"]
+              },
+              {
+                "name": "analyze_aspects_between_significators",
+                "inputs": ["horary_planets", "querent_significator", "quesited_significator"],
+                "logic": "Check for aspects between Querent and Quesited significators; apply aspect interpretation.",
+                "outputs": ["significator_aspects"]
+              },
+              {
+                "name": "check_essential_dignities",
+                "inputs": ["horary_planets", "shared_libraries.planets"],
+                "logic": "Determine essential dignity for significators and Moon.",
+                "outputs": ["significator_dignities"]
+              },
+              {
+                "name": "apply_horary_judgment_rules",
+                "inputs": ["horary_planets", "significator_aspects", "significator_dignities"],
+                "logic": "Apply traditional horary judgment: applying aspects suggest yes, separating aspects suggest no, retrogradation delays, combustion weakens, etc.",
+                "outputs": ["horary_judgment", "horary_qualifiers"]
+              }
+            ],
+            "outputs": ["querent_significator", "quesited_significator", "house_of_matter", "significator_aspects", "significator_dignities", "horary_judgment", "horary_qualifiers"]
+          },
+          {
+            "id": "H03_horary_narrative",
+            "label": "Horary Narrative",
+            "operations": [
+              {
+                "name": "compose_answer_statement",
+                "inputs": ["horary_judgment", "horary_qualifiers"],
+                "logic": "Generate clear yes/no/maybe answer with qualifying conditions.",
+                "outputs": ["horary_text_answer"]
+              },
+              {
+                "name": "compose_analysis",
+                "inputs": ["querent_significator", "quesited_significator", "significator_aspects", "significator_dignities"],
+                "logic": "Explain the astrological reasoning behind the judgment.",
+                "outputs": ["horary_text_analysis"]
+              },
+              {
+                "name": "compose_timing",
+                "inputs": ["significator_aspects"],
+                "logic": "If applicable, estimate timing based on aspect completion (degrees = days/weeks/months).",
+                "outputs": ["horary_text_timing"]
+              },
+              {
+                "name": "compose_advice",
+                "inputs": ["horary_judgment", "horary_qualifiers"],
+                "logic": "Provide practical advice based on the astrological configuration.",
+                "outputs": ["horary_text_advice"]
+              }
+            ],
+            "outputs": ["horary_text_answer", "horary_text_analysis", "horary_text_timing", "horary_text_advice", "horary_full_report"]
+          }
+        ]
+      }
+    },
+    
+    "synthesis_engine": {
+      "description": "Merges outputs from multiple pipelines into cohesive reports",
+      "report_types": {
+        "full_natal_with_predictive": {
+          "components": ["natal_chart", "progressed_chart", "transit_chart"],
+          "synthesis_logic": "Combine natal archetype scores with progressed and transit activations to create a developmental narrative.",
+          "output_structure": [
+            { "section": "core_identity", "source": "natal_chart.core_identity_themes" },
+            { "section": "life_path_direction", "source": "natal_chart.life_direction_themes" },
+            { "section": "archetype_profiles", "source": "natal_chart.archetype_summary" },
+            { "section": "current_developmental_phase", "source": "progressed_chart.prog_text_overview" },
+            { "section": "active_transit_windows", "source": "transit_chart.major_transits" },
+            { "section": "integrated_guidance", "source": "synthesis_engine.integrate(natal, progressed, transit)" }
+          ]
+        },
+        "relationship_synthesis": {
+          "components": ["synastry_chart", "composite_chart"],
+          "synthesis_logic": "Merge individual connection dynamics with relationship-entity identity.",
+          "output_structure": [
+            { "section": "connection_overview", "source": "synastry_chart.syn_text_overview" },
+            { "section": "relationship_identity", "source": "composite_chart.comp_text_overview" },
+            { "section": "attraction_chemistry", "source": "synastry_chart.syn_text_attraction" },
+            { "section": "shared_purpose", "source": "composite_chart.relationship_mission_themes" },
+            { "section": "challenges_growth", "source": "synthesis_engine.merge(synastry_challenges, composite_challenges)" }
+          ]
+        }
+      },
+      "integration_functions": {
+        "score_normalization": "Scale all domain scores (0-100) for comparison across chart types",
+        "theme_prioritization": "Rank themes by presence across multiple chart types (natal + progressed + transit)",
+        "temporal_layering": "Map natal fixed themes, progressed evolving themes, transit temporary activations onto timeline",
+        "contradiction_resolution": "When natal and transit suggest opposing themes, prioritize natal for identity, transit for temporary experience"
+      }
+    }
+  }
+}

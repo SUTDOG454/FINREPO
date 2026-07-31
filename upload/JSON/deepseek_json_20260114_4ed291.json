@@ -1,0 +1,20 @@
+{
+  "synastry_calculations": {
+    "aspects": {
+      "table": "synastry_aspects",
+      "fields": ["planet_a", "planet_b", "aspect_type", "orb", "strength_score"]
+    },
+    "overlays": {
+      "table": "house_overlays",
+      "fields": ["planet_owner", "planet", "house_number", "strength_score"]
+    },
+    "composite": {
+      "table": "composite_chart",
+      "fields": ["planet", "sign", "house", "aspects"]
+    },
+    "scores": {
+      "table": "compatibility_scores",
+      "fields": ["category", "score", "interpretation"]
+    }
+  }
+}

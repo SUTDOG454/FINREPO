@@ -1,0 +1,157 @@
+{
+  "dataset_metadata": {
+    "version": "4.0.0",
+    "last_updated": "2026-03-14",
+    "sources_processed": [
+      ... // previous sources
+      "Sexual Archetypes Framework (Holley, George, Green)",
+      "Complete Synastry & Relationship Analysis System v2.0",
+      "Vivian E. Robson - An Astrology Guide to Your Sex Life"
+    ]
+  },
+
+  "core_concepts": {
+    "planets": [ ... ], // unchanged, but each planet now has a sexual_archetype field (example below)
+    "signs": [ ... ],   // each sign now augmented with sexual_archetype object
+    "houses": [ ... ],
+    "aspects": [ ... ],
+    "special_points": [ ... ],
+    "asteroids": [ ... ], // each asteroid now has a sexual_archetype field
+    "fixed_stars": [ ... ]
+  },
+
+  "technique_frameworks": {
+    "house_systems": [ ... ],
+    "dignities_debilities": { ... },
+    "aspect_patterns": [ ... ],
+    "special_divisions": { ... },
+    "antiscia": { ... },
+    "arabic_parts": { ... },
+    "critical_degrees": { ... },
+    "mutual_reception": { ... },
+    "chart_shapes": { ... },
+    "astrodynes": { ... },
+    "almuten": { ... },
+    "apparent_motion": { ... },
+    "singletons": { ... },
+    "square_benefit": { ... },
+    "internal_external_manifestations": { ... },
+
+    // NEW: Synastry scoring system
+    "synastry_scoring": {
+      "description": "Point-based system for evaluating relationship compatibility",
+      "total_possible_points": 100,
+      "thresholds": {
+        "90-100": "Soulmate level – exceptional compatibility, destined connection",
+        "75-89": "Highly compatible – strong foundation, excellent potential",
+        "60-74": "Compatible – workable with effort, good potential",
+        "45-59": "Challenging – requires significant compromise and growth",
+        "30-44": "Difficult – major incompatibilities, high effort required",
+        "below_30": "Incompatible – fundamental misalignment, not recommended"
+      },
+      "scoring_components": {
+        "romantic_attraction": { "max": 25, "aspects": { ... } },
+        "emotional_compatibility": { "max": 20, "aspects": { ... } },
+        "intellectual_connection": { "max": 15, "aspects": { ... } },
+        "long_term_stability": { "max": 20, "aspects": { ... } },
+        "spiritual_soul_connection": { "max": 15, "aspects": { ... } },
+        "growth_potential": { "max": 5, "aspects": { ... } }
+      },
+      "double_whammy_bonus": 3
+    },
+
+    // NEW: Composite chart analysis
+    "composite_chart_analysis": {
+      "description": "Midpoint chart representing the relationship as an entity",
+      "interpretation": {
+        "composite_sun": { "by_sign": { ... }, "by_house": { ... } },
+        "composite_moon": { "meaning": "Emotional needs and security of the relationship" },
+        "composite_venus": { "meaning": "Love language and affection style" },
+        "composite_mars": { "meaning": "How relationship takes action and expresses passion" },
+        "composite_ascendant": { "meaning": "How relationship presents to world" },
+        "composite_aspects": { ... }
+      }
+    },
+
+    // NEW: Marriage astrology (based on Robson)
+    "marriage_astrology": {
+      "description": "Classical techniques for analyzing marriage potential and timing",
+      "barren_fruitful_signs": { ... },
+      "planets_in_seventh_house": { ... },
+      "timing_rules": {
+        "male": "Moon phase determines earliness/lateness",
+        "female": "Sun house position determines earliness/lateness"
+      },
+      "sexual_abnormalities": { ... }
+    }
+  },
+
+  "relationship_frameworks": {
+    "sexual_archetypes_framework": {
+      "overview": "Comprehensive mapping of sexual issues across 12 zodiac archetypes and select asteroids",
+      "research_basis": "Work of Jeffrey Wolf Green, Demetra George, and Jason Holley",
+      "zodiac_archetypes_detailed": { ... }, // full content from provided JSON
+      "asteroids_planetoids_sexual_dimensions": { ... } // full content
+    },
+    "synastry_relationship_engine": {
+      "overview": "Complete system for analyzing relationship compatibility",
+      "synastry_scoring_system": { ... },
+      "cross_aspect_synastry_detailed": { ... },
+      "house_overlay_synastry": { ... },
+      "composite_chart_analysis": { ... },
+      "davison_relationship_chart": { ... },
+      "magi_astrology_linkages": { ... },
+      "asteroid_synastry": { ... }
+    },
+    "marriage_astrology_framework": {
+      "overview": "Comprehensive system for analyzing marriage potential, compatibility, timing, and sexual dynamics",
+      "conceptual_foundation": { ... },
+      "astrological_factors_sex_classification": { ... },
+      "sex_outlook_of_signs": { ... },
+      "planets_in_seventh_house_marriage_indicators": { ... },
+      "sexual_abnormalities_framework": { ... },
+      "determining_marriage_or_celibacy": { ... },
+      "determining_date_of_marriage": { ... },
+      "houses_and_marriage_detailed": { ... },
+      "seventh_house_rulership": { ... }
+    },
+    "synthesis_and_reporting": {
+      "overview": "Integration of all frameworks into unified interpretation system",
+      "delineation_methodology": { ... },
+      "interpretation_framework": { ... },
+      "reporting_guidelines": { ... }
+    }
+  },
+
+  "interpretation_templates": {
+    // existing templates ...
+    "relationship_synthesis": {
+      "description": "Template for generating relationship reports",
+      "sections": [
+        "individual analysis",
+        "synastry score",
+        "composite analysis",
+        "marriage indicators",
+        "sexual compatibility"
+      ]
+    }
+  },
+
+  "case_studies": [
+    // existing case studies, plus any new relationship examples
+    {
+      "name": "Sample Relationship (A+B)",
+      "synastry_score": 87,
+      "classification": "Highly compatible",
+      "notable_aspects": [ "Venus conjunct Mars", "Sun trine Moon" ]
+    }
+  ],
+
+  "contradictions_registry": [
+    // existing entries
+    {
+      "concept": "sexual_abnormalities",
+      "note": "Vivian Robson's work (1930s) uses terminology and classifications that may be considered outdated; modern astrologers may interpret these patterns differently."
+    }
+  ]
+}

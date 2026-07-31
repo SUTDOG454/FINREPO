@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "title": "Unified Midpoint Synthesis Engine",
+    "sources": ["McBroom - Midpoints", "Sandbach - Kabbalistic Midpoints"],
+    "version": "1.0.0",
+    "description": "Merged dataset of astrological midpoint keywords, weights, and interpretive frameworks."
+  },
+  "midpoints": [
+    {
+      "id": 1,
+      "pair": "Sun/Moon",
+      "glyphs": "☉/☽",
+      "fastest": "Moon",
+      "dictionary": {
+        "keywords": ["Ego seeking emotion", "Identity through nurture", "Vitality", "Public/Private balance"],
+        "essence": "The breath of life; the heartbeat of the self.",
+        "principle": "The flow of energy from subconscious to conscious.",
+        "process": "One becomes aware of each emotion as it arises and integrates it.",
+        "action": "Life purpose and ego definition can be accomplished through emotional integration and nurture."
+      },
+      "activation": {
+        "mercury": "Ability to balance feeling with thinking when communicating.",
+        "venus": "To feel a full and complete love when one loves.",
+        "mars": "Tremendous vitality manifesting through ones actions.",
+        "jupiter": "Whole-hearted enthusiasm. Thriving on hope.",
+        "saturn": "The tendency to conserve energy and desire deeper involvements.",
+        "uranus": "To direct energies in an independent or sporadic manner.",
+        "neptune": "Vitality strongly influenced by psychic sensitivity.",
+        "pluto": "The tendency to be obsessive in the use of one's energy.",
+        "node": "The need to whole-heartedly embrace new experiences.",
+        "asc": "The ability to project much vitality through one's personality.",
+        "mc": "Dedication, body and soul, to one's spiritual path or career."
+      },
+      "examples": {
+        "mcBroom": [
+          {
+            "name": "Arnold Schwarzenegger",
+            "focal": "Asc = ☉/☽",
+            "interpretation": "Identity definition accomplished through Leo ego and Capricorn emotional discipline."
+          },
+          {
+            "name": "Howard Cosell",
+            "focal": "Asc = ☉/☽",
+            "interpretation": "Assertive, aggressive, and verbose self-projection."
+          }
+        ]
+      },
+      "weighting": {
+        "baseOrb": "2.00",
+        "extendedOrb": "2.30",
+        "exactBonus": 50
+      }
+    },
+    {
+      "id": 4,
+      "pair": "Sun/Mars",
+      "glyphs": "☉/♂",
+      "fastest": "Mars",
+      "dictionary": {
+        "keywords": ["Assertive purpose", "Combat for the ego", "Drive", "Willpower", "Courage"],
+        "essence": "The warrior’s conscious charge.",
+        "principle": "Purposeful assertiveness. The ability to gear actions toward long-range goals.",
+        "process": "Actively dismantling the negative ego so the spiritual self may reflect.",
+        "action": "Life purpose can be accomplished through energetic, relentless drive and self-promotion."
+      },
+      "examples": {
+        "mcBroom": [
+          {
+            "name": "Ernest Hemingway",
+            "focal": "☉ = ♂/♅",
+            "interpretation": "Ego definition through energetic drive toward individualistic expression. 'A Farewell to Arms'."
+          },
+          {
+            "name": "Jim Bakker",
+            "focal": "☉ = ♂/♄",
+            "interpretation": "Ego definition through fierce determination. 'Move That Mountain!'"
+          }
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "pair": "Aries Point (AP)",
+      "glyphs": "0° Cardinal",
+      "fastest": "N/A",
+      "dictionary": {
+        "keywords": ["Public projection", "Fame", "Notoriety", "Collective attention", "The world as stage"],
+        "essence": "The spotlight of destiny.",
+        "action": "There is a potential for public projection..."
+      },
+      "examples": {
+        "mcBroom": [
+          {
+            "name": "Jim Henson",
+            "focal": "AP = ☉ = ☿/♆",
+            "interpretation": "Public projection of ego through imaginative communication (The Muppets)."
+          },
+          {
+            "name": "Charles Dickens",
+            "focal": "AP = ♃/♄",
+            "interpretation": "Public projection through overcoming obstacles (best of times/worst of times)."
+          }
+        ]
+      },
+      "weighting": {
+        "focalPointBonus": 25
+      }
+    }
+  ],
+  "framework": {
+    "calculation": {
+      "method": "90_Degree_Dial",
+      "formula": "(A_long + B_long) / 2",
+      "reduction": "Modulo 90"
+    },
+    "orbs": {
+      "default": "2.00",
+      "sun_moon_asc_mc": "2.30",
+      "aries_point": "2.00"
+    },
+    "weighting_algorithm": {
+      "exact": 50,
+      "within_30m": 40,
+      "within_1d": 30,
+      "within_1.5d": 20,
+      "within_2d": 10,
+      "aries_point_focal": 25,
+      "unaspected_focal": 30,
+      "closest_picture": 40,
+      "t_square_apex": 20,
+      "yod": 15
+    },
+    "synthesis_protocol": [
+      "Step1: Identify Sun/Moon and ASC/MC midpoints",
+      "Step2: Weight personal planet focal points",
+      "Step3: Diagnose unaspected planets via closest midpoint",
+      "Step4: Apply Aries Point lens",
+      "Step5: Extract the 'Closest Picture' reflex",
+      "Step6: Translate aspect patterns to midpoint equations",
+      "Step7: Merge top 5 weighted pictures into unified narrative"
+    ]
+  }
+}

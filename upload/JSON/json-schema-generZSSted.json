@@ -1,0 +1,6773 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"async_status": {
+			"type": "null"
+		},
+		"blocked_urls": {
+			"type": "array"
+		},
+		"context_scopes": {
+			"type": "null"
+		},
+		"conversation_id": {
+			"type": "string"
+		},
+		"conversation_origin": {
+			"type": "null"
+		},
+		"conversation_template_id": {
+			"type": "null"
+		},
+		"create_time": {
+			"type": "number"
+		},
+		"current_node": {
+			"type": "string"
+		},
+		"default_model_slug": {
+			"type": "string"
+		},
+		"disabled_tool_ids": {
+			"type": "array"
+		},
+		"gizmo_id": {
+			"type": "null"
+		},
+		"gizmo_type": {
+			"type": "null"
+		},
+		"is_archived": {
+			"type": "boolean"
+		},
+		"is_do_not_remember": {
+			"type": "boolean"
+		},
+		"is_read_only": {
+			"type": "null"
+		},
+		"is_starred": {
+			"type": "null"
+		},
+		"is_study_mode": {
+			"type": "boolean"
+		},
+		"mapping": {
+			"type": "object",
+			"properties": {
+				"0087ccd6-7130-4b31-8642-7403a960a51c": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"attachments": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"file_token_size": {
+																"type": "integer"
+															},
+															"id": {
+																"type": "string"
+															},
+															"mime_type": {
+																"type": "string"
+															},
+															"name": {
+																"type": "string"
+															},
+															"size": {
+																"type": "integer"
+															}
+														}
+													}
+												]
+											}
+										},
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": [ "number", "null" ]
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"02fd7994-b213-4619-8fe0-db2332a073af": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"079a03a3-4c8b-4a94-9f1e-daae3ea83f9a": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"1169f352-9d3a-4702-b8e2-158f6a556719": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"assets": {
+											"type": "null"
+										},
+										"content_type": {
+											"type": "string"
+										},
+										"result": {
+											"type": "string"
+										},
+										"summary": {
+											"type": "string"
+										},
+										"tether_id": {
+											"type": "null"
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"command": {
+											"type": "string"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"status": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"1436cf1e-19c2-4b99-bc4b-25c1235600b2": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"assets": {
+											"type": "null"
+										},
+										"content_type": {
+											"type": "string"
+										},
+										"result": {
+											"type": "string"
+										},
+										"summary": {
+											"type": "null"
+										},
+										"tether_id": {
+											"type": "null"
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"cloud_doc_urls": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "null" } ]
+											}
+										},
+										"command": {
+											"type": "string"
+										},
+										"contextual_answers_available_sources": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"is_contextual_answers_supported": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"retrieval_turn_number": {
+											"type": "integer"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"156d4a99-c993-4358-b2a2-b9a4f3c4b691": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"language": {
+											"type": "string"
+										},
+										"response_format_name": {
+											"type": "null"
+										},
+										"text": {
+											"type": "string"
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"is_loading_message": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"1df2f176-dc59-4a79-870e-727244439660": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"23217b10-dfa3-4df1-9628-e358f9d6a5b5": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"system_hints": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"2407726b-2c4e-4d02-b85f-4d6c5e04f8ce": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"2e61220b-a175-4168-8548-201e5fde2704": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"319ca177-802b-418a-ade8-127e5d510322": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"37798219-46af-4b0a-8c2a-fb05edee52ba": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"38e285f2-7858-4697-913a-9a8d78355216": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"39ad1f7c-613a-4003-9a74-8780ae980f43": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"3e45e02a-b846-4c1e-9e40-d09bf2293862": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"43e3ef64-8419-4023-8fa7-93a91352967d": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"asset_pointer": {
+																"type": "string"
+															},
+															"content_type": {
+																"type": "string"
+															},
+															"fovea": {
+																"type": "null"
+															},
+															"height": {
+																"type": "integer"
+															},
+															"metadata": {
+																"type": "object",
+																"properties": {
+																	"asset_pointer_link": {
+																		"type": "null"
+																	},
+																	"container_pixel_height": {
+																		"type": "null"
+																	},
+																	"container_pixel_width": {
+																		"type": "null"
+																	},
+																	"dalle": {
+																		"type": "null"
+																	},
+																	"emu_omit_glimpse_image": {
+																		"type": "null"
+																	},
+																	"emu_patches_override": {
+																		"type": "null"
+																	},
+																	"generation": {
+																		"type": "null"
+																	},
+																	"gizmo": {
+																		"type": "null"
+																	},
+																	"lpe_keep_patch_ijhw": {
+																		"type": "null"
+																	},
+																	"sanitized": {
+																		"type": "boolean"
+																	},
+																	"watermarked_asset_pointer": {
+																		"type": "null"
+																	}
+																}
+															},
+															"size_bytes": {
+																"type": "integer"
+															},
+															"width": {
+																"type": "integer"
+															}
+														}
+													},
+													{
+														"type": "string"
+													}
+												]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"attachments": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"height": {
+																"type": "integer"
+															},
+															"id": {
+																"type": "string"
+															},
+															"mime_type": {
+																"type": "string"
+															},
+															"name": {
+																"type": "string"
+															},
+															"size": {
+																"type": "integer"
+															},
+															"width": {
+																"type": "integer"
+															}
+														}
+													}
+												]
+											}
+										},
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"45540f7b-79c6-4133-bc05-0d65f3e3a854": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array"
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"4f28ec88-179e-4f74-be7c-2f58d12a4e5f": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "string"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"async_task_id": {
+											"type": "string"
+										},
+										"async_task_title": {
+											"type": "string"
+										},
+										"b1de6e2_rm": {
+											"type": "boolean"
+										},
+										"citations": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"citation_format_type": {
+																"type": "string"
+															},
+															"end_ix": {
+																"type": "integer"
+															},
+															"metadata": {
+																"type": "object",
+																"properties": {
+																	"extra": {
+																		"type": "object",
+																		"properties": {
+																			"cited_message_id": {
+																				"type": "string"
+																			},
+																			"cited_message_idx": {
+																				"type": "integer"
+																			},
+																			"connector_source": {
+																				"type": [ "string", "null" ]
+																			},
+																			"end_line_num": {
+																				"type": "integer"
+																			},
+																			"evidence_text": {
+																				"type": "string"
+																			},
+																			"search_result_idx": {
+																				"type": "null"
+																			},
+																			"start_line_num": {
+																				"type": "integer"
+																			}
+																		}
+																	},
+																	"og_tags": {
+																		"type": "null"
+																	},
+																	"pub_date": {
+																		"type": "null"
+																	},
+																	"text": {
+																		"type": "string"
+																	},
+																	"title": {
+																		"type": "string"
+																	},
+																	"type": {
+																		"type": "string"
+																	},
+																	"url": {
+																		"type": "string"
+																	},
+																	"asset_pointer_links": {
+																		"type": "array"
+																	},
+																	"clicked_from_title": {
+																		"type": "string"
+																	},
+																	"clicked_from_url": {
+																		"type": "string"
+																	}
+																}
+															},
+															"start_ix": {
+																"type": "integer"
+															},
+															"invalid_reason": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"content_references": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"alt": {
+																"type": "null"
+															},
+															"attribution": {
+																"type": "string"
+															},
+															"end_idx": {
+																"type": "integer"
+															},
+															"icon_type": {
+																"type": "null"
+															},
+															"matched_text": {
+																"type": "string"
+															},
+															"pub_date": {
+																"type": "null"
+															},
+															"snippet": {
+																"type": "string"
+															},
+															"start_idx": {
+																"type": "integer"
+															},
+															"title": {
+																"type": "string"
+															},
+															"type": {
+																"type": "string"
+															},
+															"url": {
+																"type": "string"
+															},
+															"asset_pointer_links": {
+																"type": "array"
+															},
+															"clicked_from_title": {
+																"type": "string"
+															},
+															"clicked_from_url": {
+																"type": "string"
+															},
+															"invalid": {
+																"type": "boolean"
+															}
+														}
+													}
+												]
+											}
+										},
+										"is_async_task_result_message": {
+											"type": "boolean"
+										},
+										"model_switcher_deny": {
+											"type": "array"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"51297b80-920c-437a-9ab7-ade3a72f40c9": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"517ae287-ad1f-42c3-834a-1b245b8fbb02": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"default_model_slug": {
+											"type": "string"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"54163e59-196a-48f3-8af9-1cd8b66902a0": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"assets": {
+											"type": "null"
+										},
+										"content_type": {
+											"type": "string"
+										},
+										"result": {
+											"type": "string"
+										},
+										"summary": {
+											"type": "string"
+										},
+										"tether_id": {
+											"type": "null"
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"command": {
+											"type": "string"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"status": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"55bde03c-7b76-493d-b536-fb1439f77030": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"59ffd589-89a8-44f5-8772-a72b0fb57d21": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"5bc3d650-961e-4abb-8d6e-a055a685cc88": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"608cb325-ac9c-464b-8b7f-77a260ebc776": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"61199bcd-e655-4938-924e-11bdf9872f1a": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"641ca57c-20c6-46dd-8bdf-1ce8a1c3c0da": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"6702112b-d3fe-409e-9cff-c13fd78d9620": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"6d39f633-671f-4b9a-9bbe-30b1db80377f": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"model_set_context": {
+											"type": "string"
+										},
+										"repo_summary": {
+											"type": "null"
+										},
+										"repository": {
+											"type": "null"
+										},
+										"structured_context": {
+											"type": "null"
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"default_model_slug": {
+											"type": "string"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"6e150de7-9eed-4d84-9128-8face022040c": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"72ea407e-cdbf-4f24-9612-fb4c7a8601b5": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"760240eb-937f-41c9-a28d-42733933f091": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"7a9752d9-33e7-484a-8772-f7751c40f12c": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"default_model_slug": {
+											"type": "string"
+										},
+										"is_visually_hidden_from_conversation": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"rebase_system_message": {
+											"type": "boolean"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"7d8a2697-f79c-4602-9f6a-225012592856": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"8e353ca1-6c0b-420a-8d2a-aafb30c8620a": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"944d5f59-03c0-48a4-a023-1637c5f4e3b2": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"95d460de-9bb5-4ebf-8ec4-4a2733816f86": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"a32367f3-2968-48a3-be3a-604062ca8a63": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "null"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"is_visually_hidden_from_conversation": {
+											"type": "boolean"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"ac2b61ce-fdc1-4093-9a94-33e0a10aed1a": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"b8f73b54-332d-456b-933c-f451591d4c7e": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"attachments": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"file_token_size": {
+																"type": "integer"
+															},
+															"id": {
+																"type": "string"
+															},
+															"mime_type": {
+																"type": "string"
+															},
+															"name": {
+																"type": "string"
+															},
+															"size": {
+																"type": "integer"
+															}
+														}
+													}
+												]
+											}
+										},
+										"dictation": {
+											"type": "boolean"
+										},
+										"dictation_edited": {
+											"type": "boolean"
+										},
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"baf0d619-90f0-492e-a9c2-1e6bd64c269d": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"default_model_slug": {
+											"type": "string"
+										},
+										"is_visually_hidden_from_conversation": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"bbea979e-6fa6-42a7-9530-219962ff4c27": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"c4bf3e8a-04b5-4ea5-8019-15d694205053": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"domain": {
+											"type": "string"
+										},
+										"tether_id": {
+											"type": "null"
+										},
+										"text": {
+											"type": "string"
+										},
+										"title": {
+											"type": "string"
+										},
+										"url": {
+											"type": "string"
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"command": {
+											"type": "string"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"is_visually_hidden_from_conversation": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"c5e23eb8-0138-427d-9c7a-3e8fd2caf1be": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"c99f5f53-7207-48d0-abeb-9a05977afe9f": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"client-created-root": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "null"
+						},
+						"parent": {
+							"type": "null"
+						}
+					}
+				},
+				"d84bc490-8aad-4e18-ba0e-fb5c48bc77dd": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"default_model_slug": {
+											"type": "string"
+										},
+										"is_visually_hidden_from_conversation": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"e4caf69a-d3b8-48e5-b367-ad4e4c43b4a4": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array"
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"async_task_conversation_id": {
+											"type": "string"
+										},
+										"async_task_created_at": {
+											"type": "string"
+										},
+										"async_task_id": {
+											"type": "string"
+										},
+										"async_task_prompt": {
+											"type": "string"
+										},
+										"async_task_status_messages": {
+											"type": "object",
+											"properties": {
+												"cancelled": {
+													"type": "string"
+												},
+												"completed": {
+													"type": "string"
+												},
+												"completed_no_time": {
+													"type": "string"
+												},
+												"completed_with_time": {
+													"type": "string"
+												},
+												"error": {
+													"type": "string"
+												},
+												"initial": {
+													"type": "string"
+												}
+											}
+										},
+										"async_task_title": {
+											"type": "string"
+										},
+										"async_task_type": {
+											"type": "string"
+										},
+										"b1de6e2_s": {
+											"type": "boolean"
+										},
+										"command": {
+											"type": "string"
+										},
+										"deep_research_version": {
+											"type": "string"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"e89466d7-f32e-490d-91c7-73138a426588": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"dictation": {
+											"type": "boolean"
+										},
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"system_hints": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"f043ac66-c4ce-423b-8eb1-35706bb18d2b": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"domain": {
+											"type": "string"
+										},
+										"tether_id": {
+											"type": "null"
+										},
+										"text": {
+											"type": "string"
+										},
+										"title": {
+											"type": "string"
+										},
+										"url": {
+											"type": "string"
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"command": {
+											"type": "string"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"is_visually_hidden_from_conversation": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"fa33eca8-a7d9-46d6-8e67-29754feed482": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"default_model_slug": {
+											"type": "string"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"fab3aa94-08d1-4a1b-84ee-747647aa59c7": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "string"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"command": {
+											"type": "string"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"is_visually_hidden_from_conversation": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"permissions": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"notification_channel_id": {
+																"type": "string"
+															},
+															"notification_channel_name": {
+																"type": "string"
+															},
+															"notification_priority": {
+																"type": "integer"
+															},
+															"status": {
+																"type": "string"
+															},
+															"type": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"fbe6bce6-879c-4fbc-bb9d-975b20321e06": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "boolean"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"citations": {
+											"type": "array"
+										},
+										"content_references": {
+											"type": "array"
+										},
+										"default_model_slug": {
+											"type": "string"
+										},
+										"finish_details": {
+											"type": "object",
+											"properties": {
+												"stop_tokens": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "integer"
+															}
+														]
+													}
+												},
+												"type": {
+													"type": "string"
+												}
+											}
+										},
+										"is_complete": {
+											"type": "boolean"
+										},
+										"message_type": {
+											"type": "string"
+										},
+										"model_slug": {
+											"type": "string"
+										},
+										"model_switcher_deny": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"context": {
+																"type": "string"
+															},
+															"description": {
+																"type": "string"
+															},
+															"is_available": {
+																"type": "boolean"
+															},
+															"reason": {
+																"type": "string"
+															},
+															"slug": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"parent_id": {
+											"type": "string"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				},
+				"feea4389-0e3c-4d3d-8821-6a2609e74d02": {
+					"type": "object",
+					"properties": {
+						"children": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"id": {
+							"type": "string"
+						},
+						"message": {
+							"type": "object",
+							"properties": {
+								"author": {
+									"type": "object",
+									"properties": {
+										"metadata": {
+											"type": "object"
+										},
+										"name": {
+											"type": "null"
+										},
+										"role": {
+											"type": "string"
+										}
+									}
+								},
+								"channel": {
+									"type": "null"
+								},
+								"content": {
+									"type": "object",
+									"properties": {
+										"content_type": {
+											"type": "string"
+										},
+										"parts": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"create_time": {
+									"type": "number"
+								},
+								"end_turn": {
+									"type": "null"
+								},
+								"id": {
+									"type": "string"
+								},
+								"metadata": {
+									"type": "object",
+									"properties": {
+										"message_source": {
+											"type": "null"
+										},
+										"request_id": {
+											"type": "string"
+										},
+										"selected_github_repos": {
+											"type": "array"
+										},
+										"serialization_metadata": {
+											"type": "object",
+											"properties": {
+												"custom_symbol_offsets": {
+													"type": "array"
+												}
+											}
+										},
+										"timestamp_": {
+											"type": "string"
+										}
+									}
+								},
+								"recipient": {
+									"type": "string"
+								},
+								"status": {
+									"type": "string"
+								},
+								"update_time": {
+									"type": "null"
+								},
+								"weight": {
+									"type": "integer"
+								}
+							}
+						},
+						"parent": {
+							"type": "string"
+						}
+					}
+				}
+			}
+		},
+		"memory_scope": {
+			"type": "string"
+		},
+		"moderation_results": {
+			"type": "array"
+		},
+		"owner": {
+			"type": "null"
+		},
+		"plugin_ids": {
+			"type": "null"
+		},
+		"safe_urls": {
+			"type": "array",
+			"items": {
+				"oneOf": [ { "type": "string" } ]
+			}
+		},
+		"sugar_item_id": {
+			"type": "null"
+		},
+		"sugar_item_visible": {
+			"type": "boolean"
+		},
+		"voice": {
+			"type": "null"
+		}
+	}
+}

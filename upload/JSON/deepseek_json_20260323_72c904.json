@@ -1,0 +1,557 @@
+{
+  "part": "1/2",
+  "master_meta": {
+    "title": "Master Unified Astrological Reference – Complete Verbose Synthesis",
+    "version": "4.2",
+    "compiled_at": "2026-02-18T20:55:00-05:00",
+    "description": "Exhaustive, highly verbose integration of planetary aspects (TimePassages table with exact keywords and descriptions, Sue Tompkins psychological and relational depth, Bil Tierney hemicycle principles and pattern analysis), fate mythology and Pluto/Moira framework (Liz Greene), sexual archetypes with Vedic kama and Tantric chakra expansions (Jeffrey Wolf Green, Demetra George, Jason Holley, Brihat Parashara influences), kundalini activation transits with maximally detailed descriptions (Barbara Hand Clow framework expanded, including Neptune opposition and Pluto square transits), Tantric paths, chakra-planet correspondences, and calculation/methodology workflows.",
+    "sources": [
+      "TimePassages Astrology Software Aspects Guide (full table, keywords, orbs, major/minor descriptions)",
+      "Sue Tompkins - Aspects in Astrology (psychological nuance, applying/separating, harmonic symbolism)",
+      "Bil Tierney - Dynamics of Aspect Analysis (hemicycle phasing, uncommon aspects, configurations)",
+      "Liz Greene - The Astrology of Fate (Moira, feminine necessity, mythic layers)",
+      "Jeffrey Wolf Green / Demetra George / Jason Holley (sexual archetypes)",
+      "Brihat Parashara Hora Shastra & Jyotish kama indicators",
+      "Barbara Hand Clow - Astrology and the Rising of Kundalini (detailed transit descriptions, liquid light of sex)",
+      "Traditional Tantric systems (paths: Dakshina, Vama, Kaula; chakra-planet alignments)",
+      "Astrology King, AstroLibrary, Patheos, and other sources for Neptune opposition and Pluto square insights",
+      "Ibn Ezra, Vedic classics, and modern relationship astrology (marriage delays, celibacy, forms)"
+    ]
+  },
+  "midpoint_framework": { ... },  // (unchanged from previous master – omitted here for brevity)
+  "statistical_studies": { ... }, // (unchanged – omitted)
+  "midpoints_resource": { ... },   // (unchanged – omitted)
+  "cross_study_mappings": { ... }, // (unchanged – omitted)
+  "aspects": {
+    "meta": {
+      "orbs_policy": "Major aspects: 7–8° standard (up to 12° when Sun or Moon involved); Minor aspects: 1–2°; Quintile and related: 2° maximum. Orbs tighten for higher harmonics and outer planets.",
+      "phasing": "Waxing (0°–180°): formative, self-building, subjective impulse; Waning (180°–360°): evaluative, social, objective integration (Tierney hemicycle model).",
+      "tantric_view": "Aspects as prana conduits; conjunction fuses Shiva-Shakti in bindu; opposition mirrors ida-pingala polarity; square generates tapas heat for ascent; trine facilitates effortless flow; quincunx demands nadi refinement."
+    },
+    "major_aspects": [
+      {
+        "name": "Conjunction",
+        "symbol": "☌",
+        "degree": 0,
+        "orb": "8° ± (up to 12° for Sun/Moon)",
+        "type": "Major",
+        "phase": "Waxing start (transitional point of cycle)",
+        "timepassages_keyword": "Blending",
+        "timepassages_desc": "The strongest blend of energies represented by the two planets.",
+        "tompkins": "Merged energies act as one unit; highly subjective; potential blind spot to others; self-motivated drive; stellium creates complex internal fusion.",
+        "tierney": "Intense self-relatedness; strongest aspect; pure subjective activity without inner/outer focus; blind spot to objectivity.",
+        "tantric": "Primal bindu fusion; intense ignition of kundalini at merger point; ojas (vital essence) explosion; risk of overload or possession if unbalanced."
+      },
+      {
+        "name": "Opposition",
+        "symbol": "☍",
+        "degree": 180,
+        "orb": "8° ± (up to 12° for luminaries)",
+        "type": "Major-hard",
+        "phase": "Waning peak (opposition point)",
+        "timepassages_keyword": "Dynamic (Difficult)",
+        "timepassages_desc": "The planetary energies are polarized; outer events stimulate their interaction; integration is the challenge.",
+        "tompkins": "Polarity and projection; relationship arena; mutual checking of each other's extremism; requires compromise and awareness through 'other'.",
+        "tierney": "Evaluative processes; balance individual vs. social; demands compromise; outer events force interaction.",
+        "tantric": "Shiva-Shakti polarity mirror; ida-pingala tension; relational maithuna integration or energetic blockage."
+      },
+      {
+        "name": "Trine",
+        "symbol": "△",
+        "degree": 120,
+        "orb": "8° ± (up to 10° for luminaries)",
+        "type": "Major-soft",
+        "phase": "Waxing",
+        "timepassages_keyword": "Flowing (Easy)",
+        "timepassages_desc": "The planetary energies flow smoothly; the connection is easy and beneficial.",
+        "tompkins": "Smooth, flowing support; innate talents enjoyed; lines of least resistance; healing capacity; risk of complacency or laziness.",
+        "tierney": "Easy channeling of energy; creativity and intelligence; lacks dynamism without conscious effort.",
+        "tantric": "Effortless shakti circulation through aligned nadis; supports devotional (bhakti) tantra; risk of stagnation without disciplined sadhana."
+      },
+      {
+        "name": "Square",
+        "symbol": "□",
+        "degree": 90,
+        "orb": "8° ± (up to 10° for luminaries)",
+        "type": "Major-hard",
+        "phase": "Waxing",
+        "timepassages_keyword": "Dynamic (Difficult)",
+        "timepassages_desc": "The planetary energies conflict; internal and creative tensions bring rich rewards through effort over time.",
+        "tompkins": "Cross-purposes; forces grappling with matter; builds character and resilience; excess energy demands concrete action.",
+        "tierney": "Trigger for crisis and problem-solving; essential for emergence of selfhood; creative tension yields rewards through persistence.",
+        "tantric": "Transformative tapas (inner heat); kundalini struggle against ego resistance; rewards disciplined effort with profound energy release."
+      },
+      {
+        "name": "Sextile",
+        "symbol": "✳",
+        "degree": 60,
+        "orb": "6° ±",
+        "type": "Major-soft",
+        "phase": "Waxing",
+        "timepassages_keyword": "Flowing (Easy)",
+        "timepassages_desc": "The planetary energies flow together, open into new possibilities, new connections.",
+        "tompkins": "Aptitude requiring mild push; enjoyment of talent; valued more consciously than trines; opens intellectual and rhythmic possibilities.",
+        "tantric": "Subtle opportunity for activation; conscious entry into sadhana; supportive for pranayama, mantra, or experimental tantric techniques."
+      }
+    ],
+    "minor_aspects": [
+      {
+        "name": "Inconjunct / Quincunx",
+        "degree": 150,
+        "orb": "4° ±",
+        "type": "Minor-hard",
+        "phase": "Waning",
+        "timepassages_keyword": "Dynamic (Difficult)",
+        "timepassages_desc": "The planetary energies do not flow smoothly, one or the other predominates; discrimination must be employed.",
+        "tantric": "Subtle misalignment in nadis/chakras; demands viveka (discrimination) and refinement for shakti flow."
+      },
+      {
+        "name": "Quintile",
+        "degree": 72,
+        "orb": "2° ±",
+        "type": "Minor-soft",
+        "timepassages_keyword": "Flowing (Easy)",
+        "timepassages_desc": "The planetary energies are positively linked, subtle, and spiritual in dimension.",
+        "tantric": "Pentagram of manifestation; subtle genius in ritual, visionary, or creative tantra."
+      },
+      {
+        "name": "Semi-Sextile",
+        "degree": 30,
+        "orb": "2° ±",
+        "timepassages_keyword": "Dynamic (Difficult)",
+        "timepassages_desc": "The planetary energies attract each other, require effort, allow entry of new information.",
+        "tantric": "Latent shakti attraction; subtle friction opens new tantric insight or resource."
+      },
+      {
+        "name": "Semi-Square",
+        "degree": 45,
+        "orb": "2° ±",
+        "timepassages_keyword": "Dynamic (Difficult)",
+        "timepassages_desc": "The planetary energies conflict in determined subtle tension; calmness is required.",
+        "tantric": "Subtle buildup to transformative release."
+      },
+      {
+        "name": "Sesquiquadrate",
+        "degree": 135,
+        "orb": "2° ±",
+        "timepassages_keyword": "Dynamic (Difficult)",
+        "timepassages_desc": "The planetary energies conflict in determined subtle tension; control is required.",
+        "tantric": "Persistent waning tension; demands control in advanced practices (e.g., bandhas during maithuna)."
+      }
+    ],
+    "configurations": {
+      "tierney_patterns": [
+        {"name": "T-Square", "desc": "Tension outlet at apex planet; focal crisis and growth; kundalini pressure point."},
+        {"name": "Yod", "desc": "Finger of fate; quincunx focus with sextile base; karmic adjustment in tantric path."},
+        {"name": "Grand Trine", "desc": "Harmonious talent flow; risk of complacency; effortless shakti circulation."},
+        {"name": "Mystic Rectangle", "desc": "Balanced opposition with trines; integrative potential; advanced maithuna support."}
+      ]
+    }
+  },
+  "sexual_archetypes": {
+    "meta": {
+      "notes": "Associations apply when archetypes are prominent in the sexual signature. Integrated with Vedic kama, Tantric chakra flows, and kundalini themes."
+    },
+    "zodiac_archetypes": [
+      {
+        "sign": "Aries",
+        "archetype_name": "The Warrior / Pioneer",
+        "sexual_expression": "Assertive, direct, competitive, desire for conquest and new experiences; can be impulsive and impatient.",
+        "vedic_sexual_issues": "Kama with aggression; potential for burns (krodha) if unchecked; need for channeling into sacred tapas.",
+        "tantric_sexual_issues": "Muladhara/sacral fiery activation; risk of premature release; requires grounding through earth-based practice."
+      },
+      {
+        "sign": "Taurus",
+        "archetype_name": "The Sensualist / Earth Lover",
+        "sexual_expression": "Slow, steady, sensual, deeply tactile; values physical pleasure and endurance; can be possessive.",
+        "vedic_sexual_issues": "Kama with indulgence; potential for attachment (raga) and inertia (tamas); need for ritual to spiritualize desire.",
+        "tantric_sexual_issues": "Sacral/Svadhisthana grounded in earth; stable but can block ascent if over‑attached; tantra: use of senses as offerings."
+      },
+      {
+        "sign": "Gemini",
+        "archetype_name": "The Lover of Ideas / Trickster",
+        "sexual_expression": "Intellectual, curious, playful, communicative; enjoys variety and mental stimulation; can be detached.",
+        "vedic_sexual_issues": "Kama with restlessness; potential for duplicity (maya) and scattered energy; need for mantra focus.",
+        "tantric_sexual_issues": "Visuddhi throat activation; words become erotic; risk of mental dissipation; practice: sacred chanting during union."
+      },
+      {
+        "sign": "Cancer",
+        "archetype_name": "The Nurturer / Mother",
+        "sexual_expression": "Emotional, protective, seeks deep bonding and security; moody, can be clannish; sexuality tied to feeling safe.",
+        "vedic_sexual_issues": "Kama with emotional fluctuation; potential for smothering (moha); need for heart‑centered devotion.",
+        "tantric_sexual_issues": "Anahata heart center; love as sacred offering; risk of emotional dependency; tantra: breath‑sharing practices."
+      },
+      {
+        "sign": "Leo",
+        "archetype_name": "The King / Performer",
+        "sexual_expression": "Dramatic, warm, generous, seeks admiration and creative expression; can be egocentric and dominating.",
+        "vedic_sexual_issues": "Kama with pride (ahamkara); potential for ego‑driven performance; need for self‑less devotion.",
+        "tantric_sexual_issues": "Manipura solar plexus; fire of will transmuted into creative shakti; risk of power games; tantra: partner worship."
+      },
+      {
+        "sign": "Virgo",
+        "archetype_name": "The Healer / Analyst",
+        "sexual_expression": "Discriminating, service‑oriented, attentive to detail, can be perfectionistic; sexuality expressed through healing touch.",
+        "vedic_sexual_issues": "Kama with analysis; potential for criticism and worry; need for surrender (prapatti).",
+        "tantric_sexual_issues": "Manipula/Visuddhi interplay; purification rituals; risk of performance anxiety; tantra: sacred massage."
+      },
+      {
+        "sign": "Libra",
+        "archetype_name": "The Lover / Diplomat",
+        "sexual_expression": "Romantic, seeks balance, beauty, harmony in union; can be indecisive and people‑pleasing.",
+        "vedic_sexual_issues": "Kama with idealization; potential for co‑dependency; need for equal giving/receiving.",
+        "tantric_sexual_issues": "Anahata heart with Ajna vision; sacred partnership; risk of losing self; tantra: yab‑yum balance."
+      },
+      {
+        "sign": "Scorpio",
+        "archetype_name": "The Magician / Alchemist",
+        "sexual_expression": "Intense, passionate, secretive, seeks deep merging and transformation; can be obsessive and jealous.",
+        "vedic_sexual_issues": "Kama with secrecy (gupta); potential for manipulation (kuṭila); need for transmutation into wisdom.",
+        "tantric_sexual_issues": "Svadhisthana and Muladhara activation; death‑rebirth in union; risk of obsession; tantra: alchemical sex."
+      },
+      {
+        "sign": "Sagittarius",
+        "archetype_name": "The Seeker / Philosopher",
+        "sexual_expression": "Adventurous, expansive, optimistic, seeks freedom through shared exploration; can be blunt and commitment‑phobic.",
+        "vedic_sexual_issues": "Kama with wanderlust; potential for recklessness; need for wisdom (jñāna) in desire.",
+        "tantric_sexual_issues": "Ajna and Vishuddhi; visionary sexuality; risk of escapism; tantra: travel as tantric pilgrimage."
+      },
+      {
+        "sign": "Capricorn",
+        "archetype_name": "The High Priest / Hermit",
+        "sexual_expression": "Disciplined, responsible, reserved, seeks status through partner; can be cold and controlling.",
+        "vedic_sexual_issues": "Kama with ambition; potential for suppression; need for devotion (bhakti) to soften.",
+        "tantric_sexual_issues": "Muladhara root with Ajna discipline; kundalini ascent through austerity; risk of dryness; tantra: slow, intentional union."
+      },
+      {
+        "sign": "Aquarius",
+        "archetype_name": "The Alchemist / Rebel",
+        "sexual_expression": "Unconventional, experimental, detached, seeks friendship first; can be emotionally distant.",
+        "vedic_sexual_issues": "Kama with novelty; potential for alienation; need for heart connection.",
+        "tantric_sexual_issues": "Ajna and Sahasrara; electricity of awakening; risk of intellectual bypass; tantra: group ritual."
+      },
+      {
+        "sign": "Pisces",
+        "archetype_name": "The Mystic / Dreamer",
+        "sexual_expression": "Compassionate, imaginative, merging, boundary‑dissolving; can be escapist and victim‑like.",
+        "vedic_sexual_issues": "Kama with delusion (moha); potential for addiction; need for discrimination (viveka).",
+        "tantric_sexual_issues": "Sahasrara transcendence; cosmic union; risk of dissolution; tantra: devotional merging."
+      }
+    ],
+    "asteroids_planetoids": [
+      {
+        "name": "Eros (433)",
+        "mythology": "Greek god of erotic desire, son of Aphrodite; prime creative urge.",
+        "sexual_expression": "Intense attraction, passion, desire for creative union; can be obsessive.",
+        "vedic_tantric_note": "Kama in its raw form; activates sacral‑root; tantra: transmute into ojas."
+      },
+      {
+        "name": "Psyche (16)",
+        "mythology": "Soul; beloved of Eros; represents soul‑deep connection.",
+        "sexual_expression": "Deep soul‑yearning, longing for spiritual union; sexuality as path to the divine.",
+        "vedic_tantric_note": "Atman longing; kama as devotional path; tantra: union of soul with beloved."
+      },
+      {
+        "name": "Lilith (1181) / Dark Moon",
+        "mythology": "Adam's first wife, refused submission; symbol of untamed feminine.",
+        "sexual_expression": "Raw, taboo, rebellious, unapologetic erotic power; can be destructive if suppressed.",
+        "vedic_tantric_note": "Shakti in wild form; kama with rebellion; tantra: reclaiming suppressed desire as sacred."
+      },
+      {
+        "name": "Amor (1221)",
+        "mythology": "Cupid; desire that leads to union.",
+        "sexual_expression": "Pure, innocent attraction; desire to connect and bond.",
+        "vedic_tantric_note": "Kama without agenda; tantra: play as offering."
+      },
+      {
+        "name": "Valentine (447)",
+        "mythology": "Saint of romantic love.",
+        "sexual_expression": "Romantic devotion, commitment, love as sacred vow.",
+        "vedic_tantric_note": "Bhakti in relationship; tantra: marriage as yajna."
+      }
+    ],
+    "vedic_specific": {
+      "planets": [
+        {"name": "Venus (Shukra)", "kama_karaka": "Primary significator of desire, pleasure, love, and semen (shukra); strong Venus gives refined kama, artistic/sexual enjoyment; afflicted Venus leads to perversion or excess."},
+        {"name": "Mars (Mangala)", "kama_karaka": "Passion, aggression in desire; sexual energy as warrior; can be violent if unchecked; Mangalik (Kuja) dosha indicates potential harm in marriage."},
+        {"name": "Moon (Chandra)", "kama_karaka": "Emotional fulfillment through love; fluctuating desire; mental satisfaction in relationship."},
+        {"name": "Jupiter (Guru)", "kama_karaka": "Righteous desire, expansion through partnership; can indicate spouse as teacher."}
+      ],
+      "houses": [
+        {"house": 1, "kama_aspect": "Self‑love, personal attractiveness, initiation of desire."},
+        {"house": 2, "kama_aspect": "Family support, resources for relationship, spoken expression of love."},
+        {"house": 3, "kama_aspect": "Flirtation, short‑term liaisons, communication in courtship."},
+        {"house": 4, "kama_aspect": "Emotional foundation of relationship, domestic bliss."},
+        {"house": 5, "kama_aspect": "Romance, love affairs, creative expression of desire, children."},
+        {"house": 6, "kama_aspect": "Daily adjustment, service in relationship, potential for conflict."},
+        {"house": 7, "kama_aspect": "Primary partnership, marriage, open desire."},
+        {"house": 8, "kama_aspect": "Sexual union, intimacy, shared resources, transformative desire."},
+        {"house": 9, "kama_aspect": "Higher purpose through partner, long‑distance love, philosophical alignment."},
+        {"house": 10, "kama_aspect": "Public expression of relationship, career support from partner."},
+        {"house": 11, "kama_aspect": "Fulfillment of desires through social network, group love."},
+        {"house": 12, "kama_aspect": "Secret desires, loss in love, transcendent sexual union."}
+      ]
+    },
+    "tantric_specific": {
+      "chakras_planets": [
+        {"chakra": "Muladhara (Root)", "planet": "Saturn", "sexual_theme": "Survival, grounding of sexual energy; fear and desire intertwined."},
+        {"chakra": "Svadhisthana (Sacral)", "planet": "Mars", "sexual_theme": "Creative/sexual force, passion, reproduction."},
+        {"chakra": "Manipura (Solar Plexus)", "planet": "Sun", "sexual_theme": "Will, power, digestion of experience; sexual confidence."},
+        {"chakra": "Anahata (Heart)", "planet": "Venus", "sexual_theme": "Love, compassion, devotion; heart‑centered sexuality."},
+        {"chakra": "Visuddhi (Throat)", "planet": "Mercury", "sexual_theme": "Communication of desire, mantra, sacred sound in union."},
+        {"chakra": "Ajna (Third Eye)", "planet": "Moon", "sexual_theme": "Intuition, visualization; seeing partner as divine."},
+        {"chakra": "Sahasrara (Crown)", "planet": "Jupiter", "sexual_theme": "Transcendent union, bliss beyond individuality."}
+      ],
+      "kundalini_transits": [
+        {
+          "transit": "Saturn Return",
+          "ages": "Approximately 28–30 years (first return) and 58–60 years (second return), marking pivotal maturation thresholds where accumulated life structures are tested and refined.",
+          "duration": "The influence begins to build subtly 1–2 years before the exact return, intensifies and peaks for several months around the precise conjunction, and may linger with integrative effects for 1–2 years afterward; the total active period often spans 3–5 years, depending on concurrent transits and natal chart factors.",
+          "astrological_mechanics": "Transiting Saturn forms a conjunction with natal Saturn; Saturn's orbital period is approximately 29.5 years, moving at a rate of about 2–3° per month and spending roughly 2.5 years in each zodiac sign; the return recurs every \u223c29.5 years, with the first often feeling more constrictive and the second more reflective.",
+          "clow_framework": "In Barbara Hand Clow's model, this transit compresses the 'liquid light of sex' (kundalini energy) at the base or root chakra (Muladhara), compelling a deep confrontation with survival fears, physical incarnation, karmic patterns, and material limitations; it serves as the foundational trigger in the midlife kundalini triad, establishing the structural integrity needed for higher energetic ascent.",
+          "manifestations": "Common experiences include crises in physical health, career restructuring or professional reevaluation, relationship endings or deepenings, existential questioning about life's purpose, or intense grounding experiences that force maturity; it may feel like a heavy 'reality check' or inescapable pressure to confront and reorganize one's foundational life structures, often accompanied by feelings of isolation, restriction, or achievement testing; secondary effects can include a sense of time accelerating, increased responsibility loads, or breakthroughs in long-term goals if navigated consciously.",
+          "kundalini_effect": "This transit initiates the kundalini process by establishing a stable energetic foundation; the compressive pressure builds internal heat (known as tapa in yogic traditions) that facilitates the gradual or sudden ascent of coiled energy; if unresolved issues or blockages exist at the root chakra, it can lead to fear-based symptoms such as anxiety, physical ailments (e.g., lower back pain, fatigue, joint issues, or chronic conditions), or a sense of existential heaviness and despair; successful navigation transforms this pressure into enduring strength, resilience, and a grounded platform for subsequent spiritual awakenings.",
+          "spiritual_task": "The core task is to develop maturity, set healthy boundaries, and assume greater personal responsibility; grounding practices such as yoga, pranayama, a satvic (pure) lifestyle, ethical self-reflection, and disciplined routines are essential; successful navigation yields a solid base for higher spiritual awakening, turning perceived limitations into sources of profound wisdom, stability, and long-term empowerment.",
+          "chakra_emphasis": "Muladhara (root chakra) – focused on survival instincts, security needs, and integration with the physical body; emphasizes grounding and the release of primal fears to allow energy flow upward, often requiring confrontation with ancestral or karmic imprints."
+        },
+        {
+          "transit": "Uranus Opposition",
+          "ages": "Approximately 38–46 years, with the exact opposition most commonly occurring around age 42, representing the midpoint of Uranus's 84-year orbital cycle and a generational marker for liberation and innovation.",
+          "duration": "With an orb of 2–3° for applying and separating phases, the influence typically spans 3–8 years, depending on the individual's natal chart sensitivity, concurrent transits, and Uranus's variable speed; the buildup may start subtly, peak intensely around the exact opposition, and resolve with integrative insights.",
+          "astrological_mechanics": "Transiting Uranus forms an opposition (180°) to natal Uranus; Uranus's orbital period is approximately 84 years, spending about 7 years in each zodiac sign; this midpoint opposition is a generational event, occurring for cohorts born within similar periods, and polarizes the innovative, rebellious energies encoded at birth.",
+          "clow_framework": "In Barbara Hand Clow's paradigm, this transit electrifies the nervous system and awakens the higher chakras, particularly from the heart (Anahata) to the third eye (Ajna); it serves as the peak activator in the midlife kundalini triad, channeling sudden surges of 'liquid light' that dissolve outdated structures and foster visionary liberation from societal conditioning.",
+          "manifestations": "This period often heralds a midlife awakening or revolution, characterized by sudden insights, rebellions against conformity, upheavals in relationships (e.g., separations or new connections), career shifts toward more authentic paths, technological or inventive breakthroughs, heightened restlessness, and a drive for experimentation; it may feel like a 'second adolescence,' with impulses toward radical lifestyle changes, unconventional pursuits, or reclaiming suppressed individuality; secondary effects can include increased interest in astrology, spirituality, or alternative communities, or unexpected opportunities that align with one's true self.",
+          "kundalini_effect": "As a primary trigger for kundalini rising, this transit produces electric and visionary symptoms such as tingling sensations, internal heat, spontaneous kriyas (energy movements), or intuitive flashes; it awakens the polarity of ida (lunar/receptive) and pingala (solar/active) nadis, facilitating activation of the central sushumna channel for higher ascent; if energetic blockages exist, it can lead to nervous system overstimulation, anxiety, sleep disturbances, or disruptive surges; successful channeling transforms this electricity into profound creative, spiritual, and innovative freedom, often marking a permanent shift in consciousness.",
+          "spiritual_task": "The essential task is to integrate radical freedom with grounded responsibility; consciously channel revolutionary energy through creative outlets, meditation, breathwork, or yogic practices; embrace authenticity while avoiding destructive impulsivity; this transit invites reclamation of individuality and alignment with innovative higher purpose, often through exploration of non-traditional spiritual paths or collective contributions.",
+          "chakra_emphasis": "Anahata (heart chakra) – compassion, relational liberation, and emotional integration; Ajna (third eye chakra) – intuitive vision, non-dual awareness, and psychic insight; emphasizes balancing heart-centered empathy with third-eye clarity for holistic awakening."
+        },
+        {
+          "transit": "Chiron Return",
+          "ages": "Approximately 50–51 years, with a possible range of 46–53 years due to Chiron's elliptical and eccentric orbit, which causes variations in cycle length across different natal positions.",
+          "duration": "The influence typically builds gradually over 1–2 years prior to the exact return, peaks intensely for 6–18 months around the precise conjunction, and continues to integrate over 2–5 years afterward, with the total active period spanning up to 5–7 years depending on orb sensitivity and other transits.",
+          "astrological_mechanics": "Transiting Chiron forms a conjunction with natal Chiron; Chiron's orbital period averages \u223c50.7 years but varies between 46–52 years due to its elliptical path; movement is slower near aphelion (far from Sun) and faster near perihelion, affecting exact timing for individuals.",
+          "clow_framework": "In Barbara Hand Clow's model, this transit integrates lifelong wounds into earned wisdom at the crown chakra (Sahasrara), completing the midlife kundalini activation triad (Saturn return, Uranus opposition, Chiron return); it facilitates a profound spiritual illumination or healing crisis, transmuting personal vulnerabilities into collective compassion and higher consciousness.",
+          "manifestations": "This period often involves the re-emergence of core natal wounds (e.g., rejection, inadequacy, or trauma) for final resolution; it may prompt the assumption of mentoring or elder roles, health or identity crises that catalyze growth, profound shifts in compassion and service orientation, and potential visionary or mystical experiences; it marks a 'coming of age' in spiritual maturity, with a focus on legacy and contribution beyond the self; secondary effects can include increased empathy, artistic or healing pursuits, or reconciliation with past traumas.",
+          "kundalini_effect": "Activating the crown chakra, this transit transmutes suffering into transcendent union and enlightenment; it may produce symptoms of spiritual emergency (e.g., overwhelm, irritation, existential disorientation, or heightened sensitivity) if prior wounds remain unintegrated, or ecstatic illumination if resolved; the 'liquid light' flows upward, dissolving ego boundaries and fostering cosmic connectivity; successful navigation leads to a sense of wholeness and purpose.",
+          "spiritual_task": "The core task is to embody the wounded healer archetype by transforming personal pain into universal wisdom; actively share insights through mentoring, teaching, or service; accept mortality, review life's legacy, and integrate vulnerabilities into a higher purpose; grounding practices (e.g., meditation, nature connection) support safe navigation; this transit encourages forgiveness, compassion, and alignment with a transpersonal calling.",
+          "chakra_emphasis": "Sahasrara (crown chakra) – cosmic unity, enlightenment, and transcendent connection beyond the individual ego; emphasizes integration of all lower chakras for full illumination, often involving the release of ego attachments."
+        },
+        {
+          "transit": "Neptune Opposition",
+          "ages": "Approximately 82–83 years, representing the midpoint of Neptune's 165-year orbital cycle, typically in advanced age when many experience reflective or transcendent phases of life.",
+          "duration": "With a narrow orb of 1–2° for applying and separating phases due to Neptune's slow motion (\u223c1° per year), the influence spans 2–4 years, but its subtle, diffusive nature can build over a decade and linger in aftereffects; the peak often feels timeless or boundary-less.",
+          "astrological_mechanics": "Transiting Neptune forms an opposition (180°) to natal Neptune; Neptune's orbital period is approximately 165 years, spending about 14 years in each zodiac sign; this late-life opposition is highly generational, occurring for cohorts born within similar eras, and polarizes the idealistic, illusory energies encoded at birth.",
+          "clow_framework": "In adaptations of Barbara Hand Clow's paradigm, this transit dissolves illusions and ego boundaries, fostering profound empathy, interconnectedness, and spiritual unity; it extends the midlife kundalini triad into elder mysticism, blurring distinctions between self and cosmos for transcendent insight, often emphasizing dissolution as a path to enlightenment.",
+          "manifestations": "This period often involves a heightened state of consciousness accompanied by initial confusion or disorientation; experiences may include the blurring of personal boundaries, profound reversals of long-held emotional attitudes, increased susceptibility to psychic or collective influences, spiritual awakenings through art, music, or mysticism, or challenges with deception, escapism, or loss; it prompts a lifetime review of illusions, dreams, and ideals, sometimes manifesting as compassionate service or creative dissolution; secondary effects can include enhanced intuition, artistic inspiration, or a sense of merging with the collective unconscious.",
+          "kundalini_effect": "Producing a subtle, ethereal form of kundalini dissolution, this transit awakens psychic empathy and non-dual unity across higher chakras; it may feel like a 'psychic melting' or mystical merger with the divine, fostering ecstatic states of oneness; however, if ungrounded, it risks fog, deception, addiction, or escapist tendencies; the 'liquid light' flows diffusively, dissolving lower chakra attachments for crown-level transcendence; successful navigation leads to profound spiritual surrender and unity.",
+          "spiritual_task": "The essential task is to embrace universal connection and compassion while forgiving personal and collective illusions; cultivate discernment to navigate fog; engage in reflective practices such as meditation, artistic expression, or spiritual retreat; ground through community or service to avoid dissolution into chaos; this transit invites surrender to the divine flow and integration of life's dreams into eternal wisdom, often through acts of selfless devotion or mystical contemplation.",
+          "chakra_emphasis": "Ajna (third eye chakra) – enhanced intuitive vision and psychic perception; Sahasrara (crown chakra) – transcendent dissolution, divine empathy, and unity with the infinite; emphasizes the release of illusions for pure cosmic awareness."
+        },
+        {
+          "transit": "Pluto Square",
+          "ages": "Approximately 36–61 years, varying widely by generation due to Pluto's eccentric 248-year orbit; for example, Pluto in Virgo (1957–1972) squares occur around 30–40s, while Pluto in Capricorn (2008–2024) squares will be later; waxing square \u223c36–40 years after birth, waning \u223c55–61.",
+          "duration": "With orbs of 1–2° for slow-moving Pluto (\u223c1° per year), influence spans 2–5 years; builds gradually, peaks during exact squares (first waxing, then waning), and integrates over time; total active period often 4–7 years.",
+          "astrological_mechanics": "Transiting Pluto forms square (90°) to natal Pluto; Pluto's orbital period \u223c248 years; squares are generational, polarizing transformative energies; waxing square occurs during early adulthood to midlife, waning square in later midlife; Pluto's slow motion amplifies intensity over years.",
+          "clow_framework": "Adapted to Clow's triad, this transit intensifies underworld descent and rebirth, extending kundalini activation into sacral/root chakras for power transmutation (not core in Clow but aligned with Pluto's depth).",
+          "manifestations": "Deep transformation through crises; power struggles, obsessions, betrayals, or rebirths in relationships, identity, career, or sexuality; elimination of outdated elements; intense self-confrontation; potential for empowerment or destruction; often involves purging toxic patterns, exposing secrets, or facing shadow material; may manifest as loss of control, compulsive behaviors, or profound regeneration.",
+          "kundalini_effect": "Intense sacral/root activation; awakens compulsive mergers and fear transmutation; may feel like 'death-rebirth' surge; risks manipulation or violation if ungrounded; can trigger deep kundalini crises involving power dynamics, eroticized fear, or boundary dissolution; successful integration yields empowerment and transformative depth.",
+          "spiritual_task": "Embrace shadow integration; release control; transform compulsions into power; ground through therapy, tantra, or shadow work; confront and transmute fear, betrayal, or violation themes; this transit invites profound rebirth through conscious surrender to transformation.",
+          "chakra_emphasis": "Svadhisthana (sacral chakra) – creative/sexual transmutation and emotional depth; Muladhara (root chakra) – survival power and foundational regeneration; emphasizes underworld descent for higher ascent."
+        }
+      ],
+      "tantric_paths": [
+        {
+          "name": "Dakshina Tantra (Right‑hand path)",
+          "approach": "Sattvic, ritualistic, often celibate, emphasizes inner transmutation without external sexual act.",
+          "astrological_signature": "Strong Saturn, Jupiter, Sun; emphasis on discipline, guru‑disciple, yoga.",
+          "sexual_theme": "Celibacy or controlled union; sublimation of desire into spiritual energy."
+        },
+        {
+          "name": "Vama Tantra (Left‑hand path)",
+          "approach": "Uses external sexual ritual (maithuna) as a means to awaken kundalini; includes panchamakara (five Ms).",
+          "astrological_signature": "Prominent Venus, Mars, Pluto, Scorpio, 8th house; attraction to taboo.",
+          "sexual_theme": "Sacred sexuality, orgasm as offering, transmutation of desire into bliss."
+        },
+        {
+          "name": "Kaula Tantra",
+          "approach": "Merges both; family‑based, householder path; sees everyday life as worship.",
+          "astrological_signature": "Balance of personal and social planets; 5th and 7th house emphasis.",
+          "sexual_theme": "Sex as sacred duty within marriage; children as divine gifts."
+        }
+      ]
+    }
+  },
+  "fate_framework": {
+    "meta": "Liz Greene's Moira mythology – feminine necessity, fate, and the threads of destiny as woven by the Fates (Moirai).",
+    "moirai": [
+      {
+        "name": "Clotho (Spinner)",
+        "astrological_correspondence": "Birth chart as a whole; initial spinning of life's thread.",
+        "transit_activation": "Any major transit that initiates a new cycle (e.g., Saturn return, Jupiter ingress)."
+      },
+      {
+        "name": "Lachesis (Measurer)",
+        "astrological_correspondence": "Progressions, secondary progressions; the measured unfolding of fate.",
+        "transit_activation": "Hard aspects to natal planets that 'measure out' life lessons."
+      },
+      {
+        "name": "Atropos (Cutter)",
+        "astrological_correspondence": "Death, endings, final cuts; Pluto, 8th house, hard aspects to Saturn.",
+        "transit_activation": "Pluto squares, oppositions; Saturn squares to luminaries; Chiron return."
+      }
+    ],
+    "plutonic_fate": {
+      "description": "Pluto as agent of inevitable, karmic transformation; often brings what we most fear or need to face.",
+      "synastry_notes": "Pluto contacts in synastry create fated, obsessive bonds; can be regenerative or destructive.",
+      "example_transits": "Pluto square/conjunct personal planets; Pluto transits to Nodes."
+    }
+  },
+  "calculations_and_methodology": {
+    "natal_chart_workflow": [
+      "1. Assess predominant element and modality.",
+      "2. Note planets in angular houses (1,4,7,10) – they dominate expression.",
+      "3. Identify aspect patterns (T‑square, Grand Trine, etc.) – these focus energy.",
+      "4. Evaluate dignity and debility of key planets (Venus for love, Mars for drive, etc.).",
+      "5. Consider house placements of relationship indicators (7th, 5th, 8th, 11th)."
+    ],
+    "synastry_workflow": [
+      "1. Overlay charts; note planets in each other's 1st, 5th, 7th houses – strong attraction zones.",
+      "2. Identify major aspects between personal planets (Sun, Moon, Venus, Mars).",
+      "3. Check asteroid and point connections (Juno, Eros, Psyche, Lilith, Vertex).",
+      "4. Evaluate composite chart for relationship identity.",
+      "5. Time key transits (Saturn, Jupiter, Uranus) to relationship milestones."
+    ],
+    "kundalini_transit_identification": {
+      "method": "Look for hard aspects (conjunctions, squares, oppositions) from transiting Saturn, Uranus, Neptune, Pluto to natal planets, especially Sun, Moon, Venus, Mars, and the Angles.",
+      "primary_triggers": [
+        "Saturn conjunct natal Sun/Moon/Venus/Mars – grounding, testing of vital/relationship energy.",
+        "Uranus opposite natal Sun/Moon – sudden awakening, liberation of self/emotions.",
+        "Chiron return – healing crisis, wound‑to‑wisdom.",
+        "Neptune opposition – dissolution, spiritual opening.",
+        "Pluto square – deep transformation, power confrontation."
+      ]
+    }
+  },
+  "cross_references": {
+    "integration_guidance": "Link kundalini transits to aspects (e.g., Pluto square = tapas heat in squares); sexual archetypes to chakra themes (Scorpio = sacral/root intensity); fate crises (Greene) to transit activations (Moira recoil during Pluto square confrontations). Use calculations for precise timing (e.g., Lahiri ayanamsha for Vedic sidereal).",
+    "ethical_note": "Present transits as windows of potential, not inevitability; emphasize preparation, grounding, and professional guidance for kundalini-related experiences."
+  },
+  "marriage_astrology": {
+    "title": "Comprehensive Astrology of Marriage, Relationships, Delays, Celibacy & Forms",
+    "version": "Integrated & Expanded 3.0",
+    "description": "Synthesized guide to astrological indicators in natal charts for marriage/relationships: potential, delays (voluntary/forced), celibacy, forms (official, civil, guest), marriage away from home, partner qualities, sexual compatibility, karmic influences, and philosophical approach. Draws from modern, Vedic, and traditional (e.g., Ibn Ezra) sources; emphasizes 7th house, Venus, Saturn, Jupiter, elements, and synastry overlaps. Multiple indicators required for strong conclusions; astrologer interprets holistically.",
+    "philosophical_principles": {
+      "core_insights": [
+        "Accept destiny first, then transform via self-change (not forcing partner change).",
+        "Problems often karmic (past sins); astrology reveals path for adaptation, acceptance, and growth via Faith, Love, Hope.",
+        "Partners are 'hostages' to each other's horoscope scenarios; true knowing begins with mutual chart analysis.",
+        "Charts can show contradictory indications; person is ambiguous—balance positive/negative without forcing change.",
+        "Focus: How we build/maintain relationships, partner treatment, marriage quality/number, divorce threats, suitable forms."
+      ],
+      "starting_analysis_points": [
+        "Indications of marriage (1st/subsequent) in both charts.",
+        "Predominant element (influences love style, forms like guest for Air-dominant).",
+        "Dominant cross (cardinal/fixed/mutable).",
+        "Sun sign.",
+        "Aspectation of symbolic marriage significators (e.g., tense = difficult marriage; harmonious to Saturn = voluntary delay).",
+        "7th-5th house connections (romance + partnership; number/coloring/karma matters).",
+        "Sexual potential: Venus/Moon signs (men); Sun/Mars signs (women); synastry sexual planets for compatibility."
+      ]
+    },
+    "marriage_delays": {
+      "name": "Delay in Marriage (Voluntary vs. Forced)",
+      "description": "Delays common; often after 30; multiple factors needed.",
+      "forced_delay": {
+        "description": "Karmic/obstacle-based; external breakdowns prevent marriage despite opportunities.",
+        "key_indicators": [
+          "Afflictions to 7th house elements/symbolic significator (e.g., Saturn aspects/transits cause breakdowns).",
+          "Saturn transit harmonious but blocks (nothing happens despite prognostic pointers).",
+          "Saturn/Rahu/Ketu influencing 7th/Venus/7th lord.",
+          "Venus in Cancer/Leo, combust, retrograde, or far from Sun (>43°).",
+          "7th lord in cadent houses, afflicted by malefics.",
+          "Weak 7th house (few positive connections to other houses).",
+          "Saturn in 7th or aspecting 7th/Moon/Sun."
+        ]
+      },
+      "voluntary_delay": {
+        "description": "Self-imposed; person finds reasons to refuse despite proposals (often during harmonious Saturn transits to 7th).",
+        "key_indicators": [
+          "Harmonious aspects from Saturn to 7th house elements/symbolic significator.",
+          "Saturn positively aspected to marriage significators (delays by choice)."
+        ]
+      },
+      "general_delay_factors": [
+        "Saturn in 7th/5th, influencing Venus/7th lord.",
+        "Fiery/earthy sign concentration (delays/denial).",
+        "Retrograde Venus/Jupiter, afflicted 7th.",
+        "Neuters (Saturn/Mercury), Ketu/Rahu/Mars afflictions."
+      ]
+    },
+    "celibacy_indicators": {
+      "name": "Celibacy (Modern & Traditional)",
+      "description": "Rare as single factor; requires multiple/complex indicators; lifelong or prolonged singleness.",
+      "modern_indicators": [
+        "Weak 7th house: Few positive connections to other houses; no three strong links.",
+        "Saturn afflictions to marriage significators/7th (obstacles, difficulties).",
+        "Uranus/11th house afflictions (intolerance, breaking ties).",
+        "Saturn in 7th (especially Leo/Cancer rising).",
+        "Venus/Moon in 7th (time-bound celibacy).",
+        "Venus-Mars stambhana (platonic love, celibacy)."
+      ],
+      "traditional_indicators": {
+        "general": [
+          "7th cusp ruler afflicted by Saturn.",
+          "7th cusp in Capricorn (indirect).",
+          "Aspects/rulers/planets in 7th afflicted.",
+          "Significators in 12th house/quadrant; ruler in cadent houses."
+        ],
+        "male_celibacy (Ibn Ezra)": "Moon under Sun rays + Venus in 6th/12th, retrograde, or badly aspected by Saturn → never marries.",
+        "female_celibacy (Ibn Ezra)": "Sun near/afflicted by Saturn (square/opposition) + Venus combust/retrograde, esp. in 6th/12th → never marries."
+      }
+    },
+    "forms_of_marriage": {
+      "name": "Forms of Marriage & Influences",
+      "types": [
+        "Official (legal).",
+        "Guest-official (married but separate living).",
+        "Civil (unregistered).",
+        "Civil-guest (unregistered + separate)."
+      ],
+      "influences": [
+        "Predominant element + Sun sign + harmonious Uranus/11th house aspects.",
+        "Air-dominant (esp. fixed/mutable): Many short connections; lacks endurance → guest marriage painless (7th + 11th links + Air predominance).",
+        "Water/Earth-dominant: Unlikely to accept guest; prefer committed.",
+        "Harmonious 7th-11th aspects or 7th elements in 11th → civil/guest tendencies."
+      ]
+    },
+    "marriage_away_from_home": {
+      "name": "Marriage Away from Home / Foreign/Distant Spouse",
+      "description": "Partner from far away; often mistaken for delay/celibacy.",
+      "key_indicators": [
+        "7th house elements aspected by Jupiter or 9th house elements.",
+        "7th lord in 9th/12th house (marriage far from birthplace, foreign).",
+        "Venus in 12th (different/foreign place, esp. D-9).",
+        "Jupiter in 9th/12th (spiritual/distant marriage).",
+        "Dasha of 9th/12th lords at marriage time.",
+        "7th lord in movable signs (Aries/Cancer/Libra/Capricorn)."
+      ]
+    },
+    "integration_with_synastry_attraction": {
+      "name": "Links to Attraction & Compatibility",
+      "notes": [
+        "Delays/celibacy afflictions (e.g., Saturn on 7th/Venus) reduce attraction potential or cause dissatisfaction/search for ideal.",
+        "Karmic issues manifest as bad relationships, inability to maintain, or stuck on past partners.",
+        "Synastry (e.g., Venus-Mars, Moon-Mars) overrides some natal delays for compatibility/sex.",
+        "7th house strength in both charts + harmonious sexual aspects → better outcomes despite delays."
+      ]
+    },
+    "general_guidelines": [
+      "Multiple indicators required; no single factor definitive.",
+      "Analyze both partners' charts for mutual dynamics.",
+      "Saturn delays but can stabilize long-term; Uranus breaks ties.",
+      "Traditional: Saturn/Venus afflictions key for celibacy/delay.",
+      "Vedic influences: Rahu/Ketu/Saturn on 7th common for delays.",
+      "Astrology aids self-awareness, acceptance, and positive change—not fatalism."
+    ]
+  }
+}

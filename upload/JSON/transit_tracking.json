@@ -1,0 +1,509 @@
+{
+  "transit_tracking_system": {
+    "metadata": {
+      "module_name": "Advanced Transit Tracking & Predictive Timing",
+      "version": "2.0",
+      "integration": "Links to Unified Astrological Framework",
+      "update_frequency": "Daily ephemeris sync required"
+    },
+
+    "priority_classification": {
+      "Tier_1_Life_Changing": {
+        "description": "Major life events, destiny activations, crisis points",
+        "alert_level": "Critical",
+        "examples": [
+          "Outer planet conjunctions to angles or luminaries",
+          "Saturn Return exact",
+          "Nodal axis crossings",
+          "Eclipse on personal planet or angle",
+          "Progressed Moon changing signs",
+          "Stationary planets on natal points"
+        ],
+        "orb_tolerance": 1.0,
+        "tracking_window": "6 months before to 3 months after"
+      },
+
+      "Tier_2_Major_Development": {
+        "description": "Significant themes, turning points, opportunities",
+        "alert_level": "High",
+        "examples": [
+          "Jupiter/Saturn aspects to personal planets",
+          "Chiron aspects to Sun/Moon/Ascendant",
+          "Uranus/Neptune/Pluto to personal planets",
+          "Progressed Sun changing signs",
+          "Solar Arc directions to angles"
+        ],
+        "orb_tolerance": 2.0,
+        "tracking_window": "3 months before to 2 months after"
+      },
+
+      "Tier_3_Growth_Themes": {
+        "description": "Developmental periods, skill-building, minor adjustments",
+        "alert_level": "Medium",
+        "examples": [
+          "Personal planet transits to natal personal planets",
+          "Mars return",
+          "Venus return",
+          "Mercury retrograde conjunctions"
+        ],
+        "orb_tolerance": 3.0,
+        "tracking_window": "1 month before to 2 weeks after"
+      },
+
+      "Tier_4_Background_Weather": {
+        "description": "Daily mood, short-term influences, minor fluctuations",
+        "alert_level": "Low",
+        "examples": [
+          "Moon transits",
+          "Fast-moving personal planet aspects",
+          "Daily void-of-course Moon"
+        ],
+        "orb_tolerance": "Exact day only",
+        "tracking_window": "72 hours"
+      }
+    },
+
+    "outer_planet_transit_cycles": {
+      "Pluto_Transits": {
+        "orbital_period": "~248 years",
+        "average_sign_duration": "12-30 years (varies)",
+        "key_aspects": {
+          "Conjunction": {
+            "duration": "2-3 years (multiple passes)",
+            "meaning": "Total transformation, death-rebirth, phoenix process",
+            "intensity": 10,
+            "recommendations": "Surrender to process, embrace shadow work, seek therapeutic support"
+          },
+          "Square": {
+            "duration": "2-3 years",
+            "meaning": "Crisis of power, forced evolution, elimination of outdated structures",
+            "intensity": 9,
+            "recommendations": "Release control, allow destruction of what no longer serves"
+          },
+          "Opposition": {
+            "duration": "2-3 years",
+            "meaning": "External pressure for transformation, power dynamics with others",
+            "intensity": 9,
+            "recommendations": "Face projections, reclaim personal power from external authorities"
+          },
+          "Trine": {
+            "duration": "1-2 years",
+            "meaning": "Empowered transformation, natural evolution, depth integration",
+            "intensity": 6,
+            "recommendations": "Leverage opportunity for deep healing and empowerment"
+          }
+        },
+        "special_transits": {
+          "Pluto_to_Sun": "Ego death and rebirth, fundamental identity shift",
+          "Pluto_to_Moon": "Emotional purging, ancestral healing, security transformation",
+          "Pluto_to_Ascendant": "Complete persona overhaul, phoenix rising from ashes",
+          "Pluto_to_MC": "Career destruction and rebirth, public power reclamation"
+        }
+      },
+
+      "Neptune_Transits": {
+        "orbital_period": "~165 years",
+        "average_sign_duration": "~14 years",
+        "key_aspects": {
+          "Conjunction": {
+            "duration": "2-3 years",
+            "meaning": "Dissolution of boundaries, spiritual awakening, confusion/clarity",
+            "intensity": 8,
+            "recommendations": "Spiritual practice, creative expression, avoid escapism"
+          },
+          "Square": {
+            "duration": "2-3 years",
+            "meaning": "Disillusionment, fog, loss of clarity, spiritual crisis",
+            "intensity": 8,
+            "recommendations": "Ground through body practices, discern reality from illusion"
+          },
+          "Opposition": {
+            "duration": "2-3 years",
+            "meaning": "Projection of ideals onto others, spiritual testing",
+            "intensity": 7,
+            "recommendations": "Reclaim spiritual sovereignty, see others clearly"
+          },
+          "Trine": {
+            "duration": "1-2 years",
+            "meaning": "Inspired creativity, easy spiritual flow, artistic gifts",
+            "intensity": 5,
+            "recommendations": "Channel inspiration into creative work, meditation"
+          }
+        },
+        "special_transits": {
+          "Neptune_to_Sun": "Ego dissolution, identity confusion or spiritual awakening",
+          "Neptune_to_Moon": "Emotional permeability, psychic opening, boundary issues",
+          "Neptune_to_Mercury": "Inspired thinking or mental fog, intuitive downloads",
+          "Neptune_to_Venus": "Unconditional love or romantic delusion, artistic flowering"
+        }
+      },
+
+      "Uranus_Transits": {
+        "orbital_period": "~84 years",
+        "average_sign_duration": "~7 years",
+        "key_aspects": {
+          "Conjunction": {
+            "duration": "1-2 years",
+            "meaning": "Revolutionary breakthrough, sudden awakening, liberation",
+            "intensity": 9,
+            "recommendations": "Embrace change, break free from restrictions, innovate"
+          },
+          "Square": {
+            "duration": "1-2 years",
+            "meaning": "Rebellion, disruption, forced freedom, shocking events",
+            "intensity": 9,
+            "recommendations": "Find constructive outlets for rebellion, expect unexpected"
+          },
+          "Opposition": {
+            "duration": "1-2 years (Age 38-42 Midlife)",
+            "meaning": "Midlife crisis, radical reassessment, external disruption",
+            "intensity": 9,
+            "recommendations": "Embrace authentic self, make necessary changes before forced"
+          },
+          "Trine": {
+            "duration": "6 months - 1 year",
+            "meaning": "Easy innovation, natural freedom, exciting opportunities",
+            "intensity": 5,
+            "recommendations": "Experiment, try new approaches, network with innovators"
+          }
+        },
+        "special_transits": {
+          "Uranus_to_Sun": "Identity revolution, sudden fame or change, authenticity breakthrough",
+          "Uranus_to_Moon": "Emotional liberation, sudden domestic changes, erratic feelings",
+          "Uranus_to_Ascendant": "Radical self-reinvention, shocking appearance changes",
+          "Uranus_to_MC": "Career upheaval, sudden opportunities, unconventional path"
+        }
+      },
+
+      "Saturn_Transits": {
+        "orbital_period": "~29.5 years",
+        "average_sign_duration": "~2.5 years",
+        "key_aspects": {
+          "Conjunction": {
+            "duration": "9 months - 1 year",
+            "meaning": "New structure, crystallization, maturity, limitation",
+            "intensity": 7,
+            "recommendations": "Build solid foundations, accept responsibility, commit"
+          },
+          "Square": {
+            "duration": "6-9 months",
+            "meaning": "Testing, obstacles, hard work required, character building",
+            "intensity": 7,
+            "recommendations": "Persevere through challenges, develop discipline"
+          },
+          "Opposition": {
+            "duration": "6-9 months",
+            "meaning": "External authority challenges, relationship tests, accountability",
+            "intensity": 6,
+            "recommendations": "Face consequences, balance self vs others, mature"
+          },
+          "Trine": {
+            "duration": "4-6 months",
+            "meaning": "Easy accomplishment, natural mastery, deserved rewards",
+            "intensity": 4,
+            "recommendations": "Capitalize on earned opportunities, build sustainably"
+          }
+        },
+        "special_transits": {
+          "Saturn_Return_1st": {
+            "age_range": "27-30",
+            "meaning": "First major maturity initiation, adult responsibility",
+            "phases": {
+              "first_pass": "Initial reality check",
+              "second_pass_rx": "Internal processing, karmic review",
+              "third_pass": "Final crystallization, new 29-year cycle begins"
+            }
+          },
+          "Saturn_Return_2nd": {
+            "age_range": "56-60",
+            "meaning": "Elder wisdom, legacy building, life review"
+          }
+        }
+      },
+
+      "Chiron_Transits": {
+        "orbital_period": "~50 years",
+        "average_sign_duration": "Variable (1.5-8 years)",
+        "key_aspects": {
+          "Conjunction": {
+            "duration": "6 months - 2 years",
+            "meaning": "Wound activation, healing crisis, teacher emergence",
+            "intensity": 6,
+            "recommendations": "Seek healing modalities, teach from wounds, therapeutic work"
+          },
+          "Chiron_Return": {
+            "age": "50-51",
+            "meaning": "Master healer initiation, wound becomes medicine",
+            "duration": "1-2 years",
+            "recommendations": "Claim wounded healer archetype, mentor others"
+          }
+        }
+      },
+
+      "Jupiter_Transits": {
+        "orbital_period": "~12 years",
+        "average_sign_duration": "~1 year",
+        "key_aspects": {
+          "Conjunction": {
+            "duration": "2-4 weeks (up to 4 months with retrogrades)",
+            "meaning": "Expansion, opportunity, growth, optimism, luck",
+            "intensity": 5,
+            "recommendations": "Say yes to opportunities, expand horizons, take risks"
+          },
+          "Square": {
+            "duration": "2-3 weeks",
+            "meaning": "Overexpansion, excessive optimism, growth pains",
+            "intensity": 3,
+            "recommendations": "Moderate enthusiasm, avoid overcommitment"
+          },
+          "Trine": {
+            "duration": "2-3 weeks",
+            "meaning": "Easy grace, natural abundance, fortunate timing",
+            "intensity": 4,
+            "recommendations": "Trust flow, network, travel, study"
+          }
+        },
+        "special_cycle": {
+          "Jupiter_Return": {
+            "age_frequency": "Every ~12 years (ages 12, 24, 36, 48, 60, 72, 84, 96)",
+            "meaning": "New growth cycle, philosophical reset, opportunity window"
+          }
+        }
+      }
+    },
+
+    "echo_transit_amplification": {
+      "definition": "Transits that repeat natal aspect patterns with higher potency",
+      "scoring": {
+        "exact_echo": "×3.0 intensity multiplier",
+        "similar_echo": "×2.0 intensity multiplier",
+        "element_echo": "×1.5 intensity multiplier"
+      },
+      "examples": {
+        "natal_sun_square_saturn": {
+          "echo_transit": "Transiting Saturn square natal Sun",
+          "interpretation": "Re-experiencing core authority wound with adult tools",
+          "multiplier": 3.0
+        },
+        "natal_moon_trine_neptune": {
+          "echo_transit": "Transiting Neptune trine natal Moon",
+          "interpretation": "Natural spiritual-emotional flow amplified",
+          "multiplier": 3.0
+        }
+      }
+    },
+
+    "retrograde_transit_phases": {
+      "three_pass_cycle": {
+        "phase_1_direct": {
+          "timing": "First exact aspect",
+          "experience": "Initial encounter with theme, external event",
+          "consciousness": "Surprise, reactivity, external focus"
+        },
+        "phase_2_retrograde": {
+          "timing": "Second exact aspect (planet retrograde)",
+          "experience": "Internal processing, review, integration",
+          "consciousness": "Introspection, deeper understanding, karmic review"
+        },
+        "phase_3_direct": {
+          "timing": "Third exact aspect (planet direct again)",
+          "experience": "Final resolution, mastery, moving forward",
+          "consciousness": "Clarity, completion, new level of being"
+        }
+      },
+      "interpretation_framework": "Each pass brings deeper layer; honor the spiral process"
+    },
+
+    "eclipse_cycles": {
+      "solar_eclipse": {
+        "type": "New Moon on steroids",
+        "orb_of_influence": "Within 5° of natal point",
+        "duration": "6 months to 1 year effects",
+        "meaning": "New beginnings, destined openings, solar masculine activation",
+        "house_activation": "Solar eclipse in natal house = new chapter beginning"
+      },
+      "lunar_eclipse": {
+        "type": "Full Moon on steroids",
+        "orb_of_influence": "Within 5° of natal point",
+        "duration": "6 months to 1 year effects",
+        "meaning": "Culminations, revelations, lunar feminine activation",
+        "house_activation": "Lunar eclipse in natal house = completion or release"
+      },
+      "nodal_axis_eclipse": {
+        "definition": "Eclipse exactly conjunct natal North or South Node",
+        "meaning": "Major destiny activation, fated turning point",
+        "intensity": 10
+      }
+    },
+
+    "void_of_course_moon": {
+      "definition": "Moon makes no major aspects before changing signs",
+      "duration": "Few minutes to 2+ days",
+      "effects": {
+        "avoid": [
+          "Important business decisions",
+          "Signing contracts",
+          "Starting new ventures",
+          "Job interviews",
+          "First dates with serious intent"
+        ],
+        "good_for": [
+          "Meditation and reflection",
+          "Creative flow work",
+          "Completing existing projects",
+          "Rest and restoration",
+          "Spiritual practice"
+        ]
+      },
+      "interpretation": "Outcomes may be different than expected; moon is 'between worlds'"
+    },
+
+    "progressed_moon_phase_cycle": {
+      "complete_cycle": "~27-28 years through entire zodiac",
+      "phase_duration": "~2.5 years per sign",
+      "interpretation": "Emotional climate and focus area for 2.5-year period",
+      "sign_meanings": {
+        "Aries": "Emotional independence, new identity, courage",
+        "Taurus": "Emotional security, sensory pleasure, stability",
+        "Gemini": "Emotional curiosity, mental stimulation, communication",
+        "Cancer": "Emotional nesting, family focus, nurturing",
+        "Leo": "Emotional expressiveness, creativity, recognition needs",
+        "Virgo": "Emotional refinement, health focus, service",
+        "Libra": "Emotional balance, relationship focus, harmony",
+        "Scorpio": "Emotional depth, transformation, intimacy",
+        "Sagittarius": "Emotional expansion, adventure, meaning-seeking",
+        "Capricorn": "Emotional maturity, achievement, responsibility",
+        "Aquarius": "Emotional detachment, innovation, community",
+        "Pisces": "Emotional dissolution, spirituality, universal love"
+      },
+      "critical_changes": {
+        "progressed_new_moon": "New 29-year emotional cycle begins",
+        "progressed_full_moon": "Culmination of emotional development",
+        "progressed_sign_change": "Major emotional climate shift"
+      }
+    },
+
+    "transit_interpretation_matrix": {
+      "transiting_planet_to_natal_sun": {
+        "theme": "Identity, vitality, life purpose, ego, creative expression",
+        "Jupiter": "Confidence boost, opportunities for recognition, expansion of self",
+        "Saturn": "Reality check on identity, maturity required, ego limitation",
+        "Uranus": "Identity revolution, sudden self-awareness, liberation from false self",
+        "Neptune": "Ego dissolution, spiritual identity, confusion or inspiration",
+        "Pluto": "Death-rebirth of self, power reclamation, core transformation"
+      },
+      "transiting_planet_to_natal_moon": {
+        "theme": "Emotions, security, home, family, unconscious patterns",
+        "Jupiter": "Emotional expansion, family blessings, nesting urges",
+        "Saturn": "Emotional maturity, family responsibility, security restructuring",
+        "Uranus": "Emotional upheaval, domestic changes, liberation from past",
+        "Neptune": "Emotional sensitivity, psychic opening, boundary dissolution",
+        "Pluto": "Emotional catharsis, ancestral healing, security transformation"
+      },
+      "transiting_planet_to_natal_mercury": {
+        "theme": "Communication, thinking, learning, perception, daily movement",
+        "Jupiter": "Optimistic thinking, learning expansion, publishing opportunities",
+        "Saturn": "Mental discipline, serious study, communication blocks or mastery",
+        "Uranus": "Breakthrough insights, mental revolution, sudden clarity",
+        "Neptune": "Inspired thinking or mental fog, intuitive downloads, poetry",
+        "Pluto": "Deep research, obsessive thinking, mental transformation"
+      },
+      "transiting_planet_to_natal_venus": {
+        "theme": "Love, values, beauty, relationships, money, pleasure",
+        "Jupiter": "Love expansion, financial gain, social grace, artistic flow",
+        "Saturn": "Relationship tests, value clarification, financial discipline",
+        "Uranus": "Sudden attractions, relationship disruptions, artistic innovation",
+        "Neptune": "Unconditional love or romantic delusion, spiritual beauty",
+        "Pluto": "Intense attractions, relationship transformation, power dynamics"
+      },
+      "transiting_planet_to_natal_mars": {
+        "theme": "Action, desire, sexuality, aggression, initiative, energy",
+        "Jupiter": "Amplified energy, successful action, sexual confidence",
+        "Saturn": "Energy blockage or focused discipline, frustration or mastery",
+        "Uranus": "Impulsive action, explosive energy, sudden aggression or liberation",
+        "Neptune": "Confused action, passive-aggression, spiritual warrior",
+        "Pluto": "Power struggles, intense sexuality, compulsive action, empowerment"
+      },
+      "transiting_planet_to_natal_ascendant": {
+        "theme": "Self-presentation, body, appearance, identity mask, first impressions",
+        "Jupiter": "Confidence boost, weight gain, optimistic presence",
+        "Saturn": "Serious demeanor, body limitations, maturity in presentation",
+        "Uranus": "Radical appearance change, shocking first impressions",
+        "Neptune": "Ethereal presence, identity confusion, spiritual glow or fog",
+        "Pluto": "Intense presence, total persona overhaul, magnetic transformation"
+      },
+      "transiting_planet_to_natal_midheaven": {
+        "theme": "Career, public image, life calling, authority, reputation",
+        "Jupiter": "Career expansion, public recognition, promotion opportunities",
+        "Saturn": "Career tests, increased responsibility, professional maturity",
+        "Uranus": "Career upheaval, sudden opportunities, unconventional path",
+        "Neptune": "Spiritual vocation, public confusion or inspiration, artistic career",
+        "Pluto": "Career transformation, power in public, destroy-rebuild professionally"
+      }
+    },
+
+    "timing_recommendations": {
+      "best_times_for_major_decisions": {
+        "starting_new_ventures": [
+          "Jupiter trine Sun/MC/Ascendant",
+          "Progressed Moon in cardinal sign",
+          "Solar eclipse in angular house",
+          "Venus/Jupiter conjunction to natal Jupiter"
+        ],
+        "signing_contracts": [
+          "Mercury direct and not void-of-course",
+          "Venus trine natal Mercury",
+          "No Mercury-Neptune hard aspects",
+          "Avoid Mercury retrograde shadow periods"
+        ],
+        "marriage_commitment": [
+          "Venus trine natal Venus or 7th house ruler",
+          "Jupiter in 7th house",
+          "Juno asteroid activated by benefics",
+          "Progressed Moon in Libra or 7th house"
+        ],
+        "surgery_medical_procedures": [
+          "Avoid Mars transits to natal Sun/Moon/Ascendant",
+          "Waxing Moon (except plastic surgery - use waning)",
+          "Moon not in sign ruling body part",
+          "Consult medical astrologer for electional chart"
+        ]
+      },
+      "worst_times_for_major_decisions": {
+        "avoid": [
+          "Mercury retrograde for contracts/communication",
+          "Venus retrograde for relationships/financial commitments",
+          "Mars retrograde for initiating conflict or surgery",
+          "Void-of-course Moon for anything requiring specific outcome",
+          "Eclipse season for irreversible decisions (wait for clarity)",
+          "Saturn square natal Sun/Moon/Ascendant for confidence-dependent actions"
+        ]
+      }
+    },
+
+    "transit_tracking_worksheet_structure": {
+      "current_transits_snapshot": {
+        "date_range": "Current date ± 3 months",
+        "tier_1_alerts": "List all Tier 1 transits with exact dates",
+        "tier_2_themes": "List all Tier 2 transits with windows",
+        "progressed_positions": "Current progressed Sun, Moon, Ascendant signs"
+      },
+      "monthly_forecast_template": {
+        "overview": "Dominant theme based on slowest transit",
+        "key_dates": "Exact aspect dates for all major transits",
+        "opportunities": "Beneficial aspects to leverage",
+        "challenges": "Hard aspects requiring awareness",
+        "void_moon_dates": "Days to avoid major decisions",
+        "eclipse_impacts": "If any eclipses, note house activation"
+      },
+      "annual_forecast_template": {
+        "jupiter_cycle": "Current Jupiter house and major aspects",
+        "saturn_cycle": "Current Saturn house and major aspects",
+        "outer_planet_themes": "Uranus/Neptune/Pluto ongoing transits",
+        "progressed_moon_climate": "Current 2.5-year emotional focus",
+        "major_turning_points": "Exact dates of Tier 1 transits",
+        "growth_opportunities": "Jupiter/Chiron beneficial windows"
+      }
+    }
+  }
+}

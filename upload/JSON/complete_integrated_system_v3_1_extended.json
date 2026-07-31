@@ -1,0 +1,366 @@
+{
+  "system_metadata": {
+    "system_name": "COMPLETE_INTEGRATED_ASTROLOGY_INTERPRETATION_SYSTEM",
+    "version": "3.1-extended",
+    "description": "Fully integrated, strength-weighted, multi-tradition astrology framework for natal, synastry, timing, and specialized work, with extended timing, Magi, and D12 scaffolding.",
+    "synthesis_date": "2026-01-11",
+    "core_philosophy": "Sovereign empowerment through multi-dimensional self-understanding",
+    "ethical_foundation": "Empowerment over determinism; sovereignty first; growth-oriented interpretation",
+    "primary_sources": [
+      "Stephen Arroyo - Chart Interpretation Handbook (energy language, elements, planetary principles)",
+      "Donna Cunningham - Chart Delineation & Interpretation (Rule of Three, gestalt, planetary scoring)",
+      "David Cammegh - Spiral Methodology (Parts of Nothing, 6/6 split)",
+      "Magi Society - Geometric Event Precision and Romantic Super-Linkages (Venus–Chiron, Romance linkages, Sexual Linkages)",
+      "Church of Light - Astrodyne System (Power/Harmony/Discord)",
+      "Hellenistic & Medieval - Lots and profections",
+      "Dwadasamsa (D12) – past lives and ancestral lineage emphasis",
+      "Predictive astrology synthesis of transits, progressions, profections, and solar arcs"
+    ]
+  },
+
+  "global_settings": {
+    "ephemeris_source": "Swiss Ephemeris",
+    "default_house_system": "Placidus",
+    "available_house_systems": ["Placidus", "Whole_Sign", "Campanus", "Alcabitius", "Koch"],
+    "coordinate_and_time": {
+      "required_data": {
+        "birth_datetime_utc": "ISO 8601",
+        "birth_location": {
+          "latitude": "decimal degrees",
+          "longitude": "decimal degrees",
+          "timezone_offset": "hours from UTC including DST"
+        }
+      },
+      "julian_day_algorithm": "Standard JDN formula (Gregorian) stored in framework",
+      "sidereal_time_formula": "LST = 100.46 + 0.985647 × d + long + 15 × UT",
+      "obliquity_formula": "ε = 23.4392911° − 0.013004167° × T − 1.66667E-7° × T² + 5.02778E-7° × T³"
+    },
+    "orb_policies": {
+      "natal_major": 8,
+      "natal_minor": 2,
+      "predictive_outer": 2,
+      "predictive_inner": 1,
+      "magi_super_aspect_max": 1.0,
+      "magi_preferred": 0.5
+    }
+  },
+
+  "philosophical_layer": {
+    "cunningham_principles": {
+      "trust_first_impressions": true,
+      "look_for_the_story": true,
+      "balance_is_key": true,
+      "context_is_everything": true,
+      "person_not_chart": true,
+      "empower_dont_fatalize": true
+    },
+    "arroyo_energy_language": {
+      "astrology_as_energy": true,
+      "focus_on_essentials": true,
+      "prioritize_inner_experience": true,
+      "think_holistically": true
+    },
+    "unified_principles": {
+      "rule_of_three": "Theme must appear via 3+ independent factors before being treated as a major life theme.",
+      "rule_of_four_multi_system": "For event claims, require convergence of at least three timing systems plus a natal promise: e.g., natal + solar arc + progressions + transits (and optional Magi).",
+      "cosmic_sympathy": "Celestial patterns are resonant, not causative; charts mirror multi-level processes.",
+      "sovereignty_first": "Agency and choice override symbolism.",
+      "empowerment_focus": "Frame all descriptions as potentials and skills to be developed, not fixed labels."
+    },
+    "ai_guidelines": {
+      "symbolic_whitelisting": "Only use curated archetypes, aspect formulas, and template phrases.",
+      "verification_protocols": "Require Rule-of-Three/Rule-of-Four checks before escalating any theme to ‘major’ or ‘fated’.",
+      "human_centric_requirement": "Human practitioner always validates final text and timing recommendations.",
+      "hard_boundaries": "No deterministic financial or health predictions; no absolute statements about death, abuse, or ‘curses’."
+    }
+  },
+
+  "core_symbol_system": {
+    "planets": "Reference unified planet archetype map (same structure as astrology_aspect_engine.planet_archetypes).",
+    "planetary_rulerships": {
+      "traditional": {
+        "Sun": ["Leo"],
+        "Moon": ["Cancer"],
+        "Mercury": ["Gemini", "Virgo"],
+        "Venus": ["Taurus", "Libra"],
+        "Mars": ["Aries", "Scorpio"],
+        "Jupiter": ["Sagittarius", "Pisces"],
+        "Saturn": ["Capricorn", "Aquarius"]
+      },
+      "modern_overlay": {
+        "Uranus": ["Aquarius"],
+        "Neptune": ["Pisces"],
+        "Pluto": ["Scorpio"]
+      },
+      "chaldean_order": ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"]
+    },
+    "houses_master": "Reference master house-meaning object from unified framework (angular/succedent/cadent, life areas, natural sign resonance).",
+    "elements_modalities": {
+      "elements": ["Fire", "Earth", "Air", "Water"],
+      "modalities": ["Cardinal", "Fixed", "Mutable"],
+      "element_weights_16_point": "From unified_synthesis_framework.phase_2.elemental_balance_16_point."
+    }
+  },
+
+  "aspect_engine": {
+    "planet_archetypes": "Copied from astrology_aspect_engine.aspect_fundamentals.planet_archetypes.",
+    "aspect_dynamics": "Copied from astrology_aspect_engine.aspect_fundamentals.aspect_dynamics.",
+    "planet_pair_archetypes": "Copied from astrology_aspect_engine.natal_aspect_templates.planet_pair_archetypes.",
+    "natal_template_structure": "Copied from astrology_aspect_engine.natal_aspect_templates.template_structure.",
+    "predictive_systems": "Copied from astrology_aspect_engine.predictive_systems (transits, progressions, solar_arcs, predictive_integration).",
+    "interpretation_generator": {
+      "input_parameters": ["planet_a", "planet_b", "aspect", "house_a", "house_b", "orb", "chart_type", "is_magi_super_aspect", "is_echo_transit"],
+      "output_structure": "Copied from astrology_aspect_engine.aspect_interpretation_generator.output_structure, plus flags for timing_weight and karmic_flag.",
+      "orb_scaling": {
+        "exact_under_0_5_deg": "intensity_multiplier = 1.3",
+        "tight_0_5_to_1_5_deg": "intensity_multiplier = 1.15",
+        "loose_1_5_to_3_deg": "intensity_multiplier = 1.0",
+        "background_over_3_deg": "intensity_multiplier = 0.8"
+      }
+    }
+  },
+
+  "lots_and_arabic_parts": "Full structure from ARABIC_PARTS_AND_LOTS_MASTER (formulas, interpretive axes, timing triggers, ethical flags, lots-of-fate/fortune/marriage/profession/spirituality).",
+
+  "magi_chaldean_dwad_strength_layer": "Full structure from strength_weighted_analysis, with the following extensions: {\n    \"extended_magi_categories\": {\n      \"romance_linkages\": [\n        \"Venus-Chiron Romance Linkage as primary marriage indicator.\",\n        \"Chiron-Neptune Romance Linkage supporting spiritual love.\"\n      ],\n      \"sexual_linkages\": [\n        \"Venus-Pluto Sexual Linkage (high intensity, obsession potential).\",\n        \"Mars-Pluto Sexual Linkage (extreme chemistry, power themes).\",\n        \"Venus-Mars Sexual Linkage (erotic magnetism, but lower intensity than Pluto linkages).\"\n      ],\n      \"control_linkages\": [\n        \"Chiron-Saturn Linkage (strong control/lesson dynamic, not inherently good/bad).\"\n      ]\n    },\n    \"extended_dwad_logic\": {\n      \"d12_core_meaning\": \"Past lives, ancestral lineage, family patterns, spiritual potential.\",\n      \"key_points\": [\n        \"D12 Ascendant = inherited relational style with parents and ancestral direction.\",\n        \"D12 4th house = maternal lineage and home karma.\",\n        \"D12 9th house = paternal lineage and belief inheritance.\"\n      ],\n      \"karmic_transfer\": \"Strong D12 placements to natal angles or luminaries indicate ancestral stories re-constellating in this life.\"\n    }\n  }",
+
+  "transit_tracking_system": "Full structure from transit_tracking_system plus explicit durations: {\n    \"duration_reference\": {\n      \"transiting_sun_orb_1_deg\": \"≈2 days per aspect window.\",\n      \"transiting_mercury_venus_1_deg\": \"≈2–3 days depending on speed.\",\n      \"progressed_moon_1_deg\": \"≈2 months per exact aspect orb.\"\n    }\n  }",
+
+  "unified_strength_framework": {
+    "base_scale": "500–1500 total range from combined modules.",
+    "planet_strength_formula": "From unified_chart_analysis.integrated_strength_calculation.final_strength_formula plus Magi/Dwad/Chaldean weights when those layers are active.",
+    "house_activation_weights": "From UAAE.house_activation_factors and unified_synthesis house-emphasis notes.",
+    "pattern_strength": "From UAAE.aspect_pattern_strength and unified_synthesis.aspect_pattern_analysis.",
+    "magi_modifiers": "Magi Super Aspects inject event_potential scores but do not change core natal strength unless mirrored by traditional factors."
+  },
+
+  "unified_synthesis_framework": "Full structure from unified_astrological_synthesis (Phases 0–5, specialized modules, ethical practice, learning progression).",
+
+  "chart_types": {
+    "natal": {
+      "metadata": {
+        "description": "Core radix chart; foundation for personality, life pattern, and all predictive work.",
+        "layers": ["geocentric", "heliocentric_overlay", "draconic_overlay", "D12_overlay", "spiral_methodology"]
+      },
+      "workflow": "As previously defined, Phases 0–5, with explicit links to aspect_engine and unified_strength_framework.",
+      "extended_karmic_hooks": {
+        "d12_overlays": "Check D12 planets on natal angles, Sun, Moon, Nodes for ancestral/past-life themes.",
+        "lots_karmic": "Use Lot of Spirit, Necessity, Nemesis, Basis for karmic storyline.",
+        "spiral_old_soul": "Apply Parts of Nothing to houses 7–12 for soul-age estimation."
+      }
+    },
+
+    "transits": {
+      "metadata": {
+        "description": "Real-time planetary motion against natal chart; external triggers and cycles.",
+        "layers": ["basic_transits", "outer_cycles", "eclipses", "retrograde_passes", "magi_overlay_optional"]
+      },
+      "extended_trigger_logic": {
+        "primary_triggers": ["Transiting Mars", "Transiting Sun", "Transiting Moon (fastest)."],
+        "secondary_triggers": ["Mercury", "Venus", "Jupiter for expansion windows."],
+        "outer_planet_climate": "Saturn/Uranus/Neptune/Pluto provide background epochs; inner planets time the exact events within those epochs."
+      }
+    },
+
+    "secondary_progressions": {
+      "metadata": {
+        "description": "1 day = 1 year symbolic evolution; psychological development and inner life story.",
+        "timeframe": "Multi-year arcs; progressed Moon ~27–28 year cycle, Sun ~30y per sign."
+      },
+      "extended_guidelines": {
+        "sun_sign_changes": "Mark major 30-year identity chapters; treat as ‘new book’ in life story.",
+        "progressed_lunation_cycle": "Use progressed New, First Quarter, Full, Last Quarter phases as 29-year developmental cycle.",
+        "progressed_to_natal_aspects": "Weight strongest when backing up solar arc events and transits (Rule-of-Four)."
+      }
+    },
+
+    "solar_arc": {
+      "metadata": {
+        "description": "Solar Arc directions; precise major-event markers, moving all points by the progressed Sun’s arc.",
+        "philosophy": "Treat as high-level ‘what and when’ for external events, especially when arcs hit angles or luminaries."
+      },
+      "extended_guidelines": {
+        "arc_to_angle": "SA to ASC/MC/IC/DC = life-direction, career, home, relationship turning points.",
+        "arc_to_luminaries": "SA Sun/Moon to natal planets mark reorientations in identity and emotional life.",
+        "arc_vs_progression": "Use arcs for exact years; use progressions to describe the inner meaning of the same event."
+      }
+    },
+
+    "synastry": {
+      "metadata": {
+        "description": "Inter-chart overlay; attraction, compatibility, karmic dynamics, and growth paths.",
+        "layers": ["tropical_synastry", "draconic_synastry", "magi_linkages_optional", "asteroid_synastry", "composite_followup"]
+      },
+      "workflow": {
+        "pre_synastry_natal": "Complete each person’s natal analysis (elements, modes, singletons, Moon phase, relationship needs).",
+        "tier_1_core": [
+          "Elemental compatibility (≈40% weight).",
+          "Modal compatibility (≈30% weight).",
+          "Sun–Moon, Venus–Mars, Moon–Moon aspects as primary relationship axes."
+        ],
+        "tier_2_secondary": [
+          "Mercury contacts, Mars–Mars, Saturn contacts, planets on angles."
+        ],
+        "tier_3_detailed": [
+          "Asteroids, minor aspects, fixed stars, midpoints, harmonics, draconic overlays."
+        ],
+        "fated_indicators": "Nodes, Vertex, tight exact aspects, septiles, composite Node/Vertex/Sun–Moon midpoint."
+      },
+      "relationship_types_module": "Uses Synastry-Relationship-Types JSON when classifying soulmate/karmic/catalyst, etc.",
+      "magi_layer": "Optionally call magi_chaldean_dwad_strength_layer for Super Aspects and Romantic Super-Linkages when event/timing questions arise."
+    },
+
+    "composite": {
+      "metadata": {
+        "description": "Midpoint chart as third entity; relationship’s own chart.",
+        "extensions": {
+          "composite_d12": "Optional D12 for relationship’s ancestral/collective karmic themes.",
+          "composite_lots": "Use composite Lots (e.g., composite Fortune, Spirit, Marriage) for relationship fate points."
+        }
+      },
+      "workflow": {
+        "calculate_midpoints": "Midpoints of all corresponding planets/angles.",
+        "analyze_core": "Composite Sun, Moon, ASC, MC, Venus, Saturn, Nodes.",
+        "pattern_scan": "Composite T-squares, Grand Trines, Yods, etc.",
+        "timing": "Transits and progressions to composite chart to define ‘relationship seasons’."
+      }
+    },
+
+    "draconic": {
+      "metadata": {
+        "description": "Node-referenced soul blueprint; North Node moved to 0° Aries.",
+        "usage": "Soul identity, karmic contracts, deeper layer beneath tropical."
+      },
+      "workflow": {
+        "calculate_rotation": "Rotate tropical chart so NN = 0° Aries.",
+        "interpret_alignment": "Compare tropical vs draconic for alignment/gap.",
+        "draconic_synastry_layers": [
+          "trop–trop, draco–draco, trop–other’s draco, draco–other’s trop."
+        ]
+      }
+    },
+
+    "solar_return": {
+      "metadata": {
+        "description": "Annual Sun return chart for yearly themes.",
+        "key_factors": ["SR ASC", "SR Sun house", "SR angular planets", "SR–natal overlays."]
+      },
+      "workflow": {
+        "calculate_return": "Exact Sun return to natal longitude.",
+        "analyze_SR": "Use chart_type_specific_frameworks.solar_return from delineation system.",
+        "integrate": "Tie into transit/progression windows for the year, cross-check with primary directions when used."
+      }
+    },
+
+    "harmonic": {
+      "metadata": {
+        "description": "Nth harmonic charts for specific themes (5,7,9, etc.).",
+        "usage": "Talent, creativity, relationship subtleties, spirituality."
+      },
+      "workflow": {
+        "calculate_harmonic": "Multiply planetary longitudes by harmonic number and reduce modulo 360.",
+        "interpret": "Use Harmonic-Analysis-Advanced JSON plus aspect_engine to read patterns; overlay key harmonics onto natal chart for focused insights."
+      }
+    },
+
+    "horary": {
+      "metadata": {
+        "description": "Moment chart for specific question; relationship-optimized rules included.",
+        "usage": "Yes/no and situational diagnostics for relationship and other questions."
+      },
+      "framework": "Use HORARY_ASTROLOGY_FOR_RELATIONSHIPS node plus traditional horary rules (significators, receptions, dignities, Moon’s aspects)."
+    }
+  },
+
+  "delineation_engine": {
+    "uaa_engine": "Full professional_astrology_delineation_system object.",
+    "universal_interpretation_formula": "Celestial_Body_A + Celestial_Body_B + Aspect_Type + House_Context = Interpretation.",
+    "step_sequence": [
+      "Chart calculation by type.",
+      "Layer identification (planets, aspects, angles, special points).",
+      "Component-level analysis (planets, houses, aspects).",
+      "Synthesis integration using themes, patterns, angular emphasis, dignity hierarchy.",
+      "Strength calculation via unified_strength_framework.",
+      "Apply unified_synthesis_framework phases and delivery templates."
+    ],
+    "aspect_engine_link": "Calls aspect_engine for every natal, synastry, transit, progression, and solar-arc aspect interpretation.",
+    "asteroid_protocol_link": "Uses asteroid_integration_protocol from UAAE plus asteroid-specific synastry/occult modules.",
+    "extended_best_practices": {
+      "foundations_first": "Always start with natal; never interpret transits/solar arcs/synastry in isolation.",
+      "theme_stacking": "For each life question, list natal themes, then add timing layers, then add synastry/Magi if applicable.",
+      "client_language": "Translate technical scores and patterns into experiential, choice-oriented language."
+    }
+  },
+
+  "timing_engine": {
+    "three_layer_model": "Solar Arc sets stage + Progressions prepare person + Transits provide triggers.",
+    "extended_timing_sources": [
+      "Annual profections (house of the year).",
+      "Solar returns as annual climate.",
+      "Zodiacal releasing (optional advanced)."
+    ],
+    "convergence_protocol": {
+      "step_1": "Scan solar arcs for 2–3 year windows of intense activity (hits to angles/ luminaries).",
+      "step_2": "Within those windows, identify progressions to the same or related points (especially progressed Sun/Moon/angles).",
+      "step_3": "Overlay transits; mark dates where outer-planet transits aspect those same points, then refine with inner-planet triggers (Sun, Mars, Moon).",
+      "step_4": "If question is love/finance, optionally overlay Magi Super Aspects involving Venus/Jupiter/Chiron/Neptune.",
+      "step_5": "Check Lots of Fortune/Spirit/Marriage or relevant lots for activations at those times."
+    }
+  },
+
+  "relationship_engine": {
+    "synastry_pipeline": "Uses COMPLETE_SYNASTRY_WORKFLOW, INTERPRETATION_PRIORITY_SYSTEM, asteroid and fixed-star synastry, Magi linkages, and draconic overlays.",
+    "composite_pipeline": "Composite + composite transits + composite solar return + composite lots as needed.",
+    "fated_karmic_module": "Applies FATED_KARMIC_DESTINED_INDICATORS for nodes, Vertex, septiles, exact aspects, composite karmic signatures, and meeting timing (returns, eclipses).",
+    "relationship_types": "Links to Synastry-Relationship-Types JSON for classification and counseling strategies.",
+    "extended_soulmate_protocol": {
+      "conditions_for_strong_claim": [
+        "High traditional synastry compatibility (elements, luminaries, Saturn, angles).",
+        "Presence of key fated indicators (Nodes, Vertex, exact aspects, septiles).",
+        "Magi Romance Linkages (especially Venus–Chiron) in synastry or transits.",
+        "Timing convergence: solar arcs + progressions + transits all activating relationship houses/planets."
+      ],
+      "caution": "Even with all indicators, frame as high probability of significant relationship, not guaranteed permanent ‘soulmate’ outcome."
+    }
+  },
+
+  "interpretation_templates": {
+    "natal_elemental_profile": "Existing template, plus optional subfield `d12_modulation` describing how D12 modifies the elemental picture for ancestral/past-life flavor.",
+    "planetary_type_statement": "From unified_chart_analysis and unified_synthesis_framework.",
+    "aspect_pattern_summary": "From unified_synthesis_framework.interpretation_templates and aspect_engine.",
+    "life_purpose_synthesis": "From unified_synthesis_framework.interpretation_templates.life_purpose_synthesis.",
+    "relationship_pattern": "From unified_synthesis_framework.interpretation_templates.relationship_pattern plus relationship_engine outputs.",
+    "transit_template": "From astrology_aspect_engine.predictive_systems.transits.transit_templates.",
+    "progression_template": "From astrology_aspect_engine.predictive_systems.progressions.progression_templates.",
+    "solar_arc_template": "From astrology_aspect_engine.predictive_systems.solar_arcs.solar_arc_templates.",
+    "timing_paragraph": {
+      "fields": [
+        "cycle_name",
+        "activated_points",
+        "outer_climate_summary",
+        "inner_growth_summary",
+        "event_windows",
+        "free_will_focus"
+      ]
+    },
+    "magi_paragraph": {
+      "fields": [
+        "romance_linkages_present",
+        "sexual_linkages_present",
+        "financial_linkages_present",
+        "compatibility_score_range",
+        "timing_super_aspects",
+        "ethical_disclaimer"
+      ]
+    }
+  },
+
+  "learning_and_ethics": {
+    "learning_progression": "As defined in unified_astrological_synthesis.learning_progression.",
+    "predictive_ethics_extension": {
+      "multi_technique_safety": "Always look for convergence, never base predictions on a single technique.",
+      "client_autonomy_in_timing": "Offer windows and psychological tasks; avoid ‘this will happen to you’ language.",
+      "karmic_content_handling": "When dealing with D12 or lots of misfortune/necessity, frame as ancestral tasks and healing opportunities, not punishment."
+    }
+  }
+}

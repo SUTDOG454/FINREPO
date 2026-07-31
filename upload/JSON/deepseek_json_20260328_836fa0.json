@@ -1,0 +1,1038 @@
+{
+  "master_synastry_system": {
+    "version": "2.0",
+    "description": "Complete synastry and relationship analysis system - merged from standard scoring and advanced framework, with expanded planet pairs, asteroids, and API guidance",
+    "api_guidance": {
+      "backend": {
+        "endpoints": [
+          { "method": "POST", "path": "/api/synastry", "description": "Accepts two birth data objects, returns full analysis." },
+          { "method": "GET", "path": "/api/synastry/{id}", "description": "Retrieve a stored analysis by ID." },
+          { "method": "GET", "path": "/api/interpretations", "description": "Serve the static interpretation texts (this JSON) for client‑side lookups." }
+        ],
+        "data_flow": "1. Client sends birth data (date, time, place, coordinates). 2. Backend computes planetary positions and aspects (using libraries like swisseph). 3. Backend matches aspects and house overlays against this JSON to generate scores and interpretations. 4. Backend returns structured result (score, thresholds, interpretations, red/green flags). 5. Frontend renders using the interpretation template.",
+        "recommendations": "Use a database (PostgreSQL JSONB, MongoDB) to store calculations and results. Cache frequent requests. Consider using a queue for heavy calculations."
+      },
+      "frontend": {
+        "implementation": "Build a form for two birth dates/times/locations. Send to API and display result using a component that maps JSON fields to readable text. Use the `interpretation_template` and `example_interpretations.samples` as guides for layout.",
+        "performance": "Pre‑compute aspects in backend to reduce client‑side complexity. Use lazy loading for detailed breakdowns."
+      }
+    },
+    "scoring_system": {
+      "total_possible_points": 100,
+      "thresholds": {
+        "soulmate": { "min": 100, "max": 100, "label": "Soulmate level - Exceptional compatibility, destined connection" },
+        "highly_compatible": { "min": 89, "max": 99, "label": "Highly compatible - Strong foundation for long-term relationship" },
+        "compatible": { "min": 75, "max": 88, "label": "Compatible - Workable with effort, good potential" },
+        "challenging": { "min": 60, "max": 74, "label": "Challenging - Requires significant compromise and growth" },
+        "difficult": { "min": 45, "max": 59, "label": "Difficult - Major incompatibilities, high effort required" },
+        "incompatible": { "max": 44, "label": "Incompatible - Fundamental misalignment, not recommended" }
+      },
+      "components": [
+        { "name": "romantic_attraction", "max_points": 25, "keywords": ["Venus-Mars aspects", "Sun-Moon aspects", "Ascendant involvement", "5th/8th house overlays"] },
+        { "name": "emotional_compatibility", "max_points": 20, "keywords": ["Moon-Moon aspects", "Moon-Venus aspects", "4th/12th house overlays", "Water sign harmony"] },
+        { "name": "intellectual_connection", "max_points": 15, "keywords": ["Mercury-Mercury aspects", "Sun-Mercury aspects", "3rd/9th house overlays", "Air sign compatibility"] },
+        { "name": "long_term_stability", "max_points": 20, "keywords": ["Saturn aspects (supportive)", "Jupiter aspects", "7th/10th house overlays", "Earth sign grounding"] },
+        { "name": "spiritual_soul_connection", "max_points": 15, "keywords": ["North/South Node connections", "Neptune aspects", "12th house overlays", "Vertex contacts"] },
+        { "name": "growth_potential", "max_points": 5, "keywords": ["Chiron aspects", "Pluto aspects", "Uranus aspects"] }
+      ]
+    },
+    "cross_aspect_synastry": {
+      "aspects": {
+        "Sun": [
+          { "aspect": "conjunct", "points": 3, "keywords": "same core identity, easy understanding, may lack polarity", "orb": 8 },
+          { "aspect": "conjunct Moon", "points": 5, "keywords": "perfect polarity, masculine-feminine balance, natural harmony, marriage indicator", "orb": 8 },
+          { "aspect": "trine Moon", "points": 4, "keywords": "easy emotional flow, natural comfort, supportive", "orb": 6 },
+          { "aspect": "square Moon", "points": -2, "keywords": "emotional friction, different needs, growth through tension", "orb": 6 },
+          { "aspect": "opposite Moon", "points": 3, "keywords": "magnetic attraction, complementary but challenging", "orb": 8 },
+          { "aspect": "conjunct Venus", "points": 5, "keywords": "love, appreciation, attraction, harmony", "orb": 8 },
+          { "aspect": "conjunct Mars", "points": 4, "keywords": "passion, energy, excitement, mutual activation", "orb": 6 },
+          { "aspect": "conjunct Ascendant", "points": 4, "keywords": "illuminates identity, natural visibility together", "orb": 6 }
+        ],
+        "Moon": [
+          { "aspect": "conjunct Moon", "points": 4, "keywords": "shared emotional language, deep understanding, comfort", "orb": 8 },
+          { "aspect": "trine Moon", "points": 5, "keywords": "emotional ease, natural nurturing, compatible needs", "orb": 6 },
+          { "aspect": "square Moon", "points": -3, "keywords": "different emotional needs, domestic friction", "orb": 6 },
+          { "aspect": "conjunct Venus", "points": 5, "keywords": "emotional-romantic bliss, deep affection, tenderness, long-term love", "orb": 6 },
+          { "aspect": "conjunct Mars", "points": 2, "keywords": "emotional passion, sexual chemistry, volatility", "orb": 6 },
+          { "aspect": "conjunct Saturn", "points": -1, "keywords": "emotional restriction or commitment, stabilizing", "orb": 6 }
+        ],
+        "Venus": [
+          { "aspect": "conjunct Venus", "points": 3, "keywords": "shared values, similar love language, aesthetic harmony", "orb": 6 },
+          { "aspect": "conjunct Mars", "points": 5, "keywords": "classic romantic-sexual attraction, magnetic chemistry", "orb": 6 },
+          { "aspect": "trine Mars", "points": 4, "keywords": "harmonious romantic-sexual flow, easy passion", "orb": 6 },
+          { "aspect": "square Mars", "points": 1, "keywords": "intense attraction with friction, passion with conflict", "orb": 6 },
+          { "aspect": "conjunct Jupiter", "points": 4, "keywords": "generosity, expansion in love, joy, abundance", "orb": 6 },
+          { "aspect": "conjunct Saturn", "points": 0, "keywords": "love with responsibility, commitment or restriction", "orb": 6 },
+          { "aspect": "conjunct Ascendant", "points": 4, "keywords": "natural attraction, charm, finds beautiful", "orb": 6 }
+        ],
+        "Mars": [
+          { "aspect": "conjunct Mars", "points": 2, "keywords": "shared drive and energy, competitive or collaborative", "orb": 6 },
+          { "aspect": "trine Mars", "points": 3, "keywords": "harmonious action, good teamwork, compatible drives", "orb": 6 },
+          { "aspect": "square Mars", "points": -2, "keywords": "conflict in action, power struggles, arguments", "orb": 6 },
+          { "aspect": "conjunct Ascendant", "points": 3, "keywords": "energizes, sexual attraction, assertiveness", "orb": 6 }
+        ],
+        "Jupiter": [
+          { "aspect": "conjunct Sun", "points": 4, "keywords": "expands identity, optimism, growth, blessing", "orb": 6 },
+          { "aspect": "conjunct Moon", "points": 4, "keywords": "emotional expansion, abundance, security", "orb": 6 },
+          { "aspect": "conjunct Venus", "points": 4, "keywords": "love expansion, generosity, joy in relationship", "orb": 6 }
+        ],
+        "Saturn": [
+          { "aspect": "conjunct Sun", "points": 0, "keywords": "structure or limits expression, karmic bond or oppressive", "orb": 6 },
+          { "aspect": "conjunct Moon", "points": -1, "keywords": "emotional responsibility or coldness, karmic", "orb": 6 },
+          { "aspect": "conjunct Venus", "points": -1, "keywords": "love with duty, commitment or rejection", "orb": 6 },
+          { "aspect": "trine Sun/Moon/Venus", "points": 3, "keywords": "supportive structure, mature love, stability", "orb": 6 }
+        ],
+        "Uranus": [
+          { "aspect": "conjunct Sun/Moon/Venus", "points": 1, "keywords": "excitement, unpredictability, awakening, instability", "orb": 6 }
+        ],
+        "Neptune": [
+          { "aspect": "conjunct Sun/Moon/Venus", "points": 2, "keywords": "spiritual romance, idealization, illusion or transcendence", "orb": 6 }
+        ],
+        "Pluto": [
+          { "aspect": "conjunct Sun", "points": 2, "keywords": "intense transformation, power dynamics, obsession", "orb": 6 },
+          { "aspect": "conjunct Moon", "points": 2, "keywords": "emotional intensity, deep bonding, power over emotions", "orb": 6 },
+          { "aspect": "conjunct Venus", "points": 3, "keywords": "intense attraction, transformative love, possessiveness", "orb": 6 }
+        ]
+      },
+      "double_whammy_bonus": {
+        "bonus_points": 3,
+        "description": "When both people have the same aspect to each other (e.g., Venus conjunct Mars both ways), indicates reciprocal energy exchange"
+      }
+    },
+    "house_overlay_synastry": {
+      "houses": {
+        "1": { "keywords": "identity, self-image, visibility", "planets": { "Sun": 3, "Moon": 3, "Venus": 4, "Mars": 3, "Jupiter": 3, "Saturn": 1, "Uranus": 1, "Neptune": 2, "Pluto": 2 } },
+        "2": { "keywords": "resources, values, security", "planets": { "Venus": 2, "Jupiter": 3, "Saturn": 1 } },
+        "3": { "keywords": "communication, learning", "planets": { "Mercury": 3, "Sun": 2 } },
+        "4": { "keywords": "home, emotional foundation", "planets": { "Moon": 5, "Venus": 4, "Sun": 3, "Saturn": 2 } },
+        "5": { "keywords": "creativity, romance, children", "planets": { "Sun": 4, "Venus": 5, "Mars": 4, "Jupiter": 3, "Moon": 3 } },
+        "6": { "keywords": "daily routine, service", "planets": { "default": 1 } },
+        "7": { "keywords": "partnership, marriage, ideal partner", "planets": { "Sun": 5, "Moon": 5, "Venus": 5, "Mars": 4, "Jupiter": 4, "Saturn": 3 } },
+        "8": { "keywords": "sexuality, intimacy, transformation", "planets": { "Mars": 4, "Venus": 4, "Pluto": 3, "Moon": 3, "Sun": 3 } },
+        "9": { "keywords": "beliefs, expansion, adventure", "planets": { "Jupiter": 3, "Sun": 2 } },
+        "10": { "keywords": "career, public image", "planets": { "Sun": 3, "Saturn": 2 } },
+        "11": { "keywords": "friends, community, ideals", "planets": { "Venus": 3, "Moon": 2, "Uranus": 2 } },
+        "12": { "keywords": "unconscious, spiritual, hidden", "planets": { "Neptune": 4, "Moon": 3, "Venus": 3, "Sun": 2, "Pluto": 3 } }
+      },
+      "composite_house_emphasis": {
+        "1": "Relationship is about identity and self-discovery",
+        "4": "Relationship is about home and emotional security",
+        "7": "Relationship is about partnership itself, balance",
+        "8": "Relationship is about transformation and deep intimacy",
+        "10": "Relationship is about public achievement and career",
+        "12": "Relationship is about spiritual growth and healing"
+      }
+    },
+    "composite_chart": {
+      "description": "Midpoint of all planetary pairs; the relationship as its own entity",
+      "sun": {
+        "sign_meanings": {
+          "Aries": "Adventure, independence, pioneering together",
+          "Taurus": "Stability, sensory pleasure, building security",
+          "Gemini": "Communication, learning, versatility",
+          "Cancer": "Creating home, emotional nurturing",
+          "Leo": "Creative expression, joy, celebration",
+          "Virgo": "Service, refinement, practical support",
+          "Libra": "Balance, beauty, partnership mastery",
+          "Scorpio": "Transformation, depth, intimacy",
+          "Sagittarius": "Expansion, adventure, meaning",
+          "Capricorn": "Achievement, legacy, responsibility",
+          "Aquarius": "Innovation, friendship, community",
+          "Pisces": "Spiritual union, compassion, transcendence"
+        },
+        "house_meanings": {
+          "1": "Relationship is about identity and self-discovery",
+          "4": "Relationship is about creating home and family",
+          "5": "Relationship is about creativity and joy",
+          "7": "Relationship is about partnership itself",
+          "8": "Relationship is about transformation and intimacy",
+          "10": "Relationship is about public achievement",
+          "12": "Relationship is about spiritual growth"
+        }
+      },
+      "moon": { "description": "Emotional needs and security of the relationship; how the relationship feels" },
+      "venus": { "description": "Love language and affection style of relationship" },
+      "mars": { "description": "How relationship takes action and expresses passion" },
+      "ascendant": { "description": "How relationship presents to world, couple's persona" },
+      "aspects": {
+        "Sun_Moon_harmony": "Aligned purpose and emotional needs = strong relationship",
+        "Venus_Mars_harmony": "Love and passion aligned = sexual-romantic flow",
+        "Sun_Saturn_hard": "Relationship faces obstacles or karmic tests",
+        "Moon_Neptune_harmony": "Spiritual-emotional fusion, compassionate bond"
+      }
+    },
+    "davison_relationship_chart": {
+      "description": "Midpoint of birth times AND birth locations; more fate-based than composite; shows relationship's destiny"
+    },
+    "magi_astrology": {
+      "cinderella_aspects": [
+        { "aspect": "Sun-Venus", "points": 5, "keywords": "romantic love, admiration, harmony" },
+        { "aspect": "Venus-Chiron", "points": 5, "keywords": "healing through love, soulmate indicator" },
+        { "aspect": "Moon-Chiron", "points": 5, "keywords": "emotional healing partnership" }
+      ],
+      "prince_charming_aspects": [
+        { "aspect": "Mars-Jupiter", "points": 5, "keywords": "protection, heroism, abundance in action" },
+        { "aspect": "Sun-Jupiter", "points": 5, "keywords": "confidence, success, expansion together" }
+      ],
+      "romantic_super_linkage": { "points": 8, "condition": "3+ romance planet linkages (Venus, Neptune, Chiron)", "keywords": "soulmate connection, destined romance" },
+      "sexual_linkages": [
+        { "aspect": "Mars-Pluto", "points": 4, "keywords": "intense sexual power, primal attraction" },
+        { "aspect": "Mars-Venus", "points": 4, "keywords": "sexual chemistry, romantic passion" },
+        { "aspect": "Venus-Pluto", "points": 4, "keywords": "obsessive attraction, transformative sexuality" }
+      ],
+      "clash_aspects": [
+        { "aspect": "Saturn-Venus", "points": -3, "keywords": "love restriction, coldness, karmic test" },
+        { "aspect": "Saturn-Mars", "points": -3, "keywords": "action frustration, blocked energy" }
+      ]
+    },
+    "asteroid_synastry": {
+      "juno": [
+        { "aspect": "conjunct Sun", "points": 4, "keywords": "sees as ideal marriage partner" },
+        { "aspect": "conjunct Ascendant", "points": 4, "keywords": "wants to marry, sees as spouse" },
+        { "aspect": "conjunct Juno", "points": 3, "keywords": "shared marriage values, alignment on commitment" }
+      ],
+      "eros_psyche": [
+        { "aspect": "Eros conjunct Psyche", "points": 5, "keywords": "soulmate axis, erotic-soul connection" },
+        { "aspect": "Psyche conjunct Eros", "points": 5, "keywords": "reciprocal soulmate link" }
+      ],
+      "union": [
+        { "aspect": "conjunct Sun/Moon/Venus", "points": 3, "keywords": "desire to merge and unite" }
+      ],
+      "destinn": [
+        { "aspect": "conjunct angles or luminaries", "points": 3, "keywords": "fated connection, soul agreement" }
+      ],
+      "karma": [
+        { "aspect": "conjunct planets", "points": 2, "keywords": "past life bond, karmic connection" }
+      ],
+      "nessus_dejanira_warnings": [
+        { "aspect": "Nessus conjunct personal planets", "points": -5, "keywords": "potential for abuse patterns, power dynamics", "recommendation": "Seek counseling, be cautious" },
+        { "aspect": "Nessus conjunct Dejanira", "points": -8, "keywords": "classic abuse indicator", "recommendation": "High risk relationship, professional support essential" }
+      ]
+    },
+    "nodal_synastry": {
+      "aspects": [
+        { "aspect": "North Node conjunct Sun", "points": 4, "keywords": "helps fulfill soul mission, fated growth" },
+        { "aspect": "North Node conjunct Moon", "points": 4, "keywords": "nurtures soul growth, emotional destiny" },
+        { "aspect": "South Node conjunct planets", "points": 2, "keywords": "past life connection, familiar but may be stagnant" },
+        { "aspect": "NN conjunct SN (axis crossing)", "points": 3, "keywords": "karmic axis, teacher-student dynamic" }
+      ]
+    },
+    "vertex_synastry": {
+      "aspects": [
+        { "aspect": "Vertex conjunct planets or angles", "points": 3, "keywords": "fated encounter, destiny point activated" }
+      ]
+    },
+    "red_flags": {
+      "tier_1_serious_warnings": [
+        "Nessus-Dejanira contacts (abuse potential)",
+        "Multiple harsh Saturn aspects to personal planets (restriction, coldness)",
+        "Multiple Pluto hard aspects without balancing harmony (control, obsession)",
+        "Mars square Mars + other harsh aspects (constant conflict)"
+      ],
+      "tier_2_caution_flags": [
+        "Moon square Moon (emotional incompatibility)",
+        "Venus square Saturn (love feels restricted)",
+        "Multiple 12th house overlays without spiritual alignment (confusion, secrets)",
+        "No easy aspects between personal planets (lack of flow)"
+      ],
+      "tier_3_growth_challenges": [
+        "Sun square Sun (different core identities)",
+        "Uranus conjunct personal planets (instability, unpredictability)",
+        "Neptune hard aspects (illusion, disappointment)"
+      ]
+    },
+    "green_lights": {
+      "tier_1_soulmate_indicators": [
+        "Sun-Moon conjunction or trine (perfect harmony)",
+        "Venus-Mars conjunction (classic romance)",
+        "Multiple Cinderella/Prince Charming linkages",
+        "Eros-Psyche axis activated",
+        "Composite Sun-Moon harmony",
+        "North Node connections"
+      ],
+      "tier_2_strong_compatibility": [
+        "Moon-Moon trine (emotional ease)",
+        "Venus-Venus harmony (shared values)",
+        "Multiple 5th or 7th house overlays",
+        "Jupiter aspects to personal planets (blessing)",
+        "Saturn trines (supportive commitment)"
+      ]
+    },
+    "interpretation_template": {
+      "sections": [
+        { "name": "first_impression", "keywords": ["Sun-ASC overlays", "Venus-Mars chemistry"] },
+        { "name": "emotional_connection", "keywords": ["Moon aspects", "Moon house overlays", "emotional security"] },
+        { "name": "communication", "keywords": ["Mercury aspects", "mental compatibility"] },
+        { "name": "long_term_potential", "keywords": ["Saturn/Jupiter aspects", "7th house", "Juno contacts"] },
+        { "name": "challenges", "keywords": ["hard aspects", "red flags", "growth areas"] },
+        { "name": "soul_purpose", "keywords": ["nodal connections", "12th house", "spiritual growth"] }
+      ]
+    },
+    "advanced_framework": {
+      "metadata": {
+        "title": "Hayden's Book of Synastry - Complete Interpretation Framework",
+        "author": "Geery",
+        "version": "1.0",
+        "description": "Full spectrum synastry and composite chart delineations based on 25 planets and 36 harmonics, including houses, planet pairs, cocktails, and theoretical foundations."
+      },
+      "foundations": {},
+      "synastry": {
+        "angleReference": [
+          { "name": "conjunct", "symbol": "σ", "topic": "action", "lowerTension": "being associated together", "neutral": "cooperating", "higherTension": "acting upon an issue together (especially our own disagreement)" },
+          { "name": "opposition", "symbol": "δ", "topic": "value", "lowerTension": "attending to our own bodily feeling", "neutral": "assessing ourselves against standards", "higherTension": "pursuing similar values" },
+          { "name": "trine", "symbol": "Δ", "topic": "communication of internal ideas", "lowerTension": "behaving normally", "neutral": "giving our opinions in a situation", "higherTension": "critically weighing in on the other" },
+          { "name": "square", "symbol": "□", "topic": "wants", "lowerTension": "using intuition to feel what the other is inclined to do", "neutral": "wanting the other to do what we want / wanting contrary", "higherTension": "responding with upset feeling to the other or to a third issue" },
+          { "name": "quintile", "symbol": "*", "topic": "interaction", "lowerTension": "playing around / being ourselves to each other", "neutral": "interacting 1:1 with each other", "higherTension": "declaring our egos against / competing with each other" },
+          { "name": "sextile", "symbol": "*", "topic": "work", "lowerTension": "sensing a common connection / being inclined towards cordiality", "neutral": "working together / following protocol around each other", "higherTension": "serving a third party set of standards" },
+          { "name": "septile", "symbol": "*", "topic": "conversation", "lowerTension": "listening to / admiring traits in the other", "neutral": "conversing", "higherTension": "playing 1:1 / interacting with a third party together" },
+          { "name": "octile", "symbol": "L", "topic": "influence", "lowerTension": "reasoning / analyzing a third issue with each other", "neutral": "steering each other towards what we ourselves want", "higherTension": "manipulating or showing aggression towards each other" },
+          { "name": "novile", "symbol": "九", "topic": "image projection", "lowerTension": "indulging an outlook towards the surrounding situation", "neutral": "learning from / responding to a shared situation, fbow", "higherTension": "projecting our personalities onto the surrounding environment" },
+          { "name": "decile", "symbol": "+", "topic": "authority", "lowerTension": "viewing where a situation needs to be controlled", "neutral": "building a reputation", "higherTension": "exercising authority / limiting or stifling a situation" },
+          { "name": "undecile", "symbol": "U", "topic": "surrounding information", "lowerTension": "having similar ideas about what's worth talking about", "neutral": "creating situations worth others' talking about", "higherTension": "tackling social issues or social talk together with action" },
+          { "name": "inconjunct", "symbol": "^", "topic": "vibe", "lowerTension": "being in a certain mood in response to surroundings", "neutral": "responding to each other's vibe with our own / distrust", "higherTension": "projecting a mood onto a situation" },
+          { "name": "II_conjunct", "symbol": "σ²", "topic": "persona / room-influencing actions", "lowerTension": "considering our public persona", "neutral": "playing a socialized role in accordance with the setting", "higherTension": "advertising our own interests for other's approval" },
+          { "name": "II_opposition", "symbol": "δ²", "topic": "body presence / looks / room-determined physical traits or values", "lowerTension": "holding an attitude towards a situation both are associated with as a physical presence", "neutral": "showing internal (body) response towards a common topic", "higherTension": "exchanging turn-ons and areas of interests" },
+          { "name": "II_trine", "symbol": "Δ²", "topic": "room-given attention", "lowerTension": "leaving impressions on a room through mannerisms", "neutral": "acknowledging the other's ability to get attention / responding to the other's call for attention", "higherTension": "dominating an environment intellectually, expressively, or communicatively" },
+          { "name": "II_square", "symbol": "□²", "topic": "core values / manners / the emotional standards you project onto a room", "lowerTension": "considering family, domestic, or personal emotional preferences", "neutral": "discussing valued issues (often regarding friendships and emotional associations)", "higherTension": "tending to / training / taking care of others; placing values upon others" },
+          { "name": "II_quintile", "symbol": "*²", "topic": "charisma / management of room members' actions", "lowerTension": "managing the value in one's associations with others by serving the other's interests", "neutral": "planning how to handle others or manage things (mainly people) as resources", "higherTension": "actively managing people's behavior; dominating" },
+          { "name": "II_sextile", "symbol": "*²", "topic": "work goals", "lowerTension": "viewing the requirements of a common task", "neutral": "summarizing the state of issues in a shared environment", "higherTension": "responding to people's outlook towards a situation" },
+          { "name": "II_septile", "symbol": "*²", "topic": "important ideas / standards of 1:1 exchange with people in your own class", "lowerTension": "adopting a behavioral standard which aligns with what the other's ultimate goals are", "neutral": "being required to play complementary roles in a particular social situation", "higherTension": "actively maintaining the social requirements of a relationship (facilitates sexual attraction)" },
+          { "name": "II_octile", "symbol": "L²", "topic": "allure / standards of power wielded on people outside of your class", "lowerTension": "being magnetic, mysterious, or desired by others in an unspoken way", "neutral": "steering people outside of your ingroup / fishbowl", "higherTension": "acting against a joint enemy" },
+          { "name": "II_novile", "symbol": "九²", "topic": "creativity or created works / image projection as seen by your room of influence", "lowerTension": "being alluring, unsettling in each other's company", "neutral": "displaying a certain kind of attitude in front of a group of people", "higherTension": "actively entertaining or appealing to the favor of a group of people" },
+          { "name": "II_decile", "symbol": "+²", "topic": "reputation / structures you sponsor or authority you wield as seen by your room of influence", "lowerTension": "sharing a structured view of a situation", "neutral": "engaging in a dynamic which others are hesitant to interrupt", "higherTension": "building a project or concept together" },
+          { "name": "II_undecile", "symbol": "U²", "topic": "unique traits / topics over which your room of influence talks about you", "lowerTension": "observing the other at a distance / getting talked about among others as two actors together in an unusual context", "neutral": "adopting an eccentric approach to a subject", "higherTension": "actively addressing (as a topic) the behaviors of other people—especially mutual associates" },
+          { "name": "II_inconjunct", "symbol": "^²", "topic": "inspiration / inclinations you plant among your room of influence", "lowerTension": "leaving an impression on others through an attitude which shows each one's expectations", "neutral": "devoting focus to an idea", "higherTension": "reinforcing expectations through each person's behavior" },
+          { "name": "III_conjunct", "symbol": "σ³", "topic": "mass action / actions backed by those who relate to you", "lowerTension": "using bigger goals or ideas in the world to fuel one's aspirations", "neutral": "behaving in ways that demonstrate each one's commitment to a particular course of action", "higherTension": "performing actions for the satisfaction of bigger groups who have placed expectations upon a situation" },
+          { "name": "III_opposition", "symbol": "δ³", "topic": "fan standards / values and standards held by those who relate to you", "lowerTension": "reviewing the popular performance expectations placed on themselves", "neutral": "conveying high, popularly acknowledged standards in response to a situation", "higherTension": "catering to your fans / lining up with the trends (values) they expect" },
+          { "name": "III_trine", "symbol": "Δ³", "topic": "insight / opinions you hold which those who relate to you are automatically inclined to agree with", "lowerTension": "holding an attitude towards a situation's underlying potential", "neutral": "communicating a situation's potential", "higherTension": "acting to draw out a situation's potential" },
+          { "name": "III_square", "symbol": "□³", "topic": "morals / emotional standards held by those who relate to you", "lowerTension": "holding impressions of the emotional expectations of big groups", "neutral": "desiring to satisfy the needs of big groups / those who give their trust", "higherTension": "working to fulfill the emotional needs or wants of groups who give their trust" },
+          { "name": "III_quintile", "symbol": "*³", "topic": "charm / personal expression towards those who relate to you", "lowerTension": "having confidence amidst listening audiences", "neutral": "taking center stage", "higherTension": "leading audiences / asserting charisma or star-power over them" },
+          { "name": "III_sextile", "symbol": "*³", "topic": "expertise / common ground you find between those who relate to you and topics beyond them", "lowerTension": "serving as a designated expert on a subject", "neutral": "critiquing a situation", "higherTension": "using one's skill as a message communicator to influence people's judgments" },
+          { "name": "III_septile", "symbol": "*³", "topic": "representation / how you classify the many ideas of those who relate to you into a few ideas", "lowerTension": "processing webs of information in front of themselves", "neutral": "commanding group attention", "higherTension": "actively connecting diverse perspectives under a coherent whole" },
+          { "name": "III_octile", "symbol": "L³", "topic": "mystery / power wielded on behalf of [those who relate to you] over [events beyond them]", "lowerTension": "having a stubborn, difficult-to-explain goal", "neutral": "being driven by goals that cannot be easily shared with others / being weird", "higherTension": "behaving in a way that defies others' support, but serves one's self-interest instead" },
+          { "name": "III_novile", "symbol": "九³", "topic": "performance / image you project in the eyes of groups who have agreed to listen to you", "lowerTension": "having group members' attention placed on them", "neutral": "levying projected power onto followers", "higherTension": "spurring the heads of / spirit of a group to action" },
+          { "name": "III_decile", "symbol": "+³", "topic": "boss-ness / mastery / authority you demonstrate in the eyes of those who relate to you", "lowerTension": "having expectations regarding authority / sitting back and observing those associated with them", "neutral": "weighing the behavior of others against their own standards", "higherTension": "controlling group situations" },
+          { "name": "III_undecile", "symbol": "U³", "topic": "eccentricity / genius / what's worth talking about in the eyes of those who relate to you", "lowerTension": "having ideas regarding what's worthy of attention", "neutral": "pursuing areas of curiosity", "higherTension": "exercising unique skill in a way that others see as attention-worthy" },
+          { "name": "III_inconjunct", "symbol": "^³", "topic": "legacy / [impression left on] or [the ways in which you motivate] those who relate to you", "lowerTension": "leaving an impression on those who follow their activities", "neutral": "absorbing inspiration from or being provoked by a thing", "higherTension": "displaying driven behavior towards their envisioned ends" }
+        ],
+        "planetsInHouses": {
+          "yourPlanetsInTheirHouses": {
+            "Sun": {
+              "general": "Your Sun in another's house shows you where you see them as being hooked on or fixated on your expression. In this house, your expression is capable of drawing out their comfort for better or worse / flow.",
+              "house1": "Your encouragement of their spontaneity and provision of new circumstances can pique their interest and typically get them to feel excited about you.",
+              "house2": "Your enjoyment of their bodily company or the things they value help solidify the relationship. This may not be that hard for romantic situations though since your Sun in their 2nd often renders them sexy company to you.",
+              "house6": "They often display their analysis in a way that suggests they like or approve of you. This is partly related to the 6th house person being subordinate to the Sun person in some way; the other tends to like you more as a reflection of how you behave as a boss broadly. If you're a bad boss with a Sun in another's 6th, the other is more likely to hate you.",
+              "house7": "While your Sun does draw out their willing communication, it often draws out a façade to go along with it. The other is more likely to have more than their share of 'I don't believe I said that' moments, causing them to be less forthcoming with you and more superficial with you over time.",
+              "house9": "They seem much more adventurous to you, and if you should spend more time in their company, you may find that they are constantly drawing out new ideas and viewpoints within you instead of the other way around.",
+              "house12": "Your Sun in the other's 12th helps them get lost in space around you. Maybe this shows up as creativity, maybe not."
+            },
+            "Moon": {
+              "general": "Your Moon in another's house shows the area of their lives through which they can get to you emotionally. You see them as sensual or practical/values-oriented in their expression of their house, pursuing tangible evidence of their own progress. The other is more emotionally responsive to your engagement with this house of theirs.",
+              "house1": "Two kinds: (1) Classic badass who mows down others in a show of their force. Because they are wired to attack your insecurities, these tend to be lusty and instill in you a sense of hot-blooded discomfort when their actions reach your ears. On the other hand, they also tend to like you a lot; (2) Far less forceful, gentle and pleasurable company. They find your company soothing, but tend to be attached to other people before you in a more final way.",
+              "house2": "They feed off of your physical presence or conveyance of values, but it is they who often feel the need to prove their values to you and have those values validated by you.",
+              "house8": "They are more subject to your influence. These people are more likely to rely on you for advice in their efforts to control their own resources.",
+              "house11": "You feel them to be very strongly networked, and may admire them for this.",
+              "house12": "They tend to look spacey and unreliable in your eyes, even if you would like to work out an association with them, even if you find them to be desirable company (both of which you often do)."
+            },
+            "Mercury": {
+              "general": "Your Mercury as a visitor makes the other person step up their display of insight into their own area of life as reflected by their house. All of the standard topics apply.",
+              "house8": "They tend to encourage you to project power as a means of insight into their own. Often this means that they will do things to provoke your irritation. Even in the best relationships, the 8th house possessor may get themselves into trouble so that you can take up arms to get them out. Such relationships tend to be passionate, physical, and draining for you.",
+              "house9": "They make good travel and learning partners for you."
+            },
+            "Venus": {
+              "general": "Your Venus in their house does something we wouldn't expect it to do. The other person draws out this area of your life in order to help you tackle a task, facilitating a growth lesson in your version of the house your Venus is visiting. Here you are challenged to make good decisions- often those which involve taming your natural (comparatively reckless impulses). That is, they calm you down and focus your expression in this area. The other tends to like socializing with you over this same house.",
+              "house7": "Brings your general social concerns to light.",
+              "house8": "Highlights your investigation and exercise of power.",
+              "house11": "Highlights their concerns in the social world.",
+              "house12": "Revolves around your spirituality and concerns for the greater environment."
+            },
+            "Mars": {
+              "general": "Your Mars in another's house. This house of Other's is mysteriously silent in your interactions with them, as if you don't learn much about their true way of expressing this house unless you go around them and find out through the grapevine or other peripheral sources of information. Although it's not like they are necessarily keeping secrets from you here, there is something about their interaction with you that downplays clear transmission of their true motivations in this house of theirs. Finding out more can- and often does- reveal that which amounts to a double life in your eyes. So your Mars in their house is essentially that area of life where you attempt to steer the other's behavior into a form you can register. Barring this, they may not show you much of what there is to be shown here.",
+              "house6": "They are often wayward, and may attempt to steer how you work instead.",
+              "house8": "They also attempt to steer you in their respective areas instead of letting you uncover their workings.",
+              "house9": "They also attempt to steer you in their respective areas instead of letting you uncover their workings.",
+              "house10": "You give structure to a 10th house person.",
+              "house11": "You'll tend to use your social world or the information at your disposal to do the influencing of a person whose 11th your Mars visits."
+            },
+            "Jupiter": {
+              "general": "You tend to be boisterous, optimistic, and intrepid when the other displays the relevant area of life. Jupiter, your planet of expanding in the faceless world gets an outlet in whatever house this is- as if Other puts you in touch with a side of yourself that was meant to inflate you beyond the confines of your mortal shell. There is a big downside to this though: You can also be inappropriately cheerful amidst the others' struggle and very arrogant- especially in cases where the other person struggles with the house your Jupiter is visiting. It's easier for you to adopt a 'Whatever, it's not so bad' attitude which the other is unlikely to appreciate. In fact, the more naturally optimistic you are, the more likely this is to happen. On the upside, the other may genuinely rely on your optimism to keep their spirits lifted."
+            },
+            "Saturn": {
+              "general": "You question Other's abilities or motives in the area of life indicated by their house, often feeling that they have hidden their true views unnecessarily or are simply holding back something whose withholding makes you uncomfortable. Suspicion is the main idea here, where your trust in them is more likely to make you feel foolish one way or another. What they hold back is likely to be expressed to their other clique members provided they are close enough, but often it is simply a personal preference they don't wish to share. In cases where you are not suspicious of the person you are more likely to structure, limit, or (in good cases) stabilize their expression of the house."
+            },
+            "Uranus": {
+              "general": "The other person is more likely to be treated as an equal in this area of life, perhaps causing disappointment if you don't get along. You have noticeable expectations for them in this house, and may not truly connect with them if they don't live up to those expectations. That is, you may write them off if they fail. But this tends to be a very passive placement since it's less about what you do and more about what you observe in the other. Why would Uranus in another's house bring out expectations for the other? Because Uranus, as the planet of your social associations, tends to impose standards on the other from outside of the relationship. People who fail one corner of a Uranus house test have a strong chance of failing them all eventually, after which point we tend to stop considering them as worthy friends."
+            },
+            "Neptune": {
+              "general": "You are more easily confused by the other's display of this house, where they send all kinds of spacey messages regarding what they want from you. Although this need not be a negative position, it certainly isn't a clear one either. One weird side effect of your Neptune in another's house is that they tend to try harder to communicate with you here and may have a habit of coming to you to air their random thoughts about things. Thus, though spacey, they are kind of like your associate in the relevant house matters.",
+              "alpha": "You see the other as an idealized equal and counterpart—a good addition to your expression of your version of their house. Not so fast, though, there are definite barriers to this, as the other is often prevented from 'joining your party' (so to speak) because of their obligations to closer friends than you. Where such joining is possible, their attention to outside information in this area still tends to intrude."
+            },
+            "Pluto": {
+              "general": "This house area of their personality fires you up fbow, where you are moved to passionate action or intense want in light of what they do. You see them as strong or powerful, reflective of the social standard in their house area.",
+              "house1": "In cases where attraction to the other is feasible to you, you are strongly likely to be turned on by their physical characteristics.",
+              "house12": "You see them as powerful in their general influence over others."
+            },
+            "Ascendant": {
+              "general": "You support the creative, instinctual expression of this person's house fbow.",
+              "house9": "Supportive of Other's quest to project in the world.",
+              "house10": "Supports their attempts to structure their reputation.",
+              "house11": "Supports the expression of their circle of influence and information.",
+              "enemy": "If the other person is your enemy, your ASC visiting the 10th, 11th, and 12th helps them blow their opportunities, hurt their reputation, and suffer among their circle of influence respectively."
+            },
+            "Midheaven": {
+              "general": "You see the other as holding their most important public role in the realm of this house. That is, as influencers in the world you write, Other is most effective in areas concerning this house.",
+              "house6": "They are often exemplary in the domestic life as housewives, househusbands, or servants as well."
+            },
+            "Vertex": {
+              "general": "Other's expression in this house attracts your attention, compelling you to invest your actions in them. They draw your curiosity here, where you wonder how they are the way they are. This placement may not seem like a big deal to you, but it's a very big deal the other way around (with their Vertex in your house)."
+            },
+            "Node": {
+              "general": "Your interaction with Other in this house of theirs is a source of confusion for you. They send you mixed or amorphous signals about what they stand for in general (not just with respect to you). You are more likely to find their inconstancy nerve-wracking here in this house. As a result, you may choose to do things such that their interaction with you helps them express this house area better—gaining more clarity and precision therein. Roughly, this is where you can teach the other lessons. For better or worse. On purpose or not."
+            },
+            "Selene": {
+              "general": "As applied to you and your goals, you are skeptical of the appropriateness in how they express their house area. Selene shows where you are super talented, so your visit to their house can be thought of as your bringing your talents to an area where Other needs it. Unfortunately, the way you express your Selene in order to correct Other's deficiencies may not always be pretty. You have a good chance of appearing more untamed as a 1st house visitor, more selfish as a 2nd house visitor, more opinionated as a 3rd house visitor, and generally less inhibited in all of the remaining house areas. In a fashion similar to that of Jupiter, you can make things look so easy in the other's eyes that the regular inhibitions that delay them in these same areas are lost to you. Accordingly, your Selene in their house has a good chance of introducing more disruption in their lives than it does improvement."
+            },
+            "Lilith": {
+              "alpha": "You see the other as reckless or hasty in the affected house. How you handle that recklessness is something else."
+            },
+            "Fortune": {
+              "general": "The other person conducts their house-related business with you as the backdrop. This placement is interesting in that it says a lot about how the other person fits you into their world.",
+              "house1": "Their instinctual personality is shaped against you; they depend on you more as a baseline for planning their own expressive path in the world, in a placement which favors them wanting to be your friend.",
+              "house2": "They measure their worth and self-esteem against you. Unfortunately for this position, you are more likely to feel like a door mat for their in-and-out undertakings, such that it becomes easier for you to abandon them. But usually you're not a door mat. It's more like you are their safe place to come back to, so when you reject them for using you, the 2nd house other tends to take it pretty hard. (I've seen this one happen several times and can tell you that the drop in the other's esteem is very noticeable. For visitors with this placement I truly encourage you to consider how much the other may actually need you before you simply kick them aside. There's a really good chance you'll hurt them.)",
+              "house3": "Helps them build a larger share of their personal opinions around what you would think of their choices.",
+              "house4": "You tend to think of 4th house possessors more like family, finding it easy to trust them in a platonic, un-fancy way. As you might guess though, this is another unfortunate position because, unless the feeling is mutual, you often lose this person through your failure to give them the brand of special treatment they actually want.",
+              "house5": "They like to show off how special they are to external parties, and in so doing like being acknowledged against you as a standard for their prolific talents. This placement favors people who either compete with you for others' kudos or measure their interactions with others against your example.",
+              "house6": "They conduct their daily work with your standards looming in the background- using your behavior to evaluate the efficacy of their own decisions.",
+              "house7": "They like chatting with you about you and things you're into. But this can morph into criticism very easily.",
+              "house8": "They measure their power against yours, in a placement which favors their being spurred to fiery action by you in non-romantic cases or a raw, animalistic attraction towards you in romantic cases.",
+              "house9": "They make their way in the world with you as their training wheels in some way or another.",
+              "house10": "They opt for more structure in light of what they often perceive as your liberality, frequently protecting certain sides of themselves from you or withholding trust from you in general. In positive cases they can serve as a stabilizing force to keep you from getting too overconfident in things you actually lack skills in.",
+              "house11": "They gauge their closeness to you against their closeness to your social groups or intellectual surroundings. Should you adopt friends they can't relate to, the relationship tends to struggle in turn.",
+              "house12": "They use you as a sounding board for their imaginative ideas."
+            },
+            "Ceres": {
+              "general": "You see the other as (perhaps endearingly) pushy in this house's affairs. They like to make sure that you see this area of life their way.",
+              "house1": "They are doggedly defiant of any chains whatsoever, and tend to be fiery in resisting any seeming attempts on your part to dominate their personalities."
+            },
+            "Chiron": {
+              "general": "Perhaps to cover a lack of surefootedness in comparing themselves with your easy way in this house, the other seems to drive towards perfection or forcibly amplify their abilities here. It's not quite insecurity, but in most cases you can tell that the other person is trying hard to look capable in this house. On rarer occasions they actually are capable, in which case they make good teachers or role models to you in this house's affairs.",
+              "house12": "They can also be an inspiration to you."
+            },
+            "Vesta": {
+              "general": "You see yourself has having a lack of access to this house area of theirs, where they use it on you and others, but are not open to your influence here. This isn't quite stubbornness, but it's more like a 'read only' trait that occurs in them."
+            },
+            "Pallas": {
+              "general": "You see Other as rechanneling their house priorities into social pursuits, looking to project these onto their generic 1:1 interactants in the world. One person at a time, they use this house to achieve significance and make an impact on people in society.",
+              "house12": "They have such significance by default in your eyes."
+            },
+            "Juno": {
+              "general": "Rendering them difficult at times, you bring out their fighting spirit in the realm of their house, where they may combat you using this house's behaviors."
+            },
+            "Hera": {
+              "general": "You see their display of their house as revealing them to be capable partners in the ongoing promotion of that house's affairs. They make good sidekicks here, broadening your horizons with their enjoyable company. When their company is not enjoyable, this same house becomes the means through which the other can put you off permanently with little acts."
+            },
+            "Eros": {
+              "general": "Their house area reveals them to have both (1) standards you can't meet and (2) standards that don't fit you. This is not quite incompatibility, but there is a definite contrary approach for you in light of what they seem to want from someone in your role. Where your Eros contacts another person's house, your driven action unfolds in a realm of their writing—making you the hardworking performer and them the audience. You are constantly unsettled here, while all they need to do is drop another nugget into your bowl to send you spiraling all over again. At the other (rarer) extreme, this placement shows where the other person strongly desires to use their house to put you squarely under their control.",
+              "house12": "They are more likely to have secret opinions of you and your situation which differ radically from what their actions lead you to believe. Not that they're lying to you, just that you tend to have a harder time seeing the whole picture clearly."
+            },
+            "Bacchus": {
+              "general": "Although it's not like the other person never rests, they are inclined to burn the candle at both ends in your house, often doing a whole lot when the two of you are active, but for certain houses doing almost nothing. Actually it's more like they adopt a kind of stable state which fits the opposite house better than it fits the house in question. They dedicate a lot of energy to this, and may be more self-serving in such acts. Among cliques, you draw attention to this half-excessive, half-pointless behavior. More often than not, this placement is where the other person is annoying to you. In positive cases, though, the other person is just plain interesting here."
+            }
+          },
+          "theirPlanetsInYourHouses": {
+            "Sun": {
+              "general": "With another's Sun in your house you have a natural fbow attachment to this house's area in their lives.",
+              "house1": "You attach to their personality and drive. If everything is normal, you tend to like them here and have an easier time being attracted to their company.",
+              "house2": "You are more attracted to their way of carrying themselves, their wealth or status, and sometimes (but fairly rarely) their bodily company.",
+              "house3": "You have an easier time communicating openly with Sun visitors.",
+              "house4": "You have an easier time expressing your inner inclinations towards Sun visitors.",
+              "house5": "They are more likely to respect (and sometimes compete with) your company.",
+              "house6": "They tend to be a match for you in terms of how they use their analytical and work skills, but they also tend to be subordinate to you or to subordinate themselves to your opinion in some way.",
+              "house7": "They tend to be unsettlingly frank with you, overwhelmingly exposing more of their lives to you than you need to know.",
+              "house8": "You find them alluring in some way, but distant. You are more likely to be curious about what makes them go, but find that they often resist your investigation—UNLESS, that is, the two of you are on fairly deep terms, then they will tell you everything they understand about themselves while expecting that you won't betray them in return.",
+              "house9": "They are much more likely to share their philosophical outlook with you and often come across as temperamental or excitable to you.",
+              "house10": "They have a set of behavioral rules they follow which is hard for you to get around, though they tend to be nice people and very loyal once you gradually get to know them.",
+              "house11": "They are socially entrenched; depending on how you feel about this you may find it difficult to rest in their company, since they are constantly demanding that you get on board with the next trend they've discovered.",
+              "house12": "They hold secret opinions about you fbow. You can usually get an idea of what those opinions are based on their choice to hang around or avoid you. Being secret, however, their opinion is often noticeably different from what your normal interaction looks like. In most cases it's generally harder to bond with these people permanently regardless of how well you appear to get along."
+            },
+            "Moon": {
+              "general": "Another's Moon in your house indicates where you are inclined to have an emotional attachment to the other person. They are less restrained in this area of life. Although it's not that the other lacks a filter, it is the case that their values here tend to flow towards you more fluidly than their other expressive areas. The down side to this is that you are encouraged to be noticeably more 'real' with them here than their actual sensitivities are ready for, making you callous at times towards these people. The house placement facilitates the other having greater comfort exchanging with you in this area. By comparison, other areas are slightly more uncomfortable. It's easier for you to use actions aimed at this house to upset them or deflate them emotionally. All in all, this house is a more sensitive area for the other while in your company. Need the upper hand on someone who's getting to you? Insult them or ignore them under this house to make your stand.",
+              "house3": "You should actually listen to the 3rd house person...then not do what they wanted.",
+              "house8": "Enemies should be allowed to assert as much power as they want...into a vacuum. Be unmoved by their attempts to influence you and the tie will eventually break.",
+              "house9": "They are often described by a distant non-connection one on one, though your rapport with them in a group setting tends to be pretty good.",
+              "house11": "They can be confused with excessive information and mixed messages on your end.",
+              "house12": "They withdraw under the threat of having their secret opinions of you exposed, although most of the time, where the 12th person is simply forthcoming with such opinions, their secrets won't be secrets but an inexplicable creativity around you instead."
+            },
+            "Mercury": {
+              "general": "Another's Mercury in your house shows where you struggle to find common ground with their area of life. Why would intellectual Mercury behave like this? Most likely this is a case where another person weighs in on areas of your life which you've already taken care of. The more confident you are in each of your houses, the more the other's tendency to 'make corrections' to (or plug into) that house is met with a sense of inconvenience on your part. Now you have to rearrange your entire body of experience just to accommodate the short-term analysis of someone who hasn't lived in your shoes. The exception to this occurs with people with whom you are predisposed to form lasting bonds. If you find yourself willingly accepting their input and easily finding common ground with them, you may also find them to be a keeper.",
+              "house4": "Impedes your connecting with them emotionally.",
+              "house6": "Hinders your ability to steer them in any set direction.",
+              "house7": "You often steer them badly (though not necessarily wrongly; it's just an ugly matter).",
+              "house9": "They are often wayward with an inability to sit still for long.",
+              "house10": "You have trouble finding common ground with the entrenched struggles of people whose Mercury visits your 10th house, though they would make good bosses to you if they had this role.",
+              "house11": "You have a harder time sharing friends with visitors to your 11th.",
+              "house12": "They often lack focus on what you want them to do."
+            },
+            "Venus": {
+              "general": "Their Venus in your house provides us with another unexpected turn of planets. The exchange is intense under this one, where they are exceptionally forceful in this area of life given your prompting. They are, in fact, much more likely to boil with power in your eyes, provided you get to know them, of course. Eventually you learn they are no pushover here. They voluntarily display whichever area of life applies to your version of this house, and do so with thorough intensity."
+            },
+            "Mars": {
+              "general": "There is a certain loyalty in expression which you have towards the other that looks like a kind of protectiveness. Where you are their 'protector' in the negative case, you cage them in- protecting them in this house of yours by refusing to see even the positive changes they attempt to make for themselves. This resembles possessiveness. On their end, the other's need to influence you is most visible against this house. But if you already have the affairs of this house down, you'll typically resist their serious influence if it doesn't support traits you already have. This is very much an area of life where you are inclined to wrangle with the other for control.",
+              "house12": "The 12th house person is often suspicious of you in one way or another, where occasionally this suspicion is strong enough for you to read, making you suspicious of them."
+            },
+            "Jupiter": {
+              "general": "You can be overwhelmed by the other in your attempts to express your house, as they seem to not have time for your little attempts to air your side of the dynamic regarding that house.",
+              "house1": "They perform lots of tasks without cooperating with you as a teammate.",
+              "house2": "They declare their values without acknowledging that you have yours too.",
+              "house3": "They tend not to hear your opinions.",
+              "house4": "They tend not to acknowledge your emotions.",
+              "house5": "They typically love to project their own egos in your presence but won't let you project yours.",
+              "house6": "They have you do their work but are less likely to help you do yours—often taking credit for what you've done.",
+              "house7": "They have a real conversation with you without managing to give your side any credence.",
+              "house8": "They throw steering attempts your way regardless of the solutions you offer.",
+              "house9": "They dismiss your attempts to promote them.",
+              "house10": "In what may be the friendliest placement, they are often inaccessible.",
+              "house11": "They often allow the judgment of their social world to block the relationship with you.",
+              "house12": "They have a way of disrupting the track you're on.",
+              "positive": "In general, the Jupiter person is very good at instructing you in how to come out of your box and execute your house properly. BUT YOU HAVE TO LET THEM LEAD in most cases."
+            },
+            "Saturn": {
+              "general": "You feel obligated to display your visited house in a way that lines up with the Saturn person's rules. Failing this, you are likely to disappoint them, compelling them to seek having their expectations met elsewhere. In good cases you and the other person can form a very stable partnership in which you trust the other person's version of the house implicitly. In order for that trust to attain, however, the other person has to prove reliable enough."
+            },
+            "Uranus": {
+              "general": "With another's Uranus in your house, your interaction with them in this house (or desire for such) is likely to become a public affair, with groups of others referencing this house of yours as one of the chief seats of exchange with them. Actually, it's more like you are the one doing the broadcasting. In a way, you publicize the other as belonging here in this house area of life in your world—especially since they have a tendency to draw out your surprise here.",
+              "house1": "They have impressive drive.",
+              "house2": "They have impressive wealth or values.",
+              "house3": "They are impressive communicators.",
+              "other": "Houses without visitors: You are more likely to be an impressive worker (6th) or have impressive intuition (4th). One of the best ways to discover your gossip worthy talent based on a visiting Uranus is to ask yourself where you prefer to reference dead people as role models. Take some departed heroes of yours and look at their charts. See where their Uranus falls for a good look at how you yourself would like to be seen (in the Uranus case, gossiped about) across time."
+            },
+            "Neptune": {
+              "general": "You see the other as foggy or indecisive in how they project themselves in their version of your house, perhaps explaining this observation: You serve as a partner to the other for affirming the other's ability to influence people. You do this in a way that marks the other's reputation in 1:1 interactions—effectively advertising them to your clique in this area.",
+              "house4": "They are foggy in what they want from you and impedes your connection with the other emotionally.",
+              "house11": "It's more about their response to society than it is their individual social role."
+            },
+            "Pluto": {
+              "general": "The other is drawn to share their relevant house area with you, but can only go so far before your other preoccupations set in. There is a good chance that you treat them as second string here, not giving them the attention they need to move forward. If you do pay attention to this side, you may overwhelm them, causing them to pull back anyway. Frequent reminders of their value are helpful here."
+            },
+            "Ascendant": {
+              "general": "There is a utilitarian edge to this placement, as if you are inclined to use the other person for their behavior in this house area. Or perhaps it's better to say that this is the side of themselves that the other offers you which you are inclined to accept without necessarily repaying the favor or appreciating what they give.",
+              "house1": "Promotes your using them for their personality.",
+              "house2": "You use them for their worth—in a placement that facilitates low self-esteem, psychological damage, or a basic lack of confidence on their part.",
+              "house6": "You use them for the work they do.",
+              "house8": "You use them for the power they display in your company.",
+              "house9": "Fosters their public self-broadcast as (very often) negative, irritating, or arrogant. In positive cases Other may just be overconfident.",
+              "house10": "You use Other for their show of authority."
+            },
+            "Midheaven": {
+              "general": "This house shows the chief means through which you consider the other person to take up your time. If engaging them in their projection of this house, you can typically expect to spend A LOT of energy doing so.",
+              "house2": "You spend much of your time counseling or spreading your values to the other person.",
+              "house8": "You see more stamina on your part in matters of sex, deep discussion, and other proactive activities, but when this isn't happening you may simply spend a lot of time getting them to do what you want—compelling a devotion to you that they can't explain to themselves.",
+              "house9": "Adventuring and exploring is the thing.",
+              "house10": "You spend your time wrapped up in thoughts of their reputation—often because you are worried about it, disapprove of it, or compare yourself against it."
+            },
+            "Vertex": {
+              "alpha": "The other person's behavior as concerns your interest in this house ignites a magnetic draw to them—not as attraction, but as compulsion. They display creative or sexual power which makes you productively uncomfortable—when they're not making you angry.",
+              "general": "Which houses are better will depend on your chart. In the spirit of the Vertex the other person affects you most profoundly through this house, serving as a source of major change in your life if you allow them to interface with you in that house's affairs."
+            },
+            "Node": {
+              "general": "The other's actions in this house area of yours take top priority and are circumscribed by an ideal. They are goal directed here and seek success in their dealings with these affairs. The other's North Node in your house not only helps them teach you, but also helps them swap specialties within the same house so that they can teach you in other ways. There's a lot to be done here. A willingness to meet the other halfway is the key."
+            },
+            "Selene": {
+              "general": "You admire the other person, particularly as an interactant using their version of your house area to behave towards others in general. Maybe it's not admiration for some, but it is respect. This person provides a safe haven for your expression of this house. BUT... There is a weird dose of bad news that comes with another's Selene in your house. This person's behavior under your house is where they can get on your nerves until you quietly decide not to pursue the interaction any further. It's not that the person necessarily does anything overtly or intentionally, it's just that—after summing up your entire interaction with them—you can be put off by how they affect you in this house. Or by the amount of work required to keep them in this house. It's not so much that Selene in the house breaks relationships. Instead, it imposes a kind of 'lights out' expiration on the conditions under which your relationship is allowed to thrive.",
+              "house2": "They annoy you with excessive want of things from you.",
+              "house10": "They annoy you with excessive authority over you and your affairs.",
+              "house11": "They annoy you with their social performance requirements.",
+              "house12": "They are especially mysterious in that one day, for no specific reason in particular, you may decide that you just plain dislike their vibe (often out of some sense that they dominate your choices too strongly)."
+            },
+            "Lilith": {
+              "alpha": "You are kept on your toes, ever facing new frontiers in your house area. Other consistently surprises you here, compelling you to evolve your approach to this area. Your tolerance for their surprises noticeably biases your liking of and potential expanded partnership with them. In positive cases, you are encouraged to break barriers in how you express this house.",
+              "house2": "Often affects money priorities.",
+              "house3": "Affects your individualism.",
+              "house4": "Affects your feelings about preexisting topics.",
+              "house7": "Affects your cross-class communication—where your relationship with the other is likely to change from one profound end of power-holder to the other, maybe back again. The visiting 7th Lilith is actually one of those rare cases where the student becomes the master; the subordinate becomes the superior.",
+              "house11": "Often affects the reach of your social network.",
+              "house12": "More often affects creativity preferentially above other facets of the 12th house."
+            },
+            "Fortune": {
+              "general": "Other's Fortune in your house shows that aspect of the other person which you respect, though not necessarily in a positive way. It's more like you recognize their version of your visited house as an undeniable quality they happen to have. Almost all of the characteristics in this book's data set were negative traits in the other—where you as the house holder tended to see them as more ruthless, more willing to use people, or more detached from your interests, and sterner in their quest to get their own version of this house going. This placement also shows how the possessor distrusts the house visitor—seeing the latter as impersonally driven to satisfy themselves or at least capable of dumping the former at any time. Only in the case of real friends does this pessimistic view of the other begin to lighten up.",
+              "house5": "You often think they are too popular or that their image matters too much for them to bother with you.",
+              "house10": "You think the other is too walled off behind the fortress of discipline, authority standards, or prior commitments to connect successfully with lil' ole you."
+            },
+            "Ceres": {
+              "alpha": "For platonic and other normal exchanges, you see a strong creative expressive potential with the other in this house's area of life. You believe that together you and they can achieve great things here. Read this for specific worldly aspirations for your partnership. For people interested in each other's close company this is a very important placement. They fire you up here, giving rise to the reputation maker for the two of you as a team. If this is mutual, the chance you really might be able to make something great is higher.",
+              "house1": "You see the other person as 'doable' (sexually), or at least strongly inspiring (platonically).",
+              "house2": "They made GREAT company as physical bodies and hang-out partners.",
+              "house3": "They made great intellectual equals who were no slouch in going toe to toe with you in personal conversation.",
+              "house4": "They made for really good 'almost-family'.",
+              "house5": "They made excellent ego friends.",
+              "house6": "They made good work and daily life partners.",
+              "house7": "They made for potentially deeply connected and enjoyable conversation partners.",
+              "house8": "They made good partners in analysis or scrutiny of others' ways.",
+              "house9": "They were good co-explorers.",
+              "house10": "You saw them as good co-authorities alongside you- making for pretty good business or system-running partners.",
+              "house11": "They were great social company and travelmates across your social network.",
+              "house12": "They were good co-creators and sharers of spirituality. A side effect was that the two of you were excellent at attracting audiences' attention- putting on a really interesting show for those who watched your dynamic."
+            },
+            "Chiron": {
+              "alpha": "You are an observer of the consequences of their house behavior, particularly in work and daily doings. This is not so much judgment, though you are inclined to see them as traveling a road that you yourself wouldn't want to tread. You learn from their errors here. In positive cases, their somewhat contrary approach shows you how not to behave, making this the house where they serve as a counterexample in your chart. In much rarer versions of the positive case, Other demonstrates immeasurable skill in this same area, showing you how you yourself couldn't (as opposed to wouldn't) behave even if you studied 1000 years.",
+              "house5": "You often find the personalities of 5th house visitors adorable and just want to take care of them (no matter how irritable they can be)."
+            },
+            "Vesta": {
+              "alpha": "No matter how perfect they may be in other areas, Other is inclined to mess up or be subpar in their expression of this house in your eyes. You don't necessarily judge them here, but you do find it easier to make them nervous or reluctant to present this side of themselves to you in a way that isn't forced, strained, or otherwise unpolished.",
+              "house10": "They are notably more inclined to lock you out of certain areas of their lives to avoid vulnerability.",
+              "house12": "They have a strained vibe, given that you might affect how they do things."
+            },
+            "Pallas": {
+              "alpha": "You consider the works of this person related to your house area to have a socially compelling irresistibility. Though you yourself may take such work for granted, their skill in areas related to this house is something like a foregone conclusion. It's almost as if you consider it their social duty to perform this house's tasks well."
+            },
+            "Juno": {
+              "alpha": "Other uses this house's way as the means of revealing the deepest parts of their personality to you; they may prefer that you connect with them through this medium if you are to gain access to their secret or intense side at all. Accordingly this placement shows what area of life the other person shares when most deeply committed to you. If you commit to them, it's most likely towards someone's development of this house's characteristics. But which one of you? In the counterpart to this one [your Juno in their house] we read that the house person tends to be more combative under this placement. Now we see why. Your house would appear more combative under a visiting Juno because the Juno person demands that you lay all of the same vulnerabilities on the table that they have just laid, regardless of your readiness. Just because they may be well versed in this house's skeletons, that doesn't mean you are. And even if you are, the chances are low that their scrutiny of your unique background is correct or appropriate. Here is where you often run into people who show you everything in a particular house, but then when you show them everything in the same house they keep digging because they believe that somewhere deep beneath lies a perspective that looks like theirs. How annoying is that? And so you fight them or resist full disclosure, mainly because in some way or another, they are often not ready to process what you really have to give here. In positive cases though, you really can use your house to play out your commitment to them with everything you have."
+            },
+            "Hera": {
+              "alpha": "You and the Other make a socially pretty team in this house area of life in the eyes of strangers and outsiders, though ironically you tend to be rather disconnected in this respect. Looks definitely deceive here, as the pressure to keep up appearances may render this closer to the 'fake' side of your interaction. The other person may express their version of this house in order to bind you to them. Once bound, many people become a source of repetitive drudgery. And even though this placement isn't always so disingenuous, it's no guarantee of substance on your end either."
+            },
+            "Eros": {
+              "alpha": "You relate to the other like family (usually siblings) in this house area. There is a nurturing (or at least cohabitant-style) pre-commitment assumed here, where you may curb the normal detachment reserved for non-family.",
+              "house10": "In order to properly relate like family, the two of you really need to work together to share authority over a third party.",
+              "house11": "They feel like family when sharing complex information or social connections with you."
+            },
+            "Bacchus": {
+              "alpha": "The other is (usually uncomfortably, often unknowingly) domineering in your house area, demanding a lot of your time and energy. You feel obligated to play the role written by them, play it well, and play it for a long time. Their standards can wear you out."
+            }
+          }
+        },
+        "planetPairs": {
+          "Sun": {
+            "Sun": { "youToThem": "The angle between your Sun and their Sun shows where the two of you have a similarity of approach to the people whom you interact with 1:1...", "themToYou": "Same as youToThem (mutual).", "self": "Not applicable." },
+            "Moon": { "youToThem": "Your 1:1 interaction is validated by them under this angle...", "themToYou": "Your inclinations to do whatever this angle suggests are turned into action...", "self": "This angle shows how you most easily bring your intentions to life..." },
+            "Mercury": { "youToThem": "You are more likely to be pursued by the other for friendship...", "themToYou": "You take expressive cues from the other under this angle...", "self": "Taking expressive cues from yourself and finding common ground..." },
+            "Venus": { "youToThem": "You work to enable or soften their expression...", "themToYou": "You like the other person or use them as an instrument...", "self": "[Going to 'yourself' in order to talk about a third topic] meets [softening your approach to yourself]..." },
+            "Mars": { "youToThem": "Other pushes you to steer third parties under this angle...", "themToYou": "You drive the other person to express more under this angle...", "self": "Driving yourself to express more, particularly in your attempts to steer a third party..." },
+            "Jupiter": { "youToThem": "Your Sun sees the Jupiter person as embodying the image you want to be associated with...", "themToYou": "You feel respected or admired by the Sun person here...", "self": "Under an angle where you respect yourself and feel you are who you want to be..." },
+            "Saturn": { "youToThem": "You put walls around the other person fbow under this angle...", "themToYou": "You are put upon or have your angle topic limited under this pair...", "self": "You limit yourself according to the standards of a third party..." },
+            "Uranus": { "youToThem": "You see the Uranus person as broadcasting their angle rampant over society...", "themToYou": "You encourage the network mobility of Other under this angle...", "self": "The pair under which you encourage your own network mobility (but also the one under which you cheat yourself)..." },
+            "Neptune": { "youToThem": "You feel respected or leaned upon by the other under their notion of this angle...", "themToYou": "You feel an awkward version of Other's angle...", "self": "You obligate your own attention, whether or not you like what you're paying attention to..." },
+            "Pluto": { "youToThem": "You help Other build up their defenses against social pressures...", "themToYou": "When the other is threatened, you will either go to bat for them or do the threatening...", "self": "You build up your defenses and go to bat for yourself under this angle..." },
+            "Ascendant": { "youToThem": "Often seen in the synastry of people who affect each other profoundly...", "themToYou": "You see the other's interaction with you as reflecting how you express your angle...", "self": "Where your outlook towards your surroundings meets your 1:1 skill with others, you are welcomed by the group." },
+            "Midheaven": { "youToThem": "Your continued interest in the relationship with the other thrives off of your perception of this pair's angle...", "themToYou": "You see the other's display of this pair's angle as providing the heaviest contribution to the relationship as a public thing...", "self": "Your reputation matches your 1:1 behavior under a certain angle." },
+            "Vertex": { "youToThem": "You see Other as wanting or valuing change-navigation assistance from you...", "themToYou": "You see changes in the other's 1:1 expression in line with this angle as coinciding with your own major changes...", "self": "[Sun-Vx]'s angle denotes the behavior you show which is most associated with major change in your life." },
+            "Node": { "youToThem": "Under this angle, you bring your 1:1 expression into Other's life...", "themToYou": "You see the Sun Other as being destined to express themselves under their version of this angle...", "self": "The angle under which you enjoy 1:1 interacting with others as a matter of 'destined' exchange is the means to your calling..." },
+            "Selene": { "youToThem": "You celebrate the talents or defective effects of Other under their expression of this angle...", "themToYou": "You feel especially expressively talented under this angle when you're either in the company of or acting against the other person...", "self": "You celebrate your own talents in 1:1 exchange here..." },
+            "Lilith": { "youToThem": "The other person seems to be beyond your ability to influence under this angle...", "themToYou": "You are the rebel complement to Other under their angle...", "self": "You're out of control, yet your other side attempts to make sense nonetheless..." },
+            "Fortune": { "youToThem": "You feel appreciated by the other person for your display of this angle...", "themToYou": "You are in your element when Other expresses this angle...", "self": "When you appreciate yourself and are in your element watching yourself go, you are assured in your show of skill." },
+            "Ceres": { "youToThem": "You want Other to express their angle more powerfully...", "themToYou": "You feel encouraged to behave differently under Other's idea of this angle...", "self": "The Sun-Ceres pair shows where you push yourself to be more effective in your 1:1 exchanges." },
+            "Chiron": { "youToThem": "You learn from Other in the realm of this angle...", "themToYou": "You see Other's efforts as capped under this angle...", "self": "You see yourself as capped, but then again not so much as you strive to break successive barriers..." },
+            "Vesta": { "youToThem": "You feel that the other person needs you in order to express this angle...", "themToYou": "You admire Other under this angle, focusing on them with fascination...", "self": "You shape your own 1:1 expression of this angle through focused attention..." },
+            "Pallas": { "youToThem": "You feel aversive tension towards the other under this angle...", "themToYou": "You see Other as combative or aggressive under this angle...", "self": "The 1:1 interaction is associated with forcefully made social statements." },
+            "Juno": { "youToThem": "You can use this angle to secure the other person's commitment...", "themToYou": "The other person commits to you using their display of this angle...", "self": "You use this angle to secure your own commitment to a task." },
+            "Hera": { "youToThem": "You feel an automatic, almost entitled association with Other when you express this angle...", "themToYou": "Joint angle expression alongside Other (in your eyes) solidifies your bond with them...", "self": "As you interact 1:1 with others, you feel feelings which come with a strong connection..." },
+            "Eros": { "youToThem": "As the association with Other builds, you grant them increased access to your version of this angle...", "themToYou": "You are driven to express your desires using Other's expression of this angle as a means to an end...", "self": "You give yourself access to your own angle and use yourself as a means to its recklessly acquired end." },
+            "Bacchus": { "youToThem": "You see Other as relying on you to demonstrate your angle amidst cliques...", "themToYou": "You see the other person as adopting this angle's role amidst peers and cliques...", "self": "You rely on yourself to demonstrate this angle in your 1:1 interactions among peers." }
+          },
+          "Moon": {
+            "Moon": { "youToThem": "The angle between your and another's moon shows where you have similar emotional triggers...", "themToYou": "Same as youToThem (mutual).", "self": "Not applicable." },
+            "Mercury": { "youToThem": "You believe the other person is focused on achieving this angle...", "themToYou": "You feel your angle is subject to scrutiny by the other person...", "self": "You see this angle as constituting your own desired goal and scrutinize your display of this angle..." },
+            "Venus": { "youToThem": "You are flattered by or attended to by Other under your display of this angle...", "themToYou": "You like to socialize with Other (or anyone for that matter) over Other's display of this angle...", "self": "You flatter and pay attention to yourself; you are comfortable with this side of yourself..." },
+            "Mars": { "youToThem": "You can use your angle to compel the other person's action...", "themToYou": "You can be easily compelled to act through the other person's use of this angle...", "self": "Where another person's action is aimed at a task beyond you both, [Moon-Mars] reaches beyond you yourself..." },
+            "Jupiter": { "youToThem": "You encourage Other to broadcast this angle in the world...", "themToYou": "Your inclinations to make an image for yourself in the world are built up by the other's disposition...", "self": "You encourage yourself to broadcast a particular angle outwards, and motivate yourself to keep doing so." },
+            "Saturn": { "youToThem": "You leave the impression upon Other that you wish to impose your angle on them...", "themToYou": "You feel restricted by the other person's desire to express their angle...", "self": "You restrict your display of intent, but stabilize its display as well under this angle." },
+            "Uranus": { "youToThem": "You see Other as a hub around which your social groups might gather...", "themToYou": "You believe Other possesses popularity potential under their expression of this angle...", "self": "You believe you have the potential to be popular under this angle..." },
+            "Neptune": { "youToThem": "You tend to make more errors in your dealings with Other under this angle...", "themToYou": "You give the impression of scrutiny or a failure of standards by the Other under your judgment...", "self": "The scrutiny condition applies much less strongly here. Instead, you are simply aware of your effects on a room..." },
+            "Pluto": { "youToThem": "Other is your publicist for the rumor mill when it comes to your expression of this angle...", "themToYou": "You promote Other's angle as being powerful in the world...", "self": "Your inner intents are tied to the expectations for your action held by groups beyond your groups." },
+            "Ascendant": { "youToThem": "You are inclined to feel comfortable going to Other with your angle...", "themToYou": "You are receptive to Other's angle as spontaneously expressed...", "self": "When expressing this angle, you make a powerful emotional impression on yourself." },
+            "Midheaven": { "youToThem": "You use your angle as a vehicle for effective identity creation in Other's world...", "themToYou": "You see the other person as self-promoting and reputation-centered under their view of this angle...", "self": "In the self chart this pair denotes a will towards reputation among the public." },
+            "Vertex": { "youToThem": "You see Other as a great catalyst for major change for you here...", "themToYou": "You see yourself as a potential agent for major change in Other's life...", "self": "You are a means to your own change, anticipating events that could be major for you." },
+            "Node": { "youToThem": "You see a place for yourself in Other's life under their expression of this angle...", "themToYou": "In their view, to connect or not connect eye to eye under their understanding of your angle is central...", "self": "You require successful expression of this angle in order to accept the life you've built for yourself." },
+            "Selene": { "youToThem": "You feel celebrated by Other for your display of this angle...", "themToYou": "You are more likely to summarize the best and most salient part of your interaction with Other as being your experience with Other's display of this angle...", "self": "Using this pair's angle to make yourself happy and confirm your own best mode of treating yourself..." },
+            "Lilith": { "youToThem": "You can draw out the other person's excitement by sharing this angle with them...", "themToYou": "You see yourself as a non-conformist—a badass if you will—by interacting jointly with the other person under this angle...", "self": "[Moon-Lilith] in your own chart shows your tendency to defiance..." },
+            "Fortune": { "youToThem": "You reduce the need for Other to be insecure under their experience of this angle...", "themToYou": "You are at home with Other's expression of this angle...", "self": "You are emotionally comfortable under the angle in question..." },
+            "Ceres": { "youToThem": "You are motivated to persuade or show dominance when the other person pays attention to this angle of yours...", "themToYou": "You find the other person heavily persuasive under their angle...", "self": "You find yourself persuasive under this angle in a way that creates more pleasing circumstances for you." },
+            "Chiron": { "youToThem": "You provide a therapeutic listening ear to the other person under their angle...", "themToYou": "You are 'healed' by Other as you express this angle...", "self": "You heal yourself and pay more attention to the issues you face." },
+            "Vesta": { "youToThem": "You are more likely to hide your angle (maybe unknowingly) from Other...", "themToYou": "You are fascinated by Other and want to know more about their angle...", "self": "You are naturally inclined to focus on this angle's behavior without making an official decision to do so." },
+            "Pallas": { "youToThem": "Other sees you as rebellious against societal imposition under this angle...", "themToYou": "You see Other as unwilling to be caged in under someone else's rule...", "self": "You are less likely to stand for being caged in under this pair's angle..." },
+            "Juno": { "youToThem": "You feel your display of this angle's behavior is being insisted upon by the other person...", "themToYou": "You commit to supporting Other's angle as a point of personal development for them...", "self": "You insist upon your own angle while the conditions of commitment loom." },
+            "Hera": { "youToThem": "You are greeted by the other person's angle as their attempt to get closer to you...", "themToYou": "You see Other's angle as the basis for building good will between the two of you...", "self": "Although this pair doesn't do much, it does contribute to putting you in the mood to form bonds with others." },
+            "Eros": { "youToThem": "You see the other person as expressively hungry, lusty, or (in sexual relationships) horny under this angle...", "themToYou": "You are driven to press full-force for Other's angle OR Other pushes their angle full-force upon you automatically...", "self": "This pair's angle corresponds to the realm in which you are most demonstrative regarding experiences you are passionate about." },
+            "Bacchus": { "youToThem": "By default, you seem to encroach on the other's space under this angle...", "themToYou": "You see the other person as a dominator under this angle...", "self": "You are both a dominator and an encroacher under this angle, ruling the nest in things that your friends and cliques would applaud you for." }
+          },
+          "Mercury": {
+            "Mercury": { "youToThem": "This pair shows similarity of logic...", "themToYou": "Same as youToThem (mutual).", "self": "Not applicable." },
+            "Venus": { "youToThem": "You see Other as building common ground between you both using Other's angle as a link...", "themToYou": "Through conversation you support Other's analysis of situations related to this angle...", "self": "In your own chart, the things you voluntarily associate with are things with which you feel common ground..." },
+            "Mars": { "youToThem": "You can easily command the other person under this angle...", "themToYou": "[Mercury-Mars] works naturally in the Mercury→Mars direction...", "self": "Driving yourself in a particular action on the basis of the common ground you perceive..." },
+            "Jupiter": { "youToThem": "You contribute your angle to the buildup of Other's image...", "themToYou": "Your image is built up through a common ground association with Other under their angle...", "self": "You find common ground with yourself, building up your own image based on your comparisons to others." },
+            "Saturn": { "youToThem": "You use your angle to control or limit Other when they get out of line...", "themToYou": "You are limited, upset, or stifled by Other's analysis under this angle...", "self": "Combining common ground on one side with an intent to limit the other, this pair gives rise to a structuring mentality." },
+            "Uranus": { "youToThem": "You have more opportunities under this angle when associated with the other person...", "themToYou": "You see Other as being well-liked by people and more personable under this angle...", "self": "You are socially mobile and pretty aware of this fact under your own chart." },
+            "Neptune": { "youToThem": "In the other person's eyes, you may be reluctant to look at issues under your version of this angle...", "themToYou": "You see Other's angle as spacey, confusing, unfocused, or too abstract...", "self": "This pair's gift for right decision making amidst uncertainty can be summarized as a talent for abstract thinking." },
+            "Pluto": { "youToThem": "You can be relied upon to provide a true assessment of Other's pressured problems...", "themToYou": "You provide insight and additional clarity to Other's pressured angle...", "self": "With a clear view of problems coupled with insight regarding how to fix them, you have an angle which describes your pressured problem solving." },
+            "Ascendant": { "youToThem": "You find common ground between yourself and Other's approach to the world...", "themToYou": "You see Other as knowledgeable in your area of impression making in the world...", "self": "You evaluate your own impression making and correct your own efforts against your standards..." },
+            "Midheaven": { "youToThem": "You see Other as adopting the same kind of approach to their angle as you would like to apply to yours...", "themToYou": "You are publicly associated with the other person as having common ground or friendship with them under this angle...", "self": "You are publicly associated with your own ideas for building connections here." },
+            "Vertex": { "youToThem": "You benefit highly from Other's role as a specialist concerning this angle...", "themToYou": "You can change Other's life by serving as a specialist in affairs concerning this angle...", "self": "This is a pretty straightforward capacity to change your life through the finding of common ground with situations you are in." },
+            "Node": { "youToThem": "You see Other's angle as an issue worth analyzing with them...", "themToYou": "You are more likely to receive important analysis from the other person when acting under your version of this angle...", "self": "Your analysis of this angle or analysis while displaying this angle takes on extra importance..." },
+            "Selene": { "youToThem": "You find this angle drawn out of you in the company of Other...", "themToYou": "You feel a special affinity towards the other person's angle...", "self": "With a special attraction to your own limitlessness you display a need to broadcast this angle everywhere..." },
+            "Lilith": { "youToThem": "You think of Other as a troublemaker under their display of this angle...", "themToYou": "You are more likely to use your angle as a forbidden tactic in the company of the other person...", "self": "You get in touch with your rebel side and find common ground with things you were told not to do..." },
+            "Fortune": { "youToThem": "When you display your angle you are likely to feel scrutinized by Other...", "themToYou": "You are comfortable receiving Other's tactics for bridge building under this angle...", "self": "You have a tool at your disposal, but prefer not to use it since it's not something you beam with pride over." },
+            "Ceres": { "youToThem": "You can use this angle to make the other person smile or use it to make the other strongly uncomfortable...", "themToYou": "You are amused by or in favored agreement with Other under their angle...", "self": "Being in favored, amused agreement with yourself makes you more of an endearing communicator to others..." },
+            "Chiron": { "youToThem": "You see the other person as having their stuff together (on the surface) under their angle...", "themToYou": "Your angle appears unpolished in Other's eyes, despite your having the potential for great skill here...", "self": "This pair in your regular chart indicates a topic that you work at perfecting through your associations with others..." },
+            "Vesta": { "youToThem": "You display an ability to endure Other's angle despite being made uncomfortable by it...", "themToYou": "You can be wrapped up for hours by Other under their display of this angle...", "self": "In your own chart, this angle denotes a place of focus, where you will concentrate for long periods in attempts to perfect something." },
+            "Pallas": { "youToThem": "In Other's eyes, you do not take well to attacks on your version of this angle...", "themToYou": "You see Other as a rebel fighter when their version of this angle is threatened...", "self": "Amidst analysis of a situation, you resist attacks on the things you perceive under this angle." },
+            "Juno": { "youToThem": "Other shares this angle with you as a means of reinforcing your commitment with them...", "themToYou": "You see Other as building up their angle as a means of reinforcing the impressions to which they are committed...", "self": "This pair is tricky both in self charts and in synastry, as you'll see that it looks a lot like several other commitment-related pairs." },
+            "Hera": { "youToThem": "You feel a sense of excitement coming from Other when you display this angle...", "themToYou": "You bond strongly with the other person under their expression of this angle...", "self": "You feel yourself bonding to another whether or not you're comfortable doing so..." },
+            "Eros": { "youToThem": "Your angle here is a button pusher for the other person...", "themToYou": "You see Other's display of their angle as a motivator for your passionately driven response...", "self": "You've got a mind for passion and a search for common ground with someone to complement that mind." },
+            "Bacchus": { "youToThem": "You see Other as using their angle to be provocative...", "themToYou": "You see Other as a partner in room attention-gathering under their angle...", "self": "You are inclined to partner with another for co-hosting power over others." }
+          },
+          "Venus": {
+            "Venus": { "youToThem": "The angle between yours and their Venus denotes a similarity of socialization styles...", "themToYou": "Same as youToThem (mutual).", "self": "Not applicable." },
+            "Mars": { "youToThem": "You have a natural pull over Other's impulses under this angle...", "themToYou": "You are compelled to action by Other's angle...", "self": "Perhaps even more interesting than the half-pair behaviors, Venus-Mars is one of the backup indicators for how you turn yourself on..." },
+            "Jupiter": { "youToThem": "You feel the other person is susceptible to your bribes, flattery...", "themToYou": "You work to build up Other's image under their angle...", "self": "This pair revolves around reputation hype." },
+            "Saturn": { "youToThem": "You take away Other's access to effective display of their angle, or structure that angle for them...", "themToYou": "You are blocked from socializing with Other under your angle...", "self": "One side of you communicates. The other exercises control." },
+            "Uranus": { "youToThem": "You easily experience Other's approach as a friend under their expression of this angle...", "themToYou": "You see a popularly known affinity from Other to you under this angle...", "self": "You are open to friendship-level communication under this angle." },
+            "Neptune": { "youToThem": "You don't trust the world associated with Other's angle...", "themToYou": "You suspect Other does not have a realistic grasp of your angle...", "self": "In synastry with others, [Venus-Neptune] tends to be negative... In your self chart, though, this same pair gives a feedback-for-feedback form to your own imaginings..." },
+            "Pluto": { "youToThem": "You attain power under this angle alongside your continued dealings with Other...", "themToYou": "You see Other's world as pressuring the attainment of power under their angle...", "self": "Communicating with others, you are simultaneously aware of the pressures upon you under this angle." },
+            "Ascendant": { "youToThem": "You see Other as a source of inspiration for further delving into your own version of this angle...", "themToYou": "You see Other as having an ongoing interest in developing this angle...", "self": "You are communicative amidst new faces and situations under this angle..." },
+            "Midheaven": { "youToThem": "You use your angle as a partial means of regulating your attachment to Other...", "themToYou": "You are likely to receive the other person's conversation regarding their priorities under their version of this angle...", "self": "This pair represents the area of your life where others marry your reputation to your social abilities." },
+            "Vertex": { "youToThem": "You use this angle to consciously shape the decisions of the other person...", "themToYou": "You can have your life changed through socialization with Other under their projection of this angle...", "self": "This one is pretty basic. [Venus-Vertex] in the self chart allows you to shape your own life through your socialization with others..." },
+            "Node": { "youToThem": "Your conversation (or game playing time) with Other under your conception of this angle leads you to value your association with them even more...", "themToYou": "Conversation with you helps increase the level of sophistication with which Other displays this angle...", "self": "In your own chart, this pair represents the area of life where your conversations with others are particularly important." },
+            "Selene": { "youToThem": "You admire Other as a source of decisive talent or influence over you under this angle...", "themToYou": "You receive the voluntary, drawn association with Other on the basis of your angle...", "self": "Through communication under this angle, you reveal your area of greatest talent." },
+            "Lilith": { "youToThem": "You come across usually as weird, sometimes as avant garde under this angle...", "themToYou": "You see the other person as following an unusual social path under this angle...", "self": "You strike yourself as straying from the normal path, and communicate with others as such." },
+            "Fortune": { "youToThem": "You see Other's angle as the foundation upon which good conversation with them is built...", "themToYou": "You see Other as being comfortable socializing with you under their angle...", "self": "All of the complications of two-party guessing aside, this angle really is where you are comfortable conversing with or playing alongside others." },
+            "Ceres": { "youToThem": "You see Other as slightly too forceful when trying to persuade people under this angle...", "themToYou": "You see Other as a model of strong communication under their angle...", "self": "You are driven to make your point under this angle, but see yourself as working extra hard." },
+            "Chiron": { "youToThem": "You see yourself as a helping addition to Other's angle...", "themToYou": "You see Other's angle as having a therapeutic effect on them...", "self": "Communication with others over this angle brings you therapy." },
+            "Vesta": { "youToThem": "Your angle represents a dense source of information when you try to communicate it to Other...", "themToYou": "You pay focused attention to Other's communication under this angle...", "self": "You are a focused communicator here." },
+            "Pallas": { "youToThem": "You are reminded by Other under their angle of how much of a crusader you are...", "themToYou": "You see Other as a 'paradigm toppler' when they communicate under this angle...", "self": "You see yourself as a fighter under your communication related to this angle." },
+            "Juno": { "youToThem": "You see Other as asserting their angle as a means of reinforcing their value...", "themToYou": "You see the time spent with the other person under your angle as an expression of your commitment to them...", "self": "You act to keep your commitments together under this angle, communicating about its topic." },
+            "Hera": { "youToThem": "You stand on your angle as a way of maintaining your identity against Other's attempts to connect...", "themToYou": "You see Other as stably attached to the protection of their angle...", "self": "The angle between your Venus and Hera in the self chart shows the angle under which you communicate with others in attempts to show how bonded you feel." },
+            "Eros": { "youToThem": "In Other's eyes, your angle plays out on a higher, more intense level than most would expect...", "themToYou": "You see Other as a territory-conquering communicator under their angle...", "self": "This one is all about intense communication." },
+            "Bacchus": { "youToThem": "Your engagement with people under your angle reaffirms to Other how popularly desirable you are...", "themToYou": "You see Other as having a talent for commanding group action through socialization or partnership under this angle...", "self": "This pair establishes you as a desirable communicator among cliques." }
+          },
+          "Mars": {
+            "Mars": { "youToThem": "Under this angle, you and the other display similar enervation or prompts to fight...", "themToYou": "Same as youToThem (mutual).", "self": "Not applicable." },
+            "Jupiter": { "youToThem": "In Other's eyes you dedicate your efforts to making changes in general people's behavior related to this angle...", "themToYou": "You see Other as determined to maintain control under this angle...", "self": "You push your own agenda all the way through onto the world..." },
+            "Saturn": { "youToThem": "Your angle curbs the ability of the other person to master that same angle...", "themToYou": "Your active influence is limited by Other's angle...", "self": "As a limiter of your own actions or enforcer of structure upon others..." },
+            "Uranus": { "youToThem": "You see Other's (typically negative) show of angle as a hindrance to their advancement among their own social groups...", "themToYou": "You see Other's social groups as adopting angle characteristics to constrain Other's expression...", "self": "Broadly non-specific social groups within your influence suggest that your interaction with them is clearest under this angle." },
+            "Neptune": { "youToThem": "Your power to build up your angle is highlighted by the other person...", "themToYou": "You amplify the effectiveness of Other's influence efforts under angle...", "self": "Your intentions for influencing another (Mars) align with your ability to read or write the emotions of your surroundings..." },
+            "Pluto": { "youToThem": "You teach lessons in the cold world via your attempts to steer Other's angle...", "themToYou": "You experience increased pressure to perform in the realm of your angle under Other's influence...", "self": "This is a very busy pair whose effects aren't noticeable until you start looking at the way you respond to pressures in the world." },
+            "Ascendant": { "youToThem": "You see Other as stubbornly entrenched in their version of this angle...", "themToYou": "You appear more assertive or immovably insistent in the eyes of Other under your angle...", "self": "Single-mindedness is the key here, where you display a more concentrated resistance to outside assault..." },
+            "Midheaven": { "youToThem": "You assume default authority over this angle in your interaction with the other person...", "themToYou": "You see Other as interpersonally dominant under their angle...", "self": "You see yourself as interpersonally forceful in how you project under this angle." },
+            "Vertex": { "youToThem": "Your angle is infiltrated by Other's influence, such that you may be unable to proceed in the same way...", "themToYou": "You can change Other's life through your approach to steering their angle...", "self": "Not surprisingly, you can change your own life by overpowering others under this angle." },
+            "Node": { "youToThem": "You see Other as receiving your forceful method of expression under your angle...", "themToYou": "You seem destined to experience Other's attempts to steer you under their angle as a fundamental part of the exchange...", "self": "The angle separating your Mars and Node shows the topic area where you seem destined to steer others according to your will." },
+            "Selene": { "youToThem": "You can use your angle to, in Other's eyes, actively smooth over conflicts between Other and outsiders...", "themToYou": "You see Other as exceptionally fortunate under your angle...", "self": "You have an exceptional talent for compelling what you want here." },
+            "Lilith": { "youToThem": "Your will to influence people aligns with the other person's display of rebellious intensity under this angle...", "themToYou": "You see the other person as being able to effectively counter your influence using this angle...", "self": "You bring out your own rebellion, using this angle to break taboo and intentionally steer others in the process." },
+            "Fortune": { "youToThem": "Pacifying. Your active influence lowers the volume level of Other's angle...", "themToYou": "You feel assertive intensity from Other as an interruption in your element...", "self": "You are comfortable forcing your will upon others under this angle..." },
+            "Ceres": { "youToThem": "You encourage more action under this angle from the other person...", "themToYou": "You enjoy having Other's partnership associated with this angle...", "self": "You bring more action out of yourself and define your ability to pressure a partner in terms of this angle." },
+            "Chiron": { "youToThem": "You are single-minded under this angle in the eyes of Other...", "themToYou": "You see Other as a serious business communicator under the angle topic...", "self": "This pair shows where you concentrate on influencing others in such a way as to alleviate your own concerns regarding this angle." },
+            "Vesta": { "youToThem": "Often in cases where Other wants to interact with you in a particular way, you are busy with this angle...", "themToYou": "You see Other as pursuing a one-track path of action under this angle...", "self": "You are focused on the influence you wield over others, attending carefully to your own process for doing so..." },
+            "Pallas": { "youToThem": "You tolerate Other's angle, but are more likely to distrust it as a guide for yourself...", "themToYou": "You see the other person as braving the world in order to fight for their unique version of this angle...", "self": "This angle is substantially more difficult in the self chart than it is in the synastry chart since it corresponds to areas where you are constantly embattled." },
+            "Juno": { "youToThem": "You use this angle to request Other's attention...", "themToYou": "You see Other as using this angle to insinuate themselves into your life...", "self": "With Mars and Juno combined in the same person (you), the drive to influence others and the standards of commitment act together." },
+            "Hera": { "youToThem": "Oddly enough, even though your [Mars you-Hera them] angle is one of the chief means of solidifying the relationship...", "themToYou": "You are strongly, almost irresistibly drawn to Other's angle...", "self": "Bonded to another, you also strive to influence them. This is a power-oriented bond." },
+            "Eros": { "youToThem": "You display your angle to the other person through your directed actions...", "themToYou": "You appreciate Other's angle and find it comforting...", "self": "Not just passionate, you are inclined to steer others in turn." },
+            "Bacchus": { "youToThem": "Chances are that you may not know this, but you would be an awesome co-conspirator with Other...", "themToYou": "Out of the serious pairs and into a fun one. You conspire with Other to take over their group using your angle...", "self": "Your influence, your group. This self chart pair puts you at the forefront of your peers in driving the angle area involved..." }
+          },
+          "Jupiter": {
+            "Sun": { "youToThem": "Your Sun sees the Jupiter person as embodying the image you want to be associated with...", "themToYou": "You feel respected or admired by the Sun person here...", "self": "Under an angle where you respect yourself and feel you are who you want to be..." },
+            "Moon": { "youToThem": "You encourage them to broadcast their emotional world outward, or to build up their confidence...", "themToYou": "Your emotional needs are nurtured by their optimistic attitude...", "self": "You encourage your own emotional growth by staying optimistic and open to new experiences." },
+            "Mercury": { "youToThem": "You contribute your angle to the buildup of their image...", "themToYou": "Your image is built up through common ground with them...", "self": "You find common ground with yourself, building up your own image..." },
+            "Venus": { "youToThem": "You feel they are susceptible to your flattery...", "themToYou": "You work to build up their image...", "self": "This pair revolves around reputation hype." },
+            "Mars": { "youToThem": "In their eyes you dedicate your efforts to making changes...", "themToYou": "You see them as determined to maintain control here...", "self": "You push your own agenda all the way through onto the world..." },
+            "Jupiter": { "youToThem": "You both share a similar philosophy of growth and optimism...", "themToYou": "Mutual – you both feel a sense of abundance and good fortune...", "self": "Your own sense of expansion is magnified when you are aligned with someone who shares your vision." },
+            "Saturn": { "youToThem": "You help them ground their expansion...", "themToYou": "They provide a framework for your growth...", "self": "You balance optimism with realism." },
+            "Uranus": { "youToThem": "You see their unique talents as something that can expand your own social reach...", "themToYou": "They encourage you to think outside the box...", "self": "Your own originality is a source of expansion." },
+            "Neptune": { "youToThem": "You may idealize their ability to expand...", "themToYou": "They inspire you to dream bigger...", "self": "Your expansion is guided by a spiritual or artistic vision." },
+            "Pluto": { "youToThem": "You help them transform their approach to growth...", "themToYou": "They challenge you to evolve...", "self": "Your own growth is a continuous process of death and rebirth." }
+          },
+          "Saturn": {
+            "Sun": { "youToThem": "You put walls around them under this angle...", "themToYou": "You are put upon or have your angle topic limited...", "self": "You limit yourself according to the standards of a third party..." },
+            "Moon": { "youToThem": "You leave the impression that you wish to impose your angle...", "themToYou": "You feel restricted by their desire to express their angle...", "self": "You restrict your display of intent, but stabilize it..." },
+            "Mercury": { "youToThem": "You use your angle to control or limit them...", "themToYou": "You are limited, upset, or stifled by their analysis...", "self": "Combining common ground with an intent to limit, this gives rise to a structuring mentality." },
+            "Venus": { "youToThem": "You take away their access to effective display of their angle...", "themToYou": "You are blocked from socializing with them...", "self": "One side of you communicates, the other exercises control." },
+            "Mars": { "youToThem": "Your angle curbs their ability to master that same angle...", "themToYou": "Your active influence is limited by their angle...", "self": "As a limiter of your own actions or enforcer of structure upon others..." },
+            "Jupiter": { "youToThem": "You help them ground their expansion...", "themToYou": "They provide a framework for your growth...", "self": "You balance optimism with realism." },
+            "Saturn": { "youToThem": "You both approach limits and responsibility similarly...", "themToYou": "Mutual – you both understand the need for structure...", "self": "Your own sense of responsibility is clear and consistent." },
+            "Uranus": { "youToThem": "You help them integrate innovation into their structures...", "themToYou": "They bring fresh perspectives to your responsibilities...", "self": "You balance order with freedom to create sustainable change." },
+            "Neptune": { "youToThem": "You help them bring structure to their dreams...", "themToYou": "They inspire you to see the spiritual dimension of your duties...", "self": "Your responsibilities are guided by a compassionate vision." },
+            "Pluto": { "youToThem": "You help them transform their power structures...", "themToYou": "They force you to examine the foundations of your authority...", "self": "Your sense of duty is forged through trials that require letting go of old patterns." }
+          },
+          "Uranus": {
+            "Sun": { "youToThem": "You see them as broadcasting their angle rampant over society...", "themToYou": "You encourage their network mobility...", "self": "The pair under which you encourage your own network mobility..." },
+            "Moon": { "youToThem": "You see them as a hub around which your social groups might gather...", "themToYou": "You believe they possess popularity potential...", "self": "You believe you have the potential to be popular..." },
+            "Mercury": { "youToThem": "You have more opportunities under this angle when associated with them...", "themToYou": "You see them as well‑liked and personable...", "self": "You are socially mobile and aware of this fact." },
+            "Venus": { "youToThem": "You easily experience their approach as a friend...", "themToYou": "You see a popularly known affinity from them to you...", "self": "You are open to friendship‑level communication..." },
+            "Mars": { "youToThem": "You see their (typically negative) show of angle as a hindrance...", "themToYou": "You see their social groups as adopting angle characteristics...", "self": "Broadly non‑specific social groups within your influence suggest your interaction with them is clearest under this angle." },
+            "Jupiter": { "youToThem": "You see their unique talents as something that can expand your own social reach...", "themToYou": "They encourage you to think outside the box...", "self": "Your own originality is a source of expansion." },
+            "Saturn": { "youToThem": "You help ground their unconventional ideas...", "themToYou": "They may challenge your established ways...", "self": "You balance freedom with responsibility." },
+            "Uranus": { "youToThem": "You both share a love of freedom and originality...", "themToYou": "Mutual – you inspire each other to be authentic.", "self": "Your own individuality is expressed freely." },
+            "Neptune": { "youToThem": "You may idealize their unique qualities...", "themToYou": "They help you connect your originality with a higher purpose...", "self": "Your uniqueness is tied to your dreams and ideals." },
+            "Pluto": { "youToThem": "You help them transform their approach to individuality...", "themToYou": "They force you to confront the power dynamics in your social circles...", "self": "Your individuality is forged through transformative experiences." }
+          },
+          "Neptune": {
+            "Sun": { "youToThem": "You feel respected or leaned upon by them...", "themToYou": "You feel an awkward version of their angle...", "self": "You obligate your own attention... This is immersion." },
+            "Moon": { "youToThem": "You tend to make more errors in your dealings with them...", "themToYou": "You give the impression of scrutiny or a failure of standards...", "self": "You are aware of your effects on a room... environmental projection/intuition." },
+            "Mercury": { "youToThem": "In their eyes, you may be reluctant to look at issues...", "themToYou": "You see their angle as spacey, confusing...", "self": "This pair’s gift for right decision making amidst uncertainty is a talent for abstract thinking." },
+            "Venus": { "youToThem": "You don’t trust the world associated with their angle...", "themToYou": "You suspect they do not have a realistic grasp of your angle...", "self": "In your self chart, this gives form to your imaginings – idealism." },
+            "Mars": { "youToThem": "Your power to build up your angle is highlighted by them...", "themToYou": "You amplify the effectiveness of their influence efforts...", "self": "Your intentions for influencing another align with your ability to read or write the emotions of your surroundings." },
+            "Jupiter": { "youToThem": "You see their idealism as something that can expand your own horizons...", "themToYou": "They help you connect your growth with a spiritual or artistic vision...", "self": "Your own expansion is guided by an underlying sense of meaning." },
+            "Saturn": { "youToThem": "You help structure their dreams...", "themToYou": "They provide a sense of purpose to your responsibilities...", "self": "You balance idealism with practicality." },
+            "Uranus": { "youToThem": "You see their unique vision as inspiring or bizarre...", "themToYou": "They encourage you to think beyond conventional limits...", "self": "Your individuality is infused with a sense of wonder and transcendence." },
+            "Neptune": { "youToThem": "You both share a deep spiritual or artistic resonance...", "themToYou": "Mutual – you inspire each other’s dreams and compassion.", "self": "Your own inner world is rich with imagination and empathy." },
+            "Pluto": { "youToThem": "You help them transform their illusions into deeper truths...", "themToYou": "They force you to confront your own fantasies...", "self": "Your dreams are constantly being refined through life’s challenges." }
+          },
+          "Pluto": {
+            "Sun": { "youToThem": "You help them build up their defenses against social pressures...", "themToYou": "When they are threatened, you will go to bat for them...", "self": "You build up your defenses and go to bat for yourself under this angle." },
+            "Moon": { "youToThem": "They are your publicist for the rumor mill...", "themToYou": "You promote their angle as being powerful in the world...", "self": "Your inner intents are tied to expectations held by groups beyond your groups." },
+            "Mercury": { "youToThem": "You can be relied upon to provide a true assessment of their pressured problems...", "themToYou": "You provide insight and clarity to their pressured angle...", "self": "With a clear view of problems coupled with insight regarding how to fix them..." },
+            "Venus": { "youToThem": "You attain power under this angle alongside your continued dealings...", "themToYou": "You see their world as pressuring the attainment of power...", "self": "Communicating with others, you are simultaneously aware of the pressures upon you..." },
+            "Mars": { "youToThem": "You teach lessons in the cold world via your attempts to steer their angle...", "themToYou": "You experience increased pressure to perform...", "self": "This pair shows how you use the steering of others or ideas to rise to the world’s challenge." },
+            "Jupiter": { "youToThem": "You help them transform their belief systems...", "themToYou": "They challenge you to deepen your understanding...", "self": "Your own expansion is tied to deep transformation." },
+            "Saturn": { "youToThem": "You help them rebuild their structures after a crisis...", "themToYou": "They force you to confront the limits of your control...", "self": "Your authority is forged through trials that require you to let go and rebuild." },
+            "Uranus": { "youToThem": "You help them harness their rebellious energy for transformative change...", "themToYou": "They inspire you to break free from oppressive patterns...", "self": "Your uniqueness is constantly being reborn through cycles of destruction and creation." },
+            "Neptune": { "youToThem": "You help them uncover the truth behind their illusions...", "themToYou": "They help you see the deeper currents beneath your dreams...", "self": "Your spiritual vision is purified through confrontation with reality." },
+            "Pluto": { "youToThem": "You both share an intense, transformative connection...", "themToYou": "Mutual – you are catalysts for each other’s evolution.", "self": "Your own power is constantly being refined through death and rebirth." }
+          },
+          "Asteroids": {
+            "Juno": {
+              "Sun": { "youToThem": "Your Juno conjunct their Sun: you see them as an ideal marriage partner.", "themToYou": "Their Juno conjunct your Sun: they view you as the ideal spouse.", "self": "Your own Juno‑Sun aspect indicates you seek a partner who embodies your core identity." },
+              "Moon": { "youToThem": "Your Juno conjunct their Moon: you feel emotionally nurtured by the idea of committing to them.", "themToYou": "Their Juno conjunct your Moon: they are emotionally committed to you; you feel safe.", "self": "Your emotional needs are tied to the kind of partnership you seek." },
+              "Venus": { "youToThem": "Your Juno conjunct their Venus: you believe they are the perfect partner for love and beauty.", "themToYou": "Their Juno conjunct your Venus: they find you exceptionally attractive.", "self": "Your idea of a perfect partner aligns with your own values and aesthetic." },
+              "Mars": { "youToThem": "Your Juno conjunct their Mars: you are drawn to their assertiveness and passion.", "themToYou": "Their Juno conjunct your Mars: they are committed to your drive and ambition.", "self": "Your commitment style is active and energetic." },
+              "Ascendant": { "youToThem": "Your Juno conjunct their Ascendant: you see them as the type of person you want to marry.", "themToYou": "Their Juno conjunct your Ascendant: they view you as their ideal partner in public.", "self": "You project an image of being marriage‑minded." }
+            },
+            "Eros_Psyche": {
+              "Eros_conjunct_Psyche": { "youToThem": "Your Eros conjunct their Psyche: your passionate desires align with their soulful nature. Soulmate indicator.", "themToYou": "Their Eros conjunct your Psyche: their desires awaken your deepest spiritual longings.", "self": "You seek a partner who embodies both your desire and your soul’s purpose." },
+              "Psyche_conjunct_Eros": { "youToThem": "Your Psyche conjunct their Eros: your soul nature is aroused by their passion.", "themToYou": "Their Psyche conjunct your Eros: they see you as a soulmate; your passion opens their heart.", "self": "Your spiritual longings are expressed through passion." }
+            },
+            "Union": {
+              "Sun": { "youToThem": "Your Union conjunct their Sun: you feel a strong urge to merge your identity with theirs.", "themToYou": "Their Union conjunct your Sun: they want to unite with you; you are central to their sense of self.", "self": "You seek to integrate your identity with another." },
+              "Moon": { "youToThem": "Your Union conjunct their Moon: you desire an emotional merging.", "themToYou": "Their Union conjunct your Moon: they want to be emotionally bonded to you.", "self": "Your emotional well‑being is tied to intimate union." },
+              "Venus": { "youToThem": "Your Union conjunct their Venus: you desire to merge your love and values with theirs.", "themToYou": "Their Union conjunct your Venus: they want to unite with you in love.", "self": "Your love nature seeks fusion." }
+            },
+            "Destinn": {
+              "Sun": { "youToThem": "Your Destinn conjunct their Sun: you feel this relationship is fated to help you fulfill your life purpose.", "themToYou": "Their Destinn conjunct your Sun: they see you as a key part of their destiny.", "self": "Your life purpose is expressed through your core identity." },
+              "Moon": { "youToThem": "Your Destinn conjunct their Moon: your destiny is linked to their emotional needs.", "themToYou": "Their Destinn conjunct your Moon: they are destined to provide emotional security for you.", "self": "Your destiny is tied to your emotional nature." },
+              "Venus": { "youToThem": "Your Destinn conjunct their Venus: your destiny involves loving them; fated romantic connection.", "themToYou": "Their Destinn conjunct your Venus: they are destined to love you; your values align with their purpose.", "self": "Your love life is guided by fate." }
+            },
+            "Karma": {
+              "Sun": { "youToThem": "Your Karma conjunct their Sun: past‑life connection related to identity.", "themToYou": "Their Karma conjunct your Sun: they carry past‑life memories that involve you.", "self": "Your identity is shaped by karmic patterns." },
+              "Moon": { "youToThem": "Your Karma conjunct their Moon: past‑life emotional bonds are reactivated.", "themToYou": "Their Karma conjunct your Moon: they bring up deep emotional memories.", "self": "Your emotional patterns have karmic roots." },
+              "Venus": { "youToThem": "Your Karma conjunct their Venus: karmic romantic connection.", "themToYou": "Their Karma conjunct your Venus: they are drawn to you by karmic bonds.", "self": "Your love life is influenced by past‑life relationships." }
+            },
+            "Nessus_Dejanira": {
+              "Nessus_conjunct_personal_planets": { "warning": "Potential for abuse or power dynamics.", "points": -5, "recommendation": "Seek counseling, be cautious." },
+              "Nessus_conjunct_Dejanira": { "warning": "CRITICAL WARNING: Classic abuse indicator.", "points": -8, "recommendation": "Professional support essential." }
+            },
+            "Vertex": {
+              "conjunct_planet": { "youToThem": "Your Vertex conjunct their planet: they are a catalyst for major change in your life.", "themToYou": "Their Vertex conjunct your planet: you are fated to play a pivotal role in their life.", "self": "Your own Vertex aspects indicate areas where you are destined to experience transformation through others." },
+              "conjunct_angle": { "youToThem": "Your Vertex conjunct their Ascendant/IC/Descendant/MC: your presence activates their destiny.", "themToYou": "Their Vertex conjunct your angles: they are destined to affect your life path profoundly.", "self": "Your life path is marked by fated encounters." }
+            },
+            "Ceres": {
+              "Sun": { "youToThem": "Your Ceres conjunct their Sun: you nurture their identity, encouraging them to shine.", "themToYou": "Their Ceres conjunct your Sun: they take care of your ego, helping you feel confident and worthy.", "self": "You nurture your own sense of self by caring for others." },
+              "Moon": { "youToThem": "Your Ceres conjunct their Moon: you provide emotional security and nurturing, making them feel safe.", "themToYou": "Their Ceres conjunct your Moon: they nurture your emotional needs, helping you feel grounded.", "self": "You nurture your own emotional well‑being through caring for others." },
+              "Venus": { "youToThem": "Your Ceres conjunct their Venus: you nurture their capacity to love, helping them feel beautiful and valued.", "themToYou": "Their Ceres conjunct your Venus: they show you love through acts of care and devotion.", "self": "You nurture your own ability to love by being attentive to others." },
+              "Mars": { "youToThem": "Your Ceres conjunct their Mars: you encourage their assertiveness, helping them channel their energy constructively.", "themToYou": "Their Ceres conjunct your Mars: they support your actions, giving you the confidence to pursue your goals.", "self": "You nurture your own drive by supporting others in theirs." },
+              "Ascendant": { "youToThem": "Your Ceres conjunct their Ascendant: you nurture their public persona, helping them feel comfortable in their own skin.", "themToYou": "Their Ceres conjunct your Ascendant: they support your self‑expression, making you feel accepted.", "self": "You nurture your own image by caring for others’ self‑presentation." }
+            },
+            "Pallas": {
+              "Sun": { "youToThem": "Your Pallas conjunct their Sun: you help them strategize and solve problems related to their identity.", "themToYou": "Their Pallas conjunct your Sun: they offer you insightful solutions to personal challenges.", "self": "You apply wisdom to your own identity and self‑expression." },
+              "Moon": { "youToThem": "Your Pallas conjunct their Moon: you help them navigate emotional challenges with logic and strategy.", "themToYou": "Their Pallas conjunct your Moon: they offer you emotional intelligence and practical support for your feelings.", "self": "You use wisdom to understand and manage your emotions." },
+              "Venus": { "youToThem": "Your Pallas conjunct their Venus: you help them make wise choices in love and values.", "themToYou": "Their Pallas conjunct your Venus: they bring strategy to your relationships, helping you navigate love with clarity.", "self": "Your love life is guided by wisdom and discernment." },
+              "Mars": { "youToThem": "Your Pallas conjunct their Mars: you help them channel their energy strategically, guiding their actions toward effective outcomes.", "themToYou": "Their Pallas conjunct your Mars: they offer tactical support for your goals, helping you win.", "self": "Your actions are guided by strategic thinking." }
+            },
+            "Vesta": {
+              "Sun": { "youToThem": "Your Vesta conjunct their Sun: you focus your devotion on their identity, dedicated to supporting who they are.", "themToYou": "Their Vesta conjunct your Sun: they are devoted to your personal growth, focusing their energy on you.", "self": "You dedicate yourself to your own purpose and identity." },
+              "Moon": { "youToThem": "Your Vesta conjunct their Moon: you are devoted to their emotional well‑being, giving your all to nurture them.", "themToYou": "Their Vesta conjunct your Moon: they focus their care on your emotional needs, offering unwavering support.", "self": "You are deeply committed to your own emotional health." },
+              "Venus": { "youToThem": "Your Vesta conjunct their Venus: you are devoted to loving them, making your relationship a sacred priority.", "themToYou": "Their Vesta conjunct your Venus: they dedicate their love to you, showing commitment through acts of devotion.", "self": "Your love is a sacred, focused commitment." },
+              "Mars": { "youToThem": "Your Vesta conjunct their Mars: you focus your energy on supporting their drive, helping them achieve their goals.", "themToYou": "Their Vesta conjunct your Mars: they are devoted to your actions, providing steady support for your initiatives.", "self": "You are single‑minded in pursuing your ambitions." }
+            },
+            "Chiron": {
+              "Sun": { "youToThem": "Your Chiron conjunct their Sun: you help them heal wounds related to identity and self‑expression.", "themToYou": "Their Chiron conjunct your Sun: they help you heal your ego wounds, showing you where you need to grow.", "self": "Your own healing journey is tied to your sense of self." },
+              "Moon": { "youToThem": "Your Chiron conjunct their Moon: you help them heal emotional wounds, offering a safe space for their feelings.", "themToYou": "Their Chiron conjunct your Moon: they help you process old emotional pain, nurturing your inner child.", "self": "Your emotional healing is a key part of your journey." },
+              "Venus": { "youToThem": "Your Chiron conjunct their Venus: you help them heal wounds around love and self‑worth.", "themToYou": "Their Chiron conjunct your Venus: they help you heal your heart, showing you what true love can be.", "self": "Your capacity to love is shaped by your healing experiences." },
+              "Mars": { "youToThem": "Your Chiron conjunct their Mars: you help them heal issues around assertiveness and anger.", "themToYou": "Their Chiron conjunct your Mars: they help you heal your drive, showing you where you have been wounded in your ambitions.", "self": "Your willpower is strengthened through healing." }
+            }
+          }
+        }
+      },
+      "composite": {
+        "description": "The composite chart is calculated as the midpoint of each planetary pair between two individuals. It represents the relationship itself as a separate entity.",
+        "sun": {
+          "meaning": "Core purpose and identity of the relationship.",
+          "by_sign": {
+            "Aries": "Adventure, independence, pioneering together",
+            "Taurus": "Stability, sensory pleasure, building security",
+            "Gemini": "Communication, learning, versatility",
+            "Cancer": "Creating home, emotional nurturing",
+            "Leo": "Creative expression, joy, celebration",
+            "Virgo": "Service, refinement, practical support",
+            "Libra": "Balance, beauty, partnership mastery",
+            "Scorpio": "Transformation, depth, intimacy",
+            "Sagittarius": "Expansion, adventure, meaning",
+            "Capricorn": "Achievement, legacy, responsibility",
+            "Aquarius": "Innovation, friendship, community",
+            "Pisces": "Spiritual union, compassion, transcendence"
+          },
+          "by_house": {
+            "1": "Relationship is about identity and self-discovery",
+            "4": "Relationship is about creating home and family",
+            "5": "Relationship is about creativity and joy",
+            "7": "Relationship is about partnership itself",
+            "8": "Relationship is about transformation and intimacy",
+            "10": "Relationship is about public achievement",
+            "12": "Relationship is about spiritual growth"
+          }
+        },
+        "moon": { "meaning": "Emotional needs and security of the relationship. Shows how the relationship feels and what provides emotional comfort." },
+        "venus": { "meaning": "Love language and affection style of the relationship. Indicates how love is expressed and received between you." },
+        "mars": { "meaning": "How the relationship takes action and expresses passion. Shows the energy and drive of the partnership." },
+        "ascendant": { "meaning": "How the relationship presents to the world; the couple’s public persona." },
+        "aspects": {
+          "Sun_Moon_harmony": "Aligned purpose and emotional needs = strong relationship foundation.",
+          "Venus_Mars_harmony": "Love and passion aligned = sexual-romantic flow.",
+          "Sun_Saturn_hard": "Relationship faces obstacles or karmic tests that require maturity.",
+          "Moon_Neptune_harmony": "Spiritual-emotional fusion, compassionate bond with potential for idealization."
+        }
+      },
+      "davison": {
+        "description": "The Davison Relationship Chart is calculated as the midpoint of both birth times and birth locations. It is more fate‑based than the composite chart and shows the relationship’s destiny in actual time‑space.",
+        "interpretation": "This chart is used to understand the external circumstances and karmic backdrop of the relationship. It often reveals how the partnership is perceived by society and the challenges it must overcome."
+      },
+      "cocktails": {
+        "Interaction Purpose": {
+          "pairs": [
+            "Jupiter them-Juno you",
+            "Moon-Moon",
+            "Jupiter you-Chiron them",
+            "Uranus them-Juno you",
+            "Selene them-Fortune you",
+            "Selene you-Fortune them"
+          ],
+          "template": "The other and I are on the same page in our wants regarding [Moon-Moon]. Recognizing them strongly for their [Jupiter me-Chiron them], I gain increased experience and skill when it comes to handling this side of their world. My newfound experience can be applied to this same area of life far beyond my dealings with them alone. Overall, they are in my world to help me hone how I project my [Selene them-Fortune me]. I am in their world to help them build on how they use their [Selene me-Fortune them]. Throughout the exchange, the main thing I get lies in [Uranus them-Juno me]. Over the long term my commitment to them will change me in the area of [Jupiter them-Juno me]."
+        }
+      },
+      "tables": {
+        "angleFamiliesByDegree": {
+          "0": "conjunct",
+          "10": "III-inconjunct",
+          "10.283": "III-undecile",
+          "10.583": "III-decile",
+          "10.917": "III-novile",
+          "11.25": "III-octile",
+          "11.617": "III-septile",
+          "12": "III-sextile",
+          "12.417": "III-quintile",
+          "12.85": "III-square",
+          "13.333": "III-trine",
+          "13.85": "III-opposition",
+          "14.4": "III-conjunct",
+          "15": "II-inconjunct",
+          "15.65": "II-undecile",
+          "16.367": "II-decile",
+          "17.15": "II-novile",
+          "18": "II-octile",
+          "18.95": "II-septile",
+          "20": "II-sextile",
+          "21.183": "II-quintile",
+          "22.5": "II-square",
+          "24": "II-trine",
+          "25.717": "II-opposition",
+          "27.7": "II-conjunct",
+          "30": "semisextile",
+          "36": "decile",
+          "40": "novile",
+          "45": "semisquare",
+          "51.433": "septile",
+          "60": "sextile",
+          "72": "quintile",
+          "90": "square",
+          "120": "trine",
+          "135": "sesquiquadrate",
+          "144": "biquintile",
+          "150": "inconjunct",
+          "180": "opposition"
+        },
+        "quickAngleReference": {
+          "1": "natural behavior",
+          "2": "self-value",
+          "3": "thoughts",
+          "4": "wants",
+          "5": "1:1 interaction",
+          "6": "work",
+          "7": "communication",
+          "8": "power",
+          "9": "image promotion",
+          "10": "control",
+          "11": "social talk",
+          "12": "impression",
+          "13": "persona",
+          "14": "physical presence",
+          "15": "room hijacking",
+          "16": "family values",
+          "17": "management",
+          "18": "rationality",
+          "19": "ingroups",
+          "20": "magnetism",
+          "21": "creation",
+          "22": "career/reputation",
+          "23": "uniqueness",
+          "24": "works of imagination",
+          "25": "psychology",
+          "26": "fans & following",
+          "27": "insight",
+          "28": "morality",
+          "29": "charisma over groups",
+          "30": "critical analysis",
+          "31": "networks",
+          "32": "mysterious allure",
+          "33": "rallying",
+          "34": "command",
+          "35": "intellectual curiosity",
+          "36": "memorability"
+        }
+      },
+      "example_interpretations": {
+        "template": "The relationship has a total score of {score} out of 100, which falls into the {threshold} category.\n\n{scoring_breakdown}\n\nUsing the advanced framework, key synastry aspects include:\n- Sun‑Moon: {sun_moon_interpretation}\n- Venus‑Mars: {venus_mars_interpretation}\n- House overlays: {house_overlay_summary}\n\nComposite Sun in {composite_sun_sign} {composite_sun_house}: {composite_sun_meaning}\n\nRed flags: {red_flags}\nGreen lights: {green_lights}\n\nOverall, this relationship shows {overall_assessment}.",
+        "samples": {
+          "soulmate_sample": {
+            "score": 85,
+            "threshold": "Highly compatible - Strong foundation for long-term relationship",
+            "scoring_breakdown": "Romantic Attraction: 22/25, Emotional Compatibility: 18/20, Intellectual Connection: 12/15, Long‑Term Stability: 16/20, Spiritual Connection: 12/15, Growth Potential: 5/5",
+            "sun_moon_interpretation": "Your Sun trine their Moon indicates easy emotional flow and natural comfort. You understand each other’s needs without effort.",
+            "venus_mars_interpretation": "Venus conjunct Mars creates classic romantic‑sexual attraction. There is magnetic chemistry between you.",
+            "house_overlay_summary": "Your Moon in their 4th house creates deep emotional security; their Venus in your 7th house makes them your ideal partner archetype.",
+            "composite_sun_sign": "Libra",
+            "composite_sun_house": "7th",
+            "composite_sun_meaning": "Balance, beauty, partnership mastery. The relationship is about partnership itself.",
+            "red_flags": "None of the tier‑1 serious warnings are present. There is a Moon square Moon (tier‑2 caution) indicating occasional emotional friction, but it is balanced by many harmonious aspects.",
+            "green_lights": "Sun‑Moon trine (soulmate indicator), Venus‑Mars conjunction (classic romance), composite Sun‑Moon harmony, and North Node connections.",
+            "overall_assessment": "exceptional compatibility with strong soulmate potential. With effort in understanding emotional differences, this relationship can thrive long‑term."
+          },
+          "karmic_sample": {
+            "score": 62,
+            "threshold": "Challenging - Requires significant compromise and growth",
+            "scoring_breakdown": "Romantic Attraction: 15/25, Emotional Compatibility: 10/20, Intellectual Connection: 8/15, Long‑Term Stability: 12/20, Spiritual Connection: 12/15, Growth Potential: 5/5",
+            "sun_moon_interpretation": "Sun square Moon creates emotional friction and different needs. Growth comes through learning to accommodate each other’s rhythms.",
+            "venus_mars_interpretation": "Venus square Mars gives intense attraction but frequent conflict over desires and approaches to love.",
+            "house_overlay_summary": "Your Saturn in their 7th house adds a karmic responsibility; their Pluto in your 8th house brings deep transformation through power dynamics.",
+            "composite_sun_sign": "Scorpio",
+            "composite_sun_house": "8th",
+            "composite_sun_meaning": "Transformation, depth, intimacy. The relationship is about profound change and merging.",
+            "red_flags": "Pluto hard aspects (obsessive potential), Saturn conjunct Moon (emotional restriction).",
+            "green_lights": "North Node connections (fated growth), Eros‑Psyche aspects (soulmate undertones).",
+            "overall_assessment": "intense and challenging, but with high growth potential. This relationship may serve a karmic purpose, pushing both to evolve."
+          },
+          "friendship_sample": {
+            "score": 78,
+            "threshold": "Compatible - Workable with effort, good potential",
+            "scoring_breakdown": "Romantic Attraction: 10/25, Emotional Compatibility: 15/20, Intellectual Connection: 14/15, Long‑Term Stability: 18/20, Spiritual Connection: 11/15, Growth Potential: 10/5 (bonus)",
+            "sun_moon_interpretation": "Sun sextile Moon offers easy emotional understanding and support.",
+            "venus_mars_interpretation": "Venus trine Mars gives harmonious romantic‑sexual flow if romance develops, but also supports creative collaboration.",
+            "house_overlay_summary": "Mercury in 3rd house overlays enhance communication; Jupiter in 11th house supports shared social circles.",
+            "composite_sun_sign": "Gemini",
+            "composite_sun_house": "11th",
+            "composite_sun_meaning": "Communication, learning, versatility. The relationship is about sharing ideas and connecting with communities.",
+            "red_flags": "Minimal; minor squares in Mercury that can be overcome with clear communication.",
+            "green_lights": "Strong Mercury aspects, Jupiter aspects, and shared values.",
+            "overall_assessment": "an excellent intellectual and social partnership with potential for a lasting friendship or creative collaboration."
+          }
+        }
+      }
+    }
+  }
+}

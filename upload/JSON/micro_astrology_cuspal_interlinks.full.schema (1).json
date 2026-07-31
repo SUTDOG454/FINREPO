@@ -1,0 +1,1477 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/micro_astrology_cuspal_interlinks.full.schema.json",
+  "title": "Micro Astrology Cuspal Interlinks Full Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_name",
+    "schema_version",
+    "schema_type",
+    "methodology",
+    "calculation_context",
+    "chart_metadata",
+    "event_request",
+    "house_quality_model",
+    "cusp_data",
+    "planetary_significators",
+    "promise_analysis",
+    "timing_model",
+    "scoring_model",
+    "special_rules",
+    "event_templates",
+    "prediction_output",
+    "audit"
+  ],
+  "$defs": {
+    "hierarchy_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "key",
+        "function",
+        "role"
+      ],
+      "properties": {
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "key": {
+          "type": "string",
+          "enum": [
+            "star_lord",
+            "sub_lord",
+            "sub_sub_lord"
+          ]
+        },
+        "function": {
+          "type": "string",
+          "enum": [
+            "involvement",
+            "commitment",
+            "final_result"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "calculation_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "zodiac_mode",
+        "ayanamsa",
+        "house_system",
+        "ephemeris",
+        "precision"
+      ],
+      "properties": {
+        "zodiac_mode": {
+          "type": "string",
+          "enum": [
+            "sidereal",
+            "tropical"
+          ]
+        },
+        "ayanamsa": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "locked"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "value_degrees": {
+              "$ref": "#/$defs/degree"
+            },
+            "value_text": {
+              "type": "string"
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          }
+        },
+        "house_system": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "locked"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "locked": {
+              "type": "boolean"
+            }
+          }
+        },
+        "ephemeris": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source",
+            "version",
+            "timezone"
+          ],
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "version": {
+              "type": "string"
+            },
+            "timezone": {
+              "type": "string"
+            }
+          }
+        },
+        "precision": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "birth_time_precision_seconds",
+            "longitude_precision_arcsec",
+            "minimum_recommended_location_radius_km",
+            "analysis_radius_km"
+          ],
+          "properties": {
+            "birth_time_precision_seconds": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 60
+            },
+            "longitude_precision_arcsec": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3600
+            },
+            "minimum_recommended_location_radius_km": {
+              "type": "number",
+              "minimum": 0
+            },
+            "analysis_radius_km": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "chart_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chart_id",
+        "birth_datetime",
+        "birth_location",
+        "calculated_at"
+      ],
+      "properties": {
+        "chart_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "native_name": {
+          "type": "string"
+        },
+        "native_id": {
+          "type": "string"
+        },
+        "birth_datetime": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "date",
+            "time",
+            "timezone"
+          ],
+          "properties": {
+            "date": {
+              "$ref": "#/$defs/date"
+            },
+            "time": {
+              "type": "string",
+              "pattern": "^\\d{2}:\\d{2}:\\d{2}$"
+            },
+            "timezone": {
+              "type": "string"
+            },
+            "julian_day": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            }
+          }
+        },
+        "birth_location": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "city",
+            "region",
+            "country",
+            "latitude",
+            "longitude"
+          ],
+          "properties": {
+            "city": {
+              "type": "string"
+            },
+            "region": {
+              "type": "string"
+            },
+            "country": {
+              "type": "string"
+            },
+            "latitude": {
+              "$ref": "#/$defs/latitude"
+            },
+            "longitude": {
+              "$ref": "#/$defs/longitude"
+            },
+            "elevation_m": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          }
+        },
+        "calculated_at": {
+          "$ref": "#/$defs/datetime"
+        }
+      }
+    },
+    "event_request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event_id",
+        "event_type",
+        "event_domain",
+        "analysis_goal",
+        "primary_cusps",
+        "supporting_cusps",
+        "priority"
+      ],
+      "properties": {
+        "event_id": {
+          "type": "string"
+        },
+        "event_type": {
+          "$ref": "#/$defs/event_type"
+        },
+        "event_domain": {
+          "type": "string"
+        },
+        "analysis_goal": {
+          "type": "string"
+        },
+        "primary_cusps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/house_number"
+          },
+          "minItems": 1
+        },
+        "supporting_cusps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/house_number"
+          }
+        },
+        "optional_cusps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/house_number"
+          }
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        }
+      }
+    },
+    "house_quality_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "relative_house_sets",
+        "weights"
+      ],
+      "properties": {
+        "relative_house_sets": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "favorable",
+            "neutral",
+            "unfavorable"
+          ],
+          "properties": {
+            "favorable": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/house_number"
+              },
+              "minItems": 1
+            },
+            "neutral": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/house_number"
+              },
+              "minItems": 1
+            },
+            "unfavorable": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/house_number"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        "weights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "favorable",
+            "neutral",
+            "unfavorable"
+          ],
+          "properties": {
+            "favorable": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "neutral": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "unfavorable": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5
+            }
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "cusp": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cusp_id",
+        "house_number",
+        "exact_longitude",
+        "longitude_unit",
+        "precision_arcsec",
+        "role",
+        "ruler_chain",
+        "interlink_matrix",
+        "house_quality",
+        "promise_flags"
+      ],
+      "properties": {
+        "cusp_id": {
+          "type": "string"
+        },
+        "house_number": {
+          "$ref": "#/$defs/house_number"
+        },
+        "exact_longitude": {
+          "$ref": "#/$defs/degree"
+        },
+        "longitude_unit": {
+          "type": "string",
+          "const": "degrees"
+        },
+        "precision_arcsec": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3600
+        },
+        "role": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "primary",
+            "supporting",
+            "auxiliary"
+          ],
+          "properties": {
+            "primary": {
+              "type": "boolean"
+            },
+            "supporting": {
+              "type": "boolean"
+            },
+            "auxiliary": {
+              "type": "boolean"
+            }
+          }
+        },
+        "ruler_chain": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sign_lord",
+            "star_lord",
+            "sub_lord",
+            "sub_sub_lord"
+          ],
+          "properties": {
+            "sign_lord": {
+              "$ref": "#/$defs/ruler_item"
+            },
+            "star_lord": {
+              "$ref": "#/$defs/ruler_item"
+            },
+            "sub_lord": {
+              "$ref": "#/$defs/ruler_item"
+            },
+            "sub_sub_lord": {
+              "$ref": "#/$defs/ruler_item"
+            }
+          }
+        },
+        "interlink_matrix": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "involvement",
+            "commitment",
+            "final_result"
+          ],
+          "properties": {
+            "involvement": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "commitment": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "final_result": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            }
+          }
+        },
+        "house_quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "favorable_score",
+            "neutral_score",
+            "unfavorable_score",
+            "net_score"
+          ],
+          "properties": {
+            "favorable_score": {
+              "$ref": "#/$defs/score"
+            },
+            "neutral_score": {
+              "$ref": "#/$defs/score"
+            },
+            "unfavorable_score": {
+              "$ref": "#/$defs/score"
+            },
+            "net_score": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        },
+        "promise_flags": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "promised",
+            "strong_promise",
+            "denied"
+          ],
+          "properties": {
+            "promised": {
+              "type": "boolean"
+            },
+            "strong_promise": {
+              "type": "boolean"
+            },
+            "denied": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "ruler_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "planet",
+        "house_significations",
+        "strength"
+      ],
+      "properties": {
+        "planet": {
+          "$ref": "#/$defs/planet_name"
+        },
+        "house_significations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/house_number"
+          }
+        },
+        "strength": {
+          "$ref": "#/$defs/strength"
+        }
+      }
+    },
+    "planetary_significator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "planet",
+        "planet_type",
+        "sign_position",
+        "sign_lord",
+        "star_lord",
+        "sub_lord",
+        "sub_sub_lord",
+        "house_significations",
+        "functional_role",
+        "special_status",
+        "strength"
+      ],
+      "properties": {
+        "planet": {
+          "$ref": "#/$defs/planet_name"
+        },
+        "planet_type": {
+          "type": "string",
+          "enum": [
+            "classical",
+            "outer",
+            "node",
+            "luminary"
+          ]
+        },
+        "sign_position": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sign",
+            "degree"
+          ],
+          "properties": {
+            "sign": {
+              "type": "string"
+            },
+            "degree": {
+              "$ref": "#/$defs/degree"
+            }
+          }
+        },
+        "sign_lord": {
+          "$ref": "#/$defs/planet_name"
+        },
+        "star_lord": {
+          "$ref": "#/$defs/planet_name"
+        },
+        "sub_lord": {
+          "$ref": "#/$defs/planet_name"
+        },
+        "sub_sub_lord": {
+          "$ref": "#/$defs/planet_name"
+        },
+        "house_significations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/house_number"
+          }
+        },
+        "functional_role": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "benefic",
+            "malefic",
+            "mixed"
+          ],
+          "properties": {
+            "benefic": {
+              "type": "boolean"
+            },
+            "malefic": {
+              "type": "boolean"
+            },
+            "mixed": {
+              "type": "boolean"
+            }
+          }
+        },
+        "special_status": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "is_rahu",
+            "is_ketu",
+            "is_luminary",
+            "is_outer_planet",
+            "is_retrograde"
+          ],
+          "properties": {
+            "is_rahu": {
+              "type": "boolean"
+            },
+            "is_ketu": {
+              "type": "boolean"
+            },
+            "is_luminary": {
+              "type": "boolean"
+            },
+            "is_outer_planet": {
+              "type": "boolean"
+            },
+            "is_retrograde": {
+              "type": "boolean"
+            }
+          }
+        },
+        "compound_model": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "dispositor": {
+              "$ref": "#/$defs/planet_name"
+            },
+            "dispositor_house_significations": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "triple_agent_logic": {
+              "type": "boolean"
+            }
+          }
+        },
+        "strength": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "base_strength",
+            "house_quality_adjustment",
+            "net_strength"
+          ],
+          "properties": {
+            "base_strength": {
+              "$ref": "#/$defs/score"
+            },
+            "house_quality_adjustment": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "net_strength": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        }
+      }
+    },
+    "promise_analysis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ascendant_logic",
+        "event_promise",
+        "cusp_alignment",
+        "promise_gates"
+      ],
+      "properties": {
+        "ascendant_logic": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ascendant_cusp_id",
+            "ascendant_sub_sub_lord",
+            "linked_houses",
+            "access_status",
+            "access_score"
+          ],
+          "properties": {
+            "ascendant_cusp_id": {
+              "type": "string"
+            },
+            "ascendant_sub_sub_lord": {
+              "$ref": "#/$defs/planet_name"
+            },
+            "linked_houses": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/house_number"
+              }
+            },
+            "access_status": {
+              "$ref": "#/$defs/status_label"
+            },
+            "access_score": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        },
+        "event_promise": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "promise_level",
+            "promise_score",
+            "confidence",
+            "reasoning"
+          ],
+          "properties": {
+            "status": {
+              "$ref": "#/$defs/status_label"
+            },
+            "promise_level": {
+              "$ref": "#/$defs/promise_level"
+            },
+            "promise_score": {
+              "$ref": "#/$defs/score"
+            },
+            "confidence": {
+              "$ref": "#/$defs/score"
+            },
+            "reasoning": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "cusp_alignment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "primary_alignment_score",
+            "supporting_alignment_score",
+            "denial_score",
+            "net_alignment_score"
+          ],
+          "properties": {
+            "primary_alignment_score": {
+              "$ref": "#/$defs/score"
+            },
+            "supporting_alignment_score": {
+              "$ref": "#/$defs/score"
+            },
+            "denial_score": {
+              "$ref": "#/$defs/score"
+            },
+            "net_alignment_score": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        },
+        "promise_gates": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "gate_1_ascendant_linkage",
+            "gate_2_primary_cusp_linkage",
+            "gate_3_supporting_cusp_linkage",
+            "gate_4_house_quality_support"
+          ],
+          "properties": {
+            "gate_1_ascendant_linkage": {
+              "type": "boolean"
+            },
+            "gate_2_primary_cusp_linkage": {
+              "type": "boolean"
+            },
+            "gate_3_supporting_cusp_linkage": {
+              "type": "boolean"
+            },
+            "gate_4_house_quality_support": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "timing_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dasha_system",
+        "transit_windows",
+        "luminary_triggers",
+        "timing_score",
+        "timing_status"
+      ],
+      "properties": {
+        "dasha_system": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "mahadasha",
+            "bhukti",
+            "antara",
+            "pratyantara",
+            "activation_score"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "const": "Vimshottari"
+            },
+            "mahadasha": {
+              "type": "string"
+            },
+            "bhukti": {
+              "type": "string"
+            },
+            "antara": {
+              "type": "string"
+            },
+            "pratyantara": {
+              "type": "string"
+            },
+            "activation_score": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        },
+        "transit_windows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "planet",
+              "timestamp",
+              "transit_type",
+              "contact_targets",
+              "trigger_weight"
+            ],
+            "properties": {
+              "planet": {
+                "$ref": "#/$defs/planet_name"
+              },
+              "timestamp": {
+                "$ref": "#/$defs/datetime"
+              },
+              "transit_type": {
+                "$ref": "#/$defs/transit_type"
+              },
+              "contact_targets": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "sign_lord",
+                  "star_lord",
+                  "sub_lord",
+                  "sub_sub_lord",
+                  "ascendant_cusp"
+                ],
+                "properties": {
+                  "sign_lord": {
+                    "type": "boolean"
+                  },
+                  "star_lord": {
+                    "type": "boolean"
+                  },
+                  "sub_lord": {
+                    "type": "boolean"
+                  },
+                  "sub_sub_lord": {
+                    "type": "boolean"
+                  },
+                  "ascendant_cusp": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "trigger_weight": {
+                "$ref": "#/$defs/score"
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "luminary_triggers": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sun_trigger",
+            "moon_trigger",
+            "sun_weight",
+            "moon_weight",
+            "exact_window"
+          ],
+          "properties": {
+            "sun_trigger": {
+              "type": "boolean"
+            },
+            "moon_trigger": {
+              "type": "boolean"
+            },
+            "sun_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "moon_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "exact_window": {
+              "type": "string"
+            }
+          }
+        },
+        "timing_score": {
+          "$ref": "#/$defs/score"
+        },
+        "timing_status": {
+          "type": "string",
+          "enum": [
+            "inactive",
+            "active",
+            "critical"
+          ]
+        }
+      }
+    },
+    "scoring_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "components",
+        "formulas",
+        "thresholds",
+        "interpretation_scale"
+      ],
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "components": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "star_lord_weight",
+            "sub_lord_weight",
+            "sub_sub_lord_weight",
+            "ascendant_weight",
+            "primary_cusp_weight",
+            "supporting_cusp_weight",
+            "dasha_weight",
+            "transit_weight"
+          ],
+          "properties": {
+            "star_lord_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "sub_lord_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "sub_sub_lord_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "ascendant_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "primary_cusp_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "supporting_cusp_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "dasha_weight": {
+              "$ref": "#/$defs/score"
+            },
+            "transit_weight": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        },
+        "formulas": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "planet_strength_formula",
+            "cusp_net_score_formula",
+            "promise_score_formula",
+            "timing_score_formula",
+            "final_probability_formula"
+          ],
+          "properties": {
+            "planet_strength_formula": {
+              "type": "string"
+            },
+            "cusp_net_score_formula": {
+              "type": "string"
+            },
+            "promise_score_formula": {
+              "type": "string"
+            },
+            "timing_score_formula": {
+              "type": "string"
+            },
+            "final_probability_formula": {
+              "type": "string"
+            }
+          }
+        },
+        "thresholds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "low",
+            "moderate",
+            "high",
+            "critical"
+          ],
+          "properties": {
+            "low": {
+              "$ref": "#/$defs/score"
+            },
+            "moderate": {
+              "$ref": "#/$defs/score"
+            },
+            "high": {
+              "$ref": "#/$defs/score"
+            },
+            "critical": {
+              "$ref": "#/$defs/score"
+            }
+          }
+        },
+        "interpretation_scale": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "range"
+            ],
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "range": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "$ref": "#/$defs/score"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "special_rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rahu_ketu",
+        "micro_timing",
+        "sex_determination",
+        "relocation_sensitivity"
+      ],
+      "properties": {
+        "rahu_ketu": {
+          "type": "object"
+        },
+        "micro_timing": {
+          "type": "object"
+        },
+        "sex_determination": {
+          "type": "object"
+        },
+        "relocation_sensitivity": {
+          "type": "object"
+        }
+      }
+    },
+    "event_template": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "template_id",
+        "event_type",
+        "primary_cusps",
+        "supporting_cusps",
+        "required_house_patterns",
+        "denial_patterns",
+        "promise_requirements",
+        "timing_requirements"
+      ],
+      "properties": {
+        "template_id": {
+          "type": "string"
+        },
+        "event_type": {
+          "$ref": "#/$defs/event_type"
+        },
+        "primary_cusps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/house_number"
+          },
+          "minItems": 1
+        },
+        "supporting_cusps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/house_number"
+          }
+        },
+        "required_house_patterns": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/house_number"
+            }
+          }
+        },
+        "denial_patterns": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/house_number"
+            }
+          }
+        },
+        "promise_requirements": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ascendant_link_required",
+            "supporting_cusp_presence_required",
+            "benefic_activation_preferred"
+          ],
+          "properties": {
+            "ascendant_link_required": {
+              "type": "boolean"
+            },
+            "supporting_cusp_presence_required": {
+              "type": "boolean"
+            },
+            "benefic_activation_preferred": {
+              "type": "boolean"
+            }
+          }
+        },
+        "timing_requirements": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "dasha_required",
+            "transit_required",
+            "luminary_trigger_optional"
+          ],
+          "properties": {
+            "dasha_required": {
+              "type": "boolean"
+            },
+            "transit_required": {
+              "type": "boolean"
+            },
+            "luminary_trigger_optional": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "prediction_output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "final_status",
+        "final_judgment",
+        "result_type",
+        "probability_score",
+        "promise_score",
+        "timing_score",
+        "confidence",
+        "summary",
+        "supporting_evidence",
+        "contradicting_evidence",
+        "recommended_reading_mode"
+      ],
+      "properties": {
+        "final_status": {
+          "$ref": "#/$defs/status_label"
+        },
+        "final_judgment": {
+          "type": "string"
+        },
+        "result_type": {
+          "$ref": "#/$defs/result_type"
+        },
+        "probability_score": {
+          "$ref": "#/$defs/score"
+        },
+        "promise_score": {
+          "$ref": "#/$defs/score"
+        },
+        "timing_score": {
+          "$ref": "#/$defs/score"
+        },
+        "confidence": {
+          "$ref": "#/$defs/score"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "contradicting_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recommended_reading_mode": {
+          "type": "string",
+          "enum": [
+            "natal_promise_first",
+            "timing_first",
+            "balanced"
+          ]
+        }
+      }
+    },
+    "audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "created_at",
+        "updated_at",
+        "created_by"
+      ],
+      "properties": {
+        "created_at": {
+          "$ref": "#/$defs/datetime"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/datetime"
+        },
+        "created_by": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "version_notes": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "properties": {
+    "schema_name": {
+      "type": "string",
+      "const": "micro_astrology_cuspal_interlinks"
+    },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "schema_type": {
+      "type": "string",
+      "enum": [
+        "analysis_schema",
+        "validation_schema"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "created_for": {
+      "type": "string"
+    },
+    "methodology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tradition_name",
+        "system_family",
+        "attribution",
+        "core_principles",
+        "hierarchy"
+      ],
+      "properties": {
+        "tradition_name": {
+          "type": "string",
+          "const": "Micro Astrology"
+        },
+        "system_family": {
+          "type": "string",
+          "const": "Cuspal Interlinks Theory"
+        },
+        "attribution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "associated_with",
+            "reference_model"
+          ],
+          "properties": {
+            "associated_with": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            },
+            "reference_model": {
+              "type": "string"
+            }
+          }
+        },
+        "core_principles": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "promise_before_timing",
+            "cusp_hierarchy",
+            "sub_sub_lord_decisive",
+            "dasha_transit_convergence",
+            "micro_timing_precision"
+          ],
+          "properties": {
+            "promise_before_timing": {
+              "type": "boolean",
+              "const": true
+            },
+            "cusp_hierarchy": {
+              "type": "boolean",
+              "const": true
+            },
+            "sub_sub_lord_decisive": {
+              "type": "boolean",
+              "const": true
+            },
+            "dasha_transit_convergence": {
+              "type": "boolean",
+              "const": true
+            },
+            "micro_timing_precision": {
+              "type": "boolean",
+              "const": true
+            }
+          }
+        },
+        "hierarchy": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/hierarchy_item"
+          }
+        }
+      }
+    },
+    "calculation_context": {
+      "$ref": "#/$defs/calculation_context"
+    },
+    "chart_metadata": {
+      "$ref": "#/$defs/chart_metadata"
+    },
+    "event_request": {
+      "$ref": "#/$defs/event_request"
+    },
+    "house_quality_model": {
+      "$ref": "#/$defs/house_quality_model"
+    },
+    "cusp_data": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/cusp"
+      }
+    },
+    "planetary_significators": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/planetary_significator"
+      }
+    },
+    "promise_analysis": {
+      "$ref": "#/$defs/promise_analysis"
+    },
+    "timing_model": {
+      "$ref": "#/$defs/timing_model"
+    },
+    "scoring_model": {
+      "$ref": "#/$defs/scoring_model"
+    },
+    "special_rules": {
+      "$ref": "#/$defs/special_rules"
+    },
+    "event_templates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event_template"
+      }
+    },
+    "prediction_output": {
+      "$ref": "#/$defs/prediction_output"
+    },
+    "audit": {
+      "$ref": "#/$defs/audit"
+    }
+  }
+}

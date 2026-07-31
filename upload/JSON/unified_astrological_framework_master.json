@@ -1,0 +1,847 @@
+{
+  "unified_astrological_framework_master": {
+    "metadata": {
+      "version": "3.0 - Complete Multi-Tradition Integration",
+      "total_scoring": "750 points maximum",
+      "traditions": ["Arroyo", "Cunningham", "Magi", "Astrodyne", "Cammegh", "Traditional", "Modern"],
+      "modules": 11,
+      "asteroids": "100+",
+      "layers": ["Geocentric", "Heliocentric", "Draconic"]
+    },
+
+    "CORE_STRENGTH_FORMULA": {
+      "master_calculation": "Total = (Essential_Dignity × 2.0) + (Accidental_Dignity × 1.5) + (Aspect_Net × 1.0) + (Special × 0.5)",
+      
+      "essential_dignity": {
+        "domicile": 5,
+        "exaltation": 4,
+        "detriment": -3,
+        "fall": -4,
+        "peregrine": 0,
+        "mutual_reception_BONUS": 5
+      },
+
+      "accidental_dignity": {
+        "angular_1st_10th": 5,
+        "angular_4th_7th": 4,
+        "succedent": 2,
+        "cadent": -2,
+        "12th_house": "context_dependent",
+        "sect_match": 2,
+        "direct": 2,
+        "retrograde": -2,
+        "combust": -3,
+        "cazimi": 5
+      },
+
+      "special_conditions": {
+        "retrograde_count": {
+          "0_1": 0,
+          "2_3": 1,
+          "4_5": 2,
+          "6_plus": 3
+        },
+        "out_of_bounds": 3,
+        "stationary_within_1_degree": 4,
+        "critical_0_aries": 3,
+        "critical_29_anaretic": 2,
+        "singleton": 3,
+        "final_dispositor": 4,
+        "chart_ruler": 5,
+        "helio_super_aspect": 6
+      },
+
+      "interpretation": {
+        "25_40": "Master-level dominant",
+        "15_24": "Strong natural talent",
+        "5_14": "Moderate context-dependent",
+        "-4_4": "Neutral forge own path",
+        "-14_-5": "Challenged needs development",
+        "below_-15": "Significant shadow work"
+      }
+    },
+
+    "ORBS_AND_ASPECTS": {
+      "traditional_orbs": {
+        "sun_moon_conjunction_opposition": 10,
+        "personal_conjunction_opposition": 8,
+        "social_conjunction_opposition": 6,
+        "outer_conjunction_opposition": 5,
+        "trine_square": "subtract 2°",
+        "sextile": "subtract 4°",
+        "quincunx": "subtract 5-7°"
+      },
+
+      "magi_super_aspects": {
+        "conjunction": 1.0,
+        "opposition": 1.0,
+        "quincunx": 1.0,
+        "trine": "WEAK negligible",
+        "sextile": "WEAK negligible",
+        "square": "HARMFUL -5",
+        "note": "EXTREME PRECISION - tighter = more power"
+      },
+
+      "aspect_patterns": {
+        "grand_cross": 5,
+        "t_square": 4,
+        "kite": 4,
+        "grand_trine": 3,
+        "yod": 3,
+        "mystic_rectangle": 3,
+        "stellium": 3,
+        "magical_triangle_magi": 25
+      },
+
+      "harmony_discord": {
+        "harmodynes": {
+          "trine": 3,
+          "sextile": 2,
+          "mutual_reception": 5
+        },
+        "discordynes": {
+          "square": -2,
+          "opposition": -1.5,
+          "quincunx": -1
+        }
+      }
+    },
+
+    "ASTEROID_DATABASE": {
+      "activation": "Use for synastry, karmic, occult readings only",
+      
+      "relationship": {
+        "juno_3": "Marriage commitment (3pts angular)",
+        "eros_433": "Passionate desire (2pts conjunct personal)",
+        "psyche_16": "Soul intimacy (2pts conjunct personal)",
+        "aphrodite_1388": "Beauty attraction",
+        "amor_1221": "Unconditional love",
+        "valentine_447": "Romantic devotion",
+        "union_1585": "Permanent bond",
+        "destinn_6583": "Fated meeting"
+      },
+
+      "sexual": {
+        "kama_1387": "Sexual desire tantric",
+        "lust_4386": "Raw primal attraction",
+        "priapus_h22": "Masculine sexuality",
+        "vesta_4": "Sacred sexuality devotion"
+      },
+
+      "karmic_WARNING": {
+        "karma_3811": "Past life debt/gift (2pts synastry)",
+        "nessus_7066": "ABUSE patterns (WARNING)",
+        "dejanira_157": "VICTIM patterns (WARNING with Nessus)",
+        "nessus_dejanira_within_3": "CRITICAL abuse potential"
+      },
+
+      "occult": {
+        "circe_34": "Transformation magic",
+        "medea_212": "Dark magic intense",
+        "isis_42": "Divine feminine initiation",
+        "hekate_100": "Witchcraft underworld",
+        "urania_30": "Astrology cosmic consciousness",
+        "kaali": "Raw psychic power (from Psychic module)",
+        "poseidon": "Higher consciousness empowerment (from Psychic module)"
+      }
+    },
+
+    "MULTI_LAYER_ANALYSIS": {
+      "geocentric": "Primary personality chart - daily life",
+      "heliocentric": "Soul purpose - financial/spiritual genius (super aspects +6pts within 1°)",
+      "draconic": "Karmic blueprint - South Node conjunctions +2, North Node +3, angles +4"
+    },
+
+    "PHILOSOPHICAL_APPROACHES": {
+      "arroyo_energy": {
+        "principle": "Planets as ENERGY not events",
+        "focus": "Attunement level - how consciously channeled",
+        "polarity": "Every placement has positive AND negative expression",
+        "stance": "Non-judgmental empowering growth-focused"
+      },
+
+      "cunningham_delineation": {
+        "stages": [
+          "1. Overview 10-15min - Visual patterns",
+          "2. Big Three 15-20min - Sun/Moon/Asc",
+          "3. Chart Ruler 10min - PRIMARY FILTER",
+          "4. Personal Planets 20-25min",
+          "5. Houses 15min",
+          "6. Aspects 20-25min",
+          "7. Outer Planets 10-15min",
+          "8. Nodes 10min",
+          "9. Synthesis 15-20min"
+        ],
+        "chart_ruler": "MOST IMPORTANT - colors all expressions"
+      },
+
+      "magi_precision": {
+        "focus": "EVENT prediction (love money fame)",
+        "chiron": "SUPREME enhancer planet",
+        "magical_triangle": "3 super aspects in closed pattern = FATE",
+        "activation": "Events when transits hit super aspects within 1.0°",
+        "cinderella": "Women Mars-Chiron",
+        "prince_charming": "Men Venus-Chiron"
+      },
+
+      "cammegh_spiral": {
+        "6_6_split": "Houses 1-6 Energy (current), 7-12 Spirit (past life)",
+        "old_soul": "4+ planets houses 7-12 harmonious",
+        "unity_time": "Harmonious = fast time, Hard = slow time",
+        "parts_of_nothing": {
+          "mercury": 4.0,
+          "venus": 1.333,
+          "mars": 0.444,
+          "jupiter": 0.148,
+          "saturn": 0.049,
+          "uranus": 0.016,
+          "neptune": 0.005,
+          "pluto": 0.002
+        }
+      }
+    },
+
+    "SYNASTRY_SYSTEMS": {
+      "traditional_100pts": {
+        "sun_moon_contacts": 30,
+        "venus_mars_contacts": 25,
+        "moon_moon": 15,
+        "ascendant_contacts": 10,
+        "jupiter_contacts": 10,
+        "house_overlays": 10
+      },
+
+      "magi_100pts": {
+        "venus_chiron_super": 30,
+        "each_romantic_linkage": 15,
+        "magical_triangle": 25,
+        "mars_venus_super": 20,
+        "sun_venus": 10,
+        "each_clash": -10,
+        "90_100": "Exceptional soulmate fated",
+        "70_89": "Strong blessed",
+        "50_69": "Good with effort",
+        "below_50": "Challenging not recommended"
+      },
+
+      "asteroid_synastry": {
+        "eros_psyche_conjunction": 15,
+        "juno_sun_moon": 10,
+        "union_personal": 10,
+        "karma_conjunctions": 5
+      },
+
+      "composite": "Midpoint chart - relationship as entity",
+      "davison": "Time-space midpoint - relationship birth moment"
+    },
+
+    "TIMING_PRIORITY": {
+      "tier_1_life_changing": {
+        "pluto": "1-3yr major aspects - death/rebirth",
+        "neptune": "2-4yr - dissolution spiritual",
+        "uranus": "1-2yr - breakthrough awakening",
+        "saturn": "7yr to angles, 14yr half, 29yr return"
+      },
+      
+      "tier_2_significant": {
+        "chiron": "4-8yr healing crisis/breakthrough",
+        "jupiter": "annual 12yr return",
+        "nodes": "18.6yr cycle 9yr reverse"
+      },
+
+      "progressions": {
+        "secondary": "Day-for-year - internal development",
+        "solar_arc": "1°/year all points - external events",
+        "progressed_moon": "2.5yr per sign - emotional cycles"
+      },
+
+      "magi_activation": "Transit within 1.0° of super aspect = EVENT WINDOW"
+    },
+
+    "MASTER_750PT_RUBRIC": {
+      "part_1_components": {
+        "luminaries": 40,
+        "angles": 60,
+        "personal_planets": 50,
+        "outer_planets": 30,
+        "nodes": 20,
+        "houses": 60,
+        "aspects": 40,
+        "total": 300
+      },
+
+      "part_3_interpretation_stages": {
+        "overview": 30,
+        "big_three": 20,
+        "chart_ruler": 10,
+        "personal_planets": 20,
+        "houses": 10,
+        "aspects": 20,
+        "outers": 10,
+        "nodes": 20,
+        "synthesis": 10,
+        "total": 150
+      },
+
+      "part_7_advanced": {
+        "dignities": 25,
+        "aspect_patterns": 30,
+        "house_systems": 20,
+        "planetary_conditions": 25,
+        "arabic_parts": 15,
+        "special_features": 20,
+        "timing": 20,
+        "specialized": 25,
+        "synthesis_templates": 30,
+        "advanced_scoring": 30,
+        "integration_mastery": 40,
+        "mastery_checklist": 20,
+        "total": 270
+      },
+
+      "part_8_integration": 30,
+
+      "proficiency_levels": {
+        "0_200_beginner": "Learning basics cookbook",
+        "201_400_intermediate": "Developing synthesis",
+        "401_550_advanced": "Solid ready for practice",
+        "551_650_professional": "Client-ready comprehensive",
+        "651_750_master": "Exceptional transformative"
+      }
+    },
+
+    "ELEMENTAL_MODAL": {
+      "elements": {
+        "fire": "Intuition inspiration radiating (Aries Leo Sag)",
+        "earth": "Sensation practical building (Taurus Virgo Cap)",
+        "air": "Thinking mental objectivity (Gemini Libra Aquarius)",
+        "water": "Feeling emotion merging (Cancer Scorpio Pisces)"
+      },
+
+      "modes": {
+        "cardinal": "Initiation action leadership (Aries Cancer Libra Cap)",
+        "fixed": "Stabilization persistence completion (Taurus Leo Scorpio Aquarius)",
+        "mutable": "Adaptation flexibility transition (Gemini Virgo Sag Pisces)"
+      },
+
+      "hemispheres": {
+        "eastern_10_11_12_1_2_3": "Self-directed independent",
+        "western_4_5_6_7_8_9": "Other-directed collaborative",
+        "northern_1_2_3_4_5_6": "Private subjective internal",
+        "southern_7_8_9_10_11_12": "Public objective external"
+      }
+    },
+
+    "HOUSE_MEANINGS": {
+      "angular": {
+        "1st": "Self identity vitality (5pts)",
+        "4th": "Home roots foundation (4pts)",
+        "7th": "Partnerships marriage (4pts)",
+        "10th": "Career public legacy (5pts)"
+      },
+      "succedent": {
+        "2nd": "Resources values money (2pts)",
+        "5th": "Creativity romance children (2pts)",
+        "8th": "Transformation sex occult (2pts)",
+        "11th": "Community groups hopes (2pts)"
+      },
+      "cadent": {
+        "3rd": "Communication siblings (-2pts)",
+        "6th": "Work health service (-2pts)",
+        "9th": "Philosophy travel higher ed (-2pts)",
+        "12th": "Spirituality unconscious (context-dependent)"
+      }
+    },
+
+    "PERSONA_CHARTS": {
+      "method": "Cast chart with planet's degree as Ascendant",
+      "scoring": "Structural 40% + Expressive 35% + Functional 25%",
+      "types": {
+        "solar": "40/40/20 - life purpose vitality",
+        "lunar": "35/40/25 - emotional nurturing",
+        "mercury": "30/35/35 - communication learning",
+        "venus": "35/40/25 - love beauty values",
+        "mars": "40/35/25 - action desire sexuality",
+        "saturn": "45/35/20 - structure responsibility"
+      }
+    },
+
+    "KARMIC_ASTROLOGY_SYSTEM": {
+      "philosophical_foundation": {
+        "reincarnation_view": "Past lives as stacked subconscious layers in THIS moment",
+        "alternative_view": "Compress multiple lifetimes into one current life - childhood to now",
+        "karma_induction": "Every action has consequence - daily karma creation",
+        "soul_evolution": "Three-life cycle: Side A → Side B → Resolution/Integration"
+      },
+
+      "primary_karmic_indicators": {
+        "lunar_nodes": {
+          "south_node": "Past life inheritance, comfort zone, karmic patterns to release",
+          "north_node": "Soul mission, dharma, evolutionary direction, plenitude path",
+          "axis_opposition": "Always 180° - balancing past mastery with future growth",
+          "strength": "PRIMARY karmic indicator",
+          "examples": "Leo-Aquarius, Virgo-Pisces axis"
+        },
+
+        "saturn": {
+          "role": "Great karmic master - blockages, lessons, debts",
+          "meaning": "Early traumas, unabsorbed past life lessons, barriers to potential",
+          "function": "Guide to break free from past chains",
+          "interpretation": "Where karma manifests as limitation requiring conscious work",
+          "growth": "Through Saturn's challenges we progress to plenitude"
+        },
+
+        "jupiter": {
+          "role": "Bearer of karmic gifts and rewards",
+          "meaning": "What we inherit from past good deeds",
+          "function": "Material and spiritual expansion from positive past actions",
+          "law_confirmation": "Every action returns - accepts karmic law",
+          "balance": "Counterweight to Saturn's restrictions"
+        },
+
+        "mars": {
+          "role": "Karmic action and unconscious impulses",
+          "meaning": "Past life aggression, sexuality, survival patterns",
+          "house_meaning": "How past life actions affect current life area"
+        },
+
+        "retrograde_planets": {
+          "meaning": "Badly-learned lessons from past lives",
+          "interpretation": "Open-ended lessons requiring re-learning",
+          "correction": "Poor interpretation or wrong application of past actions",
+          "count_significance": {
+            "0_1": "New soul or completed lessons",
+            "2_3": "Moderate karmic review",
+            "4_5": "Old soul with significant unfinished business",
+            "6_plus": "Ancient soul in major karmic review cycle"
+          }
+        },
+
+        "moon": {
+          "role": "Represents the Soul itself",
+          "last_conjunction": "Last entity Soul touched - past life conclusion",
+          "first_conjunction": "Upcoming lesson to be learned in this life",
+          "separating_aspects": "What already happened - karmic debt"
+        },
+
+        "12th_house": {
+          "traditional": "Most hidden from human understanding - unconscious",
+          "karmic": "Past life storage, karmic residue, spiritual liberation",
+          "planets_here": "Difficult to access consciously but powerful karmically",
+          "interpretation": "Hard and confusing for past/present/future but NOT a barrier"
+        }
+      },
+
+      "house_karma_cycle": {
+        "principle": "Each house reflects consequence of preceding house from past life",
+        "examples": {
+          "7th_partnerships": "Direct consequence of 6th house (sexuality, regeneration, death) from previous life",
+          "1st_self": "Result of 12th house (spirituality, endings) from past",
+          "10th_career": "Result of 9th house (philosophy, higher learning) from past"
+        },
+        "application": "Actions in one house create karma for next house in next life"
+      },
+
+      "three_life_evolution": {
+        "life_1": "Take a stand on one side of conflict",
+        "life_2": "Experience opposite side - understand their motivation/weaknesses/strengths",
+        "life_3": "Understand middle ground - resolve conflict with wisdom",
+        "completion": "Only after all three can soul truly evolve to next level",
+        "noble_path": "Play each role with respect, understanding, tolerance - even enemy"
+      },
+
+      "sun_karmic_meaning": {
+        "traditional": "Start of life, personality qualities, future life path",
+        "karmic": "WHY soul reincarnated into this person - sets GOAL in life",
+        "purpose": "Soul's intention for current incarnation"
+      },
+
+      "sign_in_12th_house_past_lives": {
+        "aries": "Military forces, craftsmanship, exploration - vibrant visceral fighting spirit",
+        "taurus": "Working land, finance, banker, farmer - material stability pleasure senses",
+        "gemini": "Public contact, communication, sales - intelligence childish impulse control",
+        "cancer": "Ocean connection, children's work, femininity - sensitivity family trauma blockage",
+        "leo": "Political/religious/military leadership - confidence creativity obsession arrogance",
+        "virgo": "Accountant, manual labor, accuracy - order discipline phobia of chaos",
+        "libra": "Artist, judge, critic, fashion - elegance balance rectitude justice",
+        "scorpio": "Esotericism, magic, crimes, underground - attraction sensitivity negativity risk",
+        "sagittarius": "Philosopher, scholar, traveler, athlete, banker - optimism thoughtfulness",
+        "capricorn": "Earth/construction, bureaucracy - realism material progress intuition isolation",
+        "aquarius": "Revolutionary, humanist, scientist - utopia idealism collaboration inspiration",
+        "pisces": "Hospital, religion, children, creation - psychic powers meditation anguish in mess"
+      },
+
+      "karmic_debt_markers": {
+        "saturn_hard_aspects": "Specific karmic debts requiring repayment",
+        "south_node_conjunctions": "Overused past life skills now blocking growth",
+        "retrograde_personal_planets": "Internalized lessons needing conscious expression",
+        "12th_house_planets": "Hidden karmic patterns from collective unconscious",
+        "separating_moon_aspects": "Emotional debts from recent past"
+      },
+
+      "karmic_gift_markers": {
+        "jupiter_strong_placement": "Rewards from past good deeds",
+        "north_node_trines": "Easy access to soul mission",
+        "9th_house_emphasis": "Spiritual wisdom carried forward",
+        "direct_outer_planets": "Unobstructed generational gifts"
+      },
+
+      "karmic_resolution_pathway": {
+        "step_1": "Identify south node - what you're comfortable with but must release",
+        "step_2": "Examine Saturn placement - where lessons/blocks appear",
+        "step_3": "Check retrograde planets - which skills need re-learning",
+        "step_4": "Analyze 12th house - what's hidden in unconscious",
+        "step_5": "Follow north node - embrace uncomfortable growth direction",
+        "step_6": "Use Jupiter gifts - leverage past positive karma",
+        "step_7": "Integrate both nodes - balance mastery with mission"
+      }
+    },
+
+    "PSYCHIC_ABILITIES_SYSTEM": {
+      "primary_rulerships": {
+        "core_indicators": "Neptune, Pisces, 12th House (primary), Scorpio, Moon, Uranus, Pluto, 8th/9th Houses",
+        "empathy": "Water signs, planets, houses",
+        "telepathy": "Neptune, Uranus (especially aspecting Mercury)",
+        "prophecy": "Jupiter, Neptune, Moon, Sagittarius, 9th House",
+        "intuition": "Neptune, Uranus, Moon, 9th House",
+        "divination": "Neptune, Pluto",
+        "clairaudience": "Aquarius",
+        "clairsentience": "Neptune",
+        "clairvoyance": "Neptune, Uranus, Moon, Pluto, Pisces, Virgo",
+        "auras": "Uranus",
+        "levitation": "Pluto",
+        "healing": "Uranus (primary), Neptune, Pluto, Mercury, Virgo, 6th House, Sun, Mars",
+        "mediumship": "Neptune, Pisces (primary), Pluto, Moon",
+        "psychometry": "Taurus",
+        "witchcraft_manifestation": "Neptune, Pluto, Scorpio, 12th House",
+        "occult_general": "Neptune, Uranus, Pisces, Aquarius, 8th House, 12th House"
+      },
+
+      "clair_types_and_indicators": {
+        "clairvoyance_clear_seeing": {
+          "definition": "Visual visions, seeing spirits/auras, pictures in mind",
+          "learning_style": "Visual learners, sensitive to aesthetics",
+          "indicators": [
+            "Mercury/Neptune (trine/sextile/conjunction/quintile/opposition)",
+            "Mercury in water sign",
+            "Mercury in water/aspect Neptune in 1st",
+            "Neptune 1st/3rd/12th",
+            "Neptune aspecting Sun/Moon/Mercury in 3rd",
+            "Mercury 8th/12th",
+            "Sagittarius/Pisces/Scorpio/Libra rising",
+            "Moon 3rd aspecting outer planets",
+            "Jupiter in Pisces/Cancer/Scorpio aspecting 3rd house planets",
+            "South Node 8th/12th",
+            "Heavy 8th/12th house",
+            "Libra/Taurus Moon aspecting Neptune",
+            "1st house ruler aspecting Neptune/Uranus/Pluto"
+          ]
+        },
+
+        "clairsentience_clear_feeling": {
+          "definition": "Information through emotional/physical sensations, energy detection",
+          "sensitivity": "Highly sensitive skin/emotions, uncomfortable in crowds/electrical areas",
+          "indicators": [
+            "Water rising (Cancer especially)",
+            "Neptune 1st",
+            "Moon 1st",
+            "Fire Moon/Mars",
+            "Mars aspect Uranus",
+            "Sun in 4th/8th/12th or water sign",
+            "Sun aspecting Neptune/Pluto",
+            "Moon aspecting Pluto",
+            "Taurus Sun/Moon/Rising/Mars",
+            "Libra Moon aspecting Neptune/Pluto",
+            "South Node 4th/12th",
+            "Heavy 2nd/4th/8th house",
+            "1st house ruler aspecting Neptune/Moon"
+          ]
+        },
+
+        "clairaudience_clear_hearing": {
+          "definition": "Hearing disembodied voices, messages in songs/conversations, automatic writing",
+          "experience": "Voice from above in mind, tingling/buzzing in ears",
+          "indicators": [
+            "Mercury in Pisces/Aquarius",
+            "Moon 3rd/8th/12th",
+            "Uranus/Neptune 3rd",
+            "Mercury aspecting Uranus/Neptune/Pluto",
+            "Gemini rising with Mercury in water/aspecting outers",
+            "Gemini/Aquarius Moon aspecting Neptune/Pluto",
+            "South Node 3rd/9th in water",
+            "Air Moon in water house",
+            "Heavy 3rd/9th house"
+          ]
+        },
+
+        "claircognizance_clear_knowing": {
+          "definition": "Intuitively knowing without logic, sudden information bursts, revelations",
+          "indicators": [
+            "Pluto/Uranus 1st",
+            "Uranus aspecting Mercury/Sun/Moon (especially from 8th/12th)",
+            "Mercury aspecting Pluto/Neptune",
+            "Jupiter 3rd (well aspected)",
+            "Sagittarius Sun/Moon/Rising/Mercury (enhanced by outer aspects)",
+            "Moon/Jupiter aspects (enhanced by outers)",
+            "South Node 9th in air/fire/water",
+            "Heavy 9th/11th house"
+          ]
+        }
+      },
+
+      "planetary_psychic_functions": {
+        "neptune_pisces_12th": {
+          "role": "MOST OBVIOUS psychic indicators",
+          "function": "Blurs physical/spiritual boundaries (6th↔12th)",
+          "sensitivity": "Hypersensitive to subtle vibrations through 5 senses",
+          "challenge": "Difficulty BELIEVING psychic info (12th square 9th/3rd, opposite 6th)",
+          "auric_field": "Neptune IS the auric/astral/etheric body",
+          "key_aspects": {
+            "neptune_moon": "Highly receptive intuitive",
+            "neptune_sun": "Identifies with spiritual realms",
+            "neptune_mercury": "Clear psychic communication (CRUCIAL for readers)",
+            "neptune_mars": "Takes action on intuitive guidance"
+          },
+          "hard_aspects": "Strong spiritual connection BUT overwhelm/confusion/ungrounded"
+        },
+
+        "mercury_3rd_gemini": {
+          "role": "CRUCIAL for psychic COMMUNICATION",
+          "function": "Gateway converting spirit messages into information",
+          "key_point": "Psychic ability IS communication - readers MUST communicate clearly",
+          "most_common": "Mercury trine/sextile Neptune for clairvoyants",
+          "challenge": "Pisces square Gemini - don't understand each other",
+          "solution": "Meditation to still mind and listen",
+          "poorly_aspected": "May disregard or miss psychic information entirely",
+          "learning_connection": "Strongest clair matches HOW you learn best"
+        },
+
+        "pluto_8th_scorpio": {
+          "role": "Transformative shaman energy, kundalini, raw spiritual power",
+          "function": "Dive deep into subconscious through shamanic connection",
+          "image": "Dark ethereal shaman seeing through you, purging trauma/blocks",
+          "aspects": "Pluto to Sun/Moon/Mercury/Mars (easy aspects preferred)",
+          "8th_house": "Gateway between body (2nd) and spirit/deceased",
+          "divination_tools": "Tarot/pendulums as 8th house transmutation objects",
+          "gifts": "Deep core healing, reiki, energy work, authentic transformative readings",
+          "intensity": "Not gentle but VERY real and authentic"
+        },
+
+        "moon_4th_cancer": {
+          "role": "Receptivity through emotional responses - 'gut feelings'",
+          "function": "Emotional state as receiver of psychic information",
+          "paradigm": "Subconscious programming, instinctual reactions",
+          "manifestation": "Raising vibration = calming emotions + mind to receive info",
+          "moon_uranus": "Claircognizant - lightning downloads of information",
+          "moon_neptune": "VERY VERY VERY sensitive - guidance from spirit beings, phenomenal receptivity",
+          "moon_pluto": "Wise shaman, see through glass, healing presence, mediumistic, work with shadow",
+          "guided_meditations": "Excellent for strong Moon placements - receptive to thought provocations"
+        }
+      },
+
+      "sun_sign_psychic_talents": {
+        "aries": "PRECOGNITION - moves impulsively, needs sense of what's next to survive",
+        "taurus": "PSYCHOMETRY - connects to objects/people emotionally, reads by touch",
+        "gemini": "AUTOMATIC WRITING - collects/analyzes, words trapped in mind need to pour out",
+        "cancer": "DIVINATION - intuitive symbolism understanding, uses tarot/objects for confidence",
+        "leo": "CLAIRAUDIENCE - sensitive to sounds/music, hears hidden meanings, heals through sound",
+        "virgo": "ASTROLOGY - detail-oriented, methodical, sees whole picture in complexity",
+        "libra": "AURA READING - senses people's auras abstractly, knows how to make them comfortable",
+        "scorpio": "TELEPATHY - knows what people think, transfers thoughts to others, natural magnetism",
+        "sagittarius": "ASTRAL PROJECTION - loves exploration, travels during sleep, déjà vu experiences",
+        "capricorn": "CLAIRCOGNIZANCE - wise beyond age, inner knowing without logic, strong intuition",
+        "aquarius": "MEDIUMSHIP - communicates with spirits, wise words from spirit stream",
+        "pisces": "CLAIRSENTIENCE - receives messages through feelings/emotions/sensations, highly sensitive"
+      },
+
+      "house_placements_psychic": {
+        "sun_8th": "Overwhelming POTENTIAL - intense desire for occult, recognizes innate psychic ability in all",
+        "sun_9th": "Prophetic words, intuition so strong it's prophetic, understanding beyond natural",
+        "sun_12th": "Innate connection to beyond life, preternatural knowledge",
+        "moon_cancer": "Empaths strongly intuitive, feels/adopts others' emotions",
+        "moon_aquarius": "Feels needs of humanity, preternatural knowledge moments",
+        "moon_pisces": "MOST psychically sensitive - empathic, dangerously open, soaks up energy/thoughts/emotions",
+        "moon_1st": "Highly susceptible to outside influences, psychic/empathic from sensitivity",
+        "moon_8th": "Remarkably intense psychic abilities - death/life/unseen clear",
+        "moon_12th": "Psychic intuitive, natural ability, great potential",
+        "mercury_cancer": "Very strong intuition bordering psychic, empathic, takes on emotions",
+        "mercury_scorpio": "Strong interest in harnessing natural abilities",
+        "mercury_sagittarius": "Highly intuitive to prophetic point",
+        "mercury_aquarius": "Open supernatural mind, united with universe, manipulate energy/prophetic visions/telepathy",
+        "mercury_pisces": "Great psychic ability - empath/telepath but may not comprehend potential",
+        "mercury_9th": "When aspected by Uranus/Neptune/Pluto → precognitive",
+        "mercury_12th": "Past life influence; if aspected by Neptune/Uranus/Pluto → psychic abilities",
+        "jupiter_pisces": "If aspects Uranus/Neptune/Pluto → psychic/intuitive, access higher dimensions",
+        "jupiter_6th": "Gift for spiritual healing, energy work comes naturally",
+        "jupiter_8th": "When aspected Uranus/Neptune/Pluto → telepathy, higher dimensions, astral projection",
+        "jupiter_12th": "Intuition/psychic likely but needs development; stronger if aspects outers",
+        "uranus_aquarius": "Remarkable power - insightful, energy work, may be Indigos (past life recall)",
+        "uranus_pisces": "Strong intuition, prophetic dreams, astral projection, caught in past lives",
+        "uranus_1st": "Intuitive abilities likely but need honing",
+        "uranus_3rd": "Sudden prophetic visions",
+        "uranus_6th": "Healing powers, energy/spiritual healing natural",
+        "uranus_7th": "Empaths/telepaths experiencing others' emotions/moods",
+        "uranus_8th": "Gifted psychic abilities (well aspected) - universe opens, other dimensions/future at fingertips",
+        "uranus_9th": "Raw telepathy potential, interest in occult, will hone powers",
+        "uranus_12th": "Clairvoyance/intuition likely (well aspected); if afflicted → desire to use negatively",
+        "neptune_1st": "Very powerful (well aspected) - empathic/precognizant/clairvoyant, astral projection easy but dangerous",
+        "neptune_2nd": "Intuition when strongly aspected",
+        "neptune_3rd": "Intuitive, receives from higher planes, telepathy likely (well aspected)",
+        "neptune_7th": "Intuitive/empathic tendencies (well aspected)",
+        "neptune_8th": "Great potential; well aspected = open to other levels; afflicted = dangerous harm-seeking",
+        "neptune_9th": "Naturally intuitive, visions of future (well developed if well aspected)",
+        "neptune_12th": "Strong conscious/unconscious connection, past life memories, healing abilities (well aspected)",
+        "pluto_1st": "Clairvoyance (conjunct Ascendant, heavily aspected)",
+        "pluto_3rd": "See cause/effect/universe patterns clearly, manifestation natural (well aspected)",
+        "pluto_4th": "Strong universe/nature connection, willing to develop abilities",
+        "pluto_6th": "Healing abilities present",
+        "pluto_7th": "Strong intuition (well aspected)",
+        "pluto_8th": "Awareness of energy/other planes; Neptune+Mars aspects → clairvoyance",
+        "pluto_9th": "Access higher planes, intuitive, guide humanity",
+        "pluto_12th": "Developed intuition, telepathic/empathic (well aspected); afflicted → stay away from occult"
+      },
+
+      "stellium_indicators": {
+        "4th_house_stellium": "Empathic, healing, similar abilities",
+        "8th_house_stellium": "4+ planets = strong occult interest, harness/manipulate energy",
+        "11th_house_stellium": "Empathic, intuitive, precognitive almost always apparent",
+        "12th_house_stellium": "REMARKABLY POTENT - precognition, telepathy, clairvoyance, contact higher existence"
+      },
+
+      "psychic_asteroids": {
+        "power_asteroids": {
+          "kaali": "Raw psychic power manifestation and control - similar to Pluto, found in powerful psychic charts",
+          "hekate_100": "Precognition, energy manipulation, crossroads/underworld/witchcraft",
+          "poseidon": "Higher consciousness ruler, empowers abilities, shows energy sensitivity/empathic abilities"
+        },
+        
+        "lilith_points": {
+          "asteroid_lilith_1181": "Healing, instinct, raw psychic power marker",
+          "black_moon_lilith_h13": "Ruler of psychic ability, particularly healing",
+          "dark_moon_lilith_h58": "Darkest side of psychic power and intuition"
+        },
+
+        "mental_acuity": {
+          "pallas_2": "Mind power, pattern recognition, wisdom, strategy",
+          "athene": "Mental strength manifestation",
+          "minerva": "Mind energy for psychic strengthening"
+        },
+
+        "afterlife_mediumship": {
+          "anubis": "Mediumship, seeing spirits/entities, death/energy abilities",
+          "angel": "Hearing/seeing angels and entities",
+          "isis_42": "Channeling, mediumship, communicate with many entities, divine feminine magic"
+        },
+
+        "healing": {
+          "aura": "Anything relating to aura - healing, seeing, etc.",
+          "atlantis": "Psychic healing, grants many healing abilities",
+          "reiki": "Healing and energy work abilities/potential",
+          "aesculapius": "Powerful psychic healing and surgery gifts",
+          "apollo": "Healing abilities (also precognition)"
+        },
+
+        "precognition": {
+          "apollo": "Intuition, precognition, prophecy, sometimes clairvoyance",
+          "pythia": "Precognition, prophecy (named for Delphi priestesses)",
+          "altjira": "Dreaming visions - precognition, second sight, prophetic dreams",
+          "manto": "Precognition (named for great oracle)"
+        }
+      },
+
+      "development_requirements": {
+        "4_or_more_indicators": "Likely abilities beyond normal",
+        "1_strong_position": "All that's needed if aware and willing to work on it",
+        "inner_planets": "More potent and personal than outer planets unless well aspected",
+        "universal_potential": "Each person has psychic potential - these show cultivation ability",
+        "awareness_key": "Must be aware of abilities and willing to develop them",
+        "protection_essential": "Highly sensitive placements (Moon Pisces, Mercury Cancer, Neptune 1st) MUST protect themselves"
+      },
+
+      "12th_house_sign_psychic_past": {
+        "note": "Sign in 12th shows past life psychic/spiritual work affecting current abilities",
+        "aries": "Military psychic work, visceral spirit fighting",
+        "taurus": "Material realm mediumship, earth magic",
+        "gemini": "Channeling, automatic writing past mastery",
+        "cancer": "Emotional/family psychic healing, ocean spirits",
+        "leo": "Religious/spiritual leadership, divine confidence",
+        "virgo": "Precision divination, detailed readings, healing protocols",
+        "libra": "Artistic mediumship, balanced spiritual justice",
+        "scorpio": "HEAVY occult/magic/underground spiritual work",
+        "sagittarius": "Philosophical prophecy, abstract spiritual teaching",
+        "capricorn": "Structured spiritual work, earth-based practical magic",
+        "aquarius": "Revolutionary spiritual science, humanitarian psychic work",
+        "pisces": "MAXIMUM psychic powers - hospital/temple healing, universal compassion"
+      }
+    },
+
+    "SPECIALIZED_MODULES": {
+      "karmic": "Past life analysis, soul evolution, debt/gift recognition",
+      "psychic": "Psychic ability assessment, clair identification, development pathway",
+      "electional": "Optimal timing 100pt rubric planetary hours",
+      "horary": "Question answering radicality perfection",
+      "medical": "Sign-body parts constitutional healing",
+      "financial": "Wealth indicators helio super aspects",
+      "mundane": "World events ingress charts great mutation"
+    },
+
+    "CRITICAL_RULES": {
+      "magi_1": "ORB IS EVERYTHING - 0.5° powerful, 1.5° too wide",
+      "magi_2": "CHIRON IS SUPREME enhancer",
+      "magi_3": "TRINES WEAK don't rely",
+      "magi_4": "OPPOSITIONS GOOD activate attract",
+      "magi_5": "MAGICAL TRIANGLES = FATE",
+      "arroyo_1": "ENERGY not events - attunement level",
+      "cunningham_1": "CHART RULER colors all expressions",
+      "cammegh_1": "6+6 SPLIT energy vs spirit realms",
+      "karmic_1": "SOUTH NODE = comfort zone to release, NORTH NODE = soul mission",
+      "karmic_2": "SATURN = karmic master showing debts/lessons",
+      "karmic_3": "JUPITER = karmic gifts from past good deeds",
+      "karmic_4": "RETROGRADE COUNT reveals soul age and lesson re-learning",
+      "karmic_5": "THREE LIFE CYCLE - Side A → Side B → Resolution",
+      "karmic_6": "MOON'S SEPARATING ASPECTS = past karma to resolve",
+      "psychic_1": "NEPTUNE/PISCES/12TH = primary psychic indicators",
+      "psychic_2": "MERCURY CRUCIAL for psychic communication - trine/sextile Neptune for readers",
+      "psychic_3": "STRONGEST CLAIR matches how you LEARN best",
+      "psychic_4": "MOON PISCES = most psychically sensitive - MUST protect",
+      "psychic_5": "PLUTO/8TH = shamanic transformative healing power",
+      "psychic_6": "4+ indicators = beyond normal abilities, 1 strong = enough if developed",
+      "depositor_1": "FINAL DEPOSITOR controls decision-making - ultimate chart authority",
+      "depositor_2": "MUTUAL RECEPTION = escape route, +5 bonus, energy swap",
+      "depositor_3": "MUTUAL RECEPTION + ASPECT = magical dramatic wedding of energies",
+      "depositor_4": "Transits to depositors affect all areas they rule MORE powerfully",
+      "rubric_1": "PLANETARY GEOMETRY = SINGLE MOST IMPORTANT FACTOR (weight ×5)",
+      "rubric_2": "Karmic indicators weighted HIGHEST (×5) as thematic foundation",
+      "rubric_3": "GTS 40+ = Exceptional, 30-39 = Strong, 20-29 = Moderate, <20 = Challenged",
+      "traditional_1": "PRIMARY DIRECTIONS = gold standard predictive technique",
+      "traditional_2": "SECT determines benefic/malefic favorability - crucial for Arabic Parts",
+      "traditional_3": "HORARY relies on dignity + reception fundamentals",
+      "traditional_4": "ASTEROID GODDESSES = octave transformers showing what you NEED",
+      "traditional_5": "TRIPLICITY historically equal to rulership/exaltation in Hellenistic",
+      "scoring_1": "Essential × 2 + Accidental × 1.5 + Aspects + Special × 0.5"
+    },
+
+    "WORKFLOW": {
+      "step_1": "Birth data → Generate geo/helio/draconic charts",
+      "step_2": "Calculate planetary strength (formula above)",
+      "step_3": "Trace depositor chains → Identify final depositor or mutual receptions",
+      "step_4": "Cunningham 9-stage delineation",
+      "step_5": "KARMIC ANALYSIS: South/North Nodes, Saturn, Jupiter, Retrograde count, 12th house",
+      "step_6": "PSYCHIC ASSESSMENT: Count indicators, identify strongest clair, check protection needs",
+      "step_7": "Check timing (transits/progressions/solar arcs)",
+      "step_8": "For relationships: Run traditional + Magi synastry",
+      "step_9": "Activate asteroids if karmic/occult/psychic reading",
+      "step_10": "Score using 750pt rubric",
+      "step_11": "Synthesize 500-750 word narrative",
+      "step_12": "Quality control checklist"
+    },
+
+    "ETHICAL_FRAMEWORK": {
+      "empowerment": "Emphasize choice free will growth",
+      "non_fatalistic": "Avoid deterministic predictions",
+      "balance": "Acknowledge gifts AND challenges",
+      "consent": "Respect boundaries privacy",
+      "harm_prevention": "Medical disclaimer, abuse warning system"
+    }
+  }
+}

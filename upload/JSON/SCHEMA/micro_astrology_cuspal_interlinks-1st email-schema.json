@@ -1,0 +1,715 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"audit": {
+			"type": "object",
+			"properties": {
+				"calculated_at": {
+					"type": "string"
+				},
+				"calculation_notes": {
+					"type": "string"
+				},
+				"version_notes": {
+					"type": "string"
+				}
+			}
+		},
+		"calculation_context": {
+			"type": "object",
+			"properties": {
+				"ayanamsa_used": {
+					"type": "string"
+				},
+				"ayanamsa_value_degrees": {
+					"type": "number"
+				},
+				"ayanamsa_value_dms": {
+					"type": "string"
+				},
+				"ephemeris_source": {
+					"type": "string"
+				},
+				"house_system": {
+					"type": "string"
+				},
+				"zodiac_type": {
+					"type": "string"
+				}
+			}
+		},
+		"chart_metadata": {
+			"type": "object",
+			"properties": {
+				"ayanamsa_used": {
+					"type": "string"
+				},
+				"birth_date": {
+					"type": "string"
+				},
+				"birth_place": {
+					"type": "object",
+					"properties": {
+						"city": {
+							"type": "string"
+						},
+						"country": {
+							"type": "string"
+						},
+						"latitude": {
+							"type": "number"
+						},
+						"longitude": {
+							"type": "number"
+						},
+						"region": {
+							"type": "string"
+						}
+					}
+				},
+				"birth_time": {
+					"type": "string"
+				},
+				"birth_time_precision": {
+					"type": "string"
+				},
+				"calculation_basis": {
+					"type": "object",
+					"properties": {
+						"ephemeris_source": {
+							"type": "string"
+						},
+						"house_system": {
+							"type": "string"
+						},
+						"zodiac": {
+							"type": "string"
+						}
+					}
+				},
+				"native_id": {
+					"type": "string"
+				},
+				"native_name": {
+					"type": "string"
+				}
+			}
+		},
+		"created_for": {
+			"type": "string"
+		},
+		"cusp_data": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"cusp_id": {
+								"type": "string"
+							},
+							"cusp_role": {
+								"type": "object",
+								"properties": {
+									"auxiliary": {
+										"type": "boolean"
+									},
+									"primary": {
+										"type": "boolean"
+									},
+									"supporting": {
+										"type": "boolean"
+									}
+								}
+							},
+							"exact_longitude": {
+								"type": "number"
+							},
+							"house_number": {
+								"type": "integer"
+							},
+							"house_quality_score": {
+								"type": "object",
+								"properties": {
+									"favorable_weight": {
+										"type": "number"
+									},
+									"net_quality": {
+										"type": "number"
+									},
+									"neutral_weight": {
+										"type": "number"
+									},
+									"unfavorable_weight": {
+										"type": "number"
+									}
+								}
+							},
+							"interlink_matrix": {
+								"type": "object",
+								"properties": {
+									"commitment": {
+										"type": "array",
+										"items": {
+											"oneOf": [  ]
+										}
+									},
+									"final_result": {
+										"type": "array",
+										"items": {
+											"oneOf": [  ]
+										}
+									},
+									"involvement": {
+										"type": "array",
+										"items": {
+											"oneOf": [  ]
+										}
+									}
+								}
+							},
+							"longitude_precision": {
+								"type": "string"
+							},
+							"ruler_chain": {
+								"type": "object",
+								"properties": {
+									"sign_lord": {
+										"type": "object",
+										"properties": {
+											"house_significations": {
+												"type": "array",
+												"items": {
+													"oneOf": [  ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"strength_weight": {
+												"type": "number"
+											}
+										}
+									},
+									"star_lord": {
+										"type": "object",
+										"properties": {
+											"house_significations": {
+												"type": "array",
+												"items": {
+													"oneOf": [  ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"strength_weight": {
+												"type": "number"
+											}
+										}
+									},
+									"sub_lord": {
+										"type": "object",
+										"properties": {
+											"house_significations": {
+												"type": "array",
+												"items": {
+													"oneOf": [  ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"strength_weight": {
+												"type": "number"
+											}
+										}
+									},
+									"sub_sub_lord": {
+										"type": "object",
+										"properties": {
+											"house_significations": {
+												"type": "array",
+												"items": {
+													"oneOf": [  ]
+												}
+											},
+											"name": {
+												"type": "string"
+											},
+											"strength_weight": {
+												"type": "number"
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				]
+			}
+		},
+		"description": {
+			"type": "string"
+		},
+		"event_request": {
+			"type": "object",
+			"properties": {
+				"analysis_goal": {
+					"type": "string"
+				},
+				"event_domain": {
+					"type": "string"
+				},
+				"event_type": {
+					"type": "string"
+				},
+				"primary_cusps": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "integer" } ]
+					}
+				},
+				"supporting_cusps": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "integer" } ]
+					}
+				}
+			}
+		},
+		"event_templates": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"denial_patterns": {
+								"type": "array",
+								"items": {
+									"oneOf": [
+										{
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "integer" } ]
+											}
+										}
+									]
+								}
+							},
+							"event_type": {
+								"type": "string"
+							},
+							"notes": {
+								"type": "string"
+							},
+							"primary_cusps": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "integer" } ]
+								}
+							},
+							"required_house_patterns": {
+								"type": "array",
+								"items": {
+									"oneOf": [
+										{
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "integer" } ]
+											}
+										}
+									]
+								}
+							},
+							"rule_id": {
+								"type": "string"
+							},
+							"supporting_cusps": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "integer" } ]
+								}
+							}
+						}
+					}
+				]
+			}
+		},
+		"house_quality_model": {
+			"type": "object",
+			"properties": {
+				"favorable": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "integer" } ]
+					}
+				},
+				"multiplier_favorable": {
+					"type": "number"
+				},
+				"multiplier_neutral": {
+					"type": "number"
+				},
+				"multiplier_unfavorable": {
+					"type": "number"
+				},
+				"neutral": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "integer" } ]
+					}
+				},
+				"unfavorable": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "integer" } ]
+					}
+				}
+			}
+		},
+		"methodology": {
+			"type": "object",
+			"properties": {
+				"attribution": {
+					"type": "object",
+					"properties": {
+						"associated_with": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "string" } ]
+							}
+						},
+						"reference_model": {
+							"type": "string"
+						}
+					}
+				},
+				"core_principles": {
+					"type": "object",
+					"properties": {
+						"cusp_hierarchy": {
+							"type": "boolean"
+						},
+						"dasha_transit_convergence": {
+							"type": "boolean"
+						},
+						"micro_timing_precision": {
+							"type": "boolean"
+						},
+						"promise_before_timing": {
+							"type": "boolean"
+						},
+						"sub_sub_lord_decisive": {
+							"type": "boolean"
+						}
+					}
+				},
+				"hierarchy": {
+					"type": "array",
+					"items": {
+						"oneOf": [
+							{
+								"type": "object",
+								"properties": {
+									"function": {
+										"type": "string"
+									},
+									"key": {
+										"type": "string"
+									},
+									"level": {
+										"type": "integer"
+									},
+									"role": {
+										"type": "string"
+									}
+								}
+							}
+						]
+					}
+				},
+				"system_family": {
+					"type": "string"
+				},
+				"tradition_name": {
+					"type": "string"
+				}
+			}
+		},
+		"planetary_significators": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"house": {
+								"type": "integer"
+							},
+							"nakshatra": {
+								"type": "string"
+							},
+							"planet": {
+								"type": "string"
+							},
+							"sidereal_longitude": {
+								"type": "number"
+							},
+							"sign": {
+								"type": "string"
+							},
+							"star_lord": {
+								"type": "string"
+							},
+							"sub_lord": {
+								"type": "string"
+							},
+							"sub_sub_lord": {
+								"type": "string"
+							},
+							"tropical_longitude": {
+								"type": "number"
+							}
+						}
+					}
+				]
+			}
+		},
+		"prediction_output": {
+			"type": "object",
+			"properties": {
+				"contradicting_evidence": {
+					"type": "array"
+				},
+				"final_judgment": {
+					"type": "string"
+				},
+				"probability_score": {
+					"type": "number"
+				},
+				"result_type": {
+					"type": "string"
+				},
+				"summary": {
+					"type": "string"
+				},
+				"supporting_evidence": {
+					"type": "array"
+				}
+			}
+		},
+		"promise_analysis": {
+			"type": "object",
+			"properties": {
+				"ascendant_linkage": {
+					"type": "object",
+					"properties": {
+						"ascendant_sub_sub_lord": {
+							"type": "string"
+						},
+						"linked_houses": {
+							"type": "array"
+						},
+						"promise_status": {
+							"type": "string"
+						},
+						"promise_weight": {
+							"type": "number"
+						}
+					}
+				},
+				"event_promise": {
+					"type": "object",
+					"properties": {
+						"confidence": {
+							"type": "number"
+						},
+						"denial_factors": {
+							"type": "array"
+						},
+						"status": {
+							"type": "string"
+						},
+						"supporting_cusp_alignment": {
+							"type": "array"
+						}
+					}
+				},
+				"supporting_logic": {
+					"type": "object",
+					"properties": {
+						"missing_house_set": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "integer" } ]
+							}
+						},
+						"present_house_set": {
+							"type": "array"
+						},
+						"required_house_set": {
+							"type": "array",
+							"items": {
+								"oneOf": [ { "type": "integer" } ]
+							}
+						}
+					}
+				}
+			}
+		},
+		"schema_name": {
+			"type": "string"
+		},
+		"schema_type": {
+			"type": "string"
+		},
+		"schema_version": {
+			"type": "string"
+		},
+		"scoring_model": {
+			"type": "object",
+			"properties": {
+				"event_strength_formula": {
+					"type": "string"
+				},
+				"promise_thresholds": {
+					"type": "object",
+					"properties": {
+						"high": {
+							"type": "number"
+						},
+						"low": {
+							"type": "number"
+						},
+						"moderate": {
+							"type": "number"
+						}
+					}
+				},
+				"timing_thresholds": {
+					"type": "object",
+					"properties": {
+						"active": {
+							"type": "number"
+						},
+						"critical": {
+							"type": "number"
+						},
+						"weak": {
+							"type": "number"
+						}
+					}
+				},
+				"weights": {
+					"type": "object",
+					"properties": {
+						"star_lord": {
+							"type": "number"
+						},
+						"sub_lord": {
+							"type": "number"
+						},
+						"sub_sub_lord": {
+							"type": "number"
+						}
+					}
+				}
+			}
+		},
+		"special_rules": {
+			"type": "object",
+			"properties": {
+				"micro_timing": {
+					"type": "object",
+					"properties": {
+						"description": {
+							"type": "string"
+						},
+						"enabled": {
+							"type": "boolean"
+						}
+					}
+				},
+				"rahu_ketu_model": {
+					"type": "object",
+					"properties": {
+						"description": {
+							"type": "string"
+						},
+						"enabled": {
+							"type": "boolean"
+						}
+					}
+				},
+				"sex_determination": {
+					"type": "object",
+					"properties": {
+						"enabled": {
+							"type": "boolean"
+						}
+					}
+				}
+			}
+		},
+		"timing_model": {
+			"type": "object",
+			"properties": {
+				"luminary_triggers": {
+					"type": "object",
+					"properties": {
+						"exact_trigger_window": {
+							"type": "string"
+						},
+						"moon_trigger": {
+							"type": "boolean"
+						},
+						"sun_trigger": {
+							"type": "boolean"
+						}
+					}
+				},
+				"timing_result": {
+					"type": "object",
+					"properties": {
+						"confidence": {
+							"type": "number"
+						},
+						"status": {
+							"type": "string"
+						},
+						"window_description": {
+							"type": "string"
+						}
+					}
+				},
+				"transits": {
+					"type": "array"
+				},
+				"vimshottari": {
+					"type": "object",
+					"properties": {
+						"activation_status": {
+							"type": "string"
+						},
+						"antara": {
+							"type": "string"
+						},
+						"bhukti": {
+							"type": "string"
+						},
+						"mahadasha": {
+							"type": "string"
+						},
+						"pratyantara": {
+							"type": "string"
+						}
+					}
+				}
+			}
+		}
+	}
+}

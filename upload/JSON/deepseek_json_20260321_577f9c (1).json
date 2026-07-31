@@ -1,0 +1,134 @@
+{
+  "data_persistence": {
+    "purpose": "Store client birth charts, predictive calculations, and interpretation reports securely, respecting privacy and data protection regulations.",
+    "privacy_principles": [
+      "Data minimization – only store necessary personal information",
+      "Encryption at rest and in transit",
+      "Access controls – only authorized personnel can view client data",
+      "Anonymization for analysis/research",
+      "Compliance with GDPR, CCPA, or relevant local laws",
+      "Client consent for storage and usage"
+    ],
+    "storage_options": {
+      "database": {
+        "description": "Use a relational or document database for structured queries, scalability, and data integrity.",
+        "recommended": "PostgreSQL (with JSONB for flexible chart data) or MongoDB (for JSON‑native storage).",
+        "advantages": [
+          "Efficient querying by date, name, or other attributes",
+          "ACID transactions ensure consistency",
+          "Built‑in encryption and backup capabilities"
+        ]
+      },
+      "file_system": {
+        "description": "Store charts as JSON files, organized in directories, suitable for smaller deployments or when database is overkill.",
+        "recommended": "Hierarchical folders: /clients/{client_id}/chart.json, /clients/{client_id}/reports/...",
+        "advantages": [
+          "Simple, no database setup",
+          "Direct file access for manual review",
+          "Easily portable"
+        ],
+        "disadvantages": [
+          "No built‑in querying; requires custom indexing",
+          "Concurrent write safety must be handled",
+          "Backup and versioning are manual"
+        ]
+      }
+    },
+    "data_schema": {
+      "clients": {
+        "description": "Core client information, separate from chart data to allow anonymization.",
+        "fields": {
+          "client_id": {"type": "UUID", "required": true, "description": "Unique identifier, never reused"},
+          "name": {"type": "string", "optional": true, "encryption": "recommended"},
+          "email": {"type": "string", "optional": true, "encryption": "required"},
+          "phone": {"type": "string", "optional": true, "encryption": "optional"},
+          "birth_data": {
+            "date": {"type": "date", "required": true},
+            "time": {"type": "time", "required": true},
+            "timezone": {"type": "string", "required": true},
+            "latitude": {"type": "float", "required": true},
+            "longitude": {"type": "float", "required": true},
+            "location_name": {"type": "string", "optional": true}
+          },
+          "consents": {
+            "storage": {"type": "boolean", "required": true, "description": "Client agreed to store data"},
+            "research": {"type": "boolean", "description": "Allow anonymized use for research"},
+            "marketing": {"type": "boolean", "description": "Allow contact for promotions"}
+          },
+          "created_at": {"type": "timestamp", "required": true},
+          "updated_at": {"type": "timestamp", "required": true}
+        }
+      },
+      "charts": {
+        "description": "Calculated astrological data for a client, one per client (or multiple if they have several charts).",
+        "fields": {
+          "chart_id": {"type": "UUID", "required": true},
+          "client_id": {"type": "UUID", "required": true, "foreign_key": "clients.client_id"},
+          "chart_type": {"type": "string", "default": "natal", "enum": ["natal", "solar_return", "lunar_return", "progressed"]},
+          "reference_date": {"type": "date", "description": "Date for which the chart was calculated (for returns/progressions)"},
+          "data": {
+            "type": "JSON",
+            "description": "The full astrological data as per the framework (positions, houses, aspects, etc.)",
+            "structure_reference": "astrological_signs.signs_enriched and interpretation_framework"
+          },
+          "created_at": {"type": "timestamp", "required": true}
+        }
+      },
+      "reports": {
+        "description": "Generated interpretations and predictions for a client and a specific chart.",
+        "fields": {
+          "report_id": {"type": "UUID", "required": true},
+          "client_id": {"type": "UUID", "required": true},
+          "chart_id": {"type": "UUID", "required": true, "foreign_key": "charts.chart_id"},
+          "report_type": {"type": "string", "enum": ["natal_reading", "transit_forecast", "progression_analysis", "relationship_synastry", "custom"]},
+          "content": {
+            "type": "JSON",
+            "description": "Structured report data: sections, text, interpretations, predictions",
+            "fields": {
+              "summary": "string",
+              "sections": [{"title": "string", "content": "string"}],
+              "predictions": "object (as defined in earlier predictive expansions)"
+            }
+          },
+          "generated_at": {"type": "timestamp", "required": true},
+          "version": {"type": "string", "description": "Framework version used to generate report"}
+        }
+      },
+      "audit_log": {
+        "description": "Track access and modifications to client data for security and compliance.",
+        "fields": {
+          "log_id": {"type": "UUID", "required": true},
+          "user_id": {"type": "string", "description": "Who accessed the data (system or human)"},
+          "action": {"type": "string", "enum": ["create", "read", "update", "delete", "export"]},
+          "resource_type": {"type": "string", "enum": ["client", "chart", "report"]},
+          "resource_id": {"type": "UUID", "required": true},
+          "timestamp": {"type": "timestamp", "required": true},
+          "ip_address": {"type": "string", "optional": true},
+          "details": {"type": "JSON", "description": "Any additional context (e.g., changes made)"}
+        }
+      }
+    },
+    "security_recommendations": {
+      "encryption": {
+        "at_rest": "Use database/file system encryption (e.g., LUKS, AWS KMS, Azure Key Vault) to protect stored data. For sensitive fields (name, email), use column‑level encryption with application‑managed keys.",
+        "in_transit": "Always use TLS/SSL for API calls and database connections."
+      },
+      "access_control": {
+        "authentication": "Implement strong user authentication (OAuth2, JWT, etc.) for any interface accessing client data.",
+        "authorization": "Role‑based access: admin, astrologer, read‑only, etc. Limit access to only necessary data."
+      },
+      "data_retention": {
+        "policy": "Define retention periods (e.g., 7 years after last interaction). Automate deletion after expiry unless client consents to longer storage."
+      },
+      "anonymization": {
+        "for_analysis": "Remove personal identifiers (name, email, phone) and aggregate data for research purposes. Use hashed client_id that cannot be reversed."
+      }
+    },
+    "implementation_notes": {
+      "database_migrations": "Use migration tools (Alembic for PostgreSQL, Mongoose for MongoDB) to manage schema evolution.",
+      "backup": "Regular encrypted backups with off‑site storage.",
+      "api_design": "Provide RESTful endpoints for CRUD operations on clients, charts, and reports, with authentication middleware.",
+      "client_side": "If storing data locally (e.g., in a desktop app), use local encrypted storage (e.g., SQLCipher) and never store unencrypted sensitive data."
+    }
+  }
+}

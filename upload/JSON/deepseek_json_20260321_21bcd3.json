@@ -1,0 +1,409 @@
+{
+  "master_astrological_reference": {
+    "version": "8.0",
+    "description": "Universal machine‑readable reference consolidating multiple astrological traditions. Includes natal, relational, harmonic, timing, specialized, and esoteric chart types with detailed quantitative analysis methodologies and full report generation integration.",
+    "chart_types_encyclopedia": {
+      "version": "9.0",
+      "date": "January 2026",
+      "scope": "14+ Chart Types with Detailed Interpretive Frameworks, Quantitative Analysis, and Relationship Dynamics",
+      "categories": {
+        "natal_foundation": [
+          {
+            "name": "Natal Chart (Radix)",
+            "primary_function": "Core personality, psychological drives, karmic patterns, life purpose",
+            "calculation": "Birth date, time, location; geocentric; tropical zodiac; Placidus house system",
+            "quantitative_analysis": {
+              "total_power_formula": "Essential dignity + Accidental strength + Aspect support + Angular position",
+              "planetary_ranking": "Top 10 planets by total power establish primary signature",
+              "sign_strength": "Dominant signs and percentage distribution",
+              "house_emphasis": "Life areas with greatest energy concentration",
+              "aspect_character": "Overall harmony vs tension"
+            },
+            "key_interpretive_elements": [
+              { "element": "Sun", "meaning": "Core identity, conscious will", "metric": "Rank 1-3: Primary ego expression" },
+              { "element": "Moon", "meaning": "Emotional nature, instinctive responses", "metric": "Rank 1-3: Primary emotional signature" },
+              { "element": "Ascendant", "meaning": "Personality projection, life approach", "metric": "Rank 1-5: Primary persona" },
+              { "element": "Midheaven", "meaning": "Public role, career, reputation", "metric": "Rank 1-5: Public identity" }
+            ],
+            "role_in_system": "Foundation for all other charts; provides baseline personality, needs, and karmic patterns"
+          },
+          {
+            "name": "Persona Charts",
+            "primary_function": "Ego masks, shadow selves, hidden motivations, specific life area personalities",
+            "calculation": "Rotate natal chart by specific degrees (typically 30°) to create separate chart for each persona",
+            "persona_types": [
+              { "rotation": 30, "name": "Sun Persona", "focus": "Core identity expression" },
+              { "rotation": 30, "name": "Moon Persona", "focus": "Emotional patterns, needs" },
+              { "rotation": 30, "name": "Ascendant Persona", "focus": "Social presentation, first impressions" },
+              { "rotation": 30, "name": "Descendant Persona", "focus": "Partnership dynamics, attraction patterns" },
+              { "rotation": 30, "name": "MC Persona", "focus": "Professional path, public image" },
+              { "rotation": 30, "name": "IC Persona", "focus": "Family patterns, home, private self" },
+              { "rotation": 30, "name": "Vertex Persona", "focus": "Karmic meetings, synchronicity" },
+              { "rotation": 30, "name": "North Node Persona", "focus": "Evolutionary mandate, karmic purpose" }
+            ],
+            "quantitative_analysis": "Calculate total power for each persona; compare with natal to identify variations",
+            "role_in_system": "Reveals hidden facets of personality not apparent in natal chart; explains variations in behavior across contexts"
+          },
+          {
+            "name": "Draconic Chart",
+            "primary_function": "Soul‑level patterns, spiritual purpose, karmic intentions, esoteric identity",
+            "calculation": "Subtract lunar node degree from all natal planets; interpret as chart of soul's intention",
+            "quantitative_analysis": {
+              "soul_power_ranking": "Strongest planets in draconic perspective",
+              "spiritual_signature": "Soul's core drives vs personality drives",
+              "karmic_alignment": "Compare draconic to natal for soul‑personality integration"
+            },
+            "key_interpretive_elements": [
+              { "comparison": "Draconic Sun = Natal Sun", "meaning": "Soul and personality aligned", "interpretation": "Authentic self‑expression" },
+              { "comparison": "Draconic Sun ≠ Natal Sun", "meaning": "Soul and personality misaligned", "interpretation": "Growth area; integration needed" }
+            ]
+          },
+          {
+            "name": "Heliocentric Chart",
+            "primary_function": "Soul‑level patterns, karmic intentions, heliocentric super aspects, spiritual perspective",
+            "calculation": "Sun as center; all planetary positions from Sun's perspective",
+            "quantitative_analysis": "Heliocentric total power; super aspects; soul alignment",
+            "key_interpretive_elements": [
+              "Heliocentric conjunctions: Soul‑level agreements and karmic bonds",
+              "Heliocentric trines: Soul‑level harmony",
+              "Heliocentric squares: Soul‑level challenges",
+              "Heliocentric oppositions: Soul‑level polarities"
+            ]
+          }
+        ],
+        "relational_synastry": [
+          {
+            "name": "Synastry Chart",
+            "primary_function": "Interpersonal compatibilities, challenges, energetic exchanges",
+            "calculation": "Overlay two natal charts; compare planetary positions, aspects, house placements",
+            "quantitative_analysis": {
+              "aspect_power": {
+                "conjunction": { "angle": 0, "orb": 8, "power": 100 },
+                "trine": { "angle": 120, "orb": 8, "power": 85 },
+                "sextile": { "angle": 60, "orb": 4, "power": 70 },
+                "square": { "angle": 90, "orb": 8, "power": 75 },
+                "opposition": { "angle": 180, "orb": 8, "power": 80 }
+              },
+              "formula": "Synastry Aspect Power = Base Aspect Power × Orb Modifier × Planetary Importance"
+            },
+            "key_aspect_interpretations": [
+              { "aspect": "Sun‑Sun", "interpretation": "Identity resonance", "impact": "Core compatibility or conflict" },
+              { "aspect": "Venus‑Mars", "interpretation": "Sexual chemistry, desire", "impact": "Physical attraction, passion" },
+              { "aspect": "Moon‑Moon", "interpretation": "Emotional compatibility", "impact": "Instinctive understanding" }
+            ]
+          },
+          {
+            "name": "Composite Chart",
+            "primary_function": "Couple's combined identity, relationship entity, joint purpose",
+            "calculation": "Midpoint between each person's planets; interpret as chart of relationship entity",
+            "quantitative_analysis": "Composite total power; ranking of elements; aspect patterns",
+            "key_elements": [
+              { "element": "Composite Sun", "meaning": "Relationship's core identity" },
+              { "element": "Composite Moon", "meaning": "Relationship's emotional core" },
+              { "element": "Composite Venus", "meaning": "How couple expresses love" },
+              { "element": "Composite Mars", "meaning": "Sexual chemistry, conflict" },
+              { "element": "Composite Saturn", "meaning": "Long‑term challenges, growth" },
+              { "element": "Composite Nodes", "meaning": "Soul‑level purpose of relationship" }
+            ]
+          },
+          {
+            "name": "Davison Relationship Chart",
+            "primary_function": "Relationship's true birth moment, relational karma, couple's shared destiny",
+            "calculation": "Midpoint time and location between two births; chart for that moment and place",
+            "quantitative_analysis": "Treat as natal chart for relationship; total power; primary signature",
+            "key_elements": [
+              "Davison Ascendant: How relationship presents to world",
+              "Davison Sun: Relationship's core identity and purpose",
+              "Davison Nodes: Relationship's karmic purpose"
+            ]
+          }
+        ],
+        "harmonic_spiritual": [
+          {
+            "name": "Harmonic Charts",
+            "primary_function": "Spiritual resonance, karmic potentials, soul ties, latent abilities",
+            "calculation": "Multiply natal chart degrees by harmonic number; reduce to 0‑360°",
+            "harmonics": [
+              { "number": 2, "focus": "Relationship dynamics", "interpretation": "Partnership, duality" },
+              { "number": 3, "focus": "Creative expression", "interpretation": "Creativity, manifestation" },
+              { "number": 5, "focus": "Creativity, talent", "interpretation": "Artistic gifts, talents" },
+              { "number": 7, "focus": "Spiritual purpose", "interpretation": "Soul purpose, destiny" },
+              { "number": 9, "focus": "Completion, wholeness", "interpretation": "Spiritual completion" },
+              { "number": 12, "focus": "Transcendence", "interpretation": "Spiritual transcendence" }
+            ]
+          },
+          {
+            "name": "Coalescent Chart",
+            "primary_function": "Unified spiritual frequency, vibrational attunement, transformational power",
+            "calculation": "Combine harmonic and composite methodologies",
+            "interpretation": "Coalescent Sun: Couple's spiritual identity; Coalescent Nodes: Couple's spiritual evolution"
+          }
+        ],
+        "timing_progression": [
+          {
+            "name": "Solar Arc Directions",
+            "primary_function": "Timing developmental triggers, significant shifts, relationship lifecycle activations",
+            "calculation": "Arc of Sun's daily motion from birth to current date; apply same arc to all natal planets",
+            "strength_categories": [
+              { "orb": "±0°30'", "intensity": "Maximum", "manifestation": "Immediate" },
+              { "orb": "±1°", "intensity": "Building", "manifestation": "Anticipation phase" },
+              { "orb": "±1° (separating)", "intensity": "Diminishing", "manifestation": "Resolution phase" }
+            ],
+            "key_events": [
+              { "aspect": "Solar Arc Sun Conjunct Natal Venus", "timing": "1‑2 years", "interpretation": "Love, creativity activation" },
+              { "aspect": "Solar Arc Saturn Conjunct Natal Sun", "timing": "1‑2 years", "interpretation": "Maturity, responsibility phase" }
+            ]
+          },
+          {
+            "name": "Progressions (Individual & Composite)",
+            "primary_function": "Evolutionary emotional cycles, emotional maturity, growth phases",
+            "calculation": "Day‑for‑a‑year method; progressed planets for specific age",
+            "key_aspects": [
+              { "aspect": "Progressed Moon Aspects", "interpretation": "Emotional cycles", "phase": "Monthly emotional themes" },
+              { "aspect": "Progressed Sun Aspects", "interpretation": "Identity development", "phase": "Yearly identity themes" },
+              { "aspect": "Progressed Venus Aspects", "interpretation": "Relationship evolution", "phase": "Relationship growth phases" }
+            ],
+            "moon_cycle": "Completes cycle every ~28 years; marks emotional and psychological development phases"
+          },
+          {
+            "name": "Transits",
+            "primary_function": "Present external influences, event activation, current timing insights",
+            "calculation": "Current planetary positions compared to natal, progressed, and composite charts",
+            "strength_formula": "Transit Strength = Essential Dignity + Accidental Strength + Aspect Support + Timing Factor",
+            "timing_factors": [
+              { "factor": "Approaching Aspect", "effect": "Building energy", "modifier": "+1" },
+              { "factor": "Exact Aspect", "effect": "Peak manifestation", "modifier": "+2" },
+              { "factor": "Retrograde Transit", "effect": "Internal processing", "modifier": "-2" },
+              { "factor": "Stationary Transit", "effect": "Turning point", "modifier": "+2" }
+            ],
+            "duration_by_planet": [
+              { "planet": "Jupiter", "cycle": "12 years", "duration": "~1 year", "impact": "Very High" },
+              { "planet": "Saturn", "cycle": "29.5 years", "duration": "~2.5 years", "impact": "Very High" },
+              { "planet": "Uranus", "cycle": "84 years", "duration": "~7 years", "impact": "Extreme" },
+              { "planet": "Neptune", "cycle": "165 years", "duration": "~14 years", "impact": "Extreme" },
+              { "planet": "Pluto", "cycle": "248 years", "duration": "~20 years", "impact": "Extreme" }
+            ]
+          }
+        ],
+        "specialized_esoteric": [
+          {
+            "name": "Asteroid Charts",
+            "primary_function": "Soul attraction, healing, commitment, shadow dynamics, karmic bonds",
+            "calculation": "Positions of key asteroids (90+ objects); overlay with natal, synastry, or composite",
+            "key_asteroids": [
+              { "name": "Juno", "number": 3, "keywords": "Marriage, commitment", "meaning": "Spousal qualities, commitment needs" },
+              { "name": "Eros", "number": 433, "keywords": "Sexual desire, passion", "meaning": "Sexual chemistry, erotic connection" },
+              { "name": "Psyche", "number": 16, "keywords": "Soul, soulmate", "meaning": "Soul connection, soulmate indicator" },
+              { "name": "Karma", "number": 3811, "keywords": "Karmic connections", "meaning": "Past life bonds, karmic lessons" },
+              { "name": "Chiron", "number": 2060, "keywords": "Wounded healer", "meaning": "Healing capacity, wound dynamics" }
+            ]
+          },
+          {
+            "name": "Fixed Stars",
+            "primary_function": "Destiny signatures, archetypal imprinting, fated influences, karmic marking",
+            "calculation": "Identify conjunctions with natal planets (within 1‑2°)",
+            "key_stars": [
+              { "name": "Sirius", "constellation": "Canis Major", "keywords": "Brilliance, fame", "interpretation": "Destiny, fame, brilliance" },
+              { "name": "Aldebaran", "constellation": "Taurus", "keywords": "Power, authority", "interpretation": "Power, authority, leadership" },
+              { "name": "Regulus", "constellation": "Leo", "keywords": "Royalty, success", "interpretation": "Success, royalty, authority" },
+              { "name": "Spica", "constellation": "Virgo", "keywords": "Wisdom, virtue", "interpretation": "Wisdom, virtue, grace" },
+              { "name": "Antares", "constellation": "Scorpio", "keywords": "Transformation, war", "interpretation": "Transformation, intensity, conflict" }
+            ]
+          },
+          {
+            "name": "Antiscion (Antistacia) Charts",
+            "primary_function": "Hidden karmic or subconscious ties, magnetic attractions, shadow resonances",
+            "calculation": "Mirror point across 0° Aries/Libra axis; aspects between planets and their antiscions",
+            "interpretation": "Antiscion conjunctions = hidden karmic bonds, subconscious attractions"
+          },
+          {
+            "name": "Arabic Parts (Lots)",
+            "primary_function": "Karmic or thematic points, fate and karmic lessons, hidden dynamics",
+            "calculation": "Specific formulas (e.g., Part of Fortune = ASC + Moon - Sun)",
+            "key_parts": [
+              { "name": "Part of Fortune", "formula": "ASC + Moon - Sun", "meaning": "Life purpose, abundance" },
+              { "name": "Part of Spirit", "formula": "ASC + Sun - Moon", "meaning": "Will, conscious purpose" },
+              { "name": "Part of Eros", "formula": "ASC + Venus - Mars", "meaning": "Sexual desire, passion" },
+              { "name": "Part of Marriage", "formula": "ASC + Venus - Saturn", "meaning": "Marriage, commitment" }
+            ]
+          },
+          {
+            "name": "Parans",
+            "primary_function": "Planetary rising/setting synchrony, fate or destiny moments, location‑based timing",
+            "calculation": "Planetary rising and setting times for specific location; identify synchronies between planets",
+            "interpretation": "Marks fate or destiny moments linked to locations and timing"
+          }
+        ]
+      },
+      "integration_hierarchy": {
+        "level_1_foundation": ["Natal Chart", "Draconic Chart", "Heliocentric Chart"],
+        "level_2_persona": ["Persona Charts", "Asteroid Charts"],
+        "level_3_relational": ["Synastry Chart", "Composite Chart", "Davison Chart"],
+        "level_4_spiritual": ["Harmonic Charts", "Coalescent Chart"],
+        "level_5_timing": ["Solar Arc Directions", "Progressions", "Transits"],
+        "level_6_esoteric": ["Fixed Stars", "Antiscion Charts", "Arabic Parts", "Parans"],
+        "integration_workflow": [
+          "Step 1: Establish Foundation (natal, draconic, heliocentric)",
+          "Step 2: Explore Persona Layers (persona charts, asteroids)",
+          "Step 3: Analyze Relational Dynamics (synastry, composite, davison)",
+          "Step 4: Assess Spiritual Resonance (harmonic, coalescent)",
+          "Step 5: Determine Timing (solar arc, progressions, transits)",
+          "Step 6: Integrate Esoteric Dimensions (fixed stars, antiscion, parts, parans)",
+          "Step 7: Synthesize Comprehensive Interpretation"
+        ]
+      },
+      "quantitative_analysis_framework": {
+        "master_formula": "Total Power = Essential Dignity + Accidental Strength + Aspect Support + Angular Position + Harmonic Resonance",
+        "scoring": {
+          "essential_dignity": [
+            { "condition": "Domicile", "points": 10 },
+            { "condition": "Exaltation", "points": 8 },
+            { "condition": "Triplicity", "points": 5 },
+            { "condition": "Term", "points": 3 },
+            { "condition": "Face", "points": 1 },
+            { "condition": "Peregrine", "points": -5 },
+            { "condition": "Detriment", "points": -8 }
+          ],
+          "accidental_strength": [
+            { "condition": "Angular House", "points": 8 },
+            { "condition": "Succedent House", "points": 5 },
+            { "condition": "Cadent House", "points": 2 },
+            { "condition": "Direct Motion", "points": 3 },
+            { "condition": "Retrograde", "points": -2 },
+            { "condition": "Stationary", "points": 4 },
+            { "condition": "Combust", "points": -3 },
+            { "condition": "Cazimi", "points": 2 }
+          ],
+          "aspect_support": [
+            { "condition": "Conjunction to Benefic", "points": 4 },
+            { "condition": "Trine to Benefic", "points": 3 },
+            { "condition": "Sextile to Benefic", "points": 2 },
+            { "condition": "Square to Malefic", "points": -2 },
+            { "condition": "Opposition to Malefic", "points": -3 },
+            { "condition": "Conjunction to Malefic", "points": -4 }
+          ],
+          "angular_position": [
+            { "condition": "Conjunct Angle (±1°)", "points": 10 },
+            { "condition": "Conjunct Angle (±4°)", "points": 7 },
+            { "condition": "Conjunct Angle (±8°)", "points": 5 }
+          ],
+          "harmonic_resonance": [
+            { "condition": "Strong Harmonic", "points": 5 },
+            { "condition": "Moderate Harmonic", "points": 3 },
+            { "condition": "Weak Harmonic", "points": 1 }
+          ]
+        },
+        "strength_categories": {
+          "50‑60": { "category": "Dominant", "interpretation": "Primary signature; core life theme" },
+          "40‑49": { "category": "Strong", "interpretation": "Secondary signature; important influence" },
+          "30‑39": { "category": "Moderate", "interpretation": "Supporting influence; noticeable effects" },
+          "20‑29": { "category": "Weak", "interpretation": "Background influence; subtle effects" },
+          "10‑19": { "category": "Very Weak", "interpretation": "Minimal influence; rarely manifest" },
+          "0‑9": { "category": "Negligible", "interpretation": "Almost no influence; background only" },
+          "below 0": { "category": "Debilitated", "interpretation": "Challenged expression; growth area" }
+        }
+      }
+    },
+    "ai_report_generation": {
+      "architecture": {
+        "input": "Birth data, current date, optional relationship data, user preferences",
+        "pipeline": [
+          "Compute natal positions, houses, aspects, and all relevant chart types",
+          "Compute current transits, progressions, solar arc, returns, eclipses, Firdaria",
+          "Apply quantitative analysis (total power, strength categories) for each chart type",
+          "Apply delineation templates in hierarchical order (foundation → persona → relational → spiritual → timing → esoteric)",
+          "Combine into natural language using customizable templates",
+          "Add personalized advice and recommendations"
+        ]
+      },
+      "report_generation_integration": {
+        "sections": [
+          {
+            "section": "Introduction",
+            "templates": [
+              "Your birth chart is a snapshot of the sky at the moment you took your first breath. It reveals your soul’s purpose, your emotional nature, and the areas of life where you will find both challenge and reward.",
+              "This comprehensive analysis integrates [chart_count] chart types, providing unprecedented depth into your personality, relationships, timing, and spiritual journey."
+            ]
+          },
+          {
+            "section": "Natal Foundation",
+            "subsections": [
+              { "title": "Natal Chart (Radix)", "template": "Your [planet] in [sign] in the [house] house is [strength_category] with a total power of [total_power]. This indicates [interpretation]." },
+              { "title": "Draconic Soul Chart", "template": "Your draconic [planet] in [sign] reveals your soul’s intention. The alignment between draconic and natal [planet] shows [alignment_level] between soul and personality." },
+              { "title": "Heliocentric Perspective", "template": "From the Sun’s perspective, your heliocentric [aspect] indicates [spiritual_theme]." }
+            ]
+          },
+          {
+            "section": "Persona Layers",
+            "subsections": [
+              { "title": "Sun Persona", "template": "Your Sun Persona chart shows how you express your core identity in [life_area]. The primary signature is [dominant_planet] in [sign], indicating [interpretation]." },
+              { "title": "Descendant Persona", "template": "Your Descendant Persona reveals the archetype you project onto partners: [sign] with [planet] strong, suggesting you attract [qualities]." }
+            ]
+          },
+          {
+            "section": "Relational Dynamics",
+            "subsections": [
+              { "title": "Synastry", "template": "The synastry between you and [partner] shows [aspect] between your [planet] and their [planet], with an aspect power of [power]. This indicates [interpretation]." },
+              { "title": "Composite Chart", "template": "Your composite chart has a total power of [total_power]. The composite Sun in [sign] shows your relationship’s core identity is [theme]." },
+              { "title": "Davison Relationship Chart", "template": "The Davison chart, cast for the midpoint of your births, has its Ascendant in [sign]. This relationship was 'born' to express [quality] to the world." }
+            ]
+          },
+          {
+            "section": "Spiritual Resonance",
+            "subsections": [
+              { "title": "Harmonic Charts", "template": "Your [harmonic] harmonic chart emphasizes [theme]. Strong [planet] here indicates a [gift] from past lives." },
+              { "title": "Coalescent Chart", "template": "The coalescent chart of your union reveals a unified spiritual frequency focused on [theme]." }
+            ]
+          },
+          {
+            "section": "Timing & Activation",
+            "subsections": [
+              { "title": "Transits", "template": "Currently, transiting [planet] is [aspect] your natal [planet] with a transit strength of [strength]. This brings [theme] to the forefront from [start] to [end]." },
+              { "title": "Progressions", "template": "Your progressed [planet] is [aspect] your natal [planet], indicating a [psychological_shift] lasting approximately [duration]." },
+              { "title": "Solar Arc Directions", "template": "Your directed [planet] is [aspect] your natal [planet] at age [age], marking a major life turning point in [area]." }
+            ]
+          },
+          {
+            "section": "Esoteric Dimensions",
+            "subsections": [
+              { "title": "Fixed Stars", "template": "Your [planet] at [degree] is conjunct the fixed star [star], imprinting you with [star_quality]." },
+              { "title": "Arabic Parts", "template": "Your Part of Fortune at [degree] in [sign] [house] indicates that your life purpose unfolds through [theme]." },
+              { "title": "Antiscia", "template": "The antiscion of your [planet] falls on your [other_planet], revealing a subconscious bond that drives [behavior]." }
+            ]
+          },
+          {
+            "section": "Integrated Synthesis",
+            "template": "Across all chart layers, the dominant theme is [theme]. Your core identity (natal) is [quality], while your soul (draconic) seeks [purpose]. In relationships (composite), you are called to [relational_theme]. Currently, transits of [planets] are activating [areas], and your progressed Moon is [aspect], marking a [life_phase]."
+          }
+        ]
+      },
+      "personalization": {
+        "detail_level": ["basic", "intermediate", "advanced"],
+        "traditions": ["modern", "traditional", "esoteric", "vedic"],
+        "focus": ["general", "career", "relationships", "health", "spirituality", "timing"]
+      },
+      "example_output": {
+        "name": "Jimmy",
+        "date": "2026-01-28",
+        "sections": [
+          {
+            "title": "Natal Foundation",
+            "content": "Your Sun in Aries in the 7th house is Strong (42 points), indicating your core identity is expressed through partnerships. Your Moon in Sagittarius in the 3rd house is Moderate (32 points), giving you an emotionally expansive, truth‑seeking mind. The alignment between your draconic and natal Sun is close, suggesting your soul and personality are aligned in the area of self‑assertion. From the heliocentric perspective, your Mercury is conjunct Venus, revealing a soul‑level gift for poetic communication."
+          },
+          {
+            "title": "Relational Dynamics",
+            "content": "In synastry with your partner, your Sun conjunct their Venus has an aspect power of 100, indicating mutual admiration and strong attraction. The composite chart has a total power of 380, with composite Sun in Aries in the 7th house, showing your relationship's core identity is about pioneering new forms of partnership. The Davison chart Ascendant in Libra reveals this relationship was born to bring balance and beauty into the world."
+          },
+          {
+            "title": "Timing & Activation",
+            "content": "Currently, transiting Saturn is conjunct your natal Sun (transit strength 22), bringing a karmic reckoning in relationships. This will be most noticeable through 2026. Your progressed Moon is conjunct your natal Chiron (orb 0.5°), indicating a period of emotional healing around the wound of assertiveness in love. Your directed Ascendant is trine your natal Venus, suggesting new relationship opportunities around age 52."
+          },
+          {
+            "title": "Integrated Synthesis",
+            "content": "Across all chart layers, the dominant theme is the integration of self‑assertion with partnership. Your core identity (Aries Sun) is being refined through the crucible of relationships (7th house). Your soul (draconic) seeks to master balanced interdependence. Currently, Saturn's transit and your progressed Moon activation are forcing a healing crisis that, when resolved, will allow you to express your true self more authentically within your closest bonds."
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "metadata": { ... }, /* existing */
+  "core": { ... },    /* existing */
+  "asteroids": { ... }, /* existing */
+  "fixed_stars": { ... }, /* existing */
+  "sensitive_points": { ... }, /* existing */
+  "dignities": { ... }, /* existing */
+  "delineation_rules": { ... }, /* existing */
+  "weighting_systems": { ... }, /* existing */
+  "synthesis_protocols": { ... }, /* existing */
+  "synastry_framework": { ... }, /* existing */
+  "composite_framework": { ... }, /* existing */
+  "transit_framework": { ... }, /* existing */
+  "progression_framework": { ... }, /* existing */
+  "timing_methods": { ... }, /* existing */
+  "calculation_formulas": { ... }, /* existing */
+  "unicode_mapping": { ... }, /* existing */
+  "report_templates": { ... }, /* existing */
+  "ethical_guidelines": [ ... ], /* existing */
+  "case_studies": [ ... ], /* existing, will add more */
+
+  /* === NEW SECTIONS === */
+
+  "advanced_rulership": {
+    "dispositor_tree": {
+      "definition": "The chain of rulership where each planet is in the sign of another. The final dispositor is the planet that rules its own sign and has no further dispositor.",
+      "interpretation": "The final dispositor reveals the core motivation of the chart; all energies are channeled through it."
+    },
+    "mutual_reception": {
+      "definition": "Two planets in each other's signs (e.g., Venus in Scorpio, Mars in Libra).",
+      "interpretation": "The planets work together harmoniously, even if the aspect is challenging; mutual support strengthens both."
+    },
+    "exaltation_rulers": {
+      "Sun": { "exaltation": "Aries 19°", "fall": "Libra 19°" },
+      "Moon": { "exaltation": "Taurus 3°", "fall": "Scorpio 3°" },
+      "Mercury": { "exaltation": "Virgo 15°", "fall": "Pisces 15°" },
+      "Venus": { "exaltation": "Pisces 27°", "fall": "Virgo 27°" },
+      "Mars": { "exaltation": "Capricorn 28°", "fall": "Cancer 28°" },
+      "Jupiter": { "exaltation": "Cancer 15°", "fall": "Capricorn 15°" },
+      "Saturn": { "exaltation": "Libra 21°", "fall": "Aries 21°" }
+    }
+  },
+
+  "harmonic_charts": {
+    "definition": "Charts created by multiplying each planet's longitude by a harmonic number, revealing specific layers of destiny.",
+    "harmonics": [
+      { "harmonic": 4, "theme": "Foundations, home, security", "fate_role": "Karmic roots" },
+      { "harmonic": 5, "theme": "Creativity, children, romance", "fate_role": "Creative destiny" },
+      { "harmonic": 7, "theme": "Partnerships, marriage", "fate_role": "Fated relationships" },
+      { "harmonic": 8, "theme": "Death, transformation, shared resources", "fate_role": "Karmic transformation" },
+      { "harmonic": 9, "theme": "Higher purpose, spirituality", "fate_role": "Spiritual destiny" },
+      { "harmonic": 12, "theme": "Karma, past lives", "fate_role": "Past-life contracts" },
+      { "harmonic": 16, "theme": "Career, public life", "fate_role": "Public destiny" },
+      { "harmonic": 24, "theme": "Ancestral patterns", "fate_role": "Lineage fate" },
+      { "harmonic": 40, "theme": "Soul contracts", "fate_role": "Pre-incarnation agreements" },
+      { "harmonic": 144, "theme": "Soul purpose at duad level", "fate_role": "Micro-destiny" }
+    ]
+  },
+
+  "eclipse_saros_series": {
+    "definition": "Eclipses occur in families (Saros series) that repeat every 18 years 11 days, bringing related themes.",
+    "major_series": [
+      { "series": "Saros 1 North", "family": "Old", "keywords": ["ancient karma", "collective endings"] },
+      { "series": "Saros 1 South", "family": "Old", "keywords": ["ancestral healing", "deep release"] },
+      { "series": "Saros 2 North", "family": "Old", "keywords": ["spiritual awakening", "idealism"] },
+      { "series": "Saros 2 South", "family": "Old", "keywords": ["material collapse", "grounding"] },
+      { "series": "Saros 3 North", "family": "Modern", "keywords": ["revolution", "innovation"] },
+      { "series": "Saros 3 South", "family": "Modern", "keywords": ["rebellion", "sudden change"] },
+      { "series": "Saros 4 North", "family": "Modern", "keywords": ["community", "humanitarian"] },
+      { "series": "Saros 4 South", "family": "Modern", "keywords": ["collective responsibility", "authority"] }
+    ],
+    "interpretation": "When an eclipse hits a natal point, the Saros series indicates the nature of the fate event."
+  },
+
+  "decan_rulerships": {
+    "Aries": [
+      { "decan": 1, "range": "0-9°", "ruler": "Mars", "keywords": ["raw courage", "initiative"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Sun", "keywords": ["leadership", "charisma"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Jupiter", "keywords": ["adventurous", "philosophical"] }
+    ],
+    "Taurus": [
+      { "decan": 1, "range": "0-9°", "ruler": "Venus", "keywords": ["pure sensuality", "stability"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Mercury", "keywords": ["practical mind", "craftsmanship"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Saturn", "keywords": ["endurance", "builder"] }
+    ],
+    "Gemini": [
+      { "decan": 1, "range": "0-9°", "ruler": "Mercury", "keywords": ["quick-witted", "communicative"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Venus", "keywords": ["charming", "artistic"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Uranus", "keywords": ["inventive", "original"] }
+    ],
+    "Cancer": [
+      { "decan": 1, "range": "0-9°", "ruler": "Moon", "keywords": ["nurturing", "protective"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Pluto", "keywords": ["intense emotions", "shamanic"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Neptune", "keywords": ["compassionate", "psychic"] }
+    ],
+    "Leo": [
+      { "decan": 1, "range": "0-9°", "ruler": "Sun", "keywords": ["radiant", "confident"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Jupiter", "keywords": ["generous", "expansive"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Mars", "keywords": ["passionate", "dramatic"] }
+    ],
+    "Virgo": [
+      { "decan": 1, "range": "0-9°", "ruler": "Mercury", "keywords": ["analytical", "service"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Saturn", "keywords": ["disciplined", "master"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Venus", "keywords": ["refined", "healer"] }
+    ],
+    "Libra": [
+      { "decan": 1, "range": "0-9°", "ruler": "Venus", "keywords": ["diplomatic", "harmonious"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Uranus", "keywords": ["unconventional", "social justice"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Mercury", "keywords": ["charming", "intellectual"] }
+    ],
+    "Scorpio": [
+      { "decan": 1, "range": "0-9°", "ruler": "Pluto", "keywords": ["intense", "transformative"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Neptune", "keywords": ["psychic", "mysterious"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Moon", "keywords": ["emotional depth", "protective"] }
+    ],
+    "Sagittarius": [
+      { "decan": 1, "range": "0-9°", "ruler": "Jupiter", "keywords": ["optimistic", "adventurous"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Mars", "keywords": ["energetic", "crusading"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Sun", "keywords": ["inspirational", "sage"] }
+    ],
+    "Capricorn": [
+      { "decan": 1, "range": "0-9°", "ruler": "Saturn", "keywords": ["ambitious", "disciplined"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Venus", "keywords": ["status through art", "patron"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Mercury", "keywords": ["strategic", "organized"] }
+    ],
+    "Aquarius": [
+      { "decan": 1, "range": "0-9°", "ruler": "Uranus", "keywords": ["innovative", "humanitarian"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Mercury", "keywords": ["intellectual", "inventor"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Venus", "keywords": ["unconventional beauty", "social harmony"] }
+    ],
+    "Pisces": [
+      { "decan": 1, "range": "0-9°", "ruler": "Neptune", "keywords": ["compassionate", "mystic"] },
+      { "decan": 2, "range": "10-19°", "ruler": "Moon", "keywords": ["emotionally intuitive", "dreamer"] },
+      { "decan": 3, "range": "20-29°", "ruler": "Pluto", "keywords": ["profound transformation", "redeemer"] }
+    ]
+  },
+
+  "duad_meanings": {
+    "definition": "2.5° subdivisions of each sign, revealing the soul-level nuance.",
+    "examples": [
+      { "duad": "Aries-Aries", "keywords": ["pure pioneer", "unfiltered courage"] },
+      { "duad": "Aries-Taurus", "keywords": ["persistent pioneer", "slow action"] },
+      { "duad": "Taurus-Gemini", "keywords": ["skilled communicator", "expressive values"] },
+      { "duad": "Gemini-Scorpio", "keywords": ["intense inquiry", "strategic communication"] },
+      { "duad": "Cancer-Leo", "keywords": ["nurturing leader", "protective creativity"] },
+      { "duad": "Leo-Sagittarius", "keywords": ["philosophical king", "expansive expression"] },
+      { "duad": "Virgo-Pisces", "keywords": ["service through spirituality", "healing devotion"] },
+      { "duad": "Libra-Aquarius", "keywords": ["humanitarian diplomat", "social justice"] },
+      { "duad": "Scorpio-Capricorn", "keywords": ["ambitious transformer", "power structures"] },
+      { "duad": "Sagittarius-Aries", "keywords": ["pioneering philosopher", "bold truth-seeker"] },
+      { "duad": "Capricorn-Taurus", "keywords": ["grounded achiever", "lasting legacy"] },
+      { "duad": "Aquarius-Gemini", "keywords": ["innovative communicator", "intellectual rebel"] },
+      { "duad": "Pisces-Cancer", "keywords": ["empathetic mystic", "emotional transcendence"] }
+    ]
+  },
+
+  "astro_cartography": {
+    "definition": "Mapping of planetary lines on Earth where planets were angular at birth.",
+    "lines": [
+      { "line": "Sun line", "meaning": "Where you shine; identity and vitality enhanced" },
+      { "line": "Moon line", "meaning": "Where you feel emotionally at home" },
+      { "line": "Venus line", "meaning": "Where love and beauty flourish" },
+      { "line": "Mars line", "meaning": "Where you take action; potential conflict" },
+      { "line": "Jupiter line", "meaning": "Where luck and expansion occur" },
+      { "line": "Saturn line", "meaning": "Where you face challenges and build structure" },
+      { "line": "Uranus line", "meaning": "Where sudden changes and awakenings happen" },
+      { "line": "Neptune line", "meaning": "Where spiritual experiences and illusions are strong" },
+      { "line": "Pluto line", "meaning": "Where transformation and power dynamics are intense" }
+    ]
+  },
+
+  "case_studies": [
+    /* existing Jimmy Sutton case study */
+    {
+      "name": "Jimmy Sutton",
+      "birth_data": { ... },
+      "enriched_natal_data": { ... },
+      "full_report": { ... }
+    },
+    {
+      "name": "John F. Kennedy",
+      "birth_data": {
+        "date": "1917-05-29",
+        "time": "15:00",
+        "location": "Brookline, MA, USA"
+      },
+      "key_fate_indicators": "Vertex in 1st house conjunct Ascendant, square Pluto; fated identity of assassination and transformation."
+    },
+    {
+      "name": "Princess Diana",
+      "birth_data": {
+        "date": "1961-07-01",
+        "time": "19:45",
+        "location": "Sandringham, UK"
+      },
+      "key_fate_indicators": "Yod with apex Neptune; fated dissolution of self, global compassion, tragic death."
+    },
+    {
+      "name": "Martin Luther King Jr.",
+      "birth_data": {
+        "date": "1929-01-15",
+        "time": "12:00",
+        "location": "Atlanta, GA, USA"
+      },
+      "key_fate_indicators": "North Node in 10th house Leo; destiny of public leadership and self-expression for collective."
+    }
+  ]
+}

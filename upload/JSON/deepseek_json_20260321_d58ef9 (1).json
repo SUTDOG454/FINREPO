@@ -1,0 +1,346 @@
+{
+  "unified_astrological_framework": {
+    "metadata": {
+      "title": "Unified Astrology Compendium — Complete Deduplicated Master Reference",
+      "version": "13.0_FULLY_EXPANDED",
+      "created": "2026-03-21",
+      "integration_update": "Added part_19 (Financial Astrology) and part_20 (Vocational Astrology) with full deduplication against existing parts 1-18, 21-23",
+      "total_parts": 24,
+      "coverage_updated": {
+        "financial_astrology": "Natal wealth indicators, planetary wealth factors, financial timing, economic cycles, stock market indicators, wealth asteroids, wealth parts, remedies",
+        "vocational_astrology": "Primary vocational indicators, house combinations, planetary rulerships of professions, aspect patterns, synthesis method, career timing, satisfaction indicators, vocational asteroids"
+      }
+    },
+
+    "shared_schemas": {
+      "existing": true,
+      "financial_wealth_schema": {
+        "wealth_houses": {
+          "2nd": { "domain": "personal_finances", "description": "Earnings, values, possessions" },
+          "8th": { "domain": "shared_resources", "description": "Investments, inheritance, partner's money" },
+          "10th": { "domain": "career_earnings", "description": "Professional income, financial status" },
+          "11th": { "domain": "gains", "description": "Financial gains, network income" }
+        },
+        "planetary_wealth_factors": {
+          "Jupiter": { "positive": "expansion, abundance, luck", "negative": "extravagance, waste" },
+          "Venus": { "positive": "beauty, relationships, luxury", "negative": "overspending, loss through relationships" },
+          "Sun": { "positive": "leadership, authority, gold", "negative": "loss through ego, speculation" },
+          "Mercury": { "positive": "commerce, communication, trade", "negative": "fraud, poor communication" },
+          "Mars": { "positive": "action, competition, entrepreneurship", "negative": "conflict, impulse purchases" },
+          "Saturn": { "positive": "discipline, real estate, slow accumulation", "negative": "scarcity, restriction, delayed wealth" },
+          "Uranus": { "positive": "sudden wealth, technology, innovation", "negative": "sudden losses, instability" },
+          "Neptune": { "positive": "art, film, spirituality, imagination", "negative": "deception, fraud, confusion" },
+          "Pluto": { "positive": "transformation, inheritance, power", "negative": "debt, power struggles, taxes" }
+        },
+        "financial_aspects": {
+          "Jupiter-Venus": "Most fortunate financial combination",
+          "Jupiter-Sun": "Success through leadership and authority",
+          "Venus-Saturn": "Wealth through discipline; luxury after 30",
+          "Mercury-Jupiter": "Wealth through communication and commerce",
+          "Sun-Pluto": "Transformative wealth; rise from bankruptcy",
+          "Uranus-Jupiter": "Sudden unexpected wealth through innovation",
+          "Saturn-Pluto": "Wealth through crisis; generational wealth",
+          "Mars-Jupiter": "Wealth through action and entrepreneurial risk"
+        }
+      },
+      
+      "vocational_schema": {
+        "vocational_houses": {
+          "10th": { "domain": "career_reputation", "description": "Profession, public standing, achievements" },
+          "6th": { "domain": "work_service", "description": "Daily work, skills, work environment" },
+          "2nd": { "domain": "values_earnings", "description": "What is valued in work, earning capacity" }
+        },
+        "planetary_vocations": {
+          "Sun": ["Leadership", "Politics", "Entertainment", "Healing", "Gold/precious metals"],
+          "Moon": ["Nursing", "Childcare", "Hospitality", "Maritime", "Women's health"],
+          "Mercury": ["Writing", "Teaching", "Commerce", "Communications", "Technology", "Transportation"],
+          "Venus": ["Art", "Music", "Design", "Fashion", "Diplomacy", "Luxury goods"],
+          "Mars": ["Surgery", "Military", "Athletics", "Engineering", "Construction", "Emergency services"],
+          "Jupiter": ["Law", "Education", "Travel", "Publishing", "Religion", "Banking"],
+          "Saturn": ["Administration", "Real Estate", "Government", "Elder care", "Discipline professions"],
+          "Uranus": ["Technology", "Astrology", "Science", "Innovation", "Social reform", "Aviation"],
+          "Neptune": ["Art", "Music", "Film", "Spiritual work", "Healing arts", "Maritime"],
+          "Pluto": ["Psychology", "Research", "Investigation", "Finance", "Transformation work"],
+          "Chiron": ["Healing", "Teaching", "Counseling", "Alternative medicine", "Mentorship"]
+        },
+        "mc_sign_careers": {
+          "Aries": "Entrepreneur, military, surgeon, athlete, pioneer",
+          "Taurus": "Artist, musician, banker, chef, luxury goods, agriculture",
+          "Gemini": "Writer, teacher, journalist, communications, sales",
+          "Cancer": "Nurturing professions, hospitality, real estate, home-based work",
+          "Leo": "Performer, leader, manager, creative director, politics",
+          "Virgo": "Analyst, researcher, healthcare, editor, service work",
+          "Libra": "Diplomat, lawyer, designer, counselor, relationship work",
+          "Scorpio": "Researcher, psychologist, surgeon, detective, finance",
+          "Sagittarius": "Teacher, professor, travel industry, publishing, law",
+          "Capricorn": "Executive, administrator, government, real estate",
+          "Aquarius": "Technologist, scientist, astrologer, social reformer, inventor",
+          "Pisces": "Artist, musician, healer, spiritual teacher, filmmaker"
+        }
+      }
+    },
+
+    "part_19_financial_astrology": {
+      "description": "Analysis of wealth indicators, money-making potential, investment timing, and economic cycles",
+      "natal_wealth_indicators": {
+        "source": "shared_schemas.financial_wealth_schema.wealth_houses",
+        "analysis_method": "Examine 2nd, 8th, 10th, 11th houses and their rulers; identify planetary placements and aspects",
+        "wealth_potential_scale": {
+          "exceptional": "Jupiter/Venus in 2nd/8th/11th with strong aspects",
+          "strong": "Multiple planets in wealth houses, benefics aspecting wealth rulers",
+          "moderate": "Mixed indicators, potential for wealth through specific channels",
+          "challenged": "Saturn/Mars afflictions, empty wealth houses, malefic aspects to rulers",
+          "transformative": "Pluto/Scorpio emphasis; wealth through crisis and rebirth"
+        }
+      },
+      "planetary_wealth_factors": {
+        "source": "shared_schemas.financial_wealth_schema.planetary_wealth_factors",
+        "interpretation_method": "Assess each planet's condition, house placement, and aspects to determine its financial influence"
+      },
+      "financial_aspect_patterns": {
+        "source": "shared_schemas.financial_wealth_schema.financial_aspects",
+        "additional_patterns": {
+          "grand_trine_earth": "Natural financial talent; wealth through practical application",
+          "t_square_2_8_11": "Tension between earning, shared resources, and gains drives financial achievement"
+        }
+      },
+      "financial_timing": {
+        "jupiter_transits": {
+          "to_2nd": "Increased income, financial expansion",
+          "to_8th": "Investment growth, inheritance, partner's success",
+          "to_11th": "Gains through networks, unexpected windfalls",
+          "to_10th": "Career advancement, increased earning potential",
+          "return": "12-year financial cycle; major expansion period"
+        },
+        "saturn_transits": {
+          "to_2nd": "Financial discipline, restriction, lessons",
+          "to_8th": "Debt restructuring, financial responsibilities",
+          "return": "Financial restructuring, long-term planning"
+        },
+        "uranus_transits": {
+          "to_2nd": "Sudden income changes, unexpected gains/losses",
+          "to_8th": "Sudden investment opportunities, financial upheaval"
+        },
+        "pluto_transits": {
+          "to_2nd": "Transformation of values, financial death and rebirth",
+          "to_8th": "Deep financial transformation, debt elimination"
+        },
+        "neptune_transits": {
+          "to_2nd": "Confusion around finances, need for clarity",
+          "to_8th": "Financial illusions, need for transparency"
+        }
+      },
+      "economic_cycles": {
+        "jupiter_saturn_cycle": {
+          "period": "~20 years",
+          "significance": "Economic expansions and contractions; conjunctions mark new economic eras",
+          "phases": ["conjunction: new era", "square: tension", "opposition: peak", "return: completion"]
+        },
+        "saturn_pluto_cycle": {
+          "period": "~33-38 years",
+          "significance": "Major economic restructuring; depressions; debt crises; power shifts"
+        },
+        "uranus_pluto_cycle": {
+          "period": "~115-140 years",
+          "significance": "Technological revolutions that transform economies"
+        },
+        "stock_market_correlations": {
+          "jupiter_in_earth": "Bullish: real estate, agriculture, construction",
+          "jupiter_in_air": "Bullish: technology, communications, airlines",
+          "jupiter_in_fire": "Bullish: energy, metals, speculative markets",
+          "jupiter_in_water": "Bullish: commodities, oil, pharmaceuticals"
+        }
+      },
+      "wealth_asteroids": {
+        "astraea": "Honest wealth, justice in financial matters",
+        "fortuna": "Fortune, luck, unexpected gains",
+        "ceres": "Wealth through agriculture, food, nurturing industries",
+        "pallas": "Wealth through strategy, wisdom, law",
+        "juno": "Wealth through marriage, partnerships, contracts",
+        "vesta": "Wealth through service, dedication, sacred work"
+      },
+      "wealth_parts": {
+        "formulas": {
+          "part_of_fortune": "ASC + Moon - Sun (day) / ASC + Sun - Moon (night)",
+          "part_of_spirit": "ASC + Sun - Moon (day) / ASC + Moon - Sun (night)",
+          "part_of_inheritance": "ASC + 8th cusp - 2nd cusp",
+          "part_of_wealth": "ASC + 2nd cusp - 8th cusp",
+          "part_of_gain": "ASC + Jupiter - Sun"
+        },
+        "interpretation": "These Arabic Parts show specific financial potentials; activated by transits and progressions"
+      },
+      "remedies_for_financial_challenges": {
+        "saturn_afflictions": "Create structure, long-term planning, conservative investments, real estate focus",
+        "mars_afflictions": "Channel energy into productive action, avoid speculation, maintain insurance",
+        "uranus_afflictions": "Diversify, maintain liquid assets, avoid over-concentration",
+        "neptune_afflictions": "Require transparency, due diligence, avoid unclear partnerships",
+        "pluto_afflictions": "Understand power dynamics, avoid excessive leverage, transform relationship to money"
+      },
+      "electional_financial_timing": {
+        "starting_business": {
+          "ideal": "Moon waxing, Jupiter angular, Venus in 2nd/10th, Sun strong",
+          "avoid": "Moon void of course, Saturn square 10th, Mercury retrograde in 2nd"
+        },
+        "investing": {
+          "ideal": "Jupiter aspecting 2nd/8th/11th, Moon in Taurus/Cancer/Sagittarius, Venus strong",
+          "avoid": "Mars-Pluto aspects, Saturn transiting 8th, Mercury retrograde"
+        },
+        "signing_contracts": {
+          "ideal": "Mercury direct, Moon waxing, Jupiter aspecting Mercury, Mercury in air signs",
+          "avoid": "Mercury retrograde, Moon void of course, Mars-Saturn aspects"
+        },
+        "real_estate": {
+          "ideal": "4th house strong, Saturn aspecting 4th, Moon in Taurus/Capricorn, Venus in 4th",
+          "avoid": "Uranus afflicting 4th, Mercury retrograde in 4th, Mars square 4th"
+        }
+      }
+    },
+
+    "part_20_vocational_astrology": {
+      "description": "Analysis of career aptitudes, professional potentials, and life purpose",
+      "primary_vocational_indicators": {
+        "midheaven_mc": {
+          "description": "Career path, public reputation, professional identity",
+          "significance": "MC sign shows career style; planets conjunct MC show prominent themes",
+          "ruler": "MC ruler and its house show career energy channel"
+        },
+        "10th_house": {
+          "description": "Career, profession, public life, achievements",
+          "planets": "Planets in 10th show strong career influences"
+        },
+        "6th_house": {
+          "description": "Daily work, service, skills, work environment",
+          "planets": "Planets in 6th show work style and aptitude"
+        },
+        "2nd_house": {
+          "description": "Values, earning capacity, what is valued in work",
+          "planets": "Planets in 2nd show how money is earned"
+        },
+        "sun": "Purpose, identity, what one is meant to become",
+        "moon": "Work that nurtures, emotional needs in career",
+        "mercury": "Communication, commerce, teaching, writing",
+        "venus": "Art, beauty, relationships, diplomacy",
+        "mars": "Action, competition, surgery, entrepreneurship",
+        "jupiter": "Teaching, law, travel, publishing, expansion",
+        "saturn": "Structure, administration, real estate, discipline",
+        "uranus": "Technology, innovation, astrology, activism",
+        "neptune": "Art, music, film, spirituality, healing",
+        "pluto": "Transformation, research, psychology, finance",
+        "chiron": "Healing, teaching, mentorship, alternative medicine"
+      },
+      "vocational_house_combinations": {
+        "source": "shared_schemas.vocational_schema.mc_sign_careers",
+        "additional_combinations": {
+          "10th_house_ruler_in_6th": "Career in service, healthcare, or hands-on work",
+          "10th_house_ruler_in_9th": "Career in education, travel, law, publishing",
+          "10th_house_ruler_in_11th": "Career in technology, networks, social causes",
+          "10th_house_ruler_in_12th": "Career in healing, spirituality, institutions"
+        }
+      },
+      "planetary_rulerships_of_professions": {
+        "source": "shared_schemas.vocational_schema.planetary_vocations"
+      },
+      "aspect_patterns_in_vocation": {
+        "grand_trine": "Innate talent, natural flow, easy success in that element",
+        "t_square": "Career driven by tension; pressure creates expertise",
+        "grand_cross": "Multiple career paths; balancing diverse demands",
+        "stellium": "Concentration of energy; intense focus in that area",
+        "yod": "Fated career path; unusual or specific calling"
+      },
+      "vocational_synthesis_method": {
+        "step_1": "Identify MC sign, its ruler, and ruler's house placement",
+        "step_2": "Analyze planets in 10th, 6th, and 2nd houses",
+        "step_3": "Identify Sun sign and house – purpose the soul is working toward",
+        "step_4": "Assess most dignified planet – often indicates core talent",
+        "step_5": "Examine North Node sign and house – evolutionary career direction",
+        "step_6": "Synthesize all indicators into coherent professional profile",
+        "step_7": "Consider transits, progressions, returns for career timing",
+        "step_8": "Integrate Chiron for healing/teaching career potential"
+      },
+      "career_timing": {
+        "saturn_return_29": "Career foundation established; maturity in profession",
+        "jupiter_return_12_24_36": "Career expansion and opportunity cycles",
+        "uranus_opposition_42": "Mid-life career changes; authenticity in vocation",
+        "nodal_returns_18_37_56": "Career direction aligning with soul purpose",
+        "progressed_mc": "Major career shifts when progressed MC changes sign or aspects",
+        "solar_arc_mc": "Career milestones when directed MC aspects natal planets",
+        "transits_to_10th": {
+          "Saturn": "Career consolidation, restructuring",
+          "Uranus": "Career changes, breakthroughs",
+          "Jupiter": "Expansion, opportunities",
+          "Pluto": "Career transformation"
+        }
+      },
+      "career_satisfaction_indicators": {
+        "sun_well_aspected": "Purpose aligned with work",
+        "moon_well_aspected": "Emotional satisfaction in work",
+        "venus_well_aspected": "Enjoyment and beauty in work",
+        "jupiter_well_aspected": "Growth and meaning in work",
+        "saturn_well_aspected": "Structure and mastery in work",
+        "chiron_well_aspected": "Work that heals and teaches"
+      },
+      "career_challenge_indicators": {
+        "saturn_afflicting_10th": "Career delays, obstacles, authority issues",
+        "uranus_afflicting_10th": "Career instability, sudden changes",
+        "neptune_afflicting_10th": "Confusion, deception, unclear path",
+        "pluto_afflicting_10th": "Power struggles, career destruction and rebirth",
+        "mars_afflicting_10th": "Conflict with authority, career friction",
+        "empty_10th_house": "Career not primary focus; emerges through other houses"
+      },
+      "vocational_asteroids": {
+        "pallas": "Strategic professions, law, design, pattern recognition",
+        "ceres": "Nurturing professions, agriculture, food, caregiving",
+        "vesta": "Dedicated service, spiritual vocation, focused expertise",
+        "juno": "Contractual work, partnerships, counseling, HR",
+        "eros": "Passionate work, creative drive, sexual health professions",
+        "psyche": "Soul-based work, psychology, spiritual counseling",
+        "athena": "Wisdom professions, teaching, strategy"
+      },
+      "vocational_case_examples": {
+        "healer_teacher": "Chiron prominent, Virgo/Pisces emphasis, Jupiter in 9th, Mercury strong",
+        "artist_creative": "Venus and Neptune strong, 5th house emphasis, Leo/Pisces/Libra",
+        "entrepreneur": "Aries/Leo/Capricorn MC, Mars strong, Jupiter in 1st/10th",
+        "leader_executive": "Capricorn/Leo MC, Saturn/Sun strong, 10th house planets",
+        "scientist": "Uranus prominent, Aquarius/Sagittarius, Mercury strong, 9th/11th emphasis",
+        "writer": "Mercury prominent, Gemini/Virgo, 3rd/9th emphasis, Jupiter in 3rd/9th",
+        "counselor": "Libra/Scorpio/Pisces, Moon strong, 8th/12th emphasis, Venus strong",
+        "technologist": "Uranus prominent, Aquarius, 3rd/11th emphasis, Mercury strong",
+        "teacher": "Jupiter prominent, Sagittarius, 9th house emphasis, Mercury strong"
+      },
+      "integration_with_synthesis": {
+        "reference": "See part_21 Chart Synthesis for full integration methodology",
+        "vocational_synthesis_framework": "The vocational indicators should be synthesized with the nine-circuit model and alchemical stages from part_21"
+      }
+    },
+
+    "cross_reference_map": {
+      "updated": {
+        "shared_schemas.financial_wealth_schema": { "used_in": ["part_19"] },
+        "shared_schemas.vocational_schema": { "used_in": ["part_20"] },
+        "part_19": { "references": ["shared_schemas.financial_wealth_schema", "part_8_arabic_parts", "part_14_remediation", "part_22_predictive_techniques"] },
+        "part_20": { "references": ["shared_schemas.vocational_schema", "part_21_chart_synthesis", "part_22_predictive_techniques", "part_15_asteroids"] },
+        "part_21": { "references": ["part_20_vocational_astrology"] }
+      }
+    },
+
+    "integration_summary": {
+      "total_parts": 24,
+      "new_parts_in_version_13": ["part_19_financial_astrology", "part_20_vocational_astrology"],
+      "shared_schemas_total": 11,
+      "cross_references_total": 31,
+      "content_quality": {
+        "financial_astrology": "Complete with natal indicators, timing systems, economic cycles, and remedies",
+        "vocational_astrology": "Complete with synthesis method, case examples, and integration with part_21"
+      },
+      "deduplication_achieved": {
+        "house_meanings": "Cross-referenced to part_1 rather than duplicated",
+        "planetary_meanings": "Cross-referenced to part_1 celestial_bodies",
+        "arabic_parts": "Cross-referenced to part_8",
+        "asteroids": "Cross-referenced to part_15",
+        "timing_techniques": "Cross-referenced to part_22",
+        "remedies": "Cross-referenced to part_14",
+        "synthesis_methods": "Integrated with part_21"
+      }
+    }
+  }
+}

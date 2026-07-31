@@ -1,0 +1,130 @@
+{
+  "title": "Google Calendar Astrology Data 2025-2026",
+  "description": "Astrological events including ingresses, moon phases, void of course (VOC) periods, and planetary retrogrades.",
+  "schema_version": "1.0",
+  "data": {
+    "ingresses": {
+      "description": "When a planet moves into a new zodiac sign, marking a shift in energy and focus.",
+      "examples": [
+        {
+          "date": "2026-05-16",
+          "planet": "Jupiter",
+          "from_sign": "Aries",
+          "to_sign": "Taurus",
+          "interpretation": "Jupiter moves from pioneering Aries into stable Taurus, shifting focus towards financial growth, personal values, and building lasting security."
+        }
+      ],
+      "source": "https://www.astrologyjuno.com/planetary-ingress-2026-understanding-sign-changes/#section-1-track-planetary-movements"
+    },
+    "moon_phases": {
+      "description": "The lunar phases represent the cyclical relationship between the Sun and Moon, influencing emotional tides and energetic rhythms.",
+      "major_phases": [
+        {
+          "name": "New Moon",
+          "description": "A time for new beginnings, setting intentions, and planting seeds for the future."
+        },
+        {
+          "name": "First Quarter",
+          "description": "A phase of action, decision-making, and overcoming initial obstacles."
+        },
+        {
+          "name": "Full Moon",
+          "description": "A peak of illumination, a time for culmination, clarity, and emotional release."
+        },
+        {
+          "name": "Last Quarter",
+          "description": "A time for reflection, letting go of what no longer serves, and preparing for a new cycle."
+        }
+      ],
+      "source": "https://www.starzology.com/may-overarch/"
+    },
+    "void_of_course": {
+      "description": "A period when the Moon has made its last major aspect to another planet before leaving its current sign, considered a time when new ventures may lack traction.",
+      "2025_highlights": [
+        {
+          "date_start": "2025-06-23",
+          "time_start": "08:26",
+          "date_end": "2025-06-25",
+          "time_end": "03:45",
+          "duration_hours": 43.3,
+          "from_sign": "Gemini",
+          "to_sign": "Cancer",
+          "interpretation": "This is the longest VOC period of the year, ideal for deep reflection and review rather than initiating new actions."
+        },
+        {
+          "date_start": "2025-05-10",
+          "time_start": "06:18",
+          "date_end": "2025-05-10",
+          "time_end": "20:00",
+          "duration_hours": 14,
+          "from_sign": "Libra",
+          "to_sign": "Scorpio",
+          "interpretation": "A lengthy VOC period, perfect for introspection, reviewing relationships, and handling behind-the-scenes work."
+        },
+        {
+          "date_start": "2025-05-22",
+          "time_start": "16:07",
+          "date_end": "2025-05-22",
+          "time_end": "16:26",
+          "duration_hours": 0.3,
+          "from_sign": "Pisces",
+          "to_sign": "Aries",
+          "interpretation": "A very brief VOC window signaling a quick energetic shift, best for minor adjustments."
+        }
+      ],
+      "total_events_2025": 162,
+      "advice": "Generally best to avoid starting new projects or making major decisions during VOC; use the time for reflection, routine tasks, or wrapping up loose ends.",
+      "source": "https://authorityastrology.com/voc/2025"
+    },
+    "directions": {
+      "description": "Astrological progression methods used for forecasting future trends and developments.",
+      "methods": [
+        {
+          "name": "Secondary Progressions",
+          "formula": "a-day-for-a-year",
+          "description": "Each day after birth corresponds to one year of life, revealing cycles of inner maturity and personality development."
+        },
+        {
+          "name": "Solar Arc Directions",
+          "formula": "a-degree-for-a-year",
+          "description": "All planets are advanced by the same number of degrees as the Sun's secondary progression, offering symbolic insight into life's major turning points."
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Astrological_progression"
+    },
+    "retrogrades": {
+      "description": "Periods when a planet appears to move backward in the sky, traditionally associated with review, reflection, and delays.",
+      "planets": [
+        {
+          "name": "Mercury",
+          "2025_periods": [
+            { "start": "2025-03-14", "end": "2025-04-06", "interpretation": "A time for reviewing communication, travel plans, and technology. Avoid signing major contracts." },
+            { "start": "2025-07-17", "end": "2025-08-10", "interpretation": "Revisit past projects and double-check details. Expect potential miscommunications." },
+            { "start": "2025-11-09", "end": "2025-11-29", "interpretation": "A period for reflection and completing unfinished business. Be flexible with plans." }
+          ],
+          "2026_periods": [
+            { "start": "2026-02-26", "end": "2026-03-20", "interpretation": "Re-evaluate personal goals and communication styles. Avoid impulsive decisions." },
+            { "start": "2026-06-29", "end": "2026-07-23", "interpretation": "Review financial agreements and creative projects. Be patient with technology." },
+            { "start": "2026-10-24", "end": "2026-11-13", "interpretation": "Reflect on relationships and contractual obligations. Slow down and review details." }
+          ],
+          "source": "https://www.almanac.com/mercury-retrograde-dates-2025-and-2026"
+        },
+        {
+          "name": "Jupiter",
+          "2025-2026_period": { "start": "2025-11-11", "end": "2026-03-10", "interpretation": "An opportunity for internal growth, revisiting beliefs, and reassessing long-term goals." },
+          "source": "https://astropractice.com/astro-calendar"
+        },
+        {
+          "name": "Uranus",
+          "2025-2026_period": { "start": "2025-09-06", "end": "2026-02-08", "interpretation": "A time to reconsider personal freedoms, embrace change, and innovate from within." },
+          "source": "https://astropractice.com/astro-calendar"
+        },
+        {
+          "name": "Neptune",
+          "2025_period": { "start": "2025-07-04", "end": "2025-12-10", "interpretation": "A period for spiritual introspection, creative review, and releasing illusions." },
+          "source": "https://astropractice.com/astro-calendar"
+        }
+      ]
+    }
+  }
+}

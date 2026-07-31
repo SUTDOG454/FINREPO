@@ -1,0 +1,350 @@
+{
+  "unified_astrological_framework": {
+    "metadata": {
+      "title": "Unified Astrology Compendium — Complete Deduplicated Master Reference",
+      "version": "14.0_FULLY_EXPANDED",
+      "created": "2026-03-21",
+      "integration_update": "Added part_16 (Fixed Stars), part_17 (Astrological Psychology), part_18 (Medical Astrology) with full deduplication against existing parts",
+      "total_parts": 24,
+      "coverage_updated": {
+        "fixed_stars": "Royal Stars, Behenian Stars, 30+ major stars, interpretation guidelines, parans methodology",
+        "psychological_astrology": "Jungian framework, archetypal psychology, shadow work, individuation path, therapeutic applications, mythic interpretation",
+        "medical_astrology": "Planetary medical rulerships, sign medical rulerships, humoral theory, critical degrees, surgery timing, herbal correspondences, healing modalities"
+      }
+    },
+
+    "shared_schemas": {
+      "existing": true,
+      "medical_schema": {
+        "planetary_medical": {
+          "Sun": { "body": ["Heart", "Spine", "Right eye"], "systems": ["Circulatory"], "humor": "choleric", "herbs": ["Chamomile", "Rosemary", "St. John's Wort"] },
+          "Moon": { "body": ["Stomach", "Breasts", "Uterus", "Lymphatics"], "systems": ["Digestive", "Lymphatic"], "humor": "phlegmatic", "herbs": ["Jasmine", "Lavender", "Moonwort"] },
+          "Mercury": { "body": ["Nervous system", "Lungs", "Hands"], "systems": ["Nervous", "Respiratory"], "humor": "variable", "herbs": ["Lemon Balm", "Mint", "Dill"] },
+          "Venus": { "body": ["Kidneys", "Throat", "Skin", "Veins"], "systems": ["Renal", "Venous"], "humor": "sanguine", "herbs": ["Rose", "Damiana", "Yarrow"] },
+          "Mars": { "body": ["Muscles", "Blood", "Head", "Genitals"], "systems": ["Muscular", "Hematopoietic"], "humor": "choleric", "herbs": ["Nettle", "Ginger", "Garlic"] },
+          "Jupiter": { "body": ["Liver", "Thighs", "Arteries"], "systems": ["Hepatic", "Arterial"], "humor": "sanguine", "herbs": ["Sage", "Cinnamon", "Basil"] },
+          "Saturn": { "body": ["Bones", "Teeth", "Knees", "Skin"], "systems": ["Skeletal", "Integumentary"], "humor": "melancholic", "herbs": ["Comfrey", "Mullein", "Valerian"] },
+          "Uranus": { "body": ["Nervous system", "Spine", "Ankles"], "systems": ["Nervous", "Circulatory"], "humor": "erratic", "herbs": ["Burdock", "Echinacea"] },
+          "Neptune": { "body": ["Pineal gland", "Feet", "Lymphatics"], "systems": ["Endocrine", "Lymphatic"], "humor": "watery", "herbs": ["Frankincense", "Myrrh", "Lotus"] },
+          "Pluto": { "body": ["Reproductive system", "Cellular regeneration"], "systems": ["Reproductive", "Cellular"], "humor": "intense", "herbs": ["Yew", "Comfrey"] }
+        },
+        "sign_medical": {
+          "Aries": ["Head", "Face", "Brain"], "Taurus": ["Neck", "Throat", "Thyroid"], "Gemini": ["Lungs", "Arms", "Nerves"],
+          "Cancer": ["Stomach", "Breasts", "Uterus"], "Leo": ["Heart", "Spine", "Upper back"], "Virgo": ["Abdomen", "Intestines", "Pancreas"],
+          "Libra": ["Kidneys", "Lower back", "Skin"], "Scorpio": ["Reproductive organs", "Bladder", "Colon"],
+          "Sagittarius": ["Hips", "Thighs", "Liver"], "Capricorn": ["Knees", "Bones", "Teeth"],
+          "Aquarius": ["Ankles", "Calves", "Circulation"], "Pisces": ["Feet", "Lymphatics", "Pineal"]
+        },
+        "critical_degrees": {
+          "cardinal": [0, 13, 26], "fixed": [9, 21], "mutable": [4, 17], "anaretic": 29,
+          "malefic_degrees": {
+            "Aries": [19,23,24], "Taurus": [25,27], "Gemini": [2,4,27], "Cancer": [2,18,25],
+            "Leo": [18,23,25], "Virgo": [5,24,27], "Libra": [7,14,17], "Scorpio": [3,5,13],
+            "Sagittarius": [1,3,12], "Capricorn": [5,11,17], "Aquarius": [15,19,23], "Pisces": [3,7,19]
+          }
+        }
+      },
+      "psychological_schema": {
+        "planetary_archetypes": {
+          "Sun": "The Hero, the Sovereign, the Creative Self",
+          "Moon": "The Mother, the Child, the Soul",
+          "Mercury": "The Messenger, the Trickster, the Logos",
+          "Venus": "The Lover, the Artist, the Harmonizer",
+          "Mars": "The Warrior, the Hunter, the Procreator",
+          "Jupiter": "The King, the Teacher, the Explorer",
+          "Saturn": "The Elder, the Judge, the Architect",
+          "Uranus": "The Rebel, the Genius, the Liberator",
+          "Neptune": "The Mystic, the Poet, the Visionary",
+          "Pluto": "The Alchemist, the Destroyer, the Transformer",
+          "Chiron": "The Wounded Healer, the Mentor"
+        },
+        "sign_archetypes": {
+          "Aries": "The Warrior", "Taurus": "The Stabilizer", "Gemini": "The Messenger",
+          "Cancer": "The Nurturer", "Leo": "The Creator", "Virgo": "The Healer",
+          "Libra": "The Diplomat", "Scorpio": "The Alchemist", "Sagittarius": "The Seeker",
+          "Capricorn": "The Strategist", "Aquarius": "The Visionary", "Pisces": "The Mystic"
+        },
+        "psychological_structures": {
+          "Sun": "Ego complex – organizing principle of consciousness",
+          "Moon": "Personal unconscious – emotions, habits, instinctual patterns",
+          "Mercury": "Cognitive function – perception, processing, communication",
+          "Venus": "Value system – beauty, worth, relationship patterns",
+          "Mars": "Drive and aggression – assertion, desire, boundary-setting",
+          "Jupiter": "Personal myth – meaning, direction, belief system",
+          "Saturn": "Reality principle – structures, limits, responsibilities"
+        }
+      },
+      "fixed_star_schema": {
+        "royal_stars": {
+          "Aldebaran": { "position": "9°47' Gemini", "nature": "Mars-like", "keywords": ["Leadership", "Courage", "Integrity", "Fame"] },
+          "Regulus": { "position": "29°50' Leo", "nature": "Jupiter-Mars", "keywords": ["Royalty", "Power", "Magnanimity", "Leadership"] },
+          "Antares": { "position": "9°46' Sagittarius", "nature": "Mars-Jupiter", "keywords": ["Intensity", "Transformation", "Warrior", "Obsession"] },
+          "Fomalhaut": { "position": "3°52' Pisces", "nature": "Venus-Jupiter", "keywords": ["Spiritual genius", "Alchemy", "Transmutation", "Fame"] }
+        },
+        "behenian_stars": ["Algol", "Pleiades", "Sirius", "Procyon", "Castor", "Pollux", "Alkaid", "Spica", "Arcturus", "Alphecca", "Vega", "Deneb Algedi"],
+        "orb_guidelines": { "conjunction_planets": "1°", "conjunction_angles": "1-2°", "parans": "1° in right ascension" }
+      }
+    },
+
+    "part_16_fixed_stars": {
+      "description": "Fixed stars add mythic, fated, and archetypal dimensions to planets they conjunct",
+      "interpretation_method": "Primarily by conjunction (1-2° orb) to planets, angles, or sensitive points. Parans (Brady method) provide greater precision.",
+      "royal_stars": {
+        "source": "shared_schemas.fixed_star_schema.royal_stars",
+        "additional_detail": {
+          "Aldebaran": { "positive": "Honor, eloquence, popularity", "negative": "Disgrace, ruin, violence" },
+          "Regulus": { "positive": "Great success, authority", "negative": "Reversal, scandal, violence" },
+          "Antares": { "positive": "Courage, strategic brilliance", "negative": "Violence, obsession, catastrophe" },
+          "Fomalhaut": { "positive": "Spiritual insight, artistic genius", "negative": "False spirituality, addiction" }
+        }
+      },
+      "behenian_stars": {
+        "Algol": { "position": "26°10' Taurus", "nature": "Saturn-Jupiter", "keywords": ["Medusa's Head", "Violence", "Terror", "Transformation"], "caution": "Most malefic star" },
+        "Pleiades": { "position": "29°58' Taurus", "nature": "Moon-Mars", "keywords": ["Sisters", "Grief", "Vision", "Collective strength"] },
+        "Sirius": { "position": "14°05' Cancer", "nature": "Jupiter-Mars", "keywords": ["Dog Star", "Fame", "Success", "Ambition"], "note": "Most fortunate star" },
+        "Spica": { "position": "23°50' Libra", "nature": "Venus-Mars", "keywords": ["Ear of Wheat", "Success", "Talent", "Gifts"], "note": "Highly fortunate" },
+        "Arcturus": { "position": "24°14' Libra", "nature": "Jupiter-Mars", "keywords": ["Guardian", "Protection", "Justice", "Fame"] },
+        "Vega": { "position": "15°19' Capricorn", "nature": "Venus-Mercury", "keywords": ["Falling Eagle", "Artistic genius", "Fame", "Sudden rise/fall"] }
+      },
+      "additional_major_stars": {
+        "Capella": { "position": "21°51' Gemini", "keywords": ["Protection", "Honor", "Fame"] },
+        "Betelgeuse": { "position": "28°45' Gemini", "keywords": ["Strength", "Courage", "Violence"] },
+        "Rigel": { "position": "16°50' Gemini", "keywords": ["Teaching", "Art", "Skill", "Wealth"] },
+        "Mirach": { "position": "0°20' Aries", "keywords": ["Fortune", "Beauty", "Art"] }
+      },
+      "parans_methodology": {
+        "description": "Bernadette Brady's method uses stars rising, setting, culminating, or anti-culminating simultaneously with planets",
+        "types": {
+          "cosmical": "Star rises with planet",
+          "acronychal": "Star sets with planet",
+          "heliacal_rising": "Star rises just before sunrise",
+          "heliacal_setting": "Star sets just after sunset"
+        },
+        "synastry_use": "When one person's planet is paran with another person's star, relationship carries fated quality"
+      },
+      "interpretation_guidelines": {
+        "orb": "1° for planets, 1-2° for angles",
+        "nature_balance": "Malefic star + benefic planet may soften; benefic star + malefic planet may bring fortune through struggle",
+        "helical_significance": "Stars heliacally rising or setting at birth have special significance in Hellenistic/Vedic traditions"
+      }
+    },
+
+    "part_17_astrological_psychology": {
+      "description": "Integration of depth psychology, archetypal theory, and transpersonal frameworks with astrology",
+      "key_contributors": [
+        { "name": "Carl Jung", "contribution": "Archetypes, synchronicity, individuation, collective unconscious" },
+        { "name": "Liz Greene", "contribution": "Jungian astrology, Centre for Psychological Astrology" },
+        { "name": "James Hillman", "contribution": "Archetypal psychology; planets as 'gods'" },
+        { "name": "Richard Tarnas", "contribution": "Archetypal cosmology; planetary transits and cultural development" },
+        { "name": "Dane Rudhyar", "contribution": "Humanistic astrology; chart as seed of potential" },
+        { "name": "Stephen Arroyo", "contribution": "Transpersonal psychology; energy dynamics" }
+      ],
+      "archetypal_framework": {
+        "planet_archetypes": "shared_schemas.psychological_schema.planetary_archetypes",
+        "sign_archetypes": "shared_schemas.psychological_schema.sign_archetypes"
+      },
+      "psychological_structures": {
+        "source": "shared_schemas.psychological_schema.psychological_structures",
+        "shadow_manifestations": {
+          "Sun_shadow": ["Inflation", "narcissism", "self-doubt"],
+          "Moon_shadow": ["Emotional reactivity", "enmeshment", "disconnection"],
+          "Mercury_shadow": ["Deception", "intellectual arrogance", "confusion"],
+          "Venus_shadow": ["Vanity", "codependency", "self-worth issues"],
+          "Mars_shadow": ["Violence", "rage", "impotence"],
+          "Jupiter_shadow": ["Grandiosity", "dogmatism", "meaninglessness"],
+          "Saturn_shadow": ["Depression", "rigidity", "shame"]
+        }
+      },
+      "individuation_path": {
+        "nodal_journey": {
+          "south_node": "Inherited patterns, natural talents, comfort zone",
+          "north_node": "Evolutionary direction, growth edge, soul purpose",
+          "integration": "Conscious integration of both nodes leads to wholeness"
+        },
+        "developmental_markers": {
+          "Saturn_return_29": "First individuation marker; maturity and structure",
+          "Uranus_opposition_42": "Mid-life awakening; authenticity crisis",
+          "Chiron_return_50": "Integration of wound and gift",
+          "Neptune_square_41": "Spiritual deepening",
+          "Pluto_square_36": "Shadow confrontation"
+        }
+      },
+      "transits_as_development": {
+        "Saturn": "Crisis of structure; call to maturity; limitations that teach responsibility",
+        "Uranus": "Crisis of authenticity; call to individuation; disruption that frees",
+        "Neptune": "Crisis of meaning; call to surrender; dissolution that opens to spirit",
+        "Pluto": "Crisis of power; call to transform; death that precedes rebirth",
+        "Chiron": "Crisis of healing; call to integrate the wound; pain that becomes wisdom"
+      },
+      "therapeutic_applications": {
+        "chart_as_diagnostic": "Reveals core complexes, relational patterns, growth edges",
+        "transits_as_opportunities": "Indicates when psychological themes are active for conscious work",
+        "progressions_as_development": "Tracks psychological maturation across lifespan",
+        "aspect_patterns_as_complexes": "Reveals structure of psychological complexes"
+      },
+      "mythic_interpretation": {
+        "method": [
+          "Identify planetary archetypes involved",
+          "Recall mythological relationships between them",
+          "Apply mythic narrative to psychological landscape",
+          "Look for resolution in myth as integration guide"
+        ],
+        "example": "Venus square Mars – Aphrodite and Ares caught in net; tension between love and war; need to bring hidden desires into light; transformation through exposure"
+      },
+      "integrative_practice": {
+        "session_structure": [
+          "Opening: Establish client's current concerns",
+          "Chart exploration: Map of potential using archetypal framework",
+          "Synthesis: Identify core themes (individuation, wound/gift, creative impulse)",
+          "Timing: Current transits, progressions, profections",
+          "Closing: Narrative integrating insights; areas for conscious engagement"
+        ],
+        "ethical_guidelines": [
+          "Empowerment: Frame as potential, not fate; emphasize agency",
+          "Shadow with care: Address difficult patterns with compassion; never pathologize",
+          "Client as expert: Client is expert on own life; astrologer offers symbolic framework",
+          "Referral: Know when to refer to licensed therapist for clinical issues"
+        ]
+      }
+    },
+
+    "part_18_medical_astrology": {
+      "description": "Analysis of health, illness, and constitutional strengths using astrological principles",
+      "historical_roots": "Core component of ancient and medieval medicine; Hippocrates, Galen, Paracelsus integrated astrology; medieval physicians required astrological training",
+      "core_principle": "Body is microcosm reflecting macrocosm; planetary energies manifest as bodily systems, humors, and constitutional types",
+      "planetary_medical_rulerships": {
+        "source": "shared_schemas.medical_schema.planetary_medical",
+        "constitutional_summary": {
+          "Sun": "Hot, dry, choleric",
+          "Moon": "Cold, moist, phlegmatic",
+          "Mercury": "Variable, adaptable",
+          "Venus": "Cool, moist, sanguine",
+          "Mars": "Hot, dry, choleric",
+          "Jupiter": "Warm, moist, sanguine",
+          "Saturn": "Cold, dry, melancholic",
+          "Uranus": "Electric, erratic",
+          "Neptune": "Cold, moist, watery",
+          "Pluto": "Intense, transformative"
+        }
+      },
+      "sign_medical_rulerships": {
+        "source": "shared_schemas.medical_schema.sign_medical",
+        "constitutional_summary": {
+          "Aries": "Choleric, hot, dry",
+          "Taurus": "Phlegmatic, cold, moist",
+          "Gemini": "Variable, adaptable",
+          "Cancer": "Phlegmatic, cold, moist",
+          "Leo": "Choleric, hot, dry",
+          "Virgo": "Melancholic, cold, dry",
+          "Libra": "Sanguine, warm, moist",
+          "Scorpio": "Bilious, intense",
+          "Sagittarius": "Sanguine, warm, moist",
+          "Capricorn": "Melancholic, cold, dry",
+          "Aquarius": "Airy, variable",
+          "Pisces": "Phlegmatic, cold, moist"
+        }
+      },
+      "humoral_theory": {
+        "humors": [
+          { "name": "Sanguine", "element": "Air", "planets": ["Jupiter", "Venus"], "qualities": "Warm, moist", "excess": "Over-optimism, blood disorders", "healing": "Cooling, drying herbs" },
+          { "name": "Choleric", "element": "Fire", "planets": ["Mars", "Sun"], "qualities": "Hot, dry", "excess": "Anger, fever, inflammation", "healing": "Cooling, moistening herbs" },
+          { "name": "Phlegmatic", "element": "Water", "planets": ["Moon", "Venus"], "qualities": "Cold, moist", "excess": "Lethargy, fluid retention", "healing": "Warming, drying herbs" },
+          { "name": "Melancholic", "element": "Earth", "planets": ["Saturn"], "qualities": "Cold, dry", "excess": "Depression, constipation", "healing": "Warming, moistening herbs" }
+        ]
+      },
+      "health_indicators": {
+        "ascendant": "Physical constitution, vitality, resistance to illness",
+        "6th_house": "Illness, health challenges, daily health practices",
+        "8th_house": "Major illnesses, surgeries, transformation through crisis",
+        "12th_house": "Hospitalization, chronic hidden conditions, psychosomatic illness",
+        "ruler_of_ascendant": "Overall health indicator; sign/house/aspects show constitutional strengths/vulnerabilities",
+        "ruler_of_6th": "Primary health indicator; afflictions suggest specific health challenges"
+      },
+      "critical_degrees": {
+        "source": "shared_schemas.medical_schema.critical_degrees",
+        "interpretation": "Planets at critical degrees may indicate vulnerabilities or potential crises"
+      },
+      "surgery_timing": {
+        "general_rules": [
+          "Avoid surgery when Moon is in sign ruling the body part being operated on",
+          "Surgery best when Moon is waxing (for growth/healing) or waning (for removal)",
+          "Avoid surgery when Moon is void of course",
+          "Mars transits to relevant house/planet indicate risk of complications",
+          "Saturn transits indicate slow healing"
+        ],
+        "moon_in_signs_for_surgery": {
+          "Aries": "Avoid head surgery", "Taurus": "Avoid throat/neck", "Gemini": "Avoid lungs/arms",
+          "Cancer": "Avoid stomach/breast", "Leo": "Avoid heart/spine", "Virgo": "Avoid abdomen/intestines",
+          "Libra": "Avoid kidneys/lower back", "Scorpio": "Avoid reproductive/bladder",
+          "Sagittarius": "Avoid hips/thighs/liver", "Capricorn": "Avoid knees/bones/skin",
+          "Aquarius": "Avoid ankles/circulatory", "Pisces": "Avoid feet/lymphatic"
+        }
+      },
+      "herbal_planetary_correspondences": {
+        "source": "shared_schemas.medical_schema.planetary_medical",
+        "additional_herbs": {
+          "Sun": ["Saffron", "Marigold"], "Moon": ["White Lily", "Water Lily"], "Mercury": ["Caraway"],
+          "Venus": ["Lady's Mantle"], "Mars": ["Thistle"], "Jupiter": ["Dandelion"],
+          "Saturn": ["Horsetail"], "Uranus": ["Lobelia"], "Neptune": ["Kava Kava"], "Pluto": ["Cayenne"]
+        }
+      },
+      "medical_aspect_indicators": {
+        "Sun-Saturn": "Weak vitality, chronic conditions, heart issues",
+        "Sun-Mars": "Fever, inflammation, heart stress",
+        "Sun-Neptune": "Weak vitality, mysterious fatigue",
+        "Moon-Saturn": "Digestive issues, depression, menstrual problems",
+        "Moon-Mars": "Inflammation, menstrual issues, accidents",
+        "Moon-Neptune": "Psychosomatic conditions, water retention, addiction",
+        "Mercury-Saturn": "Nervous disorders, speech issues, lung conditions",
+        "Mercury-Uranus": "Nervous disorders, spasms",
+        "Venus-Saturn": "Venous issues, kidney stress, skin conditions",
+        "Mars-Saturn": "Injury, chronic inflammation",
+        "Mars-Pluto": "Surgery, violence to body, intense healing",
+        "Saturn-Pluto": "Life-threatening conditions, deep transformation through illness"
+      },
+      "healing_modalities_by_planet": {
+        "Sun": "Light therapy, sunbathing, gold elixirs",
+        "Moon": "Hydrotherapy, lunar rituals, dreamwork",
+        "Mercury": "Breathwork, cognitive therapy, herbal nervines",
+        "Venus": "Flower essences, beauty practices, lymphatic drainage",
+        "Mars": "Exercise, acupuncture, iron supplements",
+        "Jupiter": "Liver support, expansion practices, optimism",
+        "Saturn": "Structure, discipline, constitutional herbs, skeletal alignment",
+        "Uranus": "Acupuncture, electrical therapies, sudden breakthroughs",
+        "Neptune": "Music therapy, art therapy, homeopathy",
+        "Pluto": "Deep tissue work, psychotherapy, regenerative therapies"
+      }
+    },
+
+    "cross_reference_map": {
+      "updated": {
+        "shared_schemas.medical_schema": { "used_in": ["part_18"] },
+        "shared_schemas.psychological_schema": { "used_in": ["part_17"] },
+        "shared_schemas.fixed_star_schema": { "used_in": ["part_16"] },
+        "part_16": { "references": ["shared_schemas.fixed_star_schema", "part_1_angles", "part_4_uranian_points"] },
+        "part_17": { "references": ["shared_schemas.psychological_schema", "part_21_chart_synthesis", "part_22_predictive_techniques"] },
+        "part_18": { "references": ["shared_schemas.medical_schema", "part_1_celestial_bodies", "part_21_chart_synthesis"] }
+      }
+    },
+
+    "integration_summary": {
+      "total_parts": 24,
+      "new_parts_in_version_14": ["part_16_fixed_stars", "part_17_astrological_psychology", "part_18_medical_astrology"],
+      "shared_schemas_total": 14,
+      "cross_references_total": 34,
+      "content_quality": {
+        "fixed_stars": "Complete with Royal Stars, Behenian Stars, parans methodology, and interpretation guidelines",
+        "psychological_astrology": "Complete with Jungian framework, archetypal psychology, shadow work, individuation, therapeutic applications",
+        "medical_astrology": "Complete with planetary/sign rulerships, humoral theory, critical degrees, surgery timing, herbal correspondences"
+      },
+      "deduplication_achieved": {
+        "planetary_meanings": "Cross-referenced to part_1 rather than duplicated",
+        "house_meanings": "Cross-referenced to part_1",
+        "aspect_interpretations": "Cross-referenced to shared_schemas.aspect_definitions",
+        "timing_techniques": "Cross-referenced to part_22",
+        "remedial_practices": "Cross-referenced to part_14",
+        "chart_synthesis": "Integrated with part_21"
+      }
+    }
+  }
+}

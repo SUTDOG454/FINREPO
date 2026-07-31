@@ -1,0 +1,47 @@
+{
+  "astrological_profile": {
+    "metadata": {
+      "creation_date": "2025-01-17",
+      "last_updated": "2025-01-17",
+      "data_sources": [
+        "Astrodienst PDF: Declination Progressions D56 (2025-2085)",
+        "Astrodienst PDF: Solar Arc Directions D55 (2025-2055)",
+        "Astrodienst PDF: Natal Chart with Bernadette Brady Stars D2BR2",
+        "Client corrections and clarifications"
+      ],
+      "systems_used": {
+        "zodiac": "Tropical (primary)",
+        "house_system": "Placidus",
+        "aspect_set": "Major aspects with minor aspects included",
+        "progressions_method": "Secondary progressions with declination aspects",
+        "directions_method": "Solar Arc Directions (1° = 1 year)"
+      },
+      "sidereal_correction": {
+        "ayanamsa_name": "Khullar (Khullar-Kumar)",
+        "value_degrees": 23.503058,
+        "value_dms": "23°30'11\"",
+        "calculation_basis": "Quadratic formula for year 1974 + monthly/daily offset",
+        "formula_used": "A = -6.92416 + 16.90709*(year/1000) - 0.757371*(year/1000)^2; offset = (month-1 + day/30)*0.0011574074",
+        "epoch_date": "1974-04-10",
+        "purpose": "Convert tropical longitudes to sidereal for Cuspal Interlinks / Khullar methodology",
+        "conversion_rule": "Sidereal longitude = Tropical longitude - Ayanamsa (subtract 23°30'11\")"
+      },
+      "time_data": {
+        "birth_time_local": "7:02 PM (19:02)",
+        "birth_time_utc": "23:02",
+        "time_zone": "Eastern Daylight Time (UTC-4)",
+        "location": "Bellaire, Ohio, USA (80°45'W, 40°01'N)",
+        "sidereal_time": "6 hours 54 minutes 10 seconds",
+        "julian_day": 2442148.460240
+      },
+      "data_corrections_applied": [
+        "Moon corrected to Sagittarius (PDF showed Pisces)",
+        "Venus corrected to Pisces (PDF showed Aries)",
+        "Mars corrected to Gemini (PDF showed Cancer)",
+        "Saturn corrected to Gemini (PDF showed Cancer)",
+        "Nodal positions confirmed: North Node Sagittarius, South Node Gemini"
+      ]
+    },
+    ... (rest of the existing master JSON remains unchanged, including all planetary, house, aspect, progression, and heliacal star data) ...
+  }
+}

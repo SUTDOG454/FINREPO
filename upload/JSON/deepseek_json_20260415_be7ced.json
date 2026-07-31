@@ -1,0 +1,170 @@
+"part_26_micro_astrology_khullar_system": {
+  "overview": {
+    "description": "The Khullar system of Micro Astrology (also known as Cuspal Interlinks Theory) provides a deterministic method for predicting life events by analyzing a hierarchical chain of rulers: Star Lord → Sub Lord → Sub‑Sub Lord (SSL). The SSL is considered the ultimate ‘genetic code’ of a cusp or planet, carrying the final sanction for any event. The system is widely used in KP (Krishnamurti Paddhati) and advanced Indian sidereal astrology.",
+    "key_principle": "A planet or cusp does not act alone. It is evaluated through the lords of the nakshatra (star), sub‑division (sub), and sub‑sub‑division (sub‑sub) in which it is placed. Only when all three levels agree (involvement, commitment, sanction) does the predicted event manifest.",
+    "ayanamsa": "Khullar (a specific sidereal ayanamsa used in KP; the system can be adapted to other ayanamsas but consistency is critical).",
+    "calculation_engine": "Cuspal Interlinks Theory – each cusp's SSL is the primary significator. Planets are evaluated via their star, sub, and sub‑sub lords."
+  },
+  "core_definitions": {
+    "star_lord": "The ruler of the nakshatra (27 lunar mansions, 13°20′ each) in which a planet or cusp degree falls.",
+    "sub_lord": "The ruler of the sub‑division (1/9th of a nakshatra, approx. 1°28′53″) – also called the ‘sub‑lord’ in KP.",
+    "sub_sub_lord_ssl": "The ruler of the sub‑sub‑division (1/9th of a sub, approx. 0°09′52″). The finest level of division. The SSL is the final ‘genetic code’ of a point.",
+    "positional_status_ps": "A planet has Positional Status if it is NOT in the star of any other planet (i.e., its star lord is itself). Such a planet represents the houses it occupies and the houses it owns directly.",
+    "stellar_status": "If a planet is in the star of another planet, it primarily signifies the houses occupied and owned by its Star Lord. The planet itself acts as a ‘channel’ for the Star Lord's significations."
+  },
+  "interlink_formula_three_levels": {
+    "description": "For any event to manifest, three levels must align:",
+    "levels": [
+      {
+        "level": "Involvement (Star Level)",
+        "role": "Sets the stage. If the Star Lord signifies House A (e.g., 7th for marriage), then House A is ‘involved’.",
+        "example": "Star Lord of 7th cusp is Venus. Venus owns 2nd and 7th houses → marriage is possible."
+      },
+      {
+        "level": "Commitment (Sub Level)",
+        "role": "Decides the fate of the involvement. If the Sub Lord signifies a ‘favorable’ house (1, 5, 9, 11 for positive outcomes; 6, 8, 12 for negative), the event is ‘committed’.",
+        "example": "Sub Lord of 7th cusp is Mercury. Mercury owns 11th (gains) → commitment to a happy marriage."
+      },
+      {
+        "level": "Final Sanction (Sub‑Sub Level)",
+        "role": "The SSL must ‘agree’ with the Sub Lord. If the SSL signifies the same favorable houses (or at least does not negate them), the event manifests.",
+        "example": "SSL of 7th cusp is Jupiter, owning 5th and 9th (both favorable). Sanction granted → marriage occurs."
+      }
+    ],
+    "negation_rule": "If the SSL signifies a negation house (e.g., 12th for loss, 6th for disease, 10th for career negation in marriage matters), the event is denied even if Star and Sub lords are positive."
+  },
+  "domain_specific_calculation_rules": {
+    "longevity_health": {
+      "primary_cusp": 1,
+      "supporting_cusps": [3, 8],
+      "requirements": "SSL of 1st house must link to 1, 3, or 8 and must NOT link to 2, 7, or 12 (houses of death or disease).",
+      "example": "1st house SSL = Mars. Mars owns 3rd (courage) and 8th (transformation). No link to 2,7,12 → good health."
+    },
+    "financial_gain": {
+      "primary_cusp": 2,
+      "supporting_cusps": [6, 11],
+      "requirements": "SSL of 2nd must involve houses 2 or 7 (wealth or partnership) and commit to 11 (gains).",
+      "example": "2nd house SSL = Venus. Venus owns 2nd (wealth) and 11th (gains) → strong financial gain."
+    },
+    "professional_success": {
+      "primary_cusp": 10,
+      "supporting_cusps": [2, 6, 11],
+      "requirements": "SSL of 10th must NOT link to 5th (speculation) or 9th (negation of career). Must link to 2 (wealth), 6 (service), or 11 (gains).",
+      "example": "10th house SSL = Saturn. Saturn owns 6th (service) and 11th (gains). No link to 5 or 9 → stable career growth."
+    },
+    "marriage_partnership": {
+      "primary_cusp": 7,
+      "supporting_cusps": [2, 5, 11],
+      "requirements": "SSL of 7th must link to 2, 5, 7, or 11. Avoid links to 6 (divorce), 8 (widowhood), or 12 (separation).",
+      "example": "7th house SSL = Jupiter. Jupiter owns 5th (romance) and 11th (fulfillment) → happy marriage."
+    }
+  },
+  "triple_agency_of_nodes_rahu_ketu": {
+    "description": "Rahu and Ketu have three layers of signification, all of which must be evaluated in the interlink chain.",
+    "levels": [
+      {
+        "level": "Representing Planet",
+        "definition": "Rahu/Ketu represent the Lord of the sign they occupy.",
+        "example": "Rahu in Aries represents Mars."
+      },
+      {
+        "level": "Stellar Influence",
+        "definition": "They signify the houses of the Star Lord of the planet they represent.",
+        "example": "Rahu in Aries (Mars). Mars's star lord is Ketu? Actually, need a concrete example: If Rahu is in Aries, its star lord is the nakshatra lord of that degree – say Ashwini (Ketu). Then Rahu signifies Ketu's houses."
+      },
+      {
+        "level": "Direct Significance",
+        "definition": "They signify the houses they occupy and own (as shadowy entities). Rahu owns Aquarius? In some systems, Rahu co‑rules Aquarius with Saturn, Ketu co‑rules Scorpio with Mars.",
+        "example": "Rahu in 10th house signifies 10th house matters; if Rahu is considered co‑lord of Aquarius, it also signifies Aquarius's houses (11th)."
+      }
+    ],
+    "json_representation": "In the master dataset, each Node must contain an array of significations covering all three levels: 'representing_planet_houses', 'stellar_influence_houses', and 'direct_signification_houses'. The SSL of a Node is the SSL of its representing planet."
+  },
+  "discrepancy_resolution_rule": {
+    "description": "When a planet (or cusp) appears to signify both a favorable house and its negation house simultaneously (e.g., signifying 11th for gain and 10th for loss of gain), the SSL breaks the tie.",
+    "rule": "The SSL’s house linkages override the Star and Sub lord indications. If the SSL is stronger (i.e., has more connections to favorable houses), the favorable outcome is realized despite contradictory higher‑level significations.",
+    "example": "Star Lord signifies 11th (gain). Sub Lord signifies 10th (loss of gain). SSL signifies 11th (gain) → gain is realized. SSL signifies 10th (loss) → loss occurs."
+  },
+  "json_schema_for_planetary_synthesis": {
+    "description": "Each planet and cusp in the master dataset should follow this extended structure to capture the Khullar system’s three‑level interlinks.",
+    "schema": {
+      "planet": "string",
+      "longitude": "DD:MM:SS",
+      "sign_lord": "string",
+      "star_lord": "string",
+      "sub_lord": "string",
+      "sub_sub_lord": "string",
+      "positional_status": "boolean",
+      "house_significations": {
+        "involvement_stars": [1, 10],
+        "commitment_subs": [2, 11],
+        "final_sanction_ssl": [11]
+      },
+      "interpretation_summary": "Multi‑paragraph synthesis of the planet's role as a significator based on its SSL placement.",
+      "technical_metadata": {
+        "ayanamsa": "Khullar",
+        "calculation_engine": "Cuspal Interlinks Theory",
+        "precision_level": "Sub‑Sub‑Arc"
+      }
+    },
+    "example_entry": {
+      "planet": "Sun",
+      "longitude": "10°25'30\" Aries",
+      "sign_lord": "Mars",
+      "star_lord": "Ketu (Ashwini nakshatra)",
+      "sub_lord": "Venus",
+      "sub_sub_lord": "Mercury",
+      "positional_status": false,
+      "house_significations": {
+        "involvement_stars": [1, 10],
+        "commitment_subs": [2, 11],
+        "final_sanction_ssl": [11]
+      },
+      "interpretation_summary": "Sun in Ashwini nakshatra (Ketu) brings sudden changes in career. Sub lord Venus commits to financial gains (2,11). SSL Mercury finalizes communication‑based wealth. The native may earn through writing or consulting."
+    }
+  },
+  "cuspal_points_ssl_analysis": {
+    "description": "Each house cusp (especially the 1st, 2nd, 7th, 10th, and 11th) should be analyzed with the same SSL method.",
+    "schema": {
+      "cusp": "integer",
+      "degree": "DD:MM:SS",
+      "star_lord": "string",
+      "sub_lord": "string",
+      "sub_sub_lord": "string",
+      "ssl_promise": "string (e.g., 'Promise of high status due to SSL linking with 2nd and 11th houses.')",
+      "negation_factors": "string (e.g., 'Check links to 5th and 9th houses for career interruptions.')"
+    },
+    "example": {
+      "cusp": 10,
+      "degree": "15°30'00\" Leo",
+      "star_lord": "Mars (Magha nakshatra)",
+      "sub_lord": "Saturn",
+      "sub_sub_lord": "Jupiter",
+      "ssl_promise": "Jupiter as SSL links to 5th (creativity) and 9th (fortune) → high career success in creative or educational fields.",
+      "negation_factors": "If SSL had linked to 5th and 9th in a negative way (e.g., 5th as speculation loss), it would negate. Here it is positive."
+    }
+  },
+  "practical_application_steps": {
+    "step_1_calculate": "Cast the sidereal chart using Khullar ayanamsa (or any consistent KP ayanamsa).",
+    "step_2_identify_star": "For each planet and cusp, find the nakshatra (star) lord using a 27‑star table.",
+    "step_3_identify_sub": "Divide each nakshatra into 9 equal parts (subs). Determine the sub lord.",
+    "step_4_identify_ssl": "Divide each sub into 9 equal parts (sub‑subs). Determine the SSL.",
+    "step_5_evaluate_positional_status": "If a planet's star lord is itself, it has positional status; else it is stellar.",
+    "step_6_apply_domain_rules": "For a specific query (e.g., marriage), examine the 7th cusp's SSL and its linkages to the required houses (2,5,7,11).",
+    "step_7_resolve_conflicts": "If contradictory significations appear at different levels, let the SSL decide.",
+    "step_8_synthesize": "Build the JSON dataset with all three levels of signification for each point."
+  },
+  "relation_to_other_parts": {
+    "part_4_uranian_points": "The SSL method can be applied to the 8 hypothetical Uranian planets if their nakshatra positions are calculated.",
+    "part_16_fixed_stars": "Fixed stars can be treated as additional ‘planets’ and given SSL analysis if their degree is known.",
+    "part_22_advanced_predictive": "The SSL interlinks are a form of predictive timing: transits to the SSL or to the cusp's star/sub/SSL degrees activate events.",
+    "part_25_ancestral_family": "Family patterns can be identified by comparing SSL of the same cusp across generations (e.g., repeated SSL indicating karmic inheritance)."
+  },
+  "glossary_of_khullar_terms": {
+    "kp": "Krishnamurti Paddhati, the astrological system that introduced the sub‑sub lord.",
+    "ayanamsa_khullar": "A specific sidereal ayanamsa used by Prof. K.S. Krishnamurti (approx. 23°51′ difference from tropical).",
+    "nakshatra": "One of 27 lunar mansions, each 13°20′.",
+    "sub_sub_arc": "The smallest division used in KP, approximately 0°09′52″ (1/9 of a sub).",
+    "cusp_interlink": "The relationship between a cusp's SSL and the houses it signifies through ownership."
+  }
+}

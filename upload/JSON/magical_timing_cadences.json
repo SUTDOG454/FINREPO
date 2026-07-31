@@ -1,0 +1,137 @@
+{
+  "magical_timing_cadences": {
+    "metadata": {
+      "version": "1.0",
+      "methodology": "FateEngine-Magic-v1",
+      "scope": ["relationship", "natal", "event"]
+    },
+
+    "intentions": [
+      {
+        "id": "bonding_devotion",
+        "label": "Bonding & Devotion",
+        "description": "Strengthen emotional and romantic connection.",
+        "planetary_significators": ["Moon", "Venus", "Juno", "Ceres"]
+      },
+      {
+        "id": "healing_integration",
+        "label": "Healing & Integration",
+        "description": "Process wounds, integrate lessons, stabilize.",
+        "planetary_significators": ["Chiron", "Saturn", "Moon"]
+      },
+      {
+        "id": "transformation_shadow",
+        "label": "Transformation & Shadow Work",
+        "description": "Deep psychological work, rebirth, power shifts.",
+        "planetary_significators": ["Pluto", "Mars", "Saturn"]
+      },
+      {
+        "id": "communication_understanding",
+        "label": "Communication & Understanding",
+        "description": "Clarify, negotiate, and truly hear each other.",
+        "planetary_significators": ["Mercury", "Moon"]
+      }
+    ],
+
+    "cadence_rules": [
+      {
+        "intention_id": "bonding_devotion",
+        "rules": {
+          "planetary_days": ["Friday", "Monday"],
+          "planetary_hours": ["Venus", "Moon"],
+          "lunar_conditions": [
+            { "type": "sign", "values": ["Cancer", "Scorpio", "Pisces"] },
+            { "type": "house", "values": [4, 7, 8] }
+          ],
+          "transit_triggers": [
+            {
+              "transiting": ["Moon", "Venus"],
+              "targets": ["composite_Moon", "composite_Venus", "composite_Juno"],
+              "aspects": ["conjunction", "trine", "sextile"],
+              "max_orb_deg": 2
+            }
+          ]
+        }
+      },
+      {
+        "intention_id": "healing_integration",
+        "rules": {
+          "planetary_days": ["Saturday", "Wednesday"],
+          "planetary_hours": ["Saturn", "Mercury"],
+          "lunar_conditions": [
+            { "type": "sign", "values": ["Virgo", "Capricorn"] },
+            { "type": "house", "values": [6, 12] }
+          ],
+          "transit_triggers": [
+            {
+              "transiting": ["Chiron", "Saturn"],
+              "targets": ["composite_Moon", "composite_Venus", "composite_Chiron"],
+              "aspects": ["conjunction", "trine", "sextile", "opposition"],
+              "max_orb_deg": 2
+            }
+          ]
+        }
+      },
+      {
+        "intention_id": "transformation_shadow",
+        "rules": {
+          "planetary_days": ["Tuesday", "Saturday"],
+          "planetary_hours": ["Mars", "Saturn"],
+          "lunar_conditions": [
+            { "type": "sign", "values": ["Scorpio"] },
+            { "type": "house", "values": [8] }
+          ],
+          "transit_triggers": [
+            {
+              "transiting": ["Pluto"],
+              "targets": [
+                "composite_Sun",
+                "composite_Moon",
+                "composite_Venus",
+                "composite_Mars",
+                "composite_Nodes"
+              ],
+              "aspects": ["conjunction", "square", "opposition"],
+              "max_orb_deg": 2
+            }
+          ]
+        }
+      },
+      {
+        "intention_id": "communication_understanding",
+        "rules": {
+          "planetary_days": ["Wednesday"],
+          "planetary_hours": ["Mercury"],
+          "lunar_conditions": [
+            { "type": "sign", "values": ["Gemini", "Libra", "Aquarius"] },
+            { "type": "house", "values": [3, 9] }
+          ],
+          "transit_triggers": [
+            {
+              "transiting": ["Mercury"],
+              "targets": ["composite_Mercury", "composite_Sun", "composite_Moon"],
+              "aspects": ["conjunction", "trine", "sextile"],
+              "max_orb_deg": 2
+            }
+          ]
+        }
+      }
+    ],
+
+    "output_schema": {
+      "window": {
+        "start": "ISO8601 datetime",
+        "end": "ISO8601 datetime",
+        "intention_id": "string",
+        "tier": "1|2|3",
+        "score": "0-100",
+        "matched_factors": [
+          "planetary_day",
+          "planetary_hour",
+          "lunar_condition",
+          "transit_trigger"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+"anonymization_for_research": {
+  "description": "Process to create a research dataset that removes personal identifiers and uses irreversible hashed client IDs.",
+  "hash_algorithm": "SHA-256 with per‑system salt",
+  "fields_removed": ["name", "email", "phone", "exact_birth_time", "location_name"],
+  "fields_bucketed": {
+    "birth_date": "year only",
+    "birth_time": "time_of_day_bucket (dawn, morning, etc.)",
+    "coordinates": "country/region or none"
+  },
+  "retained_fields": [
+    "hashed_client_id (research_id)",
+    "birth_year",
+    "time_of_day_bucket",
+    "chart_data (astrological positions, houses, aspects)",
+    "consent_research"
+  ],
+  "aggregation_strategy": "Monthly batch job generates statistics (counts, averages, correlations) stored in separate aggregate tables."
+}

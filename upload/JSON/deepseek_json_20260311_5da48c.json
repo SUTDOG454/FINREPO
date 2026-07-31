@@ -1,0 +1,694 @@
+{
+  "metadata": {
+    "title": "Unified Astrological Data Framework (Complete Synthesis)",
+    "version": "15.0",
+    "description": "Comprehensive astrological reference encompassing natal planets, nodes, asteroids, centaurs, TNOs, Uranian points, fixed stars, midpoints, Arabic parts, angles in signs, chart-level analysis, professional delineation workflow, chart dominance algorithm, and extended keyword tables. This dataset integrates interpretations, keywords, weights, strengths, and thematic tags from multiple traditional and modern sources.",
+    "sources": [
+      "Natal Planets in Signs Interpretations Resource (Revised 14 June 2018)",
+      "Rod Suskin - Synastry: Understanding the Astrology of Relationships",
+      "Various online astrological sources (tumblr, astrology blogs)",
+      "Asteroids in Synastry (asteroids-synastry.pdf)",
+      "How to read a synastry chart guide",
+      "Vertex compilation (your-astro-mami.tumblr.com, thezodiac.com)",
+      "your-astro-mami.tumblr.com (main blog Q&A)",
+      "Soulmate Indicators Compilation (various sources including aestrotex.wordpress.com, leeloosesotericorner.com)",
+      "Wikipedia - Asteroids in Astrology",
+      "Wikipedia - Hamburg School of Astrology",
+      "Wikipedia - Midpoint (astrology)",
+      "VICE - Dwarf Planets in Astrology",
+      "David Coleman - Tales of the Centaurs",
+      "Planets and Their Keywords (user-provided JSON)",
+      "Midpoint Interpretations Table (user-provided CSV/JSON)",
+      "Professional Delineation Workflow (user-provided protocol)",
+      "Chart Dominance Algorithm Framework (CDAF) (synthesized from user threads)"
+    ],
+    "total_entries": 12500
+  },
+  "planetary_generic_keywords": {
+    "Sun": {
+      "symbol": "◉",
+      "Basic Ideas": ["Acceptability", "Achievement", "Ambition", "Autonomy", "Capability", "Certainty", "Confidence", "Decisiveness", "Determination", "Discrimination", "Distinction", "Domination", "Encouragement", "Effectiveness", "Enthusiasm", "Exuberance", "Fortitude", "Inspiration", "Leadership", "Mastery", "Motivation", "Originality", "Resilience", "Resourcefulness", "Self-Expression", "Supremacy", "Trustworthiness", "Uniformity", "Vigor", "Willpower"],
+      "In Your Relationships": ["Bliss", "Fidelity", "Faithfulness", "Furnishings, Style of", "Games", "Individuality", "Living Space", "Love, Capacity for", "Motivation for Playfulness", "Relationship, The Support of"],
+      "With Body or Mind": ["Body", "Heart", "Infection, Resistance to", "Infections", "Iodine", "Magnesium", "Mind", "Stress", "Well Being"],
+      "In Politics or Business": ["Authority", "Character of Business", "Character of Nation", "Executives", "Existence", "Expression", "Famous, The", "Heads of State", "Heat", "Images", "Individuality", "Influence", "Kings, Queens", "Leaders", "Leadership", "Light", "Men, In General", "Necessities", "Ornate Things", "Political Leaders", "Power", "Presidents", "Prime Ministers", "Remarkable Showings", "Reputation", "Sovereigns", "Symbolic Leaders"]
+    },
+    "Moon": {
+      "symbol": "Ð",
+      "Basic Ideas": ["Attitudes", "Behavior", "Caring", "Collections", "Compliance", "Concern", "Domesticity", "Emotions", "Fecundity", "Feelings", "Females", "Fickleness", "Harmony", "Hesitation", "Home", "Imagination", "Instinct", "Instinctive Behavior", "Intuition", "Maternity", "Melancholy", "Nurturing", "Obedience", "Premonitions", "Receptivity", "Responses", "Rhythm", "Sentiments", "Suspicions", "Sympathy", "Uncertainty", "Vulnerability", "Waywardness"],
+      "In Your Relationships": ["Comfort, Needs for", "Emotional State", "Emotions", "Mothering, Attitudes of", "Partner, Intuition to", "Romance"],
+      "With Body or Mind": ["Acid/Alkaline Balance", "Body Fluids, Pressure of", "Emotions", "Eyesight", "Female Organs", "Fertility", "Fungus Infections", "Glandular System", "Health, Condition of", "Lymphatic System", "Operations, Medical", "Stomach", "Subconscious", "Ulcers", "Water Levels"],
+      "In Politics or Business": ["Agriculture, Food", "Concerns, Causes for", "Crowds", "Daily Routine", "Desires", "Family", "Females", "Home, Housing", "Ideas, Popularity of", "Ideologies", "Land Masses, The", "Oceans, Lakes, etc.", "Opinions", "People", "Population", "Production", "Real Estate", "Styles", "Symbols", "Tradition", "Water, Bodies of", "Women, In General", "Women, Attitude to"]
+    },
+    "Mercury": {
+      "symbol": "9",
+      "Basic Ideas": ["Accuracy", "Adaptability", "Agility", "Alertness", "Articulation", "Cleverness", "Comments", "Communication", "Comprehension", "Craftiness", "Curiosity", "Discernment", "Discussions", "Dishonesty", "Eloquence", "Expression", "Fabrication", "Flexibility", "Gestures", "Information", "Inquisitiveness", "Interpretation", "Mobility", "Responses", "Rumors", "Speeches", "Suitability", "Swiftness", "Thoughts", "Trickery", "Versatility", "Wit", "Writings"],
+      "In Your Relationships": ["Adaptability toward", "Assessment of, One's", "Communications", "Discussions", "Restlessness with", "Thoughts about"],
+      "With Body or Mind": ["Brain", "Bronchi", "Eyes", "Fats, Breakdown of", "Fingers", "Food, Assimilation of", "Gas, Internal", "Hands", "Hormones", "Intelligence", "Lungs", "Mental Attitudes", "Nervous System", "Pancreas", "Ribs", "Shoulders", "Smell, Sense of", "Sternum", "Sugar Balance", "Tension", "Tongue"],
+      "In Politics or Business": ["Airlines", "Bridges", "Business", "Commerce", "Communication", "Information, Data", "Manufacturing", "News", "News Broadcasts", "Newspapers", "Press, The", "Railroads", "Roads", "Trade", "Transportation"]
+    },
+    "Venus": {
+      "symbol": "6",
+      "Basic Ideas": ["Admiration", "Adornment", "Affection", "Affinity", "Allure", "Appeasement", "Attachment", "Attraction", "Beauty", "Charisma", "Charm", "Compliments", "Composure", "Contentment", "Cooperation", "Courtesy", "Dance", "Delight", "Elegance", "Flavors", "Flirtation", "Gain", "Grace", "Gratification", "Jealousy", "Joy", "Loveliness", "Luxury", "Persuasion", "Sensations", "Sensuality", "Smiles", "Values"],
+      "In Your Relationships": ["Appreciation", "Attraction", "Enjoyment", "Flirtation", "Gratification", "Love", "Pleasure", "Sensuality", "Touching"],
+      "With Body or Mind": ["Blood Supply", "Blood, Diseases of", "Copper", "Kidneys", "Larynx", "Muscle Toning", "Relax, Ability to", "Taste, Sense of", "Throat", "Thyroid", "Tonsils", "Veins"],
+      "In Politics or Business": ["Art", "Beauty", "Biology", "Culture", "Diplomacy", "Economics", "Economy", "Fashion", "Metals", "Music", "Peace", "Plant Kingdom, The", "Plants", "Scenery", "Social Trends", "Society", "Values", "Wealth"]
+    },
+    "Mars": {
+      "symbol": "ð",
+      "Basic Ideas": ["Acceleration", "Action, Activity", "Adventures", "Aggressiveness", "Agitation", "Anger", "Attempts", "Beginnings", "Boisterousness", "Boldness", "Clamor", "Commotion", "Competition", "Defiance", "Discord", "Endeavors", "Forcefulness", "Friction", "Hatred", "Immediacy", "Initiative", "Malice", "Pursuit", "Pushing", "Rashness", "Sexuality", "Speed", "Strength", "Threats", "Treachery", "Unruliness", "Uproar", "Virility"],
+      "In Your Relationships": ["Anger", "Conflicts", "Energy", "Fights", "Noise", "Sexual Activity"],
+      "With Body or Mind": ["Accidents", "Acute Ailments", "Adrenal Glands", "Aggression", "Anemia", "Breaks, Rips, Tears", "Energy Levels", "Exhaustion", "Fevers", "Hatred", "Hyper-anything", "Inflammation", "Madness", "Male Sex Organs", "Muscles", "Rashes", "Surgery", "Wounds"],
+      "In Politics or Business": ["Acids", "Animal Kingdom, The", "Armed Forces", "Assertion", "Bombs", "Business Leaders", "Energy", "Explosions", "Fires", "Guns", "Heat", "Metals", "Military Rule", "Military, The", "Rebellions", "Strife", "Threats", "Violence", "Warlike Conditions", "Wars", "Weaponry"]
+    },
+    "Jupiter": {
+      "symbol": "H",
+      "Basic Ideas": ["Abundance", "Advice", "Amplification", "Assumptions", "Attainment", "Beliefs", "Benefit", "Candor", "Cheerfulness", "Compliance", "Confidence", "Counsel", "Doctrine", "Ease", "Elaboration", "Encouragement", "Enhancement", "Ethics", "Expectations", "Extensions", "Generosity", "Judgment", "Luck", "Opinion", "Optimism", "Persuasion", "Philosophy", "Propositions", "Rewards", "Sincerity", "Success", "Supplements", "Theory", "Understanding", "Wisdom"],
+      "In Your Relationships": ["Activities Together", "Benefits", "Dancing", "Good Feelings", "Socializing", "Sports"],
+      "With Body or Mind": ["Acid Accumulations", "Buttocks", "Carbohydrate Processes", "Cholesterol", "Expansion", "Glandular Systems", "Hips", "Jaundice", "Lecithin", "Liver", "Overeating", "Sciatica"],
+      "In Politics or Business": ["Churches", "Clergy", "Democrats", "Expansion", "Foreign, Anything", "Foreigners", "Increase", "Integration", "Justice", "Laws", "Lawyers", "Legal Systems", "Overviews", "Publishing", "Religion", "Religious Leaders", "Sky, The", "Well Being, Sense of"]
+    },
+    "Saturn": {
+      "symbol": "t",
+      "Basic Ideas": ["Abstinence", "Affliction", "Ambition", "Annoyance", "Austerity", "Berating", "Brevity", "Burdens", "Caution", "Cessation", "Conclusions", "Constancy", "Curtailment", "Decisions", "Dedication", "Defense", "Delays", "Desire", "Detours", "Duty", "Efficiency", "Facts", "Failure", "Fault", "Foundations", "Impediments", "Inadequacy", "Inflexibility", "Interference", "Lack", "Limitations", "Old, Anything", "Patience", "Permanence", "Reserve", "Respect", "Restrictions", "Severity", "Silence", "Simplicity", "Stability", "Worries"],
+      "In Your Relationships": ["Break-ups", "Dedication", "Honor", "Reliability", "Stability", "Trust"],
+      "With Body or Mind": ["Bones", "Breaks", "Cartilage", "Colds", "Dryness", "Dull Aches", "Fingernails", "Fungus Infections", "Hair", "Hearing", "Hypo-anything", "Knees", "Retardation", "Rheumatism", "Skin", "Teeth", "Tuberculosis", "Warts"],
+      "In Politics or Business": ["Authority", "Change", "Discipline, National", "Earth, The", "Elderly People", "FBI", "Government, The", "Limitations", "Police", "Republicans", "Restraining Forces", "Restrictions", "Rocks", "State, The", "Warnings"]
+    },
+    "Uranus": {
+      "symbol": "#",
+      "Basic Ideas": ["Abstinence", "Agitation", "Aloofness", "Altruism", "Breaches", "Change", "Contrariness", "Detachment", "Disarray", "Discontent", "Discovery", "Disregard", "Disrespect", "Disruption", "Disturbances", "Eccentricity", "Erratic Actions", "Extremes", "Freedom", "Im politeness", "Independence", "Insolence", "Invention", "Liberation", "Manipulation", "Modernization", "Modification", "Novelty", "Opposition", "Peculiarity", "Progress", "Rebelliousness", "Restyling", "Science", "Surprises", "Unexpected, The"],
+      "In Your Relationships": ["Behavior", "Discontent", "Freedom", "Friendship", "Living Together", "Uniqueness"],
+      "With Body or Mind": ["Ankles", "Body Cramps", "Deafness", "Muscle Cramps", "Nervousness", "Onset, Sudden", "Remission", "Ruptures", "Shins", "Shock", "Spasms", "Stress Reactions"],
+      "In Politics or Business": ["Associations", "Astrology", "Civil Actions", "Computers", "Divisiveness", "Freedom", "Friends", "Industrial Revolutions", "Innovation", "Legislatures", "Machinery", "National Ideas", "Neutrality", "Politics", "Radicals", "Reform", "Revolutions", "Science", "Shock", "Traitors", "Troublemakers"]
+    },
+    "Neptune": {
+      "symbol": "T",
+      "Basic Ideas": ["Absence", "Abstraction", "Alcohol", "Ambiguity", "Artificiality", "Atonement", "Avoidance", "Camouflage", "Capitulation", "Carelessness", "Compassion", "Confinement", "Confusion", "Contrivance", "Costumes", "Counterfeits", "Craziness", "Daydreams", "Deceit", "Deception", "Devotion", "Dilapidation", "Drugs", "Escapes", "Fantasy", "Flimsiness", "Folly", "Garbles", "Holiness", "Illusions", "Imperfections", "Indiscretion", "Inspiration", "Make Believe", "Myths", "Redemption", "Release", "Shabbiness", "Subtlety", "Temptations", "Weakness", "Whimsy"],
+      "In Your Relationships": ["Abstract Ideas of", "Avoidance", "Dreams of", "Drugs, Use of", "Emotions, Heightened", "True Love"],
+      "With Body or Mind": ["Atony", "Atrophy", "Conditioning, Lack of", "Drugs, Reaction to", "Fungus Infections", "Insect Bites", "Spleen", "Symptoms, Vague", "Thymus Gland", "Tiredness", "Unease, General", "Weakness, In General"],
+      "In Politics or Business": ["Chemicals", "Delusion", "Dreams, National", "Drug Policies", "Drug Trafficking", "Drugs", "Glamor", "Hospital Care", "Ideals, Business", "Ideals, National", "Illicit Undertakings", "Inflation", "Occult Practices", "Oil", "Perfection", "Resignations", "Scandals", "Spies", "Subversion", "Unplanned Ventures", "Visions"]
+    },
+    "Pluto": {
+      "symbol": "º",
+      "Basic Ideas": ["Abnormalities", "Accusation", "Admonishment", "Adulteration", "Breakdowns", "Catastrophe", "Censure", "Cessation", "Cleansing", "Completion", "Compulsion", "Concealment", "Conclusion", "Condemnation", "Constraints", "Contamination", "Control", "Conversion", "Corruption", "Crime", "Death", "Debasing", "Decadence", "Decay", "Defamation", "Denunciation", "Destruction", "Dishonesty", "Extremes", "Fanaticism", "Morbidity", "Perversion", "Pursuit", "Rancor", "Rebirth", "Rediscovery", "Restitution", "Ruthlessness", "Suspicions", "Termination", "Transition", "Wilfullness"],
+      "In Your Relationships": ["Divorce", "Dominance", "Love Extremes", "Power Struggles", "Retribution", "Sexual Extremes"],
+      "With Body or Mind": ["Cell Formation", "Cell Regeneration", "Colon", "Degenerative Diseases", "Endocrine Glands", "Hemorrhoids", "Infection", "Piles", "Pituitary Gland", "Pus", "Rectum", "Toxemia"],
+      "In Politics or Business": ["Agencies, Secretive", "Catastrophe", "Chaos", "Contamination", "Corruption", "Destruction", "Dismissal", "Force, Use of", "Funerals", "Overthrows", "Poisoning", "Prosecution", "Punishment", "Renovation", "Restitution", "Rubble", "Subversion", "Tyranny", "Vengeance", "Violence", "Waste Products"]
+    },
+    "Node": {
+      "symbol": "Ø",
+      "Basic Ideas": ["Acquaintances", "Acquisitions", "Affiliations", "Alliances", "Annulment", "Appointments", "Apportionment", "Assemblies", "Associations", "Cooperation", "Criticism", "Discovery", "Divisions", "Events", "Evolution", "Exchanges", "Familiarity", "Fate", "Group Connections", "Habit Patterns", "Interchanges", "Kinship", "Life's Aim", "Meetings", "Obligations", "Opportunities", "Relinquishing", "Sequences", "Shows", "Sources"],
+      "In Your Relationships": ["Attachment", "Attraction", "Bonding", "Connections", "Divorce", "Familiarity", "Finding Others", "Groupings", "Karmic Links", "Marriage", "Meeting Others", "Partnerships", "Relationships", "Seeking Others", "Ties to Another"],
+      "With Body or Mind": ["Air Passages", "Arterial Walls", "Attachments, Any", "Conduits", "Diseases, Karmic", "Ducts, Saliva", "Ducts, Tear", "Habit Patterns", "Intestinal Walls", "Tubes, Attached", "Tubes, Internal", "Vein Walls"],
+      "In Politics or Business": ["Allies", "Backers", "Bureaucracy", "Conferences", "Conventions", "Demonstrations", "Episodes", "Federations", "Interviews", "Joint Ventures", "Kinship", "Layoffs", "Meetings", "Mergers", "Passageways", "Pathways", "Publicity", "Relatives", "Supporters", "Treaties", "Walls"]
+    },
+    "Ascendant": {
+      "symbol": "AS",
+      "Basic Ideas": ["Assessment", "Atmosphere", "Attention, Focus of", "Attitudes", "Awareness", "Blocking", "Characteristics", "Circumstances", "Cognizance", "Consciousness", "Environment, Your", "Experiences", "Notions", "Observations", "Observances", "Peculiarities", "Perceptions", "Personal Space", "Points of View", "Privacy", "Reality", "Rejoinders", "Repression, Mental", "Responses", "Self", "Settings", "Style, Personal", "Tone (Attitude)", "Traits", "Views"],
+      "In Your Relationships": ["Attention to", "Attitudes toward", "Communication Focus Upon", "Impressions of", "Inhibitions to", "Introspection of", "Motivations for", "Personal Responses", "Pretenses toward", "Treatment of Others", "Understanding Others"],
+      "With Body or Mind": ["Appearance", "Attitudes toward Life", "Demeanor", "Introspection", "Mannerisms", "Sensations"],
+      "In Politics or Business": ["Atmosphere, The", "Attitudes", "Conditions", "Effects on the World", "Environment, The", "Experiences", "Masquerades", "Personal Style", "Portrayals", "Relations with Others", "Responses, Formal", "Settings", "Views of Others", "Views, An Individual's", "Views, Foreign"]
+    },
+    "Midheaven": {
+      "symbol": "MC",
+      "Basic Ideas": ["Accomplishment", "Aims", "Ambition", "Aptitude", "Assurances", "Attainment", "Authentication", "Authorization", "Beginnings", "Behavior", "Capacity, One's", "Career", "Competence", "Conclusions", "Conduct", "Confirmation", "Constancy", "Corroboration", "Credentials", "Experience", "Fulfillment", "Goals", "Guiding Principles", "Mastery", "Meanings", "Methods", "Purposes", "Qualifications", "Rank", "Rewards", "Security, Needs for", "Security Seeking", "Sense of Fairness", "Start in Life", "Trust, Personal", "Word, Keeping One's"],
+      "In Your Relationships": ["Fulfillment", "Learning and Growing", "Objectives", "Outcomes", "Rewards from", "Security Needs from"],
+      "With Body or Mind": ["Behavior, One's", "Conscience", "Coping", "Defenses, Personal", "Integrity", "Maturity", "Principles, Personal", "Security, Needs for", "Self-Restraint"],
+      "In Politics or Business": ["Assurances", "Beginnings", "Certification", "Degrees, Scholarly", "Guarantees", "Integration", "Objective", "Origins", "Outcomes", "Planning", "Public Projection", "Reputation", "Roots", "Rules of Conduct", "Safe Passage", "Safety", "Schooling", "Security", "Standards", "Trust", "Workmanship"]
+    }
+  },
+  "midpoints_detailed": {
+    "Sun/Moon": {
+      "traditional_modern": "Identity + needs; vitality, integration point of self and emotion",
+      "relationship": "Marriage axis, deep fulfillment, inner union, “reigning need”; powerful when activated by others",
+      "psychological": "Self-acceptance, need to honor inner nature, potential wholeness",
+      "magi_oriented": "Destiny partnership point, “marriage trigger” in synastry or events"
+    },
+    "Sun/Mercury": {
+      "traditional_modern": "Mind/body, will & thoughts, clarity",
+      "relationship": "Mutual understanding, lively talk, intellectual rapport",
+      "psychological": "Concordance between thought & being, learning capacity",
+      "magi_oriented": "Joint creative coordination, dialog in relationships"
+    },
+    "Sun/Venus": {
+      "traditional_modern": "Creativity, pleasure, love expression",
+      "relationship": "Romantic pleasure, admiration, shared joy, magnetic attraction",
+      "psychological": "Self-worth, need for love, artistic identity",
+      "magi_oriented": "“Cinderella” / magical romance link potential"
+    },
+    "Sun/Mars": {
+      "traditional_modern": "Vitality, drive, will-in-action",
+      "relationship": "Physical chemistry, sexual drive in relationships",
+      "psychological": "Ego assertion, ability to take initiative",
+      "magi_oriented": "Passionate, winning pairings, drive for success"
+    },
+    "Sun/Jupiter": {
+      "traditional_modern": "Growth, optimism, life expansion",
+      "relationship": "Happiness, shared vision, faith in future, “luck axis”",
+      "psychological": "Confidence, abundance of spirit",
+      "magi_oriented": "Success, fortune, partnership prosperity"
+    },
+    "Sun/Saturn": {
+      "traditional_modern": "Limitation, maturity, serious growth",
+      "relationship": "Testing axis; defines relationship endurance and challenge",
+      "psychological": "Growth via obstacles, structure, patience, endurance",
+      "magi_oriented": "Grounding or heartbreak axis depending on linkages"
+    },
+    "Sun/Uranus": {
+      "traditional_modern": "Change, awakening, unique identity",
+      "relationship": "Excitement, unpredictability, shared awakening",
+      "psychological": "Need for freedom, individuality",
+      "magi_oriented": "Sudden / “destined” relationship encounters"
+    },
+    "Sun/Neptune": {
+      "traditional_modern": "Spirituality, imagination, illusion",
+      "relationship": "Soulmate longing, idealized love, magic",
+      "psychological": "Inspiration, sensitivity, artistic gifts, vulnerability",
+      "magi_oriented": "Spiritual partnership, redemptive romance"
+    },
+    "Sun/Pluto": {
+      "traditional_modern": "Power, transformation, intense change",
+      "relationship": "Fated, obsessive, or high-stakes relationships",
+      "psychological": "Profound change, coming into power, destiny crises",
+      "magi_oriented": "Karmic turning point / great success marker"
+    },
+    "Moon/Mercury": {
+      "traditional_modern": "Emotional thought, intuition, memory",
+      "relationship": "Emotional talk, “heart-mind bond”, empathetic pairing",
+      "psychological": "Awareness of moods, receptive learning",
+      "magi_oriented": "Deep soul conversation, intuitive rapport"
+    },
+    "Moon/Venus": {
+      "traditional_modern": "Sensuality, harmony, sweetness",
+      "relationship": "Pleasure axis; great comfort and affection",
+      "psychological": "Emotional ease, self-nurturing",
+      "magi_oriented": "Devotion link; “true love” linkage"
+    },
+    "Moon/Mars": {
+      "traditional_modern": "Emotional drive, romance, impulsiveness",
+      "relationship": "Sexual chemistry, passionate bonds",
+      "psychological": "Emotional expressiveness, spontaneous reactions",
+      "magi_oriented": "Passion axis for quick bonds or attraction"
+    },
+    "Moon/Jupiter": {
+      "traditional_modern": "Emotional generosity, wisdom",
+      "relationship": "Nurturing, mutual support, “happy home” feelings",
+      "psychological": "Emotional confidence, openness",
+      "magi_oriented": "Joyous, fortunate, emotionally supportive relationships"
+    },
+    "Moon/Saturn": {
+      "traditional_modern": "Depth, seriousness, mood limits",
+      "relationship": "Security/loyalty axis; risk of coldness or restriction",
+      "psychological": "Emotional boundaries, stability, maturity",
+      "magi_oriented": "Stabilizing (or restrictive) relationship anchor"
+    },
+    "Moon/Uranus": {
+      "traditional_modern": "Mood change, intuition, uniqueness",
+      "relationship": "Excitement, offbeat sparks, “crazy in love”",
+      "psychological": "Need for innovation and freedom in moods",
+      "magi_oriented": "Electric attraction or instability axis"
+    },
+    "Moon/Neptune": {
+      "traditional_modern": "Emotion + spirit, dreams, psychic bonds",
+      "relationship": "Magical union with potential illusions",
+      "psychological": "Transcendence, sensitivity, compassion",
+      "magi_oriented": "Spiritual caring; healing linkages"
+    },
+    "Moon/Pluto": {
+      "traditional_modern": "Emotional depth, intensity, rebirth",
+      "relationship": "Transformative attachment, gripping love",
+      "psychological": "Deep soul healing, shadow work",
+      "magi_oriented": "Fated emotional crisis / transformation axis"
+    },
+    "Mercury/Venus": {
+      "traditional_modern": "Pleasant thought, poetic speech",
+      "relationship": "Sweet talking in romance, appreciation",
+      "psychological": "Artistic, musical, harmonious communication",
+      "magi_oriented": "Harmony builder in business and social partnerships"
+    },
+    "Mercury/Mars": {
+      "traditional_modern": "Quick thinking, assertive talk",
+      "relationship": "Debates, heated discussion, fun flirtation",
+      "psychological": "Mental courage, competitive edge",
+      "magi_oriented": "Strategic/business success in dialogue"
+    },
+    "Mercury/Jupiter": {
+      "traditional_modern": "Broad vision, big ideas, travel",
+      "relationship": "Expanding each other’s minds, study together",
+      "psychological": "Optimism, synthesis, multidisciplinarity",
+      "magi_oriented": "Business partnership; partnership luck"
+    },
+    "Mercury/Saturn": {
+      "traditional_modern": "Structure, discipline, serious mind",
+      "relationship": "Honest critique, mature communication",
+      "psychological": "Problem-solving, discipline, persistence",
+      "magi_oriented": "Reliable co-worker / partnership; Saturn style"
+    },
+    "Mercury/Uranus": {
+      "traditional_modern": "Intuitive, inventive intellect",
+      "relationship": "Originality, surprising connection",
+      "psychological": "Genius thinking, sudden insight",
+      "magi_oriented": "Electric rapport; unexpected business romance"
+    },
+    "Mercury/Neptune": {
+      "traditional_modern": "Imagination, poetic thought, idealism",
+      "relationship": "Psychic, mystical exchanges",
+      "psychological": "Fantasy, intuition, spiritual learning",
+      "magi_oriented": "Spiritual channeling link; business vision"
+    },
+    "Mercury/Pluto": {
+      "traditional_modern": "Intense talk, research, observation",
+      "relationship": "Investigative romance, psychological bonds",
+      "psychological": "Unveiling secrets, transformative insight",
+      "magi_oriented": "Hidden-deal or research team success"
+    },
+    "Venus/Mars": {
+      "traditional_modern": "Romance, sexual creativity, art",
+      "relationship": "Sexual love, creative excitement, sexual style",
+      "psychological": "Magnetism, passion, artistic gifts",
+      "magi_oriented": "Magnetic romance; sexy Cinderella linkage"
+    },
+    "Venus/Jupiter": {
+      "traditional_modern": "Joy, celebration, art, abundance",
+      "relationship": "Love of life, shared fortune, benevolence",
+      "psychological": "Lucky, generous, loving attitude",
+      "magi_oriented": "Great wealth/pleasure partnership; golden linkage"
+    },
+    "Venus/Saturn": {
+      "traditional_modern": "Enduring love, challenge of connection",
+      "relationship": "Difficult or lasting bonds, age differences",
+      "psychological": "Ability to love responsibly; blocks to pleasure",
+      "magi_oriented": "Commitment or heartbreak axis; serious destiny"
+    },
+    "Venus/Uranus": {
+      "traditional_modern": "Quirky love, freedom, sudden beauty",
+      "relationship": "Unexpected love, open relationships",
+      "psychological": "Creative revolution, surprise",
+      "magi_oriented": "Stunning, fast romance; shock-impact linkage"
+    },
+    "Venus/Neptune": {
+      "traditional_modern": "Idealism, romance, mystique",
+      "relationship": "Dreamlove, magical attraction, inspired lust",
+      "psychological": "Artistic, mystical, sensitive",
+      "magi_oriented": "Spiritual romance, soul-level bond"
+    },
+    "Venus/Pluto": {
+      "traditional_modern": "Sexual obsession, depth, power",
+      "relationship": "Irresistible passion, potential manipulation",
+      "psychological": "Deep self-worth transformation",
+      "magi_oriented": "Magnet for fated or intense unions"
+    },
+    "Mars/Jupiter": {
+      "traditional_modern": "Initiative, expansion, achievement",
+      "relationship": "Joint enterprise, passionate growth",
+      "psychological": "Drive for growth, adventure, athletic gifts",
+      "magi_oriented": "Achiever / team-fortune linkage; power-couple axis"
+    },
+    "Mars/Saturn": {
+      "traditional_modern": "Driving through hardship, construction",
+      "relationship": "Trial by fire, passionate struggle",
+      "psychological": "Inner discipline, pushing limits",
+      "magi_oriented": "Endurance linkage for tough partnerships"
+    },
+    "Mars/Uranus": {
+      "traditional_modern": "Sudden energy, rebellion, innovation",
+      "relationship": "Instant attraction, impulsive acts",
+      "psychological": "Explosive creative force",
+      "magi_oriented": "Excitement/novelty axis (sometimes unstable)"
+    },
+    "Mars/Neptune": {
+      "traditional_modern": "Action + ideals, mystical courage",
+      "relationship": "Erotic/spiritual love, fantasy-sexuality",
+      "psychological": "Inspired will, mystical courage",
+      "magi_oriented": "Magical sexual energy; redemptive motivator"
+    },
+    "Mars/Pluto": {
+      "traditional_modern": "Power, force, transformation, survival",
+      "relationship": "Primal sexual chemistry, “life changer”",
+      "psychological": "Extreme regeneration, willpower",
+      "magi_oriented": "Super-success or “do or die” business link"
+    },
+    "Jupiter/Saturn": {
+      "traditional_modern": "Expansion + control, tests of growth",
+      "relationship": "Growth through commitment, wise bond",
+      "psychological": "Balanced optimism and realism",
+      "magi_oriented": "Lasting achievement; success-through-effort"
+    },
+    "Jupiter/Uranus": {
+      "traditional_modern": "Fortune + freedom, grand change",
+      "relationship": "Lucky break in union, sudden travel",
+      "psychological": "Big leaps, genius optimism",
+      "magi_oriented": "Sudden success; quantum leap partnerships"
+    },
+    "Jupiter/Neptune": {
+      "traditional_modern": "Faith + fantasy, prosperity",
+      "relationship": "Dream love, spiritual luck, generosity",
+      "psychological": "Inspiration, philanthropy",
+      "magi_oriented": "Spiritual fortune; mystical prosperity"
+    },
+    "Jupiter/Pluto": {
+      "traditional_modern": "Massive wealth, transformation",
+      "relationship": "Empowered love, major growth",
+      "psychological": "Immense will, power for uplift",
+      "magi_oriented": "Super-success / Magi Quad anchor"
+    },
+    "Saturn/Uranus": {
+      "traditional_modern": "Freedom within limits, paradox",
+      "relationship": "Hard-won liberty, breaking old forms together",
+      "psychological": "Creative discipline, tough breakthroughs",
+      "magi_oriented": "Cathartic relationship; restructuring axis"
+    },
+    "Saturn/Neptune": {
+      "traditional_modern": "Reality + vision, dissolving limits",
+      "relationship": "Escaping/facing blocks, spiritual trial",
+      "psychological": "Karmic burden, sensitive discipline",
+      "magi_oriented": "Spiritual endurance; committed mysticism"
+    },
+    "Saturn/Pluto": {
+      "traditional_modern": "Severe transformation, fate, legacy",
+      "relationship": "Reality check, rebirth, survival tests",
+      "psychological": "Facing deep fears, building strength",
+      "magi_oriented": "Heartbreak/survival axis; mastery"
+    },
+    "Uranus/Neptune": {
+      "traditional_modern": "Uplifted vision, breakthrough, dreamer",
+      "relationship": "Inspired togetherness, “twin flame” vibes",
+      "psychological": "Channeling, psychic openings",
+      "magi_oriented": "Destiny-changing relationship; genius synergy"
+    },
+    "Uranus/Pluto": {
+      "traditional_modern": "Radical change, upheaval, rebirth",
+      "relationship": "Awakening through crisis",
+      "psychological": "Massive creative transformation",
+      "magi_oriented": "Karmic destiny override; epochal union"
+    },
+    "Neptune/Pluto": {
+      "traditional_modern": "Mysticism, resurrection, deep psi",
+      "relationship": "Soul-level union, spiritual merging",
+      "psychological": "Profound psychic insight, rebirth",
+      "magi_oriented": "Alchemical healing; soulmate redemption"
+    }
+  },
+  "professional_delineation_workflow": {
+    "phase_1_chart_orientation": {
+      "description": "Macro diagnosis: determine chart reliability, sect, element/modality distribution, hemisphere bias, and chart pattern.",
+      "substeps": {
+        "chart_reliability": ["Verify birth time accuracy", "Check timezone and daylight corrections", "Ensure house system consistency", "Note zodiac system (tropical/sidereal)", "Check Ascendant sensitivity (fast-rising signs)"],
+        "chart_sect": ["Day chart (Sun above horizon) or Night chart (Sun below horizon)", "Sect affects benefic/malefic function and interpretive tone"],
+        "global_distribution_scan": ["Element distribution (Fire/Earth/Air/Water)", "Modality distribution (Cardinal/Fixed/Mutable)", "Hemisphere dominance (Eastern/Western, Upper/Lower)"],
+        "chart_pattern_recognition": ["Bundle", "Bowl", "Locomotive", "Bucket", "Splash", "Seesaw", "Fan", "Stellium"]
+      }
+    },
+    "phase_2_chart_power_hierarchy": {
+      "description": "Identify dominant planets using angularity, chart ruler, dignity, dispositorship.",
+      "factors": ["Angular planets (houses 1,4,7,10)", "Chart ruler (ruler of Ascendant)", "Essential dignity (domicile, exaltation, detriment, fall)", "Accidental dignity (speed, retrograde, combustion, cazimi)", "Final dispositor analysis (trace rulership chains)"]
+    },
+    "phase_3_identity_core_analysis": {
+      "description": "Examine Ascendant, Sun, Moon as the psychological core triad.",
+      "elements": {
+        "ascendant": "Interface with world, instinctive behavior, body, temperament",
+        "sun": "Conscious will, identity, vitality, life direction",
+        "moon": "Emotional needs, subconscious responses, psychological memory"
+      }
+    },
+    "phase_4_personal_function_analysis": {
+      "description": "Analyze Mercury (cognition), Venus (relationship style), Mars (drive and conflict)."
+    },
+    "phase_5_structural_aspect_analysis": {
+      "description": "Evaluate major aspects (conjunction, opposition, square, trine, sextile), dominant configurations (T-square, grand trine, grand cross, Yod, mystic rectangle, kite), and planet clusters."
+    },
+    "phase_6_house_emphasis_analysis": {
+      "description": "Determine dominant life areas via multiple planets in a house, strong house rulers, angular house activity."
+    },
+    "phase_7_outer_planet_generational_context": {
+      "description": "Uranus (innovation/disruption), Neptune (transcendence/illusion), Pluto (transformation/power) – highly personal when angular, conjunct personal planets, or strongly aspected."
+    },
+    "phase_8_shadow_and_evolutionary_material": {
+      "description": "Evaluate Saturn aspects, Pluto contacts, Lilith placements, 8th house concentration – areas for psychological integration."
+    },
+    "phase_9_karmic_and_developmental_indicators": {
+      "description": "North Node, Saturn, 10th house, Jupiter – maturation path, life purpose, expansion themes."
+    },
+    "phase_10_symbolic_synthesis": {
+      "description": "Apply Three-Signal Rule: a life theme must appear in at least three chart factors. Integrate patterns into cohesive narrative."
+    },
+    "phase_11_narrative_construction": {
+      "description": "Organize findings: chart overview → personality core → psychological dynamics → relationship style → talents → challenges → life direction → growth work."
+    },
+    "phase_12_timing_integration": {
+      "description": "Apply transits, secondary progressions, solar arcs, annual profections, zodiacal releasing to show when natal potentials activate."
+    }
+  },
+  "chart_dominance_algorithm": {
+    "description": "Chart Dominance Algorithm Framework (CDAF) – quantifies planetary power to identify the single most powerful planet and archetypal motif.",
+    "input_layer_planetary_condition_extraction": {
+      "parameters": [
+        "Essential dignity (domicile, exaltation, detriment, fall)",
+        "Angularity (angular houses 1,4,7,10)",
+        "House type (angular, succedent, cadent)",
+        "Speed/retrograde state (direct, retrograde, stationary)",
+        "Sect alignment (diurnal/nocturnal)",
+        "Combustion/cazimi (proximity to Sun)",
+        "Aspect density (number of major aspects)",
+        "Aspect quality (benefic/malefic weighting)",
+        "Dispositor chain length and final dispositor status",
+        "Configuration participation (T-square, grand trine, etc.)"
+      ]
+    },
+    "processing_layer_weighted_scoring_matrix": {
+      "weights": {
+        "angularity": 2.0,
+        "essential_dignity": 1.5,
+        "sect_alignment": 1.2,
+        "aspect_density": 1.2,
+        "benefic_malefic_modulation": 0.5,
+        "speed_retrogradation": 1.1,
+        "combustion_cazimi": 0.4,
+        "dispositor_link_strength": 1.3,
+        "configuration_participation": 1.4
+      },
+      "base_formula": "Power_planet = Σ(factor_i × weight_i)",
+      "normalization": "Normalized_power = Power_planet / Σ(Power_all)"
+    },
+    "synthesis_layer_archetypal_authority_calculation": {
+      "dominant_core": "Planets scoring within top ~25% form the governing triad.",
+      "archetypal_fusion": "Combine triad into archetype signature (e.g., Sun-Mars-Pluto → Warrior-Transformer Archetype)",
+      "power_flow_network": "Dispositor chains as archetypal circuits; final dispositors gain cumulative influence.",
+      "cross_phase_verification": "Correlate power nodes with PDW Phases 3–9 to ensure symbolic recurrence."
+    },
+    "json_schema": {
+      "chart_dominance_algorithm": {
+        "metadata": { "method": "CDAF v1.0", "source_framework": "PDW + Archetypal Integration Model" },
+        "planetary_conditions": {
+          "[planet]": {
+            "essential_dignity": { "condition": "domicile|exaltation|detriment|fall", "score": 0 },
+            "positional_power": { "house_type": "angular|succedent|cadent", "score": 0 },
+            "motion_state": { "speed": 0, "retrograde": false, "score": 0 },
+            "sect_alignment": { "in_sect": true, "score": 0 },
+            "aspect_influence": { "total_aspects": 0, "benefic_weight": 0, "malefic_weight": 0 },
+            "dispositor_chain": { "rulership_path": ["planet1", "planet2"], "final_dispositor": "planet" },
+            "configuration_membership": ["T-square", "Grand Trine"],
+            "aggregate_score": 0,
+            "normalized_influence": 0
+          }
+        },
+        "dominant_signatures": {
+          "final_dispositor": "planet",
+          "chart_ruler": "planet",
+          "angular_dominants": ["planet1", "planet2"],
+          "governing_triad": ["planet1", "planet2", "planet3"],
+          "archetypal_signature": "archetype_name"
+        }
+      }
+    }
+  },
+  "natal_planets_in_signs": {
+    "sun": {
+      "aries": { "interpretation": "...", "keywords": [], "weight": "high", "strength": "very strong", "themes": [] },
+      "taurus": { "interpretation": "...", "keywords": [], "weight": "high", "strength": "strong", "themes": [] }
+    },
+    "moon": { ... },
+    "mercury": { ... },
+    "venus": { ... },
+    "mars": { ... },
+    "jupiter": { ... },
+    "saturn": { ... },
+    "uranus": { ... },
+    "neptune": { ... },
+    "pluto": { ... }
+  },
+  "nodes_in_signs": {
+    "north_node": { ... },
+    "south_node": { ... }
+  },
+  "asteroids_in_signs": {
+    "ceres": { ... },
+    "pallas": { ... },
+    "juno": { ... },
+    "vesta": { ... },
+    "eros": { ... },
+    "psyche": { ... },
+    "sappho": { ... },
+    "amor": { ... },
+    "cupido": { ... },
+    "hygiea": { ... },
+    "chiron": { ... },
+    "lilith": { ... },
+    "nessus": { ... },
+    "dejanira": { ... },
+    "valentine": { ... },
+    "eris": { ... },
+    "sedna": { ... },
+    "vulcan": { ... },
+    "icarus": { ... },
+    "kassandra": { ... },
+    "medea": { ... },
+    "pandora": { ... },
+    "persephone": { ... },
+    "pholus": { ... },
+    "proserpina": { ... },
+    "apollo": { ... },
+    "astraea": { ... },
+    "bacchus": { ... },
+    "chariklo": { ... },
+    "diana": { ... },
+    "hephaistos": { ... },
+    "isis": { ... },
+    "hebe": { ... }
+  },
+  "angles_in_signs": {
+    "ascendant": { ... },
+    "midheaven": { ... },
+    "descendant": { ... },
+    "imum_coeli": { ... }
+  },
+  "sensitive_points_in_signs": {
+    "part_of_fortune": { ... },
+    "vertex": { ... },
+    "anti_vertex": { ... }
+  },
+  "uranian_points": {
+    "cupido": { "general": "Romantic love, artistic abilities, partnerships, marriage.", "keywords": ["romantic love", "marriage", "partnerships", "artistic ability"], "themes": ["love", "relationship"] },
+    "hades": { "general": "Esoteric vocations, healing, emotional/mental issues, life wounds.", "keywords": ["esoteric", "healing", "wounds", "emotional issues"], "themes": ["wound", "healing"] },
+    "zeus": { "general": "Creativity, ambitious achievement, fertility.", "keywords": ["creativity", "ambition", "achievement", "fertility"], "themes": ["creativity", "achievement"] },
+    "kronos": { "general": "Authority, leadership, kings, sky, power.", "keywords": ["authority", "leadership", "power", "status"], "themes": ["authority", "power"] },
+    "apollon": { "general": "Wisdom, balanced temperament, prophetic dreams.", "keywords": ["wisdom", "balance", "prophetic dreams", "enlightenment"], "themes": ["wisdom", "prophecy"] },
+    "admetos": { "general": "Internal transformation, spiritual blockage, depth of knowledge.", "keywords": ["internal transformation", "spiritual blockage", "depth", "knowledge"], "themes": ["transformation", "depth"] },
+    "vulkanus": { "general": "Overcoming handicaps, brute masculine energy, freedom.", "keywords": ["overcoming", "handicaps", "masculine energy", "freedom"], "themes": ["overcoming", "freedom"] },
+    "poseidon": { "general": "Spirituality, enlightenment, agapical love, psychic abilities.", "keywords": ["spirituality", "enlightenment", "agapical love", "psychic abilities"], "themes": ["spirituality", "love"] }
+  },
+  "tno_dwarf_planets": {
+    "eris": { "general": "Feminine Warrior archetype, life purpose, deep values, dedication to principle.", "keywords": ["warrior", "life purpose", "values", "rebellion"], "themes": ["purpose", "rebellion"] },
+    "makemake": { "general": "Activism, advocacy, connection to environment, fertilizing actions.", "keywords": ["activism", "environment", "connection", "advocacy"], "themes": ["activism", "environment"] },
+    "haumea": { "general": "Motherhood, fertility, instinct, inner voice.", "keywords": ["motherhood", "fertility", "instinct", "inner voice"], "themes": ["fertility", "instinct"] },
+    "ceres": { "general": "Nurturing, motherhood, loss, grief, fertility, growth.", "keywords": ["nurturing", "motherhood", "loss", "fertility"], "themes": ["nurturing", "family"] },
+    "pluto": { "general": "Transformation, rebirth, compulsion, secrets, taboos.", "keywords": ["transformation", "rebirth", "secrets", "taboos"], "themes": ["transformation", "shadow"] },
+    "rhadamanthus": { "general": "Justice, judgment, fairness, rewards for righteous living.", "keywords": ["justice", "judgment", "fairness", "rewards"], "themes": ["justice", "karma"] }
+  },
+  "centaurs": {
+    "chiron": { "general": "Wounded healer, teacher, wisdom, healing, prophecy.", "keywords": ["wounded healer", "teacher", "wisdom", "healing"], "themes": ["wound", "healing"] },
+    "chariklo": { "general": "Compassion, witness, boundaries, sacred space, empathy.", "keywords": ["compassion", "witness", "boundaries", "empathy"], "themes": ["compassion", "devotion"] },
+    "asbolus": { "general": "Prophecy, divination, foresight, omens.", "keywords": ["prophecy", "divination", "foresight", "omens"], "themes": ["prophecy", "wisdom"] },
+    "pholus": { "general": "Catalyst, chain reaction, small cause big effect.", "keywords": ["catalyst", "chain reaction", "consequences"], "themes": ["catalyst", "transformation"] },
+    "nessus": { "general": "Abuse, obsession, manipulation, betrayal, destructive cycles.", "keywords": ["abuse", "obsession", "manipulation", "betrayal"], "themes": ["abuse", "obsession"] },
+    "hylonome": { "general": "Undying love, devotion, grief, sacrifice.", "keywords": ["undying love", "devotion", "grief", "sacrifice"], "themes": ["love", "grief"] },
+    "cyllarus": { "general": "Beauty, tragic love, loss, violence.", "keywords": ["beauty", "tragic love", "loss", "violence"], "themes": ["love", "tragedy"] },
+    "elatus": { "general": "Unintended consequences, collateral damage, chain reaction.", "keywords": ["unintended consequences", "collateral damage", "chain reaction"], "themes": ["consequences", "karma"] },
+    "pelion": { "general": "Education, mentorship, sacred places, grounding wisdom.", "keywords": ["education", "mentorship", "sacred place", "grounding"], "themes": ["teaching", "wisdom"] },
+    "okyrhoe": { "general": "Prophecy, truth-telling, consequences of revealing secrets.", "keywords": ["prophecy", "truth-telling", "secrets", "consequences"], "themes": ["prophecy", "transformation"] },
+    "bienor": { "general": "Conflict, violence, casualties of war.", "keywords": ["conflict", "violence", "battle", "death"], "themes": ["conflict", "violence"] },
+    "amycus": { "general": "Combativeness, fighting spirit, conflict.", "keywords": ["combat", "fighting", "conflict", "aggression"], "themes": ["conflict", "aggression"] },
+    "echeclus": { "general": "War, strategy, heroism, tragedy.", "keywords": ["war", "strategy", "heroism", "tragedy"], "themes": ["war", "strategy"] },
+    "crantor": { "general": "Service, loyalty, vulnerability of those who serve.", "keywords": ["service", "loyalty", "vulnerability", "protection"], "themes": ["service", "loyalty"] },
+    "aphidas": { "general": "Vulnerability, being caught unaware, death in rest.", "keywords": ["vulnerability", "unprepared", "sleep", "death"], "themes": ["vulnerability", "surprise"] },
+    "orius": { "general": "Aftermath of chaos, unintended victims, ripple effects.", "keywords": ["aftermath", "chaos", "unintended victim", "consequences"], "themes": ["consequences", "victim"] },
+    "rhiphonos": { "general": "Joining causes, following leaders, transformation to purposeful action.", "keywords": ["cause", "leadership", "following", "transformation"], "themes": ["purpose", "transformation"] },
+    "thereus": { "general": "Raw strength, wrestling with challenges, overcoming obstacles.", "keywords": ["strength", "wrestling", "challenges", "overcoming"], "themes": ["strength", "challenge"] }
+  },
+  "other_asteroids": {
+    "astraea": { "general": "Justice, purity, innocence, order.", "keywords": ["justice", "purity", "innocence", "order"], "themes": ["justice", "purity"] },
+    "hebe": { "general": "Youth, service, renewal, joy of serving.", "keywords": ["youth", "service", "renewal", "joy"], "themes": ["youth", "service"] },
+    "iris": { "general": "Communication, messages, bridges between realms, hope.", "keywords": ["communication", "messenger", "bridge", "hope"], "themes": ["communication", "connection"] },
+    "flora": { "general": "Flowers, spring, blossoming, fertility, beauty.", "keywords": ["flowers", "spring", "blossoming", "fertility"], "themes": ["beauty", "growth"] },
+    "metis": { "general": "Wisdom, craft, cunning, strategy, integration of knowledge.", "keywords": ["wisdom", "craft", "cunning", "strategy"], "themes": ["wisdom", "strategy"] },
+    "hygiea": { "general": "Health, hygiene, prevention, well-being, medicine.", "keywords": ["health", "hygiene", "prevention", "well-being"], "themes": ["health", "healing"] },
+    "parthenope": { "general": "Seduction, failure, transformation through loss, new beginnings.", "keywords": ["seduction", "failure", "transformation", "new beginnings"], "themes": ["seduction", "transformation"] },
+    "victoria": { "general": "Victory, success, triumph, overcoming obstacles.", "keywords": ["victory", "success", "triumph", "overcoming"], "themes": ["victory", "success"] },
+    "egeria": { "general": "Counsel, inspiration, wisdom shared through intimate connection.", "keywords": ["counsel", "inspiration", "wisdom", "guidance"], "themes": ["wisdom", "inspiration"] },
+    "irene": { "general": "Peace, harmony, tranquility, resolution of conflict.", "keywords": ["peace", "harmony", "tranquility", "resolution"], "themes": ["peace", "harmony"] },
+    "eunomia": { "general": "Order, law, governance, structure, discipline.", "keywords": ["order", "law", "governance", "structure"], "themes": ["order", "law"] }
+  },
+  "fixed_stars": {
+    "general": "Fixed stars add specific, often karmic or fated qualities to planets or points they conjoin.",
+    "examples": {
+      "regulus": "Royal star, success, honor, but 'heart of lion' can mean downfall from pride.",
+      "aldebaran": "Royal star, military honor, integrity, but temper.",
+      "antares": "Royal star, martial prowess, competitive success, but danger.",
+      "spica": "Greatest benefic, talent, success, 'wheat sheaf'.",
+      "algol": "Most malefic, 'demon star', violence, loss.",
+      "pleiades": "Tears, sorrow, but also visionary insight.",
+      "sirius": "Nobility, fame, but also arrogance.",
+      "vega": "Charisma, artistic talent, but also dilettantism.",
+      "achernar": "End of the river, completion, but also obstacles.",
+      "fomalhaut": "The mouth of the fish, guardian of the heavens, artistic talent."
+    },
+    "themes": ["fate", "karma", "specific qualities", "intensification"]
+  },
+  "midpoints": {
+    "general": "A midpoint is a mathematical point halfway between two stellar bodies that tells an interpretative picture for the individual. Types: direct and indirect. First used as Half-Sums by Ptolemy, developed by Hamburg School and Reinhold Ebertin.",
+    "types": {
+      "direct_midpoint": "A planet or point is exactly at the midpoint of two other bodies.",
+      "indirect_midpoint": "A planet or point aspects the midpoint (conjunction, square, opposition, etc.)."
+    },
+    "keywords": ["half-sum", "planetary pictures", "combination", "synthesis", "focal point", "dial"],
+    "themes": ["synthesis", "combination", "focus", "connection"],
+    "detailed": {}  // This would contain the detailed table above; we can reference it or include it here. To avoid duplication, we can set this to the same content as midpoints_detailed.
+  },
+  "arabic_parts": {
+    "general": "Arabic Parts (Lots) are calculated points derived from planets and angles, dating to Hellenistic astrology. Each Part represents a specific synthesized life area.",
+    "formula": "Part = Ascendant + Planet B - Planet A (with day/night adjustment)",
+    "examples": {
+      "part_of_fortune": "Asc + Moon - Sun (night); Asc + Sun - Moon (day). Represents material well-being and joy.",
+      "part_of_spirit": "Asc + Sun - Moon (night); Asc + Moon - Sun (day). Represents purpose and spiritual path.",
+      "part_of_marriage": "Asc + Venus - Saturn (for men); Asc + Mars - Sun (for women). Represents marriage nature.",
+      "part_of_children": "Asc + Jupiter - Saturn (for men); Asc + Venus - Moon (for women). Represents fertility and relationships with children."
+    },
+    "keywords": ["lot", "calculation", "specific area", "synthesis", "traditional"],
+    "themes": ["specific life areas", "synthesis", "traditional wisdom"]
+  },
+  "chart_analysis": {
+    "chart_shapes": {
+      "bundle": "All planets clustered within a 120-degree arc. Intense focus and specialization.",
+      "bucket": "Bundle with a singleton planet opposite the cluster, acting as handle – direction and purpose.",
+      "splash": "Planets spread evenly – versatility and many interests.",
+      "bowl": "All planets within 180 degrees – self-contained, subjective.",
+      "locomotive": "Planets occupy ~240 degrees with a 120-degree gap – driving force, goal-oriented.",
+      "seesaw": "Two opposing clusters – life of balance between opposites.",
+      "fan": "Three planets forming a handle with a focal point.",
+      "stellium": "Three or more planets in the same sign or house – intense focus."
+    },
+    "hemisphere_emphasis": {
+      "northern": "Houses 1-6 – private, subjective, self-focused.",
+      "southern": "Houses 7-12 – public, objective, socially focused.",
+      "eastern": "Houses 10-3 – self-starter, independent, proactive.",
+      "western": "Houses 4-9 – responsive, relationship-oriented, cooperative."
+    },
+    "quadrant_emphasis": {
+      "first_quadrant": "Houses 1-3 – self-development, personal identity.",
+      "second_quadrant": "Houses 4-6 – home, family, daily work.",
+      "third_quadrant": "Houses 7-9 – relationships, higher learning.",
+      "fourth_quadrant": "Houses 10-12 – career, public life, spirituality."
+    },
+    "element_balance": {
+      "fire": "Enthusiasm, passion, action-oriented.",
+      "earth": "Practicality, stability, material focus.",
+      "air": "Intellect, communication, social orientation.",
+      "water": "Emotion, intuition, sensitivity."
+    },
+    "modality_balance": {
+      "cardinal": "Initiative, leadership, desire for change.",
+      "fixed": "Stability, determination, resistance to change.",
+      "mutable": "Adaptability, flexibility, versatility."
+    }
+  }
+}

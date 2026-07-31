@@ -1,0 +1,51 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"framework": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"chapter_index": {
+								"type": "integer"
+							},
+							"detailed_content": {
+								"type": "string"
+							},
+							"file_name": {
+								"type": "string"
+							},
+							"interpretative_notes": {
+								"type": "string"
+							},
+							"keywords": {
+								"type": "array",
+								"items": {
+									"oneOf": [ { "type": "string" } ]
+								}
+							},
+							"relationships_identified": {
+								"type": "string"
+							}
+						}
+					}
+				]
+			}
+		},
+		"metadata": {
+			"type": "object",
+			"properties": {
+				"source_file": {
+					"type": "string"
+				},
+				"total_chapters_detected": {
+					"type": "integer"
+				}
+			}
+		}
+	}
+}

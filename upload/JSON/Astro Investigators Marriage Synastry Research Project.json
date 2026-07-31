@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "title": "Complete Synastry and Composite Chart Interpretation Framework",
+    "version": "4.0",
+    "description": "Comprehensive synthesis of Hayden's Book of Synastry theoretical framework with statistically validated research findings. Includes step-by-step methodology, weighted scoring, and full interpretive system for 25 planets and 36 harmonics.",
+    "compilation_date": "2025-10",
+    "sources": [
+      {
+        "name": "Hayden's Book of Synastry",
+        "author": "Geery",
+        "type": "Theoretical framework with 430-case dataset",
+        "coverage": "25 planets, 36 harmonics, complete interpretive system"
+      },
+      {
+        "name": "Astro Investigators Marriage Synastry Research Project",
+        "year": 2005,
+        "sample": 1578 couples,
+        "focus": "Statistical validation of synastric aspects in committed relationships"
+      },
+      {
+        "name": "Kyösti Tarvainen Gauquelin Analysis",
+        "year": 2011,
+        "sample": 20895,
+        "focus": "Partner's Sun in houses"
+      },
+      {
+        "name": "Paul Westran Progressed Synastry Studies",
+        "years": "2005 & 2019",
+        "sample": 2600,
+        "focus": "Progressed aspects at relationship onset"
+      }
+    ]
+  },
+
+  "foundations": {
+    "planets": [
+      {
+        "id": "Moon",
+        "type": "Main Body",
+        "orbit": 4,
+        "meaning": "Inner emotional world; what you need to feel secure; subconscious responses; emotional triggers.",
+        "inSynastry_appearance": "Reactions to undesirable circumstances; what they seem to prefer; emotional needs.",
+        "research_evidence": "Westran: Progressed Moon aspects significant in timing; Astro Investigators: Wife Moon-Pluto opp prominent at wedding.",
+        "weight": 8
+      },
+      {
+        "id": "Sun",
+        "type": "Main Body",
+        "orbit": 5,
+        "meaning": "How your motivation to interact with others plays out; core identity; vitality; life purpose.",
+        "inSynastry_appearance": "Regular behavior; how they interact with you; core self.",
+        "research_evidence": {
+          "astro_investigators": "Most aspected planet overall (15 Often, 13 Seldom); Wife Sun emphasis (12 Often, 9 Seldom). Sun-Sun conj χ²=7.5, 99.4% significance.",
+          "tarvainen": "Partner's Sun in 1st/5th/7th houses significantly elevated.",
+          "westran": "Progressed Sun-Venus harmonious aspects at onset have sextillions:1 significance."
+        },
+        "weight": 10
+      },
+      {
+        "id": "Mercury",
+        "type": "Main Body",
+        "orbit": 6,
+        "meaning": "Meaning making, what you show you value with another; communication, analysis, learning.",
+        "inSynastry_appearance": "Conditions that prompt one to reason things out with you.",
+        "research_evidence": "Astro Investigators: Husband Mercury frequently trines Wife Juno.",
+        "weight": 6
+      },
+      {
+        "id": "Venus",
+        "type": "Main Body",
+        "orbit": 7,
+        "meaning": "Willing socialization with another; what you value, how you relate, attraction, harmony.",
+        "inSynastry_appearance": "The realm or setting under which they prefer to comfortably socialize 1:1.",
+        "research_evidence": {
+          "westran": "Progressed Sun-Venus aspects most significant; Venus-Venus described as 'most romantic' subtle contact.",
+          "astro_investigators": "Husband Venus frequently trines Wife Juno; Venus-Mars modest soft aspects (χ²=5.0)."
+        },
+        "weight": 9
+      },
+      {
+        "id": "Mars",
+        "type": "Main Body",
+        "orbit": 8,
+        "meaning": "How you steer interactants' inner emotional worlds; action, desire, drive, assertion.",
+        "inSynastry_appearance": "The setting under which they impose their will upon others.",
+        "research_evidence": {
+          "astro_investigators": "Wife Mars frequently opposes Husband Juno; Venus-Mars modest significance.",
+          "westran": "Venus-Mars moderate significance (stronger in 'love affairs only' subset)."
+        },
+        "weight": 8
+      },
+      {
+        "id": "Jupiter",
+        "type": "Main Body",
+        "orbit": 9,
+        "meaning": "How your instinct to interact with the world plays out; expansion, growth, optimism, meaning.",
+        "inSynastry_appearance": "Circumstances under which they tend to be prolifically popular.",
+        "research_evidence": "Astro Investigators: Husband Pallas sextile Wife Jupiter (χ²=7.9).",
+        "weight": 7
+      },
+      {
+        "id": "Saturn",
+        "type": "Main Body",
+        "orbit": 10,
+        "meaning": "Structures set in place by the world at large; institutions, limits, responsibility, discipline.",
+        "inSynastry_appearance": "The side of themselves they appear to work hardest to control properly.",
+        "research_evidence": {
+          "astro_investigators": "Husband Saturn sextile Wife Ceres (χ²=8.0); Husband Saturn frequently aspects Wife asteroids.",
+          "westran": "Challenging aspects generally below chance."
+        },
+        "weight": 7
+      },
+      {
+        "id": "Uranus",
+        "type": "Main Body",
+        "orbit": 11,
+        "meaning": "The information that floats around you; social talk, friends, technology, innovation, change.",
+        "inSynastry_appearance": "The realm of social activity preferred by them.",
+        "research_evidence": "Generally below significance in marital studies; more important in friendships.",
+        "weight": 5
+      },
+      {
+        "id": "Neptune",
+        "type": "Main Body",
+        "orbit": 12,
+        "meaning": "Your generation's socio-emotional tendency; group emotional vibe; dreams, illusion, spirituality.",
+        "inSynastry_appearance": "The realm in which they adopt an ideal standard and tend to live it out.",
+        "research_evidence": "Excluded from Astro Investigators as generational.",
+        "weight": 5
+      },
+      {
+        "id": "Pluto",
+        "type": "Dwarf Planet",
+        "orbit": 13,
+        "meaning": "Your generation's instinctual urge; what the collective pressures its members to value; transformation, power, depth.",
+        "inSynastry_appearance": "What their generation was taught to value.",
+        "research_evidence": {
+          "astro_investigators": "Husband Pluto trine Wife Ceres (χ²=9.1, 99.7%); Wife Pluto opp Husband Chiron (χ²=9.8, 99.8%); Wife Pluto opp Husband Vesta (χ²=8.5)."
+        },
+        "weight": 8
+      },
+      {
+        "id": "Ascendant",
+        "type": "Calculated Point",
+        "meaning": "How you approach the world; first impressions, persona, physical appearance, outward demeanor.",
+        "inSynastry_appearance": "The occasion for their showing up somewhere; the kinds of expression that happens around them.",
+        "research_evidence": {
+          "astro_investigators": "Husband Asc square Wife Ceres (χ²=11.8, 99.9%).",
+          "tarvainen": "Partner's Sun in 1st house elevated; extra elevation when Sun sign matches Ascendant."
+        },
+        "weight": 7
+      },
+      {
+        "id": "Midheaven",
+        "type": "Calculated Point",
+        "meaning": "Your reputation and career; public standing, life direction, calling, legacy.",
+        "inSynastry_appearance": "The attitude they take when they communicate with you.",
+        "research_evidence": "Astro Investigators: Husband MC conj Sun significantly Seldom (χ²=11.1); Wife Mars conj MC prominent at wedding.",
+        "weight": 6
+      },
+      {
+        "id": "Ceres",
+        "type": "Dwarf Planet (1)",
+        "meaning": "Where you take care of others; nurturing, caretaking, how you mother and are mothered.",
+        "inSynastry_appearance": "What they use to bully others and make them uncomfortable; where they're most likely to run others off.",
+        "research_evidence": {
+          "astro_investigators": "Nearly half of top 'Often' aspects involve Ceres. Husband Asc square Wife Ceres (χ²=11.8); Husband Pluto trine Wife Ceres (χ²=9.1); Husband Saturn sextile Wife Ceres (χ²=8.0); Wife Ceres conj Wife Ceres (χ²=8.8)."
+        },
+        "weight": 9
+      },
+      {
+        "id": "Chiron",
+        "type": "Centaur (2060)",
+        "meaning": "Where you need to be validated; wounded healer; core wounds; where you teach/learn healing.",
+        "inSynastry_appearance": "The asset given to them to which they must restrict others' desired access.",
+        "research_evidence": "Astro Investigators: Wife Pluto opp Husband Chiron (χ²=9.8).",
+        "weight": 8
+      },
+      {
+        "id": "Selene",
+        "type": "Calculated Point",
+        "meaning": "Gifts you are super-blessed with; innate talents; where you have effortless luck.",
+        "inSynastry_appearance": "The side which, when they show you, is hard to argue with; where they have an uncanny ability to be right.",
+        "research_evidence": "Not included in major statistical studies.",
+        "weight": 4
+      },
+      {
+        "id": "Lilith",
+        "type": "Calculated Point",
+        "meaning": "Where you are most defiant, or most contrary against the usual norms; raw, untamed power.",
+        "inSynastry_appearance": "The realm in which they go their own way despite what you want or expect.",
+        "research_evidence": "Not included in major statistical studies.",
+        "weight": 4
+      },
+      {
+        "id": "Vertex",
+        "type": "Calculated Point",
+        "meaning": "Where others can change your life easily and drastically; fated encounters; points of intersection.",
+        "inSynastry_appearance": "Where they allow themselves to be used; the resource they allow others to sap from them.",
+        "research_evidence": {
+          "astro_investigators": "Husband Vertex conj Wife North Node (χ²=14.1) – HIGHEST CHI-SQUARE in entire study; Wife Vertex opp Husband North Node (χ²=9.4)."
+        },
+        "weight": 10
+      },
+      {
+        "id": "North Node",
+        "type": "Calculated Point",
+        "meaning": "Focal point around which your emotions are targeted; life direction, growth edge, what we're moving toward.",
+        "inSynastry_appearance": "The means through which they board 'the train of fate' for the next life lesson.",
+        "research_evidence": {
+          "astro_investigators": "Husband Vertex conj Wife North Node (χ²=14.1); Wife Vesta sextile Husband North Node (χ²=10.1); Husband North Node sextile Saturn significantly Seldom (χ²=7.7)."
+        },
+        "weight": 9
+      },
+      {
+        "id": "Part of Fortune",
+        "type": "Calculated Point",
+        "meaning": "Where you are in your element; natural ease and flow; point of integration and success.",
+        "inSynastry_appearance": "The side of their lives they appear to love indulging the most.",
+        "research_evidence": "Prominent in wedding day transits (Juno to Part of Fortune, Vesta to Part of Fortune).",
+        "weight": 6
+      },
+      {
+        "id": "Vesta",
+        "type": "Asteroid (4)",
+        "meaning": "Your focus backed with action; dedication, commitment to a path; where you concentrate energy.",
+        "inSynastry_appearance": "Over a longer term series of events, that which they are dead set on expressing; what they seem to yearn for.",
+        "research_evidence": {
+          "astro_investigators": "Wife Vesta sextile Husband North Node (χ²=10.1); Wife Vesta opp Husband Pluto (χ²=8.5); Wife Vesta opp Wife Vesta significantly Seldom (χ²=9.0); prominent in wedding day transits."
+        },
+        "weight": 9
+      },
+      {
+        "id": "Pallas",
+        "type": "Asteroid (2)",
+        "meaning": "Your intellectual contribution to the greater good; wisdom, strategy, patterns, creative intelligence.",
+        "inSynastry_appearance": "What their presence enables others around them to do.",
+        "research_evidence": {
+          "astro_investigators": "Husband Pallas conj Wife Pallas (χ²=8.5); Husband Pallas sextile Wife Jupiter (χ²=7.9); Husband Pallas conj Wife Sun (χ²=7.3)."
+        },
+        "weight": 8
+      },
+      {
+        "id": "Juno",
+        "type": "Asteroid (3)",
+        "meaning": "Your formally committed relationships in the eyes of the world; commitment, partnership, marriage.",
+        "inSynastry_appearance": "Where they exhaust others' energy with their endless demands for performance.",
+        "research_evidence": {
+          "astro_investigators": "2nd most aspected planet after Sun (10 Often, 5 Seldom); Husband Juno conj Wife Juno (χ²=9.8); Wife Juno trine Husband Venus (χ²=5.5); Wife Sun and Mars frequently oppose Husband Juno; Husband Venus, Mars, Mercury frequently trine Wife Juno; prominent in wedding day transits."
+        },
+        "weight": 10
+      },
+      {
+        "id": "Hera",
+        "type": "Asteroid (103)",
+        "meaning": "Who you actually bond with; long-term attachment, loyalty; genuine connection beyond contracts.",
+        "inSynastry_appearance": "The characteristic they prize most in their bonds; what they expect their bonds to provide them with.",
+        "research_evidence": "Not included in major statistical studies.",
+        "weight": 5
+      },
+      {
+        "id": "Eros",
+        "type": "Amor asteroid (433)",
+        "meaning": "What turns you on; passion, desire, creative/sexual drive; the spark.",
+        "inSynastry_appearance": "What turns them on or incites their passionate action.",
+        "research_evidence": "Not included in major statistical studies.",
+        "weight": 5
+      },
+      {
+        "id": "Bacchus",
+        "type": "Apollo asteroid (2063)",
+        "meaning": "Where you make the best host for others; groups you actually serve; cliques, peer behavior.",
+        "inSynastry_appearance": "The kind of people who occupy their close clique; circumstances under which they are most likely to encounter close friends.",
+        "research_evidence": "Not included in major statistical studies.",
+        "weight": 4
+      }
+    ],
+
+    "signs": [
+      {"name": "Aries", "level": "Self", "element": "Fire", "action": "Action/event (internal signaling)", "keywords": "Spontaneous, independent, direct, doing, initiating"},
+      {"name": "Taurus", "level": "Self", "element": "Earth", "action": "Becomes object/context (bodily state)", "keywords": "Stubborn, hedonistic, feeling-centered, self-preserving, feeling, sensual"},
+      {"name": "Gemini", "level": "Self", "element": "Air", "action": "Exchanges energy with other objects", "keywords": "Quick, scattered, sociable, broadcasts internal monologue, communicating, curious"},
+      {"name": "Cancer", "level": "Self", "element": "Water", "action": "Leaves new potential (object-based inclination)", "keywords": "Emotional, mothery, receptive, intuitive, wanting, nurturing"},
+      {"name": "Leo", "level": "Other", "element": "Fire", "action": "Action/event (interaction-centered)", "keywords": "Proud, charismatic, self-promoting, attention-seeking, interacting, creative"},
+      {"name": "Virgo", "level": "Other", "element": "Earth", "action": "Becomes object/context (viewable by others)", "keywords": "Analytical, service-oriented, creates shared meaning, making meaning, practical"},
+      {"name": "Libra", "level": "Other", "element": "Air", "action": "Exchanges energy with other objects", "keywords": "Balanced, sociable, reconciles me and you, socializing, partnering"},
+      {"name": "Scorpio", "level": "Other", "element": "Water", "action": "Leaves new potential (us-centered inclination)", "keywords": "Deep, manipulative, extracts deeper emotions, steering, intense, transformative"},
+      {"name": "Sagittarius", "level": "World", "element": "Fire", "action": "Action/event (circumstance-aimed)", "keywords": "Energetic, expansive, promotes way against unknown, declaring, exploring"},
+      {"name": "Capricorn", "level": "World", "element": "Earth", "action": "Becomes object/context (circumstance-defining)", "keywords": "Responsible, protective, creates structures, structuring, ambitious"},
+      {"name": "Aquarius", "level": "World", "element": "Air", "action": "Exchanges energy with other objects", "keywords": "Popular, aloof, humanitarian, contextualizing, innovative"},
+      {"name": "Pisces", "level": "World", "element": "Water", "action": "Leaves new potential (internal inclination)", "keywords": "Sensitive, escapist, intuitive, spiritual, absorbing, compassionate"}
+    ],
+
+    "houses": [
+      {"number": 1, "time": "Night", "scope": "Self", "meaning": "Self, appearance, personality, approach to life", "research": "Partner's Sun in 1st significantly elevated (Tarvainen)"},
+      {"number": 2, "time": "Night", "scope": "Self", "meaning": "Values, money, self-worth, possessions"},
+      {"number": 3, "time": "Night", "scope": "Self", "meaning": "Communication, siblings, short trips, local environment"},
+      {"number": 4, "time": "Night", "scope": "Self", "meaning": "Home, family, roots, emotional foundation"},
+      {"number": 5, "time": "Day", "scope": "Other", "meaning": "Creativity, romance, children, pleasure", "research": "Partner's Sun in 5th significantly elevated (Tarvainen)"},
+      {"number": 6, "time": "Day", "scope": "Other", "meaning": "Work, health, daily routine, service"},
+      {"number": 7, "time": "Day", "scope": "Other", "meaning": "Partnerships, marriage, one-on-one relationships", "research": "Partner's Sun in 7th significantly elevated (Tarvainen)"},
+      {"number": 8, "time": "Day", "scope": "Other", "meaning": "Sex, death, transformation, shared resources, others' money"},
+      {"number": 9, "time": "World", "scope": "World", "meaning": "Philosophy, travel, higher education, religion"},
+      {"number": 10, "time": "World", "scope": "World", "meaning": "Career, reputation, public standing, authority", "research": "Husband MC conj Sun significantly Seldom (Astro Investigators χ²=11.1)"},
+      {"number": 11, "time": "World", "scope": "World", "meaning": "Friends, groups, hopes, social networks"},
+      {"number": 12, "time": "World", "scope": "World", "meaning": "Unconscious, spirituality, secrets, solitude, karma"}
+    ],
+
+    "aspects": [
+      {"harmonic":1, "name":"Conjunct", "symbol":"σ", "orb":"7°-9°", "meaning":"Union, blending, intensification", "research":"Vertex-North Node conj (χ²=14.1); Sun-Sun conj (χ²=7.5); Juno-Juno conj (χ²=9.8)"},
+      {"harmonic":2, "name":"Opposition", "symbol":"δ", "orb":"7°", "meaning":"Polarity, awareness through contrast, balance", "research":"Pluto-Chiron opp (χ²=9.8); Vertex-North Node opp (χ²=9.4); directional patterns H→W"},
+      {"harmonic":3, "name":"Trine", "symbol":"Δ", "orb":"7°", "meaning":"Flow, harmony, natural talent", "research":"Pluto-Ceres trine (χ²=9.1); Venus, Mars, Mercury trine Juno frequent"},
+      {"harmonic":4, "name":"Square", "symbol":"□", "orb":"7°", "meaning":"Tension, challenge, growth through friction", "research":"Asc-Ceres square (χ²=11.8); Sun-Venus square below chance"},
+      {"harmonic":5, "name":"Quintile", "symbol":"*", "orb":"2°", "meaning":"Creative talent, special gift, projection"},
+      {"harmonic":6, "name":"Sextile", "symbol":"*", "orb":"6°-7°", "meaning":"Opportunity, ease, integration", "research":"Vesta-North Node sextile (χ²=10.1); Saturn-Ceres sextile (χ²=8.0); Pallas-Jupiter sextile (χ²=7.9)"},
+      {"harmonic":7, "name":"Septile", "symbol":"*", "orb":"2°", "meaning":"Fated connections, spiritual affinity"},
+      {"harmonic":8, "name":"Octile", "symbol":"L", "orb":"2°", "meaning":"Manipulation, subconscious drives"},
+      {"harmonic":9, "name":"Novile", "symbol":"九", "orb":"2°", "meaning":"Growth, expansion, learning"},
+      {"harmonic":10, "name":"Decile", "symbol":"+", "orb":"2°", "meaning":"Reputation, structuring, manifestation"},
+      {"harmonic":11, "name":"Undecile", "symbol":"U", "orb":"2°", "meaning":"Social networks, innovation, popularity"},
+      {"harmonic":12, "name":"Inconjunct", "symbol":"^", "orb":"2°", "meaning":"Adjustment, health, impression", "research":"Sun-Venus quincunx below chance"},
+      {"harmonic":13, "name":"II-Conjunct", "symbol":"σ²", "orb":"1.5°", "meaning":"Persona, social mask"},
+      {"harmonic":14, "name":"II-Opposition", "symbol":"δ²", "orb":"1.5°", "meaning":"Physical presence, ethnic identity"},
+      {"harmonic":15, "name":"II-Trine", "symbol":"Δ²", "orb":"1.5°", "meaning":"Mannerisms, social grace"},
+      {"harmonic":16, "name":"II-Square", "symbol":"□²", "orb":"1.5°", "meaning":"Family values, core beliefs"},
+      {"harmonic":17, "name":"II-Quintile", "symbol":"*²", "orb":"1.5°", "meaning":"Charisma, group management"},
+      {"harmonic":18, "name":"II-Sextile", "symbol":"*²", "orb":"1.5°", "meaning":"Work goals, rational planning"},
+      {"harmonic":19, "name":"II-Septile", "symbol":"*²", "orb":"1.5°", "meaning":"Ingroup communication, social bonding"},
+      {"harmonic":20, "name":"II-Octile", "symbol":"L²", "orb":"1.5°", "meaning":"Allure, power dynamics"},
+      {"harmonic":21, "name":"II-Novile", "symbol":"九²", "orb":"1.5°", "meaning":"Creativity, making a statement"},
+      {"harmonic":22, "name":"II-Decile", "symbol":"+²", "orb":"1.5°", "meaning":"Reputation, career path"},
+      {"harmonic":23, "name":"II-Undecile", "symbol":"U²", "orb":"1.5°", "meaning":"Uniqueness, eccentricity"},
+      {"harmonic":24, "name":"II-Inconjunct", "symbol":"^²", "orb":"1.5°", "meaning":"Inspiration, creative vision"},
+      {"harmonic":25, "name":"III-Conjunct", "symbol":"σ³", "orb":"1°", "meaning":"Mass psychology, group belonging"},
+      {"harmonic":26, "name":"III-Opposition", "symbol":"δ³", "orb":"1°", "meaning":"Fans, public validation"},
+      {"harmonic":27, "name":"III-Trine", "symbol":"Δ³", "orb":"1°", "meaning":"Insight, intuition"},
+      {"harmonic":28, "name":"III-Square", "symbol":"□³", "orb":"1°", "meaning":"Morals, ethical stance"},
+      {"harmonic":29, "name":"III-Quintile", "symbol":"*³", "orb":"1°", "meaning":"Charm, leadership"},
+      {"harmonic":30, "name":"III-Sextile", "symbol":"*³", "orb":"1°", "meaning":"Expertise, critical analysis"},
+      {"harmonic":31, "name":"III-Septile", "symbol":"*³", "orb":"1°", "meaning":"Networks, spreading ideas"},
+      {"harmonic":32, "name":"III-Octile", "symbol":"L³", "orb":"1°", "meaning":"Mystery, hidden power"},
+      {"harmonic":33, "name":"III-Novile", "symbol":"九³", "orb":"1°", "meaning":"Performance, rallying others"},
+      {"harmonic":34, "name":"III-Decile", "symbol":"+³", "orb":"1°", "meaning":"Mastery, authority"},
+      {"harmonic":35, "name":"III-Undecile", "symbol":"U³", "orb":"1°", "meaning":"Genius, pioneering"},
+      {"harmonic":36, "name":"III-Inconjunct", "symbol":"^³", "orb":"1°", "meaning":"Legacy, memorability"}
+    ]
+  },
+
+  "synastry": {
+    "planets_in_houses": {
+      "your_planet_in_their_house": [
+        {"planet": "Sun", "house": 1, "interpretation": "Your encouragement of their spontaneity piques interest.", "weight": 6},
+        {"planet": "Sun", "house": 5, "interpretation": "You inspire their creativity and romance.", "weight": 7},
+        {"planet": "Sun", "house": 7, "interpretation": "You represent partnership potential.", "weight": 8},
+        {"planet": "Sun", "house": 10, "interpretation": "Your public image matters to them.", "weight": 6},
+        {"planet": "Moon", "house": 1, "interpretation": "They instinctively respond to your emotional needs.", "weight": 7},
+        {"planet": "Moon", "house": 4, "interpretation": "They feel like family.", "weight": 8},
+        {"planet": "Moon", "house": 7, "interpretation": "Emotional connection through partnership.", "weight": 8},
+        {"planet": "Venus", "house": 1, "interpretation": "They find your approach attractive.", "weight": 7},
+        {"planet": "Venus", "house": 5, "interpretation": "Romance flows naturally.", "weight": 8},
+        {"planet": "Venus", "house": 7, "interpretation": "You represent their ideal of relationship.", "weight": 9},
+        {"planet": "Mars", "house": 1, "interpretation": "You energize their self-expression.", "weight": 6},
+        {"planet": "Mars", "house": 5, "interpretation": "Passionate creative/romantic expression.", "weight": 8},
+        {"planet": "Mars", "house": 7, "interpretation": "You pursue them actively.", "weight": 7},
+        {"planet": "Jupiter", "house": 1, "interpretation": "You boost their confidence.", "weight": 6},
+        {"planet": "Jupiter", "house": 5, "interpretation": "You expand their creative horizons.", "weight": 7},
+        {"planet": "Jupiter", "house": 9, "interpretation": "You encourage their growth and exploration.", "weight": 7},
+        {"planet": "Saturn", "house": 1, "interpretation": "You help them become more disciplined.", "weight": 5},
+        {"planet": "Saturn", "house": 7, "interpretation": "You take partnership seriously.", "weight": 8},
+        {"planet": "Saturn", "house": 10, "interpretation": "You support or restrict their career.", "weight": 7},
+        {"planet": "Ceres", "house": 1, "interpretation": "You nurture their self-expression.", "weight": 7, "research": "Asc square Ceres (H→W) χ²=11.8"},
+        {"planet": "Ceres", "house": 5, "interpretation": "You nurture their creativity and romance.", "weight": 8},
+        {"planet": "Ceres", "house": 7, "interpretation": "You nurture the partnership directly.", "weight": 9},
+        {"planet": "Pallas", "house": 1, "interpretation": "You bring wisdom to their approach.", "weight": 6, "research": "Pallas conj Pallas χ²=8.5"},
+        {"planet": "Pallas", "house": 5, "interpretation": "You strategize with their creativity.", "weight": 7},
+        {"planet": "Pallas", "house": 7, "interpretation": "You bring strategic wisdom to partnership.", "weight": 8},
+        {"planet": "Juno", "house": 1, "interpretation": "You bring commitment energy to their self.", "weight": 8, "research": "Juno conj Juno χ²=9.8"},
+        {"planet": "Juno", "house": 5, "interpretation": "You commit to their creative expression.", "weight": 8},
+        {"planet": "Juno", "house": 7, "interpretation": "You are committed to partnership.", "weight": 10},
+        {"planet": "Vesta", "house": 1, "interpretation": "You focus on their self.", "weight": 7, "research": "Vesta sextile North Node χ²=10.1"},
+        {"planet": "Vesta", "house": 5, "interpretation": "You dedicate focus to their creativity.", "weight": 7},
+        {"planet": "Vesta", "house": 7, "interpretation": "You dedicate focus to the partnership.", "weight": 8},
+        {"planet": "Vertex", "house": 1, "interpretation": "Fated connection to their self.", "weight": 10, "research": "Vertex conj North Node χ²=14.1"},
+        {"planet": "Vertex", "house": 5, "interpretation": "Fated creative/romantic connection.", "weight": 9},
+        {"planet": "Vertex", "house": 7, "interpretation": "Fated partnership.", "weight": 10},
+        {"planet": "North Node", "house": 1, "interpretation": "You help their destiny through self.", "weight": 8, "research": "Vertex-North Node aspects top"},
+        {"planet": "North Node", "house": 5, "interpretation": "You help their destiny through creativity/romance.", "weight": 8},
+        {"planet": "North Node", "house": 7, "interpretation": "You help their destiny through partnership.", "weight": 9}
+      ],
+      "their_planet_in_your_house": [
+        {"planet": "Sun", "house": 1, "interpretation": "Their identity energizes your self-expression.", "weight": 7, "research": "Tarvainen 1st house elevated"},
+        {"planet": "Sun", "house": 5, "interpretation": "Their identity inspires your creativity/romance.", "weight": 8, "research": "Tarvainen 5th house elevated"},
+        {"planet": "Sun", "house": 7, "interpretation": "Their identity manifests through partnership.", "weight": 9, "research": "Tarvainen 7th house elevated"},
+        {"planet": "Moon", "house": 1, "interpretation": "Their emotions directly affect your self.", "weight": 7},
+        {"planet": "Moon", "house": 4, "interpretation": "Their emotions connect with your home/family.", "weight": 8},
+        {"planet": "Moon", "house": 7, "interpretation": "Their emotions are channeled through partnership.", "weight": 8},
+        {"planet": "Venus", "house": 1, "interpretation": "Their values shape your self.", "weight": 7},
+        {"planet": "Venus", "house": 5, "interpretation": "Their love enhances your creativity.", "weight": 8},
+        {"planet": "Venus", "house": 7, "interpretation": "Their love directly affects your partnerships.", "weight": 9},
+        {"planet": "Mars", "house": 1, "interpretation": "Their drive energizes your self.", "weight": 6},
+        {"planet": "Mars", "house": 5, "interpretation": "Their passion inspires your creativity.", "weight": 8},
+        {"planet": "Mars", "house": 7, "interpretation": "Their drive is expressed through partnership.", "weight": 7},
+        {"planet": "Jupiter", "house": 1, "interpretation": "Their expansion boosts your confidence.", "weight": 6},
+        {"planet": "Jupiter", "house": 5, "interpretation": "Their optimism enhances your creativity.", "weight": 7},
+        {"planet": "Jupiter", "house": 9, "interpretation": "Their growth expands your philosophy.", "weight": 7},
+        {"planet": "Saturn", "house": 1, "interpretation": "Their structure disciplines your self.", "weight": 5},
+        {"planet": "Saturn", "house": 7, "interpretation": "Their commitment structures your partnerships.", "weight": 8},
+        {"planet": "Saturn", "house": 10, "interpretation": "Their discipline supports/restricts your career.", "weight": 7},
+        {"planet": "Ceres", "house": 1, "interpretation": "Their nurturing shapes your self.", "weight": 7, "research": "Ceres aspects frequent"},
+        {"planet": "Ceres", "house": 5, "interpretation": "Their care nurtures your creativity.", "weight": 8},
+        {"planet": "Ceres", "house": 7, "interpretation": "Their nurturing directly supports partnership.", "weight": 9},
+        {"planet": "Pallas", "house": 1, "interpretation": "Their wisdom guides your self.", "weight": 6, "research": "Pallas conj Pallas χ²=8.5"},
+        {"planet": "Pallas", "house": 5, "interpretation": "Their strategy enhances your creativity.", "weight": 7},
+        {"planet": "Pallas", "house": 7, "interpretation": "Their wisdom benefits partnership.", "weight": 8},
+        {"planet": "Juno", "house": 1, "interpretation": "Their commitment affects your self.", "weight": 8, "research": "Juno conj Juno χ²=9.8"},
+        {"planet": "Juno", "house": 5, "interpretation": "Their commitment to creativity/romance.", "weight": 8},
+        {"planet": "Juno", "house": 7, "interpretation": "Their commitment to partnership is primary.", "weight": 10},
+        {"planet": "Vesta", "house": 1, "interpretation": "Their focus on your self.", "weight": 7, "research": "Vesta aspects high"},
+        {"planet": "Vesta", "house": 5, "interpretation": "Their focus on your creativity.", "weight": 7},
+        {"planet": "Vesta", "house": 7, "interpretation": "Their focus on partnership.", "weight": 8},
+        {"planet": "Vertex", "house": 1, "interpretation": "Fated changes to your self.", "weight": 10, "research": "Vertex aspects top"},
+        {"planet": "Vertex", "house": 5, "interpretation": "Fated changes to your creativity/romance.", "weight": 9},
+        {"planet": "Vertex", "house": 7, "interpretation": "Fated partnership changes.", "weight": 10},
+        {"planet": "North Node", "house": 1, "interpretation": "Their destiny aligns with your self.", "weight": 8, "research": "Vertex-North Node top"},
+        {"planet": "North Node", "house": 5, "interpretation": "Their destiny aligns with your creativity.", "weight": 8},
+        {"planet": "North Node", "house": 7, "interpretation": "Their destiny aligns with partnership.", "weight": 9}
+      ]
+    },
+
+    "planet_pairs": {
+      "note": "Full 625 pairs are available in Hayden's Book. Here we list research-supported pairs with interpretations and weights.",
+      "research_supported": [
+        {"pair": "Sun-Sun", "aspect": "conjunct", "chi2": 7.5, "weight": 8, "interpretation": "Similarity of approach to 1:1 interactions; natural understanding."},
+        {"pair": "Sun-Venus", "aspect": "trine/conjunct/opposition", "research": "Westran sextillions:1", "weight": 10, "interpretation": "Mutual appreciation; you soften their expression; they like you."},
+        {"pair": "Sun-Juno", "aspect": "opposition (W→H), trine (H→W)", "weight": 8, "interpretation": "You can use this angle to secure commitment; they commit to you."},
+        {"pair": "Venus-Venus", "aspect": "any harmonious", "weight": 9, "interpretation": "Similar socialization styles; on same page as communicators."},
+        {"pair": "Venus-Mars", "aspect": "soft aspects", "chi2": 5.0, "weight": 7, "interpretation": "You have natural pull over their impulses; sexual compatibility."},
+        {"pair": "Venus-Juno", "aspect": "trine", "chi2": 5.5, "weight": 8, "interpretation": "They see your communication as commitment; you bond through values."},
+        {"pair": "Mars-Juno", "aspect": "trine", "weight": 7, "interpretation": "You use angle to request their attention; they see you as insinuating."},
+        {"pair": "Juno-Juno", "aspect": "conjunct", "chi2": 9.8, "weight": 10, "interpretation": "Similar commitment styles; mutual understanding of partnership."},
+        {"pair": "Ceres-Ceres", "aspect": "conjunct", "chi2": 8.8, "weight": 9, "interpretation": "Similar approach to nurturing; compatibility in care."},
+        {"pair": "Pallas-Pallas", "aspect": "conjunct", "chi2": 8.5, "weight": 9, "interpretation": "Similar bases for social action; shared warrior spirit."},
+        {"pair": "Vesta-Vesta", "aspect": "opposition", "chi2": 9.0, "weight": 5, "interpretation": "Similar focus but opposed; tension in dedication."},
+        {"pair": "Vertex-North Node", "aspect": "conjunct", "chi2": 14.1, "weight": 10, "interpretation": "Fated connection; life-changing encounter; destined partnership."},
+        {"pair": "Pluto-Ceres", "aspect": "trine", "chi2": 9.1, "weight": 9, "interpretation": "Transformative power flows with nurturing; deep care empowers change."},
+        {"pair": "Pluto-Chiron", "aspect": "opposition", "chi2": 9.8, "weight": 9, "interpretation": "Wife's transformation challenges husband's wounds; healing through intensity."},
+        {"pair": "Ascendant-Ceres", "aspect": "square", "chi2": 11.8, "weight": 9, "interpretation": "Tension between self-presentation and nurturing; husband's approach challenges wife's caretaking."}
+      ]
+    },
+
+    "angle_reference": {
+      "1": "natural behavior",
+      "2": "self-value",
+      "3": "thoughts",
+      "4": "wants",
+      "5": "1:1 interaction",
+      "6": "work",
+      "7": "communication",
+      "8": "power",
+      "9": "image promotion",
+      "10": "control",
+      "11": "social talk",
+      "12": "impression",
+      "13": "persona",
+      "14": "physical presence",
+      "15": "room hijacking",
+      "16": "family values",
+      "17": "management",
+      "18": "rationality",
+      "19": "ingroups",
+      "20": "magnetism",
+      "21": "creation",
+      "22": "career/reputation",
+      "23": "uniqueness",
+      "24": "works of imagination",
+      "25": "psychology",
+      "26": "fans & following",
+      "27": "insight",
+      "28": "morality",
+      "29": "charisma over groups",
+      "30": "critical analysis",
+      "31": "networks",
+      "32": "mysterious allure",
+      "33": "rallying",
+      "34": "command",
+      "35": "intellectual curiosity",
+      "36": "memorability"
+    }
+  },
+
+  "composite": {
+    "research_connections": {
+      "wedding_day_transits": {
+        "husbands": ["Vesta to Mercury/Ascendant", "Mercury or Venus to North Node", "Juno to Part of Fortune"],
+        "wives": ["Vesta to Ascendant/Part of Fortune", "Mars to Midheaven", "Pluto opposite Moon", "Sun conjunct Moon"],
+        "interpretation": "These transits activate the composite chart at the moment of commitment, suggesting the composite represents the relationship as a living entity."
+      }
+    },
+    "pairs": [
+      {"pair": "Sun-Moon", "meaning": "The relationship's core emotional expression; how it feels."},
+      {"pair": "Sun-Venus", "meaning": "How the relationship expresses love and values."},
+      {"pair": "Sun-Mars", "meaning": "The relationship's drive and action orientation."},
+      {"pair": "Venus-Mars", "meaning": "How the relationship balances love and desire."},
+      {"pair": "Juno-Juno", "meaning": "The relationship's commitment style and partnership expectations."}
+    ]
+  },
+
+  "cocktails": [
+    {
+      "name": "Interaction Purpose",
+      "pairs": ["Jupiter them-Juno you", "Moon-Moon", "Jupiter you-Chiron them", "Uranus them-Juno you", "Selene them-Fortune you", "Selene you-Fortune them"],
+      "template": "The other and I are on the same page in our wants regarding [Moon-Moon]. Recognizing them strongly for their [Jupiter me-Chiron them], I gain increased experience and skill when it comes to handling this side of their world. My newfound experience can be applied to this same area of life far beyond my dealings with them alone. Overall, they are in my world to help me hone how I project my [Selene them-Fortune me]. I am in their world to help them build on how they use their [Selene me-Fortune them]. Throughout the exchange, the main thing I get lies in [Uranus them-Juno me]. Over the long term my commitment to them will change me in the area of [Jupiter them-Juno me].",
+      "weight": 9,
+      "research_support": "Vertex-North Node (χ²=14.1) and Juno-Juno (χ²=9.8) support fated purpose and shared commitment understanding."
+    },
+    {
+      "name": "Synastric Dream Trio",
+      "pairs": ["Moon them-Mercury you", "Moon you-Selene them", "Mercury you-Selene them"],
+      "template": "When I precede sleep with [Moon me-Selene them] heavy on my mind and the other person as a significantly related interaction, I have a much easier time dreaming of them. Working to dream of the angle is more important than working to dream of the person. If the person isn't already close to me, they tend to be involved in a scenario associated with our [Moon me-Selene them]. The less connected they are to me in this angle area, the less likely they are to look like themselves. In waking they can use their [Moon them-Mercury me] to elicit responses in my body. In the dream, they are likely to pull [Mercury me-Selene them] from me as a behavior.",
+      "weight": 5
+    },
+    {
+      "name": "Match",
+      "pairs": ["Sun them-Moon you", "Lilith them-Vesta you", "Chiron them-Bacchus you"],
+      "template": "Other seems to read my thoughts when it comes to [Sun them-Moon me]. They'd also be pretty impressive to my friends in their [Chiron them-Bacchus me], walking around with that [Lilith them-Vesta me] of theirs.",
+      "weight": 6
+    },
+    {
+      "name": "Future Image",
+      "pairs": ["MC you-Selene them", "Jupiter them-Juno you", "Mars them-Ceres you", "Jupiter them-Fortune you", "ASC them-Fortune you", "Selene them-Ceres you", "Node you-Juno them", "Selene you-Hera them", "Neptune them-Hera you", "Node them-Hera you", "Lilith them-Bacchus you", "Sun them-Hera you", "Mercury you-Juno them", "Selene you-Fortune them", "Chiron them-Vesta you"],
+      "template": "This person inspires me immensely through their [Mars them-Ceres me]. They have a strange way of expressing [Selene them-Ceres me] without trying and provide a welcome companion for me in [Mercury me-Juno them]. We're bound together through [Neptune them-Hera me], conveying our [Node them-Hera me] there. The exchange gives us the space we need to successfully [Lilith them-Bacchus me] as we would with old friends. Our [Sun them-Hera me] is a point of mutual charm as we appear to make a great team throughout my expression of my [MC me-Selene them]—the circumstances under which I first realized their talent too. It doesn't have to be all play though. When it's time to work, they use their [Node me-Juno them] to add to my doings. I explore new paths in [ASC them-Fortune me] with this person, and over time I become stronger in my [Jupiter them-Juno me] thanks to them. Even if we separate, it will be easy for me to remember them for their [Selene me-Fortune them]. If we do separate it will be partly because of a change in their [Selene me-Hera them]. If we are to stay together, I will continue to support this goal of theirs as strongly as possible, clearing a path for us with my [Chiron them-Vesta me].",
+      "weight": 9,
+      "research_support": "Pluto-Ceres (χ²=9.1), Pluto-Chiron (χ²=9.8), and Juno-Venus/Mars patterns support transformative dynamics."
+    },
+    {
+      "name": "Entertainer",
+      "pairs": ["MC you-Ceres them", "Moon them-Selene you", "Fortune them-Ceres you", "Lilith them-Eros you", "Pallas them-Bacchus you", "Fortune you-Ceres them", "Node you-Ceres them", "Saturn you-Pluto them", "Pallas them-Juno you", "Sun you-Ceres them", "Uranus you-Vesta them"],
+      "template": "If there were a single phrase for how the other person likes to have fun (in my eyes) it would be through '[Pallas them-Juno me] which allows them to feel [Saturn me-Pluto them].' As for the other person's experiences during their fun, they like for the fun situation they're interacting with to grow their [Sun me-Ceres them]. It makes them confident to feel as though they have shown [Moon them-Selene me] and that they're recognized for the potency of their [Pallas them-Bacchus me] among my friends. Though I find [Lilith them-Eros me] with them particularly exciting, I don't mind being pushed by their [Fortune me-Ceres them] as long as I get to do the pushing with my [Fortune them-Ceres me]. The main downside to their kind of fun is that they can go too far in their [MC me-Ceres them] for me to handle. Still I had some idea when we first connected over [Node me-Ceres them] about the kind of person I was connecting to. [Node me-Ceres them] is what they reinforce when we have fun together. [Uranus me-Vesta them] is the area which sponsors some of the coolest joint experiences we'll ever have.",
+      "weight": 6
+    },
+    {
+      "name": "Are They Interested?",
+      "pairs": ["Uranus you-Bacchus them", "Ascendant them-Juno you", "Venus you-Jupiter them", "Venus them-Midheaven you", "Mars you-Midheaven them", "Mars you-Eros them", "Mars them-Vesta you", "Ascendant them-Hera you", "Node them-Fortune you", "Chiron you-Hera them", "Vertex you-Juno them"],
+      "template": "Ping. As a test of their interest in exchanging with me (before I put in the work to win them over), I can use my [Mars me-Eros them] on them and watch how the other person reacts. Their reaction to this family of behaviors on my part will tell how they receive my efforts at firing them up in general. Unless I am helping them express their [Mars them-Vesta me], they are more likely to ignore me though. Backing them up here is incredibly important for winning them over. Related to this, it is very valuable for them to build something enduring in the realm of [Venus them-Midheaven me] in the world. Prior to us getting along, the other person's display of [Mars me-Midheaven them] against me shows where I have intruded upon their desire to express. As we get along, they come to display this same behavior in my favor, provided I show them that I like how they do this. Even as a stranger, for better or worse, my [Ascendant them-Hera me] will be difficult for them to ignore. Once we get our exchange working, they may even come to see this side of me as irresistible. Assuming the other person doesn't distrust me, I can flatter them through my show of [Venus me-Jupiter them] to help soften them up. Gradually, I earn their respect through disciplined attention to my own [Node them-Fortune me]. This particular trait of mine might take quite a while to register with them, though. And if they never come to respect it, that's an indication that they may actually want to keep me out of their lives. Perhaps they will want to keep me out, but even then I may still force their cooperation through determined use of my [Chiron me-Hera them] to bring them over to my side. Whether or not I win the other person over, they pay strong attention to my [Vertex me-Juno them] (even if I'm not aware of this). Once I've won them over, I have another test available to see if they are actually interested in me as a person: When I convey my [Uranus me-Bacchus them] to them, do they care? Finally, if they're really really convinced, they'll show it by voluntarily offering their [Ascendant them-Juno me].",
+      "weight": 8
+    },
+    {
+      "name": "Clique Entry",
+      "pairs": ["Midheaven-Midheaven", "Venus you-Bacchus them", "Mars you-Bacchus them", "Neptune you-Bacchus them", "ASC you-Bacchus them", "MC them-Selene you", "Hera you-Bacchus them", "Vertex you-Bacchus them", "Pallas you-Bacchus them"],
+      "template": "From the beginning, without having made much effort, I have the ability to easily influence the other person's friends through [ASC me-Bacchus them]. For better or worse. One basic step in winning over those friends lies in my being recognized as a great partner to the person in the realm of [Mars me-Bacchus them]. By drawing forth [Pallas me-Bacchus them] from the person in a way that supports our working together, I can extract their eventual friendship. In general though, in order to steer the friends directly, I should concentrate on how I look during [ASC me-Bacchus them] rather than trying to steer the group directly. I can't 'push' a collection of eyes, only impress them. And in the event that I'm not interested in the person themselves, but really just want to win over the friends, I'll tend to elevate those friends in their [Neptune me-Bacchus them]. But I can also become too popular here if using this talent is my main aim; excessive popularity among the person's friends in this area may make the person jealous, straining our relationship. The ultimate test of my success in compelling the friends lies in whether that group shows me its [Vertex me-Bacchus them] positively. Sometimes I'm less interested in winning the group over and more interested in simply getting their approval of my association with the person. People are generally inclined to associate me with the other person in our [Midheaven-Midheaven], but I'll need even further for those friends to identify me as a strong partner to the person in [MC them-Selene me]. The other and I gain the attention of many when we [Hera me-Bacchus them] together, so my aim is to show this favorably. My 1:1 communication with the other over [Venus me-Bacchus them] has an interesting way of spreading to their friends.",
+      "weight": 5
+    },
+    {
+      "name": "Summoner",
+      "pairs": ["Neptune them-Pluto you", "Neptune them-Node you", "Uranus them-Pluto you", "Node you-Selene them", "MC*-Vertex* composite"],
+      "template": "By seeking to express [Neptune them-Node me] in my [Neptune them-Pluto me], I widen the space available for the other person to appear in my life. Picturing our [MC*-Vertex* composite] helps me envision them. The other person typically shows up bringing [Uranus them-Pluto me] into my life while we jointly work on projecting their [Node me-Selene them].",
+      "weight": 6
+    },
+    {
+      "name": "Longevity",
+      "pairs": ["Sun them-Midheaven you", "Ascendant you-Juno them", "Pluto you-Juno them", "Venus them-Juno you", "Sun them-Hera you", "Jupiter them-Hera you", "Saturn them-Hera you", "Mercury you-Juno them", "Lilith them-Bacchus you", "Neptune you-Pluto them"],
+      "template": "When my and the other person's [Mercury me-Juno them] is impressively favorable to me, I am more inclined to keep a long-term place for them in my life. This is especially true when their [Lilith them-Bacchus me] meets the kind of standards that I believe my true friends would approve of. Being a part of this association helps me keep my sense of [Saturn them-Hera me] strong. Their [Neptune me-Pluto them] is the context under which I am invited into their life. There, we focus on [Pluto me-Juno them] as their primary focus for communication. We are most 'together,' though, when talking about [Venus them-Juno me]. The other person has a way about them which can be described as [Ascendant me-Juno them]. Maybe it's me who draws this out of them, though. They can be unusual in how they show their [Jupiter them-Hera me], yet I provide a safe haven for them in this which makes us stronger. Embedded in their interaction with me is their ability to draw [Sun them-Midheaven me], and I am inspired to show [Sun them-Hera me] alongside them.",
+      "weight": 8,
+      "research_support": "Juno aspects, Saturn aspects, and North Node connections support longevity."
+    },
+    {
+      "name": "Will We Last",
+      "pairs": ["Ascendant you-Hera them", "Sun you-Midheaven them", "Moon them-Node you", "Ascendant them-Hera you", "Fortune you-Hera them", "Moon you-Venus them", "Venus you-Hera them", "Saturn-Saturn"],
+      "template": "Very early on in my exchange with the other person, we will need to build a solid foundation in [Moon them-Node me] in order for us to survive as interactants. They will then need to think of me as a harmonious influence on them in their [Fortune me-Hera them]. From there, where the other person flatters me and pays attention to my [Moon me-Venus them], where they are attached to our conversations about [Venus me-Hera them], and given that we have similar approaches to control of our [Saturn-Saturn]—all of which are rooted in our favorable self-expression—we then have a formula for automatic longevity. It is important that these three areas are easily and favorably 'self-expressed' in our lives. Given that the other person and I can last a long time in our association, their continuing to donate their [Sun me-Midheaven them] to the interaction will be proof that they still acknowledge my actions in their life. In general they are prone to bonding with situations and people when [Ascendant me-Hera them]. They hold me in high esteem in [Ascendant them-Hera me].",
+      "weight": 9,
+      "research_support": "Moon-Node and Saturn-Saturn supported by Astro Investigators; house placements by Tarvainen."
+    },
+    {
+      "name": "Glue Trap",
+      "pairs": ["Saturn you-Vertex them", "Pluto you-Midheaven them", "Venus you-Juno them", "Mercury them-Vesta you", "Jupiter you-Saturn them", "Pluto them-Vertex you", "ASC them-Vertex you", "ASC them-Vesta you", "Selene you-Lilith them", "Vertex you-Hera them", "Moon you-Venus them", "Sun you-Chiron them", "Eros them-Bacchus you", "Chiron-Chiron"],
+      "template": "They found me knee deep in my [Moon me-Venus them] and added to my life, where their way with [Jupiter me-Saturn them] seemed to complement mine. We appeared to have intertwined paths as [ASC them-Vertex me], and I found their [ASC them-Vesta me] well worth paying attention to. It has been too easy for me to remain hooked on their [Vertex me-Hera them]. Now I am caught up in their [Saturn me-Vertex them] as they seem to get away with murder doing [Selene me-Lilith them] things—the most severe among their deeds constantly attacking who I am as a [Pluto them-Vertex me]. This is made even worse by their very potent [Pluto me-Midheaven them]. And then they keep rubbing my face in their [Venus me-Juno them]—apparently just to remain on the mind. [Chiron-Chiron] was what I should have enjoyed sharing with them, but instead I learned [Sun me-Chiron them] while they wrapped me up in their [Mercury them-Vesta me]. Perhaps I left them in the cold with my [Eros them-Bacchus me], refusing to accept the intensity they had to offer. And this will have been part of their main issue with me. Now they still threaten to invade other ideas that I create here. But I have a way of escaping their grip should I ever decide to do so...",
+      "weight": 7
+    },
+    {
+      "name": "Severance",
+      "pairs": ["Mars them-Hera you", "Moon you-Juno them", "Pluto them-Midheaven you", "Chiron you-Bacchus them", "Mercury you-Saturn them", "Midheaven them-Hera you", "Jupiter you-Saturn them", "Chiron them-Pallas you"],
+      "template": "I'm done with this person. But before I can successfully end things in my own mind with total finality, I should prepare to replace the role they currently play in my [Midheaven them-Hera me] with the role of another. Next, I will give myself credit for growing against the experiences in [Mars them-Hera me] which they handed me. I'm better in light of the choices I made in this area. I'll take the credit and my lessons and go from there, replacing their [Jupiter me-Saturn them] with a better means of disciplining myself in this same area. I don't need to keep getting served the hard way by this person. As I exit, I'll continue to use the very characteristic which the exchange with this person has squeezed out of me—my way with [Moon me-Juno them]—until I get bored. Might as well put it to good use. But I'll use it on things which I'll actually want to keep around after they're gone. I won't waste the skill they raised in me on them. Should this person attempt to keep influencing me, I'll show more [Chiron me-Bacchus them] (which I know overrides them), and use my [Mercury me-Saturn them] to suppress them. Lastly, I will avoid thinking of [Chiron them-Pallas me] in the same way and turn my attention to someone who does this better. Better under the replacement person, I have no doubt that they'll see me as one of the strongest [Pluto them-Midheaven me] they ever encountered.",
+      "weight": 6
+    },
+    {
+      "name": "Adversary",
+      "pairs": ["Moon them-Juno you", "Moon you-Juno them", "Neptune you-Juno them", "Mars them-Node you", "MC them-Chiron you", "Selene them-Lilith you"],
+      "template": "Usually because of who we were before meeting, I push this person to expose more of their wishes in [Moon them-Juno me] while they draw out my wants in [Moon me-Juno them]. They seem to have a natural eye for my weaknesses in [MC them-Chiron me], and this is indeed the tool they use to cut me down as we fight under [Moon them-Juno me] circumstances. It looks unreasonably easy for them to try to direct my [Mars them-Node me] even when they have no clue regarding what they're looking at or how to direct it. They simply want influence there. Whatever their talents may be as [Selene them-Lilith me], I frustrate their ability to show through my own non-response. And this is perhaps the biggest indicator of whether or not they hate me for something that I've done: Have I thwarted their confident advancement on me in [Selene them-Lilith me]? If not, maybe they were just programmed to be nasty to me as I attempt to [MC them-Chiron me]. If this isn't true either, then maybe they don't actually hate me. Maybe they are fighting their own quest for significance as [Mars them-Node me] in my life. Whatever the case, by the time they officially began standing against me, I realized that I should not rely on my impressions of their [Neptune me-Juno them] to tell me anything about their actual stance towards me.",
+      "weight": 7
+    },
+    {
+      "name": "Oppressor",
+      "pairs": ["Mercury you-Saturn them", "Mars you-Saturn them", "Uranus you-Ceres them", "Mercury them-Vertex you", "Moon you-Mercury them", "Midheaven me-Mars them", "Selene them-Lilith you", "Midheaven you-Pluto them"],
+      "template": "Insensitive to their issues with [Moon me-Mercury them], I back them into a corner by frustrating their sense of effectiveness here. Where they attempt to establish order and control, I say or do things which both (1) highlight the flaws in their [Mercury me-Saturn them] as well as necessitate that they put even more work to fix their [Mars me-Saturn them]—no matter how good they already think it is. Regardless of how skilled or high ranking they may be, in their company I easily determine the last word on matters of [Uranus me-Ceres them], even if I can't say so out loud. Why? Because the way they choose to push me here directly affects what people say about them. Through simple ongoing exposure to me, they automatically adjust their [Mercury them-Vertex me] to accommodate my changes. How I choose to change greatly affects those areas which they do and don't see as problems. My main weapon against them is to remain as realistically distant from their [Selene them-Lilith me] influence as possible, while still asserting my status as unmatched in [Midheaven me-Pluto them]. When I stop receiving their [Midheaven me-Mars them] after having been hit with it for so long, I can consider them to have given up.",
+      "weight": 6
+    },
+    {
+      "name": "Enabler",
+      "pairs": ["Venus them-Pluto you", "Sun you-Pluto them", "Moon you-Fortune them", "Mars them-Selene you", "Vesta them-Hera you", "Vesta you-Juno them", "Juno you-Hera them", "Juno them-Eros you"],
+      "template": "The other person has responsibilities they must tend to in society, but my supporting their [Vesta me-Juno them] helps lighten their burdens. They can be a super strong inspiration to me as [Venus them-Pluto me], and with very little effort on my part they only grow stronger in this area as the exchange goes on. Also automatic is my ability to raise their confident [Mars them-Selene me]. The other person is more inclined to make risky moves in [Juno me-Hera them], largely because I support their doing so and can serve as a safe place for them return to if things should fail. I reduce their [Moon me-Fortune them]-related insecurities. Through my anchoring of their [Vesta them-Hera me], we find that things just seem to work out better for them. I use [Juno them-Eros me] to inspire their creative flow when they need a boost. One ultimate goal for our exchange is to help them reflect a powerful [Sun me-Pluto them], which I do through my normal interaction with them.",
+      "weight": 8
+    },
+    {
+      "name": "Challenger",
+      "pairs": ["Mars-Bacchus both", "Sun them-Neptune you", "Saturn them-Lilith you", "Saturn-Chiron you", "ASC them-MC you", "Vertex-Vertex", "Pluto them-Selene you", "MC you-Vertex them", "ASC them-Pallas you"],
+      "template": "Dismissing the world's advice when it comes to [my own Saturn-Chiron], I team up with Other over the subject of [Pluto them-Selene me] to get our [Vertex-Vertex]-related concerns under control. We understand each other's aims through [MC me-Vertex them] and use that understanding to get ourselves publicly seen as [ASC them-MC me] who put their [Saturn them-Lilith me] under the spotlight in our quest to build our [ASC them-Pallas me] in the world. We carry out our work against the backdrop of [Sun them-Neptune me], ultimately establishing each of us (the Mars person in [Mars-Bacchus both]) as great in [Mars-Bacchus both].",
+      "weight": 7
+    },
+    {
+      "name": "Great Riches (self chart)",
+      "pairs": ["Pallas-Hera", "True Node-Lilith", "Ascendant-Sun", "Pallas-Vesta", "True Node-Vesta", "Fortune-Vesta", "Midheaven-Mars", "Mean Node-Vesta", "Fortune-Vertex", "Midheaven-Uranus", "Jupiter-Pluto"],
+      "template": "Broadly speaking, I am best at making money by [doing True Node-Vesta things], which I think back on as showing my ability to [Mean Node-Vesta]. For great riches, though, it is important to [Pallas-Hera] in the execution of [Pallas-Vesta]. In doing so, it is also important that I (1) build [Fortune-Vesta] for those who work with me, (2) am considered an innovator among [Node-Lilith], (3) am considered a field leader in [MC-Mars], and (4) am noted among the masses for my [MC-Uranus]. My expressive field is [ASC-Sun]. I meet the standards of societal pressure in [Jupiter-Pluto]. The money I make is a measure of [Fortune-Vertex] placed upon others.",
+      "weight": 5
+    },
+    {
+      "name": "Interpersonal Calling (self chart)",
+      "pairs": ["Sun-Node", "Moon-Node", "Sun-Moon"],
+      "template": "As an ideal interactant with others, I [Sun-Node] based on my intent to [Moon-Node], and am most self-contented when [showing Sun-Moon] in those matters.",
+      "weight": 7
+    },
+    {
+      "name": "Inner Mastery (self chart)",
+      "pairs": ["Sun-Moon", "Node-Selene", "Juno-Hera"],
+      "template": "Having found inner mastery, I feel self-contented as I [Sun-Moon] amidst my enjoyable commitment to [Juno-Hera]. Here it is destiny that I play out my high talent as [Node-Selene].",
+      "weight": 8
+    }
+  ],
+
+  "research": {
+    "astro_investigators_2005": {
+      "sample": 1578,
+      "top_aspects": [
+        {"pair": "Vertex conj North Node (H→W)", "chi2": 14.1},
+        {"pair": "Asc square Ceres (H→W)", "chi2": 11.8},
+        {"pair": "MC conj Sun (H→W) [SELDOM]", "chi2": 11.1},
+        {"pair": "Vesta sextile North Node (W→H)", "chi2": 10.1},
+        {"pair": "Juno conj Juno (H→W)", "chi2": 9.8},
+        {"pair": "Pluto opp Chiron (W→H)", "chi2": 9.8},
+        {"pair": "Saturn sextile North Node (W→H) [SELDOM]", "chi2": 9.5},
+        {"pair": "Vertex opp North Node (W→H)", "chi2": 9.4},
+        {"pair": "Pluto trine Ceres (H→W)", "chi2": 9.1},
+        {"pair": "Vesta opp Vesta (W→H) [SELDOM]", "chi2": 9.0}
+      ]
+    },
+    "tarvainen_2011": {
+      "sample": 20895,
+      "finding": "Partner's Sun in 1st, 5th, 7th houses significantly elevated"
+    },
+    "westran_2005_2019": {
+      "sample": 2600,
+      "finding": "Progressed Sun-Venus harmonious aspects at onset have sextillions:1 significance"
+    }
+  },
+
+  "methodology": {
+    "step_by_step_guide": [
+      {
+        "step": 1,
+        "name": "Obtain accurate birth data",
+        "description": "Ensure birth times are as accurate as possible (Rodden Rating B or better). Use noon if unknown, but note reduced precision for house placements."
+      },
+      {
+        "step": 2,
+        "name": "Generate charts",
+        "description": "Create natal charts for both individuals, synastry chart (aspect table), composite chart (nearest midpoint with ASC*/MC*/Vx*/Fortune*), and optionally relative chart for trios."
+      },
+      {
+        "step": 3,
+        "name": "Read all conjuncts in synastry",
+        "description": "Identify all conjunct pairs (0°-9.5°). These show the most natural, automatic dynamics. Use Table 19-9 from Hayden's Book. Group interpretations to form a baseline summary."
+      },
+      {
+        "step": 4,
+        "name": "Apply weighting system",
+        "description": "Assign weights to each pair based on research significance: χ² > 10 (weight 10), 9-10 (weight 9), 8-9 (weight 8), 7-8 (weight 7), etc. Also consider planet weights from foundations. Sum weighted scores for overall compatibility assessment."
+      },
+      {
+        "step": 5,
+        "name": "Analyze planets in houses",
+        "description": "Check both directions (your planets in their houses, their planets in your houses). Focus on houses 1,5,7 as these are statistically elevated for partner's Sun (Tarvainen). Also note house 10 for career dynamics (MC conj Sun seldom)."
+      },
+      {
+        "step": 6,
+        "name": "Analyze all planet pairs",
+        "description": "Go through all 625 pairs (use Hayden's Book as reference). Prioritize pairs with high research support (Vertex-North Node, Juno-Juno, Ceres-Ceres, Pallas-Pallas, Vesta-North Node, Pluto-Ceres, Pluto-Chiron, etc.). Note aspects and interpret using Table 19-9."
+      },
+      {
+        "step": 7,
+        "name": "Apply cocktails",
+        "description": "Use the 19 cocktails to answer specific questions. Cocktails with higher weight (8-10) should be prioritized (Interaction Purpose, Future Image, Will We Last, Are They Interested, Enabler, Inner Mastery). Fill in templates with actual angles."
+      },
+      {
+        "step": 8,
+        "name": "Consider directional patterns",
+        "description": "Note whether aspects are husband→wife or wife→husband. Oppositions tend to be more husband→wife, conjunctions more wife→husband. This reveals projective vs. identificatory dynamics."
+      },
+      {
+        "step": 9,
+        "name": "Analyze composite chart",
+        "description": "Look for outs (composite planets conjunct natal planets). Check wedding day transits if applicable. Use composite pairs to understand the relationship's joint identity."
+      },
+      {
+        "step": 10,
+        "name": "Synthesize and prioritize",
+        "description": "Create a summary of strongest connections (weight > 8). Identify key themes (fated connection, commitment resonance, nurturing compatibility, etc.). Use these to answer the querent's questions."
+      },
+      {
+        "step": 11,
+        "name": "Consider Seldom aspects",
+        "description": "Note aspects that are statistically less frequent (e.g., MC conj Sun, Saturn sextile North Node, Vesta opp Vesta). These may indicate areas of avoidance or challenge."
+      },
+      {
+        "step": 12,
+        "name": "Provide actionable advice",
+        "description": "Based on the interpretation, offer practical guidance on how to nurture the relationship, what to expect, and how to navigate challenges."
+      }
+    ],
+
+    "weighting_system": {
+      "planet_weights": {
+        "Sun": 10,
+        "Moon": 8,
+        "Mercury": 6,
+        "Venus": 9,
+        "Mars": 8,
+        "Jupiter": 7,
+        "Saturn": 7,
+        "Uranus": 5,
+        "Neptune": 5,
+        "Pluto": 8,
+        "Ascendant": 7,
+        "Midheaven": 6,
+        "Ceres": 9,
+        "Chiron": 8,
+        "Selene": 4,
+        "Lilith": 4,
+        "Vertex": 10,
+        "North Node": 9,
+        "Part of Fortune": 6,
+        "Vesta": 9,
+        "Pallas": 8,
+        "Juno": 10,
+        "Hera": 5,
+        "Eros": 5,
+        "Bacchus": 4
+      },
+      "aspect_weights": {
+        "conjunct": {"research_multiplier": 1.2, "base": 8},
+        "opposition": {"research_multiplier": 1.1, "base": 7},
+        "trine": {"research_multiplier": 1.1, "base": 7},
+        "square": {"research_multiplier": 1.0, "base": 6},
+        "sextile": {"research_multiplier": 1.1, "base": 7},
+        "other": {"research_multiplier": 0.8, "base": 5}
+      },
+      "house_weights": {
+        "1": 8,
+        "5": 8,
+        "7": 9,
+        "10": 7,
+        "other": 5
+      },
+      "research_chi2_weights": {
+        ">10": 10,
+        "9-10": 9,
+        "8-9": 8,
+        "7-8": 7,
+        "5-7": 6,
+        "<5": 5
+      },
+      "calculation_note": "For each pair, combine planet weight, aspect weight, house weight (if applicable), and research chi2 weight. Average or sum depending on context. Higher scores indicate stronger significance."
+    }
+  },
+
+  "tables": {
+    "angle_families_by_degree": {
+      "0": "conjunct",
+      "10": "III-inconjunct",
+      "10.283": "III-undecile",
+      "10.583": "III-decile",
+      "10.917": "III-novile",
+      "11.25": "III-octile",
+      "11.617": "III-septile",
+      "12": "III-sextile",
+      "12.417": "III-quintile",
+      "12.85": "III-square",
+      "13.333": "III-trine",
+      "13.85": "III-opposition",
+      "14.4": "III-conjunct",
+      "15": "II-inconjunct",
+      "15.65": "II-undecile",
+      "16.367": "II-decile",
+      "17.15": "II-novile",
+      "18": "II-octile",
+      "18.95": "II-septile",
+      "20": "II-sextile",
+      "21.183": "II-quintile",
+      "22.5": "II-square",
+      "24": "II-trine",
+      "25.717": "II-opposition",
+      "27.7": "II-conjunct",
+      "30": "semisextile",
+      "36": "decile",
+      "40": "novile",
+      "45": "semisquare",
+      "51.433": "septile",
+      "60": "sextile",
+      "72": "quintile",
+      "90": "square",
+      "120": "trine",
+      "135": "sesquiquadrate",
+      "144": "biquintile",
+      "150": "inconjunct",
+      "180": "opposition"
+    },
+
+    "quick_angle_reference": {
+      "1": "natural behavior",
+      "2": "self-value",
+      "3": "thoughts",
+      "4": "wants",
+      "5": "1:1 interaction",
+      "6": "work",
+      "7": "communication",
+      "8": "power",
+      "9": "image promotion",
+      "10": "control",
+      "11": "social talk",
+      "12": "impression",
+      "13": "persona",
+      "14": "physical presence",
+      "15": "room hijacking",
+      "16": "family values",
+      "17": "management",
+      "18": "rationality",
+      "19": "ingroups",
+      "20": "magnetism",
+      "21": "creation",
+      "22": "career/reputation",
+      "23": "uniqueness",
+      "24": "works of imagination",
+      "25": "psychology",
+      "26": "fans & following",
+      "27": "insight",
+      "28": "morality",
+      "29": "charisma over groups",
+      "30": "critical analysis",
+      "31": "networks",
+      "32": "mysterious allure",
+      "33": "rallying",
+      "34": "command",
+      "35": "intellectual curiosity",
+      "36": "memorability"
+    }
+  }
+}

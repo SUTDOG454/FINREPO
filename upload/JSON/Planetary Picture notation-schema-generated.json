@@ -1,0 +1,46 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"aspect_delineations": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"aspect_type": {
+								"type": "string"
+							},
+							"combination": {
+								"type": "string"
+							},
+							"combination_type": {
+								"type": "string"
+							},
+							"delineation": {
+								"type": "string"
+							},
+							"source_context": {
+								"type": "string"
+							},
+							"effective_manifestation": {
+								"type": "string"
+							},
+							"focal_point": {
+								"type": "string"
+							},
+							"ineffective_manifestation": {
+								"type": "string"
+							},
+							"midpoint_pair": {
+								"type": "string"
+							}
+						}
+					}
+				]
+			}
+		}
+	}
+}

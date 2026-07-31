@@ -1,0 +1,46 @@
+{
+  "asteroid_database": {
+    "description": "A database of astrological asteroids with optional correspondence to the Chaldean planetary rulers.",
+    "data_format": "JSON array of objects",
+    "fields": [
+      {
+        "field_name": "name",
+        "description": "The proper name of the asteroid (e.g., 'Juno', 'Chiron').",
+        "data_type": "string",
+        "is_required": true
+      },
+      {
+        "field_name": "number",
+        "description": "The asteroid's official catalog number (e.g., '3', '2060').",
+        "data_type": "integer",
+        "is_required": true
+      },
+      {
+        "field_name": "symbol",
+        "description": "Astrological symbol, if commonly used.",
+        "data_type": "string",
+        "is_required": false
+      },
+      {
+        "field_name": "primary_themes",
+        "description": "Core astrological meanings and keywords.",
+        "data_type": "array",
+        "is_required": true
+      },
+      {
+        "field_name": "mythological_figure",
+        "description": "The deity, person, or being from mythology it's named for.",
+        "data_type": "string",
+        "is_required": false
+      },
+      {
+        "field_name": "chaldean_correspondence",
+        "description": "The classical Chaldean planet whose archetype it most closely aligns with. Based on thematic overlap, not traditional rulership.",
+        "data_type": "string",
+        "is_required": false,
+        "allowed_values": ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon", null],
+        "example": "The asteroid 'Juno' (commitment) may correspond to 'Venus' (relationships)."
+      }
+    ]
+  }
+}

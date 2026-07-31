@@ -1,0 +1,57 @@
+{
+  "name": "string",
+  "number": "integer",
+  "discovery_date": "string (YYYY-MM-DD)",
+  "discoverer": "string",
+  "mythology": {
+    "greek": "string",
+    "roman": "string",
+    "story": "string"
+  },
+  "keywords": ["array", "of", "keywords"],
+  "interpretations": {
+    "natal": {
+      "general": "string",
+      "by_sign": [{"sign": "Aries", "interpretation": "string"}, ...],
+      "by_house": [{"house": 1, "interpretation": "string"}, ...]
+    },
+    "synastry": {
+      "description": "string",
+      "aspects": [{"planet": "Sun", "interpretation": "string"}, ...],
+      "special_notes": "string"
+    },
+    "aspects": {
+      "conjunction": "string",
+      "sextile": "string",
+      "square": "string",
+      "trine": "string",
+      "opposition": "string",
+      "quincunx": "string"
+    },
+    "transits": "string"
+  },
+  "family_tree": {
+    "parent": "string",
+    "siblings": ["array"],
+    "spouse": "string",
+    "children": ["array"]
+  },
+  "rulerships": {
+    "signs": ["array"],
+    "houses": ["array"]
+  },
+  "example_charts": [
+    {
+      "person": "string",
+      "birth_data": "string",
+      "placement": "string",
+      "significance": "string"
+    }
+  ],
+  "discovery_context": "string",
+  "source_references": [
+    {"source": "string", "page": "string", "extract": "string"}
+  ],
+  "special_notes": "string",
+  "contradictions_notes": ["array"]
+}

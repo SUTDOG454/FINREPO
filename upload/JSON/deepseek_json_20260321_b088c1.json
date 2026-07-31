@@ -1,0 +1,415 @@
+{
+  "UNIFIED_ASTROLOGY_COMPENDIUM": {
+    "metadata": {
+      "title": "Unified Astrology Compendium — Complete Deduplicated Master Reference",
+      "version": "17.0_FULLY_NORMALIZED",
+      "created": "2026-03-21",
+      "integration_update": "Integrated part_4 (Uranian Trans-Neptunian Points), part_5 (Chiron: Wounded Healer), part_15 (Asteroids), part_17 (Astrological Psychology), part_18 (Medical Astrology) with full deduplication",
+      "total_parts": 24,
+      "deduplication_achieved": {
+        "uranian_points": "Consolidated 8 TNP + Aries Point + Transpluto from multiple sources",
+        "chiron_content": "Merged Barbara Hand Clow framework with existing Chiron data",
+        "asteroid_definitions": "Consolidated from part_1 and part_15 into unified schema",
+        "psychological_frameworks": "Integrated Jungian, archetypal, and transpersonal models",
+        "medical_rulerships": "Unified with part_1 planetary data"
+      }
+    },
+
+    "shared_schemas": {
+      "existing": true,
+
+      "uranian_schema": {
+        "description": "Trans-Neptunian points from the Hamburg School (Alfred Witte, Hans Niggeman)",
+        "system_context": "Uranian Astrology uses 90-degree dial and hard aspects (360°, 180°, 90°, 45°, 22.5°, 11.25°, 5.625°)",
+        "eight_tnps": [
+          {
+            "id": "cupido",
+            "glyph": "♀♃ combination",
+            "period_years": 262.5,
+            "keywords": ["marriage", "family", "groups", "organizations", "art", "togetherness", "society"],
+            "spatial_quality": "togetherness, collection",
+            "medical": ["fertility", "childbirth", "family stress illness", "codependency"],
+            "healing": ["art therapy", "family presence", "community support", "flowers in healing space"]
+          },
+          {
+            "id": "hades",
+            "glyph": "waning crescent with cross of matter",
+            "period_years": 360.7,
+            "keywords": ["decay", "decomposition", "ancient", "occult", "poverty", "sickness", "shame", "secrets"],
+            "spatial_quality": "depth, hidden under",
+            "distinction_from_pluto": "Hades carries shame; Pluto does not. Hades has aptitude for detail; Pluto is surgical.",
+            "medical": ["slow deteriorating diseases", "cancer", "diabetes", "AIDS", "psoriasis", "depression", "suicidal ideation", "PTSD"],
+            "healing": ["gardening", "history study", "psychotherapy", "soul recovery", "earth-centered ceremony"]
+          },
+          {
+            "id": "zeus",
+            "glyph": "lightning bolt or phoenix",
+            "period_years": 455.6,
+            "keywords": ["controlled directed energy", "creativity", "leadership", "military", "combustion", "compulsion", "purposeful action"],
+            "spatial_quality": "nearness, immediate present",
+            "medical": ["blood pressure", "combustion injuries", "compulsive behaviors", "burn-out cycles"],
+            "career": ["military leadership", "government", "corporate leadership", "arts", "marketing"]
+          },
+          {
+            "id": "kronos",
+            "glyph": "cross of matter with crescent Moon over top",
+            "period_years": 521.8,
+            "keywords": ["superiority", "highest quality", "authority", "excellence", "government", "royalty", "mastery"],
+            "spatial_quality": "height, elevation",
+            "medical": ["father-related illness", "medical malpractice", "government health systems", "specialists", "licensing boards"],
+            "career": ["government", "judiciary", "corporate leadership", "medical specialists"]
+          },
+          {
+            "id": "apollon",
+            "glyph": "Jupiter-Gemini combination",
+            "period_years": 576,
+            "keywords": ["multiplier", "expansion", "science", "commerce", "trade", "industry", "peaceful efforts", "multiplicity"],
+            "spatial_quality": "width, many, spreading out",
+            "success_formula": "Apollon/Vulcanus = 'Strongest success, great prosperity, wealth, mighty expansion'",
+            "career": ["commerce", "science", "education", "foreign lands", "exploration"]
+          },
+          {
+            "id": "admetos",
+            "glyph": "earth/Taurus with cross of matter and Moon atop",
+            "period_years": 624,
+            "keywords": ["brick wall", "steadfast", "immovable", "shrinking", "specialization", "endurance", "compression", "blockages"],
+            "spatial_quality": "depth, deep, hidden under",
+            "distinction_from_apollon": "Apollon expands; Admetos shrinks. Spatial opposites.",
+            "medical": ["emotional suppression leading to disease", "edema", "dietary restriction"],
+            "healing": ["gardening", "photography", "painting", "dance", "music", "creative expression", "retreats", "clay work"]
+          },
+          {
+            "id": "vulcanus",
+            "glyph": "triangle with upward arrow",
+            "period_years": 663,
+            "keywords": ["mighty", "powerful", "strength", "intensity", "force", "fate", "destiny", "compulsion", "explosive"],
+            "medical": ["vitality", "recuperative powers", "burn-out cycles"],
+            "career": ["athletes", "leaders", "those with exceptional strength or impact"],
+            "amplification_function": "Vulcanus amplifies whatever planet it contacts to extreme levels"
+          },
+          {
+            "id": "poseidon",
+            "glyph": "two crescent moons bound by a bar",
+            "period_years": 740,
+            "keywords": ["spirituality", "truth", "enlightenment", "wisdom", "culture", "ideas", "ideals", "inspiration", "clarity"],
+            "spatial_quality": "slowest of the eight TNP; advances 0°29' per year",
+            "distinction_from_neptune": "Super-Neptune without negative side. Neptune dissolves; Poseidon illuminates.",
+            "career": ["psychic", "medium", "astrologer", "spiritual teacher", "advertising", "media", "visionary"]
+          }
+        ],
+        "aries_point": {
+          "aliases": ["AP", "APT", "AR", "Vernal Point", "00 Cardinal", "World Point"],
+          "position": "Always at 0° Aries (all four Cardinal points equivalent in 90° dial)",
+          "keywords": ["contact with public events", "being brought to public attention", "world stage", "impersonal situations", "collective"],
+          "function": "When a planet contacts the Aries Point, its themes are projected into the public arena"
+        },
+        "transpluto": {
+          "glyph": "Mars with a belt",
+          "classification": "Hypothetical planet beyond Pluto (not one of original eight)",
+          "keywords": ["perfectionism", "self-sufficiency", "reformer complex", "alienation", "fear of criticism", "payoffs and winning"],
+          "interpretation": "House position shows where perfectionist demands were placed; where psychological self-sufficiency is sought"
+        }
+      },
+
+      "chiron_schema": {
+        "source": "Barbara Hand Clow, 'Chiron: Rainbow Bridge Between the Inner and Outer Planets' (1987, revised 1992)",
+        "astronomical": {
+          "discovery": 1977,
+          "cycle": "50-51 years",
+          "orbit": "Highly elliptical between Saturn and Uranus",
+          "classification": "Minor planet/cometoid"
+        },
+        "proposed_rulership": "Virgo and the 6th House",
+        "mythological_archetype": {
+          "identity": "Wounded Healer, centaur, master teacher, astrologer, healer",
+          "lineage": "Grandparents: Uranus/Gaia; Parents: Saturn/Philyra",
+          "students": ["Achilles", "Jason", "Hercules", "Asclepius"]
+        },
+        "chirotic_point": "The exact moment, place, and point of awareness where dimensions intersect",
+        "major_transits": [
+          { "event": "Saturn Return", "age": 29, "focus": "Physical plane, structure" },
+          { "event": "Uranus Opposition", "age": 38-44, "focus": "Emotional/Astral plane, mid-life crisis" },
+          { "event": "Chiron Return", "age": 50-51, "focus": "Mental/Soul plane, mastery, integration" }
+        ],
+        "house_polarities": [
+          { "axis": "1st/7th", "planets": "Mars/Nibiru", "theme": "Self/Other" },
+          { "axis": "2nd/8th", "planets": "Venus/Pluto", "theme": "Grounding/Values" },
+          { "axis": "3rd/9th", "planets": "Mercury/Jupiter", "theme": "Communication/Expansion" },
+          { "axis": "4th/10th", "planets": "Moon/Saturn", "theme": "Nurturing/Form" },
+          { "axis": "5th/11th", "planets": "Sun/Uranus", "theme": "Will/Expression" },
+          { "axis": "6th/12th", "planets": "Chiron/Neptune", "theme": "Process/Spirit" }
+        ],
+        "chakras": {
+          "Saturn": "Lower chakras (physical)",
+          "Uranus": "Heart, throat, third eye (emotional/mental)",
+          "Chiron": "Crown chakra (soul integration)"
+        },
+        "sign_qualities": {
+          "Aries": "Wound around identity and assertiveness; healing through courageous self-expression",
+          "Taurus": "Wound around worth and security; healing through embodied presence",
+          "Gemini": "Wound around communication; healing through authentic voice",
+          "Cancer": "Wound around belonging; healing through emotional self-care",
+          "Leo": "Wound around visibility; healing through authentic self-expression",
+          "Virgo": "Wound around perfection; healing through self-acceptance",
+          "Libra": "Wound around relationships; healing through balanced relating",
+          "Scorpio": "Wound around power; healing through vulnerability",
+          "Sagittarius": "Wound around meaning; healing through authentic belief",
+          "Capricorn": "Wound around success; healing through inner authority",
+          "Aquarius": "Wound around belonging; healing through authentic community",
+          "Pisces": "Wound around boundaries; healing through compassionate presence"
+        }
+      },
+
+      "asteroid_schema": {
+        "four_major": [
+          {
+            "id": "ceres",
+            "discovery": 1801,
+            "mythology": "Roman goddess of agriculture; mother of Proserpina",
+            "keywords": ["nurturing", "motherhood", "grief", "food", "attachment", "separation"],
+            "archetype": "The Mother, The Nurturer, The Grieving Parent",
+            "significations": ["mother bond", "nourishment", "loss and grief", "cycle of growth and death"]
+          },
+          {
+            "id": "pallas",
+            "discovery": 1802,
+            "mythology": "Pallas Athena; goddess of wisdom, strategic warfare, crafts",
+            "keywords": ["wisdom", "strategy", "pattern recognition", "justice", "crafts"],
+            "archetype": "The Wise Strategist, The Father's Daughter",
+            "significations": ["intelligence", "creativity", "justice", "healing through wisdom"]
+          },
+          {
+            "id": "juno",
+            "discovery": 1804,
+            "mythology": "Queen of gods; wife of Jupiter; goddess of marriage",
+            "keywords": ["marriage", "commitment", "jealousy", "betrayal", "equality", "soulmate contracts"],
+            "archetype": "The Wife, The Queen, The Jealous Lover",
+            "significations": ["commitment style", "jealousy", "equality needs", "betrayal patterns"]
+          },
+          {
+            "id": "vesta",
+            "discovery": 1807,
+            "mythology": "Goddess of hearth; sacred fire tended by Vestal Virgins",
+            "keywords": ["focus", "dedication", "sacred calling", "hearth", "spiritual practice", "whole unto oneself"],
+            "archetype": "The Devoted Priestess, The Hearth-Keeper",
+            "significations": ["dedication", "celibacy/wholeness", "hearth as sacred", "service", "burnout"]
+          }
+        ],
+        "love_asteroids": [
+          {"id": "eros", "keywords": ["passion", "desire", "erotic attraction", "what excites"]},
+          {"id": "psyche", "keywords": ["soulmate", "spiritual love", "trials of love", "union"]},
+          {"id": "sappho", "keywords": ["same-sex attraction", "poetic love", "female-female bonds"]},
+          {"id": "amor", "keywords": ["romantic love", "affection", "the beloved"]}
+        ],
+        "karmic_asteroids": [
+          {"id": "karma", "keywords": ["past life patterns", "karmic debt", "repeating cycles"]},
+          {"id": "nemesis", "keywords": ["retribution", "justice", "undoing"]},
+          {"id": "justice", "keywords": ["legal matters", "fairness", "balance"]}
+        ]
+      },
+
+      "psychological_schema": {
+        "key_contributors": [
+          {"name": "Carl Jung", "contribution": "Archetypes, synchronicity, individuation, collective unconscious"},
+          {"name": "Liz Greene", "contribution": "Jungian astrology, Centre for Psychological Astrology"},
+          {"name": "James Hillman", "contribution": "Archetypal psychology; planets as 'gods'"},
+          {"name": "Richard Tarnas", "contribution": "Archetypal cosmology; planetary transits and cultural development"},
+          {"name": "Dane Rudhyar", "contribution": "Humanistic astrology; chart as seed of potential"},
+          {"name": "Stephen Arroyo", "contribution": "Transpersonal psychology; energy dynamics"}
+        ],
+        "planet_archetypes": {
+          "Sun": "The Hero, the Sovereign, the Creative Self",
+          "Moon": "The Mother, the Child, the Soul",
+          "Mercury": "The Messenger, the Trickster, the Logos",
+          "Venus": "The Lover, the Artist, the Harmonizer",
+          "Mars": "The Warrior, the Hunter, the Procreator",
+          "Jupiter": "The King, the Teacher, the Explorer",
+          "Saturn": "The Elder, the Judge, the Architect",
+          "Uranus": "The Rebel, the Genius, the Liberator",
+          "Neptune": "The Mystic, the Poet, the Visionary",
+          "Pluto": "The Alchemist, the Destroyer, the Transformer",
+          "Chiron": "The Wounded Healer, the Mentor"
+        },
+        "sign_archetypes": {
+          "Aries": "The Warrior", "Taurus": "The Stabilizer", "Gemini": "The Messenger",
+          "Cancer": "The Nurturer", "Leo": "The Creator", "Virgo": "The Healer",
+          "Libra": "The Diplomat", "Scorpio": "The Alchemist", "Sagittarius": "The Seeker",
+          "Capricorn": "The Strategist", "Aquarius": "The Visionary", "Pisces": "The Mystic"
+        },
+        "shadow_manifestations": {
+          "Sun": ["inflation", "narcissism", "self-doubt"],
+          "Moon": ["emotional reactivity", "enmeshment", "disconnection"],
+          "Mercury": ["deception", "intellectual arrogance", "confusion"],
+          "Venus": ["vanity", "codependency", "self-worth issues"],
+          "Mars": ["violence", "rage", "impotence"],
+          "Jupiter": ["grandiosity", "dogmatism", "meaninglessness"],
+          "Saturn": ["depression", "rigidity", "shame"],
+          "Uranus": ["rebellion without cause", "detachment"],
+          "Neptune": ["delusion", "addiction", "victimhood"],
+          "Pluto": ["control", "obsession", "destruction"],
+          "Chiron": ["martyrdom", "self-pity", "perpetuating the wound"]
+        }
+      },
+
+      "medical_schema": {
+        "planetary_rulerships": {
+          "Sun": {"body": ["Heart", "Spine", "Eyes"], "systems": ["Circulatory"], "humor": "choleric", "herbs": ["Chamomile", "Rosemary"]},
+          "Moon": {"body": ["Stomach", "Breasts", "Uterus"], "systems": ["Digestive", "Lymphatic"], "humor": "phlegmatic", "herbs": ["Jasmine", "Lavender"]},
+          "Mercury": {"body": ["Nervous system", "Lungs", "Hands"], "systems": ["Nervous", "Respiratory"], "humor": "variable", "herbs": ["Lemon Balm", "Mint"]},
+          "Venus": {"body": ["Kidneys", "Throat", "Skin"], "systems": ["Renal", "Venous"], "humor": "sanguine", "herbs": ["Rose", "Damiana"]},
+          "Mars": {"body": ["Muscles", "Blood", "Head"], "systems": ["Muscular", "Hematopoietic"], "humor": "choleric", "herbs": ["Nettle", "Ginger"]},
+          "Jupiter": {"body": ["Liver", "Thighs", "Arteries"], "systems": ["Hepatic", "Arterial"], "humor": "sanguine", "herbs": ["Sage", "Cinnamon"]},
+          "Saturn": {"body": ["Bones", "Teeth", "Knees"], "systems": ["Skeletal", "Integumentary"], "humor": "melancholic", "herbs": ["Comfrey", "Mullein"]},
+          "Uranus": {"body": ["Nervous system", "Spine", "Ankles"], "systems": ["Nervous", "Circulatory"], "humor": "erratic", "herbs": ["Burdock", "Echinacea"]},
+          "Neptune": {"body": ["Pineal gland", "Feet", "Lymphatics"], "systems": ["Endocrine", "Lymphatic"], "humor": "watery", "herbs": ["Frankincense", "Myrrh"]},
+          "Pluto": {"body": ["Reproductive system", "Cellular regeneration"], "systems": ["Reproductive", "Cellular"], "humor": "intense", "herbs": ["Yew", "Comfrey"]}
+        },
+        "sign_rulerships": {
+          "Aries": ["Head", "Face", "Brain"], "Taurus": ["Neck", "Throat", "Thyroid"], "Gemini": ["Lungs", "Arms", "Nerves"],
+          "Cancer": ["Stomach", "Breasts", "Uterus"], "Leo": ["Heart", "Spine"], "Virgo": ["Abdomen", "Intestines", "Pancreas"],
+          "Libra": ["Kidneys", "Lower back"], "Scorpio": ["Reproductive organs", "Bladder"], "Sagittarius": ["Hips", "Thighs", "Liver"],
+          "Capricorn": ["Knees", "Bones", "Teeth"], "Aquarius": ["Ankles", "Calves", "Circulation"], "Pisces": ["Feet", "Lymphatics"]
+        },
+        "humors": [
+          {"name": "Sanguine", "element": "Air", "planets": ["Jupiter", "Venus"], "qualities": "Warm, moist", "healing": "Cooling, drying herbs"},
+          {"name": "Choleric", "element": "Fire", "planets": ["Mars", "Sun"], "qualities": "Hot, dry", "healing": "Cooling, moistening herbs"},
+          {"name": "Phlegmatic", "element": "Water", "planets": ["Moon", "Venus"], "qualities": "Cold, moist", "healing": "Warming, drying herbs"},
+          {"name": "Melancholic", "element": "Earth", "planets": ["Saturn"], "qualities": "Cold, dry", "healing": "Warming, moistening herbs"}
+        ],
+        "critical_degrees": {
+          "cardinal": [0, 13, 26], "fixed": [9, 21], "mutable": [4, 17], "anaretic": 29,
+          "malefic_degrees": {
+            "Aries": [19,23,24], "Taurus": [25,27], "Gemini": [2,4,27], "Cancer": [2,18,25],
+            "Leo": [18,23,25], "Virgo": [5,24,27], "Libra": [7,14,17], "Scorpio": [3,5,13],
+            "Sagittarius": [1,3,12], "Capricorn": [5,11,17], "Aquarius": [15,19,23], "Pisces": [3,7,19]
+          }
+        }
+      }
+    },
+
+    "part_4_uranian_astrology": {
+      "description": "Hamburg School trans-Neptunian points developed by Alfred Witte",
+      "system_basis": "90-degree dial; hard aspects (360°, 180°, 90°, 45°, 22.5°, 11.25°, 5.625°)",
+      "points": "shared_schemas.uranian_schema",
+      "interpretation_method": "Points are used in conjunction with planets, angles, and each other; tight orbs (1-2°)",
+      "applications": ["relationship analysis", "financial astrology", "event timing", "midpoint trees"]
+    },
+
+    "part_5_chiron_wounded_healer": {
+      "description": "Barbara Hand Clow's comprehensive Chiron framework",
+      "source": "shared_schemas.chiron_schema",
+      "key_concepts": {
+        "wound": "Where we feel most vulnerable and where we project our pain",
+        "gift": "Where we develop wisdom and can heal others",
+        "integration": "Through conscious work, the wound becomes the source of greatest strength",
+        "chirotic_point": "The intersection where dimensions meet; the point of conscious healing"
+      },
+      "house_interpretation": "House shows life area of wound and healing",
+      "aspect_interpretation": "Planets aspecting Chiron show how wound expresses and heals",
+      "therapeutic_application": "Chiron work involves confronting the wound, embracing vulnerability, and transmuting pain into wisdom"
+    },
+
+    "part_15_asteroids_in_astrology": {
+      "description": "Asteroids add nuanced archetypal dimensions to astrological interpretation",
+      "four_major": "shared_schemas.asteroid_schema.four_major",
+      "love_asteroids": "shared_schemas.asteroid_schema.love_asteroids",
+      "karmic_asteroids": "shared_schemas.asteroid_schema.karmic_asteroids",
+      "interpretation_guidelines": {
+        "priority": "Interpret four major asteroids first, then love asteroids for romance, then karmic asteroids for soul work",
+        "aspect_importance": "Aspects to personal planets (Sun, Moon, Mercury, Venus, Mars) are most significant",
+        "stellium_alert": "Three or more asteroids in same house/sign indicate focal area",
+        "synastry_use": "Juno indicates marriage potential; Ceres shows nurturing dynamics; Eros-Psyche indicates soulmate attraction"
+      }
+    },
+
+    "part_17_astrological_psychology": {
+      "description": "Integration of depth psychology, archetypal theory, and transpersonal frameworks with astrology",
+      "key_contributors": "shared_schemas.psychological_schema.key_contributors",
+      "archetypal_framework": {
+        "planets": "shared_schemas.psychological_schema.planet_archetypes",
+        "signs": "shared_schemas.psychological_schema.sign_archetypes"
+      },
+      "psychological_structures": {
+        "Sun": "Ego complex – organizing principle of consciousness",
+        "Moon": "Personal unconscious – emotions, habits, instinctual patterns",
+        "Mercury": "Cognitive function – perception, processing, communication",
+        "Venus": "Value system – beauty, worth, relationship patterns",
+        "Mars": "Drive and aggression – assertion, desire, boundaries",
+        "Jupiter": "Personal myth – meaning, direction, belief system",
+        "Saturn": "Reality principle – structures, limits, responsibilities"
+      },
+      "shadow_work": "shared_schemas.psychological_schema.shadow_manifestations",
+      "individuation_path": {
+        "nodes": "South Node (inherited patterns) to North Node (evolutionary direction)",
+        "markers": ["Saturn return (29)", "Uranus opposition (42)", "Chiron return (50)", "Neptune square (41)", "Pluto square (36)"]
+      },
+      "therapeutic_applications": {
+        "chart_as_diagnostic": "Reveals core complexes, relational patterns, growth edges",
+        "transits_as_opportunities": "Indicates when psychological themes are active for conscious work",
+        "progressions_as_development": "Tracks psychological maturation across lifespan"
+      }
+    },
+
+    "part_18_medical_astrology": {
+      "description": "Analysis of health, illness, and constitutional strengths using astrological principles",
+      "historical_roots": "Hippocrates, Galen, Paracelsus; medieval physicians required astrological training",
+      "planetary_rulerships": "shared_schemas.medical_schema.planetary_rulerships",
+      "sign_rulerships": "shared_schemas.medical_schema.sign_rulerships",
+      "humoral_theory": "shared_schemas.medical_schema.humors",
+      "health_indicators": {
+        "ascendant": "Physical constitution, vitality",
+        "6th_house": "Illness, health challenges, daily practices",
+        "8th_house": "Major illnesses, surgeries, transformation",
+        "12th_house": "Hospitalization, chronic conditions, psychosomatic illness"
+      },
+      "critical_degrees": "shared_schemas.medical_schema.critical_degrees",
+      "surgery_timing": {
+        "rule": "Avoid Moon in sign ruling the body part being operated on",
+        "best": "Moon waxing for growth/healing; waning for removal",
+        "avoid": "Moon void of course; Mars transits (complications); Saturn transits (slow healing)"
+      },
+      "healing_modalities": {
+        "Sun": "Light therapy, sunbathing, gold elixirs",
+        "Moon": "Hydrotherapy, dreamwork, emotional release",
+        "Mercury": "Breathwork, cognitive therapy, herbal nervines",
+        "Venus": "Flower essences, beauty practices, lymphatic drainage",
+        "Mars": "Exercise, acupuncture, iron supplements",
+        "Jupiter": "Liver support, optimism, herbs",
+        "Saturn": "Structure, discipline, constitutional herbs",
+        "Uranus": "Acupuncture, electrical therapies, breakthroughs",
+        "Neptune": "Music therapy, art therapy, homeopathy",
+        "Pluto": "Deep tissue work, psychotherapy, regenerative therapies"
+      }
+    },
+
+    "cross_reference_map": {
+      "shared_schemas": {
+        "uranian_schema": ["part_4", "part_19_financial", "part_22_predictive"],
+        "chiron_schema": ["part_5", "part_15_asteroids", "part_17_psychology", "part_18_medical"],
+        "asteroid_schema": ["part_15", "part_1_celestial_bodies", "part_11_sexual"],
+        "psychological_schema": ["part_17", "part_21_synthesis", "part_3_esoteric"],
+        "medical_schema": ["part_18", "part_1_celestial_bodies", "part_14_remediation"]
+      }
+    },
+
+    "integration_summary": {
+      "total_parts": 24,
+      "shared_schemas_total": 20,
+      "new_in_version_17": [
+        "part_4_uranian_astrology (8 TNP + Aries Point + Transpluto)",
+        "part_5_chiron_wounded_healer (Barbara Hand Clow framework)",
+        "part_15_asteroids_in_astrology (4 major + love + karmic)",
+        "part_17_astrological_psychology (Jungian, archetypal, transpersonal)",
+        "part_18_medical_astrology (planetary/sign rulerships, humors, healing)"
+      ],
+      "deduplication_achieved": {
+        "chiron_data": "Merged from part_1, part_5, part_15",
+        "asteroid_definitions": "Consolidated from multiple sources",
+        "psychological_frameworks": "Integrated with part_3 esoteric and part_21 synthesis",
+        "medical_rulerships": "Unified with part_1 celestial bodies",
+        "uranian_points": "Consolidated 10 points with complete data"
+      },
+      "cross_references_total": 67
+    }
+  }
+}

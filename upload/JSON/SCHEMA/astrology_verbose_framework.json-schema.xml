@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JSON>
+	<type>object</type>
+	<schema>http://json-schema.org/draft-07/schema#</schema>
+	<description>JSON schema generated with JSONBuddy https://www.json-buddy.com</description>
+	<properties>
+		<framework>
+			<type>array</type>
+			<items>
+				<oneOf>
+					<type>object</type>
+					<properties>
+						<chapter_index>
+							<type>integer</type>
+						</chapter_index>
+						<detailed_content>
+							<type>string</type>
+						</detailed_content>
+						<file_name>
+							<type>string</type>
+						</file_name>
+						<interpretative_notes>
+							<type>string</type>
+						</interpretative_notes>
+						<keywords>
+							<type>array</type>
+							<items>
+								<oneOf>
+									<type>string</type>
+								</oneOf>
+							</items>
+						</keywords>
+						<relationships_identified>
+							<type>string</type>
+						</relationships_identified>
+					</properties>
+				</oneOf>
+			</items>
+		</framework>
+		<metadata>
+			<type>object</type>
+			<properties>
+				<source_file>
+					<type>string</type>
+				</source_file>
+				<total_chapters_detected>
+					<type>integer</type>
+				</total_chapters_detected>
+			</properties>
+		</metadata>
+	</properties>
+</JSON>

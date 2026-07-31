@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JSON>
+	<type>object</type>
+	<schema>http://json-schema.org/draft-07/schema#</schema>
+	<description>JSON schema generated with JSONBuddy https://www.json-buddy.com</description>
+	<properties>
+		<aspect_delineations>
+			<type>array</type>
+			<items>
+				<oneOf>
+					<type>object</type>
+					<properties>
+						<aspect_type>
+							<type>string</type>
+						</aspect_type>
+						<combination>
+							<type>string</type>
+						</combination>
+						<combination_type>
+							<type>string</type>
+						</combination_type>
+						<delineation>
+							<type>string</type>
+						</delineation>
+						<source_context>
+							<type>string</type>
+						</source_context>
+						<effective_manifestation>
+							<type>string</type>
+						</effective_manifestation>
+						<focal_point>
+							<type>string</type>
+						</focal_point>
+						<ineffective_manifestation>
+							<type>string</type>
+						</ineffective_manifestation>
+						<midpoint_pair>
+							<type>string</type>
+						</midpoint_pair>
+					</properties>
+				</oneOf>
+			</items>
+		</aspect_delineations>
+	</properties>
+</JSON>

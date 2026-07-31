@@ -1,0 +1,3194 @@
+{
+  "engine_metadata": {
+    "engine_name": "Midpoint Meta Engine v4.5",
+    "build_timestamp": "2026-02-25T22:54:22.262433Z",
+    "architecture_type": "Maximum-Depth Unified AI + Research + Predictive Framework",
+    "version": "4.5"
+  },
+  "core_engine_layers": {
+    "midpoint_calculation_core": {
+      "description": "Computes all planetary, angular, nodal, hypothetical and harmonic midpoints"
+    },
+    "weighting_and_scoring": {
+      "orb_weighting_model": "Gaussian-linear hybrid decay",
+      "planetary_strength_weighting": "Dignity + angularity + declination reinforcement",
+      "financial_weighting": "Venus/Jupiter/Pluto emphasis scoring",
+      "sexual_archetype_weighting": "Venus/Mars/Pluto/Eros midpoint activation grid",
+      "karmic_weighting": "Node/Saturn/Pluto evolutionary index",
+      "uranian_weighting": "Hypothetical harmonic amplification"
+    },
+    "predictive_probability_model": {
+      "model_type": "Hybrid Bayesian + Activation Density",
+      "outputs": [
+        "relationship_probability",
+        "financial_probability",
+        "career_probability",
+        "crisis_probability",
+        "evolution_probability"
+      ]
+    },
+    "machine_learning_hooks": {
+      "training_features": [
+        "midpoint_density",
+        "event_label",
+        "orb_distribution",
+        "financial_index",
+        "sexual_index",
+        "karmic_index"
+      ],
+      "supported_models": [
+        "gradient_boosting",
+        "bayesian_network",
+        "neural_network",
+        "transformer"
+      ]
+    },
+    "research_database_schema": {
+      "tables": [
+        "charts",
+        "midpoints",
+        "events",
+        "activation_scores",
+        "probabilities"
+      ],
+      "analysis_modes": [
+        "multi_chart_clustering",
+        "event_correlation",
+        "frequency_analysis",
+        "longitudinal_tracking"
+      ]
+    }
+  },
+  "integrated_source_modules": {
+    "Midpoint_Meta_Engine_v3_Master.json": {
+      "metadata": {
+        "title": "Midpoint Meta-Engine Master Framework",
+        "version": "3.0",
+        "created": "2026-02-18T23:06:59.730507",
+        "description": "Unified AI-ready midpoint engine integrating predictive modeling, Uranian systems, financial and sexual archetype layers, karmic scoring, and research schema."
+      },
+      "machine_learning_hooks": {
+        "feature_vectors": [
+          "natal_midpoint_score",
+          "activation_score",
+          "planetary_multiplier",
+          "angularity_bonus",
+          "stacking_bonus",
+          "uranian_activation",
+          "financial_weight",
+          "sexual_archetype_score",
+          "karmic_evolution_score"
+        ],
+        "target_variables": [
+          "relationship_event",
+          "career_event",
+          "financial_event",
+          "health_event",
+          "major_life_turning_point"
+        ],
+        "training_notes": {
+          "model_type": "Gradient Boosting / Neural Network",
+          "input_format": "Numerical vector per midpoint cluster",
+          "labeling_method": "Historical life event tagging",
+          "confidence_output": "0-1 probability scale"
+        }
+      },
+      "financial_astrology_weighting": {
+        "key_midpoints": {
+          "Sun/Jupiter": 6,
+          "Venus/Jupiter": 7,
+          "Jupiter/Pluto": 8,
+          "Venus/Pluto": 7,
+          "Mercury/Jupiter": 6,
+          "MC/Jupiter": 8,
+          "MC/Pluto": 8
+        },
+        "financial_multiplier_rules": {
+          "angular_financial_midpoint": "+2",
+          "solar_arc_activation": "+3",
+          "jupiter_transit_activation": "+2"
+        },
+        "wealth_probability_formula": "Financial Score = Base Midpoint Score \u00d7 Financial Weight \u00d7 Activation Strength"
+      },
+      "sexual_archetype_activation": {
+        "core_midpoints": {
+          "Venus/Mars": {
+            "base_weight": 8,
+            "archetype": "Erotic Fusion"
+          },
+          "Mars/Pluto": {
+            "base_weight": 9,
+            "archetype": "Primal Intensity"
+          },
+          "Venus/Pluto": {
+            "base_weight": 9,
+            "archetype": "Obsessive Desire"
+          },
+          "Moon/Venus": {
+            "base_weight": 7,
+            "archetype": "Romantic Bond"
+          },
+          "Mars/Uranus": {
+            "base_weight": 8,
+            "archetype": "Experimental Erotic"
+          },
+          "Neptune/Venus": {
+            "base_weight": 7,
+            "archetype": "Tantric Idealism"
+          }
+        },
+        "sexual_activation_rules": {
+          "synastry_contact_bonus": 3,
+          "composite_midpoint_activation_bonus": 4,
+          "solar_arc_trigger_bonus": 3
+        },
+        "compatibility_score_formula": "Erotic Compatibility = (Midpoint Intensity \u00d7 Synastry Activation \u00d7 Composite Support)"
+      },
+      "karmic_nodal_scoring": {
+        "nodal_midpoints": {
+          "Sun/Node": 8,
+          "Moon/Node": 8,
+          "Venus/Node": 7,
+          "Saturn/Node": 9,
+          "Pluto/Node": 9,
+          "Node/MC": 8
+        },
+        "karmic_rules": {
+          "exact_node_midpoint": "+4",
+          "saturn_or_pluto_activation": "+3",
+          "south_node_involvement": "Past-life theme",
+          "north_node_involvement": "Evolutionary growth direction"
+        },
+        "evolution_score_formula": "Karmic Evolution Score = Natal Sensitivity + Activation Layer + Nodal Weight"
+      },
+      "research_database_schema": {
+        "tables": {
+          "charts": {
+            "chart_id": "UUID",
+            "birth_data": "DateTime + Location",
+            "planet_positions": "360_degree_array"
+          },
+          "midpoints": {
+            "midpoint_id": "UUID",
+            "planet_a": "string",
+            "planet_b": "string",
+            "degree": "float"
+          },
+          "activations": {
+            "activation_id": "UUID",
+            "midpoint_id": "UUID",
+            "activation_type": "transit/progression/arc/synastry",
+            "orb": "float",
+            "score": "float"
+          },
+          "events": {
+            "event_id": "UUID",
+            "event_type": "relationship/career/financial/health",
+            "event_date": "DateTime",
+            "confidence_rating": "0-1"
+          }
+        },
+        "research_capabilities": [
+          "Cluster analysis of midpoint event patterns",
+          "Correlation testing for financial events",
+          "Sexual compatibility pattern detection",
+          "Karmic midpoint recurrence tracking"
+        ]
+      },
+      "predictive_model": {
+        "core_formula": "EPS = (Natal \u00d7 0.4) + (Activation \u00d7 0.4) + (Relational \u00d7 0.2)",
+        "extended_layers": [
+          "Financial Weighting Layer",
+          "Sexual Archetype Layer",
+          "Karmic Evolution Layer",
+          "Uranian Structural Layer"
+        ],
+        "final_probability_output": {
+          "range": "0-100",
+          "interpretation": {
+            "0-20": "Minor influence",
+            "20-40": "Noticeable development",
+            "40-60": "Major life shift",
+            "60-80": "High probability milestone",
+            "80-100": "Deterministic event window"
+          }
+        }
+      }
+    },
+    "midpoint_cookbook_part1.json": {
+      "midpoint_interpretation_cookbook": {
+        "metadata": {
+          "title": "Complete Midpoint Interpretation Cookbook",
+          "subtitle": "Detailed Delineations for All Major Planetary Combinations",
+          "version": "1.0",
+          "created": "2026-02-18",
+          "purpose": "Comprehensive reference for interpreting midpoints in natal charts, transits, and synastry",
+          "usage": "Look up any three-planet combination to find detailed interpretation keywords and manifestations",
+          "companion_to": "comprehensive_midpoint_framework.json"
+        },
+        "how_to_use_this_cookbook": {
+          "step_1": "Identify the midpoint combination (e.g., Mercury = Saturn/Pluto)",
+          "step_2": "Find the base midpoint section (Saturn/Pluto)",
+          "step_3": "Look for the aspecting planet (Mercury) under that section",
+          "step_4": "Read the interpretation and manifestations",
+          "step_5": "Consider context of whole chart and house placements",
+          "step_6": "Blend keywords creatively for unique situations",
+          "note": "Interpretations can manifest at different levels depending on consciousness and life circumstances"
+        },
+        "interpretation_levels": {
+          "physical": "Concrete manifestations in external life and events",
+          "emotional": "Psychological and feeling-level experiences",
+          "mental": "Ideas, thoughts, and mental patterns",
+          "spiritual": "Higher consciousness expressions and spiritual themes",
+          "note": "Same midpoint can operate on multiple levels simultaneously"
+        },
+        "sun_midpoint_combinations": {
+          "sun_moon": {
+            "core_keywords": [
+              "Inner marriage",
+              "Relationship fulfillment",
+              "Wholeness",
+              "Integration",
+              "Self-acceptance",
+              "Partnership",
+              "Balance"
+            ],
+            "sign_placement_meanings": {
+              "aries": "Finding wholeness through action and independence",
+              "taurus": "Finding wholeness through stability and sensual pleasure",
+              "gemini": "Finding wholeness through communication and variety",
+              "cancer": "Finding wholeness through nurturing and emotional security",
+              "leo": "Finding wholeness through creative self-expression and joy",
+              "virgo": "Finding wholeness through service and improvement",
+              "libra": "Finding wholeness through partnership and harmony",
+              "scorpio": "Finding wholeness through depth and transformation",
+              "sagittarius": "Finding wholeness through exploration and meaning",
+              "capricorn": "Finding wholeness through achievement and structure",
+              "aquarius": "Finding wholeness through friendship and innovation",
+              "pisces": "Finding wholeness through spirituality and compassion"
+            },
+            "mercury_contact": {
+              "notation": "Mercury = Sun/Moon",
+              "core_meaning": "Mind integrated with emotional and vital energies",
+              "positive_expressions": [
+                "Naturally communicates feelings and needs",
+                "Thinks clearly about relationships",
+                "Mental clarity about personal identity",
+                "Writes or speaks about self-development",
+                "Rational approach to emotional balance",
+                "Good counselor or therapist potential"
+              ],
+              "challenging_expressions": [
+                "Overthinks emotional needs",
+                "Rationalizes feelings too much",
+                "Difficulty feeling without analyzing",
+                "Mental chatter about relationships"
+              ],
+              "career_potential": [
+                "Writer",
+                "Counselor",
+                "Therapist",
+                "Communicator about relationships"
+              ],
+              "in_transit": "Period of thinking about relationships and personal integration; time to communicate needs",
+              "in_synastry": "Communication flows naturally about relationship needs; partner helps you think through emotions"
+            },
+            "venus_contact": {
+              "notation": "Venus = Sun/Moon",
+              "core_meaning": "Love nature perfectly aligned with core identity",
+              "positive_expressions": [
+                "Naturally attracts love and relationships",
+                "Relationships central to happiness",
+                "Artistic expression of inner self",
+                "Beauty and harmony essential to wellbeing",
+                "Values partnership deeply",
+                "Natural charm and likability",
+                "Easy self-love and self-acceptance"
+              ],
+              "challenging_expressions": [
+                "May be too relationship-dependent",
+                "Identity too tied to being loved",
+                "Difficulty being alone",
+                "Seeks constant validation"
+              ],
+              "career_potential": [
+                "Artist",
+                "Beautician",
+                "Relationship counselor",
+                "Matchmaker"
+              ],
+              "in_transit": "Favorable time for romance; feeling especially lovable; artistic inspiration",
+              "in_synastry": "Strong romantic attraction; partner embodies what you need for happiness"
+            },
+            "mars_contact": {
+              "notation": "Mars = Sun/Moon",
+              "core_meaning": "Drive and assertion integrated with core self",
+              "positive_expressions": [
+                "Takes direct action to meet emotional needs",
+                "Assertive in relationships",
+                "High vitality and life force",
+                "Passionate about self-development",
+                "Direct expression of feelings",
+                "Courageous in pursuing happiness",
+                "Healthy anger expression"
+              ],
+              "challenging_expressions": [
+                "May be too aggressive in relationships",
+                "Anger when needs aren't met",
+                "Impatient with personal growth",
+                "Conflicts in partnerships"
+              ],
+              "career_potential": [
+                "Athlete",
+                "Martial artist",
+                "Action-oriented counselor",
+                "Motivational speaker"
+              ],
+              "in_transit": "Time to assert your needs; energized period for relationships; taking action toward happiness",
+              "in_synastry": "Partner activates your passion; sexual chemistry; may also bring conflicts about needs"
+            },
+            "jupiter_contact": {
+              "notation": "Jupiter = Sun/Moon",
+              "core_meaning": "Expansion and optimism in relationships and self-image",
+              "positive_expressions": [
+                "Generally happy and optimistic person",
+                "Attracts good fortune in relationships",
+                "Generous with emotional support",
+                "Philosophical approach to self-understanding",
+                "Growth through partnerships",
+                "Broad-minded and tolerant",
+                "Natural teacher or mentor in relationships"
+              ],
+              "challenging_expressions": [
+                "May be overly optimistic about relationships",
+                "Expects too much from partners",
+                "Inflated sense of self",
+                "Overindulgence in relationships"
+              ],
+              "career_potential": [
+                "Teacher",
+                "Counselor",
+                "Motivational speaker",
+                "Relationship educator"
+              ],
+              "in_transit": "Very fortunate period for relationships; expansion of self-understanding; marriage possible",
+              "in_synastry": "Partner brings joy and growth; very positive for marriage; mutual expansion"
+            },
+            "saturn_contact": {
+              "notation": "Saturn = Sun/Moon",
+              "core_meaning": "Structure, maturity, and testing in relationships and self-concept",
+              "positive_expressions": [
+                "Mature approach to relationships",
+                "Growth through commitment and responsibility",
+                "Emotional stability and resilience",
+                "Disciplined self-development",
+                "Serious about personal integration",
+                "Learns from relationship challenges",
+                "Builds lasting partnerships"
+              ],
+              "challenging_expressions": [
+                "Delays in finding fulfillment",
+                "Loneliness or separation themes",
+                "Fear of intimacy or commitment",
+                "Depression about relationships",
+                "Feels emotionally restricted",
+                "Tests and trials in partnerships"
+              ],
+              "career_potential": [
+                "Therapist",
+                "Life coach",
+                "Mentor",
+                "Elder statesperson"
+              ],
+              "in_transit": "Testing period in relationships; commitment decisions; maturing through challenges; possible separations",
+              "in_synastry": "Partner brings structure and maturity; serious relationship; may feel restrictive at times"
+            },
+            "uranus_contact": {
+              "notation": "Uranus = Sun/Moon",
+              "core_meaning": "Independence, change, and uniqueness in relationships",
+              "positive_expressions": [
+                "Unique personal identity",
+                "Freedom within partnerships",
+                "Breakthrough moments in self-understanding",
+                "Unconventional but authentic relationships",
+                "Exciting personal growth",
+                "Independent while partnered",
+                "Innovative approach to happiness"
+              ],
+              "challenging_expressions": [
+                "Difficulty with commitment",
+                "Sudden changes in self-image",
+                "Unstable relationships",
+                "Rebellious against intimacy",
+                "Erratic emotional needs",
+                "Anxiety about closeness"
+              ],
+              "career_potential": [
+                "Innovator",
+                "Astrologer",
+                "Revolutionary counselor",
+                "Tech entrepreneur"
+              ],
+              "in_transit": "Sudden changes in relationships or self-image; breakthrough in understanding needs; possible separations or new connections",
+              "in_synastry": "Exciting but unstable connection; partner brings freedom and change; may lack stability"
+            },
+            "neptune_contact": {
+              "notation": "Neptune = Sun/Moon",
+              "core_meaning": "Idealization, spirituality, or confusion in relationships and identity",
+              "positive_expressions": [
+                "Spiritual approach to love and self",
+                "Compassionate and empathetic nature",
+                "Artistic self-expression",
+                "Seeks transcendent union",
+                "Mystical understanding of relationships",
+                "Healing presence",
+                "Deep intuition about needs"
+              ],
+              "challenging_expressions": [
+                "Idealizes relationships and partners",
+                "Confusion about personal needs",
+                "Boundary issues in partnerships",
+                "Disillusionment in relationships",
+                "Victim or savior complexes",
+                "Identity dissolution fears",
+                "Escapism through relationships"
+              ],
+              "career_potential": [
+                "Artist",
+                "Healer",
+                "Spiritual counselor",
+                "Musician",
+                "Poet"
+              ],
+              "in_transit": "Confusing but potentially spiritual time in relationships; idealization or disillusionment; compassion deepens",
+              "in_synastry": "Spiritual or idealized connection; partner may be on pedestal; potential for disappointment or transcendence"
+            },
+            "pluto_contact": {
+              "notation": "Pluto = Sun/Moon",
+              "core_meaning": "Transformation, intensity, and power in relationships and identity",
+              "positive_expressions": [
+                "Profound capacity for self-transformation",
+                "Deep emotional nature",
+                "Magnetic and compelling personality",
+                "Transformative relationships",
+                "Powerful presence",
+                "Ability to regenerate after crisis",
+                "Deep psychological insight"
+              ],
+              "challenging_expressions": [
+                "Obsessive relationship patterns",
+                "Power dynamics in partnerships",
+                "Emotional extremes",
+                "Controlling or manipulative tendencies",
+                "Jealousy and possessiveness",
+                "Crisis in identity or relationships",
+                "Compulsive behavior"
+              ],
+              "career_potential": [
+                "Psychologist",
+                "Depth counselor",
+                "Transformational coach",
+                "Crisis worker"
+              ],
+              "in_transit": "Deep transformation of self and relationships; intense emotional period; possible crisis leading to rebirth",
+              "in_synastry": "Intensely transformative connection; power dynamics present; deep bonding or destructive attachment"
+            },
+            "ascendant_contact": {
+              "notation": "ASC = Sun/Moon",
+              "core_meaning": "Core identity expressed through personality and appearance",
+              "manifestations": [
+                "What you see is what you get authenticity",
+                "Personal presence reflects inner wholeness",
+                "Natural charisma and magnetism",
+                "Self-acceptance visible to others",
+                "Comfortable in own skin",
+                "Attracts relationships easily",
+                "Integrated personality",
+                "Appears balanced and centered"
+              ],
+              "first_impression": "People immediately sense your self-acceptance and emotional balance",
+              "physical_appearance": "May have balanced, harmonious features; attractive in natural way"
+            },
+            "midheaven_contact": {
+              "notation": "MC = Sun/Moon",
+              "core_meaning": "Career and public life aligned with deepest needs",
+              "manifestations": [
+                "Career in counseling or helping others integrate",
+                "Public work involving relationships",
+                "Professional success through self-expression",
+                "Known for balanced, integrated approach",
+                "Vocation involves helping others find wholeness",
+                "Reputation for authenticity",
+                "Life purpose is personal integration"
+              ],
+              "career_paths": [
+                "Therapist",
+                "Life coach",
+                "Relationship counselor",
+                "Mediator",
+                "Integration specialist"
+              ]
+            }
+          },
+          "sun_mercury": {
+            "core_keywords": [
+              "Mind and vitality",
+              "Communication of life force",
+              "Ideas and identity",
+              "Mental energy"
+            ],
+            "mars_contact": {
+              "notation": "Mars = Sun/Mercury",
+              "positive": [
+                "Quick, sharp mind",
+                "Assertive speaker",
+                "Mental vitality",
+                "Debates with passion",
+                "Athletic communication",
+                "Decisive thinking"
+              ],
+              "challenging": [
+                "Mental aggression",
+                "Argumentative",
+                "Hasty decisions",
+                "Aggressive speech",
+                "Impatient thinking"
+              ],
+              "careers": [
+                "Debater",
+                "Competitive sports commentator",
+                "Trial lawyer",
+                "Investigative journalist"
+              ]
+            },
+            "jupiter_contact": {
+              "notation": "Jupiter = Sun/Mercury",
+              "positive": [
+                "Optimistic thinking",
+                "Successful ideas",
+                "Enthusiastic communication",
+                "Teaching ability",
+                "Philosophical mind",
+                "Big picture thinking"
+              ],
+              "challenging": [
+                "Overconfident in ideas",
+                "Exaggeration",
+                "Too much talking",
+                "Scattered thinking"
+              ],
+              "careers": [
+                "Teacher",
+                "Publisher",
+                "Motivational speaker",
+                "Philosopher"
+              ]
+            },
+            "saturn_contact": {
+              "notation": "Saturn = Sun/Mercury",
+              "positive": [
+                "Disciplined thinking",
+                "Authoritative communication",
+                "Deep concentration",
+                "Serious ideas",
+                "Careful planning",
+                "Mastery of subjects"
+              ],
+              "challenging": [
+                "Communication blocks",
+                "Negative thinking",
+                "Depression",
+                "Difficulty expressing",
+                "Overly serious"
+              ],
+              "careers": [
+                "Researcher",
+                "Academic",
+                "Technical writer",
+                "Strategic planner"
+              ]
+            },
+            "uranus_contact": {
+              "notation": "Uranus = Sun/Mercury",
+              "positive": [
+                "Brilliant insights",
+                "Innovative ideas",
+                "Original thinker",
+                "Sudden breakthroughs",
+                "Technology-oriented",
+                "Genius potential"
+              ],
+              "challenging": [
+                "Nervous system stress",
+                "Scattered thinking",
+                "Too unconventional",
+                "Erratic communication"
+              ],
+              "careers": [
+                "Inventor",
+                "Tech innovator",
+                "Astrologer",
+                "Revolutionary thinker"
+              ]
+            },
+            "neptune_contact": {
+              "notation": "Neptune = Sun/Mercury",
+              "positive": [
+                "Imaginative thinking",
+                "Intuitive communication",
+                "Artistic ideas",
+                "Spiritual insights",
+                "Poetic expression"
+              ],
+              "challenging": [
+                "Confused thinking",
+                "Deceptive communication",
+                "Difficulty focusing",
+                "Mental fog"
+              ],
+              "careers": [
+                "Poet",
+                "Musician",
+                "Spiritual teacher",
+                "Artist"
+              ]
+            },
+            "pluto_contact": {
+              "notation": "Pluto = Sun/Mercury",
+              "positive": [
+                "Penetrating mind",
+                "Research ability",
+                "Persuasive communication",
+                "Deep insights",
+                "Transformative ideas"
+              ],
+              "challenging": [
+                "Obsessive thoughts",
+                "Manipulative communication",
+                "Suspicious thinking",
+                "Mental intensity"
+              ],
+              "careers": [
+                "Psychologist",
+                "Researcher",
+                "Detective",
+                "Depth analyst"
+              ]
+            }
+          },
+          "sun_venus": {
+            "core_keywords": [
+              "Love and vitality",
+              "Artistic life force",
+              "Romantic identity",
+              "Values and ego"
+            ],
+            "note": "Shows what qualities one seeks in romantic partners; ideal type",
+            "mars_contact": {
+              "notation": "Mars = Sun/Venus",
+              "interpretation": "Passionate creative and romantic energy",
+              "manifestations": [
+                "Passionate artist",
+                "Sexual vitality",
+                "Assertive in romance",
+                "Creative passion",
+                "Takes romantic initiative"
+              ],
+              "relationships": "Seeks passionate, energetic partners; high sexual drive"
+            },
+            "jupiter_contact": {
+              "notation": "Jupiter = Sun/Venus",
+              "interpretation": "Abundant love and artistic success; often indicates future spouse for heterosexual women",
+              "manifestations": [
+                "Attracts abundance",
+                "Artistic success",
+                "Generous lover",
+                "Lucky in love",
+                "Luxury preferences"
+              ],
+              "relationships": "May marry wealthy or foreign partner; seeks growth-oriented relationship"
+            },
+            "saturn_contact": {
+              "notation": "Saturn = Sun/Venus",
+              "interpretation": "Serious approach to love and art",
+              "manifestations": [
+                "Commitment-oriented",
+                "Mature taste",
+                "Loyal in love",
+                "Disciplined artist",
+                "Traditional values"
+              ],
+              "relationships": "Seeks stable, mature partners; may experience delays in love"
+            },
+            "uranus_contact": {
+              "notation": "Uranus = Sun/Venus",
+              "interpretation": "Unconventional love and artistic expression",
+              "manifestations": [
+                "Sudden attractions",
+                "Unique artistic style",
+                "Independent in love",
+                "Exciting relationships",
+                "Innovative art"
+              ],
+              "relationships": "Seeks freedom in partnerships; attracted to unusual or exciting people"
+            },
+            "neptune_contact": {
+              "notation": "Neptune = Sun/Venus",
+              "interpretation": "Idealized spiritual love and artistic sensitivity",
+              "manifestations": [
+                "Romantic idealist",
+                "Spiritual artist",
+                "Compassionate lover",
+                "Musical talent",
+                "Dreamy quality"
+              ],
+              "relationships": "Seeks soulmate connection; may idealize partners; compassionate lover"
+            },
+            "pluto_contact": {
+              "notation": "Pluto = Sun/Venus",
+              "interpretation": "Intense love and transformative art",
+              "manifestations": [
+                "Passionate lover",
+                "Deep artistic expression",
+                "Transformative relationships",
+                "Power in aesthetics",
+                "Magnetic charm"
+              ],
+              "relationships": "Seeks intense, transformative partnerships; power dynamics in love"
+            }
+          },
+          "sun_mars": {
+            "core_keywords": [
+              "Vitality and drive",
+              "Choleric temperament",
+              "Life force and action",
+              "Hot/dry quality"
+            ],
+            "medical_note": "Choleric midpoint - fever, inflammation, excess heat",
+            "jupiter_contact": {
+              "notation": "Jupiter = Sun/Mars",
+              "interpretation": "Tremendous energy and success through action",
+              "manifestations": [
+                "Confident vitality",
+                "Athletic success",
+                "Enthusiastic drive",
+                "Leadership ability",
+                "Fortunate action"
+              ],
+              "medical": "Strong vitality; may tend toward excess inflammation or fever"
+            },
+            "saturn_contact": {
+              "notation": "Saturn = Sun/Mars",
+              "interpretation": "Disciplined energy; controlled drive",
+              "manifestations": [
+                "Endurance",
+                "Disciplined action",
+                "Controlled vitality",
+                "Strategic effort",
+                "Hard worker"
+              ],
+              "challenges": [
+                "Blocked energy",
+                "Frustrated action",
+                "Accidents or injuries",
+                "Suppressed anger"
+              ],
+              "medical": "Structural stress; potential for chronic inflammation or blocked circulation"
+            },
+            "uranus_contact": {
+              "notation": "Uranus = Sun/Mars",
+              "interpretation": "Sudden energetic action; revolutionary drive",
+              "manifestations": [
+                "Breakthrough energy",
+                "Sudden initiative",
+                "Independent action",
+                "Inventive drive",
+                "Exciting vitality"
+              ],
+              "challenges": [
+                "Accidents",
+                "Impulsive action",
+                "Erratic energy",
+                "Rebellious anger"
+              ],
+              "medical": "Sudden fevers; accidents; electrical disturbances in body"
+            },
+            "neptune_contact": {
+              "notation": "Neptune = Sun/Mars",
+              "interpretation": "Spiritual action; weakened or confused vitality",
+              "manifestations": [
+                "Spiritual warrior",
+                "Inspired action",
+                "Compassionate drive",
+                "Artistic vitality"
+              ],
+              "challenges": [
+                "Weakened energy",
+                "Confusion about direction",
+                "Passive-aggressive",
+                "Illness or fatigue"
+              ],
+              "medical": "Weakened immune function; susceptibility to infection"
+            },
+            "pluto_contact": {
+              "notation": "Pluto = Sun/Mars",
+              "interpretation": "Intense willpower; transformative drive",
+              "manifestations": [
+                "Enormous energy",
+                "Obsessive pursuit of goals",
+                "Powerful vitality",
+                "Transformative action",
+                "Heroic effort"
+              ],
+              "challenges": [
+                "Power struggles",
+                "Violent temper",
+                "Burnout from intensity",
+                "Destructive drive"
+              ],
+              "medical": "Intense vitality; potential for inflammatory diseases; regenerative capacity"
+            }
+          },
+          "sun_jupiter": {
+            "core_keywords": [
+              "Growth and vitality",
+              "Optimistic life force",
+              "Expansion of identity",
+              "Fortune and ego"
+            ],
+            "note": "Important indicator of future spouse for heterosexual women",
+            "venus_contact": {
+              "notation": "Venus = Sun/Jupiter",
+              "interpretation": "Love through expansion; artistic success",
+              "manifestations": [
+                "Attracts abundance in love",
+                "Artistic recognition",
+                "Generous relationships",
+                "Luxury preferences",
+                "Lucky in love"
+              ],
+              "spouse_indicator": "May indicate marrying artistic, foreign, or wealthy partner"
+            },
+            "saturn_contact": {
+              "notation": "Saturn = Sun/Jupiter",
+              "interpretation": "Balanced expansion; realistic optimism",
+              "manifestations": [
+                "Practical wisdom",
+                "Disciplined growth",
+                "Mature success",
+                "Balanced metabolism",
+                "Tempered enthusiasm"
+              ],
+              "medical": "Metabolic balance point; shows nutritive harmony or imbalance"
+            },
+            "uranus_contact": {
+              "notation": "Uranus = Sun/Jupiter",
+              "interpretation": "Sudden good fortune; exciting growth",
+              "manifestations": [
+                "Breakthrough success",
+                "Unexpected opportunities",
+                "Revolutionary optimism",
+                "Exciting expansion",
+                "Independent growth"
+              ]
+            },
+            "neptune_contact": {
+              "notation": "Neptune = Sun/Jupiter",
+              "interpretation": "High ideals and spiritual vision",
+              "manifestations": [
+                "Visionary idealism",
+                "Spiritual philosophy",
+                "Artistic inspiration",
+                "Compassionate worldview",
+                "Mystical expansion"
+              ],
+              "challenges": [
+                "Unrealistic expectations",
+                "Naive optimism",
+                "Fantasy vs reality",
+                "Overidealization"
+              ]
+            },
+            "pluto_contact": {
+              "notation": "Pluto = Sun/Jupiter",
+              "interpretation": "Transformation through growth; powerful expansion",
+              "manifestations": [
+                "Major success",
+                "Transformative growth",
+                "Powerful optimism",
+                "Deep faith",
+                "Empowerment through belief"
+              ],
+              "medical": "Growth of cysts or tumors (expansion + transformation); powerful healing capacity"
+            }
+          }
+        },
+        "venus_mars_detailed": {
+          "base_midpoint": "Venus/Mars",
+          "core_essence": "The passion point; where love (Venus) meets desire (Mars); sexual and artistic creativity",
+          "keywords": [
+            "Passion",
+            "Sexual energy",
+            "Artistic creativity",
+            "Romantic desire",
+            "Creative drive",
+            "Physical attraction"
+          ],
+          "medical_significance": "Renal midpoint (Aries/Libra axis); kidneys, hormones, reproductive balance",
+          "sun_contact": {
+            "notation": "Sun = Venus/Mars",
+            "interpretation": "Identity through passionate involvement; creative life force",
+            "manifestations": [
+              "Life purpose involves passion and creativity",
+              "Identity tied to romantic or artistic expression",
+              "Vital energy expressed through desire",
+              "Creative vitality",
+              "Passionate life approach"
+            ],
+            "career": "Artist, performer, creative director, relationship counselor"
+          },
+          "moon_contact": {
+            "notation": "Moon = Venus/Mars",
+            "interpretation": "Emotional passion; nurturing through creative expression",
+            "manifestations": [
+              "Emotionally passionate nature",
+              "Needs creative or romantic outlet",
+              "Nurturing through art or sexuality",
+              "Domestic creativity",
+              "Emotional connection to passion"
+            ],
+            "relationships": "Needs passionate emotional connection; creative home life important"
+          },
+          "mercury_contact": {
+            "notation": "Mercury = Venus/Mars",
+            "interpretation": "Communication about passion; thinking about creativity and sexuality",
+            "manifestations": [
+              "Talks about sex and relationships",
+              "Writes about passion or art",
+              "Thinks creatively",
+              "Communicates desires clearly",
+              "Intellectual approach to creativity"
+            ],
+            "career": "Sex educator, art critic, creative writer, relationship blogger"
+          },
+          "jupiter_contact": {
+            "notation": "Jupiter = Venus/Mars",
+            "interpretation": "Abundant passion; excessive or generous creative energy",
+            "positive": [
+              "Very passionate and generous lover",
+              "Abundant creative output",
+              "Success in arts",
+              "Optimistic about romance",
+              "Multiple romantic opportunities"
+            ],
+            "challenges": [
+              "Excessive sexual energy",
+              "Too many romantic options",
+              "Overindulgence in pleasure",
+              "Scattered creative focus"
+            ],
+            "timing": "Marriage or significant romantic opportunity; creative breakthrough; artistic success"
+          },
+          "saturn_contact": {
+            "notation": "Saturn = Venus/Mars",
+            "interpretation": "Restrained passion; disciplined creative expression",
+            "positive": [
+              "Disciplined artistic work",
+              "Mature approach to passion",
+              "Committed relationships",
+              "Controlled desire",
+              "Lasting creative achievements"
+            ],
+            "challenges": [
+              "Sexual frustration or repression",
+              "Delayed romantic fulfillment",
+              "Blocked creativity",
+              "Fear of passion",
+              "Difficulty expressing desire"
+            ],
+            "timing": "Testing period in romance; creative blocks requiring discipline; commitment decisions"
+          },
+          "uranus_contact": {
+            "notation": "Uranus = Venus/Mars",
+            "interpretation": "Sudden passion; unconventional sexuality and creativity",
+            "positive": [
+              "Exciting attractions",
+              "Innovative artistic style",
+              "Independent sexuality",
+              "Original creative expression",
+              "Freedom in passion"
+            ],
+            "challenges": [
+              "Unstable passions",
+              "Difficulty with commitment",
+              "Erratic creative output",
+              "Shocking sexual expression"
+            ],
+            "special_note": "Major conception and childbirth indicator!",
+            "timing": "Love at first sight; sudden creative inspiration; unexpected romance; conception"
+          },
+          "neptune_contact": {
+            "notation": "Neptune = Venus/Mars",
+            "interpretation": "Idealized passion; spiritual or artistic sexuality",
+            "positive": [
+              "Spiritual approach to passion",
+              "Artistic sensitivity",
+              "Romantic idealism",
+              "Compassionate lover",
+              "Inspired creativity"
+            ],
+            "challenges": [
+              "Confusion about desire",
+              "Idealized expectations in romance",
+              "Boundary issues in sexuality",
+              "Victim/savior in relationships",
+              "Escapist use of passion"
+            ],
+            "timing": "Spiritual or idealized romance; artistic inspiration; confusion about passion"
+          },
+          "pluto_contact": {
+            "notation": "Pluto = Venus/Mars",
+            "interpretation": "Intense, transformative passion; obsessive desire",
+            "positive": [
+              "Extremely passionate nature",
+              "Transformative sexual experiences",
+              "Deep artistic expression",
+              "Powerful creative drive",
+              "Magnetic attraction"
+            ],
+            "challenges": [
+              "Obsessive attractions",
+              "Power struggles in intimacy",
+              "Sexual compulsion",
+              "Destructive passion",
+              "Jealousy and possessiveness"
+            ],
+            "timing": "Intensely transformative romance; profound creative breakthrough; sexual awakening or crisis"
+          },
+          "ascendant_contact": {
+            "notation": "ASC = Venus/Mars",
+            "interpretation": "Passionate personality; creative and romantic presence",
+            "manifestations": [
+              "Naturally passionate and creative demeanor",
+              "Attracts romantic attention easily",
+              "Artistic appearance or style",
+              "Sensual presence",
+              "Appears passionate and alive"
+            ]
+          },
+          "midheaven_contact": {
+            "notation": "MC = Venus/Mars",
+            "interpretation": "Career through passion and creativity",
+            "manifestations": [
+              "Professional artist or creative",
+              "Career in beauty or aesthetics",
+              "Known for passion and creativity",
+              "Relationship counselor",
+              "Public romantic life"
+            ],
+            "careers": [
+              "Artist",
+              "Designer",
+              "Entertainer",
+              "Relationship counselor",
+              "Sex therapist",
+              "Beauty professional"
+            ]
+          }
+        }
+      }
+    },
+    "midpoint_advanced_techniques.json": {
+      "midpoint_advanced_techniques": {
+        "metadata": {
+          "title": "Advanced Midpoint Techniques and Medical Astrology Applications",
+          "version": "1.0",
+          "created": "2026-02-18",
+          "audience": "Advanced practitioners, medical astrologers, researchers"
+        },
+        "medical_astrology_midpoints": {
+          "introduction": {
+            "importance": "Midpoints are crucial in medical astrology for identifying vulnerable organs and chronic conditions",
+            "tradition": "Based on Cosmobiology and traditional medical astrology",
+            "principle": "Planets aspecting medical midpoints indicate areas of physical vulnerability or strength",
+            "note": "Always recommend consulting healthcare professionals; astrology complements but doesn't replace medical care"
+          },
+          "humoral_midpoints": {
+            "description": "Based on four humors or temperaments; show constitutional strengths and weaknesses",
+            "choleric_sun_mars": {
+              "midpoint": "Sun/Mars",
+              "temperament": "Choleric (Hot and Dry)",
+              "qualities": [
+                "Fire",
+                "Yang",
+                "Active",
+                "Inflammatory"
+              ],
+              "body_systems": [
+                "Cardiovascular",
+                "Muscular",
+                "Energy production",
+                "Fever response"
+              ],
+              "balanced_expression": [
+                "Strong vitality and energy",
+                "Good cardiovascular health",
+                "Active metabolism",
+                "Quick recovery from illness",
+                "Strong immune response"
+              ],
+              "imbalanced_expression": [
+                "Tendency toward fever and inflammation",
+                "Hypertension or heart issues",
+                "Excessive heat in body",
+                "Inflammatory conditions",
+                "Overactive metabolism",
+                "Burnout from excessive activity"
+              ],
+              "planets_at_sun_mars": {
+                "jupiter": "Excessive heat and inflammation; robust but may overdo",
+                "saturn": "Controlled vitality; chronic low-grade inflammation; restricted circulation",
+                "uranus": "Sudden fevers; erratic energy; accidents; nervous system issues",
+                "neptune": "Weakened vitality; confused energy; susceptibility to infection",
+                "pluto": "Intense vitality; powerful immune response; potential for inflammatory diseases"
+              },
+              "remedies": [
+                "Cooling foods",
+                "Moderate exercise",
+                "Stress reduction",
+                "Anti-inflammatory diet"
+              ]
+            },
+            "sanguine_venus_jupiter": {
+              "midpoint": "Venus/Jupiter",
+              "temperament": "Sanguine (Hot and Moist)",
+              "qualities": [
+                "Air",
+                "Yang",
+                "Expansive",
+                "Plethoric"
+              ],
+              "body_systems": [
+                "Blood",
+                "Liver",
+                "Hormonal balance",
+                "Pleasure response"
+              ],
+              "balanced_expression": [
+                "Good blood quality and circulation",
+                "Healthy liver function",
+                "Balanced hormones",
+                "Enjoyment of pleasures without excess",
+                "Optimistic constitution"
+              ],
+              "imbalanced_expression": [
+                "Excess and plethora",
+                "Liver congestion",
+                "Weight gain from overindulgence",
+                "Hormonal imbalances",
+                "Blood sugar issues",
+                "Too much of good things"
+              ],
+              "planets_at_venus_jupiter": {
+                "saturn": "Restricted pleasure; liver issues; hormonal blocks",
+                "mars": "Heated blood; excess libido; overactive liver",
+                "uranus": "Erratic hormones; sudden indulgences; blood sugar swings",
+                "neptune": "Confusion about pleasure; liver weakness; hormonal confusion",
+                "pluto": "Intense desires; liver transformation; hormonal intensity"
+              },
+              "remedies": [
+                "Moderation",
+                "Liver support",
+                "Balanced indulgence",
+                "Blood purification"
+              ]
+            },
+            "melancholic_mercury_saturn": {
+              "midpoint": "Mercury/Saturn",
+              "temperament": "Melancholic (Cold and Dry)",
+              "qualities": [
+                "Earth",
+                "Yin",
+                "Contractive",
+                "Depressive"
+              ],
+              "body_systems": [
+                "Nervous system",
+                "Bones",
+                "Skin",
+                "Mental health"
+              ],
+              "balanced_expression": [
+                "Deep concentration ability",
+                "Strong bones and structure",
+                "Disciplined mind",
+                "Grounded thinking",
+                "Serious focus"
+              ],
+              "imbalanced_expression": [
+                "Depression and melancholy",
+                "Anxiety and worry",
+                "Nervous system depletion",
+                "Bone and joint issues",
+                "Skin dryness or conditions",
+                "Mental rigidity",
+                "Chronic stress"
+              ],
+              "planets_at_mercury_saturn": {
+                "mars": "Angry depression; mental stress; accidents from worry",
+                "jupiter": "Balanced melancholy; philosophical acceptance; some relief",
+                "uranus": "Nervous breakdown potential; sudden anxiety; mental breakthroughs",
+                "neptune": "Confused depression; mental fog; spiritual melancholy",
+                "pluto": "Deep depression; obsessive worry; mental transformation through crisis"
+              },
+              "remedies": [
+                "Warming foods",
+                "Mental relaxation",
+                "Bone support",
+                "Antidepressants if needed",
+                "Therapy"
+              ]
+            },
+            "phlegmatic_moon_neptune": {
+              "midpoint": "Moon/Neptune",
+              "temperament": "Phlegmatic (Cold and Moist)",
+              "qualities": [
+                "Water",
+                "Yin",
+                "Fluid",
+                "Mucus-forming"
+              ],
+              "body_systems": [
+                "Lymphatic",
+                "Mucus membranes",
+                "Immune system",
+                "Emotional body"
+              ],
+              "balanced_expression": [
+                "Good lymphatic flow",
+                "Healthy mucus membranes",
+                "Emotional fluidity",
+                "Psychic sensitivity",
+                "Compassionate nature"
+              ],
+              "imbalanced_expression": [
+                "Excess mucus and phlegm",
+                "Lymphatic congestion",
+                "Edema and water retention",
+                "Chronic colds and infections",
+                "Emotional overwhelm",
+                "Boundary dissolution",
+                "Lethargy and sluggishness"
+              ],
+              "planets_at_moon_neptune": {
+                "saturn": "Chronic mucus issues; emotional coldness; depression with phlegm",
+                "mars": "Weak immune response; infections; inflamed mucus membranes",
+                "jupiter": "Excessive fluids; weight gain from water retention; some immune boost",
+                "uranus": "Sudden infections; erratic immunity; allergic reactions",
+                "pluto": "Deep immune transformation; chronic infections become acute; emotional purging"
+              },
+              "remedies": [
+                "Drying foods",
+                "Lymphatic drainage",
+                "Immune support",
+                "Emotional boundaries"
+              ]
+            }
+          },
+          "axial_midpoints": {
+            "description": "Midpoints based on zodiac axes; each axis rules specific organs and body systems",
+            "aries_libra_renal": {
+              "axis": "Aries/Libra (Cardinal Fire/Air)",
+              "midpoint": "Venus/Mars",
+              "body_parts": [
+                "Kidneys",
+                "Adrenal glands",
+                "Hormonal balance",
+                "Reproductive hormones"
+              ],
+              "functions": [
+                "Filtration",
+                "Hormonal production",
+                "Sexual function",
+                "Energy balance"
+              ],
+              "planets_indicate": {
+                "sun": "Vitality through kidneys; strong hormonal function",
+                "moon": "Emotional effect on kidneys; hormonal sensitivity to emotions",
+                "mercury": "Nervous system impact on kidneys; thinking affects hormones",
+                "jupiter": "Excess hormones; kidney expansion; good filtration",
+                "saturn": "Kidney restriction; low hormones; adrenal fatigue; stones",
+                "uranus": "Sudden kidney issues; erratic hormones; adrenal spikes",
+                "neptune": "Kidney weakness; hormonal confusion; infections",
+                "pluto": "Intense hormones; kidney transformation; sexual power or crisis"
+              }
+            },
+            "taurus_scorpio_generative": {
+              "axis": "Taurus/Scorpio (Fixed Earth/Water)",
+              "midpoint": "Venus/Pluto",
+              "body_parts": [
+                "Reproductive organs",
+                "Throat",
+                "Excretory system",
+                "Sexual organs"
+              ],
+              "functions": [
+                "Generation",
+                "Elimination",
+                "Sexual function",
+                "Deep transformation"
+              ],
+              "conditions_indicated": [
+                "Reproductive system issues",
+                "Chronic infections (especially female organs)",
+                "Throat problems",
+                "Elimination difficulties",
+                "Sexually transmitted infections",
+                "Cysts or growths in reproductive area"
+              ],
+              "planets_indicate": {
+                "saturn": "Reproductive blocks; chronic infections; elimination issues",
+                "neptune": "Chronic female organ infections; fermentation; putrefaction",
+                "jupiter": "Cysts or growths; excess in reproductive system",
+                "mars": "Inflammation of reproductive organs; active sexuality",
+                "uranus": "Sudden reproductive issues; breakthroughs in sexual function"
+              }
+            },
+            "gemini_sagittarius_respiratory": {
+              "axis": "Gemini/Sagittarius (Mutable Air/Fire)",
+              "midpoint": "Mercury/Jupiter",
+              "body_parts": [
+                "Lungs",
+                "Liver",
+                "Respiratory system",
+                "Nervous system"
+              ],
+              "functions": [
+                "Breathing",
+                "Detoxification",
+                "Mental expansion",
+                "Movement"
+              ],
+              "planets_indicate": {
+                "saturn": "Restricted breathing; liver congestion; learning difficulties",
+                "mars": "Inflammatory lung conditions; overactive liver; mental energy",
+                "neptune": "Weak lungs; confused liver function; susceptibility to pneumonia",
+                "pluto": "Deep lung transformation; liver regeneration; powerful ideas",
+                "uranus": "Sudden breathing issues; nervous system breakthroughs"
+              }
+            },
+            "cancer_capricorn_nutritive": {
+              "axis": "Cancer/Capricorn (Cardinal Water/Earth)",
+              "midpoint": "Moon/Saturn",
+              "body_parts": [
+                "Stomach",
+                "Breasts",
+                "Bones",
+                "Joints",
+                "Digestive system",
+                "Skeletal system"
+              ],
+              "functions": [
+                "Nurturing",
+                "Structure",
+                "Digestion",
+                "Mineral balance"
+              ],
+              "conditions_indicated": [
+                "Digestive problems",
+                "Bone and joint issues",
+                "Breast conditions",
+                "Chronic nutritional deficiencies",
+                "Stomach ulcers",
+                "Osteoporosis or arthritis"
+              ],
+              "planets_indicate": {
+                "mars": "Stomach inflammation; bone/joint injuries; acidic digestion",
+                "jupiter": "Good digestion and structure but may overeat; metabolic balance",
+                "uranus": "Sudden digestive upset; bone breaks; erratic eating",
+                "neptune": "Weak digestion; confused nutritional needs; bone weakness",
+                "pluto": "Deep digestive transformation; intense restructuring"
+              }
+            },
+            "leo_aquarius_circulatory": {
+              "axis": "Leo/Aquarius (Fixed Fire/Air)",
+              "midpoint": "Sun/Uranus",
+              "body_parts": [
+                "Heart",
+                "Circulatory system",
+                "Nervous system",
+                "Electrical body"
+              ],
+              "functions": [
+                "Circulation",
+                "Rhythm",
+                "Electrical impulses",
+                "Vitality distribution"
+              ],
+              "planets_indicate": {
+                "saturn": "Heart restriction; poor circulation; electrical blocks",
+                "mars": "Heart inflammation; high blood pressure; active circulation",
+                "jupiter": "Strong heart; good circulation; generous vitality",
+                "neptune": "Weak heart; confused circulation; irregular heart rhythm",
+                "pluto": "Powerful heart; intense circulation; heart transformation"
+              }
+            },
+            "virgo_pisces_digestive_immune": {
+              "axis": "Virgo/Pisces (Mutable Earth/Water)",
+              "midpoint": "Mercury/Neptune",
+              "body_parts": [
+                "Intestines",
+                "Immune system",
+                "Feet",
+                "Lymphatic system"
+              ],
+              "functions": [
+                "Assimilation",
+                "Immunity",
+                "Discrimination",
+                "Synthesis"
+              ],
+              "conditions_indicated": [
+                "Intestinal issues (IBS, Crohn's, etc.)",
+                "Immune dysfunction",
+                "Allergies and sensitivities",
+                "Foot problems",
+                "Parasites or infections",
+                "Autoimmune conditions"
+              ],
+              "planets_indicate": {
+                "saturn": "Chronic intestinal issues; weak immunity; poor assimilation",
+                "mars": "Inflammatory bowel; overactive immunity; infections",
+                "jupiter": "Good intestinal health but may overeat; strong immunity",
+                "uranus": "Sudden digestive upset; erratic immunity; food allergies",
+                "pluto": "Deep intestinal transformation; immune crisis; powerful healing"
+              }
+            }
+          },
+          "specific_medical_midpoints": {
+            "jupiter_pluto_growths": {
+              "midpoint": "Jupiter/Pluto",
+              "medical_significance": "Cysts, tumors, abnormal growths (benign or malignant)",
+              "mechanism": "Jupiter (expansion, growth) + Pluto (transformation, cellular change) = uncontrolled growth",
+              "planets_at_jupiter_pluto": {
+                "sun": "Vitality affects growth patterns; personal power through healing",
+                "moon": "Emotional factors in growth; family history important",
+                "mars": "Active growth; inflammatory component; surgery indicated",
+                "saturn": "Slow-growing; chronic; structural; may calcify",
+                "uranus": "Sudden growth or discovery; unexpected; surgery",
+                "neptune": "Unclear growth; cysts with fluid; spiritual healing needed"
+              },
+              "note": "Does NOT always indicate disease - can show powerful healing capacity or transformative growth"
+            },
+            "mars_neptune_immune": {
+              "midpoint": "Mars/Neptune",
+              "medical_significance": "Immune function; infections; illness indicator",
+              "mechanism": "Mars (immune strength, inflammation) + Neptune (weakness, dissolution) = weakened immunity",
+              "manifestations": [
+                "Susceptibility to infection",
+                "Chronic fatigue",
+                "Autoimmune issues",
+                "Allergies",
+                "Drug sensitivity",
+                "Denial of illness",
+                "Psychosomatic symptoms"
+              ],
+              "transits": "Transits to this midpoint often coincide with illness or need for rest"
+            },
+            "mars_saturn_obstruction": {
+              "midpoint": "Mars/Saturn",
+              "medical_significance": "Blockages, obstructions, accidents, injuries",
+              "mechanism": "Mars (action, inflammation) + Saturn (restriction, structure) = blocked energy",
+              "manifestations": [
+                "Accidents and injuries",
+                "Fractures and breaks",
+                "Blocked arteries or ducts",
+                "Constipation",
+                "Kidney stones",
+                "Muscle tears",
+                "Dental problems"
+              ],
+              "preventive_advice": "Be extra careful during transits; take preventive safety measures"
+            },
+            "saturn_neptune_chronic": {
+              "midpoint": "Saturn/Neptune",
+              "medical_significance": "Chronic conditions; dis-ease; ill feelings",
+              "mechanism": "Saturn (chronic, structure) + Neptune (dissolution, confusion) = chronic weakness",
+              "manifestations": [
+                "Chronic infections",
+                "Difficult-to-diagnose conditions",
+                "Psychosomatic illness",
+                "Depression with physical symptoms",
+                "Chronic pain",
+                "Wasting diseases",
+                "Distrust of healing"
+              ],
+              "healing_approach": "Combine conventional medicine with spiritual healing; address emotional root causes"
+            },
+            "uranus_neptune_unconscious": {
+              "midpoint": "Uranus/Neptune",
+              "medical_significance": "Unconsciousness; anesthesia; altered states; death",
+              "mechanism": "Uranus (electricity, nervous system) + Neptune (dissolution, invisibility) = loss of consciousness",
+              "manifestations": [
+                "Surgery under anesthesia",
+                "Fainting or blackouts",
+                "Seizures",
+                "Altered consciousness",
+                "Near-death experiences",
+                "Coma",
+                "Death"
+              ],
+              "note": "Often found activated at time of surgery or death; not always negative"
+            }
+          },
+          "medical_consultation_guidelines": {
+            "assessment_protocol": {
+              "step_1": "Identify all medical midpoints in natal chart",
+              "step_2": "Note planets making tight aspects to these midpoints",
+              "step_3": "Check current transits to medical midpoints",
+              "step_4": "Note any patterns (multiple afflictions to one area)",
+              "step_5": "Correlate with client's health history"
+            },
+            "ethical_guidelines": [
+              "NEVER diagnose - only suggest vulnerabilities",
+              "Always recommend professional medical consultation",
+              "Frame as 'areas to watch' not 'you will get this disease'",
+              "Emphasize prevention and self-care",
+              "Respect client's emotional response to health information",
+              "Don't create unnecessary fear",
+              "Remember: midpoints show potential, not destiny"
+            ],
+            "language_examples": {
+              "good": "During this transit, it would be wise to take extra care of yourself and perhaps schedule a check-up.",
+              "bad": "This transit will make you sick."
+            }
+          }
+        },
+        "research_methodology": {
+          "introduction": {
+            "importance": "Research validates astrological techniques",
+            "cosmobiology_contribution": "Ebertin and colleagues conducted extensive statistical research on midpoints",
+            "ongoing_need": "More research needed with modern statistical methods"
+          },
+          "research_design": {
+            "correlation_study": {
+              "method": "Correlate life events with activated midpoints",
+              "example": "Study 100 marriages and check for Venus/Mars or Sun/Moon midpoint activation",
+              "data_needed": [
+                "Accurate birth times",
+                "Documented event dates",
+                "Large sample size"
+              ],
+              "analysis": "Calculate percentage of events coinciding with midpoint activations"
+            },
+            "case_study_method": {
+              "approach": "Deep analysis of individual charts",
+              "focus": "Document how specific midpoints manifest over time",
+              "value": "Rich qualitative data; reveals subtleties",
+              "limitation": "Cannot generalize from small sample"
+            },
+            "blind_study": {
+              "gold_standard": "Astrologer doesn't know life events; predicts from chart alone",
+              "verification": "Independent party checks accuracy",
+              "challenges": "Requires careful protocol; difficult to execute"
+            }
+          },
+          "statistical_findings": {
+            "ebertin_research": {
+              "method": "Analysis of thousands of charts with known life events",
+              "finding_1": "Exact midpoints (0\u00b0 orb) ALWAYS manifest",
+              "finding_2": "Outer planet transits to Sun/Moon midpoint correlate with major relationship events",
+              "finding_3": "MC contacts to planetary midpoints correlate with career themes",
+              "finding_4": "Medical midpoints correlate with vulnerable organs"
+            },
+            "modern_validation": {
+              "note": "Many astrologers report high accuracy with midpoints",
+              "needed": "Large-scale double-blind studies with modern statistical analysis",
+              "challenge": "Astrological research funding limited"
+            }
+          }
+        },
+        "complete_midpoint_reference_table": {
+          "all_two_planet_combinations": {
+            "sun_moon": "Inner marriage, relationship fulfillment, wholeness",
+            "sun_mercury": "Mental vitality, communication of identity",
+            "sun_venus": "Love and vitality, romantic ideal, artistic life force",
+            "sun_mars": "Drive and vitality, choleric temperament",
+            "sun_jupiter": "Growth and optimism, future spouse (women), expansion",
+            "sun_saturn": "Disciplined vitality, maturity, structure",
+            "sun_uranus": "Sudden changes, innovation, circulatory midpoint",
+            "sun_neptune": "Spiritual identity, idealization, dissolution of ego",
+            "sun_pluto": "Transformation of identity, power, death/rebirth",
+            "moon_mercury": "Emotional thinking, communication of feelings",
+            "moon_venus": "Emotional love, wife indicator (men), comfort",
+            "moon_mars": "Emotional drive, maternal action",
+            "moon_jupiter": "Emotional expansion, optimism, good fortune",
+            "moon_saturn": "Emotional discipline, nutritive/structural midpoint",
+            "moon_uranus": "Sudden emotions, need for freedom",
+            "moon_neptune": "Emotional idealism, phlegmatic temperament, psychic sensitivity",
+            "moon_pluto": "Intense emotions, transformation of feelings",
+            "mercury_venus": "Pleasant communication, artistic ideas",
+            "mercury_mars": "Quick thinking, assertive communication",
+            "mercury_jupiter": "Rewarding communication, expansive thinking, success through ideas",
+            "mercury_saturn": "Serious thinking, concentrated mind, melancholic",
+            "mercury_uranus": "Brilliant insights, innovative ideas",
+            "mercury_neptune": "Imaginative thinking, digestive/immune midpoint",
+            "mercury_pluto": "Penetrating mind, research ability, persuasion",
+            "venus_mars": "Passionate involvement, sexuality, artistic passion, renal midpoint",
+            "venus_jupiter": "Love and luck, sanguine temperament, abundance",
+            "venus_saturn": "Serious love, commitment, restricted affections",
+            "venus_uranus": "Sudden attraction, unconventional love, conception",
+            "venus_neptune": "Idealized love, spiritual romance, artistic sensitivity",
+            "venus_pluto": "Intense love, transformative relationships, generative midpoint",
+            "mars_jupiter": "Successful activity, fortunate events, marriage/childbirth",
+            "mars_saturn": "Controlled action, frustration, accidents, obstruction",
+            "mars_uranus": "Sudden action, accidents, rebellion",
+            "mars_neptune": "Weakened vitality, denial, illness, immune issues",
+            "mars_pluto": "Intense drive, tremendous force, power",
+            "jupiter_saturn": "Balanced expansion, metabolic balance, fortune and restriction",
+            "jupiter_uranus": "Relief from tension, 'Thank God', sudden fortune",
+            "jupiter_neptune": "High ideals, spiritual vision, fantasy",
+            "jupiter_pluto": "Fortunate developments, great success, mass events, tumors",
+            "saturn_uranus": "Stress and tension, separation, breaking barriers",
+            "saturn_neptune": "Dis-ease, ill feelings, chronic problems, melancholy",
+            "saturn_pluto": "The Builder, hard work, potential downfall, achievement",
+            "uranus_neptune": "Invisible/immaterial, unconsciousness, death indicator",
+            "uranus_pluto": "Revolution, sudden transformation, generational change",
+            "neptune_pluto": "Transformation of spirituality, profound mysticism, collective"
+          },
+          "angle_combinations": {
+            "asc_mc": "Personal vocation integration, career-personality alignment",
+            "asc_ic": "Roots and self, family influence on identity",
+            "asc_dsc": "Self and other balance (same as MC/IC)",
+            "mc_ic": "Career and home balance (same as ASC/DSC)"
+          }
+        },
+        "advanced_calculation_techniques": {
+          "heliocentric_midpoints": {
+            "concept": "Calculate midpoints using heliocentric (Sun-centered) positions",
+            "application": "World events, collective themes, spiritual evolution",
+            "example": "Heliocentric Mars/Pluto midpoint for war or collective violence",
+            "limitation": "Less relevant for personal charts"
+          },
+          "harmonic_midpoints": {
+            "concept": "Calculate midpoints in harmonic charts (4th, 8th, etc.)",
+            "rationale": "Midpoints operate on 4th and 8th harmonic principles",
+            "application": "Reveals subtle patterns not visible in natal chart",
+            "advanced": "Requires specialized software and understanding of harmonics"
+          },
+          "solar_arc_midpoints": {
+            "concept": "Midpoints formed by solar arc directed planets",
+            "calculation": "Use solar arc positions to create new midpoints",
+            "example": "Solar Arc Venus/Solar Arc Mars midpoint at age 35",
+            "significance": "Shows evolving relationship themes over lifetime"
+          },
+          "composite_midpoints": {
+            "concept": "Midpoints within composite chart itself",
+            "calculation": "Take midpoints of composite planets",
+            "example": "Composite Sun/Moon midpoint shows relationship's deepest fulfillment",
+            "depth": "Reveals even deeper relationship dynamics"
+          }
+        },
+        "planetary_pictures": {
+          "definition": "Complex configurations involving multiple midpoints",
+          "notation": "A = B/C = D/E = F/G (three or more midpoints at same degree)",
+          "example_interpretation": {
+            "configuration": "Sun = Venus/Mars = Mercury/Jupiter = Uranus/Neptune",
+            "degree": "All at 15\u00b0 Gemini",
+            "interpretation_approach": {
+              "step_1": "Identity (Sun) expressed through...",
+              "step_2": "Passion (Venus/Mars) AND",
+              "step_3": "Successful communication (Mercury/Jupiter) AND",
+              "step_4": "Higher consciousness (Uranus/Neptune)",
+              "synthesis": "Person expresses identity through passionate, inspired communication that reaches masses; spiritual teacher who communicates breakthrough ideas with passion"
+            },
+            "manifestation": "Could be: spiritual teacher, inspired artist, revolutionary communicator, innovative therapist"
+          },
+          "complexity_note": "Planetary pictures require advanced synthesis ability; start with two-planet midpoints before attempting complex pictures"
+        },
+        "recommended_software": {
+          "solar_fire": {
+            "features": [
+              "90-degree sort",
+              "Midpoint trees",
+              "Transit to midpoint searches",
+              "Excellent graphics"
+            ],
+            "platform": "Windows",
+            "cost": "Paid (professional-grade)",
+            "rating": "\u2605\u2605\u2605\u2605\u2605 - Industry standard"
+          },
+          "astro_com": {
+            "features": [
+              "Free midpoint calculations",
+              "Online access",
+              "Basic interpretations"
+            ],
+            "platform": "Web browser",
+            "cost": "Free (basic), paid (extended)",
+            "rating": "\u2605\u2605\u2605\u2605\u2606 - Great for beginners"
+          },
+          "sirius": {
+            "features": [
+              "Advanced midpoints",
+              "Harmonic midpoints",
+              "Research tools"
+            ],
+            "platform": "Windows, Mac",
+            "cost": "Paid",
+            "rating": "\u2605\u2605\u2605\u2605\u2605 - Excellent for research"
+          },
+          "janus": {
+            "features": [
+              "Uranian astrology specialist",
+              "Multiple dials",
+              "Comprehensive midpoints"
+            ],
+            "platform": "Windows",
+            "cost": "Paid",
+            "rating": "\u2605\u2605\u2605\u2605\u2606 - Best for Uranian work"
+          }
+        },
+        "further_study": {
+          "essential_books": [
+            {
+              "title": "The Combination of Stellar Influences",
+              "author": "Reinhold Ebertin",
+              "description": "The bible of midpoint interpretation; comprehensive delineations",
+              "note": "Language somewhat harsh; weak on Pluto due to early date"
+            },
+            {
+              "title": "Solar Arcs",
+              "author": "Noel Tyl",
+              "description": "Modern midpoint interpretation in appendix; excellent predictive techniques",
+              "note": "Very accessible and practical"
+            },
+            {
+              "title": "Midpoints",
+              "author": "Don McBroom",
+              "description": "Empowering, growth-oriented interpretations",
+              "note": "Good balance to Ebertin's harsher approach"
+            },
+            {
+              "title": "Synthesis & Counseling in Astrology",
+              "author": "Noel Tyl",
+              "description": "Integration of midpoints into consultation practice",
+              "note": "For professional astrologers"
+            }
+          ],
+          "online_resources": [
+            "Astro.com - Free calculations",
+            "Cafe Astrology - Interpretations",
+            "Hiroki Niizato's website - Modern approach",
+            "Cosmitec - Cosmobiology resources"
+          ],
+          "courses": [
+            "Noel Tyl Master's Degree Series",
+            "Cosmobiology courses (various providers)",
+            "Uranian Astrology courses"
+          ]
+        }
+      }
+    },
+    "comprehensive_midpoint_framework_1.json": {
+      "midpoint_framework": {
+        "metadata": {
+          "title": "Comprehensive Astrological Midpoint Delineation and Interpretation Framework",
+          "version": "1.0",
+          "created": "2026-02-18",
+          "sources": [
+            "Hiroki Niizato - Midpoints in Astrology",
+            "Cafe Astrology - Midpoints",
+            "Reinhold Ebertin - Combination of Stellar Influences",
+            "Noel Tyl - Solar Arcs and Synthesis & Counseling in Astrology",
+            "Don McBroom - Midpoints",
+            "Cosmobiology/Uranian School resources",
+            "Medical Astrology - Greek Medicine midpoints"
+          ],
+          "description": "A comprehensive framework for understanding, calculating, and interpreting astrological midpoints in natal charts, transits, solar arcs, and synastry"
+        },
+        "core_concepts": {
+          "definition": {
+            "basic_premise": "A planet located equidistant from two other planets (i.e., midpoint between two planets) has a relationship to both planets",
+            "mathematical_concept": "The midpoint is the point exactly halfway between two planets or points in a chart",
+            "sensitivity": "Midpoints are highly sensitive points that can reveal hidden dynamics and influences",
+            "historical_context": "Used since 1200 AD by Guido Bonati; developed by Alan Leo, Alfred Witte, and Reinhold Ebertin",
+            "modern_applications": "Natal chart analysis, predictive work (transits, progressions, solar arcs), synastry, composite charts, medical astrology"
+          },
+          "key_principles": {
+            "energy_blend": "Midpoints represent the fusion or blending of two planetary energies",
+            "activation": "Midpoints become active when occupied or aspected by a third planet, point, or transit",
+            "influence_direction": {
+              "slower_to_faster": "The slower-moving planet (further from Sun) influences the faster-moving planet",
+              "planetary_hierarchy": "Outer planets > Social planets > Personal planets > Luminaries (in terms of influence)",
+              "example": "In Mercury/Jupiter midpoint, Jupiter (slower) influences Mercury (faster)"
+            },
+            "relationship_principle": "Any planet at a midpoint between two other planets creates a three-way relationship",
+            "hidden_dynamics": "Midpoints reveal aspects of character or potential not immediately apparent from analyzing planets separately"
+          }
+        },
+        "notation_system": {
+          "standard_format": "A = B/C",
+          "components": {
+            "A": "The planet or point making a hard aspect to the midpoint (the 'trigger' or 'focal' planet)",
+            "B_C": "The two planets or points that form the midpoint (written as B/C)",
+            "equals_sign": "Indicates A makes a hard aspect (conjunction, square, or opposition) to the B/C midpoint"
+          },
+          "reading_method": "Read as: 'A equals B slash C' or 'A is at the B/C midpoint'",
+          "examples": [
+            {
+              "notation": "Mercury = Saturn/Pluto",
+              "reads_as": "Mercury equals Saturn Pluto",
+              "meaning": "Mercury makes a hard aspect to the midpoint of Saturn and Pluto"
+            },
+            {
+              "notation": "MC = Mercury/Jupiter",
+              "reads_as": "Midheaven equals Mercury Jupiter",
+              "meaning": "The Midheaven makes a hard aspect to the Mercury/Jupiter midpoint"
+            },
+            {
+              "notation": "Neptune = Sun/Moon",
+              "reads_as": "Neptune equals Sun Moon",
+              "meaning": "Neptune makes a hard aspect to the Sun/Moon midpoint"
+            }
+          ],
+          "planetary_abbreviations": {
+            "Sun": "SO",
+            "Moon": "MO",
+            "Mercury": "ME",
+            "Venus": "VE",
+            "Mars": "MA",
+            "Jupiter": "JU",
+            "Saturn": "SA",
+            "Uranus": "UR",
+            "Neptune": "NE",
+            "Pluto": "PL",
+            "Ascendant": "AS or ASC",
+            "Midheaven": "MC",
+            "Descendant": "DS or DSC",
+            "Imum_Coeli": "IC",
+            "North_Node": "NN",
+            "South_Node": "SN"
+          }
+        },
+        "aspects_to_midpoints": {
+          "hard_aspects_only": {
+            "principle": "Only hard aspects (conjunction, opposition, square, semi-square, sesquiquadrature) are considered for midpoint activation",
+            "reason": "Hard aspects energize life development and change",
+            "degrees": {
+              "conjunction": "0 degrees",
+              "opposition": "180 degrees",
+              "square": "90 degrees",
+              "semi_square": "45 degrees",
+              "sesquiquadrature": "135 degrees"
+            }
+          },
+          "soft_aspects_excluded": {
+            "note": "Trines (120\u00b0) and sextiles (60\u00b0) are generally not used in midpoint work",
+            "exception": "Some astrologers may consider soft aspects for supportive themes in certain contexts"
+          },
+          "90_degree_dial_method": {
+            "concept": "All hard aspects appear as conjunctions on a 90-degree dial",
+            "technical_note": "This is why the 90-degree sort or dial is the standard tool for midpoint work",
+            "harmonics": "Midpoint work focuses on 4th and 8th harmonic aspects"
+          }
+        },
+        "orbs_and_precision": {
+          "standard_orbs": {
+            "tight": "0.5 to 1.0 degrees (most powerful)",
+            "moderate": "1.0 to 1.5 degrees (strong)",
+            "wide": "1.5 to 2.0 degrees (functional)",
+            "maximum": "2.0 degrees (generally not exceeded)"
+          },
+          "special_considerations": {
+            "sun_moon_midpoint": "Up to 2 degrees orb (per Don McBroom)",
+            "luminaries_and_angles": "Some allow up to 2 degrees for Sun, Moon, ASC, MC",
+            "exact_midpoints": "Orb of 0\u00b0 00' to 0\u00b0 01' ALWAYS manifest powerfully",
+            "recommendation": "Start with exact or very tight orbs (under 1 degree) to see clearest manifestations"
+          },
+          "orb_philosophy": {
+            "tighter_is_better": "The tighter the orb, the more precise and reliable the manifestation",
+            "personal_judgment": "Astrologers may extend orbs by 0.5 degrees if intuition suggests relevance",
+            "cosmobiology_standard": "Traditional Ebertin method uses 1.5 degree maximum orb"
+          }
+        },
+        "types_of_midpoints": {
+          "direct_midpoints": {
+            "definition": "A planet occupies the exact degree of the midpoint between two other planets",
+            "significance": "Most powerful type of midpoint",
+            "calculation": "Planet C is exactly halfway between planets A and B along the shortest arc",
+            "importance": "Direct midpoints are as important as major aspects in influencing a natal chart"
+          },
+          "indirect_midpoints": {
+            "definition": "A planet aspects the midpoint degree but does not occupy it",
+            "aspects_used": "Conjunction, opposition, square, semi-square, sesquiquadrature",
+            "power": "Nearly as strong as direct midpoints when orb is tight",
+            "note": "These are the most commonly found midpoints in charts"
+          },
+          "self_reactive_midpoints": {
+            "definition": "The base planets themselves are activated by their own midpoint",
+            "condition": "Usually occurs when base planets are in tight hard aspect to each other",
+            "significance": "Particularly powerful configurations indicating strong internal dynamics",
+            "example": "If Saturn and Pluto are square each other, their midpoint is self-reactive"
+          },
+          "near_and_far_midpoints": {
+            "near_midpoint": "The closest middle point between two planets (shortest arc)",
+            "far_midpoint": "The middle point on the opposite side of the zodiac (longest arc)",
+            "standard_practice": "Use the near midpoint (shortest distance) for interpretation",
+            "opposition_nature": "Far midpoint is always 180 degrees from near midpoint"
+          }
+        },
+        "interpretation_metaphors": {
+          "child_between_parents": {
+            "scenario": "Picture yourself as a child sitting between your parents",
+            "application": "A faster planet (child) between two slower planets (parents) is greatly affected by their interaction",
+            "dynamics": "The quality of the parents' relationship (harmonious, conflicted, etc.) affects the child",
+            "astrological_parallel": "A personal planet at the midpoint of two outer planets is shaped by their combined energy"
+          },
+          "adult_between_children": {
+            "scenario": "Picture yourself as an adult sitting between your two children",
+            "application": "A slower planet (adult) between two faster planets (children) affects their interaction",
+            "dynamics": "The adult's presence moderates or intensifies how the children relate to each other",
+            "astrological_parallel": "An outer planet at the midpoint of two personal planets shapes how those energies interact"
+          },
+          "marriage_or_fusion": {
+            "concept": "Midpoints represent a 'marriage' or fusion of two planetary energies",
+            "sun_moon_example": "The Sun/Moon midpoint is the 'inner marriage' of masculine and feminine",
+            "creative_blend": "Like mixing two colors to create a third unique color",
+            "alchemical_process": "Combining two energies produces something greater than the sum of parts"
+          }
+        },
+        "calculation_methods": {
+          "basic_calculation": {
+            "step_1": "Convert both planet positions to 360-degree format",
+            "step_2": "Add the two positions together",
+            "step_3": "Divide the sum by 2",
+            "step_4": "If result exceeds 360, subtract 360",
+            "step_5": "Convert back to zodiac sign format"
+          },
+          "conversion_table": {
+            "Aries": "0\u00b0",
+            "Taurus": "30\u00b0",
+            "Gemini": "60\u00b0",
+            "Cancer": "90\u00b0",
+            "Leo": "120\u00b0",
+            "Virgo": "150\u00b0",
+            "Libra": "180\u00b0",
+            "Scorpio": "210\u00b0",
+            "Sagittarius": "240\u00b0",
+            "Capricorn": "270\u00b0",
+            "Aquarius": "300\u00b0",
+            "Pisces": "330\u00b0"
+          },
+          "example_calculation": {
+            "planet_A": "Sun at 25\u00b0 Virgo 21' = 150\u00b0 + 25\u00b0 21' = 175\u00b0 21'",
+            "planet_B": "Moon at 28\u00b0 Pisces 25' = 330\u00b0 + 28\u00b0 25' = 358\u00b0 25'",
+            "sum": "175\u00b0 21' + 358\u00b0 25' = 533\u00b0 46'",
+            "divided_by_2": "533\u00b0 46' \u00f7 2 = 266\u00b0 53'",
+            "converted": "266\u00b0 53' = 26\u00b0 Sagittarius 53'",
+            "near_midpoint_note": "If planets are more than 180\u00b0 apart, use opposite point: 26\u00b0 Gemini 53'"
+          },
+          "software_methods": {
+            "90_degree_sort": "Table showing all planets at each degree of the 90-degree dial",
+            "midpoint_tree": "Graphical representation showing all midpoint structures",
+            "software_recommendations": [
+              "Solar Fire",
+              "Astro.com (free online calculator)",
+              "Sirius",
+              "Janus"
+            ]
+          }
+        },
+        "major_midpoints": {
+          "sun_moon_midpoint": {
+            "notation": "SO/MO or Sun/Moon",
+            "significance": "THE most important midpoint in astrology",
+            "keywords": [
+              "Inner marriage",
+              "Relationship fulfillment",
+              "Integration of conscious and unconscious",
+              "Emotional/life energy balance",
+              "Source of happiness",
+              "Partnership potential",
+              "Self-acceptance"
+            ],
+            "sun_influence": "Sun (life energy, vitality, conscious will) influences Moon (emotional needs, habits)",
+            "interpretation": {
+              "natal": "The point of deepest personal integration and relationship fulfillment",
+              "sign_placement": "Shows how one achieves happiness and emotional balance",
+              "house_placement": "Indicates the life area most essential to happiness and wellbeing",
+              "planets_aspecting": "Show how relationship needs and self-expression manifest"
+            },
+            "in_relationships": {
+              "synastry_importance": "One of the strongest attraction indicators when activated",
+              "personal_planet_contact": "Another person's personal planet contacting this midpoint creates powerful connection",
+              "sun_or_moon_contact": "Especially powerful when other person's Sun or Moon aspects this point",
+              "promise_of_integration": "Represents promise of wholeness through relationship",
+              "caveat": "Midpoint holder usually more affected than planet person"
+            },
+            "transits_to_sun_moon": {
+              "saturn": "Necessitates growth and maturity in relationships; testing period",
+              "uranus": "Issues of independence and freedom in relationships; sudden changes",
+              "neptune": "Bewildering or idealizing experiences in relationships; spiritual connection or confusion",
+              "pluto": "Deep transformation in relationships and self-image; power dynamics",
+              "jupiter": "Expansion of relationship opportunities; optimism and growth"
+            },
+            "medical_astrology": "Balance point between metabolic Fire (Sun) and Water (Moon); essence of personality and vitality"
+          },
+          "venus_mars_midpoint": {
+            "notation": "VE/MA or Venus/Mars",
+            "significance": "Second most important midpoint; passion and attraction",
+            "keywords": [
+              "Passionate involvement",
+              "Sexual attraction",
+              "Artistic passion",
+              "Creative energy",
+              "Desire and action",
+              "Romantic intensity",
+              "Male-female polarity"
+            ],
+            "mars_influence": "Mars (action, desire, sexuality) heats up Venus (love, attraction, values)",
+            "interpretation": {
+              "natal": "Indicates how one experiences and expresses passionate involvement",
+              "artistic_expression": "Strong indicator of creative and artistic passion",
+              "sexual_nature": "Reveals sexual temperament and romantic style",
+              "relationship_style": "Shows how desire and affection combine"
+            },
+            "planets_at_venus_mars": {
+              "Saturn": "Restraint on passion; discipline in relationships; delayed gratification",
+              "Jupiter": "Excessive or abundant passion; optimistic romantic nature",
+              "Uranus": "Unconventional or sudden attractions; exciting but unstable passions",
+              "Neptune": "Idealization in romance; artistic or spiritual passion; potential confusion",
+              "Pluto": "Intense, transformative passions; obsessive attractions; power in intimacy"
+            },
+            "in_synastry": "Contact to this midpoint indicates strong sexual and romantic attraction",
+            "medical_astrology": "Renal midpoint (Aries/Libra axis); kidney and hormonal balance"
+          },
+          "mercury_jupiter_midpoint": {
+            "notation": "ME/JU or Mercury/Jupiter",
+            "significance": "Success through communication and mental expansion",
+            "keywords": [
+              "Rewarding communication",
+              "Expansive thinking",
+              "Optimistic mind",
+              "Successful ideas",
+              "Teaching and learning",
+              "Publishing",
+              "Big picture thinking"
+            ],
+            "jupiter_influence": "Jupiter (expansion, reward, optimism) amplifies Mercury (communication, thinking, learning)",
+            "interpretation": {
+              "natal": "Experience of being rewarded for communication and ideas",
+              "career_indicator": "Strong placement for writers, teachers, speakers, publishers",
+              "mental_style": "Broad, optimistic, philosophical thinking",
+              "learning_approach": "Enthusiastic learner; sees connections between ideas"
+            },
+            "midheaven_contact": {
+              "MC_equals_ME_JU": "Professional writer, speaker, teacher, or educator",
+              "career_themes": "Success through communication, publishing, education, travel"
+            },
+            "medical_astrology": "Respiratory midpoint (Gemini/Sagittarius axis); lung and liver function"
+          },
+          "ascendant_midheaven_midpoint": {
+            "notation": "ASC/MC or AS/MC",
+            "significance": "Integration of personality and life direction",
+            "keywords": [
+              "Personal vocation integration",
+              "Self in the world",
+              "Career-personality alignment",
+              "Social position",
+              "Public self-expression",
+              "Life path manifestation"
+            ],
+            "interpretation": {
+              "natal": "Point where personal identity meets professional calling",
+              "sign_placement": "How one integrates personal and professional life",
+              "house_placement": "Life area where integration occurs",
+              "career_development": "Crucial for understanding vocational fulfillment"
+            },
+            "planets_at_ASC_MC": "Show how personality and career aspirations merge",
+            "transits": {
+              "note": "Major transits here often coincide with significant career developments",
+              "pluto": "Transformation of career and public identity",
+              "uranus": "Sudden career changes or breakthroughs",
+              "saturn": "Career consolidation or challenges; taking on responsibility"
+            },
+            "note": "ASC/MC midpoint = DSC/IC midpoint (they activate simultaneously)"
+          },
+          "mercury_pluto_midpoint": {
+            "notation": "ME/PL or Mercury/Pluto",
+            "significance": "Depth of mind and investigative thinking",
+            "keywords": [
+              "Penetrating mind",
+              "Research ability",
+              "Persuasive communication",
+              "Obsessive thinking",
+              "Investigation",
+              "Psychological insight",
+              "Suspicious thoughts",
+              "Intense discussions"
+            ],
+            "pluto_influence": "Pluto (depth, transformation, obsession) intensifies Mercury (thinking, communication)",
+            "interpretation": {
+              "positive_expression": "Deep researcher, detective mindset, persuasive speaker",
+              "challenging_expression": "Obsessive thoughts, suspicious mindset, manipulative communication",
+              "career_potential": "Psychology, research, investigation, depth writing, transformation coaching"
+            },
+            "example_manifestation": {
+              "ASC_equals_ME_PL": "Looks at everything in depth; great detective; won't stop until finding answer",
+              "application": "Tech support, computer networks, research, problem-solving careers"
+            }
+          },
+          "moon_saturn_midpoint": {
+            "notation": "MO/SA or Moon/Saturn",
+            "significance": "Emotional structure and maturity",
+            "keywords": [
+              "Emotional discipline",
+              "Maternal responsibility",
+              "Loneliness or solitude",
+              "Emotional maturity",
+              "Restriction of feelings",
+              "Depression or melancholy",
+              "Serious emotions",
+              "Chronic emotional patterns"
+            ],
+            "saturn_influence": "Saturn (restriction, discipline, maturity) limits or structures Moon (emotions, needs)",
+            "interpretation": {
+              "positive": "Emotional stability, mature emotional responses, responsible nurturing",
+              "challenging": "Emotional coldness, difficulty expressing feelings, maternal separation themes",
+              "growth_area": "Learning to balance emotional needs with practical reality"
+            },
+            "medical_astrology": "Nutritive/Structural midpoint (Cancer/Capricorn axis); digestive and skeletal systems; chronic conditions"
+          },
+          "sun_pluto_midpoint": {
+            "notation": "SO/PL or Sun/Pluto",
+            "significance": "Transformation of identity and life force",
+            "keywords": [
+              "Major transformation",
+              "Power and intensity",
+              "Regeneration",
+              "Death and rebirth themes",
+              "Profound change",
+              "Empowerment",
+              "Crisis and renewal"
+            ],
+            "interpretation": {
+              "natal": "Point of major life transformation and renewal",
+              "identity_evolution": "How one reinvents themselves; frequency of transformation",
+              "power_dynamics": "Relationship with power, control, and intensity",
+              "crisis_management": "How one handles profound life changes"
+            },
+            "medical_note": "Builder aspect combined with Sun; physical transformation potential"
+          },
+          "saturn_pluto_midpoint": {
+            "notation": "SA/PL or Saturn/Pluto",
+            "significance": "The Builder; profound structural transformation",
+            "keywords": [
+              "Hard work and achievement",
+              "Structural transformation",
+              "Endurance under pressure",
+              "Building from ground up",
+              "Potential for severe downfall",
+              "Bankruptcy or collapse themes",
+              "Reconstruction"
+            ],
+            "dual_nature": {
+              "constructive": "Ability to build impressive, lasting structures; persistence through difficulty",
+              "destructive": "Potential for complete collapse or bankruptcy; harsh lessons"
+            },
+            "interpretation": "Ground zero for achievement; can build impressive structures but also experience profound loss",
+            "career_note": "Often found in charts of builders, developers, or those who transform structures"
+          }
+        },
+        "planetary_midpoint_combinations": {
+          "note": "The following are additional important two-planet midpoints",
+          "sun_venus": {
+            "keywords": [
+              "Love language",
+              "Artistic expression",
+              "Ideal type",
+              "Creative joy",
+              "Romantic preferences"
+            ],
+            "interpretation": "Shows how one expresses artistically and what qualities desired in romantic partners"
+          },
+          "sun_jupiter": {
+            "keywords": [
+              "Future spouse indicator (for heterosexual women)",
+              "Marriage themes",
+              "Education",
+              "Expansion",
+              "Luxury preferences"
+            ],
+            "interpretation": "Represents growth areas, educational pursuits, and can indicate spouse qualities"
+          },
+          "sun_uranus": {
+            "keywords": [
+              "Sudden changes",
+              "Innovation",
+              "Independence",
+              "Breakthroughs",
+              "Liberation"
+            ],
+            "interpretation": "How one experiences sudden changes and expresses unique individuality",
+            "medical_astrology": "Circulatory midpoint (Leo/Aquarius axis); heart and circulatory system"
+          },
+          "moon_venus": {
+            "keywords": [
+              "Wife indicator (for heterosexual men)",
+              "Emotional love",
+              "Comfort and security",
+              "Nurturing in relationships"
+            ],
+            "interpretation": "Emotional approach to love; what provides emotional security in relationships"
+          },
+          "moon_pluto": {
+            "keywords": [
+              "Emotional intensity",
+              "Transformation of feelings",
+              "Emotional sabotage patterns",
+              "Deep emotional needs",
+              "Potential for emotional abuse"
+            ],
+            "warning": "Can indicate intense emotional experiences that may become overwhelming or manipulative",
+            "growth_potential": "Understanding emotional transformation and breaking destructive patterns"
+          },
+          "moon_jupiter": {
+            "keywords": [
+              "Emotional expansion",
+              "Optimistic feelings",
+              "Good fortune",
+              "Nurturing abundance",
+              "Happy home life"
+            ],
+            "interpretation": "Emotional generosity and optimism; favorable for domestic happiness"
+          },
+          "mars_jupiter": {
+            "keywords": [
+              "Successful activity",
+              "Fortunate events",
+              "Happiness indicator",
+              "Marriage indicator",
+              "Childbirth",
+              "Energetic success"
+            ],
+            "interpretation": "Action that brings success and joy; frequently found at times of happiness or achievement"
+          },
+          "mars_neptune": {
+            "keywords": [
+              "Illness indicator",
+              "Denial or refusal",
+              "Confusion in action",
+              "Spiritual action",
+              "Weakened vitality"
+            ],
+            "interpretation": "Can indicate health issues or experiences of rejection/refusal; depends on context"
+          },
+          "jupiter_saturn": {
+            "keywords": [
+              "Metabolic balance",
+              "Fortune and restriction",
+              "Expansion and contraction",
+              "Nutritive balance"
+            ],
+            "medical_note": "Critical for overall metabolic and nutritive balance; shows metabolic imbalances"
+          },
+          "jupiter_uranus": {
+            "keywords": [
+              "Relief from tension",
+              "Happy surprises",
+              "Thank God combo",
+              "Liberation",
+              "Sudden good fortune"
+            ],
+            "interpretation": "Breakthrough moments; sudden relief or positive changes"
+          },
+          "jupiter_neptune": {
+            "keywords": [
+              "High ideals",
+              "Fantasy",
+              "Spiritual vision",
+              "Dreams and visions",
+              "Idealism"
+            ],
+            "interpretation": "Combination of idealism and spirituality; can be visionary or unrealistic"
+          },
+          "jupiter_pluto": {
+            "keywords": [
+              "Fortunate developments",
+              "Mass events",
+              "Great success",
+              "Major expansion",
+              "Tumors/growths (medical)"
+            ],
+            "interpretation": "Powerful expansion and transformation; can indicate major success or large-scale events",
+            "medical_note": "Associated with cysts, tumors, abnormal growths (expansion + transformation)"
+          },
+          "saturn_uranus": {
+            "keywords": [
+              "Stress and tension",
+              "Separation",
+              "Breaking barriers",
+              "Disruption",
+              "Sudden endings"
+            ],
+            "interpretation": "Almost always brings stress, tension, separation, or disruptions; breaking up rigid structures"
+          },
+          "saturn_neptune": {
+            "keywords": [
+              "Dis-ease",
+              "Ill feelings",
+              "Tearful experiences",
+              "Chronic infections",
+              "Distrust",
+              "Melancholy"
+            ],
+            "interpretation": "Challenging combination indicating illness, sadness, or chronic problems",
+            "medical_note": "Associated with chronic infections, especially of female organs; putrefaction, fermentation"
+          },
+          "uranus_neptune": {
+            "keywords": [
+              "Invisible/immaterial",
+              "Digital realm",
+              "Unconsciousness",
+              "Higher consciousness",
+              "Death indicator"
+            ],
+            "interpretation": "Everything not visible or immaterial; often found in charts during unconsciousness or death"
+          },
+          "uranus_pluto": {
+            "keywords": [
+              "Revolution",
+              "Sudden transformation",
+              "Generational change",
+              "Upheaval"
+            ],
+            "interpretation": "Revolutionary change; sudden and profound transformation for good or bad"
+          },
+          "mercury_venus": {
+            "keywords": [
+              "Pleasant communication",
+              "Artistic ideas",
+              "Harmonious thinking",
+              "Aesthetic sense"
+            ],
+            "interpretation": "Grace in communication; artistic and aesthetic thinking"
+          },
+          "mercury_mars": {
+            "keywords": [
+              "Quick thinking",
+              "Sharp mind",
+              "Active communication",
+              "Debating skill",
+              "Mental energy"
+            ],
+            "interpretation": "Energetic and assertive communication; quick mental reflexes"
+          },
+          "mercury_saturn": {
+            "keywords": [
+              "Serious thinking",
+              "Structured communication",
+              "Concentration",
+              "Melancholic thoughts",
+              "Learning difficulties or mastery"
+            ],
+            "interpretation": "Disciplined, serious thinking; can indicate learning challenges or deep mastery",
+            "medical_note": "Melancholic midpoint; depression or deep concentration"
+          },
+          "mercury_uranus": {
+            "keywords": [
+              "Brilliant insights",
+              "Sudden ideas",
+              "Inventive thinking",
+              "Unconventional communication",
+              "Technology"
+            ],
+            "interpretation": "Innovative thinking and communication; sudden breakthroughs in understanding"
+          },
+          "mercury_neptune": {
+            "keywords": [
+              "Imaginative thinking",
+              "Intuitive communication",
+              "Confusion",
+              "Artistic ideas",
+              "Spiritual communication"
+            ],
+            "interpretation": "Imaginative and intuitive thinking; can be inspired or confused",
+            "medical_astrology": "Digestive/Immune midpoint (Virgo/Pisces axis); intestinal and immune function"
+          },
+          "venus_pluto": {
+            "keywords": [
+              "Intense love",
+              "Transformative relationships",
+              "Power in relationships",
+              "Deep attractions",
+              "Obsessive love"
+            ],
+            "interpretation": "Deep, transformative experiences in love and relationships; intensity in values",
+            "medical_astrology": "Generative midpoint (Taurus/Scorpio axis); reproductive organs, chronic infections"
+          },
+          "venus_uranus": {
+            "keywords": [
+              "Sudden attractions",
+              "Unconventional love",
+              "Excitement in love",
+              "Love at first sight",
+              "Conception/childbirth"
+            ],
+            "interpretation": "Exciting, unpredictable experiences in love; important conception and childbirth indicator"
+          },
+          "venus_neptune": {
+            "keywords": [
+              "Idealized love",
+              "Spiritual romance",
+              "Artistic sensitivity",
+              "Confusion in love",
+              "Compassionate love"
+            ],
+            "interpretation": "Romantic idealism; can be beautifully spiritual or disappointingly deceptive"
+          },
+          "venus_saturn": {
+            "keywords": [
+              "Serious relationships",
+              "Commitment",
+              "Restricted affections",
+              "Delayed love",
+              "Mature love"
+            ],
+            "interpretation": "Disciplined approach to relationships; commitment but potential for loneliness"
+          },
+          "mars_saturn": {
+            "keywords": [
+              "Controlled action",
+              "Frustration",
+              "Accidents/injuries",
+              "Disciplined energy",
+              "Blocked action"
+            ],
+            "interpretation": "Restricted or controlled action; can indicate accidents, injuries, or disciplined achievement",
+            "medical_note": "Point of obstruction or blockage; structural stress, injury, or trauma"
+          },
+          "mars_uranus": {
+            "keywords": [
+              "Sudden action",
+              "Accidents",
+              "Rebellion",
+              "Breakthroughs",
+              "Impulsive behavior"
+            ],
+            "interpretation": "Sudden, unexpected actions; can be breakthrough energy or accident-prone"
+          },
+          "mars_pluto": {
+            "keywords": [
+              "Intense drive",
+              "Power struggles",
+              "Transformation through action",
+              "Tremendous force",
+              "Violence potential"
+            ],
+            "interpretation": "Enormous energy and drive; can be constructive force or destructive power"
+          },
+          "sun_mars": {
+            "keywords": [
+              "Vitality and action",
+              "Choleric temperament",
+              "Energy and drive",
+              "Assertiveness"
+            ],
+            "interpretation": "Dynamic life force; energetic self-expression",
+            "medical_note": "Choleric midpoint (hot and dry temperament)"
+          },
+          "moon_neptune": {
+            "keywords": [
+              "Emotional sensitivity",
+              "Phlegmatic temperament",
+              "Intuition",
+              "Psychic ability",
+              "Emotional confusion"
+            ],
+            "interpretation": "Highly sensitive emotions; intuitive and imaginative feeling nature",
+            "medical_note": "Phlegmatic midpoint (cold and moist temperament)"
+          },
+          "venus_jupiter": {
+            "keywords": [
+              "Love and luck",
+              "Sanguine temperament",
+              "Pleasure",
+              "Artistic success",
+              "Social joy"
+            ],
+            "interpretation": "Optimistic and expansive approach to love and pleasure",
+            "medical_note": "Sanguine midpoint (hot and moist temperament)"
+          },
+          "ascendant_ic": {
+            "keywords": [
+              "Roots and self",
+              "Family influence on identity",
+              "Home and personality",
+              "Foundation of self"
+            ],
+            "interpretation": "How family background and roots influence personal identity"
+          },
+          "mars_neptune_immune": {
+            "keywords": [
+              "Immune function",
+              "Vitality and vulnerability",
+              "Infection susceptibility"
+            ],
+            "medical_note": "Mars (immune strength) vs Neptune (immune weakness); shows immunological challenges"
+          }
+        },
+        "three_planet_pictures": {
+          "description": "When a third planet aspects a midpoint, it creates a planetary picture involving all three bodies",
+          "interpretation_approach": "Blend the meanings of all three planets; the aspecting planet colors or activates the midpoint combination",
+          "examples": {
+            "mercury_venus_mars": {
+              "notation": "Mercury = Venus/Mars",
+              "interpretation": "Communication (Mercury) about passion and relationships (Venus/Mars)",
+              "manifestations": [
+                "Talking about sex or relationships",
+                "Rational analysis of romantic situations",
+                "Logical approach to passion",
+                "Communicating about art and creativity"
+              ]
+            },
+            "neptune_sun_moon": {
+              "notation": "Neptune = Sun/Moon",
+              "interpretation": "Idealization or confusion (Neptune) in relationships and self-image (Sun/Moon)",
+              "manifestations": [
+                "Bewildering relationship experiences",
+                "Spiritual or idealistic partnerships",
+                "Confusion about personal integration",
+                "Compassionate relationship approach"
+              ]
+            },
+            "saturn_venus_mars": {
+              "notation": "Saturn = Venus/Mars",
+              "interpretation": "Restriction or discipline (Saturn) on passion (Venus/Mars)",
+              "manifestations": [
+                "Restrained sexual expression",
+                "Disciplined artistic passion",
+                "Delayed romantic fulfillment",
+                "Mature approach to desire"
+              ]
+            },
+            "mc_mercury_jupiter": {
+              "notation": "MC = Mercury/Jupiter",
+              "interpretation": "Career (MC) through communication and expansion (Mercury/Jupiter)",
+              "manifestations": [
+                "Professional writer or speaker",
+                "Teaching or publishing career",
+                "Success through ideas",
+                "Educational leadership"
+              ]
+            },
+            "jupiter_venus_mars": {
+              "notation": "Jupiter = Venus/Mars",
+              "interpretation": "Expansion or excess (Jupiter) in passion (Venus/Mars)",
+              "manifestations": [
+                "Abundant romantic opportunities",
+                "Excessive sexual energy",
+                "Generous creative expression",
+                "Optimistic approach to relationships"
+              ]
+            },
+            "uranus_sun_moon": {
+              "notation": "Uranus = Sun/Moon",
+              "interpretation": "Sudden changes or independence (Uranus) in relationships (Sun/Moon)",
+              "manifestations": [
+                "Unconventional partnerships",
+                "Sudden relationship changes",
+                "Need for freedom in intimacy",
+                "Unique approach to emotional integration"
+              ]
+            }
+          }
+        },
+        "transits_and_solar_arcs_to_midpoints": {
+          "concept": "Even without a natal planet at a midpoint, transits or solar arcs can activate that midpoint",
+          "activation_principle": "When a transiting or directed planet makes a hard aspect to a midpoint, it temporarily brings that midpoint energy into focus",
+          "timing_considerations": {
+            "slow_transits": {
+              "planets": [
+                "Saturn",
+                "Uranus",
+                "Neptune",
+                "Pluto"
+              ],
+              "duration": "Can last months to years depending on retrograde cycles",
+              "impact": "Profound, life-changing effects",
+              "importance": "Most significant for major life developments"
+            },
+            "fast_transits": {
+              "planets": [
+                "Sun",
+                "Moon",
+                "Mercury",
+                "Venus",
+                "Mars"
+              ],
+              "duration": "Days to weeks",
+              "impact": "Triggers or activates themes",
+              "importance": "Timing of specific events within larger transits"
+            },
+            "solar_arcs": {
+              "duration": "Approximately one year of influence",
+              "impact": "Major life developments and milestones",
+              "importance": "Extremely reliable for prediction",
+              "note": "Solar arc to midpoint = major life event related to that midpoint"
+            },
+            "progressions": {
+              "duration": "Variable (1-2 years for Moon, longer for other planets)",
+              "impact": "Internal development and maturation",
+              "importance": "Shows evolving relationship to midpoint themes"
+            }
+          },
+          "examples": {
+            "uranus_transit_mercury_jupiter": {
+              "notation": "Transiting Uranus = Natal Mercury/Jupiter",
+              "interpretation": "Exciting expansion of communication; new ideas or business deals; breakthrough thinking",
+              "duration": "Can span 1-2 years with retrograde cycles",
+              "manifestation": "Fresh perspectives, unexpected opportunities in communication, publishing breakthroughs"
+            },
+            "saturn_transit_sun_moon": {
+              "notation": "Transiting Saturn = Natal Sun/Moon",
+              "interpretation": "Testing period in relationships; growth through commitment; relationship maturity required",
+              "duration": "Approximately 1-2 years",
+              "manifestation": "Serious relationship decisions, commitment tests, emotional maturity development"
+            },
+            "pluto_transit_asc_mc": {
+              "notation": "Transiting Pluto = Natal ASC/MC",
+              "interpretation": "Transformation of career and public identity; empowerment in work; expressing more authentic self professionally",
+              "duration": "Can last several years",
+              "manifestation": "Career transformation, profound changes in life direction, empowerment through work"
+            },
+            "jupiter_solar_arc_venus_mars": {
+              "notation": "Solar Arc Jupiter = Natal Venus/Mars",
+              "interpretation": "Year of enhanced passion and creativity; romance expansion; artistic success",
+              "duration": "Approximately one year",
+              "manifestation": "New romance, creative breakthroughs, artistic recognition, enhanced sexuality"
+            }
+          },
+          "predictive_guidelines": {
+            "multiple_activations": "When several transits/arcs hit same midpoint = major life event",
+            "midpoint_themes": "Event nature determined by planets involved in midpoint",
+            "timing_precision": "Exact dates when transit perfects aspect to midpoint",
+            "orbs_for_transits": "Use 1-2 degree orb for transits; tighter for solar arcs",
+            "consideration": "Always check MC and ASC for life-changing transits"
+          }
+        },
+        "synastry_midpoints": {
+          "definition": "Another person's planet or angle contacting your midpoints, or vice versa",
+          "importance": "Reveals hidden connection dynamics and attraction patterns",
+          "sun_moon_midpoint_in_synastry": {
+            "significance": "THE most important synastry midpoint contact",
+            "principle": "When person A's planet aspects person B's Sun/Moon midpoint, it creates powerful connection",
+            "attraction_indicator": "One of the strongest indicators of attraction and relationship potential",
+            "promise": "Represents promise of integration and wholeness through the relationship",
+            "key_contacts": {
+              "sun_contact": "Person A's Sun aspecting Person B's Sun/Moon midpoint = very powerful connection",
+              "moon_contact": "Person A's Moon aspecting Person B's Sun/Moon midpoint = deep emotional resonance",
+              "venus_contact": "Person A's Venus aspecting Person B's Sun/Moon midpoint = love and attraction",
+              "mars_contact": "Person A's Mars aspecting Person B's Sun/Moon midpoint = passion and activation",
+              "jupiter_contact": "Person A's Jupiter aspecting Person B's Sun/Moon midpoint = happiness and growth",
+              "saturn_contact": "Person A's Saturn aspecting Person B's Sun/Moon midpoint = commitment and structure",
+              "uranus_contact": "Person A's Uranus aspecting Person B's Sun/Moon midpoint = excitement and change",
+              "neptune_contact": "Person A's Neptune aspecting Person B's Sun/Moon midpoint = idealization or spiritual bond",
+              "pluto_contact": "Person A's Pluto aspecting Person B's Sun/Moon midpoint = transformation and intensity"
+            },
+            "orb": "Maximum 2 degrees, preferably 1 degree or less for strongest effect",
+            "caveat": "The midpoint holder is usually more affected than the planet person",
+            "marriage_indicator": "Significant relationships leading to marriage often contain: (1) Sun-Moon aspect between charts, OR (2) personal planet to Sun/Moon midpoint contact",
+            "mutual_activation": {
+              "concept": "When both people's Sun/Moon midpoints are at same degree",
+              "significance": "Both midpoints activated simultaneously by transits",
+              "implication": "Major transits felt deeply by both partners at same time",
+              "potential": "Amplifies transit effects; can be very blissful or very painful together"
+            }
+          },
+          "venus_mars_midpoint_in_synastry": {
+            "significance": "Strong sexual and romantic attraction indicator",
+            "key_contacts": {
+              "sun_contact": "Person A's Sun at Person B's Venus/Mars midpoint = identity expressed through passion",
+              "moon_contact": "Person A's Moon at Person B's Venus/Mars midpoint = emotional sexual connection",
+              "venus_contact": "Person A's Venus at Person B's Venus/Mars midpoint = romantic and sexual harmony",
+              "mars_contact": "Person A's Mars at Person B's Venus/Mars midpoint = intense sexual chemistry"
+            },
+            "interpretation": "Indicates strong physical attraction and passionate involvement"
+          },
+          "other_synastry_midpoints": {
+            "mercury_jupiter": "Communication flows well; learning together; shared philosophy",
+            "ascendant_midheaven": "Person supports other's career and life direction",
+            "moon_pluto": "Deep emotional intensity; can be transformative or overwhelming",
+            "sun_venus": "Artistic and romantic harmony; appreciation of each other",
+            "jupiter_saturn": "Balance of optimism and realism; practical wisdom together"
+          },
+          "interpretation_guidelines": {
+            "orb_strictness": "Use tight orbs (1-2 degrees maximum) for reliability",
+            "both_ways": "Check both persons' midpoints against other person's planets",
+            "multiple_contacts": "Multiple midpoint contacts = more significant connection",
+            "context_matters": "Consider midpoint contacts within larger synastry picture",
+            "planet_person_vs_midpoint_person": "Midpoint person usually feels connection more strongly"
+          }
+        },
+        "composite_chart_midpoints": {
+          "definition": "Composite chart is chart of all midpoints between two people's planets",
+          "concept": "Chart of the relationship itself, not of individuals",
+          "calculation": "Each composite planet is midpoint between same planets in two charts",
+          "example": {
+            "person_a_sun": "10\u00b0 Capricorn",
+            "person_b_sun": "20\u00b0 Pisces",
+            "composite_sun": "0\u00b0 Aquarius (midpoint between the two Suns)"
+          },
+          "interpretation": {
+            "read_like_natal": "Interpret composite chart like a natal chart, but as chart of relationship",
+            "sun_placement": "Core identity and purpose of relationship",
+            "moon_placement": "Emotional needs and domestic life of relationship",
+            "venus_placement": "How couple expresses affection and values",
+            "mars_placement": "How couple takes action and handles conflict",
+            "outer_planets": "Relationship's transformation, growth, and challenges"
+          },
+          "composite_midpoints": {
+            "concept": "Midpoints can be calculated WITHIN the composite chart itself",
+            "application": "Shows even deeper dynamics of relationship",
+            "example": "Composite Sun/Moon midpoint shows relationship's deepest fulfillment point"
+          },
+          "examples": {
+            "composite_sun_leo": "Strong romantic energy, playfulness, creativity in relationship",
+            "composite_mars_scorpio": "Deep passion but potential for power struggles",
+            "composite_venus_libra": "Harmonious, balanced approach to love and partnership"
+          }
+        },
+        "90_degree_dial_and_cosmobiology": {
+          "description": "The 90-degree dial is the primary tool for midpoint work in cosmobiology",
+          "developer": "Reinhold Ebertin and Alfred Witte",
+          "school": "Cosmobiology / Uranian Astrology",
+          "dial_structure": {
+            "degrees": "0-90 degrees instead of 0-360",
+            "cardinal_signs": "0-30 degrees (Aries, Cancer, Libra, Capricorn)",
+            "fixed_signs": "30-60 degrees (Taurus, Leo, Scorpio, Aquarius)",
+            "mutable_signs": "60-90 degrees (Gemini, Virgo, Sagittarius, Pisces)",
+            "principle": "All hard aspects appear as conjunctions on the dial"
+          },
+          "conversion_method": {
+            "step_1": "Take planet's 360-degree position",
+            "step_2": "Subtract multiples of 90 degrees until result is 0-90",
+            "example": "20\u00b0 Libra = 200\u00b0 - 180\u00b0 = 20\u00b0 on dial"
+          },
+          "advantages": {
+            "visual_clarity": "All midpoints and hard aspects immediately visible",
+            "pattern_recognition": "Planetary pictures stand out clearly",
+            "efficiency": "Can see all major configurations at a glance",
+            "precision": "Easier to identify exact midpoints and aspects"
+          },
+          "tools": {
+            "90_degree_sort_table": "List of all planets at each degree of 90-degree dial",
+            "midpoint_tree": "Graphical representation showing all midpoint structures",
+            "bi_dial": "Comparing two charts on same dial for synastry/transits",
+            "tri_dial": "Three charts on one dial",
+            "quad_dial": "Four charts on one dial"
+          },
+          "software": {
+            "solar_fire": "Creates 90-degree dials and midpoint trees",
+            "sirius": "Advanced cosmobiology features",
+            "janus": "Uranian astrology specialist software",
+            "astro_com": "Free online midpoint calculations"
+          }
+        },
+        "interpretation_guidelines": {
+          "keyword_method": {
+            "step_1": "Know keywords for each planet involved",
+            "step_2": "Blend keywords of the two midpoint planets",
+            "step_3": "Add keywords of aspecting planet",
+            "step_4": "Create sentences combining all keywords",
+            "creative_process": "This is where art of astrology comes into play"
+          },
+          "context_considerations": {
+            "whole_chart": "Always consider midpoint within context of entire chart",
+            "aspects": "Note if midpoint planets are in aspect to each other",
+            "angularity": "Midpoints involving angles or angular planets more important",
+            "house_placement": "House of midpoint shows life area of manifestation",
+            "sign_placement": "Sign colors how midpoint energy expresses"
+          },
+          "prioritization": {
+            "most_important": [
+              "Midpoints involving Sun or Moon",
+              "Midpoints involving ASC or MC",
+              "Direct midpoints (planet exactly at midpoint)",
+              "Very tight orbs (under 0.5 degrees)",
+              "Self-reactive midpoints"
+            ],
+            "secondary_importance": [
+              "Midpoints involving personal planets",
+              "Indirect midpoints with tight orbs (under 1 degree)",
+              "Midpoints involving social planets (Jupiter, Saturn)"
+            ],
+            "tertiary": [
+              "Midpoints involving only outer planets",
+              "Wider orbs (1.5-2 degrees)",
+              "Midpoints not involving luminaries or angles"
+            ]
+          },
+          "multiple_manifestations": {
+            "principle": "Any midpoint can manifest in multiple ways",
+            "factors": "Context, consciousness level, life circumstances determine manifestation",
+            "example": "Mercury = Mars/Jupiter could mean: athletic communication, aggressive enthusiasm, quick decisions, religious debate, foreign business, or overestimating abilities",
+            "flexibility": "Be open to various interpretations; let client's life experience guide"
+          },
+          "positive_vs_challenging": {
+            "note": "Same midpoint can be asset or challenge depending on expression",
+            "growth_orientation": "Focus on how midpoint can be used constructively",
+            "awareness": "Conscious awareness of midpoint allows better navigation",
+            "example": "Mercury/Pluto = obsessive thoughts OR deep research ability"
+          }
+        },
+        "special_applications": {
+          "medical_astrology": {
+            "importance": "Midpoints highly significant in medical astrology",
+            "source": "Medical Astrology tradition and Cosmobiology",
+            "humoral_midpoints": {
+              "sun_mars": "Choleric midpoint (hot/dry) - fever, inflammation",
+              "venus_jupiter": "Sanguine midpoint (hot/moist) - excess, plethora",
+              "mercury_saturn": "Melancholic midpoint (cold/dry) - depression, dryness",
+              "moon_neptune": "Phlegmatic midpoint (cold/moist) - edema, mucus"
+            },
+            "axial_midpoints": {
+              "mars_venus": "Renal midpoint (Aries/Libra) - kidneys, hormones",
+              "venus_pluto": "Generative midpoint (Taurus/Scorpio) - reproductive organs",
+              "mercury_jupiter": "Respiratory midpoint (Gemini/Sagittarius) - lungs, liver",
+              "moon_saturn": "Nutritive/Structural midpoint (Cancer/Capricorn) - digestion, bones",
+              "sun_uranus": "Circulatory midpoint (Leo/Aquarius) - heart, circulation",
+              "mercury_neptune": "Digestive/Immune midpoint (Virgo/Pisces) - intestines, immunity"
+            },
+            "other_medical_midpoints": {
+              "jupiter_pluto": "Cysts, tumors, abnormal growths (expansion + malignancy)",
+              "venus_neptune": "Chronic infections of female organs; fermentation",
+              "jupiter_saturn": "Metabolic and nutritive balance",
+              "mars_neptune": "Immune midpoint; infections, denial",
+              "mars_saturn": "Obstruction, blockage, accidents, injuries"
+            },
+            "application": "Planet aspecting medical midpoint shows vulnerable organ or chronic weakness"
+          },
+          "vocational_astrology": {
+            "mc_midpoints": "Any midpoint involving MC shows career themes",
+            "examples": {
+              "mc_mercury_jupiter": "Writer, teacher, publisher, educator",
+              "mc_venus_mars": "Artist, entertainer, beautician, relationship counselor",
+              "mc_sun_moon": "Counselor, therapist, integrative work",
+              "mc_mercury_pluto": "Researcher, psychologist, investigator, detective"
+            },
+            "interpretation": "Career success comes through expressing midpoint themes"
+          },
+          "relationship_timing": {
+            "transits_to_sun_moon": "Major relationship developments when outer planets transit natal Sun/Moon midpoint",
+            "solar_arcs_to_venus_mars": "Romance and passion developments",
+            "progressions_to_relationship_midpoints": "Internal relationship evolution",
+            "composite_transits": "Transits to composite midpoints affect relationship"
+          },
+          "life_purpose": {
+            "sun_moon_as_dharma": "Sun/Moon midpoint as point of life purpose",
+            "mc_asc_integration": "ASC/MC midpoint as vocational calling",
+            "nodal_midpoints": "Midpoints involving nodes show karmic themes",
+            "jupiter_midpoints": "Show growth and expansion areas"
+          }
+        },
+        "research_and_sources": {
+          "primary_texts": {
+            "combination_of_stellar_influences": {
+              "author": "Reinhold Ebertin",
+              "significance": "THE bible of midpoint interpretation",
+              "content": "Comprehensive delineations of all three-planet combinations",
+              "note": "Language somewhat harsh but interpretations reliable; weak on Pluto (early date)",
+              "recommendation": "Essential reference for serious midpoint work"
+            },
+            "solar_arcs": {
+              "author": "Noel Tyl",
+              "significance": "Modern, accessible midpoint interpretation",
+              "content": "Midpoint interpretations in appendix; solar arc direction techniques",
+              "recommendation": "Excellent for learning midpoint work in predictive context"
+            },
+            "synthesis_and_counseling": {
+              "author": "Noel Tyl",
+              "significance": "Classic text with midpoint integration",
+              "content": "How to use midpoints in consultation practice",
+              "recommendation": "For professional astrologers"
+            },
+            "midpoints_by_mcbroom": {
+              "author": "Don McBroom",
+              "significance": "Empowering, modern interpretation",
+              "content": "Positive, growth-oriented midpoint meanings",
+              "recommendation": "Balance to Ebertin's sometimes harsh interpretations"
+            }
+          },
+          "statistical_research": {
+            "note": "Some midpoint interpretations come from statistical research (Ebertin, Gauquelin)",
+            "method": "Analysis of charts with known life events",
+            "reliability": "Empirically tested meanings more reliable",
+            "exact_midpoints": "Orb 0\u00b000' to 0\u00b001' ALWAYS manifest - start here to build confidence"
+          },
+          "online_resources": {
+            "astro_com": "Free midpoint calculations and reports",
+            "cafe_astrology": "Midpoint interpretations and articles",
+            "hniizato_com": "Modern midpoint interpretation articles",
+            "cosmitec": "Cosmobiology and Uranian astrology resources"
+          }
+        },
+        "practical_application_workflow": {
+          "natal_chart_analysis": {
+            "step_1": "Generate 90-degree sort table or midpoint tree",
+            "step_2": "Identify midpoints involving Sun, Moon, ASC, MC (highest priority)",
+            "step_3": "Look for direct midpoints (planet exactly at midpoint of two others)",
+            "step_4": "Note very tight orbs (under 0.5 degrees) - these WILL manifest",
+            "step_5": "Examine midpoints with orbs under 1 degree",
+            "step_6": "Interpret within context of whole chart",
+            "step_7": "Look for self-reactive midpoints (base planets in aspect)"
+          },
+          "predictive_work": {
+            "step_1": "Note important natal midpoints (especially Sun/Moon, ASC/MC)",
+            "step_2": "Track outer planet transits to these midpoints",
+            "step_3": "Calculate solar arc directions to midpoints",
+            "step_4": "Note when multiple factors activate same midpoint",
+            "step_5": "Interpret event timing and nature based on planets involved",
+            "step_6": "Use tight orbs (1 degree) for precision timing"
+          },
+          "synastry_analysis": {
+            "step_1": "Calculate Sun/Moon midpoint for both people",
+            "step_2": "Check if either person's planets aspect other's Sun/Moon midpoint",
+            "step_3": "Calculate other important midpoints (Venus/Mars, ASC/MC)",
+            "step_4": "Cross-reference: Person A's planets to Person B's midpoints and vice versa",
+            "step_5": "Note tight orbs (under 1 degree) for strongest connections",
+            "step_6": "Consider composite chart midpoints as well"
+          },
+          "consultation_practice": {
+            "preparation": "Generate midpoint tree before session",
+            "prioritization": "Focus on 3-5 most significant midpoints",
+            "client_language": "Explain in accessible terms, not technical jargon",
+            "empowerment": "Show how awareness of midpoints enables conscious choice",
+            "integration": "Weave midpoint insights into broader chart interpretation",
+            "timing": "Use midpoints to explain why certain times are significant"
+          }
+        },
+        "common_questions_and_answers": {
+          "how_many_midpoints_in_chart": {
+            "question": "How many midpoints are there in a chart?",
+            "answer": "78 primary midpoints if using Sun, Moon, 8 planets, Nodes, ASC, and MC (13 points total; each pair creates a midpoint)",
+            "note": "Far more if you include all possible aspects to all midpoints; focus on most significant ones"
+          },
+          "which_midpoints_most_important": {
+            "question": "Which midpoints should I focus on?",
+            "answer": "Start with: (1) Sun/Moon, (2) Midpoints involving ASC or MC, (3) Direct midpoints, (4) Very tight orbs (under 0.5\u00b0)",
+            "priority": "Luminaries and angles first, then personal planets, then outer planets"
+          },
+          "orb_to_use": {
+            "question": "What orb should I use?",
+            "answer": "Start with 1 degree or less; maximum 1.5-2.0 degrees; tighter = more reliable",
+            "sun_moon_exception": "Up to 2 degrees for Sun/Moon midpoint specifically"
+          },
+          "soft_aspects_to_midpoints": {
+            "question": "Do I use trines and sextiles to midpoints?",
+            "answer": "Generally no; midpoint work uses only hard aspects (0, 45, 90, 135, 180 degrees)",
+            "reason": "Hard aspects energize and activate; soft aspects don't have same predictive power"
+          },
+          "houses_in_midpoint_work": {
+            "question": "Are houses important in midpoint work?",
+            "answer": "Traditional cosmobiology doesn't use houses; focuses on planetary energies",
+            "alternative": "Many modern astrologers note house placement of midpoints for life area themes"
+          },
+          "signs_in_midpoint_work": {
+            "question": "Are signs important in midpoint work?",
+            "answer": "Less emphasized than in traditional astrology; planets and aspects take priority",
+            "note": "Sign can color expression but planetary energies are primary focus"
+          },
+          "progressions_vs_transits": {
+            "question": "Should I use progressions or transits to midpoints?",
+            "answer": "Both; solar arcs especially powerful; outer planet transits most significant",
+            "timing": "Solar arcs for major life developments; transits for activation timing"
+          }
+        },
+        "keywords_by_planet": {
+          "sun": [
+            "Vitality",
+            "Life force",
+            "Identity",
+            "Ego",
+            "Father",
+            "Masculine principle",
+            "Consciousness",
+            "Will",
+            "Physical body"
+          ],
+          "moon": [
+            "Emotions",
+            "Needs",
+            "Habits",
+            "Mother",
+            "Feminine principle",
+            "Security",
+            "Nurturing",
+            "Public",
+            "Unconscious",
+            "Changeability"
+          ],
+          "mercury": [
+            "Communication",
+            "Thinking",
+            "Learning",
+            "Movement",
+            "Ideas",
+            "Writing",
+            "Speech",
+            "Commerce",
+            "Siblings",
+            "Short trips"
+          ],
+          "venus": [
+            "Love",
+            "Attraction",
+            "Beauty",
+            "Values",
+            "Pleasure",
+            "Art",
+            "Harmony",
+            "Money",
+            "Relationships",
+            "Peace"
+          ],
+          "mars": [
+            "Action",
+            "Energy",
+            "Desire",
+            "Assertion",
+            "Anger",
+            "Sexuality",
+            "Competition",
+            "Courage",
+            "Impulse",
+            "Will"
+          ],
+          "jupiter": [
+            "Expansion",
+            "Growth",
+            "Luck",
+            "Optimism",
+            "Philosophy",
+            "Wisdom",
+            "Travel",
+            "Education",
+            "Success",
+            "Generosity"
+          ],
+          "saturn": [
+            "Restriction",
+            "Discipline",
+            "Structure",
+            "Maturity",
+            "Time",
+            "Responsibility",
+            "Limitation",
+            "Achievement",
+            "Separation",
+            "Reality"
+          ],
+          "uranus": [
+            "Change",
+            "Revolution",
+            "Independence",
+            "Innovation",
+            "Freedom",
+            "Suddenness",
+            "Breakthrough",
+            "Rebellion",
+            "Originality",
+            "Eccentricity"
+          ],
+          "neptune": [
+            "Dissolution",
+            "Idealism",
+            "Spirituality",
+            "Confusion",
+            "Illusion",
+            "Compassion",
+            "Imagination",
+            "Mysticism",
+            "Deception",
+            "Dreams"
+          ],
+          "pluto": [
+            "Transformation",
+            "Power",
+            "Intensity",
+            "Death/rebirth",
+            "Obsession",
+            "Depth",
+            "Elimination",
+            "Control",
+            "Regeneration",
+            "Evolution"
+          ],
+          "ascendant": [
+            "Self",
+            "Personality",
+            "Physical appearance",
+            "Approach to life",
+            "First impressions",
+            "Personal environment",
+            "Beginning"
+          ],
+          "midheaven": [
+            "Career",
+            "Life direction",
+            "Public image",
+            "Authority",
+            "Achievement",
+            "Reputation",
+            "Vocation",
+            "Aspiration",
+            "The \"I\"",
+            "Ego"
+          ],
+          "nodes": [
+            "Destiny",
+            "Karma",
+            "Groups",
+            "Connections",
+            "Life path",
+            "Soul growth",
+            "Collective",
+            "Meetings"
+          ]
+        },
+        "advanced_topics": {
+          "aries_point": {
+            "definition": "0\u00b0 Cardinal signs (0\u00b0 Aries, Cancer, Libra, Capricorn)",
+            "significance": "Public recognition, fame, world events",
+            "application": "Midpoints at Aries Point = public expression of those energies",
+            "note": "Planets at 0\u00b0 cardinal, 15\u00b0 fixed, or 0\u00b0 mutable are at Aries Point axis"
+          },
+          "solstice_points": {
+            "definition": "Reflections across 0\u00b0 Cancer/Capricorn axis",
+            "significance": "Shadow or mirror points; antiscions",
+            "example": "Planet at 10\u00b0 Gemini has solstice point at 20\u00b0 Cancer",
+            "application": "Can be used in advanced midpoint work"
+          },
+          "planetary_pictures_with_4_or_more": {
+            "definition": "Complex configurations involving multiple midpoints",
+            "notation_example": "SU = VE/MA = ME/JU = UR/NE",
+            "interpretation": "All energies blend together in complex way",
+            "difficulty": "Requires advanced synthesis ability"
+          },
+          "heliocentric_midpoints": {
+            "definition": "Midpoints calculated for heliocentric (Sun-centered) chart",
+            "application": "World events, collective themes, spiritual evolution",
+            "source": "Advanced Uranian/Cosmobiology techniques"
+          },
+          "weighted_midpoints": {
+            "definition": "System that gives numerical weights to midpoint strength",
+            "developer": "Michael Munkasey and others",
+            "factors": "Orb tightness, planets involved, aspects to midpoint",
+            "application": "Ranking midpoints by importance"
+          }
+        }
+      }
+    }
+  }
+}

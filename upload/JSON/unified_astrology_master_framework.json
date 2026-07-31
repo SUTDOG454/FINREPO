@@ -1,0 +1,1118 @@
+{
+  "meta": {
+    "schema_version": "2.0",
+    "created": "2026-04-01",
+    "title": "Unified Astrological Predictive Framework — Master JSON",
+    "description": "Comprehensive normalized framework covering delineation, calculation, weighting, synthesis, interpretation, and reporting for all major Western and Vedic predictive techniques, plus harmonic, draconic, and antiscia chart types.",
+    "sources": [
+      {
+        "id": "SRC_DASHA",
+        "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/dasha-systems-141",
+        "title": "Dasha Systems",
+        "cite_as": "Skyline Readings"
+      },
+      {
+        "id": "SRC_PRED",
+        "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/predictive-techniques-150",
+        "title": "Predictive Techniques",
+        "cite_as": "Skyline Readings"
+      },
+      {
+        "id": "SRC_TERT",
+        "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/tertiary-progressions-96",
+        "title": "Tertiary Progressions",
+        "cite_as": "Skyline Readings"
+      },
+      {
+        "id": "SRC_LR",
+        "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/lunar-returns-69",
+        "title": "Lunar Returns",
+        "cite_as": "Skyline Readings"
+      },
+      {
+        "id": "SRC_SR",
+        "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/solar-return-charts-what-they-mean-for-your-year-123",
+        "title": "Solar Return Charts",
+        "cite_as": "Skyline Readings"
+      },
+      {
+        "id": "SRC_SEC",
+        "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/secondary-progressions-deep-dive-168",
+        "title": "Secondary Progressions Deep Dive",
+        "cite_as": "Skyline Readings"
+      },
+      {
+        "id": "SRC_SARC",
+        "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/solar-arc-directions-42",
+        "title": "Solar Arc Directions",
+        "cite_as": "Skyline Readings"
+      },
+      {
+        "id": "SRC_ADDEY",
+        "title": "Harmonics in Astrology — John Addey (1976)",
+        "note": "Standard astrological reference for harmonic chart theory"
+      },
+      {
+        "id": "SRC_DRAC",
+        "title": "Draconic Astrology — Pamela Crane / standard astrological convention",
+        "note": "Established formula: Draconic position = Natal longitude − True North Node longitude"
+      },
+      {
+        "id": "SRC_ANT",
+        "title": "Antiscia — Traditional Hellenistic and Renaissance astrological convention",
+        "note": "Solstice points mirrored across 0°Cancer/0°Capricorn axis"
+      }
+    ],
+    "field_conventions": {
+      "orb_unit": "arc_minutes_unless_noted",
+      "longitude_format": "decimal_degrees_0_to_360",
+      "sign_zero_point": "tropical_unless_draconic_section",
+      "house_system_default": "placidus",
+      "testimony_threshold": "3_or_more_independent_techniques_converging"
+    }
+  },
+
+  "delineation_framework": {
+    "description": "Standardized step-by-step workflow for reading any predictive layer against the natal chart.",
+    "source_refs": ["SRC_PRED", "SRC_SEC", "SRC_SARC"],
+    "global_workflow": [
+      {
+        "step": 1,
+        "label": "Establish Natal Foundation",
+        "action": "Thoroughly interpret the natal chart before applying any predictive layer. Identify natal house lords, chart rulers, singleton planets, angular planets, and dominant themes.",
+        "weight": "prerequisite"
+      },
+      {
+        "step": 2,
+        "label": "Calculate All Active Predictive Layers",
+        "action": "For the target date range, calculate: transits, secondary progressions, tertiary progressions, solar arc directions, solar return, lunar return(s), profections, applicable dasha periods, and any harmonic/draconic/antiscia overlays requested.",
+        "weight": "high"
+      },
+      {
+        "step": 3,
+        "label": "Identify Testimony Convergence",
+        "action": "Flag themes where three or more independent techniques point to the same life area or planetary combination. These convergences ('testimonies') are the highest-confidence indicators.",
+        "weight": "primary_synthesis"
+      },
+      {
+        "step": 4,
+        "label": "Layer Delineation by Technique Role",
+        "action": "Assign each technique its functional role: internal development (secondary progressions, tertiary progressions), external triggers (transits), annual themes (solar return), monthly themes (lunar return), definitive turning points (solar arcs), timing rulers (dashas/profections).",
+        "weight": "medium"
+      },
+      {
+        "step": 5,
+        "label": "Apply Orb and Timing Windows",
+        "action": "For each active aspect, apply the technique-specific orb table. Rank aspects by exactness. Flag any aspect within 0°30' as imminent.",
+        "weight": "high"
+      },
+      {
+        "step": 6,
+        "label": "Synthesize Into Narrative",
+        "action": "Integrate all layers into a coherent thematic narrative. Distinguish between: gradual development vs. sudden trigger, internal readiness vs. external opportunity, challenge vs. growth.",
+        "weight": "high"
+      },
+      {
+        "step": 7,
+        "label": "Generate Reportable Outputs",
+        "action": "Produce month-by-month timing windows, themed life-area forecasts, and actionable guidance covering: preparation strategies, optimal timing for initiatives, and spiritual context for challenges.",
+        "weight": "output"
+      }
+    ],
+    "testimony_principle": {
+      "definition": "When multiple independent predictive techniques point toward the same theme or planetary combination, confidence in that forecast increases proportionally. These convergences are called 'testimonies'.",
+      "minimum_testimonies_for_high_confidence": 3,
+      "example": "Transiting Uranus conjunct natal Venus + 7th house profection year + progressed Venus changing signs + solar return Venus angular = 4 testimonies for major relationship development."
+    }
+  },
+
+  "weighting_rules": {
+    "description": "Normalized salience hierarchy across all predictive techniques.",
+    "source_refs": ["SRC_SEC", "SRC_SARC", "SRC_PRED"],
+    "technique_weight_tiers": {
+      "tier_1_foundational": {
+        "weight_multiplier": 1.0,
+        "techniques": ["natal_chart", "outer_planet_transits", "progressed_sun", "solar_arc_directions"],
+        "rationale": "Set the broadest multi-year themes and identity-level changes."
+      },
+      "tier_2_high": {
+        "weight_multiplier": 0.85,
+        "techniques": ["secondary_progressions_moon", "solar_return", "vimshottari_mahadasha", "profections"],
+        "rationale": "Annual and major-cycle timing with well-documented reliability."
+      },
+      "tier_3_medium": {
+        "weight_multiplier": 0.7,
+        "techniques": ["tertiary_progressions", "lunar_return", "eclipses", "inner_planet_transits", "antardasha"],
+        "rationale": "Monthly or sub-cycle refinement layers."
+      },
+      "tier_4_specialized": {
+        "weight_multiplier": 0.6,
+        "techniques": ["harmonic_charts", "draconic_chart", "antiscia_points", "planetary_returns_mars_jupiter", "pratyantardasha"],
+        "rationale": "Specialized depth, confirmation, or esoteric layers."
+      }
+    },
+    "aspect_salience": {
+      "conjunction": { "weight": 1.0, "nature": "fusion_of_energies" },
+      "opposition": { "weight": 0.9, "nature": "tension_and_awareness" },
+      "square": { "weight": 0.85, "nature": "friction_and_action" },
+      "trine": { "weight": 0.75, "nature": "ease_and_flow" },
+      "sextile": { "weight": 0.6, "nature": "opportunity" },
+      "quincunx": { "weight": 0.5, "nature": "adjustment" },
+      "semisquare": { "weight": 0.4, "nature": "minor_irritation" },
+      "quintile": { "weight": 0.55, "nature": "creative_talent_harmonic" },
+      "septile": { "weight": 0.5, "nature": "karmic_inspiration" },
+      "novile": { "weight": 0.45, "nature": "spiritual_completion" }
+    },
+    "planet_salience": {
+      "sun": 1.0,
+      "moon": 0.95,
+      "ascendant": 0.95,
+      "midheaven": 0.9,
+      "mercury": 0.75,
+      "venus": 0.75,
+      "mars": 0.75,
+      "jupiter": 0.8,
+      "saturn": 0.85,
+      "uranus": 0.8,
+      "neptune": 0.75,
+      "pluto": 0.8,
+      "north_node": 0.7,
+      "south_node": 0.65,
+      "chiron": 0.6,
+      "part_of_fortune": 0.5,
+      "vertex": 0.5
+    },
+    "proximity_bonus": {
+      "description": "Add weight when aspect is within given arc of exactness.",
+      "within_0d30m": "+0.20",
+      "within_1d00m": "+0.10",
+      "within_1d30m": "+0.05",
+      "beyond_1d30m": "+0.00"
+    },
+    "angularity_bonus": {
+      "description": "Planets conjunct the four angles receive elevated weight.",
+      "conjunct_asc_desc_mc_ic_within_5d": "+0.15"
+    }
+  },
+
+  "techniques": [
+    {
+      "id": "transits",
+      "name": "Transits",
+      "category": "real_time_motion",
+      "tradition": "western",
+      "source_refs": ["SRC_PRED"],
+      "description": "Current sky positions of planets forming aspects to natal chart points. The most universally used predictive technique reflecting real-time cosmic weather.",
+      "role_in_synthesis": "external_triggers_and_opportunities",
+      "calculation": {
+        "method": "Compare real-time ephemeris positions to natal planet/angle positions.",
+        "key_rule": "A transit activates natal energy when a moving planet forms an aspect (conjunction, square, trine, opposition, sextile, etc.) to a natal point.",
+        "precision_required": "Exact birth time essential for accurate house transits and angle activations."
+      },
+      "timing": {
+        "outer_planets": "Effects felt months to years; Saturn, Uranus, Neptune, Pluto create the longest windows.",
+        "jupiter": "Windows of several months per aspect.",
+        "inner_planets": "Days to weeks of influence.",
+        "retrograde_consideration": "Retrograde stations triple the intensity of a transit as a planet crosses the same degree three times."
+      },
+      "orbs": {
+        "outer_planets_approaching": "Up to 5°00'",
+        "outer_planets_separating": "Up to 3°00'",
+        "jupiter": "3°00' applying, 2°00' separating",
+        "inner_planets": "1°00' applying, 0°30' separating",
+        "strongest_window": "Within 1°00' of exact",
+        "peak_manifestation": "At exact aspect"
+      },
+      "delineation_steps": [
+        "1. List all transiting planets currently within orb of natal points.",
+        "2. Sort by: outer planet first, then slower inner planets.",
+        "3. For each transit, note the natal planet activated and its natal house/sign.",
+        "4. Determine the transiting planet's natal house rulership to identify life area themes.",
+        "5. Assess aspect type (flowing vs. tense) to determine ease or challenge.",
+        "6. Note any current retrograde amplification.",
+        "7. Cross-reference with progressed and dasha layers for testimony."
+      ],
+      "planet_themes": {
+        "saturn": "Testing, maturation, responsibility, structural solidification or breakdown",
+        "uranus": "Sudden change, liberation, disruption, innovation",
+        "neptune": "Dissolution, idealism, confusion, spiritual sensitivity",
+        "pluto": "Transformation, power, elimination, regeneration",
+        "jupiter": "Expansion, opportunity, growth, generosity",
+        "mars": "Activation, conflict, drive, acceleration",
+        "venus": "Harmony, attraction, financial themes, creativity",
+        "mercury": "Communication, contracts, decisions, travel",
+        "sun": "Illumination, vitality, identity focus",
+        "moon": "Emotional resonance, domestic shifts (fast-moving, hours)"
+      },
+      "synthesis_priority": "Use to confirm timing of events indicated by progressions and dashas. Transits are the external trigger; progressions represent internal readiness."
+    },
+
+    {
+      "id": "secondary_progressions",
+      "name": "Secondary Progressions",
+      "category": "progression",
+      "tradition": "western",
+      "source_refs": ["SRC_SEC", "SRC_PRED"],
+      "description": "Internal psychological and spiritual development mapped by the 'day-for-a-year' formula. Each day after birth equals one year of life.",
+      "role_in_synthesis": "internal_development_and_identity_evolution",
+      "calculation": {
+        "formula": "Progressed Date = Birth Date + (Age in years as days)",
+        "example": "Age 30 → examine planetary positions 30 days after birth.",
+        "steps": [
+          "1. Start with exact birth data: date, time, and location.",
+          "2. Add one day for each year lived (e.g., age 25 = 25 days after birth).",
+          "3. Calculate the progressed chart using the progressed date with original birth time and location.",
+          "4. Compare progressed chart against natal chart; note all aspects formed."
+        ],
+        "precision_note": "Professional software required for accuracy. Birth time errors of even minutes shift progressed angles significantly."
+      },
+      "timing": {
+        "progressed_moon_speed": "~1° per month; full cycle ~27–28 years; ~2.0–2.5 years per sign",
+        "progressed_sun_speed": "~1° per year; sign change every ~30 years",
+        "progressed_mercury_speed": "Up to 2° per year",
+        "progressed_venus_speed": "Up to 1.25° per year",
+        "progressed_mars_speed": "~0.5° per year",
+        "progressed_ascendant_speed": "~1° per year",
+        "progressed_midheaven_speed": "~1° per year (varies by latitude)"
+      },
+      "orbs": {
+        "all_aspects": "1°00' maximum; strongest within 0°30'",
+        "applying_aspects": "Building in influence up to exact",
+        "separating_aspects": "Waning but still active within 1°00'"
+      },
+      "delineation_steps": [
+        "1. Locate current progressed Moon sign and house — immediate emotional focus.",
+        "2. Check for upcoming progressed Moon sign or house changes within 2 years.",
+        "3. Note progressed Sun sign (if near sign boundary, major identity shift imminent).",
+        "4. Identify all progressed-to-natal aspects within 1°00' orb.",
+        "5. Identify any progressed-to-progressed aspects (secondary synthesis).",
+        "6. Flag any planet about to station retrograde or direct by progression.",
+        "7. Track progressed New and Full Moons — highest-priority progression events.",
+        "8. Note progressed Ascendant and Midheaven sign/house positions.",
+        "9. Synthesize all active progressions into a developmental narrative."
+      ],
+      "salience_hierarchy": {
+        "rank_1": "Progressed Moon — most noticeable, monthly emotional developments",
+        "rank_2": "Progressed Sun — decadal identity definition",
+        "rank_3": "Progressed New Moon and Full Moon — 30-year initiation and culmination cycles",
+        "rank_4": "Progressed aspects forming within 1°00' — active turning points",
+        "rank_5": "Progressed Ascendant/Midheaven sign changes — life direction shifts",
+        "rank_6": "Retrograde stations by progression — internalization / externalization shifts"
+      },
+      "synthesis_notes": "Progressions show internal readiness; combine with transits (external trigger) and solar returns (annual theme) for full picture. Significant events occur when a major progression coincides with a significant transit AND a relevant dasha/profection period."
+    },
+
+    {
+      "id": "tertiary_progressions",
+      "name": "Tertiary Progressions",
+      "category": "progression",
+      "tradition": "western",
+      "source_refs": ["SRC_TERT"],
+      "description": "Lunar-cycle-based progression system in which one sidereal month after birth equals one year of life. Reveals subconscious emotional rhythms and instinctual development patterns not captured by secondary progressions.",
+      "role_in_synthesis": "subconscious_emotional_and_instinctual_rhythms",
+      "calculation": {
+        "formula": "Tertiary Progressed Date = Birth Date + (Age in years × 27.321661 days)",
+        "exact_sidereal_month": "27.321661 days",
+        "simplified": "Add 27.32 days per year of age to birth date",
+        "precision_note": "Small variations compound over decades; precise ephemeris data required. Birth time remains constant; only the date advances."
+      },
+      "timing": {
+        "tertiary_moon_cycle": "Completes approximately one degree per month relative to tertiary progression scale",
+        "new_moon_phases": "New emotional beginnings and subconscious seeding",
+        "waxing_phases": "Emotional growth and increasing awareness",
+        "full_moon_phases": "Culmination of emotional patterns, heightened sensitivity",
+        "waning_phases": "Release, integration, preparation for new cycles",
+        "house_transitions": "Significant psychological focus shifts when tertiary Moon changes houses"
+      },
+      "orbs": {
+        "all_aspects": "1°00' maximum",
+        "tightest_relevance": "0°30' or less"
+      },
+      "delineation_steps": [
+        "1. Calculate tertiary progressed chart for target date.",
+        "2. Identify tertiary progressed Moon phase (New, Waxing, Full, Waning).",
+        "3. Note tertiary Moon's house and sign — subconscious focus area.",
+        "4. Check tertiary progressed Moon aspects to natal and tertiary planets.",
+        "5. Examine tertiary progressed Mercury aspects — shifts in thought patterns.",
+        "6. Examine tertiary progressed Venus aspects — evolution of values and relationships.",
+        "7. Examine tertiary progressed Mars aspects — drive and assertiveness patterns.",
+        "8. Track tertiary progressed Ascendant for subtle shifts in self-presentation.",
+        "9. Integrate with secondary progressions to distinguish conscious (secondary) vs. subconscious (tertiary) development."
+      ],
+      "key_aspects_to_watch": {
+        "progressed_moon_aspects": "Emotional turning points and relationship developments",
+        "progressed_mercury_aspects": "Shifts in thinking and communication styles",
+        "progressed_venus_aspects": "Changes in values, relationships, creative expression",
+        "progressed_mars_aspects": "Evolution of drive, ambition, assertiveness patterns"
+      },
+      "synthesis_notes": "Use alongside secondary progressions: secondary = evolving conscious personality; tertiary = underground streams of the psyche. Combine with transits for triggers of tertiary-level shifts."
+    },
+
+    {
+      "id": "solar_arc_directions",
+      "name": "Solar Arc Directions",
+      "category": "direction",
+      "tradition": "western",
+      "source_refs": ["SRC_SARC"],
+      "description": "Every natal point is advanced by the same arc as the progressed Sun (approximately 1° per year). Often more reliable than secondary progressions for timing definitive external life events.",
+      "role_in_synthesis": "definitive_turning_points_and_external_manifestation",
+      "calculation": {
+        "formula": {
+          "step_1": "Progressed Sun Position = Natal Sun + (days between birth and target date)",
+          "step_2": "Solar Arc = Progressed Sun Position − Natal Sun Position",
+          "step_3": "Add Solar Arc to every natal planet, house cusp, node, and asteroid",
+          "note": "Account for leap years and precise birth times. Express solar arc in degrees, minutes, and seconds."
+        },
+        "example": "Born Sun at 15°30' Gemini; age 38 → solar arc ≈ 38°. Natal Mars at 10° Leo becomes 18° Virgo in solar arc chart.",
+        "average_annual_rate": "~59 arc minutes per year ≈ 1° per year",
+        "precision_importance": "A few minutes of arc difference shifts event timing by weeks or months."
+      },
+      "timing": {
+        "standard_window": "1° orb = approximately 1 year of influence",
+        "peak_manifestation": "Within 6 months of exact aspect",
+        "solar_arc_lunar_return": "Occurs approximately every 27–28 years when SA Moon returns to natal Moon"
+      },
+      "orbs": {
+        "conjunctions_oppositions": "1°00' maximum",
+        "squares_trines": "0°45' maximum",
+        "sextiles_minor_aspects": "0°30' maximum",
+        "applying_vs_separating": "Applying aspects more significant; separating aspects fading"
+      },
+      "delineation_steps": [
+        "1. Calculate current solar arc value for target date.",
+        "2. Apply solar arc to all natal planets, angles, nodes, major asteroids.",
+        "3. List all solar arc planets that form aspects to natal points within current orb.",
+        "4. Rank by aspect type (conjunction > opposition > square > trine) and by orb exactness.",
+        "5. Delineate each solar arc aspect by planet combination and house involvement.",
+        "6. Build midpoint tree: calculate natal midpoints, identify which SA planets contact them.",
+        "7. Interpret planetary combinations at each contacted midpoint.",
+        "8. Synthesize simultaneous contacts for comprehensive timing picture.",
+        "9. Cross-reference with transits to identify external triggers for SA-indicated events."
+      ],
+      "planet_aspect_themes": {
+        "SA_sun": "Fundamental life changes, identity evolution, major life chapter turning",
+        "SA_moon": "Emotional and domestic changes, family developments, residential moves",
+        "SA_mercury": "Intellectual and communicative developments, education, key decisions",
+        "SA_venus": "Relationship milestones, financial developments, aesthetic changes",
+        "SA_mars": "Action phases, career drives, conflict resolution periods",
+        "SA_jupiter": "Expansion, recognition, opportunity windows",
+        "SA_saturn": "Increased responsibility, career achievements, structural changes",
+        "SA_uranus": "Sudden departures from established patterns, awakening",
+        "SA_neptune": "Dissolution, spiritual deepening, disillusionment or inspiration",
+        "SA_pluto": "Deep transformation, power shifts, irreversible change"
+      },
+      "synthesis_notes": "Solar arcs represent internal timing/readiness; transits are external triggers. Significant events manifest when SA aspects coincide with relevant transits. Secondary progressions show gradual development; solar arcs mark definitive turning points."
+    },
+
+    {
+      "id": "solar_return",
+      "name": "Solar Return",
+      "category": "return_chart",
+      "tradition": "western",
+      "source_refs": ["SRC_SR", "SRC_PRED"],
+      "description": "Chart cast for the exact moment the Sun returns to its natal degree and minute each year. Provides annual thematic blueprint.",
+      "role_in_synthesis": "annual_thematic_blueprint",
+      "calculation": {
+        "trigger": "Sun reaches exact natal degree, minute, and second of arc",
+        "timing": "Within ~1 day of birthday each year",
+        "location": "Chart cast for the exact geographic location at time of Sun's return",
+        "duration_of_influence": "From solar return moment to next solar return (~365 days)"
+      },
+      "key_elements_to_examine": {
+        "priority_1": {
+          "factor": "Solar Return Ascendant",
+          "theme": "Overall tone, approach, and energy for the entire year"
+        },
+        "priority_2": {
+          "factor": "Sun Placement (sign and house)",
+          "theme": "Primary focus and area of personal growth for the year"
+        },
+        "priority_3": {
+          "factor": "Moon Position (sign and house)",
+          "theme": "Emotional needs, domestic influence, subconscious patterns"
+        },
+        "priority_4": {
+          "factor": "Angular Planets",
+          "theme": "Most prominent and eventful themes of the year"
+        },
+        "priority_5": {
+          "factor": "Planetary Aspects",
+          "theme": "Ease or challenge in achieving the year's goals"
+        },
+        "priority_6": {
+          "factor": "House Emphasis",
+          "theme": "Which life areas are most active and energized"
+        }
+      },
+      "planet_annual_messages": {
+        "sun": "Core identity expression and life direction for the year",
+        "moon": "Emotional needs, family matters, subconscious patterns",
+        "mercury": "Communication themes, learning opportunities, mental focus",
+        "venus": "Relationship developments, financial matters, creative expression",
+        "mars": "Energy levels, motivation, areas requiring decisive action",
+        "jupiter": "Expansion zones, opportunity sectors",
+        "saturn": "Responsibility zones, maturation themes",
+        "uranus": "Areas of disruption or innovation",
+        "neptune": "Areas of idealism, dissolution, or spirituality",
+        "pluto": "Areas of deep transformation or power"
+      },
+      "house_emphasis_guidelines": {
+        "career_houses": [2, 6, 10],
+        "relationship_houses": [5, 7, 8],
+        "home_family_houses": [3, 4],
+        "spiritual_growth_houses": [9, 12],
+        "community_houses": [11],
+        "empty_house_note": "Empty houses indicate less cosmic pressure, allowing natural flow in those areas."
+      },
+      "delineation_steps": [
+        "1. Cast solar return chart for exact Sun return moment and location.",
+        "2. Identify solar return Ascendant and its ruler — year's overall energy.",
+        "3. Locate solar return Sun by house — primary focus of the year.",
+        "4. Assess Moon placement — monthly emotional themes.",
+        "5. List all angular planets (within 5° of ASC, DSC, MC, IC).",
+        "6. Map house emphasis: count planets per house grouping.",
+        "7. Identify dominant aspect configurations (grand trines, T-squares, stellia).",
+        "8. Compare solar return planets to natal chart: harmonious = easier year; challenging = growth-required year.",
+        "9. Note recurring themes from past years' solar returns for evolutionary patterns.",
+        "10. Integrate with current transits and progressions for month-by-month timing."
+      ],
+      "timing_detail": {
+        "first_months_emphasis": "Themes strongest in first quarter after birthday",
+        "mid_year_development": "Themes develop and complicate",
+        "final_quarter": "Resolution or completion of year's themes",
+        "monthly_activation": "Each New Moon activates different solar return house — use for monthly timing"
+      },
+      "synthesis_notes": "Interpret both independently AND in relation to natal chart. Compare with progressions and solar arcs for the year — convergent themes confirm significance. Solar return provides the annual syllabus; progressions and transits show when each chapter unfolds."
+    },
+
+    {
+      "id": "lunar_return",
+      "name": "Lunar Return",
+      "category": "return_chart",
+      "tradition": "western",
+      "source_refs": ["SRC_LR", "SRC_PRED"],
+      "description": "Monthly chart cast when the Moon returns to its natal degree. Provides emotional and domestic forecast for each lunar cycle (~27.3 days).",
+      "role_in_synthesis": "monthly_emotional_and_domestic_forecast",
+      "calculation": {
+        "trigger": "Transiting Moon reaches natal Moon's exact degree and sign",
+        "frequency": "Approximately every 27.3 days",
+        "timing_variation": "Between 26 and 29 days due to the Moon's elliptical orbit",
+        "location_sensitivity": "Chart cast for geographic location at moment of Moon's return — affects house placements",
+        "duration": "Active until next lunar return (~27–29 days)"
+      },
+      "key_elements_to_examine": {
+        "lunar_return_ascendant": "Monthly cycle's general approach and energy flavor",
+        "moon_house_placement": "Which life area receives primary emotional focus this month",
+        "aspects_to_return_moon": "Monthly emotional dynamics and challenges",
+        "angular_planets": "Most pronounced themes and events of the month",
+        "planetary_patterns": "Chart configurations (grand trines, T-squares) coloring the month"
+      },
+      "house_themes": {
+        "1": "Personal identity, physical body, new beginnings",
+        "2": "Finances, possessions, self-worth",
+        "3": "Communication, siblings, local travel, learning",
+        "4": "Home, family, roots, emotional security",
+        "5": "Romance, creativity, children, pleasure",
+        "6": "Health, daily work, service, routines",
+        "7": "Partnerships, one-on-one relationships, open enemies",
+        "8": "Shared resources, transformation, intimacy, inheritance",
+        "9": "Travel, philosophy, higher education, spirituality",
+        "10": "Career, reputation, public role, authority",
+        "11": "Friends, groups, social networks, goals",
+        "12": "Hidden matters, karma, retreat, spirituality"
+      },
+      "delineation_steps": [
+        "1. Cast lunar return chart for exact Moon return moment and location.",
+        "2. Identify lunar return Ascendant — monthly energy and approach.",
+        "3. Locate return Moon by house — primary emotional focus for the month.",
+        "4. Assess all aspects to the return Moon.",
+        "5. Identify angular planets — most prominent monthly themes.",
+        "6. Look for dominant configurations (T-squares, grand trines, stellia).",
+        "7. Compare with solar return chart — does this month emphasize solar return themes?",
+        "8. Compare with natal chart — which natal patterns are activated?",
+        "9. Note timing of significant days within the lunar cycle using Moon's daily motion."
+      ],
+      "synthesis_notes": "Use lunar returns as monthly timing refinement within the annual solar return framework. Particularly useful for identifying peak emotional weeks and planning important activities around lunar return themes."
+    },
+
+    {
+      "id": "eclipses",
+      "name": "Eclipses",
+      "category": "real_time_event",
+      "tradition": "western",
+      "source_refs": ["SRC_PRED"],
+      "description": "Turbocharged New Moons (Solar Eclipses) and Full Moons (Lunar Eclipses) bringing sudden revelations, fated events, and accelerated change, especially when falling on natal points.",
+      "role_in_synthesis": "fated_acceleration_and_revelation",
+      "calculation": {
+        "solar_eclipse": "New Moon exactly conjunct a lunar node — Sun and Moon aligned with the nodal axis",
+        "lunar_eclipse": "Full Moon with Earth between Sun and Moon, aligned with nodes",
+        "saros_cycle": "Eclipse families repeat approximately every 18–19 years in similar degrees"
+      },
+      "timing": {
+        "effect_duration": "Six-month window of influence",
+        "peak_intensity": "Within one month before and one month after eclipse date",
+        "trigger_window": "Effects often triggered when transiting planets later cross the eclipse degree"
+      },
+      "orbs": {
+        "natal_activation": "1°00' or less to natal planet or angle for high significance",
+        "moderate_influence": "1°00'–3°00' from natal point",
+        "background_influence": "Up to 5°00'"
+      },
+      "delineation_steps": [
+        "1. Determine eclipse degree and sign.",
+        "2. Check which natal planets or angles fall within 1° of the eclipse degree.",
+        "3. Identify the natal house(s) activated by the eclipse.",
+        "4. Note the eclipse's nodal axis — North Node eclipses favor new beginnings; South Node eclipses favor release.",
+        "5. Track the Saros family for recurring life themes.",
+        "6. Monitor subsequent transits over the eclipse degree as timing triggers.",
+        "7. Synthesize eclipse themes with active progressions and dasha periods."
+      ]
+    },
+
+    {
+      "id": "profections",
+      "name": "Annual Profections",
+      "category": "time_lord_system",
+      "tradition": "hellenistic_western",
+      "source_refs": ["SRC_PRED"],
+      "description": "Ancient Hellenistic timing system advancing the Ascendant by one sign per year of life, creating a 12-year cycle. Identifies the 'house of the year' and 'time lord' planet.",
+      "role_in_synthesis": "annual_time_lord_identification",
+      "calculation": {
+        "formula": "Profected Ascendant = Natal Ascendant + (Age × 1 sign)",
+        "cycle_length": "12 years",
+        "time_lord": "Ruler of the sign the profected Ascendant occupies becomes annual time lord",
+        "sub_monthly": "Each house of the profected year rules approximately one month"
+      },
+      "house_of_year_by_age": {
+        "1st_house_years": [0, 12, 24, 36, 48, 60, 72],
+        "2nd_house_years": [1, 13, 25, 37, 49, 61, 73],
+        "3rd_house_years": [2, 14, 26, 38, 50, 62, 74],
+        "4th_house_years": [3, 15, 27, 39, 51, 63, 75],
+        "5th_house_years": [4, 16, 28, 40, 52, 64, 76],
+        "6th_house_years": [5, 17, 29, 41, 53, 65, 77],
+        "7th_house_years": [6, 18, 30, 42, 54, 66, 78],
+        "8th_house_years": [7, 19, 31, 43, 55, 67, 79],
+        "9th_house_years": [8, 20, 32, 44, 56, 68, 80],
+        "10th_house_years": [9, 21, 33, 45, 57, 69, 81],
+        "11th_house_years": [10, 22, 34, 46, 58, 70, 82],
+        "12th_house_years": [11, 23, 35, 47, 59, 71, 83]
+      },
+      "delineation_steps": [
+        "1. Determine current age and corresponding house of the year.",
+        "2. Identify the sign of the profected house and its natal ruler.",
+        "3. The natal ruler becomes the 'time lord' — its natal condition and current transits are especially significant.",
+        "4. All transits to or from the time lord planet are amplified this year.",
+        "5. The activated house's natal contents become thematically prominent.",
+        "6. Synthesize with solar return — does the solar return emphasize the same house?"
+      ]
+    },
+
+    {
+      "id": "planetary_returns",
+      "name": "Planetary Returns",
+      "category": "return_chart",
+      "tradition": "western",
+      "source_refs": ["SRC_PRED"],
+      "description": "Charts cast when a planet returns to its natal position, marking cyclical completions and new developmental chapters.",
+      "role_in_synthesis": "cyclical_milestones",
+      "returns": {
+        "saturn_return": {
+          "frequency": "~29 years",
+          "ages": "~28–30, ~58–60",
+          "theme": "Major maturation checkpoint; increased responsibility; career solidification; life structure reckoning",
+          "first_return": "Transition to mature adulthood",
+          "second_return": "Transition to elderhood and wisdom-sharing"
+        },
+        "jupiter_return": {
+          "frequency": "Every 12 years",
+          "theme": "Growth, expansion, new beginnings, philosophical development; fortunate and abundant windows"
+        },
+        "mars_return": {
+          "frequency": "~Every 2 years",
+          "theme": "Reigniting drive, ambition, assertiveness; good for initiating projects and decisive action"
+        },
+        "solar_return": { "ref": "See solar_return technique entry" },
+        "lunar_return": { "ref": "See lunar_return technique entry" }
+      },
+      "delineation_steps": [
+        "1. Cast return chart for the planet's exact natal degree return.",
+        "2. Assess the returning planet's house placement in the return chart.",
+        "3. Identify aspects the returning planet makes in the return chart.",
+        "4. Compare return chart to natal chart for dialogues between return and natal positions.",
+        "5. Integrate with current progressions and dashas — a return during a favorable dasha amplifies positive outcomes."
+      ]
+    },
+
+    {
+      "id": "vimshottari_dasha",
+      "name": "Vimshottari Dasha System",
+      "category": "dasha_time_lord",
+      "tradition": "vedic",
+      "source_refs": ["SRC_DASHA"],
+      "description": "120-year Vedic planetary period system based on natal Moon's nakshatra position. Three nested levels: Mahadasha (major period), Antardasha (sub-period), Pratyantardasha (micro-period). The primary Vedic timing framework.",
+      "role_in_synthesis": "vedic_timing_ruler_identification",
+      "calculation": {
+        "basis": "Natal Moon's position in one of 27 nakshatras determines starting dasha and remaining balance",
+        "cycle_total": "120 years",
+        "levels": ["Mahadasha (major period)", "Antardasha (sub-period)", "Pratyantardasha (micro-period)"],
+        "precision": "Birth time accuracy critical — minutes off can shift periods by months or years"
+      },
+      "mahadasha_periods": {
+        "sun": { "years": 6, "themes": "Leadership, recognition, authority, father" },
+        "moon": { "years": 10, "themes": "Emotional growth, intuition, mother, public" },
+        "mars": { "years": 7, "themes": "Action, conflict resolution, courage, siblings" },
+        "rahu": { "years": 18, "themes": "Material desires, worldly success, obsession, foreigners" },
+        "jupiter": { "years": 16, "themes": "Wisdom, expansion, teaching, spirituality, children" },
+        "saturn": { "years": 19, "themes": "Discipline, karmic lessons, delays, service, longevity" },
+        "mercury": { "years": 17, "themes": "Communication, learning, commerce, adaptability" },
+        "ketu": { "years": 7, "themes": "Spiritual awakening, detachment, past karma, liberation" },
+        "venus": { "years": 20, "themes": "Relationships, creativity, luxury, beauty, marriage" }
+      },
+      "sub_period_combinations": {
+        "benefic_benefic": "Jupiter-Venus, Venus-Mercury — harmonious periods with multiple-area success",
+        "malefic_malefic": "Saturn-Mars, Mars-Saturn — intense challenges requiring strategic preparation",
+        "mixed": "Interpretation depends on chart-specific dignity and house rulership of both planets"
+      },
+      "delineation_steps": [
+        "1. Calculate Mahadasha balance at birth from Moon's nakshatra position.",
+        "2. Determine current Mahadasha (major period) and its ruling planet.",
+        "3. Determine current Antardasha (sub-period) ruler.",
+        "4. Determine current Pratyantardasha (micro-period) ruler for pinpoint timing.",
+        "5. Assess natal dignity and placement of all three ruling planets.",
+        "6. Identify houses ruled by each dasha planet — these life areas are activated.",
+        "7. Assess current transits of all three dasha rulers — transits to dasha rulers are amplified.",
+        "8. Integrate with Western transits and progressions for cross-system testimonies.",
+        "9. Apply cultural and contextual sensitivity in interpretation."
+      ],
+      "synthesis_notes": "Use Western transits to confirm dasha-predicted events. A challenging Saturn transit during a Saturn Mahadasha is doubly significant. Jupiter transits during Jupiter Mahadasha or Antardasha mark peak opportunity windows."
+    },
+
+    {
+      "id": "chara_dasha",
+      "name": "Chara Dasha (Jaimini)",
+      "category": "dasha_time_lord",
+      "tradition": "vedic_jaimini",
+      "source_refs": ["SRC_DASHA"],
+      "description": "Jaimini system using zodiac signs (not planets) as period rulers. Periods vary by birth chart configuration. Excels at timing relationship events, family matters, and social changes.",
+      "role_in_synthesis": "relationship_and_social_timing",
+      "key_feature": "Sign-based periods vary for each individual; unlike fixed Vimshottari cycle"
+    },
+
+    {
+      "id": "yogini_dasha",
+      "name": "Yogini Dasha",
+      "category": "dasha_time_lord",
+      "tradition": "vedic",
+      "source_refs": ["SRC_DASHA"],
+      "description": "36-year cycle ruled by eight Yoginis (divine feminine energies). Excels at timing spiritual experiences, psychic development, and intuitive breakthroughs.",
+      "cycle_length_years": 36,
+      "period_rulers": "Eight Yoginis",
+      "specialty": "Spiritual experiences, psychic development, intuitive breakthroughs"
+    },
+
+    {
+      "id": "ashtottari_dasha",
+      "name": "Ashtottari Dasha",
+      "category": "dasha_time_lord",
+      "tradition": "vedic",
+      "source_refs": ["SRC_DASHA"],
+      "description": "108-year alternative dasha system used when Rahu occupies specific natal positions. Often more accurate for individuals born during Rahu-prominent periods.",
+      "cycle_length_years": 108,
+      "activation_condition": "Rahu occupies specific positions in the birth chart",
+      "specialty": "Alternative timing for Rahu-prominent natal charts"
+    }
+  ],
+
+  "chart_types": [
+    {
+      "id": "natal_chart",
+      "name": "Natal Chart",
+      "description": "The foundational horoscope cast for the exact moment, date, and location of birth. All predictive techniques are applied to or measured from this baseline.",
+      "role": "foundation",
+      "tradition": "universal",
+      "key_points": ["Ascendant", "Midheaven", "Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto", "North Node", "South Node", "Chiron", "Part of Fortune"],
+      "delineation_priority": "Always interpreted first before applying any predictive technique."
+    },
+
+    {
+      "id": "solar_return_chart",
+      "name": "Solar Return Chart",
+      "description": "Annual chart cast for the exact Sun return to natal degree. See technique entry 'solar_return' for full framework.",
+      "ref_technique": "solar_return"
+    },
+
+    {
+      "id": "lunar_return_chart",
+      "name": "Lunar Return Chart",
+      "description": "Monthly chart cast for exact Moon return to natal degree. See technique entry 'lunar_return'.",
+      "ref_technique": "lunar_return"
+    },
+
+    {
+      "id": "harmonic_charts",
+      "name": "Harmonic Charts",
+      "category": "derived_chart",
+      "tradition": "western_modern",
+      "source_refs": ["SRC_ADDEY"],
+      "developed_by": "John Addey (1976) — Harmonics in Astrology",
+      "description": "Charts derived by multiplying every natal planetary longitude by a harmonic number N, then dividing the result modulo 360°. The Nth harmonic amplifies and reveals the pattern of the Nth division of the circle, making latent aspects visible.",
+      "role_in_synthesis": "reveals_hidden_talent_patterns_and_soul_purpose_layers",
+      "calculation": {
+        "formula": "Harmonic_position = (Natal_longitude_in_degrees × N) mod 360",
+        "longitude_system": "Continuous 0–360° scale (Aries 0° = 0°, Taurus 0° = 30°, etc.)",
+        "example": "For H4: natal Moon at 75° (15° Gemini) → 75 × 4 = 300° = 0° Capricorn in H4 chart",
+        "all_points": "Apply formula to all natal planets, angles, nodes, and relevant asteroids"
+      },
+      "harmonic_series": {
+        "H1": {
+          "harmonic": 1,
+          "name": "Radix / Natal",
+          "aspect_revealed": "Conjunctions (0°)",
+          "theme": "The natal chart itself; whole-self integration",
+          "use": "Baseline"
+        },
+        "H2": {
+          "harmonic": 2,
+          "name": "Second Harmonic",
+          "aspect_revealed": "Oppositions (180°)",
+          "theme": "Duality, polarity, tension seeking resolution",
+          "use": "Awareness of opposites in the psyche"
+        },
+        "H3": {
+          "harmonic": 3,
+          "name": "Third Harmonic (Trine series)",
+          "aspect_revealed": "Trines (120°), sextiles (60°)",
+          "theme": "Harmony, talent, ease, creative flow",
+          "use": "Identifying natural gifts and flowing abilities"
+        },
+        "H4": {
+          "harmonic": 4,
+          "name": "Fourth Harmonic (Square series)",
+          "aspect_revealed": "Squares (90°), oppositions (180°), semisquares (45°)",
+          "theme": "Structure, challenge, effort, manifestation in the physical world",
+          "use": "Understanding cardinal challenges and achievement drives"
+        },
+        "H5": {
+          "harmonic": 5,
+          "name": "Fifth Harmonic (Quintile series)",
+          "aspect_revealed": "Quintiles (72°), biquintiles (144°)",
+          "theme": "Creative talent, genius, inspired skill, unique gifts",
+          "use": "Identifying areas of exceptional creative or intellectual talent"
+        },
+        "H7": {
+          "harmonic": 7,
+          "name": "Seventh Harmonic (Septile series)",
+          "aspect_revealed": "Septiles (51°26'), biseptiles (102°51'), triseptiles (154°17')",
+          "theme": "Fate, inspiration, karmic compulsion, obsession, transcendence",
+          "use": "Revealing fated patterns and areas of transpersonal inspiration"
+        },
+        "H8": {
+          "harmonic": 8,
+          "name": "Eighth Harmonic",
+          "aspect_revealed": "Semisquares (45°), sesquisquares (135°)",
+          "theme": "Tension, intensity, transformation through friction",
+          "use": "Amplifying awareness of minor hard aspects"
+        },
+        "H9": {
+          "harmonic": 9,
+          "name": "Ninth Harmonic (Novile series)",
+          "aspect_revealed": "Noviles (40°), binoviles (80°), quadranoviles (160°)",
+          "theme": "Spiritual attainment, blessings, integration, completion",
+          "use": "Spiritual development and soul-level completions"
+        },
+        "H12": {
+          "harmonic": 12,
+          "name": "Twelfth Harmonic",
+          "aspect_revealed": "Semisextiles (30°), quincunxes (150°)",
+          "theme": "Service, sacrifice, hidden patterns, karma, adjustment",
+          "use": "Understanding karmic adjustment patterns and unconscious obligations"
+        }
+      },
+      "delineation_steps": [
+        "1. Select the harmonic number(s) relevant to the delineation goal.",
+        "2. Apply formula: (natal longitude × N) mod 360 for all points.",
+        "3. Plot resulting positions on a fresh chart wheel.",
+        "4. Focus on conjunctions in the harmonic chart — these are the amplified original aspects.",
+        "5. Any two planets conjunct in H5 were quintile (72° apart) natally — indicates latent creative talent link.",
+        "6. Identify clusters (stellia) in the harmonic chart — these indicate concentrated themes.",
+        "7. Note the harmonic chart Ascendant and its ruler for the harmonic's life-area focus.",
+        "8. Integrate findings as a depth layer beneath the natal delineation.",
+        "9. Do not interpret harmonic charts in isolation — always reference back to natal context."
+      ],
+      "orbs_in_harmonic_charts": {
+        "note": "Standard interpretive orb in a harmonic chart is 1°–2° for conjunctions. Tighter orbs indicate stronger natal aspect of that harmonic series.",
+        "conjunction_orb": "1°00' maximum for clear confirmation"
+      },
+      "weighting_in_synthesis": "Harmonic charts are a depth confirmation layer (Tier 4). Use to identify why a natal aspect is particularly powerful or latent. A planetary pair that appears conjunct in H5 AND H7 natally has both creative talent and fated significance.",
+      "common_applications": {
+        "H4_career_challenges": "Squares and push-to-achieve drives in career",
+        "H5_creative_gifts": "Writers, artists, inventors — quintile talent clusters",
+        "H7_fate_patterns": "Recurring fated encounters and life-defining obsessions",
+        "H9_spiritual_path": "Spiritual teachers, advanced meditators, completion themes"
+      }
+    },
+
+    {
+      "id": "draconic_chart",
+      "name": "Draconic Chart",
+      "category": "derived_chart",
+      "tradition": "western_esoteric",
+      "source_refs": ["SRC_DRAC"],
+      "description": "A chart derived by resetting 0° Aries to the position of the natal True North Node. Reveals the soul's pre-incarnation blueprint, karmic purpose, and underlying soul-level impulses beneath the tropical personality.",
+      "role_in_synthesis": "soul_blueprint_and_karmic_purpose",
+      "calculation": {
+        "formula": "Draconic_longitude = (Natal_longitude − True_North_Node_longitude + 360) mod 360",
+        "zero_point": "The natal True North Node becomes 0° Aries in the draconic chart",
+        "apply_to": "All natal planets, angles, and significant points",
+        "node_used": "True North Node (not Mean Node) for precision",
+        "example": "If True North Node = 14°30' Gemini (74.5°), and natal Sun = 20° Leo (140°): Draconic Sun = (140 − 74.5 + 360) mod 360 = 65.5° = 5°30' Gemini"
+      },
+      "interpretation_principles": [
+        "The draconic chart represents the soul's eternal blueprint carried across incarnations.",
+        "Planets in the draconic chart show soul-level motivations that may differ from tropical (personality-level) expressions.",
+        "Draconic Sun = the soul's core essence and purpose; often describes what the native feels is their 'true self' at a deep level.",
+        "Draconic Moon = the soul's emotional home and deepest felt-sense of security.",
+        "When a draconic planet exactly conjuncts a tropical natal planet (within 1°), that natal planet carries strong karmic soul-purpose significance.",
+        "When a partner's tropical planets conjunct your draconic planets, the relationship has soul-recognition and past-life resonance.",
+        "Draconic Ascendant = the soul's instinctive approach to incarnated life."
+      ],
+      "delineation_steps": [
+        "1. Calculate True North Node longitude from natal ephemeris data.",
+        "2. Apply draconic formula to all natal positions to generate the draconic chart.",
+        "3. Overlay draconic chart onto natal (tropical) chart as a biwheel.",
+        "4. Identify conjunctions between draconic and tropical positions (within 1°–2° orb).",
+        "5. These draconic-to-natal conjunctions mark points of heightened soul-purpose significance.",
+        "6. Interpret draconic stellia — clusters indicate concentrated soul-mission areas.",
+        "7. For relationship work: overlay one person's tropical chart with partner's draconic chart to identify soul recognition.",
+        "8. Note draconic Ascendant sign — this describes the soul's incarnational orientation.",
+        "9. Integrate draconic findings as the deepest contextual layer beneath natal, secondary, and return chart interpretations."
+      ],
+      "orbs": {
+        "draconic_to_natal_conjunctions": "1°00' most significant; up to 2°00' acceptable",
+        "other_aspects": "Use 1°00' maximum for clean interpretation"
+      },
+      "weighting_in_synthesis": "Draconic chart is a depth layer (Tier 4) used for soul-purpose identification, past-life patterning, and relationship karma analysis. Weight increases when draconic planets fall within 1° of natal angles or luminaries.",
+      "applications": {
+        "soul_purpose": "Identify the soul's pre-birth intentions through draconic Sun, Moon, and Ascendant",
+        "karmic_relationships": "Synastry between one partner's tropical chart and the other's draconic chart reveals soul recognition",
+        "past_life_patterns": "Repeated draconic-to-natal conjunctions indicate unfinished soul-level business",
+        "life_direction_clarification": "When tropical chart feels unclear, draconic chart often reveals the deeper motivation",
+        "predictive_depth": "Transits or progressions activating draconic planets carry soul-purpose significance beyond ordinary life events"
+      }
+    },
+
+    {
+      "id": "antiscia_chart",
+      "name": "Antiscia and Contra-Antiscia",
+      "category": "derived_points",
+      "tradition": "hellenistic_renaissance",
+      "source_refs": ["SRC_ANT"],
+      "description": "Mirror-point system where each planet casts a shadow point reflected across an axis. Antiscia are mirrored across the 0°Cancer/0°Capricorn (solstice) axis; Contra-Antiscia across the 0°Aries/0°Libra (equinox) axis. Antiscia points make equal solar day-length contributions and act as hidden aspects.",
+      "role_in_synthesis": "hidden_aspects_and_symmetrical_planetary_relationships",
+      "calculation": {
+        "antiscia_formula": {
+          "description": "Mirror the planet's position across the Cancer/Capricorn axis (summer/winter solstice axis)",
+          "method_1_degrees_from_solstice": "Antiscia = 30° − (planet's degree within its sign), placed in the mirror sign across the solstice axis",
+          "axis_pairs": {
+            "Gemini_Cancer_axis": "Gemini ↔ Cancer",
+            "Taurus_Leo_axis": "Taurus ↔ Leo",
+            "Aries_Virgo_axis": "Aries ↔ Virgo",
+            "Pisces_Libra_axis": "Pisces ↔ Libra",
+            "Aquarius_Scorpio_axis": "Aquarius ↔ Scorpio",
+            "Capricorn_Sagittarius_axis": "Capricorn ↔ Sagittarius"
+          },
+          "formula_decimal": "Antiscia_longitude = (180° − Natal_longitude) mod 360, where the axis is 0°Cancer = 90° and 0°Capricorn = 270°",
+          "practical_formula": "Antiscia_longitude = (90° + (90° − (Natal_longitude − 90°))) mod 360 = (180° − Natal_longitude + 180°) simplified per axis",
+          "clearest_method": "For a planet at longitude L (0–360°): Antiscia = (180° − L + 360°) mod 360° across the Cancer/Capricorn axis. This mirrors 0°Cancer (90°) ↔ 0°Capricorn (270°). Use: Antiscia = mod(180 − L, 360) when L measured from 0° Aries."
+        },
+        "contra_antiscia_formula": {
+          "description": "Mirror across the Aries/Libra (equinox) axis — the contra-antiscia is always the opposition of the antiscia point",
+          "formula": "Contra_Antiscia = (Antiscia + 180°) mod 360"
+        },
+        "example": {
+          "planet": "Sun at 20° Gemini = 80° longitude",
+          "antiscia": "180 − 80 = 100° = 10° Cancer",
+          "contra_antiscia": "100 + 180 = 280° = 10° Capricorn",
+          "interpretation": "Sun at 20° Gemini acts as if conjunct any planet at 10° Cancer (antiscia) or 10° Capricorn (contra-antiscia)"
+        }
+      },
+      "interpretation_principles": [
+        "Antiscia represent hidden connections — two planets at antiscia positions share equal solar declination and act as if conjunct.",
+        "Antiscia contacts are especially powerful when they are close in declination (parallel or contraparallel).",
+        "A planet conjunct another planet's antiscia point is interpreted as a hidden conjunction — the two planets are in secret mutual contact.",
+        "Antiscia are particularly significant in Hellenistic and Renaissance traditional astrology as 'seeing' aspects.",
+        "Contra-antiscia act as hidden oppositions.",
+        "Antiscia are most useful for: finding hidden relationship connections (synastry), revealing latent natal chart potentials, and identifying covert planetary dialogues in predictive work.",
+        "In predictive contexts, a transit or solar arc contacting a natal planet's antiscia degree activates that natal planet's hidden dimension."
+      ],
+      "antiscia_axis_table": {
+        "description": "Mirror sign pairs across the Cancer/Capricorn solstice axis",
+        "pairs": [
+          { "sign_A": "Aries", "sign_B": "Virgo", "axis": "Cancer/Capricorn" },
+          { "sign_A": "Taurus", "sign_B": "Leo", "axis": "Cancer/Capricorn" },
+          { "sign_A": "Gemini", "sign_B": "Cancer", "axis": "Cancer/Capricorn" },
+          { "sign_A": "Libra", "sign_B": "Pisces", "axis": "Cancer/Capricorn" },
+          { "sign_A": "Scorpio", "sign_B": "Aquarius", "axis": "Cancer/Capricorn" },
+          { "sign_A": "Sagittarius", "sign_B": "Capricorn", "axis": "Cancer/Capricorn" }
+        ]
+      },
+      "contra_antiscia_axis_table": {
+        "description": "Mirror sign pairs across the Aries/Libra equinox axis",
+        "pairs": [
+          { "sign_A": "Aries", "sign_B": "Pisces", "axis": "Aries/Libra" },
+          { "sign_A": "Taurus", "sign_B": "Aquarius", "axis": "Aries/Libra" },
+          { "sign_A": "Gemini", "sign_B": "Capricorn", "axis": "Aries/Libra" },
+          { "sign_A": "Cancer", "sign_B": "Sagittarius", "axis": "Aries/Libra" },
+          { "sign_A": "Leo", "sign_B": "Scorpio", "axis": "Aries/Libra" },
+          { "sign_A": "Virgo", "sign_B": "Libra", "axis": "Aries/Libra" }
+        ]
+      },
+      "delineation_steps": [
+        "1. Calculate antiscia for all natal planets using the formula.",
+        "2. Calculate contra-antiscia (antiscia + 180°) for all natal planets.",
+        "3. Search for natal planets that fall within 1° of any antiscia or contra-antiscia point.",
+        "4. These pairs form 'shadow conjunctions' or 'shadow oppositions' — interpret as hidden but potent connections.",
+        "5. In predictive work: when a transit, progression, or solar arc planet contacts an antiscia degree, the corresponding natal planet is covertly activated.",
+        "6. In synastry: overlay one person's antiscia degrees on the partner's natal chart to find hidden attraction or resonance.",
+        "7. Weight anti-iscia contacts involving luminaries (Sun/Moon) and angles (ASC/MC) most heavily.",
+        "8. Include declination analysis (parallels and contraparallels) alongside antiscia for complete out-of-sign aspect work."
+      ],
+      "orbs": {
+        "antiscia_conjunctions": "1°00' for clear significance; up to 1°30' acceptable",
+        "note": "Tighter orb = stronger hidden connection"
+      },
+      "weighting_in_synthesis": "Antiscia are a supplementary depth layer (Tier 4). They are most valuable when: (a) a predictive technique activates an antiscia degree, revealing a covert natal activation; (b) a natal chart appears sparse in traditional aspects but has significant antiscia contacts; (c) synastry analysis needs to explain powerful unexplained attraction.",
+      "related_concepts": {
+        "parallels_of_declination": "Two planets at equal distance from the celestial equator — act as hidden conjunctions; used alongside antiscia",
+        "contraparallels": "Two planets at equal but opposite declination — act as hidden oppositions"
+      }
+    }
+  ],
+
+  "synthesis_framework": {
+    "description": "How to integrate all techniques into a unified, layered interpretation.",
+    "source_refs": ["SRC_PRED", "SRC_SEC", "SRC_SARC", "SRC_DASHA"],
+    "functional_role_map": {
+      "internal_development": ["secondary_progressions", "tertiary_progressions"],
+      "external_triggers": ["transits"],
+      "annual_thematic_map": ["solar_return"],
+      "monthly_emotional_map": ["lunar_return"],
+      "definitive_turning_points": ["solar_arc_directions"],
+      "vedic_timing_rulers": ["vimshottari_dasha", "chara_dasha", "yogini_dasha"],
+      "annual_time_lord": ["profections"],
+      "cyclical_milestones": ["planetary_returns", "eclipses"],
+      "soul_depth_layers": ["draconic_chart", "harmonic_charts", "antiscia_chart"]
+    },
+    "convergence_protocol": {
+      "step_1": "List all active predictive indicators for the target date range.",
+      "step_2": "Group by life-area theme (career, relationships, health, finances, spirituality).",
+      "step_3": "Count testimonies per theme across independent techniques.",
+      "step_4": "Themes with 3+ testimonies = high confidence forecast.",
+      "step_5": "Themes with 1–2 testimonies = moderate confidence; monitor.",
+      "step_6": "Themes with 0 testimonies = background potential only.",
+      "step_7": "Identify exact timing windows using: transit exactness dates, SA aspect exactness, dasha sub-period dates, eclipse dates, return chart angular emphasis."
+    },
+    "layer_reading_sequence": [
+      { "order": 1, "layer": "Natal chart — establish baseline themes and sensitivities" },
+      { "order": 2, "layer": "Draconic chart — identify soul-purpose context" },
+      { "order": 3, "layer": "Harmonic charts (relevant harmonics) — reveal talent/fate layers" },
+      { "order": 4, "layer": "Antiscia — identify hidden aspect contacts" },
+      { "order": 5, "layer": "Current Mahadasha + Antardasha + Pratyantardasha" },
+      { "order": 6, "layer": "Annual profection — identify time lord and house of year" },
+      { "order": 7, "layer": "Solar arc directions — identify definitive turning points (1° = 1 year)" },
+      { "order": 8, "layer": "Secondary progressions — identify internal developmental themes" },
+      { "order": 9, "layer": "Tertiary progressions — identify subconscious emotional rhythms" },
+      { "order": 10, "layer": "Solar return — map annual thematic blueprint" },
+      { "order": 11, "layer": "Current transits — identify external triggers and timing catalysts" },
+      { "order": 12, "layer": "Active eclipses — flag fated acceleration points" },
+      { "order": 13, "layer": "Lunar returns — refine monthly emotional and domestic focus" },
+      { "order": 14, "layer": "Synthesize all layers; count testimonies; build narrative" }
+    ],
+    "distinguishing_gradual_vs_sudden": {
+      "gradual_development": "Secondary progressions — themes build over years",
+      "definitive_turning_points": "Solar arc directions — mark specific pivot years",
+      "sudden_external_events": "Outer planet transits + eclipses",
+      "subconscious_shifts": "Tertiary progressions — below conscious awareness",
+      "monthly_focus": "Lunar returns — 27-day cycles",
+      "fated_acceleration": "Eclipses + dasha changes coinciding"
+    }
+  },
+
+  "reporting_framework": {
+    "description": "Standardized outputs for client forecasting reports based on all synthesized techniques.",
+    "source_refs": ["SRC_PRED", "SRC_SEC", "SRC_SR", "SRC_SARC", "SRC_DASHA"],
+    "report_structure": {
+      "section_1": {
+        "title": "Natal Foundation Summary",
+        "content": "Key natal themes, chart ruler condition, dominant planetary energies, life-area sensitivities"
+      },
+      "section_2": {
+        "title": "Soul-Level Context (Draconic & Harmonic)",
+        "content": "Draconic chart summary — soul purpose and karmic themes; relevant harmonic chart patterns (H5 talents, H7 fated themes, H9 spiritual completions); notable antiscia contacts"
+      },
+      "section_3": {
+        "title": "Major Period Overview (Vedic Dashas)",
+        "content": "Current Mahadasha, Antardasha, Pratyantardasha rulers; their natal dignity and house rulerships; themes this brings; duration remaining"
+      },
+      "section_4": {
+        "title": "Annual Profection",
+        "content": "House of the year; time lord; how transits to time lord are amplified this year"
+      },
+      "section_5": {
+        "title": "Solar Arc Turning Points",
+        "content": "List of all solar arc aspects within 1°00' orb; exact dates; life-area themes; midpoint contacts"
+      },
+      "section_6": {
+        "title": "Secondary Progression Themes",
+        "content": "Progressed Moon sign/house; progressed Sun position; all active progressed aspects; upcoming progressed sign changes; progressed new/full moon dates"
+      },
+      "section_7": {
+        "title": "Annual Solar Return Analysis",
+        "content": "Solar return Ascendant and ruler; solar return Sun/Moon placements; angular planets; house emphasis; comparison to natal; annual thematic headline"
+      },
+      "section_8": {
+        "title": "Eclipse Activation Points",
+        "content": "Upcoming eclipses within 1° of natal points; six-month activation windows; fated themes identified"
+      },
+      "section_9": {
+        "title": "Major Transit Windows",
+        "content": "Outer planet transits (exact dates, retrograde passes); Jupiter transits; inner planet emphasis periods; transit-to-time-lord amplifications"
+      },
+      "section_10": {
+        "title": "Month-by-Month Timing Digest",
+        "content": "For each calendar month: active lunar return theme; peak transit dates; key aspect windows; recommended focus areas; caution periods"
+      },
+      "section_11": {
+        "title": "Testimony Summary Table",
+        "content": "Life-area × technique matrix showing how many testimonies each theme has received; confidence rating per theme"
+      },
+      "section_12": {
+        "title": "Actionable Guidance",
+        "content": [
+          "Preparation: Strategies for anticipated challenging periods",
+          "Timing: Optimal windows for launching initiatives, making commitments, changing directions",
+          "Consciousness: Spiritual and psychological lessons embedded in difficult passages",
+          "Choice: Reinforcing that the client retains agency in how they respond to cosmic energies"
+        ]
+      }
+    },
+    "client_application_steps": [
+      "1. Identify current progressed Moon sign and house — set immediate emotional context.",
+      "2. Note upcoming progressed sign changes — prepare for identity or emotional shifts.",
+      "3. Track progressed aspects forming within 1° — watch for corresponding life developments.",
+      "4. Journal experiences during different lunar phases and dasha periods for real-world correlation.",
+      "5. Honor the timing — avoid forcing growth not supported by current progressions and dashas.",
+      "6. Use professional astrology software for calculation accuracy.",
+      "7. Review solar return at each birthday as the annual reset and thematic guide.",
+      "8. Check lunar return monthly for emotional planning.",
+      "9. Cross-reference all active layers before major decisions (career, relationships, financial)."
+    ],
+    "output_confidence_matrix": {
+      "testimonies_5_or_more": { "confidence": "very_high", "label": "Definitive theme — major development expected" },
+      "testimonies_3_to_4": { "confidence": "high", "label": "Strong theme — significant development likely" },
+      "testimonies_2": { "confidence": "moderate", "label": "Developing theme — monitor closely" },
+      "testimonies_1": { "confidence": "low", "label": "Background potential — note but do not emphasize" },
+      "testimonies_0": { "confidence": "minimal", "label": "Not supported — omit from primary report" }
+    }
+  }
+}

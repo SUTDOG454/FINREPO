@@ -1,0 +1,326 @@
+{
+  "system": "Astrological Rulers - Traditional and Modern",
+  "description": "Comparison of traditional rulerships (based on Chaldean order and classical planets) versus modern rulerships (including outer planets discovered after the classical era)",
+  "schema_version": "1.0",
+  "sources": [
+    "12 houses Astrology.pdf by Sue Ward (2002)",
+    "General astrological knowledge for modern rulers"
+  ],
+  "notes": {
+    "traditional_system": "Based on geocentric model with seven classical planets, Chaldean order, and solar/lunar centrality",
+    "modern_system": "Developed after discovery of Uranus (1781), Neptune (1846), and Pluto (1930)",
+    "historical_context": "Traditional system developed when astrology was integrated with hermetic philosophy and divine symbolism",
+    "controversy": "The '12 houses Astrology' document strongly criticizes the modern practice of assigning outer planets to houses based on sign rulerships"
+  },
+  "sign_planetary_rulers": {
+    "traditional": {
+      "aries": "Mars",
+      "taurus": "Venus",
+      "gemini": "Mercury",
+      "cancer": "Moon",
+      "leo": "Sun",
+      "virgo": "Mercury",
+      "libra": "Venus",
+      "scorpio": "Mars",
+      "sagittarius": "Jupiter",
+      "capricorn": "Saturn",
+      "aquarius": "Saturn",
+      "pisces": "Jupiter"
+    },
+    "modern": {
+      "aries": "Mars",
+      "taurus": "Venus",
+      "gemini": "Mercury",
+      "cancer": "Moon",
+      "leo": "Sun",
+      "virgo": "Mercury",
+      "libra": "Venus",
+      "scorpio": [
+        "Mars",
+        "Pluto"
+      ],
+      "sagittarius": "Jupiter",
+      "capricorn": "Saturn",
+      "aquarius": [
+        "Saturn",
+        "Uranus"
+      ],
+      "pisces": [
+        "Jupiter",
+        "Neptune"
+      ]
+    }
+  },
+  "house_planetary_rulers": {
+    "traditional_chaldean": {
+      "1st_house": {
+        "planet": "Saturn",
+        "sign": "Aries",
+        "notes": "From Chaldean order (Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon) repeating every 7 houses"
+      },
+      "2nd_house": {
+        "planet": "Jupiter",
+        "sign": "Taurus"
+      },
+      "3rd_house": {
+        "planet": "Mars",
+        "sign": "Gemini"
+      },
+      "4th_house": {
+        "planet": "Sun",
+        "sign": "Cancer",
+        "notes": "Center of structure; luminaries are central"
+      },
+      "5th_house": {
+        "planet": "Venus",
+        "sign": "Leo"
+      },
+      "6th_house": {
+        "planet": "Mercury",
+        "sign": "Virgo"
+      },
+      "7th_house": {
+        "planet": "Moon",
+        "sign": "Libra"
+      },
+      "8th_house": {
+        "planet": "Saturn",
+        "sign": "Scorpio",
+        "notes": "Cycle repeats: Saturn again"
+      },
+      "9th_house": {
+        "planet": "Jupiter",
+        "sign": "Sagittarius"
+      },
+      "10th_house": {
+        "planet": "Mars",
+        "sign": "Capricorn"
+      },
+      "11th_house": {
+        "planet": "Sun",
+        "sign": "Aquarius"
+      },
+      "12th_house": {
+        "planet": "Venus",
+        "sign": "Pisces"
+      }
+    },
+    "traditional_joys": {
+      "1st_house": {
+        "joy": "Mercury",
+        "reason": "Association with head, brain, and tongue"
+      },
+      "3rd_house": {
+        "joy": "Moon",
+        "reason": "House of the Goddess; moveability"
+      },
+      "5th_house": {
+        "joy": "Venus",
+        "reason": "Pleasure, children, creativity"
+      },
+      "6th_house": {
+        "joy": "Mars",
+        "reason": "Unfortunate house; servitude and toil"
+      },
+      "9th_house": {
+        "joy": "Sun",
+        "reason": "House of the Sun God; religion, knowledge"
+      },
+      "11th_house": {
+        "joy": "Jupiter",
+        "reason": "Fortunate house; hope, friends, assistance"
+      },
+      "12th_house": {
+        "joy": "Saturn",
+        "reason": "Where it can do most mischief; unfortunate house"
+      }
+    },
+    "modern_derived": {
+      "description": "Modern system derived from sign-house consignification (criticized in traditional text)",
+      "1st_house": {
+        "planet": "Mars",
+        "derived_from": "Aries = 1st sign, Mars rules Aries"
+      },
+      "2nd_house": {
+        "planet": "Venus",
+        "derived_from": "Taurus = 2nd sign, Venus rules Taurus"
+      },
+      "3rd_house": {
+        "planet": "Mercury",
+        "derived_from": "Gemini = 3rd sign, Mercury rules Gemini"
+      },
+      "4th_house": {
+        "planet": "Moon",
+        "derived_from": "Cancer = 4th sign, Moon rules Cancer"
+      },
+      "5th_house": {
+        "planet": "Sun",
+        "derived_from": "Leo = 5th sign, Sun rules Leo"
+      },
+      "6th_house": {
+        "planet": "Mercury",
+        "derived_from": "Virgo = 6th sign, Mercury rules Virgo"
+      },
+      "7th_house": {
+        "planet": "Venus",
+        "derived_from": "Libra = 7th sign, Venus rules Libra"
+      },
+      "8th_house": {
+        "planet": [
+          "Mars",
+          "Pluto"
+        ],
+        "derived_from": "Scorpio = 8th sign, Mars/Pluto rules Scorpio",
+        "critique_from_text": "Incorrect association leads to 8th house being associated with sexual activity because Scorpio rules sexual organs"
+      },
+      "9th_house": {
+        "planet": "Jupiter",
+        "derived_from": "Sagittarius = 9th sign, Jupiter rules Sagittarius"
+      },
+      "10th_house": {
+        "planet": "Saturn",
+        "derived_from": "Capricorn = 10th sign, Saturn rules Capricorn"
+      },
+      "11th_house": {
+        "planet": [
+          "Saturn",
+          "Uranus"
+        ],
+        "derived_from": "Aquarius = 11th sign, Saturn/Uranus rules Aquarius"
+      },
+      "12th_house": {
+        "planet": [
+          "Jupiter",
+          "Neptune"
+        ],
+        "derived_from": "Pisces = 12th sign, Jupiter/Neptune rules Pisces"
+      }
+    }
+  },
+  "luminaries_special_role": {
+    "description": "Sun and Moon are central to all structure, signification and rulerships in traditional system",
+    "sun": {
+      "role": "Representative of God, creator of houses and tropical zodiac",
+      "seasonal_nature_changes": {
+        "spring": "Hot and moist (Aries, Taurus, Gemini)",
+        "summer": "Hot and dry (Cancer, Leo, Virgo)",
+        "autumn": "Cold and dry (Libra, Scorpio, Sagittarius)",
+        "winter": "Cold and moist (Capricorn, Aquarius, Pisces)"
+      }
+    },
+    "moon": {
+      "role": "Expresses similar temperature changes through four phases",
+      "traditional_association": "Rules 7th house in Chaldean order"
+    }
+  },
+  "planetary_natures": {
+    "sun": "Hot and dry",
+    "moon": "Cold and moist",
+    "mercury": "Variable (takes nature of what it aspects)",
+    "venus": "Cold and moist",
+    "mars": "Hot and dry",
+    "jupiter": "Hot and moist",
+    "saturn": "Cold and dry",
+    "uranus": "Hot and dry (modern attribution)",
+    "neptune": "Cold and moist (modern attribution)",
+    "pluto": "Hot and dry (modern attribution)"
+  },
+  "elemental_associations": {
+    "fire": {
+      "signs": [
+        "aries",
+        "leo",
+        "sagittarius"
+      ],
+      "nature": "Hot and dry",
+      "planets": [
+        "sun",
+        "mars",
+        "jupiter",
+        "pluto"
+      ]
+    },
+    "earth": {
+      "signs": [
+        "taurus",
+        "virgo",
+        "capricorn"
+      ],
+      "nature": "Cold and dry",
+      "planets": [
+        "saturn"
+      ]
+    },
+    "air": {
+      "signs": [
+        "gemini",
+        "libra",
+        "aquarius"
+      ],
+      "nature": "Hot and moist",
+      "planets": [
+        "mercury",
+        "venus",
+        "uranus"
+      ]
+    },
+    "water": {
+      "signs": [
+        "cancer",
+        "scorpio",
+        "pisces"
+      ],
+      "nature": "Cold and moist",
+      "planets": [
+        "moon",
+        "neptune"
+      ]
+    }
+  },
+  "key_differences": {
+    "traditional_vs_modern": [
+      {
+        "issue": "Parental houses",
+        "traditional": "4th house = father, 10th house = mother",
+        "modern": "Often reversed: 4th house = mother, 10th house = father",
+        "traditional_argument": "Signs do not rule houses, so we don't need to feel uncomfortable about 4th sign (Cancer, feminine) ruling father or 10th sign (Capricorn, masculine) ruling mother"
+      },
+      {
+        "issue": "Source of signification",
+        "traditional": "Houses obtain signification from Sun's apparent orbit around Earth",
+        "modern": "Often derived from sign-house consignification"
+      },
+      {
+        "issue": "Outer planets",
+        "traditional": "Excluded from Chaldean order and joys",
+        "modern": "Integrated as rulers of Scorpio, Aquarius, Pisces"
+      },
+      {
+        "issue": "Example of incorrect modern signification",
+        "traditional_critique": "Using Venus for money (because said to be natural ruler of 2nd house) or Jupiter for foreign matters (9th house) is incorrect"
+      }
+    ]
+  },
+  "practical_application": {
+    "traditional_approach": "Use Chaldean order and planetary joys for house significators, not sign-based rulerships",
+    "modern_approach": "Use sign rulers extended to house rulerships",
+    "recommendation_from_text": "Remove incorrect assignments (Mars as natural ruler of 1st house, etc.) to avoid choosing wrong significator in chart judgements"
+  },
+  "example_interpretations": {
+    "8th_house": {
+      "traditional_signification": "Death, partner's money, danger, fear, inheritance",
+      "modern_misattribution": "Sexual activity (because Scorpio rules sexual organs and is 8th sign)",
+      "text_correction": "8th house is associated with sexual organs but does not rule sexual activity, any more than 12th house rules walking because it is associated with feet"
+    },
+    "4th_house": {
+      "traditional": "End of all things, father, land, immovable possessions",
+      "modern_confusion": "Often assigned as mother due to Cancer (feminine sign) association"
+    }
+  },
+  "historical_background": {
+    "chaldean_order_basis": "Based on apparent distance from Earth in geocentric model: Saturn (farthest), Jupiter, Mars, Sun, Venus, Mercury, Moon (closest)",
+    "hermetic_roots": "Astrology as sacred language of divination, way to understand Divine Mind",
+    "consignification_origin": "Attempt to seek order in universe, connected with instituting tropical zodiac",
+    "modern_shifts": "19th-20th century incorporation of new planetary discoveries into existing framework"
+  }
+}

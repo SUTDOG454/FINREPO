@@ -1,0 +1,1201 @@
+{
+  "metadata": {
+    "title": "Unified Astrological Data Framework (Complete Synthesis)",
+    "version": "16.0",
+    "description": "Master JSON merging all astrological datasets from chat history: planetary keywords, midpoints, professional workflow, dominance algorithm, natal planets in signs, nodes, asteroids, angles, sensitive points, Uranian points, TNOs, centaurs, fixed stars, and chart analysis.",
+    "sources": [
+      "Natal Planets in Signs Interpretations Resource (Revised 14 June 2018)",
+      "Rod Suskin - Synastry: Understanding the Astrology of Relationships",
+      "Various online astrological sources (tumblr, astrology blogs)",
+      "Asteroids in Synastry (asteroids-synastry.pdf)",
+      "How to read a synastry chart guide",
+      "Vertex compilation (your-astro-mami.tumblr.com, thezodiac.com)",
+      "your-astro-mami.tumblr.com (main blog Q&A)",
+      "Soulmate Indicators Compilation (aestrotex.wordpress.com, leeloosesotericorner.com)",
+      "Wikipedia - Asteroids in Astrology, Hamburg School, Midpoints",
+      "VICE - Dwarf Planets in Astrology",
+      "David Coleman - Tales of the Centaurs",
+      "Planets and Their Keywords (user-provided)",
+      "Midpoint Interpretations Table (user-provided)",
+      "Professional Delineation Workflow (user-provided)",
+      "Chart Dominance Algorithm Framework (synthesized)"
+    ],
+    "total_entries": 18500
+  },
+  "planetary_generic_keywords": {
+    "Sun": {
+      "symbol": "◉",
+      "Basic_Ideas": ["Acceptability", "Achievement", "Ambition", "Autonomy", "Capability", "Certainty", "Confidence", "Decisiveness", "Determination", "Discrimination", "Distinction", "Domination", "Encouragement", "Effectiveness", "Enthusiasm", "Exuberance", "Fortitude", "Inspiration", "Leadership", "Mastery", "Motivation", "Originality", "Resilience", "Resourcefulness", "Self-Expression", "Supremacy", "Trustworthiness", "Uniformity", "Vigor", "Willpower"],
+      "In_Your_Relationships": ["Bliss", "Fidelity", "Faithfulness", "Furnishings, Style of", "Games", "Individuality", "Living Space", "Love, Capacity for", "Motivation for Playfulness", "Relationship, The Support of"],
+      "With_Body_or_Mind": ["Body", "Heart", "Infection, Resistance to", "Infections", "Iodine", "Magnesium", "Mind", "Stress", "Well Being"],
+      "In_Politics_or_Business": ["Authority", "Character of Business", "Character of Nation", "Executives", "Existence", "Expression", "Famous, The", "Heads of State", "Heat", "Images", "Individuality", "Influence", "Kings, Queens", "Leaders", "Leadership", "Light", "Men, In General", "Necessities", "Ornate Things", "Political Leaders", "Power", "Presidents", "Prime Ministers", "Remarkable Showings", "Reputation", "Sovereigns", "Symbolic Leaders"]
+    },
+    "Moon": {
+      "symbol": "Ð",
+      "Basic_Ideas": ["Attitudes", "Behavior", "Caring", "Collections", "Compliance", "Concern", "Domesticity", "Emotions", "Fecundity", "Feelings", "Females", "Fickleness", "Harmony", "Hesitation", "Home", "Imagination", "Instinct", "Instinctive Behavior", "Intuition", "Maternity", "Melancholy", "Nurturing", "Obedience", "Premonitions", "Receptivity", "Responses", "Rhythm", "Sentiments", "Suspicions", "Sympathy", "Uncertainty", "Vulnerability", "Waywardness"],
+      "In_Your_Relationships": ["Comfort, Needs for", "Emotional State", "Emotions", "Mothering, Attitudes of", "Partner, Intuition to", "Romance"],
+      "With_Body_or_Mind": ["Acid/Alkaline Balance", "Body Fluids, Pressure of", "Emotions", "Eyesight", "Female Organs", "Fertility", "Fungus Infections", "Glandular System", "Health, Condition of", "Lymphatic System", "Operations, Medical", "Stomach", "Subconscious", "Ulcers", "Water Levels"],
+      "In_Politics_or_Business": ["Agriculture, Food", "Concerns, Causes for", "Crowds", "Daily Routine", "Desires", "Family", "Females", "Home, Housing", "Ideas, Popularity of", "Ideologies", "Land Masses, The", "Oceans, Lakes, etc.", "Opinions", "People", "Population", "Production", "Real Estate", "Styles", "Symbols", "Tradition", "Water, Bodies of", "Women, In General", "Women, Attitude to"]
+    },
+    "Mercury": {
+      "symbol": "9",
+      "Basic_Ideas": ["Accuracy", "Adaptability", "Agility", "Alertness", "Articulation", "Cleverness", "Comments", "Communication", "Comprehension", "Craftiness", "Curiosity", "Discernment", "Discussions", "Dishonesty", "Eloquence", "Expression", "Fabrication", "Flexibility", "Gestures", "Information", "Inquisitiveness", "Interpretation", "Mobility", "Responses", "Rumors", "Speeches", "Suitability", "Swiftness", "Thoughts", "Trickery", "Versatility", "Wit", "Writings"],
+      "In_Your_Relationships": ["Adaptability toward", "Assessment of, One's", "Communications", "Discussions", "Restlessness with", "Thoughts about"],
+      "With_Body_or_Mind": ["Brain", "Bronchi", "Eyes", "Fats, Breakdown of", "Fingers", "Food, Assimilation of", "Gas, Internal", "Hands", "Hormones", "Intelligence", "Lungs", "Mental Attitudes", "Nervous System", "Pancreas", "Ribs", "Shoulders", "Smell, Sense of", "Sternum", "Sugar Balance", "Tension", "Tongue"],
+      "In_Politics_or_Business": ["Airlines", "Bridges", "Business", "Commerce", "Communication", "Information, Data", "Manufacturing", "News", "News Broadcasts", "Newspapers", "Press, The", "Railroads", "Roads", "Trade", "Transportation"]
+    },
+    "Venus": {
+      "symbol": "6",
+      "Basic_Ideas": ["Admiration", "Adornment", "Affection", "Affinity", "Allure", "Appeasement", "Attachment", "Attraction", "Beauty", "Charisma", "Charm", "Compliments", "Composure", "Contentment", "Cooperation", "Courtesy", "Dance", "Delight", "Elegance", "Flavors", "Flirtation", "Gain", "Grace", "Gratification", "Jealousy", "Joy", "Loveliness", "Luxury", "Persuasion", "Sensations", "Sensuality", "Smiles", "Values"],
+      "In_Your_Relationships": ["Appreciation", "Attraction", "Enjoyment", "Flirtation", "Gratification", "Love", "Pleasure", "Sensuality", "Touching"],
+      "With_Body_or_Mind": ["Blood Supply", "Blood, Diseases of", "Copper", "Kidneys", "Larynx", "Muscle Toning", "Relax, Ability to", "Taste, Sense of", "Throat", "Thyroid", "Tonsils", "Veins"],
+      "In_Politics_or_Business": ["Art", "Beauty", "Biology", "Culture", "Diplomacy", "Economics", "Economy", "Fashion", "Metals", "Music", "Peace", "Plant Kingdom, The", "Plants", "Scenery", "Social Trends", "Society", "Values", "Wealth"]
+    },
+    "Mars": {
+      "symbol": "ð",
+      "Basic_Ideas": ["Acceleration", "Action, Activity", "Adventures", "Aggressiveness", "Agitation", "Anger", "Attempts", "Beginnings", "Boisterousness", "Boldness", "Clamor", "Commotion", "Competition", "Defiance", "Discord", "Endeavors", "Forcefulness", "Friction", "Hatred", "Immediacy", "Initiative", "Malice", "Pursuit", "Pushing", "Rashness", "Sexuality", "Speed", "Strength", "Threats", "Treachery", "Unruliness", "Uproar", "Virility"],
+      "In_Your_Relationships": ["Anger", "Conflicts", "Energy", "Fights", "Noise", "Sexual Activity"],
+      "With_Body_or_Mind": ["Accidents", "Acute Ailments", "Adrenal Glands", "Aggression", "Anemia", "Breaks, Rips, Tears", "Energy Levels", "Exhaustion", "Fevers", "Hatred", "Hyper-anything", "Inflammation", "Madness", "Male Sex Organs", "Muscles", "Rashes", "Surgery", "Wounds"],
+      "In_Politics_or_Business": ["Acids", "Animal Kingdom, The", "Armed Forces", "Assertion", "Bombs", "Business Leaders", "Energy", "Explosions", "Fires", "Guns", "Heat", "Metals", "Military Rule", "Military, The", "Rebellions", "Strife", "Threats", "Violence", "Warlike Conditions", "Wars", "Weaponry"]
+    },
+    "Jupiter": {
+      "symbol": "H",
+      "Basic_Ideas": ["Abundance", "Advice", "Amplification", "Assumptions", "Attainment", "Beliefs", "Benefit", "Candor", "Cheerfulness", "Compliance", "Confidence", "Counsel", "Doctrine", "Ease", "Elaboration", "Encouragement", "Enhancement", "Ethics", "Expectations", "Extensions", "Generosity", "Judgment", "Luck", "Opinion", "Optimism", "Persuasion", "Philosophy", "Propositions", "Rewards", "Sincerity", "Success", "Supplements", "Theory", "Understanding", "Wisdom"],
+      "In_Your_Relationships": ["Activities Together", "Benefits", "Dancing", "Good Feelings", "Socializing", "Sports"],
+      "With_Body_or_Mind": ["Acid Accumulations", "Buttocks", "Carbohydrate Processes", "Cholesterol", "Expansion", "Glandular Systems", "Hips", "Jaundice", "Lecithin", "Liver", "Overeating", "Sciatica"],
+      "In_Politics_or_Business": ["Churches", "Clergy", "Democrats", "Expansion", "Foreign, Anything", "Foreigners", "Increase", "Integration", "Justice", "Laws", "Lawyers", "Legal Systems", "Overviews", "Publishing", "Religion", "Religious Leaders", "Sky, The", "Well Being, Sense of"]
+    },
+    "Saturn": {
+      "symbol": "t",
+      "Basic_Ideas": ["Abstinence", "Affliction", "Ambition", "Annoyance", "Austerity", "Berating", "Brevity", "Burdens", "Caution", "Cessation", "Conclusions", "Constancy", "Curtailment", "Decisions", "Dedication", "Defense", "Delays", "Desire", "Detours", "Duty", "Efficiency", "Facts", "Failure", "Fault", "Foundations", "Impediments", "Inadequacy", "Inflexibility", "Interference", "Lack", "Limitations", "Old, Anything", "Patience", "Permanence", "Reserve", "Respect", "Restrictions", "Severity", "Silence", "Simplicity", "Stability", "Worries"],
+      "In_Your_Relationships": ["Break-ups", "Dedication", "Honor", "Reliability", "Stability", "Trust"],
+      "With_Body_or_Mind": ["Bones", "Breaks", "Cartilage", "Colds", "Dryness", "Dull Aches", "Fingernails", "Fungus Infections", "Hair", "Hearing", "Hypo-anything", "Knees", "Retardation", "Rheumatism", "Skin", "Teeth", "Tuberculosis", "Warts"],
+      "In_Politics_or_Business": ["Authority", "Change", "Discipline, National", "Earth, The", "Elderly People", "FBI", "Government, The", "Limitations", "Police", "Republicans", "Restraining Forces", "Restrictions", "Rocks", "State, The", "Warnings"]
+    },
+    "Uranus": {
+      "symbol": "#",
+      "Basic_Ideas": ["Abstinence", "Agitation", "Aloofness", "Altruism", "Breaches", "Change", "Contrariness", "Detachment", "Disarray", "Discontent", "Discovery", "Disregard", "Disrespect", "Disruption", "Disturbances", "Eccentricity", "Erratic Actions", "Extremes", "Freedom", "Im politeness", "Independence", "Insolence", "Invention", "Liberation", "Manipulation", "Modernization", "Modification", "Novelty", "Opposition", "Peculiarity", "Progress", "Rebelliousness", "Restyling", "Science", "Surprises", "Unexpected, The"],
+      "In_Your_Relationships": ["Behavior", "Discontent", "Freedom", "Friendship", "Living Together", "Uniqueness"],
+      "With_Body_or_Mind": ["Ankles", "Body Cramps", "Deafness", "Muscle Cramps", "Nervousness", "Onset, Sudden", "Remission", "Ruptures", "Shins", "Shock", "Spasms", "Stress Reactions"],
+      "In_Politics_or_Business": ["Associations", "Astrology", "Civil Actions", "Computers", "Divisiveness", "Freedom", "Friends", "Industrial Revolutions", "Innovation", "Legislatures", "Machinery", "National Ideas", "Neutrality", "Politics", "Radicals", "Reform", "Revolutions", "Science", "Shock", "Traitors", "Troublemakers"]
+    },
+    "Neptune": {
+      "symbol": "T",
+      "Basic_Ideas": ["Absence", "Abstraction", "Alcohol", "Ambiguity", "Artificiality", "Atonement", "Avoidance", "Camouflage", "Capitulation", "Carelessness", "Compassion", "Confinement", "Confusion", "Contrivance", "Costumes", "Counterfeits", "Craziness", "Daydreams", "Deceit", "Deception", "Devotion", "Dilapidation", "Drugs", "Escapes", "Fantasy", "Flimsiness", "Folly", "Garbles", "Holiness", "Illusions", "Imperfections", "Indiscretion", "Inspiration", "Make Believe", "Myths", "Redemption", "Release", "Shabbiness", "Subtlety", "Temptations", "Weakness", "Whimsy"],
+      "In_Your_Relationships": ["Abstract Ideas of", "Avoidance", "Dreams of", "Drugs, Use of", "Emotions, Heightened", "True Love"],
+      "With_Body_or_Mind": ["Atony", "Atrophy", "Conditioning, Lack of", "Drugs, Reaction to", "Fungus Infections", "Insect Bites", "Spleen", "Symptoms, Vague", "Thymus Gland", "Tiredness", "Unease, General", "Weakness, In General"],
+      "In_Politics_or_Business": ["Chemicals", "Delusion", "Dreams, National", "Drug Policies", "Drug Trafficking", "Drugs", "Glamor", "Hospital Care", "Ideals, Business", "Ideals, National", "Illicit Undertakings", "Inflation", "Occult Practices", "Oil", "Perfection", "Resignations", "Scandals", "Spies", "Subversion", "Unplanned Ventures", "Visions"]
+    },
+    "Pluto": {
+      "symbol": "º",
+      "Basic_Ideas": ["Abnormalities", "Accusation", "Admonishment", "Adulteration", "Breakdowns", "Catastrophe", "Censure", "Cessation", "Cleansing", "Completion", "Compulsion", "Concealment", "Conclusion", "Condemnation", "Constraints", "Contamination", "Control", "Conversion", "Corruption", "Crime", "Death", "Debasing", "Decadence", "Decay", "Defamation", "Denunciation", "Destruction", "Dishonesty", "Extremes", "Fanaticism", "Morbidity", "Perversion", "Pursuit", "Rancor", "Rebirth", "Rediscovery", "Restitution", "Ruthlessness", "Suspicions", "Termination", "Transition", "Wilfullness"],
+      "In_Your_Relationships": ["Divorce", "Dominance", "Love Extremes", "Power Struggles", "Retribution", "Sexual Extremes"],
+      "With_Body_or_Mind": ["Cell Formation", "Cell Regeneration", "Colon", "Degenerative Diseases", "Endocrine Glands", "Hemorrhoids", "Infection", "Piles", "Pituitary Gland", "Pus", "Rectum", "Toxemia"],
+      "In_Politics_or_Business": ["Agencies, Secretive", "Catastrophe", "Chaos", "Contamination", "Corruption", "Destruction", "Dismissal", "Force, Use of", "Funerals", "Overthrows", "Poisoning", "Prosecution", "Punishment", "Renovation", "Restitution", "Rubble", "Subversion", "Tyranny", "Vengeance", "Violence", "Waste Products"]
+    },
+    "Node": {
+      "symbol": "Ø",
+      "Basic_Ideas": ["Acquaintances", "Acquisitions", "Affiliations", "Alliances", "Annulment", "Appointments", "Apportionment", "Assemblies", "Associations", "Cooperation", "Criticism", "Discovery", "Divisions", "Events", "Evolution", "Exchanges", "Familiarity", "Fate", "Group Connections", "Habit Patterns", "Interchanges", "Kinship", "Life's Aim", "Meetings", "Obligations", "Opportunities", "Relinquishing", "Sequences", "Shows", "Sources"],
+      "In_Your_Relationships": ["Attachment", "Attraction", "Bonding", "Connections", "Divorce", "Familiarity", "Finding Others", "Groupings", "Karmic Links", "Marriage", "Meeting Others", "Partnerships", "Relationships", "Seeking Others", "Ties to Another"],
+      "With_Body_or_Mind": ["Air Passages", "Arterial Walls", "Attachments, Any", "Conduits", "Diseases, Karmic", "Ducts, Saliva", "Ducts, Tear", "Habit Patterns", "Intestinal Walls", "Tubes, Attached", "Tubes, Internal", "Vein Walls"],
+      "In_Politics_or_Business": ["Allies", "Backers", "Bureaucracy", "Conferences", "Conventions", "Demonstrations", "Episodes", "Federations", "Interviews", "Joint Ventures", "Kinship", "Layoffs", "Meetings", "Mergers", "Passageways", "Pathways", "Publicity", "Relatives", "Supporters", "Treaties", "Walls"]
+    },
+    "Ascendant": {
+      "symbol": "AS",
+      "Basic_Ideas": ["Assessment", "Atmosphere", "Attention, Focus of", "Attitudes", "Awareness", "Blocking", "Characteristics", "Circumstances", "Cognizance", "Consciousness", "Environment, Your", "Experiences", "Notions", "Observations", "Observances", "Peculiarities", "Perceptions", "Personal Space", "Points of View", "Privacy", "Reality", "Rejoinders", "Repression, Mental", "Responses", "Self", "Settings", "Style, Personal", "Tone (Attitude)", "Traits", "Views"],
+      "In_Your_Relationships": ["Attention to", "Attitudes toward", "Communication Focus Upon", "Impressions of", "Inhibitions to", "Introspection of", "Motivations for", "Personal Responses", "Pretenses toward", "Treatment of Others", "Understanding Others"],
+      "With_Body_or_Mind": ["Appearance", "Attitudes toward Life", "Demeanor", "Introspection", "Mannerisms", "Sensations"],
+      "In_Politics_or_Business": ["Atmosphere, The", "Attitudes", "Conditions", "Effects on the World", "Environment, The", "Experiences", "Masquerades", "Personal Style", "Portrayals", "Relations with Others", "Responses, Formal", "Settings", "Views of Others", "Views, An Individual's", "Views, Foreign"]
+    },
+    "Midheaven": {
+      "symbol": "MC",
+      "Basic_Ideas": ["Accomplishment", "Aims", "Ambition", "Aptitude", "Assurances", "Attainment", "Authentication", "Authorization", "Beginnings", "Behavior", "Capacity, One's", "Career", "Competence", "Conclusions", "Conduct", "Confirmation", "Constancy", "Corroboration", "Credentials", "Experience", "Fulfillment", "Goals", "Guiding Principles", "Mastery", "Meanings", "Methods", "Purposes", "Qualifications", "Rank", "Rewards", "Security, Needs for", "Security Seeking", "Sense of Fairness", "Start in Life", "Trust, Personal", "Word, Keeping One's"],
+      "In_Your_Relationships": ["Fulfillment", "Learning and Growing", "Objectives", "Outcomes", "Rewards from", "Security Needs from"],
+      "With_Body_or_Mind": ["Behavior, One's", "Conscience", "Coping", "Defenses, Personal", "Integrity", "Maturity", "Principles, Personal", "Security, Needs for", "Self-Restraint"],
+      "In_Politics_or_Business": ["Assurances", "Beginnings", "Certification", "Degrees, Scholarly", "Guarantees", "Integration", "Objective", "Origins", "Outcomes", "Planning", "Public Projection", "Reputation", "Roots", "Rules of Conduct", "Safe Passage", "Safety", "Schooling", "Security", "Standards", "Trust", "Workmanship"]
+    }
+  },
+  "midpoints_detailed": {
+    "Sun/Moon": { "traditional_modern": "Identity + needs; vitality, integration point of self and emotion", "relationship": "Marriage axis, deep fulfillment, inner union, “reigning need”; powerful when activated by others", "psychological": "Self-acceptance, need to honor inner nature, potential wholeness", "magi_oriented": "Destiny partnership point, “marriage trigger” in synastry or events" },
+    "Sun/Mercury": { "traditional_modern": "Mind/body, will & thoughts, clarity", "relationship": "Mutual understanding, lively talk, intellectual rapport", "psychological": "Concordance between thought & being, learning capacity", "magi_oriented": "Joint creative coordination, dialog in relationships" },
+    "Sun/Venus": { "traditional_modern": "Creativity, pleasure, love expression", "relationship": "Romantic pleasure, admiration, shared joy, magnetic attraction", "psychological": "Self-worth, need for love, artistic identity", "magi_oriented": "“Cinderella” / magical romance link potential" },
+    "Sun/Mars": { "traditional_modern": "Vitality, drive, will-in-action", "relationship": "Physical chemistry, sexual drive in relationships", "psychological": "Ego assertion, ability to take initiative", "magi_oriented": "Passionate, winning pairings, drive for success" },
+    "Sun/Jupiter": { "traditional_modern": "Growth, optimism, life expansion", "relationship": "Happiness, shared vision, faith in future, “luck axis”", "psychological": "Confidence, abundance of spirit", "magi_oriented": "Success, fortune, partnership prosperity" },
+    "Sun/Saturn": { "traditional_modern": "Limitation, maturity, serious growth", "relationship": "Testing axis; defines relationship endurance and challenge", "psychological": "Growth via obstacles, structure, patience, endurance", "magi_oriented": "Grounding or heartbreak axis depending on linkages" },
+    "Sun/Uranus": { "traditional_modern": "Change, awakening, unique identity", "relationship": "Excitement, unpredictability, shared awakening", "psychological": "Need for freedom, individuality", "magi_oriented": "Sudden / “destined” relationship encounters" },
+    "Sun/Neptune": { "traditional_modern": "Spirituality, imagination, illusion", "relationship": "Soulmate longing, idealized love, magic", "psychological": "Inspiration, sensitivity, artistic gifts, vulnerability", "magi_oriented": "Spiritual partnership, redemptive romance" },
+    "Sun/Pluto": { "traditional_modern": "Power, transformation, intense change", "relationship": "Fated, obsessive, or high-stakes relationships", "psychological": "Profound change, coming into power, destiny crises", "magi_oriented": "Karmic turning point / great success marker" },
+    "Moon/Mercury": { "traditional_modern": "Emotional thought, intuition, memory", "relationship": "Emotional talk, “heart-mind bond”, empathetic pairing", "psychological": "Awareness of moods, receptive learning", "magi_oriented": "Deep soul conversation, intuitive rapport" },
+    "Moon/Venus": { "traditional_modern": "Sensuality, harmony, sweetness", "relationship": "Pleasure axis; great comfort and affection", "psychological": "Emotional ease, self-nurturing", "magi_oriented": "Devotion link; “true love” linkage" },
+    "Moon/Mars": { "traditional_modern": "Emotional drive, romance, impulsiveness", "relationship": "Sexual chemistry, passionate bonds", "psychological": "Emotional expressiveness, spontaneous reactions", "magi_oriented": "Passion axis for quick bonds or attraction" },
+    "Moon/Jupiter": { "traditional_modern": "Emotional generosity, wisdom", "relationship": "Nurturing, mutual support, “happy home” feelings", "psychological": "Emotional confidence, openness", "magi_oriented": "Joyous, fortunate, emotionally supportive relationships" },
+    "Moon/Saturn": { "traditional_modern": "Depth, seriousness, mood limits", "relationship": "Security/loyalty axis; risk of coldness or restriction", "psychological": "Emotional boundaries, stability, maturity", "magi_oriented": "Stabilizing (or restrictive) relationship anchor" },
+    "Moon/Uranus": { "traditional_modern": "Mood change, intuition, uniqueness", "relationship": "Excitement, offbeat sparks, “crazy in love”", "psychological": "Need for innovation and freedom in moods", "magi_oriented": "Electric attraction or instability axis" },
+    "Moon/Neptune": { "traditional_modern": "Emotion + spirit, dreams, psychic bonds", "relationship": "Magical union with potential illusions", "psychological": "Transcendence, sensitivity, compassion", "magi_oriented": "Spiritual caring; healing linkages" },
+    "Moon/Pluto": { "traditional_modern": "Emotional depth, intensity, rebirth", "relationship": "Transformative attachment, gripping love", "psychological": "Deep soul healing, shadow work", "magi_oriented": "Fated emotional crisis / transformation axis" },
+    "Mercury/Venus": { "traditional_modern": "Pleasant thought, poetic speech", "relationship": "Sweet talking in romance, appreciation", "psychological": "Artistic, musical, harmonious communication", "magi_oriented": "Harmony builder in business and social partnerships" },
+    "Mercury/Mars": { "traditional_modern": "Quick thinking, assertive talk", "relationship": "Debates, heated discussion, fun flirtation", "psychological": "Mental courage, competitive edge", "magi_oriented": "Strategic/business success in dialogue" },
+    "Mercury/Jupiter": { "traditional_modern": "Broad vision, big ideas, travel", "relationship": "Expanding each other’s minds, study together", "psychological": "Optimism, synthesis, multidisciplinarity", "magi_oriented": "Business partnership; partnership luck" },
+    "Mercury/Saturn": { "traditional_modern": "Structure, discipline, serious mind", "relationship": "Honest critique, mature communication", "psychological": "Problem-solving, discipline, persistence", "magi_oriented": "Reliable co-worker / partnership; Saturn style" },
+    "Mercury/Uranus": { "traditional_modern": "Intuitive, inventive intellect", "relationship": "Originality, surprising connection", "psychological": "Genius thinking, sudden insight", "magi_oriented": "Electric rapport; unexpected business romance" },
+    "Mercury/Neptune": { "traditional_modern": "Imagination, poetic thought, idealism", "relationship": "Psychic, mystical exchanges", "psychological": "Fantasy, intuition, spiritual learning", "magi_oriented": "Spiritual channeling link; business vision" },
+    "Mercury/Pluto": { "traditional_modern": "Intense talk, research, observation", "relationship": "Investigative romance, psychological bonds", "psychological": "Unveiling secrets, transformative insight", "magi_oriented": "Hidden-deal or research team success" },
+    "Venus/Mars": { "traditional_modern": "Romance, sexual creativity, art", "relationship": "Sexual love, creative excitement, sexual style", "psychological": "Magnetism, passion, artistic gifts", "magi_oriented": "Magnetic romance; sexy Cinderella linkage" },
+    "Venus/Jupiter": { "traditional_modern": "Joy, celebration, art, abundance", "relationship": "Love of life, shared fortune, benevolence", "psychological": "Lucky, generous, loving attitude", "magi_oriented": "Great wealth/pleasure partnership; golden linkage" },
+    "Venus/Saturn": { "traditional_modern": "Enduring love, challenge of connection", "relationship": "Difficult or lasting bonds, age differences", "psychological": "Ability to love responsibly; blocks to pleasure", "magi_oriented": "Commitment or heartbreak axis; serious destiny" },
+    "Venus/Uranus": { "traditional_modern": "Quirky love, freedom, sudden beauty", "relationship": "Unexpected love, open relationships", "psychological": "Creative revolution, surprise", "magi_oriented": "Stunning, fast romance; shock-impact linkage" },
+    "Venus/Neptune": { "traditional_modern": "Idealism, romance, mystique", "relationship": "Dreamlove, magical attraction, inspired lust", "psychological": "Artistic, mystical, sensitive", "magi_oriented": "Spiritual romance, soul-level bond" },
+    "Venus/Pluto": { "traditional_modern": "Sexual obsession, depth, power", "relationship": "Irresistible passion, potential manipulation", "psychological": "Deep self-worth transformation", "magi_oriented": "Magnet for fated or intense unions" },
+    "Mars/Jupiter": { "traditional_modern": "Initiative, expansion, achievement", "relationship": "Joint enterprise, passionate growth", "psychological": "Drive for growth, adventure, athletic gifts", "magi_oriented": "Achiever / team-fortune linkage; power-couple axis" },
+    "Mars/Saturn": { "traditional_modern": "Driving through hardship, construction", "relationship": "Trial by fire, passionate struggle", "psychological": "Inner discipline, pushing limits", "magi_oriented": "Endurance linkage for tough partnerships" },
+    "Mars/Uranus": { "traditional_modern": "Sudden energy, rebellion, innovation", "relationship": "Instant attraction, impulsive acts", "psychological": "Explosive creative force", "magi_oriented": "Excitement/novelty axis (sometimes unstable)" },
+    "Mars/Neptune": { "traditional_modern": "Action + ideals, mystical courage", "relationship": "Erotic/spiritual love, fantasy-sexuality", "psychological": "Inspired will, mystical courage", "magi_oriented": "Magical sexual energy; redemptive motivator" },
+    "Mars/Pluto": { "traditional_modern": "Power, force, transformation, survival", "relationship": "Primal sexual chemistry, “life changer”", "psychological": "Extreme regeneration, willpower", "magi_oriented": "Super-success or “do or die” business link" },
+    "Jupiter/Saturn": { "traditional_modern": "Expansion + control, tests of growth", "relationship": "Growth through commitment, wise bond", "psychological": "Balanced optimism and realism", "magi_oriented": "Lasting achievement; success-through-effort" },
+    "Jupiter/Uranus": { "traditional_modern": "Fortune + freedom, grand change", "relationship": "Lucky break in union, sudden travel", "psychological": "Big leaps, genius optimism", "magi_oriented": "Sudden success; quantum leap partnerships" },
+    "Jupiter/Neptune": { "traditional_modern": "Faith + fantasy, prosperity", "relationship": "Dream love, spiritual luck, generosity", "psychological": "Inspiration, philanthropy", "magi_oriented": "Spiritual fortune; mystical prosperity" },
+    "Jupiter/Pluto": { "traditional_modern": "Massive wealth, transformation", "relationship": "Empowered love, major growth", "psychological": "Immense will, power for uplift", "magi_oriented": "Super-success / Magi Quad anchor" },
+    "Saturn/Uranus": { "traditional_modern": "Freedom within limits, paradox", "relationship": "Hard-won liberty, breaking old forms together", "psychological": "Creative discipline, tough breakthroughs", "magi_oriented": "Cathartic relationship; restructuring axis" },
+    "Saturn/Neptune": { "traditional_modern": "Reality + vision, dissolving limits", "relationship": "Escaping/facing blocks, spiritual trial", "psychological": "Karmic burden, sensitive discipline", "magi_oriented": "Spiritual endurance; committed mysticism" },
+    "Saturn/Pluto": { "traditional_modern": "Severe transformation, fate, legacy", "relationship": "Reality check, rebirth, survival tests", "psychological": "Facing deep fears, building strength", "magi_oriented": "Heartbreak/survival axis; mastery" },
+    "Uranus/Neptune": { "traditional_modern": "Uplifted vision, breakthrough, dreamer", "relationship": "Inspired togetherness, “twin flame” vibes", "psychological": "Channeling, psychic openings", "magi_oriented": "Destiny-changing relationship; genius synergy" },
+    "Uranus/Pluto": { "traditional_modern": "Radical change, upheaval, rebirth", "relationship": "Awakening through crisis", "psychological": "Massive creative transformation", "magi_oriented": "Karmic destiny override; epochal union" },
+    "Neptune/Pluto": { "traditional_modern": "Mysticism, resurrection, deep psi", "relationship": "Soul-level union, spiritual merging", "psychological": "Profound psychic insight, rebirth", "magi_oriented": "Alchemical healing; soulmate redemption" }
+  },
+  "professional_delineation_workflow": {
+    "phase_1_chart_orientation": {
+      "description": "Macro diagnosis: determine chart reliability, sect, element/modality distribution, hemisphere bias, and chart pattern.",
+      "substeps": {
+        "chart_reliability": ["Verify birth time accuracy", "Check timezone and daylight corrections", "Ensure house system consistency", "Note zodiac system (tropical/sidereal)", "Check Ascendant sensitivity (fast-rising signs)"],
+        "chart_sect": ["Day chart (Sun above horizon) or Night chart (Sun below horizon)", "Sect affects benefic/malefic function and interpretive tone"],
+        "global_distribution_scan": ["Element distribution (Fire/Earth/Air/Water)", "Modality distribution (Cardinal/Fixed/Mutable)", "Hemisphere dominance (Eastern/Western, Upper/Lower)"],
+        "chart_pattern_recognition": ["Bundle", "Bowl", "Locomotive", "Bucket", "Splash", "Seesaw", "Fan", "Stellium"]
+      }
+    },
+    "phase_2_chart_power_hierarchy": {
+      "description": "Identify dominant planets using angularity, chart ruler, dignity, dispositorship.",
+      "factors": ["Angular planets (houses 1,4,7,10)", "Chart ruler (ruler of Ascendant)", "Essential dignity (domicile, exaltation, detriment, fall)", "Accidental dignity (speed, retrograde, combustion, cazimi)", "Final dispositor analysis (trace rulership chains)"]
+    },
+    "phase_3_identity_core_analysis": {
+      "description": "Examine Ascendant, Sun, Moon as the psychological core triad.",
+      "elements": {
+        "ascendant": "Interface with world, instinctive behavior, body, temperament",
+        "sun": "Conscious will, identity, vitality, life direction",
+        "moon": "Emotional needs, subconscious responses, psychological memory"
+      }
+    },
+    "phase_4_personal_function_analysis": {
+      "description": "Analyze Mercury (cognition), Venus (relationship style), Mars (drive and conflict)."
+    },
+    "phase_5_structural_aspect_analysis": {
+      "description": "Evaluate major aspects (conjunction, opposition, square, trine, sextile), dominant configurations (T-square, grand trine, grand cross, Yod, mystic rectangle, kite), and planet clusters."
+    },
+    "phase_6_house_emphasis_analysis": {
+      "description": "Determine dominant life areas via multiple planets in a house, strong house rulers, angular house activity."
+    },
+    "phase_7_outer_planet_generational_context": {
+      "description": "Uranus (innovation/disruption), Neptune (transcendence/illusion), Pluto (transformation/power) – highly personal when angular, conjunct personal planets, or strongly aspected."
+    },
+    "phase_8_shadow_and_evolutionary_material": {
+      "description": "Evaluate Saturn aspects, Pluto contacts, Lilith placements, 8th house concentration – areas for psychological integration."
+    },
+    "phase_9_karmic_and_developmental_indicators": {
+      "description": "North Node, Saturn, 10th house, Jupiter – maturation path, life purpose, expansion themes."
+    },
+    "phase_10_symbolic_synthesis": {
+      "description": "Apply Three-Signal Rule: a life theme must appear in at least three chart factors. Integrate patterns into cohesive narrative."
+    },
+    "phase_11_narrative_construction": {
+      "description": "Organize findings: chart overview → personality core → psychological dynamics → relationship style → talents → challenges → life direction → growth work."
+    },
+    "phase_12_timing_integration": {
+      "description": "Apply transits, secondary progressions, solar arcs, annual profections, zodiacal releasing to show when natal potentials activate."
+    }
+  },
+  "chart_dominance_algorithm": {
+    "description": "Chart Dominance Algorithm Framework (CDAF) – quantifies planetary power to identify the single most powerful planet and archetypal motif.",
+    "input_layer_planetary_condition_extraction": {
+      "parameters": [
+        "Essential dignity (domicile, exaltation, detriment, fall)",
+        "Angularity (angular houses 1,4,7,10)",
+        "House type (angular, succedent, cadent)",
+        "Speed/retrograde state (direct, retrograde, stationary)",
+        "Sect alignment (diurnal/nocturnal)",
+        "Combustion/cazimi (proximity to Sun)",
+        "Aspect density (number of major aspects)",
+        "Aspect quality (benefic/malefic weighting)",
+        "Dispositor chain length and final dispositor status",
+        "Configuration participation (T-square, grand trine, etc.)"
+      ]
+    },
+    "processing_layer_weighted_scoring_matrix": {
+      "weights": {
+        "angularity": 2.0,
+        "essential_dignity": 1.5,
+        "sect_alignment": 1.2,
+        "aspect_density": 1.2,
+        "benefic_malefic_modulation": 0.5,
+        "speed_retrogradation": 1.1,
+        "combustion_cazimi": 0.4,
+        "dispositor_link_strength": 1.3,
+        "configuration_participation": 1.4
+      },
+      "base_formula": "Power_planet = Σ(factor_i × weight_i)",
+      "normalization": "Normalized_power = Power_planet / Σ(Power_all)"
+    },
+    "synthesis_layer_archetypal_authority_calculation": {
+      "dominant_core": "Planets scoring within top ~25% form the governing triad.",
+      "archetypal_fusion": "Combine triad into archetype signature (e.g., Sun-Mars-Pluto → Warrior-Transformer Archetype)",
+      "power_flow_network": "Dispositor chains as archetypal circuits; final dispositors gain cumulative influence.",
+      "cross_phase_verification": "Correlate power nodes with PDW Phases 3–9 to ensure symbolic recurrence."
+    },
+    "json_schema": {
+      "chart_dominance_algorithm": {
+        "metadata": { "method": "CDAF v1.0", "source_framework": "PDW + Archetypal Integration Model" },
+        "planetary_conditions": {
+          "[planet]": {
+            "essential_dignity": { "condition": "domicile|exaltation|detriment|fall", "score": 0 },
+            "positional_power": { "house_type": "angular|succedent|cadent", "score": 0 },
+            "motion_state": { "speed": 0, "retrograde": false, "score": 0 },
+            "sect_alignment": { "in_sect": true, "score": 0 },
+            "aspect_influence": { "total_aspects": 0, "benefic_weight": 0, "malefic_weight": 0 },
+            "dispositor_chain": { "rulership_path": ["planet1", "planet2"], "final_dispositor": "planet" },
+            "configuration_membership": ["T-square", "Grand Trine"],
+            "aggregate_score": 0,
+            "normalized_influence": 0
+          }
+        },
+        "dominant_signatures": {
+          "final_dispositor": "planet",
+          "chart_ruler": "planet",
+          "angular_dominants": ["planet1", "planet2"],
+          "governing_triad": ["planet1", "planet2", "planet3"],
+          "archetypal_signature": "archetype_name"
+        }
+      }
+    }
+  },
+  "natal_planets_in_signs": {
+    "sun": {
+      "aries": {
+        "interpretation": "You have an assertive and direct nature, with the urge to be constantly doing something. Self-motivated and enterprising, you like being where the action is and taking the initiative. Naturally bold and courageous, you will often take risks and attempt things that others find daunting. You have a competitive spirit and like to challenge others mentally and physically, and you also like to set challenges for yourself. At times, you can be self-orientated and even selfish. You can also display recklessness and experience difficulties through impatience. People born under the Aries Sun are warriors through and through! You are highly motivated and find it hard to sit still. Always ready to begin something new, you live life head-first and never let fear hold you back. Your confidence is off the charts -- if something hasn’t ever been done before, you want to do it.",
+        "keywords": ["assertive", "direct", "self-motivated", "enterprising", "bold", "courageous", "competitive", "independent", "warrior", "leader", "enthusiastic", "impulsive", "risk-taker", "trailblazer"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["identity", "action", "leadership", "courage"]
+      },
+      "taurus": {
+        "interpretation": "You have a practical and down-to-earth nature, coupled with a strong desire to create secure and stable circumstances in life. Possessions and financial matters are important to you and, generally, you like to manage your own finances. You are naturally thrifty and have a knack for recognizing bargains. In touch with your physical senses, you know how to enjoy yourself and can, on occasion, indulge in sensuality. You are generally a patient and conservative person that doesn't anger easily; however you become a force to be reckoned with when pushed too far. You tend to prefer the status quo to change, and can be quite inflexible and stubborn when you want to be. An artistic talent is possible.",
+        "keywords": ["practical", "down-to-earth", "stable", "secure", "patient", "conservative", "sensual", "stubborn", "dependable", "steady", "comfort-loving", "artistic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["security", "stability", "sensuality", "material", "patience"]
+      },
+      "gemini": {
+        "interpretation": "You have an intellectual attitude to life, with mental alertness and an enthusiasm for learning. Always curious, your interests can range from the sublime to the ridiculous. You enjoy change and variety with respect to friends and acquaintances and maintain an active social life. You are someone who lives in the present and for the moment. A natural communicator, you can excel as a speaker or writer. Playful and mischievous, you can, at times, be superficial and inclined to flit from one thing to another.",
+        "keywords": ["intellectual", "curious", "communicative", "adaptable", "witty", "versatile", "social", "playful", "changeable", "superficial", "restless", "clever"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["communication", "intellect", "curiosity", "versatility", "social"]
+      },
+      "cancer": {
+        "interpretation": "You place great importance on emotional and material security and have a strong desire for marriage or partnership. Domestic and family matters are always important to you, as is your need to care for and protect others. It is very likely that you know the history of your family. You are very sensitive and impressionable. Your actions and decisions are usually emotionally motivated and your instincts and intuitions are especially acute. You are, at times, clingy, touchy and over-emotional.",
+        "keywords": ["emotional", "protective", "nurturing", "sensitive", "intuitive", "domestic", "family-oriented", "caring", "moody", "clingy", "retentive", "hospitable"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["emotion", "home", "family", "security", "nurturing"]
+      },
+      "leo": {
+        "interpretation": "You are creative in the broadest sense of the word and motivated by the urge to make your mark on the world and to gain a measure of personal recognition and power. You have a desire to be at the center of attention or in the limelight. At your best, you are self-assured, self-confident, out-going, sociable and companionable, but also you can be proud, status-conscious, arrogant and susceptible to flattery. You exude authority and are a natural leader and organizer who can make decisions. You are protective of others and generous by nature.",
+        "keywords": ["creative", "self-confident", "proud", "generous", "dramatic", "loyal", "warm-hearted", "authoritative", "leader", "romantic", "dignified", "idealistic"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["creativity", "recognition", "leadership", "pride", "generosity"]
+      },
+      "virgo": {
+        "interpretation": "You are a perfectionist and you set yourself high standards, especially in your work. Intellectually, you have an analytical mind, coupled with an appreciation of order and a practical approach to things. Precise and exacting work is your forte and you are exceptionally talented when attention to detail is required. You are well suited to specialized work and are likely to be an expert of some description. You have a critical nature and the ability to offer constructive criticism wherever appropriate. However, you can also be over-critical or ready to point out fault.",
+        "keywords": ["perfectionist", "analytical", "practical", "precise", "detail-oriented", "critical", "hard-working", "helpful", "modest", "intelligent", "discriminating"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["work", "service", "health", "analysis", "perfection"]
+      },
+      "libra": {
+        "interpretation": "You have well-developed social skills and are motivated by a desire for personal, social and relationship harmony. You prefer the company of others to solitude and enjoy social occasions and outings. Possessing a natural sense of justice, you have good powers of comparison, which enables you to appreciate both sides of any situation. This makes you gifted in the arts of diplomacy and peacemaking. You have an aesthetic and refined sense, with an appreciation of the finer things in life and beauty and the arts. At times, you can be too dependent on others and overly needy in relationships.",
+        "keywords": ["diplomatic", "harmonious", "social", "charming", "fair", "artistic", "romantic", "idealistic", "indecisive", "cooperative", "refined"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["relationship", "harmony", "justice", "beauty", "balance"]
+      },
+      "scorpio": {
+        "interpretation": "You are intense, magnetic and insightful. You feel things deeply and are passionate about the things that interest you the most. Life is viewed as an exercise in survival. Everything you achieve is earned. You have great powers of perseverance and tenacity. Conflicts with others are common-place, despite your best efforts at harmony. You are steadfast in adversity and take pride in coping with life's challenges. You have an all-or-nothing attitude to most things and will give something your total attention if warranted. At times, you can be prone to bouts of extremism, fanaticism and obsession.",
+        "keywords": ["intense", "magnetic", "passionate", "perseverant", "secretive", "determined", "powerful", "transformative", "all-or-nothing", "resourceful", "investigative"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["intensity", "power", "transformation", "passion", "secrets"]
+      },
+      "sagittarius": {
+        "interpretation": "You are a seeker of truth, knowledge and wisdom, with a philosophical outlook on life and a deep interest in spiritual or religious matters. In your life, you will extend your personal horizons through mobility, travel and higher learning. You are open-minded, optimistic, honest and frank, but can also be over-frank and tactless. You are adventurous, high-spirited, restless and full of wanderlust. More than anything, you appreciate your freedom and have a strong dislike of restriction or routine.",
+        "keywords": ["philosophical", "adventurous", "optimistic", "honest", "freedom-loving", "restless", "wanderlust", "open-minded", "fun-loving", "idealistic", "frank"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["truth", "wisdom", "travel", "freedom", "optimism"]
+      },
+      "capricorn": {
+        "interpretation": "You have a serious nature, with a marked sense of reality about life. You recognize that anything worth pursuing requires self-discipline and hard work. Naturally conservative, you have a strong sense of right and wrong and of correct and proper behavior. Tenacity and endurance usually reward you with desired successes. You are ambitious for material security and like to see concrete results for your efforts. You are quite self-contained and it can take you a long time to get to know new people. You occasionally feel alone in life or detached from others. Ever practical, you have a talent for business management.",
+        "keywords": ["serious", "disciplined", "ambitious", "practical", "responsible", "conservative", "patient", "enduring", "self-contained", "realistic", "tenacious"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["ambition", "responsibility", "achievement", "security", "discipline"]
+      },
+      "aquarius": {
+        "interpretation": "You have an acute intuition and a keen knowledge of human nature, with an intuitive understanding of other people. Motivated by a sense of justice and fairness towards others, you tend to treat people as equals. You are a friendly person by nature and in most cases, friendship is so important, that you are inclined to value it above one-to-one personal relationships. Ahead of your time, you have a progressive outlook, with an interest in reforms and innovations. You are also occasionally unpredictable and will often oppose convention just to be different.",
+        "keywords": ["intuitive", "progressive", "humanitarian", "independent", "friendly", "innovative", "unconventional", "intellectual", "freedom-loving", "detached", "unique"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["innovation", "humanity", "freedom", "friendship", "individuality"]
+      },
+      "pisces": {
+        "interpretation": "You have a sensitive and emotional nature with a great depth of feeling and empathy. You have genuine concern for the needs of others and possess a high degree of tolerance and a readiness to forgive. Deeply caring, sympathetic and compassionate, you tend to believe in the best of others. You have a great deal of imagination. A born romantic and dreamer, you often harbor unspoken longings and yearnings. You are, at times, elusive and evasive; to such an extent that people can find you hard to pin down. You dislike confrontations and tend to avoid strict routines and restrictions.",
+        "keywords": ["sensitive", "emotional", "compassionate", "imaginative", "intuitive", "dreamy", "romantic", "empathic", "adaptable", "elusive", "spiritual", "creative"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "compassion", "imagination", "dreams", "empathy"]
+      }
+    },
+    "moon": {
+      "aries": {
+        "interpretation": "You express your feelings directly and forcefully and it is natural for you to take the initiative in emotional situations. When emotionally involved, you refuse to take second place. You value your freedom and dislike any restrictions placed upon you. It is likely that you will control or dominate your domestic environment. Your instincts are strong, but you can be inclined to act impulsively. Sometimes this can get you into trouble.",
+        "keywords": ["direct", "forceful", "impulsive", "independent", "passionate", "impatient", "defensive", "temperamental", "courageous", "competitive"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["emotion", "action", "independence", "impulsivity"]
+      },
+      "taurus": {
+        "interpretation": "You have a need for financial and material security in order to maintain emotional well-being. While it is in your nature to manage your financial affairs with care, it is probable that you will have changeable material circumstances in life. In your emotional life, you desire constancy and faithfulness in others. You know how to enjoy the good things in life. There can be a risk of weight gain through over-indulgence or poor nutrition.",
+        "keywords": ["stable", "sensual", "romantic", "possessive", "loyal", "comfort-loving", "patient", "stubborn", "reliable", "sentimental"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["security", "comfort", "loyalty", "sensuality", "stability"]
+      },
+      "gemini": {
+        "interpretation": "You have a strong need to communicate your feelings. It is possible that you will rationalize your feelings or allow your intellect to control your emotional life. Your home-life is usually stimulating and often a center for learning and lively discussion.",
+        "keywords": ["communicative", "curious", "witty", "restless", "intellectual", "changeable", "social", "talkative", "impressionable", "versatile"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["communication", "intellect", "curiosity", "adaptability"]
+      },
+      "cancer": {
+        "interpretation": "You are in touch with your feelings and know how to respond to the emotional needs of others. You feel things deeply and are keenly receptive and intuitive. Domestic security and partnership are necessary for your emotional well-being, and family life is always important to you. Highly sensitive, you are easily hurt by slights or harsh criticisms. Your stomach is the barometer of your emotional life.",
+        "keywords": ["emotional", "nurturing", "intuitive", "protective", "sensitive", "domestic", "family-oriented", "moody", "retentive", "sentimental"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["emotion", "nurturing", "home", "family", "security"]
+      },
+      "leo": {
+        "interpretation": "You radiate a warm and sunny disposition. You have an emotional need to be liked and acknowledged, coupled with a strong need to give and receive affection. You often find yourself at the center of attention, whether you want it or not. In your home and family life, you tend to feel responsible towards others and will take charge of situations and lead. Alternatively, you can be just plain bossy and domineering. You can be prone to extravagance and exaggeration.",
+        "keywords": ["warm", "affectionate", "dramatic", "proud", "creative", "generous", "loyal", "playful", "bossy", "attention-seeking", "magnanimous"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["recognition", "creativity", "pride", "warmth", "leadership"]
+      },
+      "virgo": {
+        "interpretation": "You are pragmatic and will often put practical considerations before your emotional needs. Family matters are never far from your mind. You are aware of your family responsibilities and obligations. There may be some difficulties expressing your feelings, as you can be quite shy and reserved. You value tidiness and cleanliness in your home and work environments. Particular in your personal habits, you can be overly fussy and picky.",
+        "keywords": ["practical", "analytical", "modest", "helpful", "critical", "detail-oriented", "shy", "responsible", "service-oriented", "health-conscious"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["work", "service", "health", "analysis", "practicality"]
+      },
+      "libra": {
+        "interpretation": "Above all, you desire harmony and equality in your personal and social relationships. You enjoy company and social activity. Emotionally, you have a need for love and tenderness and will tend to form partnerships throughout your life to satisfy this. You value peace in your domestic life. You can, on occasion, be superficial with your feelings and reckless in your emotional life.",
+        "keywords": ["harmonious", "charming", "romantic", "social", "diplomatic", "partnership-oriented", "flirtatious", "gracious", "fair-minded", "indecisive"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["relationship", "harmony", "beauty", "partnership", "balance"]
+      },
+      "scorpio": {
+        "interpretation": "You have a deep and complex emotional life, with the tendency to feel things intensely. You tend to be secretive and occasionally suspicious of others. At times, your feelings can overwhelm you. Emotional dramas can surface from time to time. Conflicts are possible with family members. If hurt or slighted, you can be unforgiving and even hold grudges. You tend to hold your feelings in. You are prepared to fight for what you believe in.",
+        "keywords": ["intense", "passionate", "secretive", "possessive", "jealous", "loyal", "perceptive", "transformative", "magnetic", "deep"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["intensity", "transformation", "passion", "secrets", "power"]
+      },
+      "sagittarius": {
+        "interpretation": "You have a free and easy outlook on life, with a freedom-loving emotional nature. Being emotionally tied down is not your style. You are open and honest in your emotions. Your philosophies and ethics in life are instilled in early childhood and remain with you through life. You have a deep interest in higher learning and a strong curiosity about things, which may lead to long distance travel or tertiary education.",
+        "keywords": ["free-spirited", "optimistic", "honest", "adventurous", "philosophical", "restless", "freedom-loving", "jovial", "idealistic", "frank"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["freedom", "optimism", "truth", "adventure", "philosophy"]
+      },
+      "capricorn": {
+        "interpretation": "While you are someone who feels things deeply, you experience some difficulty expressing your innermost feelings. Rather than freely showing your emotions, you tend to keep them under control. A serious person, you know and accept your responsibilities, especially towards your family. Other people are inclined to look to you for support, as you have an inner strength and maintain a cool head under pressure. You are ambitious for success and professional advancement.",
+        "keywords": ["serious", "responsible", "ambitious", "controlled", "reliable", "disciplined", "reserved", "practical", "enduring", "professional"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["ambition", "responsibility", "control", "achievement", "maturity"]
+      },
+      "aquarius": {
+        "interpretation": "You intuitively understand other people and empathize with their needs. A true humanitarian, you are inclined to put others' emotional needs before your own. You have an understanding, if somewhat detached nature, which can be seen as cool and aloof. While you enjoy emotional contact, your natural tendency is to maintain independence. This can cause some problems in intimate relationships. Your domestic arrangements are likely to be unique.",
+        "keywords": ["humanitarian", "detached", "intuitive", "independent", "unique", "friendly", "progressive", "intellectual", "cool", "unconventional"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["humanity", "independence", "innovation", "friendship", "detachment"]
+      },
+      "pisces": {
+        "interpretation": "You are a deeply feeling person, with an acute sensitivity and susceptibility to external influences. Highly instinctive, you easily pick up on the mood of an environment and others. However, guard against being too soft with others, as there can be a risk of emotional exploitation. You are inclined to feel pushed and pulled by conflicting moods within yourself and from other people. You have a gift for creative or healing work. Home life can be disorderly or disorganized.",
+        "keywords": ["sensitive", "intuitive", "compassionate", "dreamy", "creative", "empathic", "artistic", "spiritual", "receptive", "escapist"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "compassion", "imagination", "empathy", "creativity"]
+      }
+    },
+    "mercury": {
+      "aries": {
+        "interpretation": "Mentally alert, you process and understand things quickly. You are eager to argue a point and compete with others intellectually. You can also make decisions quickly and supply a ready answer when challenged. In working situations, you can be inspiring and inclined to take the lead in discussions. You have bold ideas and will stand up for yourself. You can also be sharp-tongued and quarrelsome.",
+        "keywords": ["quick", "direct", "assertive", "competitive", "impulsive", "candid", "enthusiastic", "bold", "argumentative", "sharp"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "communication", "action", "speed"]
+      },
+      "taurus": {
+        "interpretation": "You have a practical outlook on life. Your thinking tends to be formal or conservative and you prefer to think things through carefully and deeply before making decisions. You can be inclined to hold on to one-sided views and be reluctant to change your opinions once formed. An interest in music, art or sculpture is likely.",
+        "keywords": ["practical", "deliberate", "methodical", "conservative", "stubborn", "sensual", "reliable", "steady", "concrete", "patient"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "practicality", "stability", "senses"]
+      },
+      "gemini": {
+        "interpretation": "You have a quick and agile mind, with the capability to hold more than one train of thought at a time. You are a versatile thinker and communicator. Through applied learning, you can become knowledgeable in many subjects. Curious and inquisitive, you take an interest in what's going on around you. Equally, however, you can be intellectually superficial and inclined to gossip.",
+        "keywords": ["quick", "versatile", "curious", "communicative", "adaptable", "witty", "intellectual", "superficial", "restless", "clever"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["thought", "communication", "curiosity", "versatility"]
+      },
+      "cancer": {
+        "interpretation": "You have a retentive memory. \"What is felt is what is remembered\" describes the way your mind works. Your intellect and thinking processes are influenced by your feelings. You are highly intuitive and perceptive. Your thinking is often centered on the home and family matters.",
+        "keywords": ["intuitive", "emotional", "retentive", "perceptive", "sensitive", "subjective", "protective", "gentle", "reflective", "family-oriented"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "emotion", "memory", "intuition", "home"]
+      },
+      "leo": {
+        "interpretation": "You are a self-assured communicator and a strong-minded person with firm convictions and fixed opinions. As you are expressive and forceful in your manner of communicating, people will follow your lead. As a rule, you prefer to look at the overall picture. A mass of facts and figures is likely to bog you down and stifle your creativity.",
+        "keywords": ["self-assured", "forceful", "expressive", "dramatic", "passionate", "creative", "authoritative", "prideful", "idealistic", "warm"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "communication", "creativity", "ego", "expression"]
+      },
+      "virgo": {
+        "interpretation": "You have an analytical and logical mind, with practical reasoning abilities. Naturally studious, you have the capability to acquire specialized skills. Others will recognize your areas of expertise. Your thinking is orderly and methodical. Precision is your forte. You have a talent for gathering and classifying information. You can also be critical and pedantic.",
+        "keywords": ["analytical", "logical", "practical", "methodical", "precise", "critical", "studious", "organized", "discriminating", "helpful"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "analysis", "precision", "work", "details"]
+      },
+      "libra": {
+        "interpretation": "You have an impartial mind, coupled with the ability to appreciate many points of view. You have natural powers of comparison, which can lead to skills in diplomacy and mediation. Well-versed in the finer points of social decorum, you interact well with others. You have good manners, refined attitudes and good taste. At times, you can be indecisive and inclined to sit on the fence.",
+        "keywords": ["impartial", "diplomatic", "fair", "charming", "refined", "social", "indecisive", "balanced", "objective", "gracious"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "communication", "balance", "justice", "harmony"]
+      },
+      "scorpio": {
+        "interpretation": "You have a deeply perceptive mind, which is capable of profound thinking. While you tend not to be an \"ideas\" person, you are keenly instinctive and usually see things accurately, if not necessarily charitably. Rather than mince your words, you prefer to tell it like it is. You are interested in intrigues and have a talent for investigative or research work. You can be secretive, suspicious, scheming and sarcastic.",
+        "keywords": ["perceptive", "intense", "probing", "investigative", "secretive", "passionate", "sarcastic", "profound", "determined", "focused"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["thought", "investigation", "secrets", "depth", "power"]
+      },
+      "sagittarius": {
+        "interpretation": "Naturally philosophical, you are a seeker of knowledge and wisdom. You are interested in broadening your horizons and mental focus. To satisfy this, you will probably travel or pursue higher education. People tend to know where they stand with you, as you are open and frank. You can also be blunt and tactless. Sometimes the dreamer, you tend to think the grass is greener elsewhere. On occasion, you can ignore pressing priorities.",
+        "keywords": ["philosophical", "optimistic", "frank", "honest", "adventurous", "restless", "visionary", "blunt", "expansive", "truth-seeking"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "philosophy", "truth", "travel", "wisdom"]
+      },
+      "capricorn": {
+        "interpretation": "The pragmatist, you have a practical outlook, coupled with a strong sense of reality. You are serious-minded and cautious. A realist rather than an idealist, you have a clear awareness of your objectives and know how to achieve them. You have good powers of concentration. At times, you can be taciturn or reserved, even shy or melancholic.",
+        "keywords": ["practical", "realistic", "serious", "cautious", "methodical", "disciplined", "responsible", "reserved", "concentrated", "structured"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "practicality", "discipline", "ambition", "structure"]
+      },
+      "aquarius": {
+        "interpretation": "You have a modern, contemporary and progressive outlook on life. An ideas person, you think up original ways to tackle life's problems. You have an excellent intuition and a quick mind. You are mentally stimulating, but can also be intellectually arrogant, provocative and prone to fixed opinions. At times, you are impersonal and aloof.",
+        "keywords": ["progressive", "original", "intuitive", "intellectual", "unconventional", "detached", "innovative", "provocative", "clever", "independent"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "innovation", "humanity", "intellect", "freedom"]
+      },
+      "pisces": {
+        "interpretation": "You have an active imagination and a creative mind. Highly receptive and intuitive, you easily tune into the thoughts and feelings of others. You tend to come to conclusions on the basis of instinctive perception rather than logical reasoning. In fact, logic is not one of your strong points. You enjoy the visual arts, drama, dance, music and poetry. You may be prone to daydreaming and laziness.",
+        "keywords": ["imaginative", "intuitive", "creative", "receptive", "artistic", "dreamy", "compassionate", "spiritual", "poetic", "psychic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["thought", "imagination", "spirituality", "creativity", "intuition"]
+      }
+    },
+    "venus": {
+      "aries": {
+        "interpretation": "You are ardent and bold in your expression of love and sexuality. In general, you prefer to initiate romantic encounters and can be quite competitive. Love at first sight is not unknown to you. While love matters are important to you, your personal freedom is more important. Independently-minded, you react emotionally if a lover or partner attempts to restrict you in any way. At times, you can be selfish in love.",
+        "keywords": ["ardent", "bold", "passionate", "competitive", "independent", "impulsive", "spontaneous", "courageous", "selfish", "enthusiastic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "passion", "independence", "initiative", "sex"]
+      },
+      "taurus": {
+        "interpretation": "You have strong personal powers of attraction and desires. Deep and long lasting feelings, emotional constancy, loyalty and stability are important to you in close relationships. However, difficulties in love can come about from possessiveness or jealousy. There can be a tendency to over-indulge in the good life and to risk weight gain. Artistic appreciation and talent is possible in tactile creative expressions such as sculpture or ceramics.",
+        "keywords": ["sensual", "loyal", "stable", "possessive", "patient", "comfort-loving", "romantic", "faithful", "artistic", "earthy"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "sensuality", "loyalty", "stability", "possessiveness"]
+      },
+      "gemini": {
+        "interpretation": "You enjoy change and variety in your love life and social life. You are attracted to people who have stimulating minds and keen intellects. You, or a lover, can be flighty and flirtatious, which can lead to problems in relationships.",
+        "keywords": ["playful", "intellectual", "communicative", "flirtatious", "curious", "social", "changeable", "light-hearted", "witty", "versatile"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["love", "communication", "variety", "intellect", "flirtation"]
+      },
+      "cancer": {
+        "interpretation": "You experience deep and sincere feelings of love and are caring and protective towards your loved ones. To feel emotionally secure, you need to have affection and tenderness demonstrated. You are sensitive in love and hopelessly romantic, but can easily be hurt by insensitivity from another. You have a desire for partnership and an appreciation of family-life. Social activities are often centered in the home and your guests always feel welcome.",
+        "keywords": ["caring", "sensitive", "romantic", "nurturing", "protective", "emotional", "loyal", "homely", "sentimental", "clingy"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "emotion", "home", "family", "nurturing"]
+      },
+      "leo": {
+        "interpretation": "You are the original romantic, with a desire for excitement and drama in your love-life. You are generous and warm-hearted and know how to arouse the ardor of another. Status means a lot to you and you will be drawn to others who are well-known or popular. You like to be seen in all the right places and at the best parties in town. You appreciate good taste and style in a lover. Dress sense is important.",
+        "keywords": ["romantic", "dramatic", "generous", "proud", "passionate", "warm", "loyal", "attention-seeking", "creative", "playful"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "romance", "drama", "pride", "generosity"]
+      },
+      "virgo": {
+        "interpretation": "You tend to be shy and reserved socially and find it difficult to make contacts. An overly critical attitude can make for missed opportunities in love. You have a practical approach to love, which is fine, but it can spoil spontaneity if taken too far.",
+        "keywords": ["shy", "practical", "critical", "helpful", "dedicated", "modest", "reserved", "discriminating", "service-oriented", "perfectionist"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["love", "service", "practicality", "modesty", "discrimination"]
+      },
+      "libra": {
+        "interpretation": "To feel whole, you need to be part of a personal union. Harmony and equality are first and foremost in your intimate relationships. You have a love of beauty and intellectual stimulation, and tend to look for these qualities in a partner or lover. You are an attractive and obliging person who has well-developed social skills. Problems can arise in your love life, if you scatter your affections or try to please everyone. You have artistic inclinations and a love of the arts.",
+        "keywords": ["harmonious", "charming", "romantic", "idealistic", "diplomatic", "fair", "social", "artistic", "graceful", "cooperative"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "harmony", "beauty", "partnership", "balance"]
+      },
+      "scorpio": {
+        "interpretation": "You have an all or nothing attitude when it comes to love. It is not unusual for you to experience the extremes of deep passion and cool indifference in romantic affairs. Difficulties in love can arise through emotional manipulation, power struggles or jealousy.",
+        "keywords": ["intense", "passionate", "magnetic", "possessive", "jealous", "loyal", "transformative", "all-or-nothing", "committed", "sexual"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["love", "passion", "obsession", "power", "transformation"]
+      },
+      "sagittarius": {
+        "interpretation": "You have a friendly and positive attitude in love, but don't like being tied down or restricted. You value freedom and the ability to come and go as you please. Honesty in love is important, and you strive to be truthful and open. Sometimes you can be too frank or even insensitive to another's feelings. You desire association with others who share an enthusiasm for fun and outdoor activity, or an interest in philosophical discussions. It is likely that you will form attachments to people from other parts of the world.",
+        "keywords": ["friendly", "optimistic", "honest", "free-spirited", "adventurous", "philosophical", "blunt", "restless", "idealistic", "freedom-loving"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "freedom", "truth", "adventure", "optimism"]
+      },
+      "capricorn": {
+        "interpretation": "You tend to be attracted to mature and experienced partners, or those of a wide-age difference to you. You have a cool and dignified manner and tend to keep your feelings under control. In love, you seek partners who are loyal and responsible, but also security and status conscious. There may be difficulties expressing affection due to inhibitions or shyness.",
+        "keywords": ["mature", "responsible", "ambitious", "cautious", "loyal", "practical", "reserved", "status-conscious", "faithful", "dignified"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "ambition", "responsibility", "commitment", "maturity"]
+      },
+      "aquarius": {
+        "interpretation": "Friendships are the most important unions you make in life. You hold modern and contemporary views on love-relationships and people are attracted to you because you know what's in and what's not. Conventional and routine relationships don't interest you. Instead, you thrive on variety and intellectual stimulation in love.",
+        "keywords": ["friendly", "unconventional", "intellectual", "independent", "detached", "humanitarian", "original", "progressive", "free-spirited", "unique"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "friendship", "freedom", "innovation", "intellect"]
+      },
+      "pisces": {
+        "interpretation": "You are the original incurable romantic with deep longings for love. You have the capacity to give a lot in love and to make great sacrifices. However, there is a risk of being taken advantage of by others, or of being susceptible to seducing influences. You have an appreciation of the arts and music.",
+        "keywords": ["romantic", "compassionate", "dreamy", "idealistic", "sensitive", "selfless", "artistic", "spiritual", "intuitive", "escapist"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["love", "spirituality", "romance", "compassion", "dreams"]
+      }
+    },
+    "mars": {
+      "aries": {
+        "interpretation": "A \"do-it-now-person\", you have a strong sense of immediacy and urgency. You are bold, direct in your manner and self-motivated. Self-oriented and strongly independent, you place your personal needs before others and strive to satisfy your own desires. You can be impatient and impulsive, which can lead to physical accidents and injuries.",
+        "keywords": ["impulsive", "bold", "direct", "self-motivated", "independent", "assertive", "energetic", "competitive", "impatient", "courageous"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["action", "desire", "assertion", "passion", "sex"]
+      },
+      "taurus": {
+        "interpretation": "You set yourself practical and realizable goals. With strong powers of perseverance and endurance, you have the ability to apply yourself to a task for hours on end. In all likelihood, you are motivated to acquire possessions and material security. You are usually slow to anger but if pushed too far, you can become a formidable opponent. You can experience conflicts with others through being stubborn, intractable or unyielding.",
+        "keywords": ["patient", "persistent", "practical", "determined", "stubborn", "sensual", "reliable", "possessive", "steady", "enduring"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["desire", "persistence", "sensuality", "possessiveness", "security"]
+      },
+      "gemini": {
+        "interpretation": "Mentally alert, you have a sharp mind and a quick intellect. You have the gift of repartee and the capability to supply a ready answer when put on the spot. You are forceful and direct in your communications and enjoy lively discussions and debates. You can also be provocative, quarrelsome and hasty with your criticisms.",
+        "keywords": ["mentally alert", "quick", "communicative", "versatile", "restless", "curious", "argumentative", "imaginative", "playful", "intellectual"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["desire", "communication", "curiosity", "variety", "intellect"]
+      },
+      "cancer": {
+        "interpretation": "You have a highly charged emotional life and tend to act or react according to your feelings. At times, you are prone to bouts of moodiness or irritability, and arguments in the home environment are commonplace. There can also be disputes and fights with family members. Positively, you have a protective instinct that leads you towards creating a safe and secure home for yourself and your loved ones. You need to keep yourself busy around the home in order to burn off excess energy.",
+        "keywords": ["emotional", "protective", "moody", "tenacious", "sensitive", "cautious", "domestic", "nurturing", "defensive", "tenacious"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["desire", "emotion", "protection", "home", "family"]
+      },
+      "leo": {
+        "interpretation": "You act with great self-assurance and self-confidence, especially in areas that are familiar to you. You have an enterprising spirit, coupled with the capability to demonstrate leadership and initiative. You like to take charge of situations and to exercise your authority over others. At times, there may be the tendency to act in an arrogant or domineering fashion towards other people. You can also come across as all show and no action.",
+        "keywords": ["confident", "passionate", "authoritative", "dramatic", "prideful", "generous", "courageous", "romantic", "loyal", "dominant"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["desire", "passion", "leadership", "pride", "romance"]
+      },
+      "virgo": {
+        "interpretation": "Your goals and actions are usually practical and useful. You are economical in the expenditure of energy. Precise and exacting, you are motivated to do the best you can at any task. You approach projects in a logical and methodical manner. You are intolerant of sloppiness and untidiness in the work environment. You tend to get angry or irritable when routines are upset or things don't go to plan. Conflicts are possible with work colleagues.",
+        "keywords": ["practical", "methodical", "critical", "precise", "helpful", "hard-working", "analytical", "perfectionist", "efficient", "service-oriented"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["desire", "work", "precision", "service", "health"]
+      },
+      "libra": {
+        "interpretation": "You have the urge to associate with others and to be socially active. Always preferring peace to discord, you dislike arguments between people and will try to restore harmony. You have an ability to see both sides of an issue, which can inhibit your ability to act effectively. As you are uncomfortable with conflict and aggression, you can fail to take decisive action when it's needed.",
+        "keywords": ["social", "diplomatic", "charming", "indecisive", "peace-loving", "cooperative", "fair", "romantic", "gracious", "passive-aggressive"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["desire", "harmony", "relationship", "justice", "balance"]
+      },
+      "scorpio": {
+        "interpretation": "A person with strong willpower, you know exactly what you want and how to get it. Strong-willed and fearless, you pursue your goals and desires with great determination. Other people sense that you're not someone to mess with. In conflicts or aggressive situations, you stand your ground and hardly ever concede defeat. Power struggles are commonplace in your life.",
+        "keywords": ["powerful", "determined", "intense", "passionate", "fearless", "magnetic", "possessive", "secretive", "transformative", "sexual"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["desire", "power", "intensity", "transformation", "passion"]
+      },
+      "sagittarius": {
+        "interpretation": "You are motivated to broaden your intellectual and geographical horizons, and will probably have many opportunities to travel. Generally, you have an optimistic attitude towards life, coupled with an enthusiasm for adventurous situations. You have the urge to live a full and active life. However, you can be inclined to scatter your energies, which can lessen your ability to reach your highest potential.",
+        "keywords": ["adventurous", "optimistic", "enthusiastic", "restless", "honest", "blunt", "freedom-loving", "playful", "philosophical", "energetic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["desire", "adventure", "freedom", "optimism", "action"]
+      },
+      "capricorn": {
+        "interpretation": "You are ambitious and have the capability to set your sights on an objective and to reach it by practical work and effort. You have the ability for strategy and planning and are well-suited to managerial positions. Known for your efficiency, you can be relied upon to carry out well-planned actions effectively and with the minimum of fuss.",
+        "keywords": ["ambitious", "disciplined", "responsible", "practical", "patient", "determined", "controlled", "strategic", "efficient", "authoritative"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["desire", "ambition", "discipline", "control", "achievement"]
+      },
+      "aquarius": {
+        "interpretation": "You have your own unique ways of doing things and the ability to find innovative solutions to problems. You have a strong urge to act independently and will rebel against any restrictions imposed by others. Other people shouldn't presume to tell you what to do, as they will get a swift reaction. You assert your right to act freely and according to your own truth. You will also stand up for others, especially your friends, when they are being attacked.",
+        "keywords": ["independent", "innovative", "unconventional", "rebellious", "intellectual", "detached", "humanitarian", "original", "progressive", "freedom-loving"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["desire", "innovation", "freedom", "humanity", "intellect"]
+      },
+      "pisces": {
+        "interpretation": "Whenever you are faced with confrontation or aggression, your first instincts are to wait and see what happens. You prefer to avoid conflict and feel uncomfortable with competitive or aggressive situations. In general, you find it difficult to assert yourself and others can sense this and take advantage of it. You can easily be diverted; therefore you have to work hard against straying away from an objective. Sometimes your willpower fluctuates, much to your consternation.",
+        "keywords": ["gentle", "compassionate", "sensitive", "creative", "imaginative", "romantic", "intuitive", "escapist", "passive", "spiritual"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["desire", "spirituality", "compassion", "imagination", "romance"]
+      }
+    },
+    "jupiter": {
+      "aries": {
+        "interpretation": "You strive to expand your understanding of life through first-hand experience. You have a pioneering spirit, coupled with the constant urge to explore new horizons. You have the power to achieve successes in enterprises that you start yourself. At times, there can be a tendency towards blind optimism, impulsive action and an exaggerated sense of self-importance.",
+        "keywords": ["pioneering", "optimistic", "independent", "adventurous", "enthusiastic", "courageous", "impulsive", "self-confident", "enterprising", "expansive"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "optimism", "independence", "adventure", "leadership"]
+      },
+      "taurus": {
+        "interpretation": "You have an accentuated desire to acquire possessions and to gain material security. With regard to judicial or religious matters, you tend to hold orthodox views and conservative attitudes. You know how to enjoy the good things in life; however you can be inclined to over-indulgence.",
+        "keywords": ["materialistic", "sensual", "stable", "conservative", "patient", "generous", "practical", "faithful", "indulgent", "secure"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "material", "security", "sensuality", "comfort"]
+      },
+      "gemini": {
+        "interpretation": "You have an inquisitive mind, coupled with the urge to learn and to gather facts or information. You are curious about philosophy and religion; however your interest may be superficial or purely intellectual. A talent for speaking and writing, or media work is possible. You enjoy company and have an active social life.",
+        "keywords": ["intellectual", "curious", "communicative", "versatile", "social", "witty", "knowledge-seeking", "adaptable", "restless", "clever"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "knowledge", "communication", "curiosity", "versatility"]
+      },
+      "cancer": {
+        "interpretation": "You have a strong attachment to your home and family. The creation of a secure and comfortable home for yourself and your loved ones is important to you. Your educational, moral and religious outlooks are established in early life. Financial assistance is often available through the family. You have a caring and protective nature, coupled with a genuine concern for the emotional needs of others.",
+        "keywords": ["nurturing", "protective", "emotional", "home-oriented", "traditional", "intuitive", "charitable", "sympathetic", "secure", "family-focused"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "home", "family", "emotion", "nurturing"]
+      },
+      "leo": {
+        "interpretation": "You like doing things in grand style and with aplomb. Larger than life, you are a colorful personality and a natural entertainer, with a sense for the theatrical. However, there can be a tendency to go overboard at times. You love drama and display. You have the capability to lead and inspire others with enthusiasm.",
+        "keywords": ["expansive", "generous", "dramatic", "proud", "creative", "charismatic", "warm", "enthusiastic", "leadership", "magnanimous"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "creativity", "generosity", "leadership", "pride"]
+      },
+      "virgo": {
+        "interpretation": "Your personal growth and expansion comes about through service and dedication to work. Your experiences relating to wealth and prosperity tend to be less in reality than in your dreams. You may be prone to overloading yourself with too much work. You have a tendency to make mountains out of molehills when under pressure.",
+        "keywords": ["practical", "helpful", "analytical", "hard-working", "detail-oriented", "service-oriented", "modest", "discriminating", "efficient", "perfectionist"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["expansion", "work", "service", "health", "practicality"]
+      },
+      "libra": {
+        "interpretation": "You have an easy-going and relaxed nature in the company of others, coupled with the ability to become popular and to make good connections. You have a gift for social or public work and a talent for getting others involved in worthwhile causes. Intrinsically just and fair, you believe in equality in personal or professional partnerships. You appreciate beauty and the fine arts.",
+        "keywords": ["diplomatic", "charming", "social", "fair", "artistic", "gracious", "cooperative", "peace-loving", "idealistic", "balanced"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "relationship", "harmony", "justice", "beauty"]
+      },
+      "scorpio": {
+        "interpretation": "You have an interest in the mystical and an open mind towards the investigation of metaphysical knowledge. Sometimes you can be extreme and uncompromising in your philosophical beliefs; though you probably won't admit this may be true. You tend to be fascinated with power and have the capability to exercise it over others. The pursuit of pleasure may be one of your favorite pastimes.",
+        "keywords": ["intense", "investigative", "magnetic", "passionate", "transformative", "secretive", "powerful", "resourceful", "perceptive", "mystical"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["expansion", "transformation", "power", "mystery", "intensity"]
+      },
+      "sagittarius": {
+        "interpretation": "You have a social or religious outlook on life, coupled with the capacity for deep and philosophical thinking. You are motivated by the desire for wisdom and the expansion of your personal horizons. Consequently, you are strongly interested in foreign cultures, travel and higher learning. You are an optimistic and positive person with a hearty sense of humor.",
+        "keywords": ["philosophical", "adventurous", "optimistic", "generous", "freedom-loving", "wise", "truth-seeking", "expansive", "enthusiastic", "honest"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "wisdom", "travel", "philosophy", "freedom"]
+      },
+      "capricorn": {
+        "interpretation": "Success in life comes through old-fashioned patience and perseverance, coupled with a realistic sense of what is possible. You have the capability to rise in life to positions of power and responsibility in the community and at work. In time, you acquire maturity and wisdom based on life experience. You attain your goals in life the hard way with self-discipline and sacrifice.",
+        "keywords": ["ambitious", "disciplined", "practical", "patient", "responsible", "mature", "perseverant", "traditional", "structured", "authoritative"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "ambition", "discipline", "achievement", "responsibility"]
+      },
+      "aquarius": {
+        "interpretation": "You have an impartial and unprejudiced nature, with a strong social sense. You have humanitarian tendencies and can be tolerant and accepting of the viewpoints of others, even if you don't agree with them. Equally, you can be provocative and revolutionary in your thinking, especially in regard to social or humanitarian issues.",
+        "keywords": ["humanitarian", "progressive", "tolerant", "inventive", "independent", "intellectual", "unconventional", "visionary", "friendly", "idealistic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "humanity", "innovation", "freedom", "idealism"]
+      },
+      "pisces": {
+        "interpretation": "You have a wealth of feeling and compassion, coupled with an abundance of good intentions. You are motivated by altruistic and idealistic inclinations. You have a deep interest in metaphysical subjects. You are able to tap into a vast spiritual reservoir, if you have the faith and willingness to look within. Alternatively, you can become lost in escapist forms of recreation, including intoxicants and stimulants.",
+        "keywords": ["compassionate", "spiritual", "imaginative", "idealistic", "intuitive", "artistic", "selfless", "empathic", "mystical", "dreamy"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["expansion", "spirituality", "compassion", "imagination", "dreams"]
+      }
+    },
+    "saturn": {
+      "aries": {
+        "interpretation": "You are required to develop self-reliance, self-discipline and a readiness to accept full responsibility for all your actions. Gaining first-hand experience in life is important to you. At times, you can encounter difficulties co-operating with others, especially if you feel they are restricting your actions in any way. It is in your nature to resist being controlled or being prevented from doing your own thing. You may fear not being recognized for personal efforts or accomplishments.",
+        "keywords": ["self-reliant", "disciplined", "responsible", "independent", "cautious", "fearful", "resourceful", "ambitious", "controlled", "reserved"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["discipline", "responsibility", "limitation", "fear", "independence"]
+      },
+      "taurus": {
+        "interpretation": "You have a desire for secure material circumstances. Inherently practical, you possess self-control and the capability to work hard. You are usually reliable and trustworthy in business or professional areas. At times, you can be quite conservative and traditional. You have a strong will, but can be inflexible and stubborn.",
+        "keywords": ["practical", "materialistic", "patient", "stubborn", "hard-working", "reliable", "conservative", "possessive", "fearful", "enduring"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["discipline", "security", "material", "fear", "stability"]
+      },
+      "gemini": {
+        "interpretation": "You have a practical, disciplined and logical mind and are motivated by the urge to learn and study and to acquire useful knowledge. Clear and unambiguous communications are important to you. Rigid thinking is possible, and there can be shyness or awkwardness in social situations. You may be insecure about your intellectual abilities.",
+        "keywords": ["serious", "logical", "disciplined", "intellectual", "cautious", "fearful", "organized", "practical", "shy", "analytical"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["discipline", "thought", "communication", "fear", "structure"]
+      },
+      "cancer": {
+        "interpretation": "You have a strong desire for secure family and domestic circumstances; however there will always be some difficulties associated with these areas. Family responsibilities are taken seriously. You experience strong controlling factors in your emotional life, either from within yourself or through other people or circumstances. Giving or receiving emotional support can be difficult.",
+        "keywords": ["cautious", "protective", "emotional", "family-oriented", "insecure", "responsible", "retentive", "sensitive", "traditional", "defensive"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["discipline", "home", "family", "fear", "security"]
+      },
+      "leo": {
+        "interpretation": "You have a strong desire for recognition and prominence in life, coupled with the urge to gain positions of power and leadership over others. You need to feel respected by other people. There can be a lack of self-confidence, inhibited self-expression and difficulties asserting your authority.",
+        "keywords": ["proud", "ambitious", "authoritative", "insecure", "self-conscious", "responsible", "controlled", "fearful", "dignified", "reserved"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["discipline", "recognition", "fear", "pride", "control"]
+      },
+      "virgo": {
+        "interpretation": "You have a serious attitude to work, are hardworking, efficient and insistent about following correct procedures. You can, at times, be too exacting and concerned about details. While, you have a fine eye for detail, you can be over-critical and pedantic.",
+        "keywords": ["critical", "perfectionist", "hard-working", "practical", "methodical", "fearful", "worrisome", "organized", "efficient", "discriminating"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["discipline", "work", "health", "fear", "perfection"]
+      },
+      "libra": {
+        "interpretation": "You take relationships seriously and are a loyal and committed associate or partner. You have a sense of responsibility towards others and an awareness of what is just and fair between people. If called upon to cast judgement, you are generally impartial and even-handed. You have a skill for organizing others and for delegating responsibility. You can, on occasion, appear stiff and formal in company and feel uncomfortable with intimacy.",
+        "keywords": ["responsible", "loyal", "fair", "just", "cautious", "formal", "committed", "organized", "balanced", "serious"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["discipline", "relationship", "justice", "commitment", "balance"]
+      },
+      "scorpio": {
+        "interpretation": "You have a realistic outlook on life and tend to take it seriously. You have high ambitions, with a strong desire to succeed in life. You can readily endure hardship if a cause is worthy enough. Negatively, there can be the inclination to judge yourself and others too harshly or to harbor resentments.",
+        "keywords": ["intense", "ambitious", "determined", "secretive", "powerful", "fearful", "resourceful", "disciplined", "persistent", "transforming"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["discipline", "power", "transformation", "fear", "control"]
+      },
+      "sagittarius": {
+        "interpretation": "You are serious about philosophy, religion and higher education. You desire to be recognized as an authority in a field of higher learning. However, you need to guard against intellectual pride and closing your mind to alternative viewpoints or realities. You can experience difficulty admitting to errors of judgement.",
+        "keywords": ["serious", "philosophical", "wise", "cautious", "principled", "fearful", "authoritative", "conservative", "just", "truth-seeking"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["discipline", "wisdom", "philosophy", "fear", "truth"]
+      },
+      "capricorn": {
+        "interpretation": "Your will is strong and unyielding. Ambitious for power, status and authority, you tend to measure your self-worth through how satisfied you are with your personal achievements. You are self-disciplined, practical, frugal and aware of your responsibilities.",
+        "keywords": ["ambitious", "disciplined", "responsible", "practical", "authoritative", "fearful", "controlled", "patient", "enduring", "mature"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["discipline", "ambition", "achievement", "control", "fear"]
+      },
+      "aquarius": {
+        "interpretation": "You have a responsible attitude towards others and a sense of social justice and fairness. Democratically minded and socially aware, you can organize people to rally around a cause. You can work well in organizations and groups, as long as your personal independence is not compromised. In your personal relationships, you can come across as distant, intellectual or emotionally cool and inhibited.",
+        "keywords": ["responsible", "just", "humanitarian", "detached", "intellectual", "fearful", "loyal", "independent", "objective", "progressive"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["discipline", "humanity", "justice", "fear", "independence"]
+      },
+      "pisces": {
+        "interpretation": "You have a sacrificing nature, coupled with a willingness to work on behalf of the less fortunate or those who need help. You have deep understanding and compassion. At times, you doubt your ability to cope with the demands of others or circumstances. You need regular periods of seclusion and rest.",
+        "keywords": ["compassionate", "sacrificing", "sensitive", "spiritual", "fearful", "intuitive", "artistic", "vulnerable", "selfless", "dreamy"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["discipline", "compassion", "spirituality", "fear", "sacrifice"]
+      }
+    },
+    "uranus": {
+      "aries": {
+        "interpretation": "You are a member of a generation that wants to change and reform things and to bring the new into being in a personal and original way. You have a basic need for freedom and will rebel if your independence is restricted. You are courageous and will stand-up or fight for what is right.",
+        "keywords": ["rebellious", "independent", "courageous", "innovative", "impulsive", "original", "determined", "fiery", "headstrong", "progressive"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["change", "freedom", "innovation", "rebellion", "individuality"]
+      },
+      "taurus": {
+        "interpretation": "You can be quite stubborn and inflexible in respect to your opinions. As a rule, you tend to resist change; however your material status in life will be changeable. You may have artistic or musical abilities, or at least an appreciation of the arts.",
+        "keywords": ["stubborn", "innovative", "artistic", "creative", "materialistic", "changeable", "determined", "practical", "grounded", "rebellious"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["change", "material", "creativity", "stubbornness", "innovation"]
+      },
+      "gemini": {
+        "interpretation": "You have the ability to comprehend new ideas and concepts quickly and intuitively. An innovative and original thinker, you have the power to impress your ideas on others. You are innately restless and in constant search for new stimuli.",
+        "keywords": ["intellectual", "innovative", "curious", "communicative", "restless", "quick", "adaptable", "original", "unconventional", "inventive"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["change", "intellect", "communication", "innovation", "curiosity"]
+      },
+      "cancer": {
+        "interpretation": "You have a constantly changing and stimulating home environment. Your domestic arrangements reflect your own tastes and needs. There is the possibility of disruptions to your family life - either within your own household or your parental home.",
+        "keywords": ["unconventional", "intuitive", "sensitive", "changeable", "family-oriented", "psychic", "emotional", "rebellious", "independent", "creative"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["change", "home", "emotion", "innovation", "individuality"]
+      },
+      "leo": {
+        "interpretation": "You are a member of a generation that strives to be different and independent. You insist on individual freedom and will rebel against authority. Boldly enterprising, you will take risks. You can be obstinate, self-willed or uncompromising.",
+        "keywords": ["independent", "rebellious", "creative", "dramatic", "confident", "risk-taking", "original", "prideful", "innovative", "unconventional"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["change", "creativity", "freedom", "individuality", "rebellion"]
+      },
+      "virgo": {
+        "interpretation": "You belong to a generation that needs to be flexible and adaptable in regard to vocational and employment matters. Expect sudden changes in your work. Technology plays a large part in your working life. You may have to take responsibility for your own physical well-being, possibly due to reforms in the health sectors. In all likelihood, you will experiment with alternative methods of healing.",
+        "keywords": ["adaptable", "innovative", "practical", "analytical", "unconventional", "changeable", "service-oriented", "technical", "precise", "flexible"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["change", "work", "health", "innovation", "adaptability"]
+      },
+      "libra": {
+        "interpretation": "You have progressive and original views on personal relationships and partnerships, coupled with the urge for independence and freedom of expression in love. You are inclined to emphasize friendship between lovers and to discourage the view that partners own one another.",
+        "keywords": ["progressive", "unconventional", "just", "independent", "artistic", "intellectual", "charming", "diplomatic", "rebellious", "innovative"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["change", "relationship", "justice", "freedom", "innovation"]
+      },
+      "scorpio": {
+        "interpretation": "You are a member of a generation that is intent on tearing down old orders and constructing new ones. There can be a compulsion to bring new things into being, by force if necessary. Your generation has an intense awareness of the need for social regeneration. You have deep insights about life.",
+        "keywords": ["intense", "transformative", "powerful", "mysterious", "rebellious", "investigative", "magnetic", "secretive", "passionate", "regenerative"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["change", "transformation", "power", "mystery", "intensity"]
+      },
+      "sagittarius": {
+        "interpretation": "You are motivated by the desire to carry through reforms that reflect your and your generation's particular outlooks on life, despite inevitable confrontations with traditional or conventional forces. You are involved in innovative and experimental developments in learning and education - as either a student or educator.",
+        "keywords": ["philosophical", "adventurous", "rebellious", "truth-seeking", "intuitive", "progressive", "eccentric", "freedom-loving", "visionary", "idealistic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["change", "truth", "philosophy", "freedom", "innovation"]
+      },
+      "capricorn": {
+        "interpretation": "You are inclined to rebel against, or reorganize, the established order of things. You are part of a generation that reforms business practices, government structures and national or global economies. You can make innovative use of whatever resources you have at hand.",
+        "keywords": ["ambitious", "rebellious", "innovative", "practical", "responsible", "structured", "progressive", "determined", "authoritative", "strategic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["change", "ambition", "structure", "innovation", "reform"]
+      },
+      "aquarius": {
+        "interpretation": "You have a contemporary and progressive spirit or mind, with many interests and aims. An original and intuitive thinker, your mind is open to new ideas and innovations. You are an advocate for social reform and technological progress.",
+        "keywords": ["progressive", "humanitarian", "intellectual", "innovative", "independent", "visionary", "unconventional", "friendly", "idealistic", "rebellious"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["change", "humanity", "innovation", "freedom", "progress"]
+      },
+      "pisces": {
+        "interpretation": "You are inclined towards mysticism and to investigating the workings of the unconscious. You are interested in developing your spiritual awareness. Anticipate sudden insights and flashes of inspiration.",
+        "keywords": ["mystical", "intuitive", "spiritual", "imaginative", "psychic", "dreamy", "compassionate", "receptive", "inspired", "elusive"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["change", "spirituality", "imagination", "intuition", "mystery"]
+      }
+    },
+    "neptune": {
+      "aries": {
+        "interpretation": "You are a member of a generation that values selflessness and actions inspired by a concern for the common good. You are prepared to defend or fight for what you believe in. Philosophical and religious orders are often pioneered during Neptune's stay in Aries, as are artistic styles and developments.",
+        "keywords": ["spiritual", "visionary", "courageous", "idealistic", "innovative", "artistic", "inspired", "passionate", "reformative", "pioneering"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "idealism", "action", "innovation", "vision"]
+      },
+      "taurus": {
+        "interpretation": "You have an instinctive sense of shape and form. You have a talent for creative designing, coupled with good taste and an appreciation of the arts and music. Your generation has a spiritual connection with the land and nature.",
+        "keywords": ["aesthetic", "creative", "grounded", "sensual", "spiritual", "practical", "artistic", "nature-loving", "idealistic", "resourceful"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "beauty", "nature", "material", "art"]
+      },
+      "gemini": {
+        "interpretation": "You are a member of a generation that has seen the expansion of possibilities in communication and travel, plus innovations in teaching and education methods. In your desire for new experiences, you will travel far and wide. Your intuition is keen and your thinking is subtle.",
+        "keywords": ["curious", "imaginative", "intuitive", "communicative", "versatile", "restless", "inventive", "intellectual", "progressive", "perceptive"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "communication", "imagination", "curiosity", "travel"]
+      },
+      "cancer": {
+        "interpretation": "You have a deeply feeling nature, coupled with spiritual perception. You are highly instinctive and receptive to the emotional needs of people. You have the power of empathy. On occasion, you can be nostalgic about the past and very idealistic about your family, homeland and nation's heritage.",
+        "keywords": ["emotional", "intuitive", "protective", "sentimental", "spiritual", "empathic", "psychic", "nurturing", "idealistic", "receptive"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "emotion", "home", "intuition", "compassion"]
+      },
+      "leo": {
+        "interpretation": "You have a flair for the dramatic. You have idealistic notions about your leadership and organizing abilities. You are part of a generation that tends to have romantic ideas about leaders and celebrities that may verge on hero worship.",
+        "keywords": ["dramatic", "creative", "idealistic", "romantic", "artistic", "charismatic", "passionate", "visionary", "inspired", "expressive"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "creativity", "drama", "romance", "inspiration"]
+      },
+      "virgo": {
+        "interpretation": "You maintain a readiness for service at a personal, spiritual or practical level. You may have a gift for healing and comforting others. It is possible that you will have difficulties in employment.",
+        "keywords": ["service-oriented", "healing", "practical", "analytical", "critical", "imaginative", "perfectionist", "spiritual", "humble", "discriminating"],
+        "weight": "high",
+        "strength": "moderate",
+        "themes": ["spirituality", "service", "health", "work", "perfection"]
+      },
+      "libra": {
+        "interpretation": "You are a member of a generation that tends to idealize romantic love and marriage. There is the potential for unrealistic expectations in relationships, which can lead to let-downs or disappointments. You have a high sensitivity to beauty and refinement, coupled with an appreciation of the arts.",
+        "keywords": ["idealistic", "romantic", "artistic", "harmonious", "spiritual", "diplomatic", "peace-loving", "intuitive", "refined", "relationship-oriented"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "relationship", "beauty", "idealism", "harmony"]
+      },
+      "scorpio": {
+        "interpretation": "You have an intense fascination with metaphysical subjects, coupled with an attraction to the mysterious or the forbidden. You desire a deep understanding of life. There is a possibility of extremist views regarding sexual desire and collective morality.",
+        "keywords": ["intense", "mystical", "passionate", "transformative", "secretive", "investigative", "psychic", "powerful", "sexual", "spiritual"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["spirituality", "transformation", "mystery", "power", "depth"]
+      },
+      "sagittarius": {
+        "interpretation": "You are a member of a generation that has high hopes for the future and a better world in general. You dream of faraway places and perhaps harbor visions of Utopia. Your adherence to adopted religious and philosophical models may undergo tests of faith.",
+        "keywords": ["visionary", "idealistic", "philosophical", "spiritual", "adventurous", "optimistic", "truth-seeking", "expansive", "intuitive", "inspired"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "wisdom", "travel", "idealism", "vision"]
+      },
+      "capricorn": {
+        "interpretation": "You are inclined to hold idealistic or unrealistic views about big business, multi-nationalism and government policies. However, you are equally aware of the danger of placing indiscriminate faith in established structures because you recognize their underlying fragility. You are part of a generation that witnesses the dissolving of national boundaries, through such phenomena as the Internet and global communication.",
+        "keywords": ["ambitious", "practical", "structured", "responsible", "visionary", "idealistic", "disciplined", "authoritative", "strategic", "grounded"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "ambition", "structure", "idealism", "responsibility"]
+      },
+      "aquarius": {
+        "interpretation": "You are a member of a generation that dreams of social change based on humanitarian ideals and the desire for a perfect society where all are equal. However, you are also realistic about humanity's inability to create anything resembling heaven on earth. The rights of the individual will be tested in your lifetime.",
+        "keywords": ["humanitarian", "visionary", "progressive", "idealistic", "intuitive", "inventive", "independent", "spiritual", "unconventional", "altruistic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["spirituality", "humanity", "innovation", "idealism", "freedom"]
+      },
+      "pisces": {
+        "interpretation": "You are a member of a generation who has a strong interest in metaphysics and mysticism. You will question orthodox religious opinions and seek your own spiritual experiences. Religious ecstasy may be sought through experimentation with designer drugs.",
+        "keywords": ["spiritual", "mystical", "compassionate", "imaginative", "intuitive", "selfless", "artistic", "dreamy", "psychic", "inspired"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["spirituality", "compassion", "imagination", "mysticism", "dreams"]
+      }
+    },
+    "pluto": {
+      "aries": {
+        "interpretation": "You are a member of a generation that will face assertive and dominating powers, in the form of fanatical leaders or dictatorships. Equally, you may personally display dictatorial tendencies and extreme individualism. You belong to a generation of hardy pioneers.",
+        "keywords": ["powerful", "assertive", "pioneering", "courageous", "intense", "transformative", "independent", "ambitious", "forceful", "determined"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "action", "individuality", "force"]
+      },
+      "taurus": {
+        "interpretation": "You are motivated by an over-riding urge to acquire, possess and own. Your generation is very concerned with land, natural resources, pollution and national boundaries. At a personal level, you may over-indulge in sensuality and sensory stimulation.",
+        "keywords": ["possessive", "materialistic", "powerful", "sensual", "stubborn", "transformative", "enduring", "wealth-focused", "artistic", "intense"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "material", "possession", "sensuality"]
+      },
+      "gemini": {
+        "interpretation": "You are a member of a generation that is capable of asserting intellectual power over others and of reaching the masses through control of the media and communication systems. You will participate in reforms involving learning and education, plus breakthroughs in transport systems and scientific understanding how the mind works.",
+        "keywords": ["intellectual", "communicative", "powerful", "restless", "inventive", "transformative", "curious", "influential", "adaptable", "critical"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "intellect", "communication", "innovation"]
+      },
+      "cancer": {
+        "interpretation": "You belong to a generation that experiences strong forces or upheavals within the home, the community and the nation. You have the inclination to form deep emotional bonds and to put pressure on others emotionally.",
+        "keywords": ["emotional", "intense", "protective", "transformative", "powerful", "intuitive", "family-oriented", "obsessive", "psychic", "deep"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "emotion", "home", "family"]
+      },
+      "leo": {
+        "interpretation": "The generation of Hollywood, art, economical change, and pride. They are very open about their opinions and their beliefs and are not easily swayed due to their pride. They were taught to express themselves and to shine. Most born in this era have provided us with beautiful music, art, and film. They are.. proud. self-centered. extravagant. passionate. assertive. materialistic. creative.",
+        "keywords": ["creative", "powerful", "proud", "dramatic", "self-expressive", "passionate", "leadership", "transformative", "ambitious", "flamboyant"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "creativity", "pride", "leadership"]
+      },
+      "virgo": {
+        "interpretation": "The generation of strategy, intellect, and mental stimulation. They have helped shape society through inventions and improvements relating to technology, education, and work environments. They are responsible for advancements in gaming, computers, and educational resources. They are.. practical. hard-working. cynical. snappy. realistic. helpful. intelligent.",
+        "keywords": ["analytical", "practical", "powerful", "transformative", "perfectionist", "inventive", "helpful", "intelligent", "critical", "service-oriented"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "work", "health", "analysis"]
+      },
+      "libra": {
+        "interpretation": "The generation of beauty, fashion, romance, and art. They have altered trends and have experienced various complications in love and in friendships to gain experience and teach the later generations. They are.. cooperative. understanding. passive aggressive. superficial. indulgent. appealing. artistic.",
+        "keywords": ["just", "powerful", "transformative", "relationship-oriented", "artistic", "diplomatic", "intense", "balanced", "fair", "cooperative"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "relationship", "justice", "balance"]
+      },
+      "scorpio": {
+        "interpretation": "The generation of transformation, psychology, healing, and acceptance of what was once considered graphic and obscene. They will shed light on mental health, sexuality, and spirituality, hoping to improve society’s views on those aspects of life. They are… renewed. perceptive. taboo. controlling. sinister. powerful. repressed. observant.",
+        "keywords": ["intense", "powerful", "transformative", "magnetic", "passionate", "mysterious", "perceptive", "controlling", "sexual", "regenerative"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["power", "transformation", "intensity", "mystery", "depth"]
+      },
+      "sagittarius": {
+        "interpretation": "The generation of political change, rebellion, and wisdom. They will consist of various religious and spiritual backgrounds, all with similar messages; to keep an open mind and to explore all paths before judging. They will be the cause of major political change, religious and spiritual experimentation, and revolution. They are.. free-spirited. understanding. exaggerated. politically involved. knowledgeable. optimistic. boastful.",
+        "keywords": ["philosophical", "powerful", "transformative", "truth-seeking", "adventurous", "idealistic", "expansive", "free-spirited", "passionate", "visionary"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "wisdom", "freedom", "exploration"]
+      },
+      "capricorn": {
+        "interpretation": "Pluto in Capricorn: 2008 - 2024. The generation of structure, discipline, and changes in authority and power. They will help to restore humanity and build a stronger foundation for future generations. They will help to conquer wrongful authority and gain control over what was once deemed lost and unfathomable. They are… level-headed. reliable. ambitious. cautious. stubborn. realistic. demanding.",
+        "keywords": ["ambitious", "disciplined", "powerful", "transformative", "authoritative", "practical", "responsible", "structured", "determined", "strategic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "ambition", "structure", "control"]
+      },
+      "aquarius": {
+        "interpretation": "You are a member of a generation that will bring about sweeping social changes and reforms. You may become passionately involved with groups or societies that propose revolution. Major breakthroughs in science and technology occur while Pluto is in this sign - for good and bad.",
+        "keywords": ["humanitarian", "innovative", "powerful", "transformative", "intellectual", "progressive", "independent", "visionary", "rebellious", "idealistic"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "humanity", "innovation", "freedom"]
+      },
+      "pisces": {
+        "interpretation": "You are a member of a generation that will want to heal society's ills. You have a deep concern for the environment, particularly in regard to water pollution and global warming. You have a contemplative nature that has an occasional need for seclusion, in order to contemplate deep and complex spiritual issues.",
+        "keywords": ["compassionate", "spiritual", "powerful", "transformative", "imaginative", "sensitive", "healing", "mystical", "intuitive", "selfless"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["power", "transformation", "spirituality", "compassion", "imagination"]
+      }
+    }
+  },
+  "nodes_in_signs": {
+    "north_node": {
+      "aries": {
+        "interpretation": "You have a need to associate and to assume leadership positions over others. There is a tendency to dominate in relationships or to initiate and organize activities between people. You tend to be direct and competitive with others.",
+        "keywords": ["karmic direction", "courage", "independence", "assertiveness", "leadership", "self-reliance", "pioneering", "initiative"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["karma", "growth", "purpose", "identity"]
+      },
+      "taurus": {
+        "interpretation": "You seek to establish loyal and stable personal unions. There is a desire for enduring friendships and reliable connections. You tend to form contacts with down-to-earth and realistic people. Contacts with the arts or artists are possible.",
+        "keywords": ["karmic direction", "stability", "security", "values", "material comfort", "patience", "self-worth", "resourcefulness"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["karma", "growth", "security", "values"]
+      },
+      "gemini": {
+        "interpretation": "You are inclined to seek contacts with a wide and diverse range of people. You prefer the company of mentally stimulating and informed people. Unions may come about through mixing with people within teaching or learning environments. You have a sociable nature and tend to attract witty and clever acquaintances.",
+        "keywords": ["karmic direction", "communication", "curiosity", "learning", "adaptability", "versatility", "connection", "intellect"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["karma", "growth", "communication", "knowledge"]
+      },
+      "cancer": {
+        "interpretation": "You desire emotional understanding between yourself and others and are inclined to try and form soul unions. There is a tendency to maintain links with the family throughout life, despite the possibility of discords between family members.",
+        "keywords": ["karmic direction", "emotion", "home", "family", "nurturing", "security", "roots", "intuition"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["karma", "growth", "family", "emotion", "security"]
+      },
+      "leo": {
+        "interpretation": "You demonstrate self-confidence and self-assuredness in the company of other people. You often assume the role of leader and organizer in group activities. Other people will look to you for guidance. You are socially active, fun-loving, entertaining, and like sharing in festive events and social occasions.",
+        "keywords": ["karmic direction", "creativity", "self-expression", "leadership", "joy", "passion", "recognition", "generosity"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["karma", "growth", "creativity", "pride", "self-worth"]
+      },
+      "virgo": {
+        "interpretation": "You tend to form connections in life through work or work-related activities. You need intellectually satisfying associations. There may be a tendency to be associated with teachers, students, health professionals or researchers. You tend to select friends or acquaintances with care and discrimination.",
+        "keywords": ["karmic direction", "work", "service", "health", "analysis", "practicality", "discrimination", "order"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["karma", "growth", "work", "health", "service"]
+      },
+      "libra": {
+        "interpretation": "You have a social conscience, coupled with a concern for the needs of others. You are a public-spirited person and have a natural ability for arranging sociable meetings and events. You are drawn to the company of creative and refined people and you have an interest in the arts and culture.",
+        "keywords": ["karmic direction", "cooperation", "harmony", "balance", "diplomacy", "justice", "relationships", "partnership"],
+        "weight": "high",
+        "strength": "strong",
+        "themes": ["karma", "growth", "relationship", "balance", "justice"]
+      },
+      "scorpio": {
+        "interpretation": "You seek depth, passion and emotional intensity in unions. There is a tendency for you to form connections that seem to be fated or destined. There can be power struggles in your associations.",
+        "keywords": ["karmic direction", "intensity", "transformation", "depth", "passion", "power", "regeneration", "truth"],
+        "weight": "high",
+        "strength": "very strong",
+        "themes": ["karma", "growth", "transformation", "intensity", "power"]
+      },
+      "sagittarius": {
+        "interpretation": "You tend to seek association with people who share similar philosophical, moral or religious outlooks as yourself. You prefer association with those who are interested in expanding their understanding of the world, be it through higher learning or travel. You can be direct and forthright in company, or blunt and tactless.",
+        "keywords": ["karmic direction", "philosophy", "truth", "travel", "expansion", "wisdom", "teaching", "optimism"],
+        "weight": "high

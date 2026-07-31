@@ -1,0 +1,1002 @@
+{
+  "schema_name": "micro_astrology_cuspal_interlinks",
+  "schema_version": "1.0.0",
+  "schema_type": "analysis_schema",
+  "description": "Multi-event sample instance for Khullar-style Micro Astrology / Cuspal Interlinks analysis.",
+  "created_for": "natal_chart_analysis",
+  "methodology": {
+    "tradition_name": "Micro Astrology",
+    "system_family": "Cuspal Interlinks Theory",
+    "attribution": {
+      "associated_with": [
+        "S.P. Khullar",
+        "B.K. Kumar"
+      ],
+      "reference_model": "Khullar-style cuspal micro-analysis"
+    },
+    "core_principles": {
+      "promise_before_timing": true,
+      "cusp_hierarchy": true,
+      "sub_sub_lord_decisive": true,
+      "dasha_transit_convergence": true,
+      "micro_timing_precision": true
+    },
+    "hierarchy": [
+      {
+        "level": 1,
+        "key": "star_lord",
+        "function": "involvement",
+        "role": "Proposes the event by showing activation and house linkage."
+      },
+      {
+        "level": 2,
+        "key": "sub_lord",
+        "function": "commitment",
+        "role": "Confirms, modifies, or denies the proposed event."
+      },
+      {
+        "level": 3,
+        "key": "sub_sub_lord",
+        "function": "final_result",
+        "role": "Determines culmination, fruition, or final denial."
+      }
+    ]
+  },
+  "calculation_context": {
+    "zodiac_mode": "sidereal",
+    "ayanamsa": {
+      "name": "Khullar",
+      "value_degrees": null,
+      "value_text": "Khullar ayanamsa",
+      "locked": true
+    },
+    "house_system": {
+      "name": "KP/Khullar cuspal framework",
+      "locked": true
+    },
+    "ephemeris": {
+      "source": "Swiss Ephemeris",
+      "version": "2.10",
+      "timezone": "America/New_York"
+    },
+    "precision": {
+      "birth_time_precision_seconds": 1,
+      "longitude_precision_arcsec": 1,
+      "minimum_recommended_location_radius_km": 25,
+      "analysis_radius_km": 50
+    }
+  },
+  "chart_metadata": {
+    "chart_id": "example_chart_multi_001",
+    "native_name": "Example Native",
+    "native_id": "nat_001",
+    "birth_datetime": {
+      "date": "1992-06-14",
+      "time": "08:42:15",
+      "timezone": "America/New_York",
+      "julian_day": 2448788.862673611
+    },
+    "birth_location": {
+      "city": "Pittsburgh",
+      "region": "Pennsylvania",
+      "country": "USA",
+      "latitude": 40.4406,
+      "longitude": -79.9959,
+      "elevation_m": 233
+    },
+    "calculated_at": "2026-04-16T06:33:00Z"
+  },
+  "event_requests": [
+    {
+      "event_id": "evt_marriage_001",
+      "event_type": "marriage",
+      "event_domain": "relationships",
+      "analysis_goal": "Determine promise, support, and timing for marriage.",
+      "primary_cusps": [
+        7
+      ],
+      "supporting_cusps": [
+        2,
+        11
+      ],
+      "optional_cusps": [
+        5,
+        8,
+        12
+      ],
+      "priority": "high"
+    },
+    {
+      "event_id": "evt_career_001",
+      "event_type": "career",
+      "event_domain": "profession",
+      "analysis_goal": "Determine promise, support, and timing for career growth and promotion.",
+      "primary_cusps": [
+        10
+      ],
+      "supporting_cusps": [
+        2,
+        6,
+        11
+      ],
+      "optional_cusps": [
+        1,
+        5,
+        9
+      ],
+      "priority": "high"
+    },
+    {
+      "event_id": "evt_relocation_001",
+      "event_type": "relocation",
+      "event_domain": "movement",
+      "analysis_goal": "Determine promise, support, and timing for relocation or foreign move.",
+      "primary_cusps": [
+        12
+      ],
+      "supporting_cusps": [
+        3,
+        9
+      ],
+      "optional_cusps": [
+        4,
+        7
+      ],
+      "priority": "medium"
+    }
+  ],
+  "house_quality_model": {
+    "relative_house_sets": {
+      "favorable": [
+        1,
+        3,
+        5,
+        9,
+        11
+      ],
+      "neutral": [
+        2,
+        6,
+        10
+      ],
+      "unfavorable": [
+        4,
+        7,
+        8,
+        12
+      ]
+    },
+    "weights": {
+      "favorable": 1.15,
+      "neutral": 1.0,
+      "unfavorable": 0.85
+    },
+    "notes": "House quality is evaluated relative to the cusp being analyzed."
+  },
+  "cusp_data": [
+    {
+      "cusp_id": "House_1",
+      "house_number": 1,
+      "exact_longitude": 16.2345,
+      "longitude_unit": "degrees",
+      "precision_arcsec": 1,
+      "role": {
+        "primary": false,
+        "supporting": false,
+        "auxiliary": false
+      },
+      "ruler_chain": {
+        "sign_lord": {
+          "planet": "Mars",
+          "house_significations": [
+            1,
+            8
+          ],
+          "strength": 0.72
+        },
+        "star_lord": {
+          "planet": "Venus",
+          "house_significations": [
+            2,
+            7,
+            11
+          ],
+          "strength": 0.81
+        },
+        "sub_lord": {
+          "planet": "Jupiter",
+          "house_significations": [
+            2,
+            5,
+            7,
+            11
+          ],
+          "strength": 0.88
+        },
+        "sub_sub_lord": {
+          "planet": "Moon",
+          "house_significations": [
+            2,
+            4,
+            7
+          ],
+          "strength": 0.76
+        }
+      },
+      "interlink_matrix": {
+        "involvement": [
+          2,
+          7,
+          11
+        ],
+        "commitment": [
+          2,
+          5,
+          7,
+          11
+        ],
+        "final_result": [
+          2,
+          4,
+          7
+        ]
+      },
+      "house_quality": {
+        "favorable_score": 0.64,
+        "neutral_score": 0.21,
+        "unfavorable_score": 0.15,
+        "net_score": 0.78
+      },
+      "promise_flags": {
+        "promised": true,
+        "strong_promise": true,
+        "denied": false
+      }
+    },
+    {
+      "cusp_id": "House_7",
+      "house_number": 7,
+      "exact_longitude": 196.8821,
+      "longitude_unit": "degrees",
+      "precision_arcsec": 1,
+      "role": {
+        "primary": true,
+        "supporting": false,
+        "auxiliary": false
+      },
+      "ruler_chain": {
+        "sign_lord": {
+          "planet": "Venus",
+          "house_significations": [
+            2,
+            7,
+            11
+          ],
+          "strength": 0.84
+        },
+        "star_lord": {
+          "planet": "Jupiter",
+          "house_significations": [
+            2,
+            5,
+            7,
+            11
+          ],
+          "strength": 0.9
+        },
+        "sub_lord": {
+          "planet": "Moon",
+          "house_significations": [
+            2,
+            4,
+            7
+          ],
+          "strength": 0.74
+        },
+        "sub_sub_lord": {
+          "planet": "Mercury",
+          "house_significations": [
+            3,
+            5,
+            7,
+            11
+          ],
+          "strength": 0.68
+        }
+      },
+      "interlink_matrix": {
+        "involvement": [
+          2,
+          5,
+          7,
+          11
+        ],
+        "commitment": [
+          2,
+          4,
+          7
+        ],
+        "final_result": [
+          3,
+          5,
+          7,
+          11
+        ]
+      },
+      "house_quality": {
+        "favorable_score": 0.71,
+        "neutral_score": 0.14,
+        "unfavorable_score": 0.15,
+        "net_score": 0.81
+      },
+      "promise_flags": {
+        "promised": true,
+        "strong_promise": true,
+        "denied": false
+      }
+    },
+    {
+      "cusp_id": "House_10",
+      "house_number": 10,
+      "exact_longitude": 281.4433,
+      "longitude_unit": "degrees",
+      "precision_arcsec": 1,
+      "role": {
+        "primary": true,
+        "supporting": false,
+        "auxiliary": false
+      },
+      "ruler_chain": {
+        "sign_lord": {
+          "planet": "Saturn",
+          "house_significations": [
+            10,
+            11
+          ],
+          "strength": 0.77
+        },
+        "star_lord": {
+          "planet": "Mercury",
+          "house_significations": [
+            2,
+            5,
+            9,
+            10
+          ],
+          "strength": 0.69
+        },
+        "sub_lord": {
+          "planet": "Jupiter",
+          "house_significations": [
+            2,
+            5,
+            7,
+            10,
+            11
+          ],
+          "strength": 0.82
+        },
+        "sub_sub_lord": {
+          "planet": "Sun",
+          "house_significations": [
+            1,
+            10
+          ],
+          "strength": 0.66
+        }
+      },
+      "interlink_matrix": {
+        "involvement": [
+          2,
+          5,
+          9,
+          10
+        ],
+        "commitment": [
+          2,
+          5,
+          7,
+          10,
+          11
+        ],
+        "final_result": [
+          1,
+          10
+        ]
+      },
+      "house_quality": {
+        "favorable_score": 0.63,
+        "neutral_score": 0.2,
+        "unfavorable_score": 0.17,
+        "net_score": 0.74
+      },
+      "promise_flags": {
+        "promised": true,
+        "strong_promise": true,
+        "denied": false
+      }
+    },
+    {
+      "cusp_id": "House_12",
+      "house_number": 12,
+      "exact_longitude": 344.9022,
+      "longitude_unit": "degrees",
+      "precision_arcsec": 1,
+      "role": {
+        "primary": true,
+        "supporting": false,
+        "auxiliary": false
+      },
+      "ruler_chain": {
+        "sign_lord": {
+          "planet": "Jupiter",
+          "house_significations": [
+            2,
+            5,
+            7,
+            11
+          ],
+          "strength": 0.71
+        },
+        "star_lord": {
+          "planet": "Saturn",
+          "house_significations": [
+            4,
+            8,
+            12
+          ],
+          "strength": 0.68
+        },
+        "sub_lord": {
+          "planet": "Moon",
+          "house_significations": [
+            2,
+            4,
+            7
+          ],
+          "strength": 0.73
+        },
+        "sub_sub_lord": {
+          "planet": "Rahu",
+          "house_significations": [
+            6,
+            8,
+            12
+          ],
+          "strength": 0.64
+        }
+      },
+      "interlink_matrix": {
+        "involvement": [
+          4,
+          8,
+          12
+        ],
+        "commitment": [
+          2,
+          4,
+          7
+        ],
+        "final_result": [
+          6,
+          8,
+          12
+        ]
+      },
+      "house_quality": {
+        "favorable_score": 0.18,
+        "neutral_score": 0.22,
+        "unfavorable_score": 0.6,
+        "net_score": 0.31
+      },
+      "promise_flags": {
+        "promised": true,
+        "strong_promise": false,
+        "denied": false
+      }
+    }
+  ],
+  "planetary_significators": [
+    {
+      "planet": "Venus",
+      "planet_type": "classical",
+      "sign_position": {
+        "sign": "Cancer",
+        "degree": 13.42
+      },
+      "sign_lord": "Moon",
+      "star_lord": "Jupiter",
+      "sub_lord": "Moon",
+      "sub_sub_lord": "Mercury",
+      "house_significations": [
+        2,
+        7,
+        11
+      ],
+      "functional_role": {
+        "benefic": true,
+        "malefic": false,
+        "mixed": false
+      },
+      "special_status": {
+        "is_rahu": false,
+        "is_ketu": false,
+        "is_luminary": false,
+        "is_outer_planet": false,
+        "is_retrograde": false
+      },
+      "compound_model": {
+        "enabled": false,
+        "dispositor": "Moon",
+        "dispositor_house_significations": [
+          2,
+          4,
+          7
+        ],
+        "triple_agent_logic": false
+      },
+      "strength": {
+        "base_strength": 0.86,
+        "house_quality_adjustment": 0.07,
+        "net_strength": 0.93
+      }
+    },
+    {
+      "planet": "Jupiter",
+      "planet_type": "classical",
+      "sign_position": {
+        "sign": "Pisces",
+        "degree": 21.88
+      },
+      "sign_lord": "Jupiter",
+      "star_lord": "Venus",
+      "sub_lord": "Moon",
+      "sub_sub_lord": "Mercury",
+      "house_significations": [
+        2,
+        5,
+        7,
+        11
+      ],
+      "functional_role": {
+        "benefic": true,
+        "malefic": false,
+        "mixed": false
+      },
+      "special_status": {
+        "is_rahu": false,
+        "is_ketu": false,
+        "is_luminary": false,
+        "is_outer_planet": false,
+        "is_retrograde": false
+      },
+      "compound_model": {
+        "enabled": false,
+        "dispositor": "Jupiter",
+        "dispositor_house_significations": [
+          2,
+          5,
+          7,
+          11
+        ],
+        "triple_agent_logic": false
+      },
+      "strength": {
+        "base_strength": 0.91,
+        "house_quality_adjustment": 0.04,
+        "net_strength": 0.95
+      }
+    },
+    {
+      "planet": "Moon",
+      "planet_type": "luminary",
+      "sign_position": {
+        "sign": "Taurus",
+        "degree": 8.16
+      },
+      "sign_lord": "Venus",
+      "star_lord": "Mercury",
+      "sub_lord": "Jupiter",
+      "sub_sub_lord": "Venus",
+      "house_significations": [
+        2,
+        4,
+        7
+      ],
+      "functional_role": {
+        "benefic": true,
+        "malefic": false,
+        "mixed": false
+      },
+      "special_status": {
+        "is_rahu": false,
+        "is_ketu": false,
+        "is_luminary": true,
+        "is_outer_planet": false,
+        "is_retrograde": false
+      },
+      "compound_model": {
+        "enabled": false,
+        "dispositor": "Venus",
+        "dispositor_house_significations": [
+          2,
+          7,
+          11
+        ],
+        "triple_agent_logic": false
+      },
+      "strength": {
+        "base_strength": 0.79,
+        "house_quality_adjustment": 0.02,
+        "net_strength": 0.81
+      }
+    },
+    {
+      "planet": "Rahu",
+      "planet_type": "node",
+      "sign_position": {
+        "sign": "Gemini",
+        "degree": 18.11
+      },
+      "sign_lord": "Mercury",
+      "star_lord": "Venus",
+      "sub_lord": "Jupiter",
+      "sub_sub_lord": "Saturn",
+      "house_significations": [
+        3,
+        6,
+        12
+      ],
+      "functional_role": {
+        "benefic": false,
+        "malefic": false,
+        "mixed": true
+      },
+      "special_status": {
+        "is_rahu": true,
+        "is_ketu": false,
+        "is_luminary": false,
+        "is_outer_planet": false,
+        "is_retrograde": false
+      },
+      "compound_model": {
+        "enabled": true,
+        "dispositor": "Mercury",
+        "dispositor_house_significations": [
+          2,
+          5,
+          10
+        ],
+        "triple_agent_logic": true
+      },
+      "strength": {
+        "base_strength": 0.67,
+        "house_quality_adjustment": -0.03,
+        "net_strength": 0.64
+      }
+    }
+  ],
+  "promise_analysis": {
+    "ascendant_logic": {
+      "ascendant_cusp_id": "House_1",
+      "ascendant_sub_sub_lord": "Moon",
+      "linked_houses": [
+        2,
+        4,
+        7
+      ],
+      "access_status": "open",
+      "access_score": 0.79
+    },
+    "event_promise": {
+      "status": "promised",
+      "promise_level": "very_high",
+      "promise_score": 0.86,
+      "confidence": 0.88,
+      "reasoning": [
+        "Ascendant sub-sub lord links to the 7th house.",
+        "Primary 7th cusp is strongly supported by benefic significators.",
+        "Supporting 2nd and 11th houses are present in the interlink matrix."
+      ]
+    },
+    "cusp_alignment": {
+      "primary_alignment_score": 0.89,
+      "supporting_alignment_score": 0.83,
+      "denial_score": 0.12,
+      "net_alignment_score": 0.87
+    },
+    "promise_gates": {
+      "gate_1_ascendant_linkage": true,
+      "gate_2_primary_cusp_linkage": true,
+      "gate_3_supporting_cusp_linkage": true,
+      "gate_4_house_quality_support": true
+    }
+  },
+  "timing_model": {
+    "dasha_system": {
+      "name": "Vimshottari",
+      "mahadasha": "Venus",
+      "bhukti": "Jupiter",
+      "antara": "Moon",
+      "pratyantara": "Mercury",
+      "activation_score": 0.84
+    },
+    "transit_windows": [
+      {
+        "planet": "Jupiter",
+        "timestamp": "2026-09-14T13:30:00Z",
+        "transit_type": "supportive",
+        "contact_targets": {
+          "sign_lord": true,
+          "star_lord": false,
+          "sub_lord": true,
+          "sub_sub_lord": false,
+          "ascendant_cusp": true
+        },
+        "trigger_weight": 0.82,
+        "notes": "Jupiter transit activates the primary cusp and ascendant linkage."
+      },
+      {
+        "planet": "Moon",
+        "timestamp": "2026-09-15T03:00:00Z",
+        "transit_type": "triggering",
+        "contact_targets": {
+          "sign_lord": false,
+          "star_lord": true,
+          "sub_lord": true,
+          "sub_sub_lord": true,
+          "ascendant_cusp": false
+        },
+        "trigger_weight": 0.74,
+        "notes": "Moon provides short-term timing trigger."
+      },
+      {
+        "planet": "Saturn",
+        "timestamp": "2026-10-02T21:00:00Z",
+        "transit_type": "restrictive",
+        "contact_targets": {
+          "sign_lord": false,
+          "star_lord": false,
+          "sub_lord": true,
+          "sub_sub_lord": false,
+          "ascendant_cusp": false
+        },
+        "trigger_weight": 0.32,
+        "notes": "Possible delay or formalization pressure."
+      }
+    ],
+    "luminary_triggers": {
+      "sun_trigger": false,
+      "moon_trigger": true,
+      "sun_weight": 0.0,
+      "moon_weight": 0.78,
+      "exact_window": "2026-09-15 02:00-06:00 UTC"
+    },
+    "timing_score": 0.83,
+    "timing_status": "active"
+  },
+  "scoring_model": {
+    "version": "1.0.0",
+    "components": {
+      "star_lord_weight": 0.25,
+      "sub_lord_weight": 0.35,
+      "sub_sub_lord_weight": 0.4,
+      "ascendant_weight": 0.2,
+      "primary_cusp_weight": 0.3,
+      "supporting_cusp_weight": 0.2,
+      "dasha_weight": 0.4,
+      "transit_weight": 0.4
+    },
+    "formulas": {
+      "planet_strength_formula": "base_strength + house_quality_adjustment",
+      "cusp_net_score_formula": "(involvement * 0.25) + (commitment * 0.35) + (final_result * 0.4)",
+      "promise_score_formula": "(ascendant_access_score * 0.2) + (primary_alignment_score * 0.3) + (supporting_alignment_score * 0.2) - denial_score",
+      "timing_score_formula": "(dasha_activation_score * 0.4) + (sum(transit_trigger_weight) * 0.4) + (sun_weight * 0.1) + (moon_weight * 0.1)",
+      "final_probability_formula": "(promise_score * 0.55) + (timing_score * 0.45)"
+    },
+    "thresholds": {
+      "low": 0.35,
+      "moderate": 0.55,
+      "high": 0.75,
+      "critical": 0.85
+    },
+    "interpretation_scale": [
+      {
+        "label": "denied",
+        "range": [
+          0.0,
+          0.34
+        ]
+      },
+      {
+        "label": "weakly_supported",
+        "range": [
+          0.35,
+          0.54
+        ]
+      },
+      {
+        "label": "moderately_supported",
+        "range": [
+          0.55,
+          0.74
+        ]
+      },
+      {
+        "label": "strongly_supported",
+        "range": [
+          0.75,
+          0.84
+        ]
+      },
+      {
+        "label": "highly_activated",
+        "range": [
+          0.85,
+          1.0
+        ]
+      }
+    ]
+  },
+  "special_rules": {
+    "rahu_ketu": {
+      "enabled": true,
+      "model": "triple_agent",
+      "description": "Interpret node, dispositor, and star lord together as a composite significator."
+    },
+    "micro_timing": {
+      "enabled": true,
+      "description": "Minute-level or sub-minute event triggering is permitted."
+    },
+    "sex_determination": {
+      "enabled": false,
+      "description": "Optional specialized module for gender-signification research."
+    },
+    "relocation_sensitivity": {
+      "enabled": true,
+      "description": "Birth/event coordinate differences within a small radius may affect cusp subdivision."
+    }
+  },
+  "event_templates": [
+    {
+      "template_id": "marriage",
+      "event_type": "marriage",
+      "primary_cusps": [
+        7
+      ],
+      "supporting_cusps": [
+        2,
+        11
+      ],
+      "required_house_patterns": [
+        [
+          1,
+          5,
+          7,
+          11
+        ],
+        [
+          2,
+          7,
+          11
+        ]
+      ],
+      "denial_patterns": [
+        [
+          4,
+          8,
+          12
+        ]
+      ],
+      "promise_requirements": {
+        "ascendant_link_required": true,
+        "supporting_cusp_presence_required": true,
+        "benefic_activation_preferred": true
+      },
+      "timing_requirements": {
+        "dasha_required": true,
+        "transit_required": true,
+        "luminary_trigger_optional": true
+      }
+    },
+    {
+      "template_id": "career",
+      "event_type": "career",
+      "primary_cusps": [
+        10
+      ],
+      "supporting_cusps": [
+        2,
+        6,
+        11
+      ],
+      "required_house_patterns": [
+        [
+          1,
+          2,
+          6,
+          10,
+          11
+        ]
+      ],
+      "denial_patterns": [
+        [
+          4,
+          8,
+          12
+        ]
+      ],
+      "promise_requirements": {
+        "ascendant_link_required": true,
+        "supporting_cusp_presence_required": true,
+        "benefic_activation_preferred": true
+      },
+      "timing_requirements": {
+        "dasha_required": true,
+        "transit_required": true,
+        "luminary_trigger_optional": true
+      }
+    },
+    {
+      "template_id": "relocation",
+      "event_type": "relocation",
+      "primary_cusps": [
+        12
+      ],
+      "supporting_cusps": [
+        3,
+        9
+      ],
+      "required_house_patterns": [
+        [
+          3,
+          9,
+          12
+        ]
+      ],
+      "denial_patterns": [
+        [
+          1,
+          7,
+          8
+        ]
+      ],
+      "promise_requirements": {
+        "ascendant_link_required": true,
+        "supporting_cusp_presence_required": true,
+        "benefic_activation_preferred": false
+      },
+      "timing_requirements": {
+        "dasha_required": true,
+        "transit_required": true,
+        "luminary_trigger_optional": true
+      }
+    }
+  ],
+  "prediction_output": {
+    "final_status": "highly_activated",
+    "final_judgment": "Marriage is strongly promised and actively timed through Venus-Jupiter-Moon-Mercury activation with supportive 7th, 2nd, and 11th cusp interlinks.",
+    "result_type": "promised_and_activated",
+    "probability_score": 0.85,
+    "promise_score": 0.86,
+    "timing_score": 0.83,
+    "confidence": 0.88,
+    "summary": "The chart shows a strong marriage promise with clear natal support and an active timing window.",
+    "supporting_evidence": [
+      "Ascendant sub-sub lord links to the 7th house.",
+      "7th cusp is strongly supported by Venus and Jupiter.",
+      "2nd and 11th houses are present in the interlink matrix.",
+      "Venus mahadasha with Jupiter bhukti supports relationship fulfillment.",
+      "Moon transit provides an exact short-term trigger window."
+    ],
+    "contradicting_evidence": [],
+    "recommended_reading_mode": "natal_promise_first"
+  },
+  "audit": {
+    "created_at": "2026-04-16T06:33:00Z",
+    "updated_at": "2026-04-16T06:33:00Z",
+    "created_by": "Perplexity",
+    "notes": "Multi-event sample instance aligned to the full JSON Schema.",
+    "version_notes": "Includes marriage, career, and relocation requests, multiple cusps, multiple planets, and multiple transit windows."
+  }
+}

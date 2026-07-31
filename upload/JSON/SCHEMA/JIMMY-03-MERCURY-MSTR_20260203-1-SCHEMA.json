@@ -1,0 +1,628 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"astrological_analysis": {
+			"type": "object",
+			"properties": {
+				"detailed_analysis": {
+					"type": "object",
+					"properties": {
+						"aspect_pattern_analysis": {
+							"type": "object",
+							"properties": {
+								"aspect_configuration": {
+									"type": "string"
+								},
+								"dominant_aspect_pattern": {
+									"type": "string"
+								},
+								"energy_dynamics": {
+									"type": "string"
+								},
+								"resolution_point": {
+									"type": "string"
+								}
+							}
+						},
+						"major_aspects": {
+							"type": "object",
+							"properties": {
+								"aspects": {
+									"type": "array",
+									"items": {
+										"oneOf": [
+											{
+												"type": "object",
+												"properties": {
+													"aspect_type": {
+														"type": "string"
+													},
+													"directional_movement": {
+														"type": "string"
+													},
+													"integration_advice": {
+														"type": "string"
+													},
+													"interpretation": {
+														"type": [ "string", "null" ]
+													},
+													"nature": {
+														"type": "string"
+													},
+													"orb": {
+														"type": "object",
+														"properties": {
+															"degrees": {
+																"type": "integer"
+															},
+															"exactness": {
+																"type": "string"
+															},
+															"minutes": {
+																"type": "integer"
+															}
+														}
+													},
+													"shadow_qualities": {
+														"type": "array",
+														"items": {
+															"oneOf": [
+																{
+																	"type": "string"
+																}
+															]
+														}
+													},
+													"strengths": {
+														"type": "array",
+														"items": {
+															"oneOf": [
+																{
+																	"type": "string"
+																}
+															]
+														}
+													},
+													"target_planet": {
+														"type": "string"
+													},
+													"target_symbol": {
+														"type": "string"
+													},
+													"meaning": {
+														"type": "string"
+													},
+													"evolutionary_path": {
+														"type": "string"
+													},
+													"karmic_pattern": {
+														"type": "string"
+													},
+													"soul_lesson": {
+														"type": "string"
+													}
+												}
+											}
+										]
+									}
+								},
+								"categories": {
+									"type": "object",
+									"properties": {
+										"hard_aspects": {
+											"type": "integer"
+										},
+										"minor_aspects": {
+											"type": "integer"
+										},
+										"soft_aspects": {
+											"type": "integer"
+										}
+									}
+								},
+								"total_count": {
+									"type": "integer"
+								}
+							}
+						},
+						"midpoint_structures": {
+							"type": "object",
+							"properties": {
+								"midpoint_themes": {
+									"type": "object",
+									"properties": {
+										"career_focus": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"communication_power": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"creative_synthesis": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"healing_expression": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"optimistic_expansion": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"planetary_picture_analysis": {
+									"type": "object",
+									"properties": {
+										"dominant_pattern": {
+											"type": "string"
+										},
+										"key_configuration": {
+											"type": "string"
+										},
+										"synthesis": {
+											"type": "string"
+										}
+									}
+								},
+								"tight_orb_structures": {
+									"type": "object",
+									"properties": {
+										"count": {
+											"type": "integer"
+										},
+										"most_significant": {
+											"type": "array",
+											"items": {
+												"oneOf": [
+													{
+														"type": "object",
+														"properties": {
+															"formula": {
+																"type": "string"
+															},
+															"interpretation": {
+																"type": [ "string", "null" ]
+															},
+															"orb": {
+																"type": "string"
+															},
+															"significance": {
+																"type": "string"
+															},
+															"type": {
+																"type": "string"
+															}
+														}
+													}
+												]
+											}
+										},
+										"threshold": {
+											"type": "string"
+										}
+									}
+								},
+								"total_count": {
+									"type": "integer"
+								}
+							}
+						},
+						"minor_aspects_to_asteroids": {
+							"type": "object",
+							"properties": {
+								"aspect_distribution": {
+									"type": "object",
+									"properties": {
+										"bi_novile": {
+											"type": "integer"
+										},
+										"bi_quintile": {
+											"type": "integer"
+										},
+										"bi_septile": {
+											"type": "integer"
+										},
+										"conjunction": {
+											"type": "integer"
+										},
+										"decile": {
+											"type": "integer"
+										},
+										"novile": {
+											"type": "integer"
+										},
+										"opposition": {
+											"type": "integer"
+										},
+										"quad_novile": {
+											"type": "integer"
+										},
+										"quincunx": {
+											"type": "integer"
+										},
+										"quindecile": {
+											"type": "integer"
+										},
+										"quintile": {
+											"type": "integer"
+										},
+										"semi_sextile": {
+											"type": "integer"
+										},
+										"semi_square": {
+											"type": "integer"
+										},
+										"septile": {
+											"type": "integer"
+										},
+										"sesqui_quintile": {
+											"type": "integer"
+										},
+										"sesquiquadrate": {
+											"type": "integer"
+										},
+										"sextile": {
+											"type": "integer"
+										},
+										"square": {
+											"type": "integer"
+										},
+										"trine": {
+											"type": "integer"
+										}
+									}
+								},
+								"significant_minor_aspects": {
+									"type": "array",
+									"items": {
+										"oneOf": [
+											{
+												"type": "object",
+												"properties": {
+													"aspect_type": {
+														"type": "string"
+													},
+													"meaning": {
+														"type": "string"
+													},
+													"orb": {
+														"type": "string"
+													},
+													"target_asteroid": {
+														"type": "string"
+													}
+												}
+											}
+										]
+									}
+								},
+								"thematic_groupings": {
+									"type": "object",
+									"properties": {
+										"creative_expression": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"health_healing": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"karmic_patterns": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"practical_skills": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"relationship_dynamics": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"total_count": {
+									"type": "integer"
+								}
+							}
+						},
+						"primary_placement": {
+							"type": "object",
+							"properties": {
+								"celestial_body": {
+									"type": "object",
+									"properties": {
+										"function": {
+											"type": "string"
+										},
+										"name": {
+											"type": "string"
+										},
+										"rulership": {
+											"type": "string"
+										},
+										"symbol": {
+											"type": "string"
+										}
+									}
+								},
+								"combined_interpretation": {
+									"type": "object",
+									"properties": {
+										"career_implications": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"communication_style": {
+											"type": "string"
+										},
+										"learning_style": {
+											"type": "string"
+										},
+										"synthesis": {
+											"type": "string"
+										}
+									}
+								},
+								"exact_position": {
+									"type": "object",
+									"properties": {
+										"degree": {
+											"type": "integer"
+										},
+										"degree_symbol": {
+											"type": "string"
+										},
+										"full_position": {
+											"type": "string"
+										},
+										"minute": {
+											"type": "integer"
+										},
+										"minute_symbol": {
+											"type": "string"
+										}
+									}
+								},
+								"house": {
+									"type": "object",
+									"properties": {
+										"element_association": {
+											"type": "string"
+										},
+										"mode_association": {
+											"type": "string"
+										},
+										"name": {
+											"type": "string"
+										},
+										"number": {
+											"type": "integer"
+										},
+										"sector": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"traditional_name": {
+											"type": "string"
+										}
+									}
+								},
+								"house_interpretation": {
+									"type": "object",
+									"properties": {
+										"challenges": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"description": {
+											"type": "string"
+										},
+										"key_themes": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"strengths": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"sign_interpretation": {
+									"type": "object",
+									"properties": {
+										"challenges": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"description": {
+											"type": "string"
+										},
+										"key_themes": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"strengths": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								},
+								"zodiac_sign": {
+									"type": "object",
+									"properties": {
+										"characteristics": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"element": {
+											"type": "string"
+										},
+										"modality": {
+											"type": "string"
+										},
+										"name": {
+											"type": "string"
+										},
+										"ruler": {
+											"type": "string"
+										},
+										"symbol": {
+											"type": "string"
+										}
+									}
+								}
+							}
+						},
+						"synthesized_interpretation": {
+							"type": "object",
+							"properties": {
+								"core_theme": {
+									"type": "string"
+								},
+								"developmental_challenges": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"key_strengths": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"life_purpose_indicators": {
+									"type": "array",
+									"items": {
+										"oneOf": [ { "type": "string" } ]
+									}
+								},
+								"relational_dynamics": {
+									"type": "object",
+									"properties": {
+										"communication_style": {
+											"type": "string"
+										},
+										"intellectual_compatibility": {
+											"type": "string"
+										},
+										"potential_conflicts": {
+											"type": "string"
+										}
+									}
+								},
+								"spiritual_development": {
+									"type": "object",
+									"properties": {
+										"lessons": {
+											"type": "string"
+										},
+										"path": {
+											"type": "string"
+										},
+										"potential": {
+											"type": "string"
+										}
+									}
+								},
+								"vocational_aptitudes": {
+									"type": "object",
+									"properties": {
+										"primary": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										},
+										"secondary": {
+											"type": "array",
+											"items": {
+												"oneOf": [ { "type": "string" } ]
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				"full_placement": {
+					"type": "string"
+				},
+				"interpretation_summary": {
+					"type": "string"
+				},
+				"metadata": {
+					"type": "object",
+					"properties": {
+						"analysis_timestamp": {
+							"type": "string"
+						},
+						"aspect_interpretation_source": {
+							"type": "string"
+						},
+						"asteroid_system": {
+							"type": "string"
+						},
+						"chart_focus": {
+							"type": "string"
+						},
+						"completeness_level": {
+							"type": "string"
+						},
+						"midpoint_methodology": {
+							"type": "string"
+						}
+					}
+				},
+				"planet": {
+					"type": "string"
+				}
+			}
+		}
+	}
+}

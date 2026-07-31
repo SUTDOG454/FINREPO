@@ -1,0 +1,244 @@
+{
+  "astrology_delineation_framework": {
+    "meta": {
+      "version": "2.0.0",
+      "author": "Astrological Synthesis Engine",
+      "created_utc": "2026-04-01T00:00:00Z",
+      "description": "A comprehensive, step-by-step JSON framework for astrological delineation, interpretation, and synthesis across all major chart types, integrating traditional, modern, and esoteric rubrics.",
+      "source_methods": [
+        "Traditional (Sect, Dignities, Lordships)",
+        "Modern Psychological (Marks, Arroyo)",
+        "Esoteric & Archetypal (Oreate, Kundalini, Shadow Work)"
+      ]
+    },
+    "chart_types": [
+      {
+        "id": "natal_chart",
+        "label": "Natal Chart",
+        "category": "core",
+        "pipeline_ref": "#/pipelines/natal_chart",
+        "default_weight_profile_ref": "#/shared_libraries/weight_profiles/natal_default"
+      },
+      {
+        "id": "synastry_chart",
+        "label": "Synastry",
+        "category": "relationship",
+        "pipeline_ref": "#/pipelines/synastry_chart",
+        "default_weight_profile_ref": "#/shared_libraries/weight_profiles/synastry_default"
+      },
+      {
+        "id": "composite_chart",
+        "label": "Composite",
+        "category": "relationship",
+        "pipeline_ref": "#/pipelines/composite_chart",
+        "default_weight_profile_ref": "#/shared_libraries/weight_profiles/composite_default"
+      },
+      {
+        "id": "progressed_chart",
+        "label": "Progressed Chart (Secondary)",
+        "category": "timing",
+        "pipeline_ref": "#/pipelines/progressed_chart",
+        "default_weight_profile_ref": "#/shared_libraries/weight_profiles/progressed_default"
+      }
+    ],
+    "shared_libraries": {
+      "signs": {
+        "aries": { "element": "fire", "modality": "cardinal", "keywords": ["initiative", "courage", "impulsivity"] },
+        "taurus": { "element": "earth", "modality": "fixed", "keywords": ["stability", "sensuality", "possessiveness"] },
+        "gemini": { "element": "air", "modality": "mutable", "keywords": ["communication", "curiosity", "duality"] },
+        "cancer": { "element": "water", "modality": "cardinal", "keywords": ["nurturing", "emotion", "protection"] },
+        "leo": { "element": "fire", "modality": "fixed", "keywords": ["creativity", "pride", "self-expression"] },
+        "virgo": { "element": "earth", "modality": "mutable", "keywords": ["analysis", "service", "purity"] },
+        "libra": { "element": "air", "modality": "cardinal", "keywords": ["harmony", "partnership", "justice"] },
+        "scorpio": { "element": "water", "modality": "fixed", "keywords": ["intensity", "transformation", "secrecy"] },
+        "sagittarius": { "element": "fire", "modality": "mutable", "keywords": ["philosophy", "adventure", "freedom"] },
+        "capricorn": { "element": "earth", "modality": "cardinal", "keywords": ["ambition", "discipline", "authority"] },
+        "aquarius": { "element": "air", "modality": "fixed", "keywords": ["innovation", "rebellion", "humanitarianism"] },
+        "pisces": { "element": "water", "modality": "mutable", "keywords": ["intuition", "sacrifice", "illusion"] }
+      },
+      "houses": {
+        "1": { "name": "House of Self", "keywords": ["identity", "appearance", "initiative"] },
+        "2": { "name": "House of Value", "keywords": ["money", "resources", "self-worth"] },
+        "3": { "name": "House of Communication", "keywords": ["siblings", "learning", "local travel"] },
+        "4": { "name": "House of Home", "keywords": ["family", "roots", "emotional foundation"] },
+        "5": { "name": "House of Pleasure", "keywords": ["creativity", "romance", "children"] },
+        "6": { "name": "House of Health", "keywords": ["service", "work", "health"] },
+        "7": { "name": "House of Partnership", "keywords": ["marriage", "contracts", "open enemies"] },
+        "8": { "name": "House of Transformation", "keywords": ["sex", "death", "shared resources", "taboo"] },
+        "9": { "name": "House of Philosophy", "keywords": ["higher learning", "travel", "religion"] },
+        "10": { "name": "House of Career", "keywords": ["public life", "reputation", "authority"] },
+        "11": { "name": "House of Community", "keywords": ["friends", "groups", "hopes and wishes"] },
+        "12": { "name": "House of the Unconscious", "keywords": ["secrets", "isolation", "spirituality"] }
+      },
+      "planets": {
+        "sun": { "type": "luminary", "keywords": ["vitality", "ego", "purpose"], "dignity_rules": { "domicile": ["leo"], "exaltation": ["aries"], "detriment": ["aquarius"], "fall": ["libra"] } },
+        "moon": { "type": "luminary", "keywords": ["emotions", "instincts", "nurturing"], "dignity_rules": { "domicile": ["cancer"], "exaltation": ["taurus"], "detriment": ["capricorn"], "fall": ["scorpio"] } },
+        "mercury": { "type": "personal", "keywords": ["mind", "communication", "reason"], "dignity_rules": { "domicile": ["gemini", "virgo"], "exaltation": ["virgo"], "detriment": ["sagittarius", "pisces"], "fall": ["pisces"] } },
+        "venus": { "type": "personal", "keywords": ["love", "beauty", "harmony"], "dignity_rules": { "domicile": ["taurus", "libra"], "exaltation": ["pisces"], "detriment": ["scorpio", "aries"], "fall": ["virgo"] } },
+        "mars": { "type": "personal", "keywords": ["action", "desire", "aggression"], "dignity_rules": { "domicile": ["aries", "scorpio"], "exaltation": ["capricorn"], "detriment": ["libra", "taurus"], "fall": ["cancer"] } },
+        "jupiter": { "type": "social", "keywords": ["expansion", "optimism", "abundance"], "dignity_rules": { "domicile": ["sagittarius", "pisces"], "exaltation": ["cancer"], "detriment": ["gemini", "virgo"], "fall": ["capricorn"] } },
+        "saturn": { "type": "social", "keywords": ["structure", "discipline", "limitation"], "dignity_rules": { "domicile": ["capricorn", "aquarius"], "exaltation": ["libra"], "detriment": ["cancer", "leo"], "fall": ["aries"] } },
+        "uranus": { "type": "transpersonal", "keywords": ["rebellion", "innovation", "sudden change"] },
+        "neptune": { "type": "transpersonal", "keywords": ["illusion", "dreams", "spirituality"] },
+        "pluto": { "type": "transpersonal", "keywords": ["transformation", "power", "shadow"] }
+      },
+      "bodies_and_points": {
+        "planets_core": ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"],
+        "asteroids_love_romance": ["Juno", "Eros", "Psyche", "Amor", "Valentine", "Cupido", "Aphrodite", "Sappho", "Union", "Alma", "Vesta", "Ceres"],
+        "asteroids_sex_taboo_kink": ["Lust", "Lilith", "Persephone", "Nessus", "Priapus", "Pan", "Bacchus", "Alinda", "Arsinoe", "Messalina", "Seeberg", "Randi", "Antinous", "Freia", "Zephyr", "Sado", "Hecate", "Proserpina"],
+        "asteroids_wealth_finance": ["Fortuna", "Tyche", "Amalthea", "Midas", "Mony", "Makemake", "Rockefellia", "Banks", "Opportunity", "Atira", "Forbes", "Wage", "Ceres"],
+        "asteroids_kundalini_sacred_sex": ["Kaali", "Union", "Priapus", "Parvati", "Tantra_custom", "Isis", "Osiris", "Siva", "Kundalini_custom"],
+        "asteroids_shadow_abuse_rage": ["Nessus", "Dejanira", "Medusa", "Lucifer", "Lilith", "Nemesis", "Sado", "Pandora", "Chaos", "Achilles", "Hecate"],
+        "asteroids_soulmate_twinflame": ["Eros", "Psyche", "Union", "Karma", "Destinn", "Angel", "Vertex_point", "Osiris", "Isis"],
+        "centaurs": ["Chiron", "Pholus", "Nessus", "Chariklo"],
+        "tnos_dwarfs": ["Pluto", "Eris", "Haumea", "Makemake", "Sedna", "Varuna", "Quaoar"],
+        "sensitive_points": ["Asc", "Desc", "MC", "IC", "Node_North", "Node_South", "Vertex", "AntiVertex", "Part_of_Fortune", "Part_of_Spirit", "Black_Moon_Lilith_true", "Black_Moon_Lilith_mean"]
+      },
+      "archetype_domains": {
+        "love_romance": {
+          "bodies": ["Venus", "Juno", "Eros", "Psyche", "Amor", "Valentine", "Cupido", "Aphrodite", "Sappho", "Union", "Alma", "Vesta", "Ceres"],
+          "extra_indicators": {
+            "patterns": ["Venus conjunct Juno", "Eros conjunct Psyche", "Sun conjunct Juno", "Moon conjunct Juno", "Venus trine/sextile Moon", "5th/7th rulers in mutual reception"],
+            "house_emphasis": ["5", "7", "8", "11"],
+            "sign_emphasis": ["Libra", "Taurus", "Cancer", "Pisces"]
+          }
+        },
+        "lust_taboo_kink": {
+          "bodies": ["Mars", "Pluto", "Lilith", "Lust", "Nessus", "Persephone", "Priapus", "Pan", "Bacchus", "Alinda", "Arsinoe", "Messalina", "Seeberg", "Randi", "Antinous", "Freia", "Zephyr", "Sado", "Hecate", "Proserpina"],
+          "extra_indicators": {
+            "patterns": ["Lilith or Lust conjunct Venus/Mars/Asc", "Nessus hard aspect Moon/Asc/IC (<=2°)", "Mars–Pluto hard aspect to 5th or 8th rulers", "clusters of sex asteroids in 5,8,12"],
+            "house_emphasis": ["5", "8", "12"]
+          }
+        },
+        "wealth_finance": {
+          "bodies": ["Jupiter", "Pluto", "Ceres", "Pallas", "Vesta", "Fortuna", "Tyche", "Amalthea", "Makemake", "Varuna", "Midas", "Rockefellia", "Banks", "Mony", "Atira", "Forbes", "Wage"],
+          "extra_indicators": {
+            "patterns": ["Jupiter conjunct/angle to Part_of_Fortune", "Money asteroid conjunct 2nd/8th/10th cusp", "Pluto trine Jupiter", "Venus/Jupiter in 2nd or 10th", "Stellium in 2nd or 8th"],
+            "house_emphasis": ["2", "8", "10", "11"],
+            "sign_emphasis": ["Taurus", "Scorpio", "Capricorn"]
+          }
+        },
+        "destiny_fate": {
+          "bodies": ["Node_North", "Node_South", "Karma", "Destinn", "Atropos", "Fortuna", "Tyche", "Angel", "Lachesis", "Osiris", "Isis"],
+          "extra_indicators": {
+            "patterns": ["Nodes on angles (Asc/Desc/MC/IC)", "Karma or Destinn conjunct Sun/Moon/Asc/MC", "Nodal axis in 4–10 or 1–7", "Fortuna tightly aspecting Nodes"]
+          }
+        },
+        "soulmate_twinflame": {
+          "pairs": [["Eros", "Psyche"], ["Sun", "Moon"], ["Asc", "Desc"], ["Venus", "Mars"], ["Union", "Karma"], ["Juno", "Jupiter"], ["Alma", "Psyche"], ["Osiris", "Isis"], ["Siva", "Parvati"]],
+          "extra_indicators": {
+            "angle_vertex": ["Vertex conjunct Sun/Moon/Venus/Mars", "Double-whammy Eros–Psyche aspects"],
+            "mirroring": ["Same rising sign or Sun–Moon sign swap", "Shared house overlays: each other's 7th/8th"]
+          }
+        },
+        "kundalini_sacred_sex": {
+          "bodies": ["Kaali", "Kundalini_custom", "Union", "Priapus", "Parvati", "Tantra_custom", "Pluto", "Venus", "Mars", "Chiron", "Eros", "Psyche", "Isis", "Osiris", "Siva"],
+          "extra_indicators": {
+            "houses": ["2", "5", "7", "8", "12"],
+            "patterns": ["Kaali or Union conjunct Sun/Moon/Asc/IC", "Priapus conjunct Venus/Mars/Pluto", "Kaali in 8th or 12th", "Kaali–Pluto or Kaali–Chiron hard aspects", "Node_North in 8th/12th with Kaali aspects"]
+          }
+        },
+        "shadow_abuse_rage": {
+          "bodies": ["Pluto", "Saturn", "Mars", "Lilith", "Asteroid_Lilith_1181", "Nessus", "Dejanira", "Medusa", "Nemesis", "Sado", "Lucifer", "Pandora", "Chaos", "Achilles", "Hecate", "Proserpina"],
+          "extra_indicators": {
+            "patterns": ["Nessus conjunct Dejanira (natal or synastry)", "Nessus/Dejanira/Lilith hard to Moon/Asc/IC", "Pluto or Saturn on IC or in 4th", "Stellium in 8th or 12th including dark asteroids", "Repeating hard 4–8–12 themes with Nodes"]
+          }
+        }
+      },
+      "aspect_keywords_by_pair": {
+        "sun_conjunct_moon": { "core_theme": "Unified will and emotion", "shadow": "Emotional self-centeredness", "growth": "Self-acceptance" },
+        "sun_square_moon": { "core_theme": "Inner conflict", "shadow": "Self-sabotage", "growth": "Conscious compromise" },
+        "venus_conjunct_mars": { "core_theme": "Sexual magnetism", "shadow": "Obsession", "growth": "Balanced passion" },
+        "mars_square_pluto": { "core_theme": "Intense power drive", "shadow": "Violence or coercion", "growth": "Harnessing power ethically" },
+        "nessus_conjunct_moon": { "core_theme": "Deep emotional wounding", "shadow": "Cycle of abuse", "growth": "Conscious healing of ancestral patterns" }
+      },
+      "weight_profiles": {
+        "natal_default": { "whole_chart": 0.2, "planetary_strength": 0.25, "angles_and_lights": 0.25, "aspect_patterns": 0.15, "house_emphasis": 0.15 },
+        "synastry_default": { "luminary_contacts": 0.25, "relationship_houses": 0.25, "venus_mars_links": 0.2, "saturn_links": 0.15, "outer_planet_contacts": 0.15 },
+        "composite_default": { "entity_identity": 0.3, "purpose_axis": 0.3, "relational_dynamics": 0.25, "shadow_work": 0.15 }
+      }
+    },
+    "pipelines": {
+      "natal_chart": {
+        "input_schema": { "required": ["birth_datetime", "location", "house_system"] },
+        "steps": [
+          { "id": "01_chart_identity_and_sect", "label": "Chart Identity and Sect", "operations": ["compute_local_sidereal_time", "determine_chart_sect", "extract_asc_mc_ic_dc", "assign_chart_ruler"], "outputs": ["sect", "angles", "chart_ruler"] },
+          { "id": "02_marks_whole_chart_pattern", "label": "Marks: Chart as a Whole", "operations": ["tally_elements", "tally_modalities", "detect_planetary_pattern", "compute_hemisphere_emphasis"], "outputs": ["element_balance", "modality_balance", "planetary_pattern", "whole_chart_theme_keywords"] },
+          { "id": "03_traditional_lordships_and_dignities", "label": "Traditional Lordships and Dignities", "operations": ["compute_house_rulers", "compute_essential_dignities", "compute_accidental_dignities"], "outputs": ["house_rulers", "planet_strength_table", "strongest_planets"] },
+          { "id": "04_arroyo_energy_profile", "label": "Arroyo: Energy and Subtone", "operations": ["derive_temperament_profile", "derive_emotional_style", "derive_mental_style"], "outputs": ["temperament_profile", "arroyo_energy_summary"] },
+          { "id": "05_angles_lights_and_chart_ruler", "label": "Angles, Lights, Chart Ruler", "operations": ["derive_asc_profile", "derive_mc_profile", "derive_sun_profile", "derive_moon_profile"], "outputs": ["core_identity_themes", "life_direction_themes"] },
+          { "id": "06_house_emphasis_and_life_areas", "label": "House Emphasis and Life Areas", "operations": ["count_planets_per_house", "score_house_emphasis", "trace_house_ruler_relationships"], "outputs": ["primary_life_areas", "house_ruler_relationships"] },
+          { "id": "07_aspects_and_configurations", "label": "Aspect Priorities and Patterns", "operations": ["filter_aspects_by_orb", "detect_configurations", "rank_aspects_by_weight"], "outputs": ["primary_aspects", "major_configurations"] },
+          { "id": "08_oreate_fine_grain_grid", "label": "Oreate: Fine-Grain Grid", "operations": ["compute_planet_degrees_within_sign", "map_degree_to_decan_duad", "pull_sign_house_grid_keywords"], "outputs": ["micro_keyword_profiles_by_planet"] },
+          {
+            "id": "09_natal_archetype_rubric",
+            "label": "Natal Archetype Domains",
+            "operations": [
+              { "name": "compute_love_strength", "logic": "Score = 3*tight_conjunctions(Venus/Juno/Eros/Psyche to Sun/Moon/Asc) + 2*harmonious_aspects + 1*placements_in_5_7_8 - 2*Saturn_hard_aspects + 1*extra_indicators_patterns" },
+              { "name": "compute_lust_taboo_strength", "logic": "Score = 3*hard_aspects(Mars/Pluto/Lilith/Nessus to personal points) + 2*placements_in_5_8_12 + 1*extra_sex_asteroid_count" },
+              { "name": "compute_wealth_strength", "logic": "Score = 3*benefic_hits(Jupiter/Fortuna/Midas to 2/8/10/11) + 2*asteroid_cusp_conjunctions - 2*malefic_blocks" },
+              { "name": "compute_destiny_fate_strength", "logic": "Score = 4*tight_Node_core_contacts + 2*Karma_Destinn_hits + 1*house_hits(4,8,9,10,12)" },
+              { "name": "compute_soulmate_twinflame_scores", "logic": "For each pair (Eros-Psyche, Sun-Moon, etc.): if conjunction orb<=3°, add 10/orb. Sum per archetype." },
+              { "name": "compute_kundalini_strength", "logic": "Score = 3*Kaali/Union/Isis/Osiris conjunctions to personal planets + 2*placements_in_kundalini_houses + 1*Pluto/Chiron_support" },
+              { "name": "compute_shadow_abuse_rage_risk", "logic": "Risk = 5*Nessus/Dejanira/Lilith to Moon/Asc + 4*Pluto/Saturn_hard_to_Moon/Asc - 3*Jupiter/Chiron_support" }
+            ],
+            "outputs": ["love_score_norm", "lust_taboo_score_norm", "wealth_score_norm", "soulmate_score", "twinflame_score", "kundalini_score_norm", "shadow_risk_score_norm", "natal_labels"]
+          }
+        ]
+      },
+      "synastry_chart": {
+        "input_schema": { "required": ["person_a", "person_b"] },
+        "steps": [
+          { "id": "S01_pair_context", "operations": ["load_individual_context"], "outputs": ["a_context", "b_context"] },
+          { "id": "S02_house_overlays", "operations": ["compute_house_overlays_a_into_b"], "outputs": ["relationship_house_summary"] },
+          { "id": "S03_inter_aspects", "operations": ["compute_inter_aspects"], "outputs": ["inter_aspects_filtered"] },
+          { "id": "S04_core_relational_axes", "operations": ["extract_sun_moon_contacts", "extract_venus_mars_contacts"], "outputs": ["core_bond_keywords"] },
+          { "id": "S05_saturn_nodes_chiron", "operations": ["extract_saturn_contacts", "extract_node_contacts"], "outputs": ["commitment_indicators", "karmic_theme_keywords"] },
+          {
+            "id": "S06_synastry_archetype_rubric",
+            "label": "Synastry Archetype Domains",
+            "operations": [
+              { "name": "compute_syn_love_score", "logic": "+4 per Venus/Juno/Eros/Psyche conjunction between charts, +2 per trine/sextile, -2 per Saturn hard aspect" },
+              { "name": "compute_syn_lust_taboo_score", "logic": "+3 per tight Mars/Pluto/Lilith contact to partner's personal points, +2 if overlays 5/8/12" },
+              { "name": "compute_syn_soulmate_twinflame_scores", "logic": "Sum pair-wise scores for defined pairs across both charts (Eros-Psyche, Sun-Moon, Osiris-Isis, etc.)" },
+              { "name": "compute_syn_shadow_abuse_risk", "logic": "Risk = +6 per Nessus conjunct Dejanira between charts, +4 per Nessus/Dejanira to partner's Moon/Asc, -3 per Jupiter/Chiron support" }
+            ],
+            "outputs": ["syn_love_score", "syn_lust_taboo_score", "syn_soulmate_score", "syn_twinflame_score", "syn_shadow_risk_score"]
+          }
+        ]
+      },
+      "composite_chart": {
+        "input_schema": { "required": ["person_a", "person_b", "reference_location"] },
+        "steps": [
+          { "id": "C01_midpoint_computation", "operations": ["compute_planet_midpoints", "compute_composite_angles"], "outputs": ["composite_planets", "composite_houses"] },
+          { "id": "C02_composite_chart_context", "operations": ["compute_composite_aspects"], "outputs": ["comp_context"] },
+          {
+            "id": "C03_composite_archetype_rubric",
+            "label": "Composite Archetype Domains",
+            "operations": [
+              { "name": "compute_composite_love_score", "logic": "Score density of love asteroids with composite Sun/Moon/Asc" },
+              { "name": "compute_composite_sex_score", "logic": "Combine intensity of Lilith/Lust patterns with Venus/Mars and 8th/12th emphasis" },
+              { "name": "compute_composite_shadow_score", "logic": "Density and severity of Dejanira/Nessus/Lilith/Pluto/Saturn entity-level signatures." }
+            ],
+            "outputs": ["comp_love_score", "comp_sex_score", "comp_shadow_score"]
+          }
+        ]
+      },
+      "progressed_chart": {
+        "input_schema": { "required": ["natal_chart", "target_datetime"] },
+        "steps": [
+          { "id": "P01_progressed_positions", "operations": ["compute_progressed_day_offset", "compute_progressed_planets"], "outputs": ["progressed_planets"] },
+          { "id": "P02_progressed_to_natal_aspects", "operations": ["compute_progressed_to_natal_aspects"], "outputs": ["prog_to_natal_aspects"] },
+          {
+            "id": "P03_progressed_archetype_triggers",
+            "label": "Progressed Archetype Triggers",
+            "operations": [
+              { "name": "compute_progressed_archetype_events", "logic": "Score progressed Sun/Moon/Asc/MC aspects to natal love/sex/wealth/kundalini/shadow bodies." }
+            ],
+            "outputs": ["progressed_archetype_events", "prog_love_activation", "prog_shadow_activation"]
+          }
+        ]
+      }
+    }
+  }
+}

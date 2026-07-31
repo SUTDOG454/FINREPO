@@ -1,0 +1,458 @@
+{
+  "astro_meta_engine_v35": {
+    "metadata": {
+      "name": "AstroMetaEngine_v3.5",
+      "version": "3.5.1",
+      "description": "Unified astrology engine combining planetary strength scoring, midpoint detection, archetype classification, synastry modeling, predictive timing, and Jungian archetypal layers.",
+      "author": "Astro Meta Engine v3.5",
+      "created_at": "2026-03-25T07:23:00-04:00"
+    },
+    "engine_core": {
+      "strength_scoring": {
+        "description": "Hybrid strength system combining Shadbala-inspired factors, Western dignity, angularity, and aspect load.",
+        "components": {
+          "positional_power": {
+            "inspired_by": "Shadbala Sthana Bala and Western sign-based dignity.",
+            "factors": ["sign_dignity_score", "house_type_score", "angularity_bonus"]
+          },
+          "aspect_power": {
+            "factors": ["number_of_major_aspects", "orb_tightness", "involvement_with_luminaries", "involvement_with_angles"]
+          },
+          "baseline_nature": {
+            "description": "Naisargika-like weighting of inherent planetary potency (Sun/Moon > outer planets)."
+          }
+        },
+        "weights": {
+          "angular_house_bonus": 1.5,
+          "succedent_house_bonus": 1.1,
+          "cadent_house_multiplier": 0.8,
+          "luminary_weight": 1.4,
+          "personal_planet_weight": 1.2,
+          "social_planet_weight": 1.1,
+          "outer_planet_weight": 1.0
+        }
+      },
+      "elemental_constitution": {
+        "elements": ["fire", "earth", "air", "water"],
+        "luminary_double_weight": true,
+        "interpretation_notes": [
+          "Fire: initiative, drive, enthusiasm.",
+          "Earth: practicality, embodiment, material focus.",
+          "Air: cognition, social exchange, abstraction.",
+          "Water: emotion, intuition, bonding."
+        ]
+      },
+      "house_emphasis": {
+        "house_types": { "angular": [1,4,7,10], "succedent": [2,5,8,11], "cadent": [3,6,9,12] },
+        "scoring": { "planet_count_weight": 1.0, "ruler_strength_weight": 0.7, "angular_emphasis_bonus": 1.3 }
+      },
+      "midpoint_detection": {
+        "orb_default_degrees": 2.0,
+        "cluster_definition": "3 or more midpoints within a 3° orb band, or multiple midpoints and a personal planet/angle.",
+        "interpretation_rules": [
+          "Sun/Moon midpoint = core relationship axis of identity and feeling.",
+          "Midpoints on angles or luminaries intensify life themes.",
+          "Outer planet on midpoint adds generational or transpersonal tone."
+        ]
+      },
+      "predictive_timing": {
+        "methods": ["transits", "secondary_progressions", "solar_arcs", "returns (solar, lunar)", "nodal_cycles"],
+        "rules": [
+          "Outer planet transits to luminaries/angles treated as major life phases.",
+          "Exact aspects (<= 1° orb) flagged as peak dates.",
+          "Progressed Moon used for phase tracking; progressed Sun for longer ego cycles."
+        ]
+      }
+    },
+    "aspect_library": {
+      "interpretation_guidelines": {
+        "synthesis_principles": [
+          "Never interpret aspects in isolation—always consider sign, house, dignity.",
+          "Outer planet aspects are generational unless involving angles or luminaries.",
+          "Applying aspects are more dynamic than separating.",
+          "Exact aspects (within 1°) are most powerful.",
+          "Aspects from angular houses are stronger.",
+          "Multiple aspects to same planet create complex dynamics.",
+          "Aspect patterns (T-square, Grand Trine, etc.) override individual aspects."
+        ],
+        "positive_use_vs_shadow": "Every aspect has constructive and destructive expressions—choice and consciousness determine expression.",
+        "timing_considerations": "Aspects activate at different life stages based on progressions and transits.",
+        "free_will": "Aspects show potential dynamics, not fated outcomes."
+      },
+      "aspects": {
+        "mars_jupiter_conj": {
+          "pair": ["Mars", "Jupiter"],
+          "aspect_type": "conjunction",
+          "axis": "action_expansion",
+          "basic_meaning": "Expanded action, successful activity, abundant energy.",
+          "positive_expressions": ["Success through action", "Abundant energy and enthusiasm", "Lucky in pursuits", "Good at sports and competition", "Confident action", "Marriage indicator"],
+          "challenges": [],
+          "synastry_note": "Can indicate high-energy relationships and mutual motivation when cross-chart."
+        },
+        "mars_saturn_conj": {
+          "pair": ["Mars", "Saturn"],
+          "aspect_type": "conjunction",
+          "axis": "action_limit",
+          "basic_meaning": "Disciplined action, controlled energy, frustrated drive.",
+          "positive_expressions": ["Disciplined and persistent", "Controlled strength", "Endurance", "Strategic action"],
+          "challenges": ["Blocked or frustrated energy", "Difficulty asserting self", "Chronic obstacles to action", "Anger suppression"],
+          "synastry_note": "In synastry, can bind people through shared struggle and hard work; may feel heavy or withholding."
+        },
+        "mars_uranus_conj": {
+          "pair": ["Mars", "Uranus"],
+          "aspect_type": "conjunction",
+          "axis": "action_freedom",
+          "basic_meaning": "Explosive action, sudden energy bursts, rebellion.",
+          "positive_expressions": ["Innovative action", "Quick reflexes", "Revolutionary energy", "Breakthroughs"],
+          "challenges": ["Accident-prone", "Erratic energy", "Impulsive and unpredictable", "Rebellious actions"],
+          "synastry_note": "Electric, unstable chemistry; exciting but volatile, especially when touching angles."
+        },
+        "mars_neptune_conj": {
+          "pair": ["Mars", "Neptune"],
+          "aspect_type": "conjunction",
+          "axis": "action_dissolution",
+          "basic_meaning": "Dissolved action, spiritual warrior, confused drive.",
+          "positive_expressions": ["Spiritual warrior", "Artistic action", "Compassionate assertiveness", "Dance, film, arts"],
+          "challenges": ["Weak will or follow-through", "Passive-aggressive", "Energy drains easily", "Susceptible to deception"],
+          "synastry_note": "Can give glamour and spiritual/erotic fantasy; also risk of confusion and idealization."
+        },
+        "mars_pluto_conj": {
+          "pair": ["Mars", "Pluto"],
+          "aspect_type": "conjunction",
+          "axis": "action_power",
+          "basic_meaning": "Powerful action, compulsive drive, dangerous energy.",
+          "psychological_theme": "Intense willpower, potential for violence or profound transformation.",
+          "positive_expressions": ["Incredible willpower and intensity", "Transformative action", "Surgical precision", "Sexual power", "Ability to face danger"],
+          "challenges": ["Dangerous or violent impulses", "Compulsive and obsessive", "Power struggles", "Destructive anger", "May attract violence", "Difficulty controlling intensity"],
+          "synastry_note": "Extremely intense physical and sexual connection; may bring obsession, power struggles, and deep transformation."
+        },
+        "jupiter_saturn_conj": {
+          "pair": ["Jupiter", "Saturn"],
+          "aspect_type": "conjunction",
+          "axis": "expansion_contraction",
+          "basic_meaning": "Expansion meets limitation, optimism meets realism.",
+          "positive_expressions": ["Balanced growth—neither too fast nor too slow", "Philosophical realism", "Potential to build lasting expansion", "Wisdom from experience"],
+          "challenges": ["Alternating optimism and pessimism", "Growth blocked by limitations", "Opportunity timing off"],
+          "synastry_note": "Often supportive for long-term cooperation and friendship; can cool or structure romantic passion."
+        },
+        "jupiter_uranus_conj": {
+          "pair": ["Jupiter", "Uranus"],
+          "aspect_type": "conjunction",
+          "axis": "expansion_freedom",
+          "basic_meaning": "Sudden expansion, breakthrough opportunities, revolutionary optimism.",
+          "positive_expressions": ["Unexpected opportunities", "Breakthrough success", "Revolutionary vision", "Freedom through growth"],
+          "challenges": [],
+          "synastry_note": "Liberating, future-oriented connection; can be erratic in commitment."
+        },
+        "jupiter_neptune_conj": {
+          "pair": ["Jupiter", "Neptune"],
+          "aspect_type": "conjunction",
+          "axis": "expansion_spirit",
+          "basic_meaning": "Spiritual expansion, mystical optimism, inspired vision.",
+          "positive_expressions": ["Spiritual growth", "Inspired creativity", "Compassionate expansion", "Mystical experiences"],
+          "challenges": ["Unrealistic expectations", "Spiritual bypassing", "Gullibility"],
+          "synastry_note": "High romantic/spiritual idealism; risk of shared illusion or escapism."
+        },
+        "jupiter_pluto_conj": {
+          "pair": ["Jupiter", "Pluto"],
+          "aspect_type": "conjunction",
+          "axis": "expansion_power",
+          "basic_meaning": "Powerful expansion, transformative success, intense growth.",
+          "positive_expressions": ["Powerful success and influence", "Transformative growth", "Capacity to handle power well", "Regenerative success"],
+          "challenges": ["Fanaticism or extremism", "Power obsession", "Ethical tests around wealth and influence"],
+          "synastry_note": "Can create a power-couple vibe; shared influence and big missions, with potential control issues."
+        },
+        "saturn_uranus_conj": {
+          "pair": ["Saturn", "Uranus"],
+          "aspect_type": "conjunction",
+          "axis": "structure_change",
+          "basic_meaning": "Structure meets change, tradition vs. innovation.",
+          "positive_expressions": ["Ability to reform systems", "Innovative engineering or design", "Bridging conservative and progressive forces"],
+          "challenges": ["Tension between old and new", "Sudden limitations or sudden liberation", "Structural upheaval"],
+          "synastry_note": "Can bring instability and stress around commitments; breakups/breakthroughs pattern in relationships."
+        },
+        "saturn_neptune_conj": {
+          "pair": ["Saturn", "Neptune"],
+          "aspect_type": "conjunction",
+          "axis": "structure_dissolution",
+          "basic_meaning": "Structure meets dissolution, reality vs. fantasy.",
+          "positive_expressions": ["Can manifest spiritual ideals", "Disciplined creativity", "Grounded spirituality"],
+          "challenges": ["Depression from disillusionment", "Difficulty trusting life or the universe", "Chronic anxiety or vague fears"],
+          "synastry_note": "Reality-testing of shared dreams; one partner may feel they carry the other’s confusion or sacrifice."
+        },
+        "saturn_pluto_conj": {
+          "pair": ["Saturn", "Pluto"],
+          "aspect_type": "conjunction",
+          "axis": "structure_power",
+          "basic_meaning": "Limitation meets power, intense karmic lessons.",
+          "positive_expressions": ["Can handle extreme pressure", "Transforms through discipline", "Builds real, lasting power"],
+          "challenges": ["Heavy karmic burdens", "Power through control and fear", "Difficult, sometimes harsh transformations", "Oppressive structures"],
+          "synastry_note": "Karmic, weighty bonds; potential for mutual empowerment or entrapment."
+        }
+      },
+      "outer_generational": {
+        "uranus_neptune": {
+          "pair": ["Uranus", "Neptune"],
+          "note": "Generational aspect, affects entire cohorts unless strongly tied to personal points.",
+          "themes": "Revolution meets spirituality, innovation in consciousness, collective shifts in ideals."
+        },
+        "uranus_pluto": {
+          "pair": ["Uranus", "Pluto"],
+          "note": "Generational aspect, shapes eras of upheaval.",
+          "themes": "Revolutionary transformation, breakdown of structures, radical empowerment.",
+          "square_annotation": "Major generational challenge aspect (e.g., 2012–2015 exact square period); intensifies crisis and awakening processes."
+        },
+        "neptune_pluto": {
+          "pair": ["Neptune", "Pluto"],
+          "note": "Very long-term generational aspect.",
+          "themes": "Spiritual transformation, deep shifts in the collective unconscious, myth and power reconfiguration."
+        }
+      }
+    },
+    "jungian_archetypal_framework": {
+      "schema": {
+        "name": "JungianArchetypalAstrologyFramework",
+        "version": "1.2",
+        "description": "Jungian, archetypal, natal & synastry scoring and protocol",
+        "data_types": {
+          "Archetype": "Defines planetary archetypes and integration questions.",
+          "CoupleArchetype": "Defines synastry archetypal contracts with scoring.",
+          "ShadowPhaseTask": "Defines tasks for a given shadow work phase.",
+          "Multiplier": "Defines conditional multipliers for scores."
+        }
+      },
+      "framework": {
+        "meta": {
+          "theory_basis": [
+            "Planets as Jungian archetypes (Sun = Self/Hero, Moon = Mother/Child, Mercury = Trickster/Messenger, Venus = Lover, Mars = Warrior, Jupiter = Sage, Saturn = Authority/Shadow, Uranus = Rebel, Neptune = Mystic, Pluto = Transformer).",
+            "Aspects as dramatized relationships between archetypes (conjunction = fusion, square = conflict/complex, opposition = projection axis, trine = easy integration, sextile = opportunity).",
+            "Chart as map of individuation: movement of transits/progressions = activation of archetypal complexes and shadow material."
+          ],
+          "usage_modes": ["NatalArchetypeScoring", "SynastryCoupleContractScoring", "ShadowPhaseTracking", "PredictiveActivationMapping"]
+        },
+        "scoring": {
+          "base_weights": {
+            "luminary_archetypes": 1.5,
+            "personal_planet_archetypes": 1.3,
+            "social_planet_archetypes": 1.1,
+            "outer_archetypes": 1.0,
+            "angle_contact_multiplier": 1.4,
+            "exact_aspect_multiplier": 1.3,
+            "repeated_theme_multiplier": 1.2
+          },
+          "aspect_archetype_weights": {
+            "conjunction": 1.0,
+            "square": 0.9,
+            "opposition": 0.9,
+            "trine": 0.8,
+            "sextile": 0.7
+          },
+          "shadow_intensity_weights": {
+            "malefic_involved": 1.2,
+            "outer_planet_to_luminary": 1.3,
+            "outer_to_angle": 1.4
+          }
+        }
+      },
+      "individual_archetypes": [
+        {
+          "id": "SUN_SELF_HERO",
+          "planet": "Sun",
+          "jungian_archetype": "Self / Hero",
+          "keywords": ["identity", "vitality", "central purpose", "integration drive"],
+          "shadow_keywords": ["ego inflation", "narcissism", "burnout from over-identification with role"],
+          "integration_questions": [
+            "Where am I over-identifying with my outer identity or role?",
+            "What would a more whole, integrated version of me look like beyond my current persona?",
+            "Where is life asking me to step into authentic leadership rather than perform it?"
+          ],
+          "scoring_rules": {
+            "base_score": 10,
+            "modifiers": [
+              { "condition": "Sun_in_fire_or_fixed_sign", "score_delta": 2 },
+              { "condition": "Sun_conj_angle", "score_delta": 3 },
+              { "condition": "Sun_square_Saturn_or_Pluto", "score_delta": 2, "flags_add": ["HERO_SHADOW_TEST"] }
+            ]
+          }
+        },
+        {
+          "id": "MOON_MOTHER_CHILD",
+          "planet": "Moon",
+          "jungian_archetype": "Mother / Inner Child",
+          "keywords": ["emotional security", "nurturing", "habit", "belonging"],
+          "shadow_keywords": ["neediness", "emotional regression", "caretaking as control"],
+          "integration_questions": [
+            "What actually nourishes me versus what I reach for by habit?",
+            "Where do I unconsciously repeat my early bonding patterns?",
+            "How can I re-parent the parts of me that still feel unmet?"
+          ],
+          "scoring_rules": {
+            "base_score": 10,
+            "modifiers": [
+              { "condition": "Moon_in_water_sign_or_angular", "score_delta": 2 },
+              { "condition": "Moon_hard_aspect_to_Pluto_or_Uranus", "score_delta": 2, "flags_add": ["ATTACHMENT_TRAUMA_COMPLEX"] }
+            ]
+          }
+        },
+        {
+          "id": "MARS_WARRIOR",
+          "planet": "Mars",
+          "jungian_archetype": "Warrior",
+          "keywords": ["drive", "assertion", "anger", "sexual energy"],
+          "shadow_keywords": ["aggression", "violence", "self-sabotaging impulsivity"],
+          "integration_questions": [
+            "Where do I suppress anger instead of channeling it cleanly?",
+            "What does ‘healthy aggression’ look like for me?",
+            "Where am I fighting battles that are not truly mine?"
+          ],
+          "scoring_rules": {
+            "base_score": 8,
+            "modifiers": [
+              { "condition": "Mars_conj_Jupiter", "score_delta": 2, "flags_add": ["EXPANSIVE_WARRIOR"], "notes": "High energy, success through action; watch excess or overextension." },
+              { "condition": "Mars_conj_Saturn", "score_delta": 2, "flags_add": ["DISCIPLINED_WARRIOR_SHADOW"], "notes": "Can sustain effort but prone to frustration and anger inhibition." },
+              { "condition": "Mars_conj_Pluto", "score_delta": 3, "flags_add": ["INTENSE_WARRIOR_SHADOW"], "notes": "Extremely powerful drive; transformative or destructive depending on consciousness." }
+            ]
+          }
+        }
+      ],
+      "synastry_couple_archetypes": {
+        "SUN_MOON_CORE_POLARITY": {
+          "id": "SUN_MOON_CORE_POLARITY",
+          "description": "Core ego–feeling polarity between charts, mirroring Jung’s anima/animus dynamics.",
+          "conditions": ["PersonA_Sun_conj_or_opp_PersonB_Moon", "orb <= 6"],
+          "archetypal_contract": "You constellate each other’s basic story of ‘who I am’ and ‘how I feel held.’ Strong marriage/companionship signature noted in Jung’s work with marriage charts.",
+          "scores": { "bonding_score": 9, "projection_score": 8, "growth_potential_score": 8 },
+          "questions_for_couple": [
+            "Where do we expect the other to play a parental or saving role?",
+            "How do our needs for recognition (Sun) and safety (Moon) support or clash with each other?",
+            "What happens when one of us changes the script of how we ‘should’ be?"
+          ]
+        },
+        "MARS_PLUTO_SYNASTRY_CONJ": {
+          "id": "MARS_PLUTO_SYNASTRY_CONJ",
+          "description": "Mars of one person conjunct Pluto of the other; archetype of Erotic Warrior meets Underworld Transformer.",
+          "conditions": ["PersonA_Mars_conj_PersonB_Pluto OR PersonB_Mars_conj_PersonA_Pluto", "orb <= 4"],
+          "archetypal_contract": "Embodiment of intense, often obsessive erotic and power dynamics. The relationship becomes a crucible for shadow confrontation around desire, control, and vulnerability.",
+          "scores": { "bonding_score": 9, "obsession_score": 10, "volatility_score": 9, "transformative_potential_score": 10 },
+          "questions_for_couple": [
+            "Where do we act out power struggles instead of naming our fears directly?",
+            "How can we create safety while exploring deep erotic and emotional intensity?",
+            "What part of my own shadow does the other person’s power or sexuality constellate?"
+          ]
+        },
+        "JUPITER_SATURN_COACH_CONTRACT": {
+          "id": "JUPITER_SATURN_COACH_CONTRACT",
+          "description": "One partner’s Jupiter strongly aspecting the other’s Saturn or vice versa.",
+          "conditions": ["PersonA_Jupiter_conj_or_trine_or_square_PersonB_Saturn OR PersonB_Jupiter_*_PersonA_Saturn", "orb <= 5"],
+          "archetypal_contract": "One plays mentor/expander, the other realist/critic; together they can build enduring growth or get stuck in hope vs. fear tension.",
+          "scores": { "bonding_score": 7, "stability_score": 8, "friction_score": 6 },
+          "questions_for_couple": [
+            "When do we encourage each other’s growth, and when do we limit it out of fear?",
+            "How can we turn our disagreements about risk into co-designed structures?",
+            "What shared long-term vision can unite Jupiter’s optimism with Saturn’s realism?"
+          ]
+        }
+      },
+      "antiscia_layer": {
+        "description": "Maps antiscia/contra-antiscia contacts as hidden or mirrored archetypal links.",
+        "rules": {
+          "antiscia_axis": ["0° Cancer–0° Capricorn", "0° Leo–0° Aquarius", "0° Virgo–0° Pisces", "0° Libra–0° Aries"],
+          "interpretation": "Planets in antiscia behave like subtle conjunctions; contra-antiscia like subtle oppositions, often expressing through projection and shadow.",
+          "weighting": { "antiscia_as_conj_multiplier": 0.5, "contra_antiscia_as_opp_multiplier": 0.5 }
+        }
+      },
+      "shadow_work_protocol": {
+        "phases": [
+          {
+            "id": "SHADOW_PHASE_1_AWARENESS",
+            "name": "Awareness & Projection-Tracking",
+            "description": "Initial phase of noticing projections, triggers, and recurring complexes as they show up in life and relationships.",
+            "entry_markers": [
+              "Strong emotional reactions to others (especially to Saturn, Pluto, Mars transits).",
+              "Dreams with recurring antagonists or persecutor figures.",
+              "Natal configurations with hard aspects involving Saturn, Pluto, Mars to luminaries or angles."
+            ],
+            "key_tasks": [
+              "Track emotional triggers daily and link them to natal complexes (e.g., Sun–Saturn, Moon–Pluto).",
+              "Journal where you feel ‘irrationally’ reactive and identify which archetype is constellated.",
+              "Name the shadow trait you most criticize in others and locate its natal symbol (planet/sign/house)."
+            ]
+          },
+          {
+            "id": "SHADOW_PHASE_2_DIALOGUE",
+            "name": "Active Imagination & Archetype Dialogue",
+            "description": "Phase of turning towards the shadow figures and complexes with curiosity and structured inner dialogue.",
+            "entry_markers": [
+              "Increased awareness of repeating patterns.",
+              "Readiness to explore imaginal work without collapsing into shame.",
+              "Transits/progressions to natal Neptune, Pluto, or 12th house rulers."
+            ],
+            "key_tasks": [
+              "Use active imagination to dialogue with a planet/archetype (e.g., your inner Mars Warrior or Saturn Critic).",
+              "Write letters between ego and shadow figure (e.g., between Sun and Saturn, or Venus and Pluto).",
+              "Symbolically externalize the complex (art, movement) to reduce identification and increase choice."
+            ]
+          },
+          {
+            "id": "SHADOW_PHASE_3_INTEGRATION",
+            "name": "Integration & Re-Patterning",
+            "description": "Phase where insight consolidates into new behaviours and relational patterns.",
+            "entry_markers": [
+              "Less charge around previous triggers.",
+              "Ability to own disowned traits with less shame.",
+              "Outer feedback that relationships are shifting."
+            ],
+            "key_tasks": [
+              "Design and practice new behaviours that honour both ego needs and shadow truths.",
+              "Create rituals to mark the release of old complexes (e.g., Saturn–Pluto vows, Venus–Neptune illusions).",
+              "Track new cycles (Jupiter, Saturn returns, Pluto phases) as opportunities to solidify integration."
+            ]
+          }
+        ]
+      },
+      "multipliers": {
+        "natal": [
+          {
+            "id": "ANGULAR_COMPLEX_MULTIPLIER",
+            "condition": "planet_or_aspect_in_angular_house",
+            "multiplier": 1.4,
+            "note": "Angular placements constellate archetypes more obviously in life events and identity."
+          },
+          {
+            "id": "LUMINARY_COMPLEX_MULTIPLIER",
+            "condition": "aspect_involving_Sun_or_Moon",
+            "multiplier": 1.3,
+            "note": "Sun/Moon aspects strongly colour Self and attachment patterns."
+          }
+        ],
+        "synastry": [
+          {
+            "id": "DOUBLE_WHAMMY_MULTIPLIER",
+            "condition": "mutual_aspects_between_same_planets_or_axes",
+            "multiplier": 1.5,
+            "note": "E.g., both charts show Venus–Pluto cross-links; amplifies theme and karmic feel."
+          },
+          {
+            "id": "ANGLE_CONTACT_MULTIPLIER",
+            "condition": "partner_planet_conjunct_angle",
+            "multiplier": 1.4,
+            "note": "Relationship strongly impacts identity, home, partnership style, or vocation."
+          }
+        ]
+      },
+      "metadata": {
+        "author": "Astro Meta Engine v3.5",
+        "integration_notes": [
+          "Designed to plug into MASTER_UNIFIED_ASTROLOGY_FRAMEWORK as the Jungian-Archetypal layer.",
+          "Archetype IDs are stable keys for mapping to narrative text, coaching prompts, and scoring dashboards.",
+          "SynastryCoupleArchetype objects can be cross-referenced with Magi linkages and nodal overlays."
+        ],
+        "sources_inspired": [
+          "Jung’s discussions of astrology and marriage charts.",
+          "Modern archetypal astrology that maps planets to Jungian figures.",
+          "Jungian-informed shadow work protocols and exercises."
+        ]
+      }
+    }
+  }
+}

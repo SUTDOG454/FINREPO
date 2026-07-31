@@ -1,0 +1,823 @@
+{
+  "framework_metadata": {
+    "title": "Unified Multi-Tradition Astrological Framework v2.0",
+    "synthesis_date": "2026-01-10",
+    "core_philosophies": [
+      "Arroyo Energy Language",
+      "Cunningham Rule of Three",
+      "Magi Society Geometry",
+      "Church of Light Astrodynes",
+      "Cammegh Spiral Methodology"
+    ],
+    "analysis_layers": ["geocentric", "heliocentric", "draconic"],
+    "ethical_foundation": "Empowerment over determinism; sovereignty first"
+  },
+
+  "chart_construction": {
+    "required_data": {
+      "birth_datetime_utc": "ISO 8601 format",
+      "birth_location": {
+        "latitude": "decimal degrees",
+        "longitude": "decimal degrees",
+        "timezone_offset": "hours from UTC"
+      },
+      "ephemeris_source": "Swiss Ephemeris (required)",
+      "house_system": {
+        "default": "Placidus",
+        "alternatives": ["Whole Sign", "Campanus", "Alcabitius", "Koch"],
+        "use_cases": {
+          "Placidus": "Traditional analysis, Magi method",
+          "Campanus": "Tracy Marks synthesis, magical timing",
+          "Whole_Sign": "Hellenistic, simplicity",
+          "Alcabitius": "Medieval, magical operations"
+        }
+      }
+    },
+
+    "celestial_bodies": {
+      "luminaries": {
+        "Sun": {
+          "order": 1,
+          "intelligence_type": "Primary Consciousness",
+          "keywords": ["conscious will", "vitality", "essential self", "ego"],
+          "base_orb_modifier": 2.0,
+          "points_in_scoring": 2
+        },
+        "Moon": {
+          "order": 2,
+          "intelligence_type": "Primary Consciousness",
+          "keywords": ["unconscious", "emotions", "security needs", "soul memory"],
+          "base_orb_modifier": 2.0,
+          "points_in_scoring": 2
+        }
+      },
+
+      "personal_planets": {
+        "Mercury": {
+          "order": 3,
+          "intelligence_type": "Cognitive",
+          "keywords": ["communication", "logic", "mediation", "thinking"],
+          "spiral_parts_of_nothing": 4.0,
+          "points_in_scoring": 1
+        },
+        "Venus": {
+          "order": 4,
+          "intelligence_type": "Relational",
+          "keywords": ["love", "values", "attraction", "beauty", "harmony"],
+          "spiral_parts_of_nothing": 1.333,
+          "points_in_scoring": 1
+        },
+        "Mars": {
+          "order": 5,
+          "intelligence_type": "Assertive",
+          "keywords": ["action", "desire", "aggression", "sexuality", "drive"],
+          "spiral_parts_of_nothing": 0.444,
+          "points_in_scoring": 1
+        }
+      },
+
+      "social_planets": {
+        "Jupiter": {
+          "order": 6,
+          "intelligence_type": "Expansion",
+          "keywords": ["growth", "wisdom", "abundance", "philosophy", "grace"],
+          "spiral_parts_of_nothing": 0.148,
+          "points_in_scoring": 1
+        },
+        "Saturn": {
+          "order": 7,
+          "intelligence_type": "Structure",
+          "keywords": ["limitation", "discipline", "mastery", "karma", "lead vessel"],
+          "spiral_parts_of_nothing": 0.049,
+          "points_in_scoring": 1
+        }
+      },
+
+      "transpersonal_planets": {
+        "Chiron": {
+          "order": 8,
+          "body_type": "Centaur",
+          "intelligence_type": "Healing Bridge",
+          "keywords": ["wounded healer", "initiation", "teaching through wounds"],
+          "points_in_scoring": 1
+        },
+        "Uranus": {
+          "order": 9,
+          "intelligence_type": "Awakening",
+          "keywords": ["revolution", "innovation", "liberation", "conception point"],
+          "spiral_parts_of_nothing": 0.016,
+          "prenatal_stage": "Conception",
+          "points_in_scoring": 1
+        },
+        "Neptune": {
+          "order": 10,
+          "intelligence_type": "Transcendence",
+          "keywords": ["dissolution", "unity", "spirituality", "interface womb"],
+          "spiral_parts_of_nothing": 0.005,
+          "prenatal_stage": "Interface",
+          "points_in_scoring": 1
+        },
+        "Pluto": {
+          "order": 11,
+          "intelligence_type": "Transformation",
+          "keywords": ["death-rebirth", "power", "phoenix fire", "total potential"],
+          "spiral_parts_of_nothing": 0.002,
+          "prenatal_stage": "Potential",
+          "points_in_scoring": 1
+        }
+      },
+
+      "additional_bodies": {
+        "Earth": {
+          "calculation": "heliocentric only",
+          "keywords": ["embodiment", "grounding", "manifestation"]
+        },
+        "North_Node": {
+          "type": "calculated point",
+          "keywords": ["future aspiration", "soul growth", "destiny"],
+          "points_in_scoring": 1
+        },
+        "South_Node": {
+          "type": "calculated point",
+          "keywords": ["past mastery", "comfort zone", "ancestral blessing"],
+          "points_in_scoring": 1
+        }
+      }
+    },
+
+    "angles_and_sensitive_points": {
+      "Ascendant": {
+        "abbreviation": "ASC",
+        "keywords": ["identity", "self-expression", "mask", "approach to life"],
+        "points_in_scoring": 2,
+        "angular_power": 5
+      },
+      "Midheaven": {
+        "abbreviation": "MC",
+        "keywords": ["career", "public image", "destiny", "calling"],
+        "points_in_scoring": 2,
+        "angular_power": 5
+      },
+      "Descendant": {
+        "abbreviation": "DSC",
+        "keywords": ["partnerships", "projection", "what we seek in others"],
+        "points_in_scoring": 1,
+        "angular_power": 5
+      },
+      "Imum_Coeli": {
+        "abbreviation": "IC",
+        "keywords": ["home", "roots", "family", "foundation"],
+        "points_in_scoring": 1,
+        "angular_power": 5
+      },
+      "Vertex": {
+        "type": "calculated point",
+        "keywords": ["fated encounters", "destiny points", "karmic meetings"],
+        "points_in_scoring": 1
+      },
+      "Part_of_Fortune": {
+        "calculation": "ASC + Moon - Sun (day) | ASC + Sun - Moon (night)",
+        "keywords": ["worldly success", "joy", "manifestation", "gifts"]
+      },
+      "Part_of_Spirit": {
+        "calculation": "ASC + Sun - Moon",
+        "keywords": ["spiritual purpose", "true self-expression"]
+      }
+    }
+  },
+
+  "aspect_system": {
+    "major_aspects": {
+      "Conjunction": {
+        "degrees": 0,
+        "orbs": {
+          "Sun_Moon": 10,
+          "personal_planets": 8,
+          "social_planets": 6,
+          "outer_planets": 5,
+          "transit_super": 1.0
+        },
+        "meaning": "Intensity, fusion, subjective focus",
+        "harmony_value": 0,
+        "power_multiplier": 3.0
+      },
+      "Opposition": {
+        "degrees": 180,
+        "orbs": {
+          "Sun_Moon": 10,
+          "personal_planets": 8,
+          "social_planets": 6,
+          "outer_planets": 5,
+          "transit_super": 1.0
+        },
+        "meaning": "Polarity, awareness, externalization",
+        "harmony_value": -1.5,
+        "power_multiplier": 2.5
+      },
+      "Trine": {
+        "degrees": 120,
+        "orbs": {
+          "Sun_Moon": 8,
+          "personal_planets": 6,
+          "social_planets": 5,
+          "outer_planets": 4,
+          "transit_super": 0.5
+        },
+        "meaning": "Ease, flow, innate talent",
+        "harmony_value": 3.0,
+        "power_multiplier": 2.0
+      },
+      "Square": {
+        "degrees": 90,
+        "orbs": {
+          "Sun_Moon": 8,
+          "personal_planets": 6,
+          "social_planets": 5,
+          "outer_planets": 4,
+          "transit_super": 0.5
+        },
+        "meaning": "Tension, growth challenge, dynamic friction",
+        "harmony_value": -2.0,
+        "power_multiplier": 2.5
+      },
+      "Sextile": {
+        "degrees": 60,
+        "orbs": {
+          "Sun_Moon": 6,
+          "personal_planets": 4,
+          "social_planets": 3,
+          "outer_planets": 2,
+          "transit_super": 0.5
+        },
+        "meaning": "Opportunity, support, cooperation",
+        "harmony_value": 2.0,
+        "power_multiplier": 1.5
+      }
+    },
+
+    "minor_aspects": {
+      "Quincunx": {
+        "degrees": 150,
+        "orbs": {
+          "Sun_Moon": 3,
+          "personal_planets": 2,
+          "social_planets": 1.5,
+          "outer_planets": 1,
+          "transit_super": 0.1
+        },
+        "meaning": "Subtle irritation, constant adjustment, doesn't fit",
+        "harmony_value": -1.0,
+        "power_multiplier": 1.2
+      },
+      "Sesquiquadrate": {
+        "degrees": 135,
+        "orbs": {
+          "all": 1.5
+        },
+        "meaning": "Friction seeking release",
+        "harmony_value": -1.0,
+        "power_multiplier": 1.0
+      },
+      "Semi_Sextile": {
+        "degrees": 30,
+        "orbs": {
+          "all": 2
+        },
+        "meaning": "Minor adjustment, mild support",
+        "harmony_value": 0.5,
+        "power_multiplier": 0.5
+      }
+    },
+
+    "declination_aspects": {
+      "Parallel": {
+        "calculation": "Same declination within orb",
+        "orb": 1.0,
+        "meaning": "Functions as high-precision conjunction",
+        "harmony_value": 0,
+        "power_multiplier": 2.5
+      },
+      "Contra_Parallel": {
+        "calculation": "Opposite declination within orb",
+        "orb": 1.0,
+        "meaning": "Functions as high-precision opposition",
+        "harmony_value": -1.0,
+        "power_multiplier": 2.0
+      }
+    },
+
+    "aspect_patterns": {
+      "Grand_Cross": {
+        "components": "4 planets in square, forming 2 oppositions",
+        "power_points": 5,
+        "meaning": "Maximum tension and power; cardinal/fixed/mutable crisis"
+      },
+      "T_Square": {
+        "components": "3 planets: 2 in opposition, both square 3rd (apex)",
+        "power_points": 4,
+        "meaning": "Focused pressure; apex is release point"
+      },
+      "Kite": {
+        "components": "Grand Trine + planet opposite one point (2 sextiles)",
+        "power_points": 4,
+        "meaning": "Directed talent; opposition gives purpose to ease"
+      },
+      "Grand_Trine": {
+        "components": "3 planets trine each other (120° apart)",
+        "power_points": 3,
+        "meaning": "Ease, flow, natural talent; risk of complacency"
+      },
+      "Yod": {
+        "components": "2 planets sextile + both quincunx 3rd (apex)",
+        "power_points": 3,
+        "meaning": "Finger of God; fated mission requiring constant adjustment"
+      },
+      "Mystic_Rectangle": {
+        "components": "2 oppositions sextile each other (4 planets)",
+        "power_points": 3,
+        "meaning": "Balanced tension creates opportunities"
+      },
+      "Thor_Hammer": {
+        "components": "2 planets square + both sesquiquadrate 3rd (apex)",
+        "power_points": 2,
+        "meaning": "God's Fist; explosive energy seeking release"
+      },
+      "Stellium": {
+        "components": "3+ planets in same sign or house",
+        "power_points": 2,
+        "meaning": "Concentrated focus; life theme emphasis"
+      }
+    }
+  },
+
+  "dignity_system": {
+    "essential_dignity": {
+      "Domicile": {
+        "score": 5,
+        "description": "Planet in own sign; maximum authority and ease",
+        "examples": {
+          "Sun": "Leo",
+          "Moon": "Cancer",
+          "Mercury": ["Gemini", "Virgo"],
+          "Venus": ["Taurus", "Libra"],
+          "Mars": ["Aries", "Scorpio"],
+          "Jupiter": ["Sagittarius", "Pisces"],
+          "Saturn": ["Capricorn", "Aquarius"]
+        }
+      },
+      "Exaltation": {
+        "score": 4,
+        "description": "Planet at peak power; honored guest",
+        "examples": {
+          "Sun": "Aries",
+          "Moon": "Taurus",
+          "Mercury": "Virgo",
+          "Venus": "Pisces",
+          "Mars": "Capricorn",
+          "Jupiter": "Cancer",
+          "Saturn": "Libra"
+        }
+      },
+      "Triplicity": {
+        "score": 3,
+        "description": "Elemental support; community alignment"
+      },
+      "Term": {
+        "score": 2,
+        "description": "Local jurisdiction within specific degrees"
+      },
+      "Face": {
+        "score": 1,
+        "description": "Minimal positive dignity; decan ruler"
+      },
+      "Peregrine": {
+        "score": 0,
+        "description": "No inherent dignity; resource-dependent"
+      },
+      "Detriment": {
+        "score": -3,
+        "description": "Opposite rulership; uncomfortable expression",
+        "examples": {
+          "Sun": "Aquarius",
+          "Moon": "Capricorn",
+          "Mercury": ["Sagittarius", "Pisces"],
+          "Venus": ["Aries", "Scorpio"],
+          "Mars": ["Libra", "Taurus"]
+        }
+      },
+      "Fall": {
+        "score": -4,
+        "description": "Opposite exaltation; weakened function",
+        "examples": {
+          "Sun": "Libra",
+          "Moon": "Scorpio",
+          "Mercury": "Pisces",
+          "Venus": "Virgo",
+          "Mars": "Cancer",
+          "Jupiter": "Capricorn",
+          "Saturn": "Aries"
+        }
+      }
+    },
+
+    "accidental_dignity": {
+      "Angular_Houses": {
+        "houses": [1, 4, 7, 10],
+        "score": 5,
+        "description": "Engines of life; visible and powerful"
+      },
+      "Succedent_Houses": {
+        "houses": [2, 5, 8, 11],
+        "score": 3,
+        "description": "Resource management; personal desires"
+      },
+      "Cadent_Houses": {
+        "houses": [3, 6, 9, 12],
+        "score_range": [-5, 2],
+        "description": "Context-dependent; 12th house penalty -5"
+      },
+      "Conjunction_to_Angle": {
+        "orb": 10,
+        "score": 5,
+        "description": "Especially ASC or MC"
+      }
+    },
+
+    "special_conditions": {
+      "Mutual_Reception": {
+        "score": 5,
+        "description": "Two planets in each other's signs; trade places energetically"
+      },
+      "Out_of_Bounds": {
+        "declination_threshold": 23.45,
+        "score": 3,
+        "description": "Maverick energy; operates outside normal boundaries"
+      },
+      "Stationary": {
+        "orb_from_station": 1,
+        "score": 4,
+        "description": "Frozen power; major life theme"
+      },
+      "Retrograde": {
+        "score_by_count": {
+          "0_1": 0,
+          "2_3": 1,
+          "4_5": 2,
+          "6_plus": 3
+        },
+        "description": "Internalized energy; karmic review; old soul indicator"
+      },
+      "Critical_Degrees": {
+        "0_degrees": {
+          "score": 3,
+          "description": "Fresh start; Aries Point; public visibility"
+        },
+        "29_degrees": {
+          "score": 2,
+          "description": "Anaretic; mastery or crisis; karmic completion"
+        }
+      }
+    }
+  },
+
+  "strength_calculation": {
+    "formula": "TOTAL_STRENGTH = (Essential_Dignity × 2.0) + (Accidental_Dignity × 1.5) + (Aspect_Harmony_Net × 1.0) + (Special_Conditions × 0.5)",
+    
+    "components": {
+      "Essential_Dignity": "Sum of domicile, exaltation, detriment, fall scores",
+      "Accidental_Dignity": "House position + angular proximity",
+      "Aspect_Harmony_Net": "Σ(Harmony_Values × Exactitude_Multiplier)",
+      "Special_Conditions": "Retrograde + OOB + Stationary + Critical + Helio_Super"
+    },
+
+    "exactitude_multiplier": "1 - (Actual_Orb / Maximum_Orb)",
+
+    "astrodyne_calculation": {
+      "Power": "Essential_Points + Accidental_Points + Declination_Sync",
+      "Harmony": "Σ(Beneficial_Aspects + Mutual_Reception)",
+      "Discord": "Σ(Challenging_Aspects)",
+      "Net_Cosmic_Function": "Power × (Harmony / Discord_Ratio)"
+    },
+
+    "interpretation_thresholds": {
+      "90_100": "Master-level planet; dominant life force",
+      "70_89": "Strong functional expression",
+      "50_69": "Moderate, context-dependent",
+      "30_49": "Challenged; requires conscious development",
+      "below_30": "Significant growth area; potential shadow"
+    }
+  },
+
+  "elemental_modal_analysis": {
+    "elements": {
+      "Fire": {
+        "signs": ["Aries", "Leo", "Sagittarius"],
+        "keywords": ["spirit", "inspiration", "vision", "leadership", "enthusiasm"],
+        "strong_count": "6+",
+        "weak_count": "<3",
+        "magic_application": "Inspiration and creative will"
+      },
+      "Earth": {
+        "signs": ["Taurus", "Virgo", "Capricorn"],
+        "keywords": ["form", "practicality", "manifestation", "grounding", "results"],
+        "strong_count": "6+",
+        "weak_count": "<3",
+        "magic_application": "Form and physical sensory work"
+      },
+      "Air": {
+        "signs": ["Gemini", "Libra", "Aquarius"],
+        "keywords": ["mind", "communication", "objectivity", "networking", "concepts"],
+        "strong_count": "6+",
+        "weak_count": "<3",
+        "magic_application": "Mind and language"
+      },
+      "Water": {
+        "signs": ["Cancer", "Scorpio", "Pisces"],
+        "keywords": ["soul", "emotion", "empathy", "intuition", "mysticism"],
+        "strong_count": "6+",
+        "weak_count": "<3",
+        "magic_application": "Emotion and intuitive depth"
+      }
+    },
+
+    "modalities": {
+      "Cardinal": {
+        "signs": ["Aries", "Cancer", "Libra", "Capricorn"],
+        "keywords": ["initiating", "action", "leadership", "crisis response"],
+        "crisis_nature": "Decisive action required"
+      },
+      "Fixed": {
+        "signs": ["Taurus", "Leo", "Scorpio", "Aquarius"],
+        "keywords": ["sustaining", "endurance", "loyalty", "resistance"],
+        "crisis_nature": "Rigid attachment and resistance"
+      },
+      "Mutable": {
+        "signs": ["Gemini", "Virgo", "Sagittarius", "Pisces"],
+        "keywords": ["adapting", "flexibility", "change", "synthesis"],
+        "crisis_nature": "Diffusion and uncertainty"
+      }
+    },
+
+    "scoring_system": {
+      "Sun_Moon": 2,
+      "planets": 1,
+      "angles": 1,
+      "total_points": 14,
+      "interpretation": {
+        "balanced": "All elements/modes within 20-30% of total",
+        "emphasized": "One element/mode >35%",
+        "deficient": "One element/mode <15%"
+      }
+    }
+  },
+
+  "asteroid_database": {
+    "major_asteroids": {
+      "Ceres": {
+        "number": 1,
+        "type": "Dwarf Planet",
+        "keywords": ["unconditional love", "nurturing", "mothering", "selfless care"],
+        "angular_score": 3
+      },
+      "Pallas": {
+        "number": 2,
+        "type": "Major Asteroid",
+        "keywords": ["wisdom", "strategy", "creative intelligence", "pattern recognition"],
+        "angular_score": 3
+      },
+      "Juno": {
+        "number": 3,
+        "type": "Major Asteroid",
+        "keywords": ["marriage", "commitment", "legal bonds", "spousal qualities"],
+        "angular_score": 3,
+        "synastry_weight": "high"
+      },
+      "Vesta": {
+        "number": 4,
+        "type": "Major Asteroid",
+        "keywords": ["sacred sex", "devotion", "ritual", "tantric practice"],
+        "angular_score": 3
+      }
+    },
+
+    "relationship_asteroids": {
+      "Eros": {
+        "number": 433,
+        "keywords": ["erotic love", "sexual desire", "passion", "creative eros"],
+        "conjunction_score": 2
+      },
+      "Psyche": {
+        "number": 16,
+        "keywords": ["soul love", "telepathy", "intuition", "soulmate indicator"],
+        "conjunction_score": 2
+      },
+      "Amor": {
+        "number": 1221,
+        "keywords": ["compassion", "empathy", "loving kindness", "path to self-love"],
+        "conjunction_score": 2
+      },
+      "Aphrodite": {
+        "number": 1388,
+        "keywords": ["love", "beauty", "fertility", "sexual connection"],
+        "conjunction_score": 2
+      },
+      "Valentine": {
+        "number": 447,
+        "keywords": ["pure love", "sacrifice", "unconditional", "genuine devotion"],
+        "conjunction_score": 2
+      },
+      "Cupido": {
+        "number": 763,
+        "keywords": ["infatuation", "attraction", "flirtation", "love-struck"],
+        "conjunction_score": 1
+      },
+      "Union": {
+        "number": 1585,
+        "keywords": ["marriage", "connection", "unity", "desire to merge"],
+        "conjunction_score": 2
+      },
+      "Destinn": {
+        "number": 6583,
+        "keywords": ["fate", "destiny", "soul agreements", "predestined meetings"],
+        "conjunction_score": 2
+      },
+      "Anteros": {
+        "number": 1943,
+        "keywords": ["reciprocated love", "returned affection", "mutual exchange"],
+        "conjunction_score": 2
+      }
+    },
+
+    "karmic_asteroids": {
+      "Karma": {
+        "number": 3811,
+        "keywords": ["karmic connections", "past life patterns", "natural understanding"],
+        "natal_score": 1,
+        "synastry_score": 2
+      },
+      "Nessus": {
+        "number": 7066,
+        "type": "Centaur",
+        "keywords": ["abuse", "betrayal", "karma patterns", "victimization healing"],
+        "natal_score": 1,
+        "synastry_score": 3,
+        "warning": "Critical synastry indicator for abuse dynamics"
+      },
+      "Dejanira": {
+        "number": 157,
+        "keywords": ["victimization", "betrayal", "codependency", "victim dynamics"],
+        "synastry_score": 2,
+        "pairs_with": "Nessus"
+      },
+      "Pholus": {
+        "number": 5145,
+        "type": "Centaur",
+        "keywords": ["small cause big effect", "turning points", "catalytic events"],
+        "score": 2
+      }
+    },
+
+    "sexual_expression_asteroids": {
+      "Kama": {
+        "number": 1387,
+        "keywords": ["lust", "sexuality", "taboo desires", "sexual values"],
+        "score": 1
+      },
+      "Lust": {
+        "number": 4386,
+        "keywords": ["sexual awakening", "intense desire", "uncontrollable need"],
+        "score": 1
+      },
+      "Priapus": {
+        "number": "h22",
+        "type": "Sensitive Point",
+        "keywords": ["phallic energy", "physical attraction", "need to merge sexually"],
+        "pairs_with": "Black Moon Lilith",
+        "score": 2
+      }
+    },
+
+    "lilith_trilogy": {
+      "Asteroid_Lilith": {
+        "number": 1181,
+        "keywords": ["equality", "rage", "demonized feminine", "embodied sexuality"],
+        "score": 2
+      },
+      "Black_Moon_Lilith": {
+        "number": "h13/h21",
+        "type": "Sensitive Point",
+        "keywords": ["magic", "tantric sex", "psychic", "kundalini", "animal magnetism"],
+        "score": 2
+      },
+      "Dark_Moon_Lilith": {
+        "number": "h58",
+        "type": "Sensitive Point",
+        "keywords": ["shadow", "sadomasochism", "emotional pain", "anti-mother"],
+        "score": 1,
+        "warning": "Handle with care; deep shadow work"
+      }
+    },
+
+    "tantric_kundalini_asteroids": {
+      "Kaali": {
+        "number": 4227,
+        "keywords": ["kundalini", "dark goddess", "tantric shakti", "primal activation"],
+        "score": 2
+      },
+      "Shiva": {
+        "number": 1170,
+        "keywords": ["sacred masculine", "tantric transformation", "phallic god"],
+        "score": 2
+      },
+      "Shakti": {
+        "number": 4230,
+        "keywords": ["sacred feminine", "kundalini", "goddess power", "serpent wisdom"],
+        "score": 2
+      }
+    },
+
+    "spouse_indicators": {
+      "Briede": {
+        "number": 19029,
+        "keywords": ["wife", "feminine partnership", "female spouse traits"],
+        "use": "For those attracted to women"
+      },
+      "Groom": {
+        "number": 5129,
+        "keywords": ["husband", "masculine partnership", "male spouse traits"],
+        "use": "For those attracted to men; use persona chart"
+      }
+    }
+  },
+
+  "heliocentric_layer": {
+    "purpose": "Soul purpose, cosmic alignment, financial potential",
+    "calculation": "Sun as center; Earth as body",
+    
+    "super_aspects": {
+      "definition": "Geocentric planet to heliocentric planet within 1.0° orb",
+      "score": 6,
+      "interpretation": "Soul purpose activation; genius potential",
+      "financial_indicators": {
+        "Jupiter_trine": "Expansion and abundance",
+        "Venus_conjunction": "Artistic and financial magnetism",
+        "Neptune_trine": "Spiritual/creative wealth"
+      }
+    },
+
+    "heliocentric_bodies": [
+      "Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"
+    ]
+  },
+
+  "draconic_layer": {
+    "purpose": "Karmic blueprints, past life contracts, causal reality",
+    "calculation": "Based on North Node at 0° Aries",
+    
+    "key_points": {
+      "Draconic_Sun": "Soul essence beyond ego",
+      "Draconic_Moon": "Soul memory and emotional inheritance",
+      "Draconic_Ascendant": "Soul's intended expression"
+    },
+
+    "activation_points": {
+      "Natal_planet_conjunct_Draconic_Angle": {
+        "score": 4,
+        "meaning": "Karmic activation; soul mission emphasis"
+      },
+      "Natal_Angle_conjunct_Draconic_Planet": {
+        "score": 3,
+        "meaning": "Past life talent brought forward"
+      }
+    }
+  },
+
+  "spiral_methodology": {
+    "source": "David Cammegh - The Astrology of God",
+    "core_principle": "Existence is the conversion of Nothing into Knowledge through 12 stages",
+    
+    "parts_of_nothing": {
+      "Mercury": 4.0,
+      "Venus": 1.333,
+      "Mars": 0.444,
+      "Jupiter": 0.148,
+      "Saturn": 0.049,
+      "Uranus": 0.016,
+      "Neptune": 0.005,
+      "Pluto": 0.002
+    },
+
+    "6_6_split": {
+      "Energy_Realm": {
+        "houses": [1, 2, 3, 4, 5, 6],
+        "meaning": "Current life karma; new knowledge acquisition"
+      },
+      "Spirit_Realm": {
+        "houses": [7, 8, 9, 10, 11, 12],
+        "meaning": "Past life knowledge; processed in death transitions"
+      }
+    },
+
+    "old_soul_calculation": {
+      "formula": "Sum Parts_of_Nothing for all planets in Houses 7-12",
+      "threshold": ">3.0 =

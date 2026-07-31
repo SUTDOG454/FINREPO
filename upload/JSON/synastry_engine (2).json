@@ -1,0 +1,668 @@
+{
+  "synastry_relationship_engine": {
+    "metadata": {
+      "module_name": "Complete Synastry & Relationship Analysis System",
+      "version": "2.0",
+      "methods_included": [
+        "Cross-Aspect Synastry",
+        "Composite Chart",
+        "Davison Relationship Chart",
+        "Combined Alignment Chart (Magi)",
+        "Asteroid Synastry",
+        "Nodal Synastry"
+      ]
+    },
+
+    "synastry_scoring_system": {
+      "total_possible_points": 100,
+      "interpretation_thresholds": {
+        "90_100": "Soulmate level - Exceptional compatibility, destined connection",
+        "75_89": "Highly compatible - Strong foundation for long-term relationship",
+        "60_74": "Compatible - Workable with effort, good potential",
+        "45_59": "Challenging - Requires significant compromise and growth",
+        "30_44": "Difficult - Major incompatibilities, high effort required",
+        "below_30": "Incompatible - Fundamental misalignment, not recommended"
+      },
+
+      "scoring_components": {
+        "romantic_attraction": {
+          "max_points": 25,
+          "factors": [
+            "Venus-Mars aspects",
+            "Sun-Moon aspects",
+            "Ascendant involvement",
+            "5th/8th house overlays"
+          ]
+        },
+        "emotional_compatibility": {
+          "max_points": 20,
+          "factors": [
+            "Moon-Moon aspects",
+            "Moon-Venus aspects",
+            "4th/12th house overlays",
+            "Water sign harmony"
+          ]
+        },
+        "intellectual_connection": {
+          "max_points": 15,
+          "factors": [
+            "Mercury-Mercury aspects",
+            "Sun-Mercury aspects",
+            "3rd/9th house overlays",
+            "Air sign compatibility"
+          ]
+        },
+        "long_term_stability": {
+          "max_points": 20,
+          "factors": [
+            "Saturn aspects (supportive not harsh)",
+            "Jupiter aspects",
+            "7th/10th house overlays",
+            "Earth sign grounding"
+          ]
+        },
+        "spiritual_soul_connection": {
+          "max_points": 15,
+          "factors": [
+            "North/South Node connections",
+            "Neptune aspects",
+            "12th house overlays",
+            "Vertex contacts"
+          ]
+        },
+        "growth_potential": {
+          "max_points": 5,
+          "factors": [
+            "Chiron aspects (healing together)",
+            "Pluto aspects (transformation)",
+            "Uranus aspects (evolution)"
+          ]
+        }
+      }
+    },
+
+    "cross_aspect_synastry": {
+      "person_a_planets_to_person_b_planets": {
+        "Sun_aspects": {
+          "A_Sun_conjunct_B_Sun": {
+            "points": 3,
+            "meaning": "Same core identity, easy understanding, but may lack polarity",
+            "orb": 8
+          },
+          "A_Sun_conjunct_B_Moon": {
+            "points": 5,
+            "meaning": "Perfect polarity, masculine-feminine balance, natural harmony",
+            "orb": 8,
+            "note": "One of best aspects for marriage"
+          },
+          "A_Sun_trine_B_Moon": {
+            "points": 4,
+            "meaning": "Easy emotional flow, natural comfort, supportive",
+            "orb": 6
+          },
+          "A_Sun_square_B_Moon": {
+            "points": -2,
+            "meaning": "Emotional friction, different needs, growth through tension",
+            "orb": 6
+          },
+          "A_Sun_opposite_B_Moon": {
+            "points": 3,
+            "meaning": "Magnetic attraction, complementary but challenging",
+            "orb": 8
+          },
+          "A_Sun_conjunct_B_Venus": {
+            "points": 5,
+            "meaning": "Love, appreciation, attraction, harmony",
+            "orb": 8
+          },
+          "A_Sun_conjunct_B_Mars": {
+            "points": 4,
+            "meaning": "Passion, energy, excitement, mutual activation",
+            "orb": 6
+          },
+          "A_Sun_conjunct_B_Ascendant": {
+            "points": 4,
+            "meaning": "A illuminates B's identity, natural visibility together",
+            "orb": 6
+          }
+        },
+
+        "Moon_aspects": {
+          "A_Moon_conjunct_B_Moon": {
+            "points": 4,
+            "meaning": "Shared emotional language, deep understanding, comfort",
+            "orb": 8,
+            "note": "Especially powerful if same element"
+          },
+          "A_Moon_trine_B_Moon": {
+            "points": 5,
+            "meaning": "Emotional ease, natural nurturing, compatible needs",
+            "orb": 6
+          },
+          "A_Moon_square_B_Moon": {
+            "points": -3,
+            "meaning": "Different emotional needs, domestic friction",
+            "orb": 6,
+            "growth": "Learn emotional flexibility"
+          },
+          "A_Moon_conjunct_B_Venus": {
+            "points": 5,
+            "meaning": "Emotional-romantic bliss, deep affection, tenderness",
+            "orb": 6,
+            "note": "Excellent for long-term love"
+          },
+          "A_Moon_conjunct_B_Mars": {
+            "points": 2,
+            "meaning": "Emotional passion, sexual chemistry, some volatility",
+            "orb": 6
+          },
+          "A_Moon_conjunct_B_Saturn": {
+            "points": -1,
+            "meaning": "Emotional restriction or commitment, B stabilizes A",
+            "orb": 6,
+            "note": "Can be supportive or cold depending on other aspects"
+          }
+        },
+
+        "Venus_aspects": {
+          "A_Venus_conjunct_B_Venus": {
+            "points": 3,
+            "meaning": "Shared values, similar love language, aesthetic harmony",
+            "orb": 6
+          },
+          "A_Venus_conjunct_B_Mars": {
+            "points": 5,
+            "meaning": "Classic romantic-sexual attraction, magnetic chemistry",
+            "orb": 6,
+            "note": "Man's Mars to Woman's Venus traditionally emphasized"
+          },
+          "A_Venus_trine_B_Mars": {
+            "points": 4,
+            "meaning": "Harmonious romantic-sexual flow, easy passion",
+            "orb": 6
+          },
+          "A_Venus_square_B_Mars": {
+            "points": 1,
+            "meaning": "Intense attraction with friction, passion with conflict",
+            "orb": 6
+          },
+          "A_Venus_conjunct_B_Jupiter": {
+            "points": 4,
+            "meaning": "Generosity, expansion in love, joy, abundance",
+            "orb": 6
+          },
+          "A_Venus_conjunct_B_Saturn": {
+            "points": 0,
+            "meaning": "Love with responsibility, commitment or restriction",
+            "orb": 6,
+            "note": "Neutral - can be loyal or cold"
+          },
+          "A_Venus_conjunct_B_Ascendant": {
+            "points": 4,
+            "meaning": "A finds B beautiful, natural attraction, charm",
+            "orb": 6
+          }
+        },
+
+        "Mars_aspects": {
+          "A_Mars_conjunct_B_Mars": {
+            "points": 2,
+            "meaning": "Shared drive and energy, competitive or collaborative",
+            "orb": 6,
+            "note": "Can be combative if other aspects are harsh"
+          },
+          "A_Mars_trine_B_Mars": {
+            "points": 3,
+            "meaning": "Harmonious action, good teamwork, compatible drives",
+            "orb": 6
+          },
+          "A_Mars_square_B_Mars": {
+            "points": -2,
+            "meaning": "Conflict in action, power struggles, arguments",
+            "orb": 6
+          },
+          "A_Mars_conjunct_B_Ascendant": {
+            "points": 3,
+            "meaning": "A energizes B, sexual attraction, assertiveness",
+            "orb": 6
+          }
+        },
+
+        "Jupiter_aspects": {
+          "A_Jupiter_conjunct_B_Sun": {
+            "points": 4,
+            "meaning": "A expands B's identity, optimism, growth, blessing",
+            "orb": 6
+          },
+          "A_Jupiter_conjunct_B_Moon": {
+            "points": 4,
+            "meaning": "Emotional expansion, A makes B feel abundant and secure",
+            "orb": 6
+          },
+          "A_Jupiter_conjunct_B_Venus": {
+            "points": 4,
+            "meaning": "Love expansion, generosity, joy in relationship",
+            "orb": 6
+          }
+        },
+
+        "Saturn_aspects": {
+          "A_Saturn_conjunct_B_Sun": {
+            "points": 0,
+            "meaning": "A provides structure or limits B's expression",
+            "orb": 6,
+            "note": "Can be karmic bond or oppressive"
+          },
+          "A_Saturn_conjunct_B_Moon": {
+            "points": -1,
+            "meaning": "Emotional responsibility or emotional coldness",
+            "orb": 6,
+            "note": "Karmic, can be loyal or restricting"
+          },
+          "A_Saturn_conjunct_B_Venus": {
+            "points": -1,
+            "meaning": "Love with duty, commitment or rejection",
+            "orb": 6,
+            "note": "Long-term commitment aspect but can feel cold"
+          },
+          "A_Saturn_trine_B_Sun_Moon_Venus": {
+            "points": 3,
+            "meaning": "Supportive structure, mature love, stability",
+            "orb": 6
+          }
+        },
+
+        "Uranus_aspects": {
+          "A_Uranus_conjunct_B_Sun_Moon_Venus": {
+            "points": 1,
+            "meaning": "Excitement, unpredictability, awakening, instability",
+            "orb": 6,
+            "note": "Thrilling but unstable; good for evolution, not security"
+          }
+        },
+
+        "Neptune_aspects": {
+          "A_Neptune_conjunct_B_Sun_Moon_Venus": {
+            "points": 2,
+            "meaning": "Spiritual romance, idealization, illusion or transcendence",
+            "orb": 6,
+            "note": "Beautiful but can be delusional"
+          }
+        },
+
+        "Pluto_aspects": {
+          "A_Pluto_conjunct_B_Sun": {
+            "points": 2,
+            "meaning": "Intense transformation, power dynamics, obsession",
+            "orb": 6,
+            "note": "Powerful but can be controlling"
+          },
+          "A_Pluto_conjunct_B_Moon": {
+            "points": 2,
+            "meaning": "Emotional intensity, deep bonding, power over emotions",
+            "orb": 6,
+            "note": "Profound but potentially manipulative"
+          },
+          "A_Pluto_conjunct_B_Venus": {
+            "points": 3,
+            "meaning": "Intense attraction, transformative love, possessiveness",
+            "orb": 6,
+            "note": "Passionate but obsessive potential"
+          }
+        }
+      },
+
+      "double_whammy_bonus": {
+        "definition": "When both people have the same aspect to each other",
+        "example": "A's Venus conjunct B's Mars AND B's Venus conjunct A's Mars",
+        "bonus_points": 3,
+        "meaning": "Reciprocal energy exchange, mutual experience of aspect"
+      }
+    },
+
+    "house_overlay_synastry": {
+      "person_a_planets_in_person_b_houses": {
+        "1st_House": {
+          "meaning": "A influences B's identity and self-image",
+          "Sun": "A illuminates B's personality, visibility together +3",
+          "Moon": "A nurtures B's sense of self, emotional comfort +3",
+          "Venus": "A brings love to B's identity, attraction +4",
+          "Mars": "A energizes B, sexual attraction, assertiveness +3",
+          "Jupiter": "A expands B's confidence, optimism +3",
+          "Saturn": "A provides structure or restriction to B's identity +1",
+          "Uranus": "A awakens B, excitement or instability +1",
+          "Neptune": "A idealizes B, spiritual romance or illusion +2",
+          "Pluto": "A transforms B, intensity, power dynamics +2"
+        },
+        "2nd_House": {
+          "meaning": "A influences B's resources, values, security",
+          "Venus": "A brings love through security, material gifts +2",
+          "Jupiter": "A expands B's resources, abundance +3",
+          "Saturn": "A provides financial responsibility or limits +1"
+        },
+        "3rd_House": {
+          "meaning": "A influences B's communication and learning",
+          "Mercury": "Easy communication, mental stimulation +3",
+          "Sun": "A illuminates B's ideas, teaching +2"
+        },
+        "4th_House": {
+          "meaning": "A influences B's home and emotional foundation",
+          "Moon": "Deep emotional security, home together +5",
+          "Venus": "Love at home, domestic bliss +4",
+          "Sun": "A brings identity to B's private world +3",
+          "Saturn": "Long-term commitment, family responsibility +2"
+        },
+        "5th_House": {
+          "meaning": "A influences B's creativity, romance, children",
+          "Sun": "Creative partnership, romantic fun +4",
+          "Venus": "Classic romance, pleasure, joy +5",
+          "Mars": "Passionate romance, sexual fun +4",
+          "Jupiter": "Abundant joy, children, expansion +3",
+          "Moon": "Emotional romance, nurturing children +3"
+        },
+        "6th_House": {
+          "meaning": "A influences B's daily routine and service",
+          "points": "Generally neutral to low chemistry +1",
+          "note": "Good for work partnerships, low for romance"
+        },
+        "7th_House": {
+          "meaning": "A becomes B's ideal partner archetype",
+          "Sun": "A is B's perfect match, marriage indicator +5",
+          "Moon": "Emotional partnership, ideal spouse +5",
+          "Venus": "Romantic ideal, marriage, partnership +5",
+          "Mars": "Passionate ideal partner +4",
+          "Jupiter": "Benevolent partner, expansion +4",
+          "Saturn": "Karmic marriage, commitment +3",
+          "note": "Most important house for marriage"
+        },
+        "8th_House": {
+          "meaning": "A influences B's sexuality, intimacy, transformation",
+          "Mars": "Intense sexual chemistry, primal attraction +4",
+          "Venus": "Deep intimate love, sexual-emotional fusion +4",
+          "Pluto": "Transformative sexuality, obsessive bonding +3",
+          "Moon": "Emotional depth, vulnerability, bonding +3",
+          "Sun": "Transformative partnership, deep merging +3"
+        },
+        "9th_House": {
+          "meaning": "A influences B's beliefs, expansion, adventure",
+          "Jupiter": "Philosophical alignment, travel together +3",
+          "Sun": "A expands B's worldview, teaching +2"
+        },
+        "10th_House": {
+          "meaning": "A influences B's career and public image",
+          "Sun": "A enhances B's career, public partnership +3",
+          "Saturn": "Professional partnership, career support +2"
+        },
+        "11th_House": {
+          "meaning": "A becomes B's friend, community connection",
+          "Venus": "Friendship-based love, social harmony +3",
+          "Moon": "Emotional friendship, shared ideals +2",
+          "Uranus": "Unconventional friendship, freedom +2"
+        },
+        "12th_House": {
+          "meaning": "A activates B's unconscious, spiritual, hidden",
+          "Neptune": "Spiritual twin flame, karmic connection +4",
+          "Moon": "Deep unconscious bonding, psychic link +3",
+          "Venus": "Secret or spiritual love, karmic romance +3",
+          "Sun": "A illuminates B's unconscious, spiritual mission +2",
+          "Pluto": "Deep karmic transformation, past life +3",
+          "note": "Can be beautiful or confusing; often karmic"
+        }
+      },
+
+      "composite_house_emphasis": {
+        "1st_House_stellium": "Relationship is about identity and self-discovery",
+        "4th_House_stellium": "Relationship is about home and emotional security",
+        "7th_House_stellium": "Relationship is about partnership itself, balance",
+        "8th_House_stellium": "Relationship is about transformation and deep intimacy",
+        "10th_House_stellium": "Relationship is about public achievement and career",
+        "12th_House_stellium": "Relationship is about spiritual growth and healing"
+      }
+    },
+
+    "composite_chart_analysis": {
+      "calculation": "Midpoint of all planetary pairs between two charts",
+      "purpose": "The relationship as its own living entity",
+      
+      "composite_sun": {
+        "meaning": "Core purpose and identity of the relationship itself",
+        "by_sign": {
+          "Aries": "Relationship purpose: Adventure, independence, pioneering together",
+          "Taurus": "Relationship purpose: Stability, sensory pleasure, building security",
+          "Gemini": "Relationship purpose: Communication, learning, versatility",
+          "Cancer": "Relationship purpose: Creating home, emotional nurturing",
+          "Leo": "Relationship purpose: Creative expression, joy, celebration",
+          "Virgo": "Relationship purpose: Service, refinement, practical support",
+          "Libra": "Relationship purpose: Balance, beauty, partnership mastery",
+          "Scorpio": "Relationship purpose: Transformation, depth, intimacy",
+          "Sagittarius": "Relationship purpose: Expansion, adventure, meaning",
+          "Capricorn": "Relationship purpose: Achievement, legacy, responsibility",
+          "Aquarius": "Relationship purpose: Innovation, friendship, community",
+          "Pisces": "Relationship purpose: Spiritual union, compassion, transcendence"
+        },
+        "by_house": {
+          "1st": "Relationship is about identity and self-discovery",
+          "4th": "Relationship is about creating home and family",
+          "5th": "Relationship is about creativity and joy",
+          "7th": "Relationship is about partnership itself",
+          "8th": "Relationship is about transformation and intimacy",
+          "10th": "Relationship is about public achievement",
+          "12th": "Relationship is about spiritual growth"
+        }
+      },
+
+      "composite_moon": {
+        "meaning": "Emotional needs and security of the relationship",
+        "critical_importance": "Shows how relationship feels, emotional compatibility"
+      },
+
+      "composite_venus": {
+        "meaning": "Love language and affection style of relationship",
+        "in_scorpio": "Deep, intense, transformative love",
+        "in_libra": "Balanced, harmonious, aesthetic love"
+      },
+
+      "composite_mars": {
+        "meaning": "How relationship takes action and expresses passion"
+      },
+
+      "composite_ascendant": {
+        "meaning": "How relationship presents to world, couple's persona"
+      },
+
+      "composite_aspects": {
+        "Sun_Moon_harmony": "Aligned purpose and emotional needs = strong relationship",
+        "Venus_Mars_harmony": "Love and passion aligned = sexual-romantic flow",
+        "Sun_Saturn_hard": "Relationship faces obstacles or karmic tests",
+        "Moon_Neptune_harmony": "Spiritual-emotional fusion, compassionate bond"
+      }
+    },
+
+    "davison_relationship_chart": {
+      "calculation": "Midpoint of birth times AND birth locations",
+      "purpose": "The relationship in actual time-space",
+      "interpretation": "More fate-based than composite; shows relationship's destiny"
+    },
+
+    "magi_astrology_linkages": {
+      "cinderella_aspects": {
+        "Sun_Venus": "Romantic love, admiration, harmony",
+        "Venus_Chiron": "Healing through love, soulmate indicator",
+        "Moon_Chiron": "Emotional healing partnership",
+        "points": 5
+      },
+      "prince_charming_aspects": {
+        "Mars_Jupiter": "Protection, heroism, abundance in action",
+        "Sun_Jupiter": "Confidence, success, expansion together",
+        "points": 5
+      },
+      "romantic_super_linkage": {
+        "definition": "3+ romance planet linkages (Venus, Neptune, Chiron)",
+        "meaning": "Soulmate connection, destined romance",
+        "points": 8
+      },
+      "sexual_linkages": {
+        "Mars_Pluto": "Intense sexual power, primal attraction",
+        "Mars_Venus": "Sexual chemistry, romantic passion",
+        "Venus_Pluto": "Obsessive attraction, transformative sexuality",
+        "points": 4
+      },
+      "clash_aspects": {
+        "Saturn_Venus": "Love restriction, coldness, karmic test",
+        "Saturn_Mars": "Action frustration, blocked energy",
+        "penalty_points": -3
+      }
+    },
+
+    "asteroid_synastry": {
+      "juno_aspects": {
+        "A_Juno_conjunct_B_Sun": {
+          "points": 4,
+          "meaning": "A sees B as ideal marriage partner"
+        },
+        "A_Juno_conjunct_B_Ascendant": {
+          "points": 4,
+          "meaning": "A wants to marry B, sees B as spouse"
+        },
+        "A_Juno_conjunct_B_Juno": {
+          "points": 3,
+          "meaning": "Shared marriage values, alignment on commitment"
+        }
+      },
+      "eros_psyche_axis": {
+        "A_Eros_conjunct_B_Psyche": {
+          "points": 5,
+          "meaning": "Soulmate axis activated, erotic-soul connection"
+        },
+        "A_Psyche_conjunct_B_Eros": {
+          "points": 5,
+          "meaning": "Reciprocal soulmate link"
+        }
+      },
+      "union_asteroid": {
+        "A_Union_conjunct_B_Sun_Moon_Venus": {
+          "points": 3,
+          "meaning": "Desire to merge and unite with B"
+        }
+      },
+      "destinn_asteroid": {
+        "A_Destinn_conjunct_B_angles_or_luminaries": {
+          "points": 3,
+          "meaning": "Fated connection, soul agreement"
+        }
+      },
+      "karma_asteroid": {
+        "A_Karma_conjunct_B_planets": {
+          "points": 2,
+          "meaning": "Past life bond, karmic connection"
+        }
+      },
+      "nessus_dejanira_warning": {
+        "A_Nessus_conjunct_B_personal_planets": {
+          "points": -5,
+          "meaning": "WARNING: Potential for abuse patterns, power dynamics",
+          "recommendation": "Seek counseling, be cautious"
+        },
+        "A_Nessus_conjunct_B_Dejanira": {
+          "points": -8,
+          "meaning": "CRITICAL WARNING: Classic abuse indicator",
+          "recommendation": "High risk relationship, professional support essential"
+        }
+      }
+    },
+
+    "nodal_synastry": {
+      "A_North_Node_conjunct_B_Sun": {
+        "points": 4,
+        "meaning": "B helps A fulfill soul mission, fated growth"
+      },
+      "A_North_Node_conjunct_B_Moon": {
+        "points": 4,
+        "meaning": "B nurtures A's soul growth, emotional destiny"
+      },
+      "A_South_Node_conjunct_B_planets": {
+        "points": 2,
+        "meaning": "Past life connection, familiar but may be limiting",
+        "note": "Comfortable but can be stagnant"
+      },
+      "Nodes_overlapping": {
+        "A_NN_conjunct_B_SN": {
+          "points": 3,
+          "meaning": "Karmic axis, teacher-student dynamic"
+        }
+      }
+    },
+
+    "vertex_synastry": {
+      "A_Vertex_conjunct_B_planets_or_angles": {
+        "points": 3,
+        "meaning": "Fated encounter, destiny point activated"
+      }
+    },
+
+    "relationship_red_flags": {
+      "tier_1_serious_warnings": [
+        "Nessus-Dejanira contacts (abuse potential)",
+        "Multiple harsh Saturn aspects to personal planets (restriction, coldness)",
+        "Multiple Pluto hard aspects without balancing harmony (control, obsession)",
+        "Mars square Mars + other harsh aspects (constant conflict)"
+      ],
+      "tier_2_caution_flags": [
+        "Moon square Moon (emotional incompatibility)",
+        "Venus square Saturn (love feels restricted)",
+        "Multiple 12th house overlays without spiritual alignment (confusion, secrets)",
+        "No easy aspects between personal planets (lack of flow)"
+      ],
+      "tier_3_growth_challenges": [
+        "Sun square Sun (different core identities)",
+        "Uranus conjunct personal planets (instability, unpredictability)",
+        "Neptune hard aspects (illusion, disappointment)"
+      ]
+    },
+
+    "relationship_green_lights": {
+      "tier_1_soulmate_indicators": [
+        "Sun-Moon conjunction or trine (perfect harmony)",
+        "Venus-Mars conjunction (classic romance)",
+        "Multiple Cinderella/Prince Charming linkages",
+        "Eros-Psyche axis activated",
+        "Composite Sun-Moon harmony",
+        "North Node connections"
+      ],
+      "tier_2_strong_compatibility": [
+        "Moon-Moon trine (emotional ease)",
+        "Venus-Venus harmony (shared values)",
+        "Multiple 5th or 7th house overlays",
+        "Jupiter aspects to personal planets (blessing)",
+        "Saturn trines (supportive commitment)"
+      ]
+    },
+
+    "synastry_interpretation_template": {
+      "section_1_first_impression": {
+        "Sun_ASC_overlays": "How you see each other initially",
+        "Venus_Mars_chemistry": "Romantic and sexual attraction level"
+      },
+      "section_2_emotional_connection": {
+        "Moon_aspects": "Emotional compatibility and understanding",
+        "Moon_house_overlays": "Where emotional security is found"
+      },
+      "section_3_communication": {
+        "Mercury_aspects": "Mental compatibility and conversation flow"
+      },
+      "section_4_long_term_potential": {
+        "Saturn_Jupiter_aspects": "Stability and growth balance",
+        "7th_house_emphasis": "Marriage potential",
+        "Juno_contacts": "Commitment compatibility"
+      },
+      "section_5_challenges": {
+        "hard_aspects": "Areas of friction and growth",
+        "warning_indicators": "Red flags if any"
+      },
+      "section_6_soul_purpose": {
+        "nodal_connections": "Karmic purpose of relationship",
+        "12th_house_spiritual": "Spiritual growth potential"
+      }
+    }
+  }
+}

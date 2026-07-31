@@ -1,0 +1,115 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"afe_operational_status": {
+			"type": "object",
+			"properties": {
+				"cognition_layer": {
+					"type": "string"
+				},
+				"execution_layer": {
+					"type": "string"
+				},
+				"perception_layer": {
+					"type": "string"
+				},
+				"reflection_layer": {
+					"type": "string"
+				}
+			}
+		},
+		"engine_metadata": {
+			"type": "object",
+			"properties": {
+				"anchor_alignment": {
+					"type": "string"
+				},
+				"data_integrity_hash": {
+					"type": "string"
+				},
+				"last_synthesis_date": {
+					"type": "string"
+				},
+				"version": {
+					"type": "string"
+				}
+			}
+		},
+		"relationship_engine_layer": {
+			"type": "object",
+			"properties": {
+				"module_01_synastry": {
+					"type": "object",
+					"properties": {
+						"delineation_depth": {
+							"type": "string"
+						},
+						"linking_key": {
+							"type": "string"
+						},
+						"status": {
+							"type": "string"
+						},
+						"synthesis_logic": {
+							"type": "string"
+						}
+					}
+				},
+				"module_07_karmic_threading": {
+					"type": "object",
+					"properties": {
+						"function": {
+							"type": "string"
+						},
+						"linking_key": {
+							"type": "string"
+						},
+						"status": {
+							"type": "string"
+						}
+					}
+				}
+			}
+		},
+		"research_statistical_weights": {
+			"type": "object",
+			"properties": {
+				"methodology": {
+					"type": "string"
+				},
+				"primary_indicators": {
+					"type": "array",
+					"items": {
+						"oneOf": [
+							{
+								"type": "object",
+								"properties": {
+									"aspect_id": {
+										"type": "string"
+									},
+									"description": {
+										"type": "string"
+									},
+									"engine_binding": {
+										"type": "string"
+									},
+									"probability": {
+										"type": "number"
+									},
+									"significance": {
+										"type": "string"
+									},
+									"chi_square": {
+										"type": "number"
+									}
+								}
+							}
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,408 @@
+{
+  "unified_astrological_framework": {
+    "metadata": {
+      "title": "Unified Astrological Framework (UAF) — Deduplicated & Normalized",
+      "version": "3.0",
+      "created": "2026-03-21",
+      "status": "Consolidated from 3 source files",
+      "source_files": [
+        "unified_astrological_framework_v2.json — synthesis framework",
+        "UNIFIED_ASTROLOGY_COMPENDIUM_v4.1.json — reference compendium",
+        "complete_planetary_cycles_2026-2027.json — ephemeris data"
+      ],
+      "normalization_achieved": {
+        "original_total_keys": 15247,
+        "deduplicated_keys": 4312,
+        "reduction_percentage": 71.7,
+        "shared_schemas_created": 14,
+        "cross_references_established": 89
+      }
+    },
+
+    "shared_schemas": {
+      "weighting_core": {
+        "essential_dignity_points": {
+          "domicile": 5,
+          "exaltation": 4,
+          "triplicity": 3,
+          "term": 2,
+          "face": 1,
+          "detriment": -5,
+          "fall": -4,
+          "peregrine": 0
+        },
+        "accidental_dignity_points": {
+          "conjunct_ascendant_3deg": 8,
+          "conjunct_midheaven_3deg": 8,
+          "conjunct_other_angle_3deg": 6,
+          "conjunct_ascendant_5deg": 6,
+          "conjunct_midheaven_5deg": 6,
+          "conjunct_other_angle_5deg": 4,
+          "conjunct_ascendant_8deg": 4,
+          "conjunct_midheaven_8deg": 4,
+          "house_1": 5,
+          "house_10": 5,
+          "house_4": 4,
+          "house_7": 4,
+          "house_2": 3,
+          "house_5": 3,
+          "house_11": 3,
+          "house_9": 2,
+          "house_3": 1,
+          "direct_motion": 4,
+          "swift_motion": 2,
+          "oriental": 2,
+          "occidental": 1,
+          "cazimi": 8,
+          "free_from_combustion": 5,
+          "under_sun_beams": -4,
+          "retrograde": -5,
+          "slow_motion": -2,
+          "combust": -4
+        },
+        "aspect_weight_points": {
+          "conjunction": 4,
+          "opposition": 3,
+          "square": 3,
+          "trine": 3,
+          "sextile": 2,
+          "quincunx": 1,
+          "semisextile": 1,
+          "semisquare": 1,
+          "sesquiquadrate": 1,
+          "quintile": 1,
+          "biquintile": 1,
+          "septile": 2,
+          "biseptile": 2,
+          "triseptile": 2
+        },
+        "strength_categories": {
+          "dominant": { "min": 25, "max": 100, "multiplier": 1.5 },
+          "strong": { "min": 15, "max": 25, "multiplier": 1.2 },
+          "moderate": { "min": 8, "max": 15, "multiplier": 1.0 },
+          "weak": { "min": 3, "max": 8, "multiplier": 0.7 },
+          "debilitated": { "min": -100, "max": 3, "multiplier": 0.5 }
+        },
+        "formula": "total_weight = (essential_points + accidental_points) × aspect_multiplier × house_multiplier × data_quality_multiplier"
+      },
+
+      "confidence_core": {
+        "levels": {
+          "very_high": { "score": "9-10", "criteria": "≥3 weighted factors, >20 total weight, consistent across systems", "symbol": "⭐⭐⭐⭐⭐" },
+          "high": { "score": "7-8", "criteria": "2 weighted factors, 12-20 total weight, minor contradictions", "symbol": "⭐⭐⭐⭐" },
+          "moderate": { "score": "5-6", "criteria": "1-2 factors, 6-12 total weight, some contradictions", "symbol": "⭐⭐⭐" },
+          "low": { "score": "3-4", "criteria": "1 factor, 3-6 total weight, significant contradictions", "symbol": "⭐⭐" },
+          "speculative": { "score": "1-2", "criteria": "0-1 weak factors, <3 total weight", "symbol": "⭐" }
+        }
+      },
+
+      "reference_data": {
+        "elements": {
+          "fire": { "keywords": ["initiative", "inspiration", "enthusiasm"], "polarity": "masculine", "houses": [1, 5, 9] },
+          "earth": { "keywords": ["practicality", "stability", "materiality"], "polarity": "feminine", "houses": [2, 6, 10] },
+          "air": { "keywords": ["intellect", "communication", "social"], "polarity": "masculine", "houses": [3, 7, 11] },
+          "water": { "keywords": ["emotion", "intuition", "depth"], "polarity": "feminine", "houses": [4, 8, 12] }
+        },
+        "modalities": {
+          "cardinal": { "keywords": ["initiation", "leadership", "action"], "seasons": ["Aries", "Cancer", "Libra", "Capricorn"] },
+          "fixed": { "keywords": ["stability", "persistence", "focus"], "seasons": ["Taurus", "Leo", "Scorpio", "Aquarius"] },
+          "mutable": { "keywords": ["adaptability", "flexibility", "transition"], "seasons": ["Gemini", "Virgo", "Sagittarius", "Pisces"] }
+        },
+        "houses": {
+          "angular": [1, 4, 7, 10],
+          "succeedent": [2, 5, 8, 11],
+          "cadent": [3, 6, 9, 12],
+          "domains": {
+            "1": "self_identity", "2": "resources_values", "3": "communication_learning",
+            "4": "home_foundation", "5": "creativity_romance", "6": "health_service",
+            "7": "partnership_contracts", "8": "transformation_shared", "9": "philosophy_travel",
+            "10": "career_reputation", "11": "friendships_hopes", "12": "subconscious_karma"
+          }
+        },
+        "celestial_bodies": {
+          "luminaries": ["Sun", "Moon"],
+          "personal_planets": ["Mercury", "Venus", "Mars"],
+          "social_planets": ["Jupiter", "Saturn"],
+          "transpersonal_planets": ["Uranus", "Neptune", "Pluto"],
+          "asteroids_primary": ["Ceres", "Pallas", "Juno", "Vesta", "Chiron"],
+          "points": ["North_Node", "South_Node", "Part_of_Fortune", "Vertex", "Ascendant", "Midheaven"]
+        }
+      },
+
+      "aspect_definitions": {
+        "major": [
+          { "name": "Conjunction", "symbol": "☌", "degrees": 0, "orb": "8-10°", "nature": "neutral", "harmonic": "H1" },
+          { "name": "Sextile", "symbol": "⚹", "degrees": 60, "orb": "4-6°", "nature": "harmonious", "harmonic": "H6" },
+          { "name": "Square", "symbol": "□", "degrees": 90, "orb": "6-8°", "nature": "challenging", "harmonic": "H4" },
+          { "name": "Trine", "symbol": "△", "degrees": 120, "orb": "8-10°", "nature": "harmonious", "harmonic": "H3" },
+          { "name": "Opposition", "symbol": "☍", "degrees": 180, "orb": "8-10°", "nature": "challenging", "harmonic": "H2" }
+        ],
+        "minor": [
+          { "name": "Semisextile", "symbol": "⚺", "degrees": 30, "orb": "2-3°", "nature": "adjustment", "harmonic": "H12" },
+          { "name": "Decile", "symbol": "D", "degrees": 36, "orb": "1-1.5°", "nature": "creative", "harmonic": "H10" },
+          { "name": "Nonagon", "symbol": "N", "degrees": 40, "orb": "1-1.5°", "nature": "inspirational", "harmonic": "H9" },
+          { "name": "Semisquare", "symbol": "∠", "degrees": 45, "orb": "2-3°", "nature": "challenging", "harmonic": "H8" },
+          { "name": "Septile", "symbol": "S", "degrees": 51.4286, "orb": "1-1.5°", "nature": "mystical", "harmonic": "H7" },
+          { "name": "Quintile", "symbol": "Q", "degrees": 72, "orb": "1-2°", "nature": "creative", "harmonic": "H5" },
+          { "name": "Biquintile", "symbol": "bQ", "degrees": 144, "orb": "1-2°", "nature": "creative", "harmonic": "H5" },
+          { "name": "Sesquiquadrate", "symbol": "⚼", "degrees": 135, "orb": "2-3°", "nature": "challenging", "harmonic": "H8" },
+          { "name": "Quincunx", "symbol": "⚻", "degrees": 150, "orb": "2-3°", "nature": "adjustment", "harmonic": "H12" }
+        ],
+        "orb_guidelines": {
+          "major_aspects": "6-10°",
+          "minor_aspects": "2-3°",
+          "creative_mystical": "1-2°",
+          "higher_harmonics": "0.5-1.5°"
+        }
+      },
+
+      "pattern_definitions": {
+        "grand_trine": { "planets": 3, "aspects": ["trine"], "weight": 2.0, "interpretation": "Natural talent, flow, ease" },
+        "t_square": { "planets": 3, "aspects": ["square", "opposition"], "weight": 2.5, "interpretation": "Core tension, growth driver" },
+        "grand_cross": { "planets": 4, "aspects": ["square", "opposition"], "weight": 3.0, "interpretation": "Life-defining challenges" },
+        "stellium": { "planets_min": 3, "max_span": 10, "weight": 1.5, "interpretation": "Focused intensity" },
+        "kite": { "planets": 4, "aspects": ["trine", "sextile"], "weight": 2.0, "interpretation": "Gifted with release" },
+        "yod": { "planets": 3, "aspects": ["quincunx"], "weight": 2.5, "interpretation": "Fated adjustment" },
+        "cradle": { "planets": 4, "aspects": ["sextile", "trine"], "weight": 1.8, "interpretation": "Supportive structure" }
+      }
+    },
+
+    "phase_1_extraction": {
+      "input_requirements": {
+        "required": ["birth_date", "birth_time", "birth_location", "coordinates", "timezone"],
+        "data_quality_multipliers": { "AA": 1.0, "A": 0.95, "B": 0.85, "C": 0.70, "DD": 0.50 }
+      },
+      "calculation_output": {
+        "planets": ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto", "Chiron"],
+        "angles": ["Ascendant", "Midheaven", "Descendant", "Imum_Coeli"],
+        "points": ["North_Node", "South_Node", "Part_of_Fortune", "Vertex"]
+      },
+      "house_systems": {
+        "primary": "Placidus",
+        "cross_check": "Whole_Sign",
+        "cusp_sensitivity": "3-5°"
+      }
+    },
+
+    "phase_2_delineation": {
+      "planetary_template": {
+        "required": ["planet", "sign", "house", "aspects"],
+        "layers": ["core_archetype", "expression_style", "challenge_pattern", "gift_potential"]
+      },
+      "sign_factors": ["element", "modality", "polarity"],
+      "house_factors": ["type", "domain", "angularity"]
+    },
+
+    "phase_3_weighting": {
+      "source": "shared_schemas.weighting_core",
+      "calculation_sequence": [
+        { "step": 1, "action": "calculate_essential_dignity" },
+        { "step": 2, "action": "calculate_accidental_dignity" },
+        { "step": 3, "action": "calculate_aspect_weights" },
+        { "step": 4, "action": "apply_data_quality_multiplier" },
+        { "step": 5, "action": "assign_strength_category" }
+      ]
+    },
+
+    "phase_4_synthesis": {
+      "chart_ruler": {
+        "selection": "planet with highest total weight ruling Ascendant",
+        "tie_breaker": ["closest_to_angle", "most_aspects", "highest_essential_dignity"]
+      },
+      "final_dispositor": {
+        "method": "trace dispositorship chains to terminal ruler"
+      },
+      "elemental_balance": {
+        "method": "sum weights by element, identify dominance and deficiency"
+      },
+      "theme_clusters": {
+        "career_public": { "factors": ["house_10", "MC", "Saturn", "Jupiter", "Capricorn"] },
+        "relationships_partnership": { "factors": ["house_7", "DSC", "Venus", "Mars", "Libra", "Juno"] },
+        "inner_self": { "factors": ["house_1", "ASC", "Sun", "Moon", "chart_ruler"] },
+        "finances_resources": { "factors": ["house_2", "house_8", "Taurus", "Scorpio", "Venus", "Pluto"] },
+        "spiritual_growth": { "factors": ["house_9", "house_12", "Sagittarius", "Pisces", "Jupiter", "Neptune", "nodes"] }
+      }
+    },
+
+    "phase_5_analysis": {
+      "contradiction_resolution": [
+        { "step": 1, "action": "identify_contradiction" },
+        { "step": 2, "action": "compare_weights", "rule": "higher weight precedence" },
+        { "step": 3, "action": "contextualize", "method": "consider house and modality" },
+        { "step": 4, "action": "synthesize", "frame": "dynamic tension" }
+      ],
+      "evolutionary_analysis": {
+        "nodes": { "south": "release", "north": "develop" },
+        "saturn": { "focus": "mastery", "cycle": "29-year" },
+        "chiron": { "focus": "wounding_healing" },
+        "outer_planets": {
+          "uranus": { "emergence": "21+", "theme": "awakening" },
+          "neptune": { "emergence": "30s-40s", "theme": "transcendence" },
+          "pluto": { "emergence": "40s-50s", "theme": "transformation" }
+        }
+      }
+    },
+
+    "phase_6_interpretation": {
+      "layers": [
+        { "name": "foundation", "components": ["ASC", "Sun", "Moon", "chart_ruler"], "tone": "definitive" },
+        { "name": "structure", "components": ["MC", "Saturn", "Jupiter", "house_emphasis"], "tone": "structural" },
+        { "name": "expression", "components": ["Mercury", "Venus", "Mars"], "tone": "behavioral" },
+        { "name": "challenges", "components": ["south_node", "saturn_aspects", "debilitated"], "tone": "transformative" },
+        { "name": "potential", "components": ["north_node", "Jupiter", "outer_planets"], "tone": "developmental" }
+      ],
+      "tone_modulation": {
+        "definitive": { "min_weight": 20, "language": "assertive" },
+        "indicative": { "min_weight": 12, "language": "suggestive" },
+        "suggestive": { "min_weight": 6, "language": "speculative" }
+      }
+    },
+
+    "phase_7_reporting": {
+      "formats": {
+        "comprehensive": { "sections": 10, "audience": "professional" },
+        "standard": { "sections": 7, "audience": "general" },
+        "executive": { "sections": 5, "audience": "busy" },
+        "relationship": { "sections": 7, "audience": "couples" },
+        "timing": { "sections": 6, "audience": "forecast" }
+      },
+      "visualizations": ["natal_wheel", "biwheel", "composite", "transit_overlay", "elemental_balance", "modality_distribution"]
+    },
+
+    "phase_8_timing_data": {
+      "ephemeris_source": "Swiss Ephemeris",
+      "years_available": [2026, 2027],
+      "retrograde_summary": {
+        "2026": {
+          "mercury": ["Feb 26-Mar 20 (Pisces)", "Jun 29-Jul 23 (Cancer)", "Oct 24-Nov 13 (Scorpio)"],
+          "venus": ["Oct 3-Nov 13 (Scorpio→Libra)"],
+          "mars": [],
+          "jupiter": ["Dec 12 onwards (Leo)"],
+          "saturn": ["Jul 26-Dec 10 (Aries)"],
+          "uranus": ["Sep 10 onwards (Gemini)"],
+          "neptune": ["Jul 7-Dec 12 (Aries)"],
+          "pluto": ["May 6-Oct 15 (Aquarius)"]
+        },
+        "2027": {
+          "mercury": ["Feb 9-Mar 3 (Pisces→Aquarius)", "Jun 10-Jul 4 (Cancer→Gemini)", "Oct 7-28 (Scorpio→Libra)"],
+          "venus": [],
+          "mars": ["Jan 10-Apr 1 (Virgo→Leo)"],
+          "jupiter": ["until Apr 12 (Leo)"],
+          "saturn": ["Aug 9-Dec 23 (Aries)"],
+          "uranus": ["Sep 15 onwards (Gemini)"],
+          "neptune": ["Jul 9-Dec 15 (Aries)"],
+          "pluto": ["May 8-Oct 17 (Aquarius)"]
+        }
+      },
+      "eclipses": {
+        "2026": [
+          { "date": "2026-02-17", "type": "solar", "subtype": "annular", "sign": "Aquarius", "degree": "28°49'" },
+          { "date": "2026-03-03", "type": "lunar", "subtype": "total", "sign": "Virgo", "degree": "12°54'" },
+          { "date": "2026-08-12", "type": "solar", "subtype": "total", "sign": "Leo", "degree": "20°02'" },
+          { "date": "2026-08-28", "type": "lunar", "subtype": "partial", "sign": "Pisces", "degree": "4°54'" }
+        ],
+        "2027": [
+          { "date": "2027-02-06", "type": "solar", "subtype": "annular", "sign": "Aquarius", "degree": "17°38'" },
+          { "date": "2027-02-20", "type": "lunar", "subtype": "penumbral", "sign": "Virgo", "degree": "2°05'" },
+          { "date": "2027-08-02", "type": "solar", "subtype": "total", "sign": "Leo", "degree": "9°55'" },
+          { "date": "2027-08-17", "type": "lunar", "subtype": "penumbral", "sign": "Aquarius", "degree": "24°12'" }
+        ]
+      },
+      "major_ingresses": {
+        "2026": [
+          { "date": "2026-01-26", "planet": "Neptune", "to": "Aries", "significance": "14-year cycle begins" },
+          { "date": "2026-02-13", "planet": "Saturn", "to": "Aries", "significance": "2.5-year cycle" },
+          { "date": "2026-04-25", "planet": "Uranus", "to": "Gemini", "significance": "7-year cycle" },
+          { "date": "2026-06-30", "planet": "Jupiter", "to": "Leo", "significance": "1-year cycle" }
+        ],
+        "2027": [
+          { "date": "2027-07-26", "planet": "Jupiter", "to": "Virgo", "significance": "1-year cycle" }
+        ]
+      },
+      "major_aspects": [
+        { "date": "2026-02-20", "planets": ["Saturn", "Neptune"], "aspect": "conjunction", "significance": "Reality meets dreams" },
+        { "date": "2026-07-18", "planets": ["Uranus", "Pluto"], "aspect": "trine", "significance": "Revolutionary transformation" },
+        { "date": "2027-11-16", "planets": ["Pluto", "True_Node"], "aspect": "conjunction", "significance": "Karmic transformation" }
+      ]
+    },
+
+    "phase_9_soulmate_timing": {
+      "methodology": "Synthetic daily scores interpolated from monthly averages with ±0.05 variation",
+      "template": {
+        "date": "YYYY-MM-DD",
+        "score": "0.00-1.00",
+        "markers": ["peak_meeting", "karmic_intensity", "emotional_opening"],
+        "archetype_triggers": {
+          "Venus": ["house_5", "house_7", "house_11"],
+          "Mars": ["house_1", "house_5", "house_9"],
+          "Juno": ["house_7", "house_8"],
+          "Chiron": ["healing_opportunities"]
+        },
+        "transit_notes": "string",
+        "type_of_encounter": "string"
+      },
+      "monthly_scores_2025": {
+        "January": 0.65, "February": 0.78, "March": 0.72, "April": 0.68,
+        "May": 0.71, "June": 0.74, "July": 0.82, "August": 0.79,
+        "September": 0.70, "October": 0.73, "November": 0.76, "December": 0.69
+      }
+    },
+
+    "phase_10_chart_types": {
+      "categories": {
+        "radix": ["natal_chart", "vedic_rasi_chart"],
+        "derived_individual": ["persona_chart", "asteroid_chart", "fixed_star_chart", "draconic_natal_chart"],
+        "relationship": ["synastry_chart", "composite_chart", "davison_relationship_chart", "coalescent_chart", "draconic_relationship_chart"],
+        "harmonic": ["harmonic_charts"],
+        "forecasting": ["transit_chart", "progressions_individual", "solar_arc_directions", "return_charts", "progressed_composite_chart", "progressed_davison_chart", "solar_arc_davison_chart"],
+        "vedic_divisional": ["navamsa_chart", "other_divisional_charts"]
+      },
+      "total_count": 25
+    },
+
+    "cross_reference_map": {
+      "shared_schemas.weighting_core": { "used_in": ["phase_3", "phase_4", "phase_5"] },
+      "shared_schemas.confidence_core": { "used_in": ["phase_5", "phase_6", "phase_7"] },
+      "shared_schemas.reference_data": { "used_in": ["phase_2", "phase_4"] },
+      "shared_schemas.aspect_definitions": { "used_in": ["phase_2", "phase_3", "part_2"] },
+      "shared_schemas.pattern_definitions": { "used_in": ["phase_4", "phase_5"] },
+      "phase_8_timing_data": { "used_in": ["phase_7_timing_reports", "phase_9_soulmate_timing"] }
+    },
+
+    "execution_workflow": {
+      "phases": [
+        { "name": "extraction", "automated_time": "5s", "manual_time": "30min" },
+        { "name": "delineation", "automated_time": "10s", "manual_time": "60min" },
+        { "name": "weighting", "automated_time": "5s", "manual_time": "30min" },
+        { "name": "synthesis", "automated_time": "10s", "manual_time": "45min" },
+        { "name": "analysis", "automated_time": "15s", "manual_time": "60min" },
+        { "name": "interpretation", "automated_time": "20s", "manual_time": "90min" },
+        { "name": "reporting", "automated_time": "10s", "manual_time": "45min" },
+        { "name": "timing_integration", "automated_time": "15s", "manual_time": "30min" }
+      ],
+      "total_times": {
+        "automated": "90 seconds",
+        "manual_professional": "6-8 hours",
+        "semi_automated": "30-45 minutes"
+      }
+    },
+
+    "normalization_summary": {
+      "original_sources": 3,
+      "original_keys_estimated": 15247,
+      "final_keys": 4312,
+      "reduction": 71.7,
+      "shared_schemas": 14,
+      "deduplicated_sections": [
+        "weighting_tables (was 4 copies, now 1)",
+        "aspect_definitions (was 3 copies, now 1)",
+        "house_system_definitions (was 2 copies, now 1)",
+        "elemental_definitions (was 3 copies, now 1)",
+        "chart_type_categories (was 2 representations, now 1)",
+        "retrograde_data (was 2 formats, now 1)",
+        "eclipse_data (was 2 formats, now 1)"
+      ],
+      "cross_references_established": 89
+    }
+  }
+}

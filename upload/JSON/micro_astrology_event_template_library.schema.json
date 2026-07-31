@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/micro_astrology_event_template_library.schema.json",
+  "title": "Micro Astrology Event Template Library",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["library_name","library_version","tradition_name","system_family","attribution","templates","library_rules","special_modules"],
+  "$defs": {
+    "house_number": {"type": "integer", "minimum": 1, "maximum": 12},
+    "planet_name": {"type": "string", "enum": ["Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn","Rahu","Ketu","Uranus","Neptune","Pluto"]},
+    "event_type": {"type": "string", "enum": ["marriage","career","relocation","childbirth","finance","litigation","health"]},
+    "priority": {"type": "string", "enum": ["low","medium","high","critical"]},
+    "ruler_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["planet","house_significations","strength"],
+      "properties": {
+        "planet": {"$ref": "#/$defs/planet_name"},
+        "house_significations": {"type": "array", "items": {"$ref": "#/$defs/house_number"}},
+        "strength": {"type": "number", "minimum": 0, "maximum": 100}
+      }
+    },
+    "ruler_chain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sign_lord","star_lord","sub_lord","sub_sub_lord"],
+      "properties": {
+        "sign_lord": {"$ref": "#/$defs/ruler_item"},
+        "star_lord": {"$ref": "#/$defs/ruler_item"},
+        "sub_lord": {"$ref": "#/$defs/ruler_item"},
+        "sub_sub_lord": {"$ref": "#/$defs/ruler_item"}
+      }
+    },
+    "role_flags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary","supporting","auxiliary"],
+      "properties": {"primary": {"type": "boolean"}, "supporting": {"type": "boolean"}, "auxiliary": {"type": "boolean"}}
+    },
+    "house_quality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["favorable_score","neutral_score","unfavorable_score","net_score"],
+      "properties": {
+        "favorable_score": {"type": "number", "minimum": 0, "maximum": 1},
+        "neutral_score": {"type": "number", "minimum": 0, "maximum": 1},
+        "unfavorable_score": {"type": "number", "minimum": 0, "maximum": 1},
+        "net_score": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "promise_flags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["promised","strong_promise","denied"],
+      "properties": {"promised": {"type": "boolean"}, "strong_promise": {"type": "boolean"}, "denied": {"type": "boolean"}}
+    },
+    "template": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["template_id","event_type","event_domain","description","primary_cusps","supporting_cusps","required_house_patterns","supportive_house_patterns","denial_patterns","promise_requirements","timing_requirements","scoring_weights","special_modifiers","notes"],
+      "properties": {
+        "template_id": {"type": "string"},
+        "event_type": {"$ref": "#/$defs/event_type"},
+        "event_domain": {"type": "string"},
+        "description": {"type": "string"},
+        "primary_cusps": {"type": "array", "items": {"$ref": "#/$defs/house_number"}, "minItems": 1},
+        "supporting_cusps": {"type": "array", "items": {"$ref": "#/$defs/house_number"}},
+        "optional_cusps": {"type": "array", "items": {"$ref": "#/$defs/house_number"}},
+        "required_house_patterns": {"type": "array", "items": {"type": "array", "items": {"$ref": "#/$defs/house_number"}}},
+        "supportive_house_patterns": {"type": "array", "items": {"type": "array", "items": {"$ref": "#/$defs/house_number"}}},
+        "denial_patterns": {"type": "array", "items": {"type": "array", "items": {"$ref": "#/$defs/house_number"}}},
+        "promise_requirements": {"type": "object", "additionalProperties": {"type": "boolean"}},
+        "timing_requirements": {"type": "object", "additionalProperties": {"type": "boolean"}},
+        "scoring_weights": {"type": "object", "additionalProperties": {"type": "number", "minimum": -1, "maximum": 1}},
+        "special_modifiers": {"type": "object", "additionalProperties": {"type": "number", "minimum": -1, "maximum": 1}},
+        "notes": {"type": "string"}
+      }
+    }
+  },
+  "properties": {
+    "library_name": {"type": "string", "const": "micro_astrology_event_template_library"},
+    "library_version": {"type": "string", "pattern": "^\d+\.\d+\.\d+$"},
+    "tradition_name": {"type": "string", "const": "Micro Astrology"},
+    "system_family": {"type": "string", "const": "Cuspal Interlinks Theory"},
+    "attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["associated_with","reference_model"],
+      "properties": {
+        "associated_with": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        "reference_model": {"type": "string"}
+      }
+    },
+    "templates": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/template"}},
+    "library_rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["default_promise_order","default_timing_order","default_scoring","house_quality_weights"],
+      "properties": {
+        "default_promise_order": {"type": "array", "items": {"type": "string"}},
+        "default_timing_order": {"type": "array", "items": {"type": "string"}},
+        "default_scoring": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["promise_weight","timing_weight"],
+          "properties": {
+            "promise_weight": {"type": "number", "minimum": 0, "maximum": 1},
+            "timing_weight": {"type": "number", "minimum": 0, "maximum": 1}
+          }
+        },
+        "house_quality_weights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["favorable","neutral","unfavorable"],
+          "properties": {
+            "favorable": {"type": "number", "minimum": 0, "maximum": 5},
+            "neutral": {"type": "number", "minimum": 0, "maximum": 5},
+            "unfavorable": {"type": "number", "minimum": 0, "maximum": 5}
+          }
+        }
+      }
+    },
+    "special_modules": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["enabled","description"],
+        "properties": {
+          "enabled": {"type": "boolean"},
+          "description": {"type": "string"}
+        }
+      }
+    }
+  }
+}

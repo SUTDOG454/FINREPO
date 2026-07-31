@@ -1,0 +1,575 @@
+{
+  "metadata": {
+    "title": "Unified Astrological Master Reference",
+    "version": "7.1",
+    "date": "2026-03-25",
+    "description": "Single source of truth for astrological calculation, delineation, weighting, synthesis, interpretation, and report generation. Integrates core knowledge, asteroid database, fixed stars, aspects, dignities, synastry (including Anti-Vertex framework), composite charts, timing techniques, Unicode symbols, and a complete case study (Jimmy Sutton).",
+    "sources": [
+      "enriched_planetary_cycles_jimmy_sutton.json",
+      "astrological_knowledge_base_v6.0.json",
+      "anti_vertex_synastry_framework_v3.0.json",
+      "unicode_symbols_compilation.json",
+      "Depth Astrology Volumes 2 & 4 (aspects)"
+    ]
+  },
+  "core": {
+    "planets": {
+      "personal": [
+        { "name": "Sun", "symbol": "☉", "rulership": "Leo", "keywords": ["identity", "ego", "core self", "vitality", "life purpose"], "fate_role": "Central life purpose; core destiny expression" },
+        { "name": "Moon", "symbol": "☽", "rulership": "Cancer", "keywords": ["emotions", "instincts", "habits", "security", "subconscious"], "fate_role": "Soul memory; emotional karma" },
+        { "name": "Mercury", "symbol": "☿", "rulership": "Gemini, Virgo", "keywords": ["communication", "thinking", "intellect", "reason"], "fate_role": "Karmic communication; mental lessons" },
+        { "name": "Venus", "symbol": "♀", "rulership": "Taurus, Libra", "keywords": ["love", "relationships", "harmony", "beauty", "values"], "fate_role": "Relationship karma; love contracts" },
+        { "name": "Mars", "symbol": "♂", "rulership": "Aries", "keywords": ["action", "desire", "assertion", "courage", "passion"], "fate_role": "Warrior karma; how you fight for what you want" }
+      ],
+      "social": [
+        { "name": "Jupiter", "symbol": "♃", "rulership": "Sagittarius", "keywords": ["expansion", "growth", "luck", "optimism", "wisdom"], "fate_role": "Blessings from past lives; spiritual expansion path" },
+        { "name": "Saturn", "symbol": "♄", "rulership": "Capricorn", "keywords": ["structure", "discipline", "responsibility", "limits", "karma"], "fate_role": "Karmic taskmaster; lessons you must master" }
+      ],
+      "transpersonal": [
+        { "name": "Uranus", "symbol": "♅", "rulership": "Aquarius", "keywords": ["revolution", "rebellion", "change", "freedom", "awakening"], "fate_role": "Sudden destiny shifts; breaking karmic chains" },
+        { "name": "Neptune", "symbol": "♆", "rulership": "Pisces", "keywords": ["illusion", "dreams", "spirituality", "transcendence", "compassion"], "fate_role": "Spiritual karma; past-life mysticism" },
+        { "name": "Pluto", "symbol": "♇", "rulership": "Scorpio", "keywords": ["power", "transformation", "death", "rebirth", "obsession"], "fate_role": "Soul evolution; deep karmic transformation" }
+      ]
+    },
+    "signs": [
+      { "name": "Aries", "element": "Fire", "modality": "Cardinal", "rulers": ["Mars"], "keywords": ["initiative", "action", "courage"], "fate_theme": "Creating destiny through bold action" },
+      { "name": "Taurus", "element": "Earth", "modality": "Fixed", "rulers": ["Venus"], "keywords": ["stability", "security", "sensuality"], "fate_theme": "Building lasting value" },
+      { "name": "Gemini", "element": "Air", "modality": "Mutable", "rulers": ["Mercury"], "keywords": ["communication", "curiosity", "intellect"], "fate_theme": "Destiny through connection" },
+      { "name": "Cancer", "element": "Water", "modality": "Cardinal", "rulers": ["Moon"], "keywords": ["nurturing", "emotion", "security"], "fate_theme": "Ancestral karma" },
+      { "name": "Leo", "element": "Fire", "modality": "Fixed", "rulers": ["Sun"], "keywords": ["creativity", "self-expression", "leadership"], "fate_theme": "Destiny through creative expression" },
+      { "name": "Virgo", "element": "Earth", "modality": "Mutable", "rulers": ["Mercury"], "keywords": ["analysis", "service", "health"], "fate_theme": "Destiny through service" },
+      { "name": "Libra", "element": "Air", "modality": "Cardinal", "rulers": ["Venus"], "keywords": ["balance", "partnership", "harmony"], "fate_theme": "Karmic relationships" },
+      { "name": "Scorpio", "element": "Water", "modality": "Fixed", "rulers": ["Pluto", "Mars"], "keywords": ["intensity", "power", "transformation"], "fate_theme": "Transformative destiny" },
+      { "name": "Sagittarius", "element": "Fire", "modality": "Mutable", "rulers": ["Jupiter"], "keywords": ["expansion", "philosophy", "adventure"], "fate_theme": "Destiny through seeking truth" },
+      { "name": "Capricorn", "element": "Earth", "modality": "Cardinal", "rulers": ["Saturn"], "keywords": ["ambition", "discipline", "responsibility"], "fate_theme": "Karmic mastery through effort" },
+      { "name": "Aquarius", "element": "Air", "modality": "Fixed", "rulers": ["Uranus", "Saturn"], "keywords": ["innovation", "humanity", "freedom"], "fate_theme": "Collective destiny" },
+      { "name": "Pisces", "element": "Water", "modality": "Mutable", "rulers": ["Neptune", "Jupiter"], "keywords": ["spirituality", "compassion", "dreams"], "fate_theme": "Spiritual destiny" }
+    ],
+    "houses": [
+      { "number": 1, "name": "House of Self", "natural_ruler": "Aries", "keywords": ["identity", "personality", "appearance"], "fate_role": "How you incarnate" },
+      { "number": 2, "name": "House of Value", "natural_ruler": "Taurus", "keywords": ["money", "possessions", "values"], "fate_role": "Karmic resources" },
+      { "number": 3, "name": "House of Communication", "natural_ruler": "Gemini", "keywords": ["communication", "siblings", "learning"], "fate_role": "Learning karma" },
+      { "number": 4, "name": "House of Home", "natural_ruler": "Cancer", "keywords": ["home", "family", "roots"], "fate_role": "Ancestral karma" },
+      { "number": 5, "name": "House of Pleasure", "natural_ruler": "Leo", "keywords": ["creativity", "romance", "children"], "fate_role": "Creative destiny" },
+      { "number": 6, "name": "House of Service", "natural_ruler": "Virgo", "keywords": ["health", "work", "service"], "fate_role": "Service karma" },
+      { "number": 7, "name": "House of Partnership", "natural_ruler": "Libra", "keywords": ["marriage", "partnership", "contracts"], "fate_role": "Relationship karma" },
+      { "number": 8, "name": "House of Transformation", "natural_ruler": "Scorpio", "keywords": ["shared resources", "sex", "death"], "fate_role": "Transformative destiny" },
+      { "number": 9, "name": "House of Philosophy", "natural_ruler": "Sagittarius", "keywords": ["higher education", "travel", "philosophy"], "fate_role": "Spiritual quest" },
+      { "number": 10, "name": "House of Career", "natural_ruler": "Capricorn", "keywords": ["career", "reputation", "legacy"], "fate_role": "Public destiny" },
+      { "number": 11, "name": "House of Hopes", "natural_ruler": "Aquarius", "keywords": ["friends", "groups", "aspirations"], "fate_role": "Collective destiny" },
+      { "number": 12, "name": "House of Subconscious", "natural_ruler": "Pisces", "keywords": ["subconscious", "solitude", "karma"], "fate_role": "Karmic storage" }
+    ],
+    "aspects": {
+      "major": [
+        { "name": "Conjunction", "angle": 0, "orb": 8, "symbol": "☌", "keywords": ["fusion", "blending", "emphasis"], "fate_role": "Energies fused together" },
+        { "name": "Sextile", "angle": 60, "orb": 6, "symbol": "⚹", "keywords": ["opportunity", "ease"], "fate_role": "Supportive fate; opportunities" },
+        { "name": "Square", "angle": 90, "orb": 6, "symbol": "□", "keywords": ["tension", "challenge"], "fate_role": "Growth through friction" },
+        { "name": "Trine", "angle": 120, "orb": 6, "symbol": "△", "keywords": ["flow", "harmony"], "fate_role": "Natural talent; easy flow" },
+        { "name": "Opposition", "angle": 180, "orb": 6, "symbol": "☍", "keywords": ["polarity", "awareness"], "fate_role": "Awareness through polarities" }
+      ],
+      "minor": [
+        { "name": "Semi-Sextile", "angle": 30, "orb": 2, "symbol": "⚺", "keywords": ["adjustment", "slight opportunity"] },
+        { "name": "Quincunx", "angle": 150, "orb": 2, "symbol": "⚻", "keywords": ["adjustment", "awkwardness"] },
+        { "name": "Semi-Square", "angle": 45, "orb": 2, "symbol": "∠", "keywords": ["irritation", "minor friction"] },
+        { "name": "Sesquiquadrate", "angle": 135, "orb": 2, "symbol": "⚼", "keywords": ["tension", "crisis"] }
+      ],
+      "harmonic": [
+        { "name": "Quintile", "angle": 72, "orb": 1, "symbol": "⯵", "keywords": ["creativity", "talent"] },
+        { "name": "Septile", "angle": 51.4286, "orb": 1, "symbol": "⯴", "keywords": ["fate", "destiny"] }
+      ]
+    },
+    "aspect_patterns": [
+      { "name": "Grand Trine", "keywords": ["flow", "talent"], "fate_role": "Effortless talent" },
+      { "name": "T-Square", "keywords": ["tension", "growth"], "fate_role": "Primary engine for growth" },
+      { "name": "Grand Cross", "keywords": ["crisis", "mastery"], "fate_role": "Constant pressure; immense strength" },
+      { "name": "Yod (Finger of God)", "keywords": ["fate", "adjustment"], "fate_role": "Fated apex; life-altering events" }
+    ]
+  },
+  "asteroids": {
+    "deity": [
+      { "number": 588, "name": "Achilles", "mythology": "Trojan War hero", "keywords": ["warrior", "vulnerability"], "fate_meaning": "Heroic destiny with fatal flaw" },
+      { "number": 1221, "name": "Amor", "mythology": "Roman Cupid", "keywords": ["pure love"], "fate_meaning": "Soulmate love" },
+      { "number": 433, "name": "Eros", "mythology": "Greek god of desire", "keywords": ["primal desire", "passion"], "fate_meaning": "Desire as destiny" },
+      { "number": 16, "name": "Psyche", "mythology": "Soul, beloved of Eros", "keywords": ["soul", "vulnerability"], "fate_meaning": "Soul's journey; trials for love" },
+      { "number": 4227, "name": "Kaali", "mythology": "Finnish goddess of death", "keywords": ["death", "endings"], "fate_meaning": "Accepting life's natural conclusions" },
+      { "number": 1181, "name": "Lilith", "mythology": "First Eve, demonized feminine", "keywords": ["dark feminine", "taboo"], "fate_meaning": "Shadow feminine; independence" },
+      { "number": 2060, "name": "Chiron", "mythology": "Wounded healer", "keywords": ["wound", "healing"], "fate_role": "The fated wound that becomes the gift" }
+    ],
+    "fate_karma": [
+      { "number": 5, "name": "Astraea", "keywords": ["justice", "innocence"], "fate_role": "Karmic memory of golden age" },
+      { "number": 3811, "name": "Karma", "keywords": ["cause and effect"], "fate_role": "Universal karmic balance" },
+      { "number": 97, "name": "Klotho", "keywords": ["spinning", "beginnings"], "fate_role": "Initiates new karmic cycles" },
+      { "number": 120, "name": "Lachesis", "keywords": ["measuring", "duration"], "fate_role": "Determines length of experiences" },
+      { "number": 273, "name": "Atropos", "keywords": ["cutting", "endings"], "fate_role": "Karmic conclusions" },
+      { "number": 258, "name": "Tyche", "keywords": ["luck", "chance"], "fate_role": "Random destiny" }
+    ],
+    "magic_psychic": [
+      { "number": 34, "name": "Circe", "keywords": ["sorcery", "enchantment"], "fate_role": "Magical transformation" },
+      { "number": 100, "name": "Hekate", "keywords": ["crossroads", "witchcraft"], "fate_role": "Magic at thresholds" },
+      { "number": 212, "name": "Medea", "keywords": ["witchcraft", "revenge"], "fate_role": "Potent magic; destructive creation" },
+      { "number": 114, "name": "Kassandra", "keywords": ["prophecy", "disbelieved"], "fate_role": "Prophetic burden" }
+    ],
+    "sexuality_relationship": [
+      { "number": 433, "name": "Eros", "keywords": ["primal desire"], "fate_role": "Erotic destiny" },
+      { "number": 1388, "name": "Aphrodite", "keywords": ["love", "beauty"], "fate_role": "Love's call" },
+      { "number": 5535, "name": "Maso", "keywords": ["submission"], "fate_role": "Surrender in love" },
+      { "number": 4386, "name": "Lust", "keywords": ["lust", "craving"], "fate_role": "Raw desire" }
+    ],
+    "centaurs": [
+      { "name": "Chiron", "number": 2060, "keywords": ["wounded healer"], "fate_role": "The fated wound that becomes the gift" },
+      { "name": "Pholus", "number": 5145, "keywords": ["small trigger", "massive effect"], "fate_role": "Catalytic release" },
+      { "name": "Nessus", "number": 7066, "keywords": ["abuse", "betrayal"], "fate_role": "Cycles of abuse; reclaiming power" }
+    ],
+    "tnos_dwarf_planets": [
+      { "name": "Orcus", "type": "Plutino", "keywords": ["oaths", "consequences"], "fate_role": "Karmic enforcer" },
+      { "name": "Ixion", "type": "Plutino", "keywords": ["transgression", "cycles"], "fate_role": "Cycles of transgression" },
+      { "name": "Sedna", "type": "Detached Object", "keywords": ["survival", "shamanic"], "fate_role": "Shamanic calling" },
+      { "name": "Ceres", "type": "Dwarf Planet", "keywords": ["nurturing", "loss"], "fate_role": "Maternal destiny" },
+      { "name": "Eris", "type": "Dwarf Planet", "keywords": ["discord", "chaos"], "fate_role": "Catalyst of necessary chaos" }
+    ],
+    "uranian_planets": [
+      { "name": "Cupido", "symbol": "CU", "keywords": ["society", "family"], "fate_role": "Soul group; marriage destiny" },
+      { "name": "Hades", "symbol": "HA", "keywords": ["past", "trauma"], "fate_role": "Hidden karma; ancestral debt" },
+      { "name": "Zeus", "symbol": "ZE", "keywords": ["creativity", "power"], "fate_role": "Creative destiny; leadership karma" },
+      { "name": "Kronos", "symbol": "KR", "keywords": ["authority", "time"], "fate_role": "Karmic mastery; highest achievement" }
+    ]
+  },
+  "fixed_stars": {
+    "royal": [
+      { "name": "Regulus", "position": "0°08' Virgo", "keywords": ["royalty", "fame"], "fate_role": "Royal destiny" },
+      { "name": "Aldebaran", "position": "10°08' Gemini", "keywords": ["honor", "courage"], "fate_role": "Honorable success" },
+      { "name": "Antares", "position": "10°07' Sagittarius", "keywords": ["warrior", "passion"], "fate_role": "Warrior's fate" },
+      { "name": "Fomalhaut", "position": "4°52' Pisces", "keywords": ["magical genius", "spiritual"], "fate_role": "Magical destiny" }
+    ],
+    "major_fate": [
+      { "name": "Spica", "position": "24°25' Libra", "keywords": ["luck", "talent"], "fate_role": "Divine favor" },
+      { "name": "Sirius", "position": "14°57' Cancer", "keywords": ["fame", "ambition"], "fate_role": "Brilliant success" },
+      { "name": "Algol", "position": "26°47' Taurus", "keywords": ["violence", "vengeance"], "fate_role": "Cursed fate" }
+    ],
+    "deep_space": [
+      { "name": "Galactic Center", "position": "27° Sagittarius", "keywords": ["collective destiny"], "fate_role": "Cosmic consciousness" },
+      { "name": "Great Attractor", "position": "14° Sagittarius", "keywords": ["cosmic pull"], "fate_role": "Gravitational destiny" }
+    ]
+  },
+  "sensitive_points": {
+    "angles": [
+      { "name": "Ascendant", "symbol": "ASC", "keywords": ["mask", "persona"], "fate_role": "Soul's entrance point" },
+      { "name": "Descendant", "symbol": "DSC", "keywords": ["partners"], "fate_role": "Relationship karma" },
+      { "name": "Midheaven", "symbol": "MC", "keywords": ["career", "legacy"], "fate_role": "Public destiny" },
+      { "name": "Imum Coeli", "symbol": "IC", "keywords": ["home", "roots"], "fate_role": "Ancestral karma" }
+    ],
+    "lunar_nodes": [
+      { "name": "North Node", "symbol": "☊", "keywords": ["destiny", "growth"], "fate_role": "Soul's evolutionary direction" },
+      { "name": "South Node", "symbol": "☋", "keywords": ["karma", "past"], "fate_role": "Karmic past" }
+    ],
+    "fate_points": [
+      { "name": "Vertex", "symbol": "Vx", "calculation": "Intersection of ecliptic and prime vertical", "keywords": ["fated encounters"], "fate_role": "Point of fated meetings" },
+      { "name": "Anti-Vertex", "symbol": "AVx", "calculation": "Opposite Vertex", "keywords": ["conscious choices"], "fate_role": "Choices that lead to fated meetings" },
+      { "name": "Part of Fortune", "symbol": "PoF", "calculation": "ASC + Moon - Sun (day) / ASC + Sun - Moon (night)", "keywords": ["luck", "success"], "fate_role": "Where you find natural success" },
+      { "name": "Part of Spirit", "symbol": "PoS", "calculation": "ASC + Sun - Moon (day) / ASC + Moon - Sun (night)", "keywords": ["spiritual purpose"], "fate_role": "Spiritual destiny" }
+    ],
+    "arabic_parts": [
+      { "name": "Part of Marriage", "formula": "ASC + DSC - Venus", "keywords": ["marriage destiny"], "fate_role": "Fated union" },
+      { "name": "Part of Victory", "formula": "ASC + Jupiter - Sun", "keywords": ["triumph"], "fate_role": "Fated victories" },
+      { "name": "Part of Sacred Union", "formula": "ASC + Vertex - Venus", "keywords": ["soulmate meeting"], "fate_role": "Divine meeting" }
+    ]
+  },
+  "dignities": {
+    "essential": [
+      { "level": "Domicile", "strength": 5, "meaning": "Planet in sign it rules" },
+      { "level": "Exaltation", "strength": 4, "meaning": "Planet in sign of heightened expression" },
+      { "level": "Triplicity", "strength": 3, "meaning": "Elemental rulership based on sect" },
+      { "level": "Term", "strength": 2, "meaning": "Planet in its 5° segment" },
+      { "level": "Face", "strength": 1, "meaning": "Planet in its 10° segment" }
+    ],
+    "detriment": "Opposite sign from domicile; planet uncomfortable",
+    "fall": "Opposite sign from exaltation; planet weakened"
+  },
+  "delineation_rules": {
+    "planet_in_sign": {
+      "Sun_in_Aries": "Assertive, pioneering identity; may need patience.",
+      "Moon_in_Sagittarius": "Emotionally adventurous; needs freedom.",
+      "Mercury_in_Pisces": "Intuitive communication; may be unclear.",
+      "Venus_in_Pisces": "Unconditional love; romantic idealism.",
+      "Mars_in_Gemini": "Mental energy; quick but scattered.",
+      "Jupiter_in_Pisces": "Expansive compassion; spiritual wisdom.",
+      "Saturn_in_Gemini": "Disciplined mind; karmic lessons in learning.",
+      "Uranus_in_Libra": "Unconventional partnerships; sudden changes.",
+      "Neptune_in_Sagittarius": "Spiritual idealism; visionary quests.",
+      "Pluto_in_Libra": "Power dynamics in relationships."
+    },
+    "planet_in_house": {
+      "Sun_in_7th": "Identity tied to partnerships.",
+      "Moon_in_3rd": "Emotional connection through communication.",
+      "Mercury_in_6th": "Practical mind; service through intellect.",
+      "Venus_in_5th": "Creative romance; love expressed through art.",
+      "Mars_in_9th": "Passionate about truth; crusader.",
+      "Jupiter_in_5th": "Creative expansion; joyful self-expression.",
+      "Saturn_in_9th": "Structured belief system; karmic teacher.",
+      "Uranus_in_1st": "Unique identity; rebellious self-expression.",
+      "Neptune_in_3rd": "Inspired communication; psychic perception.",
+      "Pluto_in_12th": "Deep subconscious transformation; karmic healing."
+    },
+    "aspects": {
+      "Moon_conjunct_Neptune": "Spiritual intuition; emotional idealism; past-life mystic gifts; potential confusion.",
+      "Venus_conjunct_Jupiter": "Unconditional love and wisdom; creative dharma; past-life compassion.",
+      "Mars_conjunct_Saturn": "Disciplined action; warrior-scholar; intellectual mastery.",
+      "Sun_opposite_Uranus": "Sovereign partnership; identity vs individuality.",
+      "Sun_trine_North_Node": "Identity supports evolutionary purpose.",
+      "Jupiter_square_Neptune": "Creative tension between expansion and vision; inspired teaching."
+    }
+  },
+  "weighting_systems": {
+    "planetary_strength": {
+      "angularity": { "angular": 5, "succedent": 3, "cadent": 1 },
+      "essential_dignity": { "domicile": 5, "exaltation": 4, "triplicity": 3, "term": 2, "face": 1, "detriment": -3, "fall": -4 },
+      "accidental_dignity": { "retrograde": -2, "direct": 1, "stationary": 3, "cazimi": 5 },
+      "aspects": { "conjunction": 3, "opposition": 2, "trine": 2, "square": 1, "sextile": 1 }
+    },
+    "fate_probability": {
+      "high": { "orb": "0°", "indicators": ["outer planet to angle", "eclipse exact", "Vertex activation"], "meaning": "Unavoidable; life-altering" },
+      "medium": { "orb": "1-3°", "indicators": ["outer planet within 3°", "progressed aspects"], "meaning": "Likely; responsive to consciousness" },
+      "low": { "orb": "3°+", "indicators": ["personal planet transits"], "meaning": "Choice-based; free will dominant" }
+    }
+  },
+  "synthesis_protocols": {
+    "five_layer_fate_analysis": [
+      { "layer": 1, "name": "Incarnational Intent", "indicators": ["North Node", "Sun", "Part of Spirit"], "purpose": "Soul's purpose in this life" },
+      { "layer": 2, "name": "Karmic Inheritance", "indicators": ["South Node", "Saturn", "12th House"], "purpose": "Patterns brought from past lives" },
+      { "layer": 3, "name": "Soul Contracts", "indicators": ["Chiron", "Vertex", "Ceres"], "purpose": "Agreements with other souls" },
+      { "layer": 4, "name": "Destiny Manifestation", "indicators": ["Part of Fortune", "Midheaven", "Jupiter"], "purpose": "How purpose expresses in world" },
+      { "layer": 5, "name": "Relationship Fate", "indicators": ["Vertex", "7th House", "Composite chart"], "purpose": "Fated connections and partnerships" }
+    ],
+    "chart_shapes": [
+      { "shape": "Splash", "keywords": ["versatility", "scattered"] },
+      { "shape": "Bundle", "keywords": ["specialization", "focus"] },
+      { "shape": "Bowl", "keywords": ["self-containment"] },
+      { "shape": "Seesaw", "keywords": ["balance", "awareness of opposites"] }
+    ],
+    "karmic_layers": {
+      "layer_1_recognition": { "description": "Initial meeting; offering felt as familiar.", "timing": "Immediate" },
+      "layer_2_activation": { "description": "Offering begins to manifest.", "timing": "Weeks to months" },
+      "layer_3_resolution": { "description": "Karmic contract fulfillment.", "timing": "Years or conclusion" }
+    }
+  },
+  "synastry_framework": {
+    "tier_1_core": [
+      { "aspect": "Sun conjunct Moon", "keywords": ["soulmate recognition"], "fate_meaning": "Ultimate soulmate connection" },
+      { "aspect": "Moon conjunct Moon", "keywords": ["emotional telepathy"], "fate_meaning": "Share identical emotional instincts" },
+      { "aspect": "Vertex conjunct Sun/Moon/Venus", "keywords": ["fated encounter"], "fate_meaning": "Powerful destined connection" }
+    ],
+    "tier_2_attractors": [
+      { "aspect": "Venus trine/sextile Mars", "keywords": ["sexual chemistry"], "fate_meaning": "Classic romantic chemistry" },
+      { "aspect": "Jupiter trine/sextile Sun/Moon", "keywords": ["lucky charm"], "fate_meaning": "Brings joy and expansion" }
+    ],
+    "tier_3_stabilizers": [
+      { "aspect": "Saturn conjunct/trine Venus/Moon", "keywords": ["karmic glue"], "fate_meaning": "Long-term commitment" },
+      { "aspect": "Chiron conjunct Sun/Moon/Venus", "keywords": ["wounded healer"], "fate_meaning": "Soul-level healing" }
+    ],
+    "nodal_connections": [
+      { "aspect": "Planet conjunct South Node", "fate_meaning": "Past-life recognition; karmic debt" },
+      { "aspect": "Planet conjunct North Node", "fate_meaning": "Future destiny pulling" }
+    ],
+    "house_overlays": [
+      { "overlay": "Planet in partner's 1st House", "fate_meaning": "Significant impact on identity" },
+      { "overlay": "Planet in partner's 7th House", "fate_meaning": "Embodiment of ideal partner" },
+      { "overlay": "Planet in partner's 8th House", "fate_meaning": "Intense psychological intimacy" },
+      { "overlay": "12th House overlays", "fate_meaning": "Past-life recognition; soul memory" }
+    ],
+    "anti_vertex_framework": {
+      "orbs": {
+        "conjunction": { "primary": [0, 1.5], "secondary": [1.5, 2.5], "tertiary": [2.5, 3.5] },
+        "opposition": { "primary": [0, 1.5], "secondary": [1.5, 2.5] },
+        "square": { "primary": [0, 2], "secondary": [2, 3.5] },
+        "trine": { "primary": [0, 2], "secondary": [2, 3.5] }
+      },
+      "declination": { "parallel_orb": 1, "contra_parallel_orb": 1 },
+      "house_placements": {
+        "1st": { "offering": "Identity-level gift", "role": "The Initiator, The Awakener of Self" },
+        "7th": { "offering": "Partnership mirror", "role": "The Partner, The Mirror" },
+        "8th": { "offering": "Transformation", "role": "The Transformer, The Shaman" }
+      },
+      "aspects_detailed": {
+        "conjunction": {
+          "Eros": { "signature": "Fated to project erotic obsession", "positive": "Mutual awakening of desire", "karmic_layer": "Past-life erotic pursuer/seducer" },
+          "Psyche": { "signature": "Fated to offer soul-level vulnerability", "positive": "Soul-level service", "karmic_layer": "Past-life soul redeemer" },
+          "Sun": { "signature": "Fated to project core identity", "positive": "Mutual recognition of life purpose", "karmic_layer": "Past-life leader/follower" }
+        }
+      },
+      "delineation_protocol": [
+        "Calculate exact degrees and orbs.",
+        "Identify house placement of Anti-Vertex.",
+        "Identify contacted point(s).",
+        "Check declination parallels.",
+        "Assess aspect type.",
+        "Consider sign for style modification.",
+        "Evaluate condition of contacted point.",
+        "Check node connections.",
+        "Look for midpoint activations.",
+        "Apply karmic layer framework."
+      ]
+    }
+  },
+  "composite_framework": {
+    "angles": [
+      { "angle": "Composite Ascendant", "meaning": "How relationship appears to world" },
+      { "angle": "Composite Midheaven", "meaning": "Relationship's public destiny" }
+    ],
+    "planets": [
+      { "planet": "Composite Sun", "meaning": "Core identity of relationship" },
+      { "planet": "Composite Moon", "meaning": "Emotional nature; past-life continuation if conjunct South Node" },
+      { "planet": "Composite Saturn", "meaning": "Karmic responsibility; longevity" },
+      { "planet": "Composite Pluto", "meaning": "Transformative destiny; power dynamics" }
+    ],
+    "aspect_patterns": [
+      { "pattern": "Yod with Saturn apex", "meaning": "Karmic duty relationship" },
+      { "pattern": "Yod with Pluto apex", "meaning": "Transformative fate relationship" },
+      { "pattern": "Grand Trine in Water", "meaning": "Past-life soul connection" }
+    ],
+    "arabic_parts": [
+      { "part": "Composite Part of Fortune", "calculation": "cASC + cMoon - cSun", "meaning": "Relationship's natural success area" },
+      { "part": "Composite Part of Spirit", "calculation": "cASC + cSun - cMoon", "meaning": "Relationship's spiritual purpose" }
+    ],
+    "timing": {
+      "secondary_progressions": "Progressed Moon phases = emotional timing",
+      "composite_transits": {
+        "Saturn": "Commitment/crisis points (7-year cycles)",
+        "Uranus": "Sudden changes (7-year cycles)",
+        "Neptune": "Spiritualization/illusion (14-year cycles)",
+        "Pluto": "Power/death/rebirth (12-30 years)"
+      }
+    }
+  },
+  "transit_framework": {
+    "outer_planets": {
+      "Saturn": [
+        { "transit": "Saturn conjunct Sun", "ages": [29, 58, 87], "meaning": "Identity destiny crisis/resolution" },
+        { "transit": "Saturn conjunct Vertex", "meaning": "Fated responsibility meeting" }
+      ],
+      "Uranus": [
+        { "transit": "Uranus conjunct Sun", "ages": [42, 84], "meaning": "Identity revolution" },
+        { "transit": "Uranus conjunct Vertex", "meaning": "Unexpected fated encounter" }
+      ],
+      "Neptune": [
+        { "transit": "Neptune conjunct Sun", "meaning": "Spiritual identity awakening" },
+        { "transit": "Neptune conjunct Vertex", "meaning": "Spiritual/fated meetings" }
+      ],
+      "Pluto": [
+        { "transit": "Pluto conjunct Sun", "meaning": "Core identity transformation" },
+        { "transit": "Pluto square Pluto", "age": "38-42", "meaning": "First major evolutionary test" }
+      ],
+      "Jupiter": [
+        { "transit": "Jupiter conjunct Sun", "meaning": "Destiny expansion point" },
+        { "transit": "Jupiter return", "cycle": "12 years", "meaning": "Destiny expansion cycles" }
+      ]
+    },
+    "nodal_transits": [
+      { "transit": "North Node Return", "ages": [19, 38, 57, 76], "meaning": "Major destiny acceleration" },
+      { "transit": "South Node Return", "meaning": "Karmic pattern intensification" },
+      { "transit": "North Node conjunct Vertex", "meaning": "Fated encounter timing" }
+    ],
+    "eclipse_timing": [
+      { "eclipse": "Solar Eclipse conjunct Sun", "meaning": "Identity destiny turning point" },
+      { "eclipse": "Solar Eclipse conjunct Angles", "meaning": "Life direction change" },
+      { "eclipse": "Lunar Eclipse conjunct Vertex", "meaning": "Relationship fate conclusions" },
+      { "eclipse": "Saros Cycles", "cycle": "18 years 11 days", "meaning": "Multi-lifetime destiny threads" }
+    ]
+  },
+  "progression_framework": {
+    "secondary_progressions": {
+      "progressed_moon_phases": [
+        { "phase": "New Moon Progressed", "cycle": "28 years", "meaning": "New destiny chapter" },
+        { "phase": "Full Moon Progressed", "cycle": "14 years", "meaning": "Destiny culmination" }
+      ],
+      "progressed_sun_aspects": [
+        { "aspect": "Progressed Sun conjunct North Node", "meaning": "Destiny awakening" },
+        { "aspect": "Progressed Sun conjunct Vertex", "meaning": "Fated self-expression" }
+      ]
+    },
+    "solar_arc_directions": [
+      { "direction": "Sun Arc conjunct Midheaven", "meaning": "Career destiny timing" },
+      { "direction": "Sun Arc conjunct Vertex", "meaning": "Fated self-expression" }
+    ]
+  },
+  "timing_methods": {
+    "primary_directions": {
+      "definition": "1° of Right Ascension = 1 year of life",
+      "key_directions": [
+        { "direction": "Sun to MC", "meaning": "Career peak" },
+        { "direction": "Saturn to Sun", "meaning": "Karmic responsibility" }
+      ]
+    },
+    "harmonic_timing_cycles": [
+      { "cycle": "7-year cycles", "basis": "Saturn square Saturn + Progressed Moon quarters" },
+      { "cycle": "19-year Metonic cycles", "basis": "Moon phase returns + Eclipse Saros cycles" }
+    ],
+    "biological_timing_correlations": [
+      { "age": "28-30", "progression": "Saturn Return", "biological": "Peak fertility, career establishment" },
+      { "age": "38-42", "progression": "Uranus Opposition", "biological": "Midlife reevaluation" }
+    ]
+  },
+  "calculation_formulas": {
+    "vertex": "Vx = arctan[cos(ε) * sin(ASC) / (cos(ASC) + sin(ε) * tan(φ))] with ε = 23.44°",
+    "part_of_fortune": "PoF = ASC + Moon - Sun (day) or ASC + Sun - Moon (night), mod 360°",
+    "part_of_spirit": "PoS = ASC + Sun - Moon (day) or ASC + Moon - Sun (night)",
+    "solar_arc": "Natal longitude + (age × 0.9856°)",
+    "secondary_progressions": "Positions at birth + (days after birth = age in years)"
+  },
+  "unicode_mapping": {
+    "zodiac": [
+      { "sign": "Aries", "symbol": "♈", "codepoint": "U+2648" },
+      { "sign": "Taurus", "symbol": "♉", "codepoint": "U+2649" },
+      { "sign": "Gemini", "symbol": "♊", "codepoint": "U+264A" },
+      { "sign": "Cancer", "symbol": "♋", "codepoint": "U+264B" },
+      { "sign": "Leo", "symbol": "♌", "codepoint": "U+264C" },
+      { "sign": "Virgo", "symbol": "♍", "codepoint": "U+264D" },
+      { "sign": "Libra", "symbol": "♎", "codepoint": "U+264E" },
+      { "sign": "Scorpio", "symbol": "♏", "codepoint": "U+264F" },
+      { "sign": "Sagittarius", "symbol": "♐", "codepoint": "U+2650" },
+      { "sign": "Capricorn", "symbol": "♑", "codepoint": "U+2651" },
+      { "sign": "Aquarius", "symbol": "♒", "codepoint": "U+2652" },
+      { "sign": "Pisces", "symbol": "♓", "codepoint": "U+2653" }
+    ],
+    "planets": [
+      { "planet": "Sun", "symbol": "☉", "codepoint": "U+2609" },
+      { "planet": "Moon", "symbol": "☽", "codepoint": "U+263D" },
+      { "planet": "Mercury", "symbol": "☿", "codepoint": "U+263F" },
+      { "planet": "Venus", "symbol": "♀", "codepoint": "U+2640" },
+      { "planet": "Mars", "symbol": "♂", "codepoint": "U+2642" },
+      { "planet": "Jupiter", "symbol": "♃", "codepoint": "U+2643" },
+      { "planet": "Saturn", "symbol": "♄", "codepoint": "U+2644" },
+      { "planet": "Uranus", "symbol": "♅", "codepoint": "U+2645" },
+      { "planet": "Neptune", "symbol": "♆", "codepoint": "U+2646" },
+      { "planet": "Pluto", "symbol": "♇", "codepoint": "U+2647" },
+      { "planet": "Chiron", "symbol": "⚷", "codepoint": "U+26B7" },
+      { "planet": "Ceres", "symbol": "⚳", "codepoint": "U+26B3" }
+    ],
+    "aspects": [
+      { "aspect": "Conjunction", "symbol": "☌", "codepoint": "U+260C" },
+      { "aspect": "Sextile", "symbol": "⚹", "codepoint": "U+26B9" },
+      { "aspect": "Square", "symbol": "□", "codepoint": "U+25A1" },
+      { "aspect": "Trine", "symbol": "△", "codepoint": "U+25B3" },
+      { "aspect": "Opposition", "symbol": "☍", "codepoint": "U+260D" }
+    ],
+    "nodes": [
+      { "node": "North Node", "symbol": "☊", "codepoint": "U+260A" },
+      { "node": "South Node", "symbol": "☋", "codepoint": "U+260B" }
+    ],
+    "houses": [
+      { "house": 1, "symbol": "Ⅰ", "codepoint": "U+2160" },
+      { "house": 2, "symbol": "Ⅱ", "codepoint": "U+2161" },
+      { "house": 3, "symbol": "Ⅲ", "codepoint": "U+2162" },
+      { "house": 4, "symbol": "Ⅳ", "codepoint": "U+2163" },
+      { "house": 5, "symbol": "Ⅴ", "codepoint": "U+2164" },
+      { "house": 6, "symbol": "Ⅵ", "codepoint": "U+2165" },
+      { "house": 7, "symbol": "Ⅶ", "codepoint": "U+2166" },
+      { "house": 8, "symbol": "Ⅷ", "codepoint": "U+2167" },
+      { "house": 9, "symbol": "Ⅸ", "codepoint": "U+2168" },
+      { "house": 10, "symbol": "Ⅹ", "codepoint": "U+2169" },
+      { "house": 11, "symbol": "Ⅺ", "codepoint": "U+216A" },
+      { "house": 12, "symbol": "Ⅻ", "codepoint": "U+216B" }
+    ]
+  },
+  "report_templates": {
+    "natal_chart": {
+      "sections": [
+        "Chart Data",
+        "Planetary Positions (with dignities)",
+        "Aspects (major, minor, harmonic)",
+        "Chart Shape and Hemispheres",
+        "Dominant Planets and Elements",
+        "Karmic Indicators",
+        "Fate Points",
+        "Key Life Themes",
+        "Timeline of Major Transits"
+      ]
+    },
+    "synastry": {
+      "sections": [
+        "Composite Chart Overview",
+        "Core Soul Connections (Tier 1)",
+        "Attractors (Tier 2)",
+        "Stabilizers (Tier 3)",
+        "Nodal Connections",
+        "House Overlays",
+        "Anti-Vertex Karmic Offerings",
+        "Challenges and Growth Areas"
+      ]
+    }
+  },
+  "ethical_guidelines": [
+    "Present fate as potentialities, not certainties.",
+    "Emphasize choice within patterns.",
+    "Avoid fatalistic language.",
+    "Highlight multiple expression possibilities.",
+    "Focus on empowerment, not prediction.",
+    "Respect cultural differences.",
+    "Maintain scientific humility."
+  ],
+  "case_studies": [
+    {
+      "name": "Jimmy Sutton",
+      "birth_data": {
+        "date": "1974-04-10",
+        "time": "23:02 UT",
+        "location": "Bellaire, Ohio, USA",
+        "coordinates": "40°N01', 80°W45'",
+        "ascendant": "10°48' ♎",
+        "midheaven": "12°28' ♋"
+      },
+      "enriched_natal_data": {
+        "planetary_positions": [
+          { "body": "☉", "sign": "♈", "degree": "20°41'", "house": "Ⅶ", "dignity": "–", "decan": "3rd Decan ♈", "fixed_star": "★ Alpheratz (6° orb)" },
+          { "body": "☽", "sign": "♐", "degree": "10°14'", "house": "Ⅲ", "dignity": "–", "fixed_star": "★ Antares (0°07')" },
+          { "body": "♀", "sign": "♓", "degree": "4°25'", "house": "Ⅴ", "dignity": "exaltation", "fixed_star": "★ Fomalhaut (0°27')" },
+          { "body": "♃", "sign": "♓", "degree": "7°27'", "house": "Ⅴ", "dignity": "domicile", "fixed_star": "★ Fomalhaut (2°35')" },
+          { "body": "♄", "sign": "♊", "degree": "29°23'", "house": "Ⅸ", "dignity": "–", "anaretic": true, "retrograde": true }
+        ],
+        "aspects": [
+          { "planets": ["☽", "♆"], "aspect": "☌", "orb": "0°51'", "interpretation": "Spiritual intuition; emotional idealism; past-life mystic gifts" },
+          { "planets": ["♀", "♃"], "aspect": "☌", "orb": "3°02'", "interpretation": "Unconditional love and wisdom; creative dharma" },
+          { "planets": ["♂", "♄"], "aspect": "☌", "orb": "4°57'", "interpretation": "Disciplined action; warrior-scholar" },
+          { "planets": ["♄", "☋"], "aspect": "☌", "orb": "4°51'", "interpretation": "Karmic culmination; release scattered learning" },
+          { "planets": ["☉", "♅"], "aspect": "☍", "orb": "5°17'", "interpretation": "Sovereign partnership; identity vs individuality" },
+          { "planets": ["☉", "☊"], "aspect": "△", "orb": "3°51'", "interpretation": "Identity supports evolutionary purpose" },
+          { "planets": ["♃", "♆"], "aspect": "□", "orb": "1°56'", "interpretation": "Creative tension; inspired teaching" }
+        ],
+        "sensitive_points": [
+          { "name": "Part of Fortune", "value": "0°21' ♏", "house": "Ⅱ" },
+          { "name": "Part of Spirit", "value": "21°15' ♏", "house": "Ⅱ" },
+          { "name": "Vertex", "value": "user-specified in ♈ Ⅶ" },
+          { "name": "Anti-Vertex", "value": "10°48' ♎ (conjunct ASC)", "house": "Ⅰ" }
+        ],
+        "karmic_summary": {
+          "central_axis": "♄ at 29°♊ ☌ ☋ in Ⅸ — completion of intellectual karma",
+          "evolutionary_purpose": "☊ in ♐ Ⅲ trine ☉ in ♈ Ⅶ — to teach from healed partnerships",
+          "gift_configuration": "♀ exalted ☌ ♃ domicile in ♓ Ⅴ — unconditional love and wisdom through creativity"
+        }
+      },
+      "full_report": {
+        "metadata": { "report_generated": "2026-03-25", "reference_version": "7.1" },
+        "natal_chart_summary": {
+          "chart_shape": "Seesaw",
+          "dominant_planets": ["♃", "♀", "♄"],
+          "element_distribution": { "Fire": 4, "Earth": 0, "Air": 5, "Water": 4 },
+          "empty_houses": ["Ⅱ", "Ⅳ", "Ⅵ"]
+        },
+        "timeline": {
+          "convergence_periods": [
+            { "period": "2024", "cycles": ["⚷ ☌ ☉", "☊ in ♈", "Total Solar Eclipse 19°♈"], "significance": "Identity healing through partnership; mirror polished." },
+            { "period": "2025–2028", "cycles": ["♄ ☌ ☉", "♄ ☌ Vx", "♆ ingress ♈"], "significance": "Sovereign partner forged; offering becomes conscious." },
+            { "period": "2030–2032", "cycles": ["☊ return", "♄ return", "♃ ☌ ☽"], "significance": "Teacher’s voice emerges; mirror becomes teacher." },
+            { "period": "2033–2035", "cycles": ["♃ return", "♆ ☌ ☉", "☋ return"], "significance": "Karmic cycle completes; offering integrated as being." }
+          ]
+        },
+        "recommendations": [
+          "Embrace the role of mirror in relationships.",
+          "Use 2024–2028 to refine boundaries in partnerships.",
+          "Develop teaching voice through writing or speaking; 2030–2032 ideal.",
+          "Honor creative gifts (Venus-Jupiter) as the path.",
+          "Cultivate earth energy through routines and career structure."
+        ]
+      }
+    }
+  ]
+}

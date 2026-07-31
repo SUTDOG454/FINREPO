@@ -1,0 +1,730 @@
+{
+  "dataset_metadata": {
+    "creation_date": "2024-01-15",
+    "last_updated": "2024-01-15",
+    "sources_processed": [
+      "chat_history_astrology_discussion",
+      "12_houses_Astrology.pdf_by_Sue_Ward_2002",
+      "Anyara-Dwads.pdf_by_Anyara_2001_2004",
+      "standard_astrological_knowledge",
+      "GOOD_ASTEROIDS_1_Lindaland",
+      "Asteroid_433_Eros.pdf",
+      "ASTEROID_ASTROLOGY_BY_JESSICA_ADAMS_COMPRESS.pdf",
+      "Book_1972_Esther_Leinbach_Planets_&_Asteroids_Relationships_in_Conjunction.pdf",
+      "ASTEROIDS-SYNASTRY.pdf",
+      "Asteroid443EROS_god_of_love.pdf",
+      "Asteroid_is_in_signs_and_houses.pdf",
+      "chart_types.pdf",
+      "Fixed_Stars_in_Natal_Chart_Astrology_Online_Calculator.pdf",
+      "StarNamesAndTheirMeanings.pdf_by_Richard_Hinckley_Allen",
+      "Antiscia.docx_by_Tania_Daniels",
+      "Arabic_Parts.docx_by_Alice_Portman",
+      "Duads.docx",
+      "Terms.docx",
+      "Decans.docx",
+      "Sign_Rulers.docx",
+      "House_Rulers.docx",
+      "Chart_Ruler.docx",
+      "Chart_Shapes.docx",
+      "Career.docx",
+      "Critical_Degrees.docx",
+      "Apparent_Motion.docx",
+      "Mutual_Reception.docx",
+      "Singletons.docx",
+      "The_Benefit_of_Squares.docx",
+      "Astrodynes.docx",
+      "Internal_vs_external_manifestations_of_planets.docx",
+      "ALMUTEN.docx"
+    ],
+    "astrological_traditions_included": [
+      "Traditional_Western",
+      "Modern_Psychological",
+      "Hellenistic",
+      "Arabic/Medieval"
+    ],
+    "primary_language": "English",
+    "confidence_scoring_system": "high_for_traditional_core_concepts_medium_for_modern_extensions",
+    "extraction_method": "manual_review_and_structured_analysis",
+    "version": "3.0.0"
+  },
+  "core_concepts": {
+    "planets": [ ... ],
+    "signs": [ ... ],
+    "houses": [ ... ],
+    "aspects": [ ... ],
+    "special_points": [ ... ],
+    "asteroids": [ ... ],
+    "fixed_stars": [ ... ]
+  },
+  "technique_frameworks": {
+    "house_systems": [ ... ],
+    "dignities_debilities": {
+      "general": "Essential dignities: domicile, exaltation, detriment, fall, peregrine. Also terms/bounds.",
+      "domicile": "Planet rules the sign; at home, strong, can express freely.",
+      "exaltation": "Planet is especially strong; like an honored guest.",
+      "detriment": "Planet is in opposite sign to its domicile; weakened, struggles.",
+      "fall": "Planet is in opposite sign to its exaltation; debilitated.",
+      "peregrine": "Planet has no essential dignity; neutral, but may be strengthened by accidental dignity.",
+      "by_planet": {
+        "Sun": { "domicile": "Leo", "exaltation": "Aries", "detriment": "Aquarius", "fall": "Libra" },
+        "Moon": { "domicile": "Cancer", "exaltation": "Taurus", "detriment": "Capricorn", "fall": "Scorpio" },
+        "Mercury": { "domicile": ["Gemini", "Virgo"], "exaltation": "Aquarius", "detriment": ["Sagittarius", "Pisces"], "fall": "Leo" },
+        "Venus": { "domicile": ["Taurus", "Libra"], "exaltation": "Pisces", "detriment": ["Aries", "Scorpio"], "fall": "Virgo" },
+        "Mars": { "domicile": ["Aries", "Scorpio"], "exaltation": "Capricorn", "detriment": ["Libra", "Taurus"], "fall": "Cancer" },
+        "Jupiter": { "domicile": ["Sagittarius", "Pisces"], "exaltation": "Cancer", "detriment": ["Gemini", "Virgo"], "fall": "Capricorn" },
+        "Saturn": { "domicile": ["Capricorn", "Aquarius"], "exaltation": "Libra", "detriment": ["Cancer", "Leo"], "fall": "Aries" },
+        "Uranus": { "domicile": "Aquarius", "exaltation": "Scorpio", "detriment": "Leo", "fall": "Taurus" },
+        "Neptune": { "domicile": "Pisces", "exaltation": "Cancer", "detriment": "Virgo", "fall": "Capricorn" },
+        "Pluto": { "domicile": "Scorpio", "exaltation": "Aries", "detriment": "Taurus", "fall": "Libra" }
+      },
+      "terms_tables": {
+        "egyptian": {
+          "Aries": { "0-6": "Jupiter", "6-12": "Venus", "12-20": "Mercury", "20-25": "Mars", "25-30": "Saturn" },
+          "Taurus": { "0-8": "Venus", "8-14": "Mercury", "14-22": "Jupiter", "22-27": "Saturn", "27-30": "Mars" },
+          "Gemini": { "0-6": "Mercury", "6-12": "Jupiter", "12-17": "Venus", "17-24": "Mars", "24-30": "Saturn" },
+          "Cancer": { "0-7": "Mars", "7-13": "Venus", "13-19": "Mercury", "19-26": "Jupiter", "26-30": "Saturn" },
+          "Leo": { "0-6": "Jupiter", "6-11": "Venus", "11-18": "Saturn", "18-24": "Mercury", "24-30": "Mars" },
+          "Virgo": { "0-7": "Mercury", "7-13": "Venus", "13-18": "Jupiter", "18-24": "Saturn", "24-30": "Mars" },
+          "Libra": { "0-6": "Saturn", "6-14": "Mercury", "14-21": "Jupiter", "21-28": "Venus", "28-30": "Mars" },
+          "Scorpio": { "0-7": "Mars", "7-11": "Venus", "11-19": "Mercury", "19-24": "Jupiter", "24-30": "Saturn" },
+          "Sagittarius": { "0-8": "Jupiter", "8-14": "Venus", "14-19": "Mercury", "19-25": "Saturn", "25-30": "Mars" },
+          "Capricorn": { "0-7": "Mars", "7-14": "Venus", "14-22": "Mercury", "22-26": "Jupiter", "26-30": "Saturn" },
+          "Aquarius": { "0-7": "Mercury", "7-13": "Venus", "13-20": "Jupiter", "20-25": "Mars", "25-30": "Saturn" },
+          "Pisces": { "0-8": "Venus", "8-14": "Jupiter", "14-20": "Mercury", "20-26": "Mars", "26-30": "Saturn" }
+        },
+        "ptolemaic": {
+          "Aries": { "0-6": "Jupiter", "6-12": "Venus", "12-20": "Mercury", "20-25": "Mars", "25-30": "Saturn" },
+          "Taurus": { "0-8": "Venus", "8-14": "Mercury", "14-22": "Jupiter", "22-27": "Saturn", "27-30": "Mars" },
+          "Gemini": { "0-6": "Mercury", "6-12": "Jupiter", "12-17": "Venus", "17-24": "Mars", "24-30": "Saturn" },
+          "Cancer": { "0-7": "Mars", "7-13": "Venus", "13-19": "Mercury", "19-26": "Jupiter", "26-30": "Saturn" },
+          "Leo": { "0-6": "Jupiter", "6-11": "Venus", "11-18": "Saturn", "18-24": "Mercury", "24-30": "Mars" },
+          "Virgo": { "0-7": "Mercury", "7-13": "Venus", "13-18": "Jupiter", "18-24": "Saturn", "24-30": "Mars" },
+          "Libra": { "0-6": "Saturn", "6-14": "Mercury", "14-21": "Jupiter", "21-28": "Venus", "28-30": "Mars" },
+          "Scorpio": { "0-7": "Mars", "7-11": "Venus", "11-19": "Mercury", "19-24": "Jupiter", "24-30": "Saturn" },
+          "Sagittarius": { "0-8": "Jupiter", "8-14": "Venus", "14-19": "Mercury", "19-25": "Saturn", "25-30": "Mars" },
+          "Capricorn": { "0-7": "Mars", "7-14": "Venus", "14-22": "Mercury", "22-26": "Jupiter", "26-30": "Saturn" },
+          "Aquarius": { "0-7": "Mercury", "7-13": "Venus", "13-20": "Jupiter", "20-25": "Mars", "25-30": "Saturn" },
+          "Pisces": { "0-8": "Venus", "8-14": "Jupiter", "14-20": "Mercury", "20-26": "Mars", "26-30": "Saturn" }
+        },
+        "chaldean": {
+          "Aries": { "0-8": "Saturn", "8-15": "Jupiter", "15-21": "Mercury", "21-26": "Venus", "26-30": "Mars" },
+          "Taurus": { "0-8": "Venus", "8-14": "Mercury", "14-20": "Jupiter", "20-25": "Saturn", "25-30": "Mars" },
+          "Gemini": { "0-6": "Mercury", "6-12": "Jupiter", "12-17": "Venus", "17-24": "Mars", "24-30": "Saturn" },
+          "Cancer": { "0-7": "Mars", "7-13": "Venus", "13-19": "Mercury", "19-26": "Jupiter", "26-30": "Saturn" },
+          "Leo": { "0-6": "Jupiter", "6-13": "Venus", "13-19": "Saturn", "19-25": "Mercury", "25-30": "Mars" },
+          "Virgo": { "0-7": "Mercury", "7-13": "Venus", "13-18": "Jupiter", "18-24": "Saturn", "24-30": "Mars" },
+          "Libra": { "0-6": "Saturn", "6-14": "Mercury", "14-21": "Jupiter", "21-28": "Venus", "28-30": "Mars" },
+          "Scorpio": { "0-7": "Mars", "7-11": "Venus", "11-19": "Mercury", "19-24": "Jupiter", "24-30": "Saturn" },
+          "Sagittarius": { "0-8": "Jupiter", "8-14": "Venus", "14-19": "Mercury", "19-25": "Saturn", "25-30": "Mars" },
+          "Capricorn": { "0-7": "Mars", "7-14": "Venus", "14-22": "Mercury", "22-26": "Jupiter", "26-30": "Saturn" },
+          "Aquarius": { "0-7": "Mercury", "7-13": "Venus", "13-20": "Jupiter", "20-25": "Mars", "25-30": "Saturn" },
+          "Pisces": { "0-8": "Venus", "8-14": "Jupiter", "14-20": "Mercury", "20-26": "Mars", "26-30": "Saturn" }
+        }
+      }
+    },
+    "aspect_patterns": [ ... ],
+    "special_divisions": {
+      "dwadasamsa": {
+        "type": "dwadasamsa",
+        "alternate_names": ["dwad", "dwads"],
+        "description": "12-fold division of each sign into 2.5° segments representing inner psychological qualities and developmental potentials.",
+        "calculation_method": {
+          "standard": "Multiply radix degree by 12, convert result back to degrees and minutes within 0-30 range",
+          "simplified": "5 minutes of arc in radix = 1 degree in dwad chart"
+        },
+        "interpretation_principles": [
+          "Represents unconscious motivations and inner desires",
+          "Shows qualities being developed in present lifetime",
+          "Indicates what person is growing toward (evolutionary process/dharma)",
+          "Often becomes stronger and more evident in adulthood",
+          "Can influence physical appearance and first impressions",
+          "Useful for chart rectification"
+        ],
+        "example_applications": [
+          "Psychological profiling and inner motivation analysis",
+          "Relationship synastry (deep inner connections)",
+          "Chart rectification (first impressions often reflect Ascendant dwad)",
+          "Creative potential identification",
+          "Projection dynamics in relationships"
+        ],
+        "family_patterns": "The duad of the Sun, Moon, Ascendant, and Nodes often correspond to signs in parents' and children's charts, indicating genetic inheritance.",
+        "twin_differences": "Duad charts can explain differences in twins born minutes apart; duad Ascendant, duad MC, and duad planets vary significantly even with same natal chart."
+      },
+      "decans": {
+        "description": "Each sign divided into three 10° decans, each with a planetary sub-ruler that modifies the sign's expression.",
+        "calculation_method": "First decan (0-10°) ruled by the sign's ruler; second decan ruled by the next planet in the triplicity order; third decan ruled by the third planet. For fire signs: first Mars, second Sun, third Jupiter; earth: first Venus, second Mercury, third Saturn; air: first Mercury, second Venus, third Uranus; water: first Moon, second Pluto, third Neptune.",
+        "tables": {
+          "aries": {
+            "decan1": { "degrees": "0-10", "ruler": "Mars", "keywords": "pioneering, energetic, innocent", "interpretation": "The first decan of Aries influenced by Mars is the pioneering and energetic decan above all. Very often these people are characterized by a childlike innocence which is quite endearing, and they have a real ability to excite people around them." },
+            "decan2": { "degrees": "10-20", "ruler": "Sun", "keywords": "noble, focused, ambitious", "interpretation": "The second, Leo decan of Aries with rays from the Sun pictures a very noble individual whose principles, aims and ambitions remain intact in the most trying circumstances." },
+            "decan3": { "degrees": "20-30", "ruler": "Jupiter", "keywords": "bold, restless, philosophical", "interpretation": "The third, Sagittarius decan of Aries with rays from Jupiter is a bold and brash one, that is more restless and eager to finish than even the first decan." }
+          },
+          "taurus": {
+            "decan1": { "degrees": "0-10", "ruler": "Venus", "keywords": "determined, sensual, stable", "interpretation": "The first decan of Taurus, influenced by Venus produces a very determined, sensual and stable person. This person is a peacemaker and lover, yet is very unlikely to be flexible to the values and ideas of others." },
+            "decan2": { "degrees": "10-20", "ruler": "Mercury", "keywords": "tactful, charming, inquisitive", "interpretation": "The Virgo influenced second decan Taurus people often have a great sense of tact, and an incredibly fine tuned sensory apparatus. Careful in speech and musical in voice, they can be quiet charmers." },
+            "decan3": { "degrees": "20-30", "ruler": "Saturn", "keywords": "loyal, patient, disciplined", "interpretation": "Saturn's third decan Taureans are the great builders of their time. They can be stern and sometimes outright boring, but are completely loyal and steady as rocks." }
+          },
+          "gemini": {
+            "decan1": { "degrees": "0-10", "ruler": "Mercury", "keywords": "observant, curious, intelligent", "interpretation": "First decan Geminis are observers and curious seekers, always ready to be distracted by a marvelous scenery, an interesting thought or entertaining conversation." },
+            "decan2": { "degrees": "10-20", "ruler": "Venus", "keywords": "social, empathetic, friendly", "interpretation": "The second, Libra decan of Gemini with rays from Venus is a curious seeker of beauty and comradeship. They are truly people's people, and will sacrifice much for an hour of great conversation." },
+            "decan3": { "degrees": "20-30", "ruler": "Uranus", "keywords": "detached, humanitarian, visionary", "interpretation": "The third decan of Gemini is the most detached and unemotional, yet most humanitarian of the Gemini decans. These people are great with concepts and ideas, and relate to every kind of person easily." }
+          },
+          "cancer": {
+            "decan1": { "degrees": "0-10", "ruler": "Moon", "keywords": "emotional, authentic, compassionate", "interpretation": "The first decan of Cancer is the fruitful mother earth decan. Women born in this decan tend to give an emotionally 'tangible' impression. Both sexes seem very authentic in character while also incredibly sensitive." },
+            "decan2": { "degrees": "10-20", "ruler": "Pluto", "keywords": "unapproachable, instinctual, giving", "interpretation": "Very deep feelings, seemingly bottomless, is typical for these second decan Cancers with Scorpio doing some of the influencing. They are reserved and may act unapproachable." },
+            "decan3": { "degrees": "20-30", "ruler": "Neptune", "keywords": "helpful, moody, changeable", "interpretation": "The Pisces decan of Cancer may be the most sensitive decan of all 36 in the zodiac. As sensitive to the needs of others as they are regarding their own feelings, they can be truly tireless helpers." }
+          },
+          "leo": {
+            "decan1": { "degrees": "0-10", "ruler": "Sun", "keywords": "self-reliant, warm, sensitive", "interpretation": "Big Leo sun number one, at least that's how many of these first decan Leos see themselves. These folks are naturally self-reliant and have a sort of warm, satisfied presence." },
+            "decan2": { "degrees": "10-20", "ruler": "Jupiter", "keywords": "lucky, respectful, moral", "interpretation": "These second decan Leos can be quite traditional and conservative, at least when it comes to values and beliefs. They tend to respect religion and academia and have great spiritual yearning for discovery." },
+            "decan3": { "degrees": "20-30", "ruler": "Mars", "keywords": "ambitious, chivalrous, stubborn", "interpretation": "The third, Aries decan of Leo with rays from Mars is one of the most ambitious and chivalrous of all decans. Sometimes these people will drive others crazy through their simple self-righteousness." }
+          },
+          "virgo": {
+            "decan1": { "degrees": "0-10", "ruler": "Mercury", "keywords": "unassuming, talkative, orderly", "interpretation": "The first, Mercury decan of Virgo is the best example of the extremely varied Virgo type, that seems to lack any clear uniting principle. First decan Virgos tend to be unassuming, yet some are constantly talking and bragging." },
+            "decan2": { "degrees": "10-20", "ruler": "Saturn", "keywords": "materialistic, responsible, inflexible", "interpretation": "Second decan Virgos are usually quite materialistic, without any great desire for luxury. Security is at the forge, and they have great organizational and general money-making ability." },
+            "decan3": { "degrees": "20-30", "ruler": "Venus", "keywords": "artistic, talented, quiet", "interpretation": "Many third decan Virgos have a downplayed but considerable artistic sensitivity. Especially when it comes to materials; shape, colour and form. Perhaps they are amateur painters or skilled musicians." }
+          },
+          "libra": {
+            "decan1": { "degrees": "0-10", "ruler": "Venus", "keywords": "peaceful, aesthetic, unsure", "interpretation": "The first, Venus decan of Libra produces the most peace-loving aestheticians in the whole zodiac. These people need to come into contact with the finer things in life." },
+            "decan2": { "degrees": "10-20", "ruler": "Uranus", "keywords": "deep, abstract thinkers, solitary", "interpretation": "The second, Aquarius decan of Libra might be termed the 'deep' Libras. They are immersed in the working of the human mind, and very fascinated by the themes of social interaction." },
+            "decan3": { "degrees": "20-30", "ruler": "Mercury", "keywords": "logical, versatile, communicative", "interpretation": "The decan of Libra with rays from Mercury is the most restless of Librans. The natural polarity and ambivalence of Libra, especially romantically, is heightened here." }
+          },
+          "scorpio": {
+            "decan1": { "degrees": "0-10", "ruler": "Pluto", "keywords": "intense, dramatic, involved", "interpretation": "The first, pure Scorpio decan of Scorpio is the intensity decan above all. Dramatic feelings of either approval or rejection strike the hearts of these people at the very moment they encounter something new." },
+            "decan2": { "degrees": "10-20", "ruler": "Neptune", "keywords": "imaginative, romantic, manipulative", "interpretation": "The second Pisces decan of Scorpio gives subtle minds and a plethora of all feelings imaginable. These people seek what is real and authentic, and will sacrifice worldly comforts." },
+            "decan3": { "degrees": "20-30", "ruler": "Moon", "keywords": "uncompromising, driven, emotional", "interpretation": "Here in the third and last lunar decan of Scorpio the influence will produce people of great emotional integrity, trusting every feeling they have and seldom willing to compromise." }
+          },
+          "sagittarius": {
+            "decan1": { "degrees": "0-10", "ruler": "Jupiter", "keywords": "adventurous, positive, direct", "interpretation": "The first Jupiter decan of Sagittarius is typically the non-conformist who goes on to become a respected citizen with academic or social responsibility. These people are adventurous, positive and very direct." },
+            "decan2": { "degrees": "10-20", "ruler": "Mars", "keywords": "blunt, headstrong, brave", "interpretation": "This second, Aries decan of Sagittarius completely needs challenge and discovery, and may be the most naturally frank and lacking in artifice of all zodiac decans." },
+            "decan3": { "degrees": "20-30", "ruler": "Sun", "keywords": "spontaneous, prideful, extreme", "interpretation": "Here in the Leo decan of Sagittarius we have the showman or woman, one who is always on the lookout for another adventure or spontaneous experience." }
+          },
+          "capricorn": {
+            "decan1": { "degrees": "0-10", "ruler": "Saturn", "keywords": "patient, determined, capable", "interpretation": "The patience and determination of first decan Capricorns is legendary. They aren't nearly as self-confident as people think, but their sheer hardiness and capacity in all endeavours is unmatched." },
+            "decan2": { "degrees": "10-20", "ruler": "Venus", "keywords": "hardworking, creative, quiet", "interpretation": "The second, Taurus decan of Capricorn is very patient and hard-working, but will not forsake relaxation and the finer things in life for accomplishment." },
+            "decan3": { "degrees": "20-30", "ruler": "Mercury", "keywords": "practical, intelligent, scientific", "interpretation": "Being born under the Virgo decan of Capricorn is a mark of a certain restlessness, and a great desire for functionality and effectivity." }
+          },
+          "aquarius": {
+            "decan1": { "degrees": "0-10", "ruler": "Uranus", "keywords": "complex, individualistic, easily depressed", "interpretation": "The first decan of Aquarius is one of complexity and individualism. These people are free-thinkers and non-conformists, with a high moral consciousness." },
+            "decan2": { "degrees": "10-20", "ruler": "Mercury", "keywords": "bright, cultured, insensitive", "interpretation": "The second, Gemini/Mercury decan of Aquarius the nature is a bit lighter in spirit but also lacks staying power. Extremely alert and bright, they can be cultural, artistic or scientific chameleons." },
+            "decan3": { "degrees": "20-30", "ruler": "Venus", "keywords": "refined, idealistic, narcissistic", "interpretation": "Libra decan Water-bearers are refined characters. While they may lack depth of emotion, they are extremely good with people. Appealing to crowds, they make fine statesmen/women and politicians." }
+          },
+          "pisces": {
+            "decan1": { "degrees": "0-10", "ruler": "Neptune", "keywords": "open-minded, mystical, psychic", "interpretation": "First decan Pisceans wander through life like soap bubbles -- open to every sensation and experience, elusive and sensitive. They are mystically inclined and frequently psychic." },
+            "decan2": { "degrees": "10-20", "ruler": "Moon", "keywords": "prudent, anxious, oversensitive", "interpretation": "The second, Cancer decan of Pisces with rays from the Moon is the most prudent and economical of Pisces decans. These Pisceans need security both financially and spiritually." },
+            "decan3": { "degrees": "20-30", "ruler": "Pluto", "keywords": "unique, spiritual, jealous", "interpretation": "Third decan pisceans may have their heads full of bizarre ideas, but they somehow manage to rationalize and sublimate all of them. They are highly spiritual and poetic." }
+          }
+        },
+        "interpretation_principles": "The decan sub-ruler adds a layer of meaning; a planet in its own decan is strengthened; in another decan, it takes on the flavor of that sub-ruler."
+      }
+    },
+    "antiscia": {
+      "name": "Antiscia (and Contra-antiscia)",
+      "description": "Mirror points along the solstice axis (0° Cancer / 0° Capricorn). Planets at equal distance from the solstices are connected by antiscia, creating a relationship akin to a reflection.",
+      "history": "Known since Hellenistic times; mentioned by Marcus Manilius, Dorotheus of Sidon, and Firmicus Maternus. Used by Ptolemy and later Arabic astrologers. The calculation originally used 15° Cancer/Capricorn (Manilius) but later shifted to 0° with precession (Firmicus).",
+      "calculation_method": {
+        "antiscion": "For a planet at X° of a sign, its antiscion is at (30° - X°) of the opposite sign measured from the solstice axis. The sign pairs are: Cancer-Gemini, Leo-Taurus, Virgo-Aries, Libra-Pisces, Scorpio-Aquarius, Sagittarius-Capricorn.",
+        "contra-antiscion": "The opposite point (180° from the antiscion). If the antiscion is at Y° of a sign, the contra-antiscion is at Y° of the opposite sign (the sign directly across the zodiac).",
+        "example": "Planet at 12° Taurus -> antiscion at 18° Leo; contra-antiscion at 18° Aquarius."
+      },
+      "interpretation_principles": {
+        "general": "Antiscia create a hidden connection between planets, similar to a conjunction but often more subtle. They indicate shared purpose, secret alliances, or fated bonds. Contra-antiscia act like oppositions, indicating tension or polarization.",
+        "natal": "Planets in mutual antiscia work together even without a major aspect; they complement each other. Antiscia to angles or sensitive points can manifest as destiny.",
+        "synastry": "Antiscia contacts between charts indicate karmic or fated connections, often hidden from conscious awareness.",
+        "horary": "William Lilly used antiscia to confirm outcomes; if a significator's antiscia falls on an angle or another planet, it strengthens the answer.",
+        "orb": "Traditional authors like Lilly allowed no orb (partile only). Modern use often allows up to 3°."
+      },
+      "source_references": [ ... ]
+    },
+    "arabic_parts": {
+      "name": "Arabic Parts (Lots)",
+      "description": "Mathematical points derived from combination of planetary and angle positions. Represent synthesis of energies, often indicating specific life themes.",
+      "history": "Compiled by Al-Biruni in 'The Elements of Astrology' (1029 AD).",
+      "general_principles": [
+        "Parts are not planets, they do not aspect actively, but receive aspects from planets, transits, and progressions.",
+        "Conjunctions and oppositions are strongest; other aspects also work if fitting the nature of the Part.",
+        "If the ruler of the sign of the Part aspects the Part, its strength increases.",
+        "A Part conjunct an angle or a planet is very powerful.",
+        "The decanate and duad of the Part are important to consider."
+      ],
+      "calculation_method": {
+        "general_formula": "Ascendant + Planet A - Planet B (day/night variations may apply).",
+        "common_parts": [
+          {
+            "name": "Part of Fortune (Fortuna)",
+            "day_formula": "Ascendant + Moon - Sun",
+            "night_formula": "Ascendant + Sun - Moon",
+            "description": "Indicates worldly success, prosperity, and where one finds happiness and fulfillment.",
+            "interpretation_by_sign": "Fire: gain through action; Earth: gain through material; Air: gain through intellect; Water: gain through emotions.",
+            "house_position": "The house shows the area of life where gain and fortune manifest."
+          },
+          {
+            "name": "Part of Spirit (Daemon)",
+            "day_formula": "Ascendant + Sun - Moon",
+            "night_formula": "Ascendant + Moon - Sun",
+            "description": "Represents the soul's purpose, spiritual path, and inner calling.",
+            "interpretation": "The sign, decan, and dwad describe the soul's purpose; the house indicates the area of evolution."
+          },
+          {
+            "name": "Part of Marriage",
+            "formula": "Ascendant + Descendant - Venus (for women) or Ascendant + Venus - Saturn (for men) etc.",
+            "description": "Indicates the nature of marriage and partnerships.",
+            "notes": "Multiple formulas exist; common is Asc + Venus - Saturn for men, Asc + Saturn - Venus for women."
+          },
+          {
+            "name": "Part of Children",
+            "formula": "Ascendant + Jupiter - Saturn",
+            "description": "Relates to children, creativity, and legacy."
+          },
+          {
+            "name": "Part of Death",
+            "formula": "Ascendant + 8th house cusp - Moon",
+            "description": "Indicates circumstances surrounding death."
+          }
+        ]
+      },
+      "usage_notes": "Parts can be created for any theme (e.g., Part of Theft, Part of Victory). The formula is: Ascendant + (ruler of the theme's house) - (ruler of the opposite house)."
+    },
+    "critical_degrees": {
+      "description": "Degrees that are considered especially sensitive or powerful.",
+      "classic_critical_degrees": {
+        "cardinal_signs": [0, 13, 26],
+        "fixed_signs": [9, 21],
+        "mutable_signs": [4, 17]
+      },
+      "anaretic_degree": {
+        "degrees": "29°00' to 29°59'",
+        "description": "The 29th degree (anaretic) indicates urgency, crisis, and completion; decisions made under this degree may be hasty. Planet here shows area of life where one feels 'too much or too little' and a need for change.",
+        "interpretation_by_planet": {
+          "Sun": "Drive for change, self-improvement, karmic. Career changes at Saturn return.",
+          "Moon": "Emotional drama, too much or too little; VOCs common.",
+          "Mercury": "End of mental cycle, graduation or failure; sees too many sides.",
+          "Venus": "End of relationship cycle, partnership offers too much or too little.",
+          "Mars": "Too much or too little energy, health issues.",
+          "Jupiter": "Too much of something (sign/house); a final fling.",
+          "Saturn": "Too little of something; last-minute responsibility.",
+          "Uranus": "Too much or too little upheaval; one more sudden event.",
+          "Neptune": "Too much confusion, guilt; sorrow.",
+          "Pluto": "Too many secrets, hidden things.",
+          "North Node": "Too much of a good thing; karmic.",
+          "South Node": "Too much or too little energy spent; stuck in a rut."
+        },
+        "interpretation_by_sign": {
+          "Aries": "End of personal cycle, personal growth.",
+          "Taurus": "End of monetary cycle; bankruptcy or debt freedom.",
+          "Gemini": "End of mental cycle; end of relationships with siblings.",
+          "Cancer": "End of home or parental cycle; move; the millionaire's degree.",
+          "Leo": "End of creative or procreation cycle; empty nest; happy marriage.",
+          "Virgo": "End of employment cycle; health cycle change.",
+          "Libra": "End of legal cycle; divorce indicated.",
+          "Scorpio": "End of life cycle; inheritance; death.",
+          "Sagittarius": "End of spiritual cycle; pilgrimage ends.",
+          "Capricorn": "End of career cycle; major career change.",
+          "Aquarius": "End of humanitarian cycle; friendships end.",
+          "Pisces": "End of subconscious cycle; release from prison or guilt; suicide/murder possible."
+        }
+      }
+    },
+    "mutual_reception": {
+      "description": "Two planets are in each other's domicile (e.g., Venus in Aries and Mars in Taurus). This creates a powerful bond, as if they are cooperating even if not in aspect. If also in aspect, the connection is even stronger.",
+      "interpretation": "Mutual reception strengthens both planets and allows them to work together. The houses they occupy and rule become linked. The energy flows between them, often manifesting as a theme in the native's life. It can indicate a time-share of energies: each planet can draw on the other's resources.",
+      "examples": [
+        { "planets": "Sun in Scorpio, Pluto in Leo", "interpretation": "Powerful suppression of ego; intense self-transformation." },
+        { "planets": "Moon in Capricorn, Saturn in Cancer", "interpretation": "Emotional responsibility; discipline in nurturing." }
+      ],
+      "depositors": {
+        "description": "The flow of planetary rulerships can be traced to a final dispositor (the planet in its own sign or exaltation). This final dispositor often controls decision-making.",
+        "scenarios": [
+          "Final depositor: one planet ends the chain; it dominates.",
+          "Mutual depositors: two planets exchange; they cooperate.",
+          "Loop: 3-4 planets in a chain; all involved in decisions."
+        ]
+      }
+    },
+    "chart_shapes": {
+      "description": "The overall distribution of planets can form patterns: bowl, bucket, seesaw, bundle, locomotive, splay, splash. Each shape indicates a different life approach.",
+      "bowl": "Planets occupy 180°; focused, self-contained, may need to reach out.",
+      "bucket": "One planet opposite a clump; the singleton is a handle, a focal point.",
+      "seesaw": "Two opposite groups; tension and balance.",
+      "bundle": "Planets within 120°; intense, specialized.",
+      "locomotive": "Planets in 240° with a gap; driven, ambitious.",
+      "splay": "Scattered; individualistic, hard to categorize.",
+      "splash": "Evenly spread; versatile, scattered interests."
+    },
+    "astrodynes": {
+      "description": "A numerical system (developed by the Church of Light) that quantifies planetary power and harmony based on dignities, aspects, house placement, etc. The 'power' indicates available energy; 'harmony' indicates ease of expression. The strongest planet (by power) is often significant.",
+      "usage": "Useful for determining the most influential planet in a chart, and for vocational guidance. The ruling planet of the chart may not be the ascendant ruler if another planet has higher power.",
+      "calculation": "Power and harmony are computed from: house position, sign, aspects, essential dignities, and accidental dignities. The final values rank planets and houses."
+    },
+    "almuten": {
+      "description": "The planet with the highest essential and accidental dignity; considered the strongest and most useful planet in the chart. There are three lords: Lord of the Geniture (almuten with both dignities), Lord of the Figure (almuten with only essential dignities), and Lord of the Ascendant (ruler of the Ascendant).",
+      "calculation": "A weighted scoring system based on dignities (domicile, exaltation, triplicity, term, face) and accidental dignities (house placement, aspects, etc.).",
+      "usage": "The almuten often reveals the native's primary life focus and source of strength."
+    },
+    "apparent_motion": {
+      "description": "Planets appear to move forward (direct), backward (retrograde), or station (appear stationary) as seen from Earth.",
+      "symbols": {
+        "D": "Direct motion – normal forward motion.",
+        "SR": "Stationed retrograde – planet stops and begins to move backwards.",
+        "R": "Retrograde motion – planet appears to move backwards.",
+        "SD": "Stationed direct – planet stops and resumes forward motion."
+      },
+      "retrograde_shadow": "The degrees traversed during retrograde motion; when a planet passes over these degrees again after going direct, the effects may be re-triggered. The period after direct motion until the planet leaves the shadow is a time of integration.",
+      "interpretation": {
+        "personal_planets": "Retrograde periods turn energy inward; for Mercury, it's a time for reflection, not new starts. For Venus, relationships internalized. For Mars, action delayed.",
+        "outer_planets": "Retrograde is normal; the effects are more generational but stations are powerful, magnifying the planet's influence."
+      }
+    },
+    "singletons": {
+      "description": "A planet that is the only one in a particular category (element, modality, orientation). It becomes a focal point.",
+      "categories": {
+        "element": { "fire": ["Aries", "Leo", "Sagittarius"], "earth": ["Taurus", "Virgo", "Capricorn"], "air": ["Gemini", "Libra", "Aquarius"], "water": ["Cancer", "Scorpio", "Pisces"] },
+        "modality": { "cardinal": ["Aries", "Cancer", "Libra", "Capricorn"], "fixed": ["Taurus", "Leo", "Scorpio", "Aquarius"], "mutable": ["Gemini", "Virgo", "Sagittarius", "Pisces"] },
+        "orientation": { "personal": ["Aries", "Taurus", "Gemini", "Cancer"], "social": ["Leo", "Virgo", "Libra", "Scorpio"], "universal": ["Sagittarius", "Capricorn", "Aquarius", "Pisces"] }
+      },
+      "interpretation_by_planet": {
+        "Sun": "Ego is cornerstone; self-discovery central.",
+        "Moon": "Instinct is cornerstone; emotional sensitivity.",
+        "Mercury": "Intellect is cornerstone; mental acuity.",
+        "Venus": "Connectivity is cornerstone; harmony and relationships.",
+        "Mars": "Raw energy is cornerstone; drive and action.",
+        "Jupiter": "Growth is cornerstone; expansion and meaning.",
+        "Saturn": "Discipline is cornerstone; structure and responsibility.",
+        "Uranus": "Rebellion is cornerstone; innovation and freedom.",
+        "Neptune": "Illusion is cornerstone; spirituality and confusion.",
+        "Pluto": "Transformation is cornerstone; power and rebirth."
+      },
+      "note": "If more than one planet is present (e.g., a conjunction as the only celestial presence in a sign/house of its type), it does not count as a singleton."
+    },
+    "square_benefit": {
+      "description": "Squares are challenging but can be beneficial when the tension is used constructively. The shared modality provides a common goal.",
+      "modality_compromises": {
+        "cardinal": "Initiate new projects, but balance self and others, action and patience. Signs: Aries, Cancer, Libra, Capricorn.",
+        "fixed": "Build something lasting; stubbornness can become perseverance. Signs: Taurus, Leo, Scorpio, Aquarius.",
+        "mutable": "Adapt and learn; change can lead to growth. Signs: Gemini, Virgo, Sagittarius, Pisces."
+      },
+      "examples": [
+        { "square": "Mars in Leo square Saturn in Taurus", "compromise": "Channel creative passion into consistent work; build lasting success through disciplined self-expression." },
+        { "square": "Moon in Cancer square Mercury in Libra", "compromise": "Balance emotional needs with logical reasoning in communication; learn to express feelings diplomatically." }
+      ]
+    },
+    "internal_external_manifestations": {
+      "description": "Each planet has an internal (subjective) and external (objective) expression.",
+      "table": {
+        "Sun": { "internal": "ego, vitality, purpose", "external": "father, authority, recognition" },
+        "Moon": { "internal": "emotions, instincts, security", "external": "mother, home, nurturing" },
+        "Mercury": { "internal": "mind, perception, reasoning", "external": "communication, siblings, learning" },
+        "Venus": { "internal": "values, self-worth, love", "external": "relationships, art, money" },
+        "Mars": { "internal": "drive, anger, passion", "external": "action, competition, conflict" },
+        "Jupiter": { "internal": "optimism, faith, expansion", "external": "travel, education, luck" },
+        "Saturn": { "internal": "discipline, fear, responsibility", "external": "authority, restrictions, career" },
+        "Uranus": { "internal": "originality, rebellion, intuition", "external": "sudden changes, technology, groups" },
+        "Neptune": { "internal": "dreams, illusion, spirituality", "external": "art, escapism, confusion" },
+        "Pluto": { "internal": "transformation, power, obsession", "external": "death, rebirth, secrets" }
+      }
+    }
+  },
+  "interpretation_templates": {
+    "factor_combinations": [ ... ],
+    "chart_synthesis_patterns": [],
+    "house_rulers": {
+      "description": "Interpretations for the ruler of each house placed in various houses.",
+      "first_house_ruler": {
+        "in_1st": "Self-conscious, proactive, identity focused.",
+        "in_2nd": "Values and security drive personality.",
+        "in_3rd": "Curious, communicative, restless.",
+        "in_4th": "Homebody, family-oriented, attached to roots.",
+        "in_5th": "Creative, romantic, loves attention.",
+        "in_6th": "Workaholic, health-conscious, helpful.",
+        "in_7th": "Defines self through relationships, dependent on feedback.",
+        "in_8th": "Mysterious, private, intense.",
+        "in_9th": "Idealist, traveler, philosopher.",
+        "in_10th": "Career-focused, ambitious, seeks recognition.",
+        "in_11th": "Social, humanitarian, friend-oriented.",
+        "in_12th": "Introspective, spiritual, possibly lonely."
+      },
+      "second_house_ruler": {
+        "in_1st": "Income tied to self, appearance; values expressed through identity.",
+        "in_2nd": "Strong material focus, security through possessions.",
+        "in_3rd": "Income through communication, teaching, siblings.",
+        "in_4th": "Money through home, real estate, family.",
+        "in_5th": "Income through creativity, speculation, children.",
+        "in_6th": "Income through work, service, health field.",
+        "in_7th": "Income through partnerships, marriage, legal.",
+        "in_8th": "Income through others' resources, inheritance, investments.",
+        "in_9th": "Income through travel, education, publishing.",
+        "in_10th": "Career directly related to earning; money and reputation linked.",
+        "in_11th": "Income through friends, groups, social networks.",
+        "in_12th": "Income from behind the scenes, charity, institutions; may be secretive."
+      },
+      "third_house_ruler": {
+        "in_1st": "Intellectual identity; communicates self.",
+        "in_2nd": "Values ideas, writes to make money.",
+        "in_3rd": "Siblings important, strong communicator.",
+        "in_4th": "Private thinker, communicates at home.",
+        "in_5th": "Creative writer, teacher of children.",
+        "in_6th": "Communicates about health, daily work.",
+        "in_7th": "Partners stimulate thought; talks about relationships.",
+        "in_8th": "Deep, investigative thinker; occult interests.",
+        "in_9th": "Expansive thinker, philosopher, teacher.",
+        "in_10th": "Known for communication; career in writing/speaking.",
+        "in_11th": "Communicates with groups; friends stimulate ideas.",
+        "in_12th": "Secretive, intuitive; writes about spirituality."
+      },
+      "fourth_house_ruler": {
+        "in_1st": "Identity tied to family, roots.",
+        "in_2nd": "Values home and security; may invest in property.",
+        "in_3rd": "Communicates about family; home near siblings.",
+        "in_4th": "Strong attachment to home; may live near birthplace.",
+        "in_5th": "Home as creative space; children important.",
+        "in_6th": "Home workplace; family health concerns.",
+        "in_7th": "Home life influences partnerships; partner may be like family.",
+        "in_8th": "Family secrets; inheritance through home.",
+        "in_9th": "Foreign home; family from different culture.",
+        "in_10th": "Family reputation; may follow parent's career.",
+        "in_11th": "Friends like family; home is social hub.",
+        "in_12th": "Private home; family karma; possibly isolated."
+      },
+      "fifth_house_ruler": {
+        "in_1st": "Creative identity; fun-loving persona.",
+        "in_2nd": "Values creativity; spends on hobbies.",
+        "in_3rd": "Writes creatively; talks about children.",
+        "in_4th": "Creative home; hobbies at home.",
+        "in_5th": "Strongly creative; many children; romantic.",
+        "in_6th": "Creative work; health through hobbies.",
+        "in_7th": "Partner is creative; romance in marriage.",
+        "in_8th": "Passionate, intense love; risky sex.",
+        "in_9th": "Creative teaching; love of travel.",
+        "in_10th": "Known for creativity; children may be famous.",
+        "in_11th": "Creative friends; group hobbies.",
+        "in_12th": "Secret romance; spiritual creativity."
+      },
+      "sixth_house_ruler": {
+        "in_1st": "Health-conscious; work defines identity.",
+        "in_2nd": "Values health; money from service.",
+        "in_3rd": "Communicates about health; siblings help.",
+        "in_4th": "Home workplace; family health.",
+        "in_5th": "Fun at work; children involved.",
+        "in_6th": "Dedicated to work; health focus.",
+        "in_7th": "Partner works with you; health in relationship.",
+        "in_8th": "Work with crisis; health issues deep.",
+        "in_9th": "Work in education; health philosophy.",
+        "in_10th": "Career in service; known for work.",
+        "in_11th": "Friends from work; group health.",
+        "in_12th": "Work behind scenes; health secrets."
+      },
+      "seventh_house_ruler": {
+        "in_1st": "Partnerships define identity; charming.",
+        "in_2nd": "Values partnership; money through spouse.",
+        "in_3rd": "Talkative partner; marry sibling's friend.",
+        "in_4th": "Domestic partner; home life central.",
+        "in_5th": "Romantic partner; love affairs.",
+        "in_6th": "Partner helps with work; health of partner.",
+        "in_7th": "Strong focus on relationships; may co-depend.",
+        "in_8th": "Intense partnerships; transformation through marriage.",
+        "in_9th": "Foreign partner; philosophical match.",
+        "in_10th": "Partner supports career; public relationship.",
+        "in_11th": "Friend becomes partner; group marriage.",
+        "in_12th": "Secret partner; karma in marriage."
+      },
+      "eighth_house_ruler": {
+        "in_1st": "Intense personality; transformations define self.",
+        "in_2nd": "Values others' resources; money through inheritance.",
+        "in_3rd": "Deep thinker; talks about death/sex.",
+        "in_4th": "Family secrets; inheritance from home.",
+        "in_5th": "Passionate love; children may die.",
+        "in_6th": "Health crises; work with dead.",
+        "in_7th": "Intimate partner; joint finances.",
+        "in_8th": "Deeply private; psychic; sex focus.",
+        "in_9th": "Occult studies; death in travel.",
+        "in_10th": "Known for occult; career in crisis.",
+        "in_11th": "Friends share secrets; group sex.",
+        "in_12th": "Hidden sexuality; psychic medium."
+      },
+      "ninth_house_ruler": {
+        "in_1st": "Philosophical identity; traveler.",
+        "in_2nd": "Values education; money from teaching.",
+        "in_3rd": "Writes about philosophy; teaches locally.",
+        "in_4th": "Foreign home; family from abroad.",
+        "in_5th": "Teaches children; love of travel.",
+        "in_6th": "Work in education; health philosophy.",
+        "in_7th": "Foreign spouse; philosophical partner.",
+        "in_8th": "Deep philosophy; occult studies.",
+        "in_9th": "Strong beliefs; lifelong learner.",
+        "in_10th": "Career in teaching; known for wisdom.",
+        "in_11th": "Friends from abroad; group study.",
+        "in_12th": "Spiritual seeker; private beliefs."
+      },
+      "tenth_house_ruler": {
+        "in_1st": "Ambitious identity; career focus.",
+        "in_2nd": "Money through career; values reputation.",
+        "in_3rd": "Career in communication; known locally.",
+        "in_4th": "Family business; home career.",
+        "in_5th": "Career in arts; children follow.",
+        "in_6th": "Career in service; health profession.",
+        "in_7th": "Partner helps career; public spouse.",
+        "in_8th": "Career in occult; finance work.",
+        "in_9th": "Career in education; travel for work.",
+        "in_10th": "Highly ambitious; famous.",
+        "in_11th": "Career through friends; group success.",
+        "in_12th": "Behind-the-scenes career; spiritual work."
+      },
+      "eleventh_house_ruler": {
+        "in_1st": "Friendly identity; social butterfly.",
+        "in_2nd": "Money through friends; values groups.",
+        "in_3rd": "Communicates with friends; group ideas.",
+        "in_4th": "Home as gathering place; family friends.",
+        "in_5th": "Friends share hobbies; children's friends.",
+        "in_6th": "Friends at work; group health.",
+        "in_7th": "Partner from group; friends as partners.",
+        "in_8th": "Friends share resources; group sex.",
+        "in_9th": "Foreign friends; group philosophy.",
+        "in_10th": "Friends support career; known in groups.",
+        "in_11th": "Many friends; involved in groups.",
+        "in_12th": "Secret friends; spiritual groups."
+      },
+      "twelfth_house_ruler": {
+        "in_1st": "Sensitive persona; intuitive.",
+        "in_2nd": "Values solitude; money from institutions.",
+        "in_3rd": "Private thoughts; writes about spirituality.",
+        "in_4th": "Private home; family karma.",
+        "in_5th": "Secret romance; spiritual creativity.",
+        "in_6th": "Hidden health issues; work in institutions.",
+        "in_7th": "Secret partner; karma in marriage.",
+        "in_8th": "Deep secrets; psychic abilities.",
+        "in_9th": "Spiritual beliefs; private travel.",
+        "in_10th": "Behind-the-scenes career; known for spirituality.",
+        "in_11th": "Secret friends; spiritual groups.",
+        "in_12th": "Very private; strong intuition; may isolate."
+      }
+    },
+    "chart_ruler": {
+      "description": "The planet ruling the Ascendant; its sign and house show the life focus.",
+      "by_house": {
+        "1st": "Focus on self, appearance, direct expression.",
+        "2nd": "Focus on values, security, possessions.",
+        "3rd": "Focus on communication, learning, siblings.",
+        "4th": "Focus on home, family, inner security.",
+        "5th": "Focus on creativity, romance, children.",
+        "6th": "Focus on work, health, service.",
+        "7th": "Focus on relationships, partnerships.",
+        "8th": "Focus on transformation, intimacy, shared resources.",
+        "9th": "Focus on travel, education, philosophy.",
+        "10th": "Focus on career, reputation, ambition.",
+        "11th": "Focus on friends, groups, hopes.",
+        "12th": "Focus on solitude, spirituality, karma."
+      },
+      "by_planet": {
+        "Sun": "Vital, proud, seeks recognition.",
+        "Moon": "Emotional, nurturing, changeable.",
+        "Mercury": "Intellectual, communicative, curious.",
+        "Venus": "Loving, artistic, harmonious.",
+        "Mars": "Energetic, assertive, driven.",
+        "Jupiter": "Expansive, optimistic, wise.",
+        "Saturn": "Disciplined, responsible, cautious.",
+        "Uranus": "Original, rebellious, independent.",
+        "Neptune": "Dreamy, spiritual, confused.",
+        "Pluto": "Intense, transformative, powerful."
+      },
+      "by_sign": "The sign modifies the expression; e.g., Mars in Taurus gives steady drive."
+    },
+    "decan_interpretations": [ ... ], // already in technique_frameworks
+    "dwad_interpretations": { ... },
+    "singleton_interpretations": [ ... ], // already in technique_frameworks
+    "mutual_reception_interpretations": {
+      "general": "The two planets cooperate; their energies blend. The houses they rule and occupy are linked. If also in aspect, the connection is magnified."
+    },
+    "square_benefit_interpretations": {
+      "general": "Squares create tension that can be channeled into productive action. The shared modality offers a common goal."
+    },
+    "career_indicators": {
+      "by_sun_sign": {
+        "Aries": "Psychologist, psychiatrist, butcher, foundry worker, metal worker, explorer, engineer, professional driver, dentist, professional athlete, fireman, arms manufacturer, trade unionist, mechanic.",
+        "Taurus": "Farmer, horticulturist, businessmen, builder, architect, sculptor, singer, surveyor, jeweler, civil servant, accountant, auctioneer, property dealer, model, financier, art dealer, banker.",
+        "Gemini": "Journalist, broadcaster, commentator, teacher, lecturer, writer, linguist, secretary, travel agent, shop assistant, chauffeur, light manual labor, craftsman, telephone operator, postman, navigator.",
+        "Cancer": "Businessman, nurse, caterer, hotelier, fisherman, boat-builder, housewife, kindergarten teacher, domestic science specialist, sailor, antique dealer, museum curator, historian.",
+        "Leo": "Actor, dancer, teacher, youth worker, managing director, professional athlete, astrologer, jeweler, missionary, any position with promise of publicity or showing off.",
+        "Virgo": "Secretary, analytical scientist, statistician, Gardner, accountant, teacher, anything in health/hygiene, inspector, craftsman, researcher.",
+        "Libra": "Beautician, fashion designer, hair dresser, milliner, anything dealing in luxury, diplomat, welfare worker, receptionist, high-wire performer or juggler, anything done in pleasant surroundings or involving creating or appreciating art.",
+        "Scorpio": "Psychiatrist, psychologist, detective, policeman, undertaker, pathologist, butcher, sewage worker, pharmacist, psychic medium, spiritualist healer, criminal, insurance, big business, armed forces.",
+        "Sagittarius": "Teacher, professor, lecturer, philosopher, lawyer, judge, interpreter, veterinarian, horse trainer, travel agent, explorer, sportsman, jockey, priest, publisher, writer, librarian, book seller, nun.",
+        "Capricorn": "Civil servant, mathematician, politician, osteopath, scientist, teacher, engineer, farmer, mineralogist, musician, builder, architect, surveyor, dentist, any kind of administrator.",
+        "Aquarius": "Scientist, writer, sociologist, charity worker, Air Force or work in the United Nations, inventor, radiographer, industrial worker (particularly in television), astrologer, astronomer, archaeologist.",
+        "Pisces": "Actor, dancer, writer, poet, fish monger, shoe business, Navy, nurse, medical profession, hypnotist, illusionist, photographer, priest."
+      },
+      "additional_indicators": {
+        "lawyers": "Sun in Libra, Virgo, Aquarius, Capricorn; Moon in Libra, Virgo, Aquarius; Mercury in Virgo, Capricorn, Gemini; Jupiter in Libra, Aquarius, Scorpio; Saturn in Libra, Virgo, Aquarius; planets in 11th or 7th; Aquarius, Virgo, Libra, Leo rising; tenth house strong.",
+        "psychologists": "Sun in Pisces, Aquarius, Sagittarius, Scorpio; Moon in Pisces, Sagittarius, Scorpio, Cancer, Gemini; Mercury in Pisces, Sagittarius, Scorpio, Gemini, Virgo; Jupiter in Pisces, Scorpio, Cancer, Virgo; planets in 8th or 12th; Pluto aspects; Scorpio, Pisces, Sagittarius rising.",
+        "politicians": "Sun in Gemini, Virgo, Aquarius, Scorpio, Leo; Moon in Gemini, Virgo, Aquarius, Scorpio, Libra, Leo; Mercury in Virgo, Capricorn, Libra, Leo; Mars in Virgo, Capricorn, Taurus, Libra, Aquarius; Jupiter in Sagittarius, Aquarius, Pisces, Cancer, Libra; Saturn in Capricorn, Scorpio, Aquarius, Libra; planets in 10th or 11th; Leo, Gemini, Virgo, Aquarius rising.",
+        "teachers": "Sun in Pisces, Sagittarius, Scorpio, Virgo; Moon in Sagittarius, Cancer, Virgo, Aquarius; Mercury in Capricorn, Cancer, Virgo, Aquarius; Venus in Gemini, Pisces, Virgo; Jupiter in Sagittarius; Saturn in Virgo, Gemini, Aquarius, Sagittarius, Cancer; Jupiter/Mercury in 1st, 3rd, 9th; Aquarius, Pisces, Sagittarius, Cancer rising.",
+        "scientists": "Sun in Pisces, Sagittarius, Virgo, Scorpio, Capricorn, Aquarius; Moon in Virgo, Gemini, Scorpio, Sagittarius, Aquarius; Mercury in Virgo, Sagittarius, Capricorn, Aquarius; Saturn in Virgo, Capricorn, Aquarius; Sun/Moon/Mercury in 3rd or 9th; Aquarius, Virgo, Pisces rising; earth/air dominance.",
+        "artists": "Sun in Libra, Taurus, Pisces, Leo; Moon in Libra, Taurus, Gemini, Aquarius, Leo, Pisces, Scorpio; Mercury in Libra, Taurus, Sagittarius, Aquarius, Leo, Pisces; Venus in Leo, Taurus, Libra, Pisces, Aquarius; planets in 5th or 1st; Venus/Neptune aspects; Libra, Taurus, Leo, Pisces rising.",
+        "athletes": "Sun in Aries, Leo, Sagittarius, Capricorn, Virgo, Scorpio; Mercury in Aries, Capricorn, Scorpio; Mars in Aries, Leo, Sagittarius, Capricorn, Scorpio, Gemini; Aries, Leo, Sagittarius, Capricorn rising; Mars in 1st, 5th, 10th; Sun/Mars/Pluto dominant; fire dominance.",
+        "chefs": "Sun in Taurus, Virgo, Libra (Capricorn, Gemini); Moon in Cancer, Taurus, Virgo, Libra, Pisces; Mercury in Taurus, Virgo, Libra, Gemini, Capricorn; Venus in Cancer, Taurus, Virgo, Libra, Gemini; Jupiter in Cancer, Virgo, Taurus; planets in 2nd, 5th, 6th; Taurus, Cancer, Libra, Pisces rising; Moon/Venus dominant.",
+        "doctors": "Sun in Cancer, Virgo, Capricorn (Gemini, Taurus); Moon in Cancer, Virgo, Capricorn, Aquarius, Libra, Gemini; Mercury in Virgo, Gemini, Aquarius, Capricorn; Mars in Virgo, Capricorn; Jupiter in Cancer, Virgo, Aquarius; planets in 6th; Virgo/Cancer/Capricorn rising; Mercury/Saturn dominant.",
+        "police": "Sun in Aries, Sagittarius, Capricorn, Aquarius, Libra, Scorpio; Moon in Virgo, Capricorn, Taurus, Aquarius, Gemini, Libra, Scorpio; Mercury in Virgo, Capricorn, Taurus, Scorpio, Aquarius, Gemini; Mars in Virgo, Capricorn, Taurus, Aquarius, Libra; Jupiter in Capricorn, Aquarius, Sagittarius, Cancer, Libra; Saturn in Capricorn, Aquarius, Libra, Scorpio; planets in 1st, 10th, 11th; Aries, Capricorn, Scorpio, Sagittarius rising.",
+        "architects": "Sun in Virgo, Gemini, Capricorn, Taurus, Libra; Moon in Virgo, Gemini; Mercury in Virgo, Gemini, Capricorn; Venus in Virgo, Gemini, Capricorn, Taurus, Libra; planets in 2nd or 11th; Virgo, Gemini, Capricorn, Taurus rising; Mercury/Venus aspects.",
+        "designers": "Sun in Libra, Taurus, Pisces, Virgo, Sagittarius, Gemini, Aquarius; Moon in Libra, Taurus, Pisces, Virgo, Aquarius, Gemini; Mercury in Libra, Taurus, Pisces, Sagittarius, Virgo, Gemini; Venus in Libra, Taurus, Pisces, Gemini, Virgo, Aquarius, Leo; Venus in 1st, 2nd, 5th, 10th; Taurus/Libra/Pisces rising; Venus dominant.",
+        "military": "Sun in Capricorn, Virgo, Aquarius; Moon in Aries, Leo, Virgo, Aquarius, Capricorn, Sagittarius; Mars in Aries, Scorpio, Capricorn, Leo, Sagittarius, Aquarius; Saturn in Aries, Scorpio, Capricorn, Aquarius, Libra; Mars in 1st or 10th; Capricorn/Virgo/Libra rising; Saturn/Mars dominant.",
+        "programmers": "Sun in Aquarius, Virgo, Gemini, Pisces; Moon in Aquarius, Virgo, Gemini, Pisces, Leo, Capricorn; Mercury in Aquarius, Virgo, Gemini, Capricorn, Taurus; Uranus aspects to Sun/Moon/Mercury; Uranus in 1st, 2nd, 10th, 11th; Aquarius, Virgo, Gemini rising; Uranus dominant; 11th house strong.",
+        "models": "Sun in Leo, Libra, Taurus, Capricorn, Virgo, Pisces, Scorpio; Moon in Leo, Libra, Taurus, Capricorn, Virgo, Scorpio, Sagittarius; Venus in Leo, Libra, Taurus, Virgo, Scorpio, Sagittarius, Pisces, Aquarius; Venus in 1st, 2nd, 10th; Mars in 1st or 10th; Venus aspects to Sun/Moon/Jupiter; Libra/Taurus/Aries/Leo rising; air dominance; 1st/10th strong.",
+        "birth_professionals": "Sun in Cancer, Taurus, Pisces, Libra, Virgo; Moon in Cancer, Taurus, Pisces, Libra, Virgo; Venus in Cancer, Taurus, Pisces, Libra, Virgo, Capricorn; Jupiter in Cancer, Taurus, Pisces, Libra, Virgo, Capricorn; Moon/Venus in 1st, 4th, 6th, 10th, 11th; Cancer, Taurus, Virgo, Pisces rising; Moon dominant.",
+        "hosts": "Sun in Leo, Libra, Gemini, Virgo; Moon in Leo, Libra, Virgo, Cancer, Pisces, Sagittarius, Gemini; Mercury in Leo, Libra, Virgo, Gemini, Cancer, Capricorn; Venus in Leo, Libra, Virgo, Gemini, Cancer, Aquarius, Sagittarius; Mercury/Venus in 1st, 5th, 10th, 11th; Leo, Libra, Gemini, Virgo rising; Mercury/Venus dominant."
+      }
+    }
+  },
+  "case_studies": [
+    // existing case studies from various sources, plus new ones from mutual reception etc.
+    { "name": "Ceonius Albinus", ... },
+    { "name": "Adolf Hitler", ... },
+    { "name": "Johannes Trithemius", ... },
+    { "name": "Ted Bundy", ... },
+    { "name": "Ship at sea", ... },
+    { "name": "Cher", "mutual_reception": "Moon in Capricorn and Saturn in Cancer, opposition; self through others." },
+    { "name": "Michael Jackson", "mutual_reception": "Sun in Virgo, Mercury retro in Leo; creative suppression." },
+    { "name": "Prince Charles", "mutual_reception": "Pluto in Leo, Sun in Scorpio, square; suppressed power." },
+    { "name": "Tom Cruise", "mutual_reception": "Sun in Cancer, Moon in Leo; self-dramatization." },
+    { "name": "Jerry Lewis", "mutual_reception": "Sun and Neptune in mutual reception; theatrical philanthropy." },
+    { "name": "Franklin D. Roosevelt", "mutual_reception": "Mercury-Uranus; electrifying oratory." },
+    { "name": "Carol Burnett", "mutual_reception": "Mercury in Aries, Mars in Virgo; brightness, improvisation." },
+    { "name": "Dick Cheney", "mutual_reception": "Venus in Capricorn, Saturn in Taurus; practical power." }
+  ],
+  "philosophical_foundations": {
+    "traditions": {
+      "traditional": { ... },
+      "modern": { ... },
+      "hellenistic": { ... },
+      "arabic_medieval": { ... }
+    }
+  },
+  "relationship_mappings": {
+    "planet_to_house_chaldean": { ... },
+    "planetary_joys": { ... },
+    "antiscia_pairs": { ... },
+    "commanding_and_obeying_signs": { ... },
+    "mutual_reception_pairs": {
+      "description": "List of signs whose rulers are in mutual reception with each other.",
+      "pairs": [
+        { "planet1": "Mars", "sign1": "Aries", "planet2": "Venus", "sign2": "Taurus", "note": "Mars in Taurus, Venus in Aries" },
+        { "planet1": "Sun", "sign1": "Leo", "planet2": "Mercury", "sign2": "Gemini", "note": "Sun in Gemini, Mercury in Leo" },
+        { "planet1": "Moon", "sign1": "Cancer", "planet2": "Jupiter", "sign2": "Sagittarius", "note": "Moon in Sagittarius, Jupiter in Cancer" },
+        { "planet1": "Mercury", "sign1": "Virgo", "planet2": "Venus", "sign2": "Libra", "note": "Mercury in Libra, Venus in Virgo" },
+        { "planet1": "Venus", "sign1": "Libra", "planet2": "Mars", "sign2": "Scorpio", "note": "Venus in Scorpio, Mars in Libra" },
+        { "planet1": "Jupiter", "sign1": "Sagittarius", "planet2": "Saturn", "sign2": "Capricorn", "note": "Jupiter in Capricorn, Saturn in Sagittarius" },
+        { "planet1": "Saturn", "sign1": "Capricorn", "planet2": "Uranus", "sign2": "Aquarius", "note": "Saturn in Aquarius, Uranus in Capricorn" },
+        { "planet1": "Uranus", "sign1": "Aquarius", "planet2": "Neptune", "sign2": "Pisces", "note": "Uranus in Pisces, Neptune in Aquarius" },
+        { "planet1": "Neptune", "sign1": "Pisces", "planet2": "Pluto", "sign2": "Scorpio", "note": "Neptune in Scorpio, Pluto in Pisces" }
+      ]
+    }
+  },
+  "contradictions_registry": [
+    {
+      "concept": "terms_tables",
+      "note": "There are three different systems: Egyptian, Ptolemaic, and Chaldean. They differ in degree boundaries and rulers. Use whichever tradition you follow."
+    },
+    {
+      "concept": "mutual_reception",
+      "note": "Some modern astrologers include exaltation as mutual reception (e.g., Sun in Aries and Mars in Leo). Traditional mutual reception strictly refers to domicile rulers."
+    }
+  ]
+}

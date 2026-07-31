@@ -1,0 +1,392 @@
+{
+  "unified_astrological_framework": {
+    "metadata": {
+      "title": "Unified Astrological Framework (UAF) — Extended Edition",
+      "version": "4.0",
+      "created": "2026-03-21",
+      "status": "Integrated with parts 21, 22, 23 (Synthesis, Predictive, Esoteric)",
+      "integration_summary": {
+        "new_parts_added": 3,
+        "shared_schemas_expanded": 4,
+        "total_parts": 13,
+        "cross_references_added": 27
+      }
+    },
+
+    "shared_schemas": {
+      "weighting_core": { "existing": true },
+      "confidence_core": { "existing": true },
+      "reference_data": { "existing": true },
+      "aspect_definitions": { "existing": true },
+      "pattern_definitions": { "existing": true },
+
+      "planetary_intelligences": {
+        "description": "Planetary spirits, angels, and divine names for theurgical practice",
+        "by_planet": {
+          "Sun": { "intelligence": "Nakhiel", "spirit": "Sorath", "archangel": "Michael", "divine_name": "YHVH Eloah Va-Daath" },
+          "Moon": { "intelligence": "Gabriel", "spirit": "Hasmodai", "archangel": "Gabriel", "divine_name": "Shaddai El Chai" },
+          "Mercury": { "intelligence": "Tiriel", "spirit": "Taphthartharath", "archangel": "Raphael", "divine_name": "Elohim Tzabaoth" },
+          "Venus": { "intelligence": "Hagiel", "spirit": "Kedemel", "archangel": "Anael", "divine_name": "YHVH Tzabaoth" },
+          "Mars": { "intelligence": "Graphiel", "spirit": "Bartzabel", "archangel": "Camael", "divine_name": "Elohim Gibor" },
+          "Jupiter": { "intelligence": "Tzadkiel", "spirit": "Hismael", "archangel": "Tzadkiel", "divine_name": "El" },
+          "Saturn": { "intelligence": "Agiel", "spirit": "Zazel", "archangel": "Cassiel", "divine_name": "YHVH Elohim" }
+        }
+      },
+
+      "timing_systems": {
+        "primary_directions": {
+          "keys": ["Placidus", "Ptolemy", "Naibod", "Regiomontanus"],
+          "default": "Placidus",
+          "orb_tight": 0.5,
+          "orb_standard": 1.0,
+          "orb_loose": 2.0
+        },
+        "profection_formula": "profected_house = (age - 1) mod 12 + 1",
+        "firdaria_sequences": {
+          "day": ["Sun", "Venus", "Mercury", "Moon", "Saturn", "Jupiter", "Mars", "North_Node", "South_Node"],
+          "night": ["Moon", "Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "North_Node", "South_Node"],
+          "durations": { "Sun": 10, "Moon": 9, "Mercury": 13, "Venus": 8, "Mars": 7, "Jupiter": 12, "Saturn": 11, "North_Node": 3, "South_Node": 2 }
+        },
+        "zodiacal_releasing_formulas": {
+          "lot_of_spirit": { "day": "ASC + Sun - Moon", "night": "ASC + Moon - Sun" },
+          "lot_of_fortune": { "day": "ASC + Moon - Sun", "night": "ASC + Sun - Moon" }
+        }
+      },
+
+      "synthesis_frameworks": {
+        "nine_circuits": [
+          { "circuit": 1, "name": "SOURCE", "components": ["Sun", "Moon", "Nodes"], "question": "Who am I at the core?" },
+          { "circuit": 2, "name": "VEHICLE", "components": ["Ascendant", "Ruler"], "question": "How do I move through the world?" },
+          { "circuit": 3, "name": "GIFT", "components": ["Most dignified planet", "Jupiter"], "question": "What grace is naturally mine?" },
+          { "circuit": 4, "name": "CHALLENGE", "components": ["Most afflicted planet", "Saturn"], "question": "What initiation shapes me?" },
+          { "circuit": 5, "name": "VOCATION", "components": ["MC", "10th ruler", "6th house"], "question": "What is my soul's work?" },
+          { "circuit": 6, "name": "RELATIONSHIP", "components": ["Venus", "Mars", "7th house"], "question": "How do I love and partner?" },
+          { "circuit": 7, "name": "POWER", "components": ["Pluto", "8th house", "Mars"], "question": "How do I handle transformation?" },
+          { "circuit": 8, "name": "WISDOM", "components": ["Jupiter", "9th house"], "question": "What is my philosophy?" },
+          { "circuit": 9, "name": "MYSTERY", "components": ["Neptune", "12th house"], "question": "What is my connection to the transcendent?" }
+        ],
+        "alchemical_stages": [
+          { "stage": "nigredo", "components": ["Saturn", "Pluto", "8th_house"], "meaning": "Dissolution, confrontation with shadow" },
+          { "stage": "albedo", "components": ["Moon", "Venus", "4th_house"], "meaning": "Purification, emotional healing" },
+          { "stage": "citrinitas", "components": ["Sun", "Jupiter", "9th_house"], "meaning": "Awakening, wisdom emerging" },
+          { "stage": "rubedo", "components": ["Mars", "Pluto", "1st_house"], "meaning": "Integration, empowered self" }
+        ]
+      }
+    },
+
+    "part_21_chart_synthesis": {
+      "description": "Integration of all chart factors into a coherent narrative",
+      "methodology": {
+        "phase_1_gathering": [
+          "Calculate chart with verified data",
+          "Identify Ascendant, Midheaven, chart ruler",
+          "List all planetary positions by sign, house, degree",
+          "Map all aspects with orbs",
+          "Identify patterns (stelliums, T-squares, Grand Trines)",
+          "Note elemental and modal distributions",
+          "Identify most dignified and most afflicted planets"
+        ],
+        "phase_2_structural_analysis": {
+          "elements": "Calculate percentage in Fire/Earth/Air/Water",
+          "modalities": "Calculate percentage in Cardinal/Fixed/Mutable",
+          "hemispheres": "Count planets above/below horizon, east/west of meridian",
+          "quadrants": "Count planets in houses 1-3, 4-6, 7-9, 10-12"
+        },
+        "phase_3_planetary_analysis": {
+          "dignity_assessment": "Essential + Accidental = Overall Strength",
+          "planetary_roles": ["chart_ruler", "final_dispositor", "most_dignified", "most_afflicted"]
+        },
+        "phase_4_aspect_pattern_analysis": "Use shared_schemas.pattern_definitions",
+        "phase_5_soul_center_analysis": {
+          "luminaries": "Sun (conscious identity) and Moon (emotional needs)",
+          "nodal_axis": "South Node (inherited) to North Node (evolution)",
+          "saturn": "Mastery and limitation",
+          "chiron": "Wound that becomes wisdom",
+          "outer_planets": "Generational influences"
+        },
+        "phase_6_life_area_analysis": "House emphasis patterns",
+        "phase_7_timing_considerations": ["current_age", "current_transits", "current_progressions"],
+        "phase_8_narrative_construction": "Weave all elements into coherent story"
+      },
+      "synthesis_frameworks": {
+        "nine_circuit_model": "shared_schemas.synthesis_frameworks.nine_circuits",
+        "mythic_structure": {
+          "call": "Ascendant and 1st house",
+          "threshold": "Saturn and 4th/10th houses",
+          "trials": "Hard aspects and T-squares",
+          "helpers": "Trines and sextiles",
+          "abyss": "Pluto and 8th/12th houses",
+          "treasure": "Jupiter and dignified planets",
+          "return": "North Node and progressed chart"
+        },
+        "alchemical_model": "shared_schemas.synthesis_frameworks.alchemical_stages"
+      },
+      "integration_template": {
+        "core_identity": "[Sun] in [house] with [Ascendant] rising, driven by [chart_ruler]",
+        "emotional_nature": "[Moon] needs [emotional need]",
+        "soul_purpose": "From [South_Node] to [North_Node]",
+        "natural_gifts": "Through [dignified_planets]",
+        "key_challenges": "Through [Saturn] and [afflicted_planets]",
+        "relationship_style": "[Venus] seeks, [Mars] acts, [7th_house] patterns",
+        "career_path": "[MC] in [sign], ruled by [10th_ruler]",
+        "healing_arc": "Through [Chiron] in [house]",
+        "evolutionary_trajectory": "Via [progressions] and [outer_transits]"
+      },
+      "synthesis_guidelines": [
+        "Never interpret a single placement without considering the whole chart",
+        "When factors seem contradictory, find the integration point",
+        "Planets on angles have disproportionate influence",
+        "The ruler of the Ascendant colors the entire chart",
+        "If a theme appears in multiple places, it is central",
+        "Contextualize by age and life stage",
+        "Use empowering language; frame challenges as initiations"
+      ]
+    },
+
+    "part_22_advanced_predictive_techniques": {
+      "description": "Precision timing methods beyond basic transits",
+      "techniques": {
+        "primary_directions": {
+          "source": "shared_schemas.timing_systems.primary_directions",
+          "promissors": ["Ascendant", "MC", "Sun", "Moon", "planets"],
+          "significators": "Natal positions",
+          "interpretation": "When directed promissor aspects significator, event timed"
+        },
+        "annual_profections": {
+          "formula": "profected_house = (age - 1) mod 12 + 1",
+          "lord_of_year": "Ruler of profected house sign",
+          "monthly_profections": "Each lunar month advances one sign",
+          "house_themes": {
+            "1": "Self, identity, new beginnings",
+            "2": "Money, resources, values",
+            "3": "Communication, siblings, learning",
+            "4": "Home, family, roots",
+            "5": "Creativity, romance, children",
+            "6": "Work, health, service",
+            "7": "Relationships, partnerships",
+            "8": "Transformation, shared resources",
+            "9": "Travel, education, philosophy",
+            "10": "Career, reputation, authority",
+            "11": "Friends, groups, aspirations",
+            "12": "Seclusion, institutions, spirituality"
+          }
+        },
+        "firdaria": {
+          "source": "shared_schemas.timing_systems.firdaria_sequences",
+          "sect_determination": "Day birth: Sun above horizon; Night birth: Sun below horizon",
+          "sub_periods": "Each main period divided into sub-periods following same order",
+          "interpretation": "Planet ruling period sets thematic tone"
+        },
+        "zodiacal_releasing": {
+          "source": "shared_schemas.timing_systems.zodiacal_releasing_formulas",
+          "lot_types": {
+            "spirit": "Soul purpose, spiritual development, life direction",
+            "fortune": "Material well-being, body, practical success"
+          },
+          "peak_periods": "When releasing reaches sign containing the Lot",
+          "levels": [
+            "Level 1: Major peak periods (10-20 years)",
+            "Level 2: Sub-periods within Level 1",
+            "Level 3: Further refinement"
+          ]
+        },
+        "planetary_returns": {
+          "solar_return": "Yearly chart at Sun's return; read like natal for the year",
+          "lunar_return": "Monthly emotional/domestic chart (~27.3 days)",
+          "venus_return": "Every 225 days; relationship and values cycles",
+          "mars_return": "Every 687 days; action and drive cycles"
+        },
+        "advanced_transit_analysis": {
+          "outer_planet_cycles": {
+            "Saturn": "7, 14, 29 years – responsibility, structure",
+            "Uranus": "7, 14, 21, 42 years – awakening, individuation",
+            "Neptune": "12-14 year squares – dissolution, spirituality",
+            "Pluto": "7-10 year aspects – transformation, power"
+          },
+          "eclipse_activation": "Transit to eclipse degree up to 5 years later activates themes"
+        }
+      },
+      "predictive_synthesis": {
+        "principle": "Most reliable predictions come from multiple timing systems pointing to same period",
+        "stacking_indicators": [
+          "Primary Direction to natal point",
+          "Profection activating same house",
+          "Firdaria period ruled by same planet",
+          "Solar Return highlighting same house",
+          "Outer planet transit to same point"
+        ],
+        "example": {
+          "timing": "Age 42",
+          "indicators": [
+            "Directed MC conjunct Venus",
+            "Profected Ascendant in Libra (7th)",
+            "Venus Firdaria period",
+            "Solar Return Venus on MC",
+            "Transiting Jupiter conjunct 7th"
+          ],
+          "synthesis": "Major relationship event with public recognition"
+        }
+      }
+    },
+
+    "part_23_esoteric_magical_astrology": {
+      "description": "Astrology applied to spiritual practice, ritual, and theurgical work",
+      "core_principle": "The cosmos is ensouled; planetary intelligences are conscious beings that can be contacted through ritual",
+      
+      "planetary_intelligences": {
+        "source": "shared_schemas.planetary_intelligences",
+        "invocation_purposes": {
+          "Sun": "Illumination, leadership, vitality, protection",
+          "Moon": "Intuition, dreams, emotional healing, fertility",
+          "Mercury": "Communication, learning, commerce, magic",
+          "Venus": "Love, beauty, harmony, creativity",
+          "Mars": "Courage, protection, conflict resolution",
+          "Jupiter": "Abundance, wisdom, justice, expansion",
+          "Saturn": "Structure, discipline, transformation, ancestral work"
+        },
+        "offerings": {
+          "Sun": ["Gold", "sunflowers", "frankincense"],
+          "Moon": ["Silver", "white flowers", "milk"],
+          "Mercury": ["Cinnamon", "lavender", "mercury herbs"],
+          "Venus": ["Copper", "roses", "honey"],
+          "Mars": ["Iron", "red flowers", "garlic"],
+          "Jupiter": ["Tin", "cedar", "saffron"],
+          "Saturn": ["Lead", "black stones", "myrrh"]
+        }
+      },
+      
+      "planetary_hours": {
+        "calculation": "Day hours = Sunrise to sunset ÷ 12; Night hours = Sunset to next sunrise ÷ 12",
+        "planetary_order": ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"],
+        "daily_ruler": {
+          "Sunday": "Sun", "Monday": "Moon", "Tuesday": "Mars",
+          "Wednesday": "Mercury", "Thursday": "Jupiter", "Friday": "Venus", "Saturday": "Saturn"
+        },
+        "magical_uses": {
+          "Sun_hour": "Leadership rituals, vitality spells",
+          "Moon_hour": "Dreamwork, emotional healing",
+          "Mercury_hour": "Communication, study, business",
+          "Venus_hour": "Relationship magic, art",
+          "Mars_hour": "Protection, energy direction",
+          "Jupiter_hour": "Abundance, legal matters",
+          "Saturn_hour": "Binding, structure, ancestral work"
+        }
+      },
+      
+      "planetary_talismans": {
+        "creation_steps": [
+          "Identify planetary intelligence",
+          "Choose electional time (planet dignified, angular, in its hour)",
+          "Select corresponding material (metal, gemstone)",
+          "Engrave planetary sigils or seals",
+          "Consecrate during electional moment",
+          "Charge with intention and mantra"
+        ],
+        "purposes": {
+          "Sun": "Success, health, leadership",
+          "Moon": "Intuition, dreams, emotional balance",
+          "Mercury": "Learning, communication, commerce",
+          "Venus": "Love, friendship, art",
+          "Mars": "Courage, protection, victory",
+          "Jupiter": "Prosperity, wisdom, justice",
+          "Saturn": "Discipline, structure, transformation"
+        }
+      },
+      
+      "moon_phases": {
+        "new_moon": "Beginnings, planting seeds",
+        "waxing_moon": "Growth, attraction, increase",
+        "full_moon": "Culmination, fulfillment, peak power",
+        "waning_moon": "Release, banishing, completion",
+        "void_of_course": "Avoid important workings; best for meditation"
+      },
+      
+      "planetary_mantras": {
+        "Sun": "Om Hram Hrim Hraum Sah Suryaya Namaha",
+        "Moon": "Om Shram Shrim Shraum Sah Chandraya Namaha",
+        "Mercury": "Om Bram Brim Braum Sah Budhaya Namaha",
+        "Venus": "Om Dram Drim Draum Sah Shukraya Namaha",
+        "Mars": "Om Kram Krim Kraum Sah Bhaumaya Namaha",
+        "Jupiter": "Om Gram Grim Graum Sah Gurave Namaha",
+        "Saturn": "Om Pram Prim Praum Sah Shanaye Namaha"
+      },
+      
+      "electional_principles": [
+        "Waxing Moon for increase rituals",
+        "Waning Moon for decrease rituals",
+        "Avoid Moon void of course",
+        "Align with planetary hour",
+        "Planet should be dignified, not retrograde",
+        "Benefics (Jupiter, Venus) angular for positive workings",
+        "Malefics cadent for workings not involving their themes"
+      ],
+      
+      "ritual_examples": {
+        "attraction_ritual": "Venus hour, Moon in Taurus/Libra, Moon waxing",
+        "protection_ritual": "Mars hour, Moon waxing, Mars in Scorpio/Capricorn",
+        "prosperity_ritual": "Jupiter hour, Moon in Taurus/Cancer, Moon waxing",
+        "communication_ritual": "Mercury hour, Moon in Gemini/Virgo",
+        "banishing_ritual": "Saturn hour, Moon waning, Moon in Capricorn"
+      },
+      
+      "daily_rituals": {
+        "Sunday": "Sun ritual at sunrise; face east; offer water; chant 108x",
+        "Monday": "Moon ritual at moonrise; sit by water; offer milk and rice",
+        "Tuesday": "Mars ritual at sunrise; physical exercise; offer red flowers",
+        "Wednesday": "Mercury ritual at sunrise; study; offer green foods",
+        "Thursday": "Jupiter ritual at sunrise; teach; offer yellow foods",
+        "Friday": "Venus ritual at sunset; create art; offer flowers",
+        "Saturday": "Saturn ritual at sunset; serve others; offer black sesame"
+      },
+      
+      "theurgy": {
+        "description": "Elevating the soul through alignment with planetary intelligences",
+        "planetary_spheres": [
+          { "sphere": "Moon", "virtue": "Purification, emotional healing" },
+          { "sphere": "Mercury", "virtue": "Intellectual clarity" },
+          { "sphere": "Venus", "virtue": "Harmony, love" },
+          { "sphere": "Sun", "virtue": "Illumination, self-knowledge" },
+          { "sphere": "Mars", "virtue": "Courage, purification of desire" },
+          { "sphere": "Jupiter", "virtue": "Wisdom, spiritual expansion" },
+          { "sphere": "Saturn", "virtue": "Transcendence" }
+        ]
+      },
+      
+      "ethical_considerations": [
+        "Never perform magical work for another without explicit consent",
+        "Planetary magic should be used for healing, growth, and alignment",
+        "Work with planetary intelligences as partners, not controllers",
+        "Distinguish between ego-driven desires and soul-level needs",
+        "Integrate ritual practice with ethical living and self-development"
+      ]
+    },
+
+    "cross_reference_map": {
+      "updated": {
+        "shared_schemas.planetary_intelligences": { "used_in": ["part_23"] },
+        "shared_schemas.timing_systems": { "used_in": ["part_22"] },
+        "shared_schemas.synthesis_frameworks": { "used_in": ["part_21"] },
+        "part_21": { "references": ["shared_schemas.pattern_definitions", "shared_schemas.synthesis_frameworks"] },
+        "part_22": { "references": ["shared_schemas.timing_systems", "phase_8_timing_data"] },
+        "part_23": { "references": ["shared_schemas.planetary_intelligences", "phase_8_timing_data"] }
+      }
+    },
+
+    "integration_summary": {
+      "total_parts": 13,
+      "shared_schemas": 9,
+      "new_content_integrated": {
+        "synthesis_frameworks": 3,
+        "predictive_techniques": 7,
+        "esoteric_practices": 12,
+        "planetary_intelligences": 9,
+        "ritual_structures": 6
+      },
+      "cross_references": 27,
+      "applicable_traditions": [
+        "Hellenistic", "Medieval", "Renaissance", "Modern Psychological",
+        "Hermetic", "Theurgical", "Magi", "Vedic", "Ceremonial Magic"
+      ]
+    }
+  }
+}

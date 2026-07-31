@@ -1,0 +1,356 @@
+{
+  "medical_astrology_system": {
+    "metadata": {
+      "module_name": "Medical Astrology - Health & Wellness Analysis",
+      "version": "2.0",
+      "purpose": "Identify health vulnerabilities, constitutional strengths, and healing approaches",
+      "critical_disclaimer": "NOT A SUBSTITUTE FOR MEDICAL DIAGNOSIS OR TREATMENT. Always consult licensed healthcare professionals."
+    },
+
+    "ethical_framework": {
+      "scope_of_practice": [
+        "Identify constitutional vulnerabilities and strengths",
+        "Suggest preventive lifestyle approaches",
+        "Recommend timing for elective procedures",
+        "Support holistic wellness practices",
+        "Provide psychological context for health issues"
+      ],
+      "prohibited_actions": [
+        "Diagnosing medical conditions",
+        "Prescribing medications or treatments",
+        "Advising against seeking medical care",
+        "Making definitive health predictions",
+        "Replacing licensed medical professionals"
+      ],
+      "language_guidelines": {
+        "use": ["may be vulnerable to", "constitutional tendency toward", "worth monitoring"],
+        "avoid": ["you have", "you will get", "diagnosed with"]
+      }
+    },
+
+    "sign_body_part_rulerships": {
+      "Aries": {
+        "body_parts": ["head", "face", "brain", "eyes", "cranium"],
+        "vulnerabilities": ["headaches", "migraines", "head injuries", "eye strain", "fever", "inflammation"],
+        "health_advice": "Protect head in sports; manage stress to prevent tension headaches; regular eye exams"
+      },
+      "Taurus": {
+        "body_parts": ["neck", "throat", "thyroid", "vocal cords", "tonsils", "lower jaw"],
+        "vulnerabilities": ["sore throats", "thyroid issues", "neck tension", "tonsillitis", "TMJ"],
+        "health_advice": "Voice care; thyroid health monitoring; neck stretches; avoid tight collars"
+      },
+      "Gemini": {
+        "body_parts": ["lungs", "bronchi", "arms", "hands", "shoulders", "nervous system"],
+        "vulnerabilities": ["respiratory issues", "asthma", "bronchitis", "nervous tension", "carpal tunnel", "anxiety"],
+        "health_advice": "Breathing exercises; protect lungs from pollution; manage nervous energy; hand/wrist care"
+      },
+      "Cancer": {
+        "body_parts": ["stomach", "breasts", "chest", "digestive system", "womb"],
+        "vulnerabilities": ["digestive issues", "stomach ulcers", "emotional eating", "breast health", "water retention"],
+        "health_advice": "Emotional eating awareness; breast self-exams; digestive health; stress affects stomach"
+      },
+      "Leo": {
+        "body_parts": ["heart", "spine", "upper back", "circulatory system"],
+        "vulnerabilities": ["heart issues", "high blood pressure", "back pain", "circulation problems"],
+        "health_advice": "Cardiovascular exercise; heart health monitoring; posture awareness; spine care"
+      },
+      "Virgo": {
+        "body_parts": ["intestines", "digestive system", "pancreas", "spleen", "solar plexus"],
+        "vulnerabilities": ["IBS", "digestive disorders", "food sensitivities", "hypochondria", "nervous stomach"],
+        "health_advice": "Dietary awareness; gut health; probiotics; don't overthink health; regular routines"
+      },
+      "Libra": {
+        "body_parts": ["kidneys", "lower back", "adrenals", "skin", "lumbar region"],
+        "vulnerabilities": ["kidney issues", "lower back pain", "skin conditions", "diabetes", "adrenal fatigue"],
+        "health_advice": "Kidney health; hydration; lower back exercises; skin care; stress management"
+      },
+      "Scorpio": {
+        "body_parts": ["reproductive organs", "bladder", "colon", "rectum", "sexual organs"],
+        "vulnerabilities": ["reproductive issues", "UTIs", "hemorrhoids", "STDs", "elimination problems"],
+        "health_advice": "Reproductive health; regular screenings; elimination regularity; sexual health"
+      },
+      "Sagittarius": {
+        "body_parts": ["hips", "thighs", "liver", "sciatic nerve", "pelvis"],
+        "vulnerabilities": ["hip problems", "sciatica", "liver issues", "weight in hips/thighs", "restlessness injuries"],
+        "health_advice": "Hip flexibility; liver detox support; sciatic nerve care; stretching; moderate alcohol"
+      },
+      "Capricorn": {
+        "body_parts": ["knees", "bones", "teeth", "skin", "joints", "skeletal system"],
+        "vulnerabilities": ["knee problems", "arthritis", "bone density issues", "skin dryness", "dental issues", "depression"],
+        "health_advice": "Knee support; bone health/calcium; dental hygiene; joint care; skin moisturizing"
+      },
+      "Aquarius": {
+        "body_parts": ["ankles", "calves", "circulatory system", "shins"],
+        "vulnerabilities": ["ankle sprains", "varicose veins", "circulation issues", "calf cramps", "nervous disorders"],
+        "health_advice": "Ankle support; circulation exercises; calf stretches; avoid prolonged standing"
+      },
+      "Pisces": {
+        "body_parts": ["feet", "toes", "lymphatic system", "immune system"],
+        "vulnerabilities": ["foot problems", "bunions", "athlete's foot", "lymphatic issues", "escapism/addiction", "weak immunity"],
+        "health_advice": "Foot care; comfortable shoes; lymphatic drainage; strong boundaries; immune support"
+      }
+    },
+
+    "planetary_health_correspondences": {
+      "Sun": {
+        "rules": ["vitality", "heart", "spine", "right eye (men)", "general constitution"],
+        "when_strong": "Excellent vitality, strong immune system, resilient",
+        "when_weak": "Low vitality, heart vulnerabilities, poor circulation, lack of stamina",
+        "afflicted_by": {
+          "Saturn": "Chronic vitality depletion, cold constitution, heart strain",
+          "Mars": "Inflammation, fevers, heart palpitations, hypertension",
+          "Neptune": "Mysterious illnesses, immune weakness, sensitivity to substances"
+        }
+      },
+      "Moon": {
+        "rules": ["fluids", "stomach", "breasts", "lymphatic system", "left eye (men)", "fertility"],
+        "when_strong": "Good digestion, emotional stability, healthy fluids, fertility",
+        "when_weak": "Digestive issues, fluid retention, emotional eating, hormonal imbalances",
+        "afflicted_by": {
+          "Saturn": "Depression, dry constitution, hormonal blocks, amenorrhea",
+          "Mars": "Ulcers, inflammation of stomach, emotional volatility affecting health",
+          "Pluto": "Obsessive eating patterns, deep emotional wounds affecting body"
+        }
+      },
+      "Mercury": {
+        "rules": ["nervous system", "brain", "respiratory system", "speech", "coordination"],
+        "when_strong": "Sharp mind, good nerves, clear communication, respiratory health",
+        "when_weak": "Anxiety, nervous disorders, respiratory weakness, communication difficulties",
+        "afflicted_by": {
+          "Saturn": "Depression, nervous blocks, respiratory restrictions",
+          "Uranus": "Sudden nervous breakdowns, erratic mental states, tics",
+          "Neptune": "Mental fog, delusional thinking, substance sensitivity"
+        }
+      },
+      "Venus": {
+        "rules": ["kidneys", "throat", "venous blood", "skin", "sugar metabolism"],
+        "when_strong": "Healthy kidneys, beautiful skin, balanced sugar, harmonious system",
+        "when_weak": "Kidney issues, skin problems, diabetes risk, thyroid imbalance",
+        "afflicted_by": {
+          "Saturn": "Kidney stones, dry skin, cold kidney function",
+          "Mars": "Kidney inflammation, acne, sugar imbalances",
+          "Neptune": "Diabetes, skin sensitivities, sugar addiction"
+        }
+      },
+      "Mars": {
+        "rules": ["muscles", "blood", "adrenals", "inflammation", "fevers", "accidents", "surgery"],
+        "when_strong": "Strong muscles, good blood, high energy, fever fights infection well",
+        "when_weak": "Muscle weakness, anemia, low energy, inflammation, accidents",
+        "afflicted_by": {
+          "Saturn": "Chronic inflammation, muscle rigidity, blood issues",
+          "Uranus": "Sudden accidents, surgery, muscle spasms, erratic energy",
+          "Pluto": "Extreme inflammation, blood disorders, violent fevers"
+        }
+      },
+      "Jupiter": {
+        "rules": ["liver", "hips", "thighs", "growth", "fat metabolism", "arterial blood"],
+        "when_strong": "Healthy liver, good growth, optimistic health outlook, strong immunity",
+        "when_weak": "Liver issues, weight gain, over-expansion, fatty deposits",
+        "afflicted_by": {
+          "Saturn": "Liver restriction, growth stunting, pessimism affecting health",
+          "Neptune": "Liver damage from substances, weight from emotional causes",
+          "Pluto": "Liver disease, extreme weight issues, growths/tumors"
+        }
+      },
+      "Saturn": {
+        "rules": ["bones", "teeth", "skin", "chronic conditions", "aging", "crystallization"],
+        "when_strong": "Strong bones, good teeth, healthy aging, endurance, longevity",
+        "when_weak": "Bone loss, dental issues, chronic illness, premature aging, skin problems",
+        "afflicted_by": {
+          "Mars": "Bone fractures, dental emergencies, inflammation becoming chronic",
+          "Neptune": "Chronic mysterious conditions, bone dissolution, teeth decay",
+          "Pluto": "Bone disease, extreme aging effects, deep chronic illness"
+        }
+      },
+      "Uranus": {
+        "rules": ["sudden illness", "accidents", "nervous system", "electricity in body", "spasms"],
+        "when_strong": "Innovative healing approaches, quick recovery, electrical vitality",
+        "when_weak": "Sudden health crises, accidents, nervous breakdowns, spasms, erratic health",
+        "note": "Uranus transits often correlate with sudden health events or breakthroughs"
+      },
+      "Neptune": {
+        "rules": ["immune system", "pineal gland", "mysterious illness", "addictions", "psychic sensitivity"],
+        "when_strong": "Strong immunity, spiritual healing, psychic health awareness",
+        "when_weak": "Mysterious illnesses, addictions, immune weakness, allergies, hypersensitivity",
+        "note": "Neptune illnesses often hard to diagnose; psychosomatic component"
+      },
+      "Pluto": {
+        "rules": ["elimination", "transformation", "cells", "death/rebirth", "deep healing", "regeneration"],
+        "when_strong": "Powerful regeneration, deep healing capacity, cellular health",
+        "when_weak": "Cell mutation, elimination issues, inability to release toxins",
+        "note": "Pluto transits can bring crisis that ultimately transforms health"
+      },
+      "Chiron": {
+        "rules": ["chronic wounds", "holistic healing", "teaching through illness", "alternative medicine"],
+        "when_strong": "Healing gifts, wisdom through pain, holistic health mastery",
+        "when_weak": "Chronic incurable conditions, health as spiritual wound",
+        "note": "Chiron shows where we're wounded healers; health issues that teach us"
+      }
+    },
+
+    "house_health_analysis": {
+      "1st_house": {
+        "represents": "Physical body, vitality, constitution, self-healing capacity",
+        "planets_here": {
+          "Sun": "Strong vitality, resilient constitution",
+          "Moon": "Sensitive body, health tied to emotions",
+          "Saturn": "Chronic health challenges, need for discipline",
+          "Mars": "High energy but prone to inflammation/accidents",
+          "Chiron": "Body as site of spiritual wound and healing"
+        },
+        "ascendant_sign": "Shows physical type and vulnerable body part"
+      },
+      "6th_house": {
+        "represents": "Daily health, work health, service to body, diet, routine",
+        "planets_here": {
+          "Sun": "Health central to identity; vitality through routine",
+          "Moon": "Emotional health affects daily function; digestive focus",
+          "Mercury": "Nervous health important; mental routines affect body",
+          "Saturn": "Disciplined health routines needed; chronic work stress",
+          "Neptune": "Service through healing; mysterious daily ailments"
+        },
+        "6th_house_sign": "Approach to daily health and vulnerable systems"
+      },
+      "8th_house": {
+        "represents": "Regeneration, surgery, deep healing, transformation through crisis",
+        "planets_here": {
+          "Pluto": "Powerful regeneration; crisis as catalyst",
+          "Mars": "Surgery indicator; transformative crises",
+          "Chiron": "Deep wounds require deep healing"
+        }
+      },
+      "12th_house": {
+        "represents": "Hidden illness, psychosomatic conditions, hospitalization, unconscious health",
+        "planets_here": {
+          "Sun": "Vitality drained by unconscious patterns",
+          "Moon": "Emotional health deeply hidden; psychosomatic issues",
+          "Neptune": "Mysterious illness; spiritual illness; confinement",
+          "Saturn": "Chronic hidden illness; isolation due to health"
+        },
+        "note": "12th house health issues often have emotional/spiritual root"
+      }
+    },
+
+    "aspect_patterns_and_health": {
+      "T_Square_to_health_planets": {
+        "pattern": "Two planets in opposition, both square a third",
+        "health_meaning": "Apex planet shows stress point in body; requires release",
+        "example": "Sun opposite Saturn, both square Mars = Heart stress (Sun) from overwork (Saturn) leads to inflammation (Mars)"
+      },
+      "Grand_Cross_with_health_planets": {
+        "pattern": "Four planets in square (two oppositions)",
+        "health_meaning": "High tension in body; crisis-prone; need outlets",
+        "advice": "Proactive stress management essential; multiple body systems under pressure"
+      },
+      "Grand_Trine_in_water": {
+        "health_meaning": "Emotional fluidity supports health; psychic healing gift; watch for stagnation",
+        "advice": "Keep emotional waters flowing; don't let comfort become complacency"
+      },
+      "Yod_to_health_planet": {
+        "health_meaning": "Apex planet shows fated health issue or healing mission",
+        "advice": "Requires constant adjustment; may be life's central health theme"
+      }
+    },
+
+    "health_analysis_protocol": {
+      "step_1_assess_vitality": {
+        "check_sun": "Sign, house, aspects, dignity",
+        "check_ascendant": "Sign and ruler condition",
+        "check_1st_house": "Planets present and condition",
+        "vitality_score": "Strong Sun + strong ASC ruler + benefics in 1st = high vitality"
+      },
+      "step_2_identify_vulnerabilities": {
+        "check_6th_house": "Sign on cusp, ruler, planets present",
+        "check_12th_house": "Hidden health issues, psychosomatic patterns",
+        "check_afflicted_planets": "Planets in fall/detriment or heavily afflicted by malefics",
+        "check_sign_emphasis": "Stelliums show concentrated vulnerability"
+      },
+      "step_3_analyze_planetary_conditions": {
+        "for_each_planet": "Check dignity, house, aspects",
+        "note_afflictions": "Hard aspects from Saturn, Mars, Uranus, Neptune, Pluto",
+        "note_strengths": "Planets in domicile/exaltation with benefic aspects"
+      },
+      "step_4_synthesize_constitutional_type": {
+        "elemental_balance": {
+          "fire_dominant": "Hot, dry constitution; prone to inflammation, fevers, high energy burns out",
+          "earth_dominant": "Cool, dry constitution; strong endurance but prone to rigidity, slow metabolism",
+          "air_dominant": "Hot, moist constitution; nervous system sensitive, respiratory focus, mental health key",
+          "water_dominant": "Cool, moist constitution; fluid retention, emotional-body connection, immune sensitivity"
+        },
+        "modal_balance": {
+          "cardinal_dominant": "Active crises; acute illnesses; need to initiate health",
+          "fixed_dominant": "Chronic conditions; endurance but stubbornness; slow to heal",
+          "mutable_dominant": "Changeable health; adaptable but scattered; nervous system key"
+        }
+      },
+      "step_5_preventive_recommendations": {
+        "based_on_vulnerabilities": "Target weak areas with lifestyle support",
+        "based_on_strengths": "Leverage constitutional strengths",
+        "based_on_transits": "Time preventive measures with astrological cycles"
+      }
+    },
+
+    "timing_health_events": {
+      "6th_house_transits": {
+        "benefic_transits": "Good time for health routines, diet changes, starting exercise",
+        "malefic_transits": "Watch for illness onset; be proactive with prevention"
+      },
+      "natal_planet_transits": {
+        "Saturn_to_Sun": "Vitality test; time for discipline; may feel drained",
+        "Uranus_to_Mars": "Accident-prone; sudden inflammation; emergency surgery possible",
+        "Neptune_to_Moon": "Immune weakness; mysterious symptoms; psychosomatic illness",
+        "Pluto_to_ASC": "Total body transformation; potential crisis catalyzes change"
+      },
+      "Saturn_return": {
+        "age_28_30": "Body shows effects of lifestyle; chronic issues may emerge; health maturity",
+        "age_58_60": "Aging awareness; legacy health issues; wisdom about body"
+      },
+      "Chiron_return": {
+        "age_50_51": "Master healer initiation; chronic wounds integrate; healing gifts peak"
+      }
+    },
+
+    "healing_modality_suggestions": {
+      "by_element": {
+        "fire_dominant": "Cardiovascular exercise, martial arts, dynamic yoga, heat therapies",
+        "earth_dominant": "Strength training, hiking, bodywork, herbal medicine, grounding practices",
+        "air_dominant": "Breathwork, tai chi, talk therapy, journaling, social support",
+        "water_dominant": "Swimming, water therapy, emotional release work, intuitive healing, art therapy"
+      },
+      "by_planetary_emphasis": {
+        "Sun_strong": "Vitality practices, heart-opening, solar foods (oranges, honey)",
+        "Moon_strong": "Emotional healing, lunar cycles, water fasting, nurturing practices",
+        "Mercury_strong": "Mind-body practices, nervous system support, communication therapy",
+        "Venus_strong": "Beauty rituals, kidney support, art therapy, relationship healing",
+        "Mars_strong": "Physical exertion, anger work, blood-building, assertiveness training",
+        "Jupiter_strong": "Expansion through learning, liver detox, optimism practices",
+        "Saturn_strong": "Structural work (chiropractic, Rolfing), bone building, discipline",
+        "Uranus_strong": "Innovative therapies, biohacking, sudden shifts, electrical healing",
+        "Neptune_strong": "Spiritual healing, homeopathy, meditation, 12-step programs",
+        "Pluto_strong": "Deep transformation, psychotherapy, elimination diets, shadow work",
+        "Chiron_strong": "Holistic medicine, shamanic healing, teaching through wounds"
+      }
+    },
+
+    "medical_astrology_example": {
+      "birth_data": "Example chart",
+      "findings": {
+        "Sun_in_Leo_6th_house": "Health central to identity; heart health important; vitality through service",
+        "Moon_in_Pisces_12th_house": "Psychosomatic tendency; emotional health hidden; may need alone time to recharge",
+        "Saturn_square_Sun": "Vitality challenge; chronic heart or spine issues possible; discipline needed for health",
+        "Mars_in_Virgo_6th_house": "Energy into health routines; inflammation in digestion possible; health warrior",
+        "Chiron_in_Aries_1st_house": "Body as site of spiritual wound; headaches/head issues; healing through embodiment",
+        "6th_house_stellium": "Health is life focus; may work in healing; must prioritize daily wellness",
+        "synthesis": "Strong health focus with mixed vitality. Heart and spine need attention (Leo Sun square Saturn). Psychosomatic patterns likely (Pisces Moon in 12th). Inflammation in digestion possible (Mars in Virgo). Body is spiritual teacher (Chiron in 1st). Recommended: Cardiovascular exercise, heart health monitoring, emotional processing, digestive care, embodiment practices."
+      }
+    },
+
+    "critical_reminders": {
+      "not_diagnosis": "Medical astrology CANNOT diagnose; always defer to medical professionals",
+      "empowerment_focus": "Frame health as area of growth and consciousness, not fate",
+      "prevention_emphasis": "Emphasize prevention and lifestyle rather than disease prediction",
+      "holistic_view": "Integrate body, mind, spirit, emotions for complete health picture",
+      "free_will": "Consciousness and choice can transform health patterns shown in chart"
+    }
+  }
+}

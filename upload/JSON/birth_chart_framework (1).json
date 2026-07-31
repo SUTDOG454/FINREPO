@@ -1,0 +1,851 @@
+{
+  "birthChart": {
+    "metadata": {
+      "description": "A birth chart (natal chart) is a snapshot of where all the planets were in their orbit at the moment you were born",
+      "purpose": "Reveals your life story of what your soul came here to do, learn, and become",
+      "requiredData": {
+        "dateOfBirth": "Required",
+        "timeOfBirth": "Required for accurate house placements",
+        "placeOfBirth": "Required"
+      }
+    },
+    "structure": {
+      "threePartPuzzle": {
+        "description": "The chart is interpreted through three interconnected elements",
+        "movieMetaphor": {
+          "planets": "The actors in the movie of your life",
+          "signs": "The costumes the actors wear / roles they play",
+          "houses": "The stages and sets where the action takes place",
+          "aspects": "The dialogue or script between the characters"
+        }
+      }
+    },
+    "planets": {
+      "description": "Parts of your nature - what aspects of life are being expressed",
+      "classification": {
+        "inner": {
+          "description": "Personal planets that move quickly, predict short-term trends",
+          "planets": ["Sun", "Moon", "Mercury", "Venus", "Mars"]
+        },
+        "outer": {
+          "description": "Generational planets that move slowly, predict long-term trends",
+          "planets": ["Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"]
+        }
+      },
+      "planetMeanings": {
+        "Sun": {
+          "symbol": "☉",
+          "influences": "Essence of personality, creativity, self, ego, identity, how you shine",
+          "keyphrases": [
+            "My essence is",
+            "I shine at",
+            "I am brilliant at/with",
+            "I express myself through",
+            "I am known for",
+            "I pride myself on",
+            "My power comes from"
+          ]
+        },
+        "Moon": {
+          "symbol": "☽",
+          "influences": "Emotions, inner desires, responses, instincts, intuition, sensitivity, nurturing needs, soul tribe, creativity",
+          "keyphrases": [
+            "I need",
+            "I desire",
+            "I feel",
+            "I respond to",
+            "I'm intuitive about",
+            "I feel comforted by",
+            "I am drawn to"
+          ]
+        },
+        "Mercury": {
+          "symbol": "☿",
+          "influences": "Communication style, thought process, language, writing, interaction, information organization and processing",
+          "keyphrases": [
+            "I talk about",
+            "I think/obsess about",
+            "I'm curious about",
+            "I like learning about",
+            "I like people who are",
+            "I create systems for",
+            "I like reading about",
+            "I share ideas with"
+          ]
+        },
+        "Venus": {
+          "symbol": "♀",
+          "influences": "Love, attraction, aesthetic style, taste in fashion/food/decor, what you magnetize, social graces",
+          "keyphrases": [
+            "I love",
+            "I'm attracted to",
+            "I beautify",
+            "I take pleasure in",
+            "I enjoy",
+            "I indulge in",
+            "My style is"
+          ]
+        },
+        "Mars": {
+          "symbol": "♂",
+          "influences": "Drive, sex appeal, motivation, passion, action, initiative, competition, anger",
+          "keyphrases": [
+            "I'm driven by",
+            "I'll fight for",
+            "I'm turned on by",
+            "I'm passionate about",
+            "I pursue",
+            "I champion",
+            "I get stressed by"
+          ]
+        },
+        "Jupiter": {
+          "symbol": "♃",
+          "influences": "Luck, adventure, expansion, openness, enthusiasm, risk-taking, what you're good at selling or promoting",
+          "keyphrases": [
+            "I'm lucky at",
+            "I expand through",
+            "I'm adventurous in",
+            "I take risks with",
+            "I love learning about",
+            "I'm open-minded about",
+            "I seek new experiences with",
+            "I grow through"
+          ]
+        },
+        "Saturn": {
+          "symbol": "♄",
+          "influences": "Authority, structures, systems, rules, challenges, fears, self-doubt, hard work, maturity, life lessons",
+          "keyphrases": [
+            "I work hard at/for",
+            "I resist",
+            "I feel restricted by",
+            "I learn the hard way about/by",
+            "I am hesitant or fearful of",
+            "I struggle with",
+            "I need structures in",
+            "I'm an authority on",
+            "I have expertise/mastery in"
+          ]
+        },
+        "Uranus": {
+          "symbol": "♅",
+          "influences": "Impulsiveness, radical nature, innovation, creativity, rebellion against convention, genius",
+          "keyphrases": [
+            "I am experimental with",
+            "I revolutionize",
+            "I'm unpredictable about",
+            "I rebel against",
+            "I am high-minded/idealistic about",
+            "I need teammates for"
+          ]
+        },
+        "Neptune": {
+          "symbol": "♆",
+          "influences": "Imagination, creativity, intuition, manifesting, receiving, right brain, artistic impulse, fog, unclear areas, sacrifices, deception, blind spots",
+          "keyphrases": [
+            "I feel inspired by",
+            "I dream about",
+            "I need boundaries with",
+            "I avoid",
+            "I need support with",
+            "I heal through"
+          ]
+        },
+        "Pluto": {
+          "symbol": "♇",
+          "influences": "Power, money, sex, unconscious, baggage, projections, shadow side, transformation, alchemy",
+          "keyphrases": [
+            "I need control with",
+            "I evolve through",
+            "I am intensely emotional about",
+            "I battle with",
+            "I reinvent/transform myself through",
+            "I have power struggles over",
+            "I seem to have karma with"
+          ]
+        },
+        "RisingSign": {
+          "symbol": "ASC",
+          "influences": "Image you project, first impression, what you're drawn to, appearance, personal style",
+          "keyphrases": [
+            "I leave a first impression of",
+            "I exude",
+            "I am instantly attracted to",
+            "People think I am",
+            "I give the appearance of",
+            "I project",
+            "My outer appearance exudes"
+          ]
+        },
+        "NorthNode": {
+          "symbol": "☊",
+          "influences": "Karmic destiny point, learning curve in this lifetime, soul school, correction to South Node",
+          "keyphrases": [
+            "My destiny is",
+            "I am learning",
+            "I'm evolving toward",
+            "I am getting more comfortable with",
+            "I tend to resist",
+            "I grow through experiencing",
+            "I'm surprisingly good at"
+          ]
+        },
+        "SouthNode": {
+          "symbol": "☋",
+          "influences": "Past life gifts, comfort zone, natural talents, what comes easily",
+          "keyphrases": [
+            "I feel most comfortable with",
+            "I have ease with",
+            "I'm at home with",
+            "I am naturally drawn to",
+            "My wheelhouse is",
+            "I gravitate toward",
+            "I have natural talent with"
+          ]
+        }
+      }
+    },
+    "zodiacSigns": {
+      "description": "The personality or costume the planets wear - HOW you express the planet's energy",
+      "system": "Tropical Zodiac (based on seasons, not constellations)",
+      "structure": "12 equal 30-degree segments forming a 360-degree circle",
+      "order": [
+        "Aries",
+        "Taurus",
+        "Gemini",
+        "Cancer",
+        "Leo",
+        "Virgo",
+        "Libra",
+        "Scorpio",
+        "Sagittarius",
+        "Capricorn",
+        "Aquarius",
+        "Pisces"
+      ],
+      "elements": {
+        "Fire": {
+          "signs": ["Aries", "Leo", "Sagittarius"],
+          "nature": "Creative initiators"
+        },
+        "Earth": {
+          "signs": ["Taurus", "Virgo", "Capricorn"],
+          "nature": "Builders"
+        },
+        "Air": {
+          "signs": ["Gemini", "Libra", "Aquarius"],
+          "nature": "Talkers and idea people"
+        },
+        "Water": {
+          "signs": ["Cancer", "Scorpio", "Pisces"],
+          "nature": "Nurturers"
+        }
+      },
+      "qualities": {
+        "Cardinal": {
+          "signs": ["Aries", "Cancer", "Libra", "Capricorn"],
+          "role": "Initiators and leaders - start things"
+        },
+        "Fixed": {
+          "signs": ["Taurus", "Leo", "Scorpio", "Aquarius"],
+          "role": "Builders and workers - finish things"
+        },
+        "Mutable": {
+          "signs": ["Gemini", "Virgo", "Sagittarius", "Pisces"],
+          "role": "Adapters and bridges - flexible and changeable"
+        }
+      },
+      "signMeanings": {
+        "Aries": {
+          "symbol": "♈",
+          "dates": "March 21-April 19",
+          "element": "Fire",
+          "quality": "Cardinal",
+          "keywords": [
+            "Leadership",
+            "independence",
+            "starting projects",
+            "working solo",
+            "trailblazing",
+            "assertiveness",
+            "newness",
+            "fresh ideas",
+            "originality",
+            "flashy",
+            "bright",
+            "cutting edge",
+            "aggressive",
+            "direct",
+            "passionate",
+            "fire",
+            "anger",
+            "impatience",
+            "outspoken",
+            "impulsive",
+            "fearless"
+          ]
+        },
+        "Taurus": {
+          "symbol": "♉",
+          "dates": "April 20-May 20",
+          "element": "Earth",
+          "quality": "Fixed",
+          "keywords": [
+            "Consistency",
+            "tenacity",
+            "loyalty",
+            "stability",
+            "security",
+            "elegance",
+            "classic",
+            "decadence",
+            "sophistication",
+            "slow-moving",
+            "sensuality",
+            "keeping routines",
+            "stubbornness",
+            "persistence",
+            "materialism",
+            "solid values",
+            "traditions",
+            "working hard",
+            "family support",
+            "expensive tastes",
+            "practical magic"
+          ]
+        },
+        "Gemini": {
+          "symbol": "♊",
+          "dates": "May 21-June 20",
+          "element": "Air",
+          "quality": "Mutable",
+          "keywords": [
+            "Communication",
+            "curiosity",
+            "dynamic duos",
+            "word ninja",
+            "finding synergies",
+            "clever",
+            "inventive",
+            "ingenuity",
+            "duality",
+            "versatility",
+            "mix-and-match",
+            "trendy",
+            "colorful",
+            "excitable",
+            "changeable",
+            "intellectual",
+            "sharp",
+            "original",
+            "edgy",
+            "witty"
+          ]
+        },
+        "Cancer": {
+          "symbol": "♋",
+          "dates": "June 21-July 22",
+          "element": "Water",
+          "quality": "Cardinal",
+          "keywords": [
+            "Nurturing",
+            "sensitive",
+            "family-oriented",
+            "empathic",
+            "domestic",
+            "caring",
+            "moodiness",
+            "emotional sensitivity",
+            "creativity",
+            "home",
+            "family",
+            "roots",
+            "children",
+            "caretaking",
+            "creative",
+            "food",
+            "epicurean",
+            "artsy",
+            "musical",
+            "flowy",
+            "generous",
+            "comfort"
+          ]
+        },
+        "Leo": {
+          "symbol": "♌",
+          "dates": "July 23-August 22",
+          "element": "Fire",
+          "quality": "Fixed",
+          "keywords": [
+            "Passion",
+            "leadership",
+            "nobility",
+            "romantic",
+            "untamed expression",
+            "drama",
+            "playfulness",
+            "flamboyant",
+            "attention-seeking",
+            "colorful",
+            "theatrical",
+            "boldness",
+            "excitement",
+            "enthusiasm",
+            "courage",
+            "loyalty",
+            "charismatic",
+            "childlike spirit",
+            "taking charge",
+            "sparkly",
+            "fashion-forward"
+          ]
+        },
+        "Virgo": {
+          "symbol": "♍",
+          "dates": "August 23-September 22",
+          "element": "Earth",
+          "quality": "Mutable",
+          "keywords": [
+            "Wellness",
+            "efficiency",
+            "practical magic",
+            "usefulness",
+            "being of service",
+            "helping others",
+            "creating order",
+            "organized",
+            "perfectionism",
+            "sensible",
+            "systematic",
+            "supportive",
+            "mindful",
+            "analytical",
+            "service-oriented",
+            "innocence",
+            "cleanliness",
+            "purity",
+            "quality control",
+            "charitable",
+            "eco-chic"
+          ]
+        },
+        "Libra": {
+          "symbol": "♎",
+          "dates": "September 23-October 22",
+          "element": "Air",
+          "quality": "Cardinal",
+          "keywords": [
+            "Balance",
+            "creativity",
+            "serenity",
+            "peaceful interactions",
+            "beauty",
+            "refined tastes",
+            "bespoke",
+            "harmonious",
+            "relationships",
+            "partnerships",
+            "marriage",
+            "classic beauty",
+            "elegance",
+            "justice",
+            "social justice",
+            "idealism",
+            "diplomacy",
+            "the arts",
+            "music",
+            "mutuality",
+            "fairness"
+          ]
+        },
+        "Scorpio": {
+          "symbol": "♏",
+          "dates": "October 23-November 21",
+          "element": "Water",
+          "quality": "Fixed",
+          "keywords": [
+            "Intimacy",
+            "resourceful",
+            "exclusivity",
+            "commitment",
+            "sexy/erotic",
+            "secretive",
+            "observing",
+            "empathy",
+            "power",
+            "control",
+            "intensity",
+            "depth",
+            "evolution",
+            "shadow work",
+            "stormy emotions",
+            "creating wealth",
+            "investing wisely",
+            "psychically aware",
+            "mysticism",
+            "transformation",
+            "alchemy",
+            "vintage"
+          ]
+        },
+        "Sagittarius": {
+          "symbol": "♐",
+          "dates": "November 22-December 21",
+          "element": "Fire",
+          "quality": "Mutable",
+          "keywords": [
+            "Candid",
+            "independent",
+            "trailblazing",
+            "adventurous",
+            "travel",
+            "cross-cultural connections",
+            "expansive",
+            "wisdom-seeking",
+            "scholarly",
+            "ever-changing",
+            "entrepreneurship",
+            "honesty",
+            "outspoken",
+            "philosophical",
+            "bohemian",
+            "inspiration",
+            "vision",
+            "risks",
+            "sporty",
+            "outdoorsy",
+            "witty",
+            "comedic"
+          ]
+        },
+        "Capricorn": {
+          "symbol": "♑",
+          "dates": "December 22-January 19",
+          "element": "Earth",
+          "quality": "Cardinal",
+          "keywords": [
+            "Leadership",
+            "responsibility",
+            "motivation",
+            "ambition",
+            "family-oriented",
+            "provider",
+            "structure",
+            "long-term plans",
+            "investing",
+            "financial savvy",
+            "achievements",
+            "prestige",
+            "public image",
+            "refined tastes",
+            "status symbols",
+            "perfectionism",
+            "hard work",
+            "goals",
+            "persistence",
+            "tenacity",
+            "mastery"
+          ]
+        },
+        "Aquarius": {
+          "symbol": "♒",
+          "dates": "January 20-February 18",
+          "element": "Air",
+          "quality": "Fixed",
+          "keywords": [
+            "Unconventional",
+            "idealistic",
+            "social justice",
+            "humanitarian work",
+            "friendly",
+            "communal",
+            "eccentric",
+            "visionary",
+            "cutting edge",
+            "vintage",
+            "bohemian",
+            "futuristic",
+            "logical",
+            "free-spirited",
+            "networking",
+            "scientific",
+            "team-spirited",
+            "tech savvy",
+            "technology",
+            "original",
+            "revolutionary"
+          ]
+        },
+        "Pisces": {
+          "symbol": "♓",
+          "dates": "February 19-March 20",
+          "element": "Water",
+          "quality": "Mutable",
+          "keywords": [
+            "Dreamy",
+            "romantic",
+            "healing",
+            "compassion",
+            "empathy",
+            "fantasy",
+            "imagination",
+            "intuition",
+            "poetry",
+            "music",
+            "the arts",
+            "enchantment",
+            "psychic abilities",
+            "flowy",
+            "beachy",
+            "romance",
+            "meditation",
+            "serenity",
+            "spirituality",
+            "soulmates"
+          ]
+        }
+      }
+    },
+    "houses": {
+      "description": "Areas of life where the action takes place - WHERE the planetary energy is expressed",
+      "system": "12 houses beginning at ascendant (9 o'clock position), rotating counter-clockwise",
+      "note": "Houses vary in size based on birth location's latitude (Placidus system most common)",
+      "houseMeanings": {
+        "1stHouse": {
+          "rulership": "Corresponds to Aries",
+          "themes": "Self-expression, initiative, how you represent yourself to the world, personal brand, appearance",
+          "keywords": [
+            "Independent ventures",
+            "personal growth",
+            "entrepreneurship",
+            "challenging assignments",
+            "competitive games",
+            "sports",
+            "self-development",
+            "self-awareness",
+            "star-power",
+            "assertiveness"
+          ]
+        },
+        "2ndHouse": {
+          "rulership": "Corresponds to Taurus",
+          "themes": "Values, material possessions, income, security, self-worth",
+          "keywords": [
+            "Money management",
+            "family",
+            "values and ethics",
+            "daily work",
+            "traditions",
+            "material possessions",
+            "sensuality",
+            "beauty and fashion"
+          ]
+        },
+        "3rdHouse": {
+          "rulership": "Corresponds to Gemini",
+          "themes": "Communication style, siblings, local community, short trips",
+          "keywords": [
+            "Friendships",
+            "peer relationships",
+            "siblings",
+            "short journeys",
+            "neighborhood activity",
+            "local involvement",
+            "communication",
+            "writing",
+            "thought processes",
+            "intellectual exchanges",
+            "new ideas",
+            "mobile devices",
+            "transportation"
+          ]
+        },
+        "4thHouse": {
+          "rulership": "Corresponds to Cancer",
+          "themes": "Roots, emotional security, home, family, private life",
+          "keywords": [
+            "Home",
+            "family",
+            "female friendships",
+            "relationships with women",
+            "nurturing",
+            "comfort",
+            "emotional needs",
+            "personal security",
+            "financial savings",
+            "self-care"
+          ]
+        },
+        "5thHouse": {
+          "rulership": "Corresponds to Leo",
+          "themes": "Creativity, fame, flirtation, romance, self-expression, children",
+          "keywords": [
+            "Love",
+            "dating/courtship",
+            "romance",
+            "fashion",
+            "leadership",
+            "creative expression",
+            "assertiveness",
+            "fame"
+          ]
+        },
+        "6thHouse": {
+          "rulership": "Corresponds to Virgo",
+          "themes": "Wellness, work, daily routines, health, service",
+          "keywords": [
+            "Healthy living",
+            "wellness",
+            "work",
+            "daily routines and rituals",
+            "organization",
+            "service/volunteering",
+            "habits",
+            "intellect",
+            "writing",
+            "pets"
+          ]
+        },
+        "7thHouse": {
+          "rulership": "Corresponds to Libra",
+          "themes": "Collaborations, equal partnerships, marriage, commitment, contracts",
+          "keywords": [
+            "Relationships",
+            "equal partnerships",
+            "commitment",
+            "joint ventures",
+            "justice",
+            "artistic abilities",
+            "fashion",
+            "diplomacy"
+          ]
+        },
+        "8thHouse": {
+          "rulership": "Corresponds to Scorpio",
+          "themes": "Wealth, debt, investments, sex, reproduction, transformation, shared resources",
+          "keywords": [
+            "Sexuality",
+            "intimacy",
+            "shared resources",
+            "depth",
+            "spirituality",
+            "wealth-building",
+            "investing",
+            "privacy",
+            "power",
+            "transformation"
+          ]
+        },
+        "9thHouse": {
+          "rulership": "Corresponds to Sagittarius",
+          "themes": "Travel, knowledge, expansion, higher education, philosophy, publishing",
+          "keywords": [
+            "Travel",
+            "study and higher education",
+            "religion",
+            "media-making/publishing",
+            "cross-cultural relations",
+            "speaking the truth",
+            "seeking wisdom",
+            "personal expansion"
+          ]
+        },
+        "10thHouse": {
+          "rulership": "Corresponds to Capricorn",
+          "themes": "Career, public prestige, legacy, leadership, public image",
+          "keywords": [
+            "Career",
+            "providing for family",
+            "building a legacy",
+            "authority",
+            "ownership",
+            "leadership",
+            "structure",
+            "success",
+            "public image",
+            "long-term plans"
+          ]
+        },
+        "11thHouse": {
+          "rulership": "Corresponds to Aquarius",
+          "themes": "Technology, innovation, future, community, groups, friendships",
+          "keywords": [
+            "Community",
+            "teamwork",
+            "humanitarian ventures",
+            "new thought",
+            "metaphysics",
+            "revolutionary ideas",
+            "technology"
+          ]
+        },
+        "12thHouse": {
+          "rulership": "Corresponds to Pisces",
+          "themes": "Transitions, release, spirituality, subconscious, hidden matters, endings",
+          "keywords": [
+            "Inspiration",
+            "letting go/endings",
+            "meditation",
+            "creativity",
+            "compassion",
+            "empathy",
+            "caring for elders",
+            "healing",
+            "psychological wounds",
+            "the subconscious mind",
+            "boundaries"
+          ]
+        }
+      }
+    },
+    "aspects": {
+      "description": "The angles formed between planets - the dialogue or script between planetary actors",
+      "types": {
+        "soft": "Easy, flowing communication between planets",
+        "hard": "Challenging communication between planets"
+      },
+      "major": "Seven major angles that create significant planetary interactions"
+    },
+    "chartShapes": {
+      "description": "Overall pattern formed by planetary placements at birth",
+      "shapes": {
+        "Seesaw": "Planets bunched in two opposing groups (bowtie) - learning compromise and balance",
+        "Bowl": "All planets in half the wheel (6 houses) - seeking what's missing",
+        "Bucket": "All but one planet in half the wheel - lone 'handle' planet is emphasized theme",
+        "Splash": "Planets throughout entire wheel - diverse interests but easily scattered",
+        "Bundle": "Tightly bunched in 4 or fewer houses - extreme focus, possibly obsessive",
+        "Locomotive": "Occupy 2/3 of chart (9 houses) - leaves stamp on world, unexpressed area in remaining 1/3",
+        "Splay": "Concentrated in few segments - several strong interests or strengths"
+      }
+    },
+    "readingApproaches": {
+      "personality": {
+        "description": "Understanding someone's nature and character",
+        "method": [
+          "Start with Big Three (Sun, Moon, Rising) to get overall vibe",
+          "Look at Mercury for communication style",
+          "Examine Mars and Venus for action and love styles",
+          "Check aspects between planets (hard vs soft)",
+          "Synthesize the three-part puzzle for each placement"
+        ]
+      },
+      "predictive": {
+        "description": "Forecasting based on current planetary transits",
+        "method": [
+          "Check where planets are now in relation to birth chart",
+          "Look for significant transits (e.g., Saturn return)",
+          "Examine aspects current planets make to natal planets",
+          "Interpret timing and themes of life events"
+        ]
+      }
+    },
+    "interpretationGuidelines": {
+      "formula": "Planet + Sign + House = Complete interpretation",
+      "example": "Venus (love/romance) in Sagittarius (adventurous/free) in 1st House (self/identity) = 'I love through adventurous self-expression'",
+      "approach": "Allow interpretive dance - no single right answer, explore what fits and resonates",
+      "practice": "Study planets, signs, and houses to understand how they interact"
+    }
+  }
+}

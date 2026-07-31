@@ -1,0 +1,129 @@
+{
+  "chart_types": {
+    "natal": {
+      "...": {},
+      "rulership_doctrine": {
+        "system": "Astrological Rulers - Traditional and Modern",
+        "description": "Comparison of traditional rulerships and modern co-rulerships; used as a lookup and weighting base for dispositors, house rulers, and elemental nature.",
+        "schema_version": "1.0",
+        "sign_planetary_rulers": {
+          "traditional": {
+            "aries": "Mars",
+            "taurus": "Venus",
+            "gemini": "Mercury",
+            "cancer": "Moon",
+            "leo": "Sun",
+            "virgo": "Mercury",
+            "libra": "Venus",
+            "scorpio": "Mars",
+            "sagittarius": "Jupiter",
+            "capricorn": "Saturn",
+            "aquarius": "Saturn",
+            "pisces": "Jupiter"
+          },
+          "modern": {
+            "aries": "Mars",
+            "taurus": "Venus",
+            "gemini": "Mercury",
+            "cancer": "Moon",
+            "leo": "Sun",
+            "virgo": "Mercury",
+            "libra": "Venus",
+            "scorpio": ["Mars", "Pluto"],
+            "sagittarius": "Jupiter",
+            "capricorn": "Saturn",
+            "aquarius": ["Saturn", "Uranus"],
+            "pisces": ["Jupiter", "Neptune"]
+          }
+        },
+        "house_planetary_rulers": {
+          "traditional_chaldean": {
+            "1st_house": { "planet": "Saturn", "sign": "Aries" },
+            "2nd_house": { "planet": "Jupiter", "sign": "Taurus" },
+            "3rd_house": { "planet": "Mars", "sign": "Gemini" },
+            "4th_house": { "planet": "Sun", "sign": "Cancer" },
+            "5th_house": { "planet": "Venus", "sign": "Leo" },
+            "6th_house": { "planet": "Mercury", "sign": "Virgo" },
+            "7th_house": { "planet": "Moon", "sign": "Libra" },
+            "8th_house": { "planet": "Saturn", "sign": "Scorpio" },
+            "9th_house": { "planet": "Jupiter", "sign": "Sagittarius" },
+            "10th_house": { "planet": "Mars", "sign": "Capricorn" },
+            "11th_house": { "planet": "Sun", "sign": "Aquarius" },
+            "12th_house": { "planet": "Venus", "sign": "Pisces" }
+          },
+          "traditional_joys": {
+            "1st_house": { "joy": "Mercury" },
+            "3rd_house": { "joy": "Moon" },
+            "5th_house": { "joy": "Venus" },
+            "6th_house": { "joy": "Mars" },
+            "9th_house": { "joy": "Sun" },
+            "11th_house": { "joy": "Jupiter" },
+            "12th_house": { "joy": "Saturn" }
+          },
+          "modern_derived": {
+            "description": "Sign-house consignification map, used optionally and tagged as modern overlay.",
+            "1st_house": { "planet": "Mars" },
+            "2nd_house": { "planet": "Venus" },
+            "3rd_house": { "planet": "Mercury" },
+            "4th_house": { "planet": "Moon" },
+            "5th_house": { "planet": "Sun" },
+            "6th_house": { "planet": "Mercury" },
+            "7th_house": { "planet": "Venus" },
+            "8th_house": { "planet": ["Mars", "Pluto"] },
+            "9th_house": { "planet": "Jupiter" },
+            "10th_house": { "planet": "Saturn" },
+            "11th_house": { "planet": ["Saturn", "Uranus"] },
+            "12th_house": { "planet": ["Jupiter", "Neptune"] }
+          }
+        },
+        "luminaries_special_role": {
+          "sun": {
+            "role": "structural center; defines seasonal house/sign natures",
+            "seasonal_nature_changes": {
+              "spring": "Hot and moist",
+              "summer": "Hot and dry",
+              "autumn": "Cold and dry",
+              "winter": "Cold and moist"
+            }
+          },
+          "moon": {
+            "role": "phase-based reflector of solar qualities",
+            "traditional_association": "joy in 3rd; Chaldean link to 7th house cycle"
+          }
+        },
+        "planetary_natures": {
+          "sun": "Hot and dry",
+          "moon": "Cold and moist",
+          "mercury": "Variable",
+          "venus": "Cold and moist",
+          "mars": "Hot and dry",
+          "jupiter": "Hot and moist",
+          "saturn": "Cold and dry",
+          "uranus": "Hot and dry",
+          "neptune": "Cold and moist",
+          "pluto": "Hot and dry"
+        },
+        "elemental_associations": {
+          "fire": { "signs": ["aries","leo","sagittarius"], "nature": "Hot and dry" },
+          "earth": { "signs": ["taurus","virgo","capricorn"], "nature": "Cold and dry" },
+          "air": { "signs": ["gemini","libra","aquarius"], "nature": "Hot and moist" },
+          "water": { "signs": ["cancer","scorpio","pisces"], "nature": "Cold and moist" }
+        },
+        "use_in_methodology": {
+          "dispositor_engine_link": "used as base lookup for rulership chains in chart_dominance_algorithm",
+          "house_significator_policy": {
+            "traditional_primary": true,
+            "modern_overlay": true,
+            "flags": {
+              "avoid_sign_house_confusion_in_core_judgment": true
+            }
+          },
+          "dignity_weight_adjustments": {
+            "use_traditional_rulership_for_essential_dignity": true,
+            "outer_planet_rulership_as_modifier_only": true
+          }
+        }
+      }
+    }
+  }
+}

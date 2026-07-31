@@ -1,0 +1,85 @@
+{
+  "orb_validation_rules_complete": {
+    "description": "Production-grade orb validation for all synastry aspects",
+    "validation_levels": {
+      "critical": {
+        "threshold": "±0°30'",
+        "weight": 1.0,
+        "action": "maximum score; treat as exact"
+      },
+      "very_tight": {
+        "threshold": "±1°00'",
+        "weight": 0.95,
+        "action": "very strong confirmation"
+      },
+      "tight": {
+        "threshold": "±1°30'",
+        "weight": 0.85,
+        "action": "strong confirmation"
+      },
+      "standard": {
+        "threshold": "±2°00'",
+        "weight": 0.70,
+        "action": "standard acceptance"
+      },
+      "wide": {
+        "threshold": "±3°00'",
+        "weight": 0.50,
+        "action": "diminished significance"
+      },
+      "maximum": {
+        "threshold": "±4°00'",
+        "weight": 0.30,
+        "action": "minimal significance"
+      }
+    },
+    "aspect_specific_orbs": {
+      "sun_moon_midpoint": {
+        "critical": 0.5,
+        "very_tight": 1.0,
+        "tight": 1.5,
+        "standard": 2.0,
+        "wide": 2.5,
+        "maximum": 3.0,
+        "notes": "Strictest orbs; midpoint precision is essential"
+      },
+      "vertex_north_node": {
+        "critical": 0.5,
+        "very_tight": 1.0,
+        "tight": 1.5,
+        "standard": 2.5,
+        "wide": 3.5,
+        "maximum": 4.0,
+        "notes": "More generous based on AstroInvestigators 7° study orb"
+      },
+      "moon_vertex": {
+        "critical": 0.5,
+        "very_tight": 1.0,
+        "tight": 1.5,
+        "standard": 2.0,
+        "wide": 2.5,
+        "maximum": 3.0,
+        "notes": "Tighter than Node-Vertex, looser than midpoint"
+      },
+      "harmonic_aspects": {
+        "5th_harmonic": {"critical": 0.5, "very_tight": 1.0, "tight": 1.5, "standard": 2.0, "wide": 2.5, "maximum": 3.0},
+        "7th_harmonic": {"critical": 0.3, "very_tight": 0.6, "tight": 1.0, "standard": 1.5, "wide": 2.0, "maximum": 2.5},
+        "9th_harmonic": {"critical": 0.3, "very_tight": 0.6, "tight": 1.0, "standard": 1.5, "wide": 2.0, "maximum": 2.5},
+        "11th_harmonic": {"critical": 0.2, "very_tight": 0.5, "tight": 0.8, "standard": 1.0, "wide": 1.5, "maximum": 2.0},
+        "13th_harmonic": {"critical": 0.2, "very_tight": 0.5, "tight": 0.8, "standard": 1.0, "wide": 1.5, "maximum": 2.0},
+        "24th_harmonic": {"critical": 0.1, "very_tight": 0.3, "tight": 0.5, "standard": 0.8, "wide": 1.0, "maximum": 1.5},
+        "32nd_harmonic": {"critical": 0.1, "very_tight": 0.2, "tight": 0.3, "standard": 0.5, "wide": 0.8, "maximum": 1.0},
+        "notes": "Higher harmonics require tighter orbs for meaningful confirmation"
+      },
+      "ptolemaic_aspects": {
+        "conjunction": {"critical": 1.0, "very_tight": 2.0, "tight": 3.0, "standard": 5.0, "wide": 7.0, "maximum": 8.0},
+        "opposition": {"critical": 1.0, "very_tight": 2.0, "tight": 3.0, "standard": 5.0, "wide": 7.0, "maximum": 8.0},
+        "trine": {"critical": 1.0, "very_tight": 2.0, "tight": 3.0, "standard": 5.0, "wide": 7.0, "maximum": 8.0},
+        "square": {"critical": 1.0, "very_tight": 2.0, "tight": 3.0, "standard": 5.0, "wide": 7.0, "maximum": 8.0},
+        "sextile": {"critical": 0.5, "very_tight": 1.0, "tight": 2.0, "standard": 3.0, "wide": 5.0, "maximum": 6.0},
+        "notes": "Based on AstroInvestigators 2005 7° orb standard"
+      }
+    },
+    "validation_function": "def validate_orb(aspect_type, orb_degrees): returns (is_valid, weight, validation_level)"
+  }
+}

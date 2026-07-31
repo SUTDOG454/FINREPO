@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "schema_version": "5.0",
+    "created": "2026-04-01",
+    "title": "Unified Astrological Master Framework – Final Merged v5",
+    "description": "Combines Magi Astrology, Addey harmonics, Uranian TNPs, Siddhantika interpretations, Micro Astrology (2ⁿ harmonics), soul purpose harmonics, Chiron in Aries healing, spherical geometry, advanced harmonic techniques, Jimmy's natal harmonic triangles, and the complete Skyline Readings predictive framework (Dasha, progressions, returns, Vertex, Fortune, Venus houses, etc.).",
+    "sources": "<see previous master JSON for full sources>",
+    "field_conventions": "<see previous master JSON>"
+  },
+  "points": "<see previous expanded content: Cupido, Hades, Zeus, Kronos, Apollon, Admetos, Vulcanus, Poseidon, Aries Point, Transpluto>",
+  "chart_types": {
+    "natal": "<see previous expanded content: planets_in_signs_houses_aspects (Jenny template), aspects (patterns, Lilith, Chiron), zodiac_decans>",
+    "synastry": "<see previous expanded content>",
+    "transits_and_progressions": "<see previous expanded content>",
+    "harmonic_charts": {
+      "id": "harmonic_charts",
+      "name": "Harmonic Charts",
+      "tradition": "western_modern",
+      "source_label": "[CONVENTION – SRC_ADDEY]",
+      "authority": "John Addey, Harmonics in Astrology (1976). Standard astrological convention.",
+      "description": "Charts derived by multiplying every natal planetary longitude by a harmonic number N, then modulo 360. Each harmonic chart amplifies the pattern of aspects belonging to that harmonic series.",
+      "calculation": {
+        "formula": "H_position = (Natal_longitude_degrees × N) mod 360",
+        "example": "For H5: natal Moon at 75° (15° Gemini) → 75×5=375 → 375 mod 360 = 15° Aries in H5 chart",
+        "key_interpretive_rule": "Planets conjunct in the harmonic chart were originally in that harmonic's aspect relationship natally."
+      },
+      "harmonic_series": {
+        "H1": { "aspect_revealed": "Conjunction (0°)", "theme": "Whole self; the natal chart as primary harmonic" },
+        "H2": { "aspect_revealed": "Opposition (180°)", "theme": "Duality, polarity, awareness of opposites" },
+        "H3": { "aspect_revealed": "Trine (120°), Sextile (60°)", "theme": "Harmony, talent, creative flow" },
+        "H4": { "aspect_revealed": "Square (90°), Opposition, Semisquare (45°), Sesquisquare (135°)", "theme": "Challenge, structure, effort" },
+        "H5": { "aspect_revealed": "Quintile (72°), Biquintile (144°)", "theme": "Creative talent, genius, unique gifts" },
+        "H7": { "aspect_revealed": "Septile (51°26′), Biseptile (102°51′), Triseptile (154°17′)", "theme": "Fate, karmic compulsion, obsession, transcendence" },
+        "H8": { "aspect_revealed": "Semisquare (45°), Sesquisquare (135°)", "theme": "Tension, intensity, transformation through friction" },
+        "H9": { "aspect_revealed": "Novile (40°), Binovile (80°), Quadranovile (160°)", "theme": "Spiritual attainment, blessings, completion" },
+        "H10": { "aspect_revealed": "Decile (36°), Tredecile (108°)", "theme": "Achievement, fulfillment, practical mastery" },
+        "H11": { "aspect_revealed": "Undecile series (32°44′)", "theme": "Mysticism, unusual inspiration" },
+        "H12": { "aspect_revealed": "Semisextile (30°), Quincunx (150°)", "theme": "Service, adjustment, karmic obligation" }
+      },
+      "delineation_steps": ["... see full JSON in original source ..."],
+      "orbs": { "conjunctions": "1°00′–2°00′ maximum" },
+      "weighting": "Tier 4 specialized depth layer"
+    },
+    "draconic_chart": {
+      "id": "draconic_chart",
+      "name": "Draconic Chart",
+      "tradition": "western_esoteric",
+      "source_label": "[CONVENTION – SRC_DRAC]",
+      "calculation": {
+        "formula": "Draconic_longitude = (Natal_longitude − True_North_Node_longitude + 360) mod 360",
+        "zero_point": "The natal True North Node = 0° Aries in the draconic chart"
+      },
+      "core_principles": [
+        "Reveals the soul's pre-incarnation blueprint and karmic purpose",
+        "Draconic Sun = soul's core essence and purpose",
+        "Draconic Moon = soul's emotional home and deepest security",
+        "Draconic Ascendant = soul's instinctive incarnational orientation"
+      ],
+      "delineation_steps": ["... see full JSON ..."],
+      "orbs": { "draconic_to_natal_conjunctions": "1°00′–2°00′" },
+      "weighting": "Tier 4 depth layer for soul‑purpose and karma"
+    },
+    "antiscia_chart": {
+      "id": "antiscia_chart",
+      "name": "Antiscia and Contra‑Antiscia",
+      "tradition": "hellenistic_renaissance",
+      "source_label": "[CONVENTION – SRC_ANT]",
+      "calculation": {
+        "antiscia_formula": "Antiscia = (180° − Natal_longitude) mod 360",
+        "contra_antiscia_formula": "Contra-Antiscia = (Antiscia + 180°) mod 360",
+        "example": "Sun at 20° Gemini → antiscia = 10° Cancer; contra‑antiscia = 10° Capricorn"
+      },
+      "interpretation_principles": [
+        "A planet conjunct another's antiscia = hidden conjunction",
+        "A planet conjunct another's contra‑antiscia = hidden opposition",
+        "Antiscia contacts act as powerful hidden connections"
+      ],
+      "delineation_steps": ["... see full JSON ..."],
+      "orbs": { "antiscia_conjunctions": "1°00′ maximum" },
+      "weighting": "Tier 4 supplementary depth layer"
+    },
+    "natal_overview": {
+      "id": "natal_chart",
+      "name": "Natal Chart (Predictive Foundation)",
+      "tradition": "universal",
+      "source": "SRC_PRED",
+      "description_verbatim": "Think of your birth chart as a seed containing all your potential, while predictive techniques show how that seed grows and unfolds over time.",
+      "role": "Fixed foundation – all predictive layers are measured from or applied to this baseline",
+      "key_points": [
+        "Ascendant (chart ruler + rising sign)", "Midheaven and IC", "Sun, Moon", "Mercury, Venus, Mars",
+        "Jupiter, Saturn", "Uranus, Neptune, Pluto", "North Node, South Node", "Chiron",
+        "Part of Fortune", "Vertex", "All house cusps"
+      ],
+      "delineation_priority": "Always interpret natal chart before applying any predictive technique."
+    }
+  },
+  "harmonic_aspects": "<see previous expanded content: 5th,7th,9th,11th,15th,24th,32nd harmonic series, traditional minor aspects>",
+  "microastrology_2n_harmonics": "<see previous expanded content: Cemal Cicek's rules, increment table>",
+  "harmonic_soul_purpose": "<see previous expanded content: prime harmonic meanings 1‑31>",
+  "chiron_in_aries_healing": "<see previous expanded content: core wound, healing gift, shadow expressions>",
+  "spherical_geometry": "<see previous expanded content: PhD‑level formulas>",
+  "advanced_techniques": {
+    "harmonic_analysis": "<see previous expanded content: 'Aspects on Steroids'>"
+  },
+  "jimmy_natal_harmonics": "<see previous expanded content: all harmonic triangles>",
+  "global_foundation": {
+    "core_principle": {
+      "source": "SRC_PRED",
+      "verbatim": "The cosmos is in constant motion, and these movements create meaningful dialogues with your natal chart. Think of your birth chart as a seed containing all your potential, while predictive techniques show how that seed grows and unfolds over time.",
+      "extracted_rule": "The natal chart is the fixed seed; predictive techniques map its unfolding over time."
+    },
+    "multi_technique_principle": {
+      "verbatim": "The most effective astrologers don't rely on a single method but instead weave together multiple predictive techniques... This layered approach provides depth and nuance.",
+      "extracted_rule": "Always layer multiple techniques. Seek convergence across methods for highest confidence."
+    },
+    "testimony_principle": {
+      "verbatim": "The convergence of multiple indicators creates what astrologers call 'testimonies' — multiple witnesses to the same astrological truth.",
+      "minimum_testimonies_for_confidence": 3,
+      "example_verbatim": "Transiting Uranus conjunct Venus + 7th house profection + progressed Venus sign change + solar return Venus prominent = major relationship development"
+    },
+    "free_will_and_ethics": {
+      "verbatim": "Astrology reveals potentials and probabilities, not certainties. Free will, consciousness, and unexpected variables always play roles.",
+      "ethical_limits_verbatim": "Ethical astrologers acknowledge their limitations."
+    },
+    "internal_vs_external_distinction": {
+      "secondary_progressions": "internal psychological and spiritual development",
+      "tertiary_progressions": "subconscious emotional patterns",
+      "solar_arc_directions": "internal timing of soul's evolution / definitive turning points",
+      "transits": "external triggers and opportunities"
+    },
+    "skillful_forecasting_framework": {
+      "four_pillars": ["Preparation", "Timing", "Consciousness", "Choice"]
+    }
+  },
+  "techniques": {
+    "transits": { "... full content from provided JSON – see source for all details ..." },
+    "secondary_progressions": { "... full content ..." },
+    "tertiary_progressions": { "... full content ..." },
+    "solar_arc_directions": { "... full content ..." },
+    "solar_return": { "... full content ..." },
+    "lunar_return": { "... full content ..." },
+    "eclipses": { "... full content ..." },
+    "profections": { "... full content ..." },
+    "planetary_returns": { "... full content ..." },
+    "vimshottari_dasha": { "... full content ..." },
+    "chara_dasha": { "... full content ..." },
+    "yogini_dasha": { "... full content ..." },
+    "ashtottari_dasha": { "... full content ..." },
+    "vertex_in_synastry": { "... full content from provided JSON (Curiosity Has Its Perks Tumblr) ..." },
+    "lot_of_fortune": { "... full content from provided JSON (Astrology by Sita Tumblr) ..." },
+    "venus_in_houses": { "... full content from provided JSON (ItsAstrologyWorld Tumblr) ..." }
+  },
+  "weighting_framework": { "... full content from provided JSON – technique tiers, aspect weights, planet weights, orb proximity, angularity, retrograde ..." },
+  "synthesis_framework": { "... full content from provided JSON – functional role map, testimony convergence protocol, layer reading sequence, convergence types, significant event conditions ..." },
+  "reporting_framework": { "... full content from provided JSON – report structure, client application steps, output confidence matrix, ethics ..." }
+}

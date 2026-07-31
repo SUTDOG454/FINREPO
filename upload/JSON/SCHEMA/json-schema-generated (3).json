@@ -1,0 +1,167 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"metadata": {
+			"type": "object",
+			"properties": {
+				"complete_parsing": {
+					"type": "boolean"
+				},
+				"extraction_date": {
+					"type": "string"
+				},
+				"sources": {
+					"type": "array",
+					"items": {
+						"oneOf": [ { "type": "string" } ]
+					}
+				},
+				"total_threads": {
+					"type": "integer"
+				}
+			}
+		},
+		"source": {
+			"type": "object",
+			"properties": {
+				"board": {
+					"type": "string"
+				},
+				"board_url": {
+					"type": "string"
+				},
+				"notes": {
+					"type": "string"
+				},
+				"site_name": {
+					"type": "string"
+				}
+			}
+		},
+		"threads": {
+			"type": "array",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"properties": {
+							"last_post_date": {
+								"type": "string"
+							},
+							"posts": {
+								"type": "array",
+								"items": {
+									"oneOf": [
+										{
+											"type": "object",
+											"properties": {
+												"asteroids": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "object",
+																"properties": {
+																	"name": {
+																		"type": "string"
+																	},
+																	"number": {
+																		"type": [ "string", "null" ]
+																	}
+																}
+															}
+														]
+													}
+												},
+												"author": {
+													"type": "string"
+												},
+												"chart_context": {
+													"type": "object",
+													"properties": {
+														"aspect": {
+															"type": "string"
+														},
+														"type": {
+															"type": "string"
+														}
+													}
+												},
+												"configurations": {
+													"type": "array",
+													"items": {
+														"oneOf": [ { "type": "string" } ]
+													}
+												},
+												"interpretation_units": {
+													"type": "array",
+													"items": {
+														"oneOf": [
+															{
+																"type": "object",
+																"properties": {
+																	"scope": {
+																		"type": "string"
+																	},
+																	"source_post_ids": {
+																		"type": "array",
+																		"items": {
+																			"oneOf": [
+																				{
+																					"type": "string"
+																				}
+																			]
+																		}
+																	},
+																	"text": {
+																		"type": "string"
+																	},
+																	"topic": {
+																		"type": "string"
+																	}
+																}
+															}
+														]
+													}
+												},
+												"post_id": {
+													"type": "string"
+												},
+												"post_url": {
+													"type": "string"
+												},
+												"raw_text": {
+													"type": "string"
+												},
+												"timestamp": {
+													"type": "string"
+												},
+												"scope": {
+													"type": "string"
+												},
+												"topic": {
+													"type": "string"
+												}
+											}
+										}
+									]
+								}
+							},
+							"thread_id": {
+								"type": "string"
+							},
+							"title": {
+								"type": "string"
+							},
+							"url": {
+								"type": "string"
+							}
+						}
+					}
+				]
+			}
+		}
+	}
+}

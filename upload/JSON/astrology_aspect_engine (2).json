@@ -1,0 +1,677 @@
+{
+  "astrology_aspect_engine": {
+    "metadata": {
+      "version": "2.0",
+      "description": "Complete aspect interpretation system for natal and predictive astrology. Includes planet-to-planet templates, aspect dynamics, and timing systems.",
+      "author": "James' Astrology System",
+      "last_updated": "2024-11-19",
+      "systems_included": ["natal_aspects", "predictive_aspects", "asteroid_integration"]
+    },
+
+    "aspect_fundamentals": {
+      "planet_archetypes": {
+        "Sun": {
+          "core_meaning": "Identity, ego, vitality, purpose, father, consciousness",
+          "aspect_role": "The initiating force, 'who I am', core self-expression",
+          "shadow": "Arrogance, ego-centrism, need for constant validation",
+          "gift": "Vitality, leadership, authenticity, life force"
+        },
+        "Moon": {
+          "core_meaning": "Emotions, instincts, needs, mother, unconscious, memory",
+          "aspect_role": "The responsive force, 'how I feel', emotional processing",
+          "shadow": "Moodiness, dependency, emotional manipulation",
+          "gift": "Nurturing, intuition, empathy, adaptability"
+        },
+        "Mercury": {
+          "core_meaning": "Mind, communication, perception, learning, siblings",
+          "aspect_role": "The processing force, 'how I think', information flow",
+          "shadow": "Anxiety, over-analysis, gossip, mental restlessness",
+          "gift": "Intelligence, wit, adaptability, learning capacity"
+        },
+        "Venus": {
+          "core_meaning": "Love, values, beauty, harmony, attraction, pleasure",
+          "aspect_role": "The attracting force, 'what I value', relational harmony",
+          "shadow": "Vanity, indulgence, people-pleasing, laziness",
+          "gift": "Charm, artistic talent, diplomacy, relationship skills"
+        },
+        "Mars": {
+          "core_meaning": "Action, desire, aggression, sex drive, courage, initiative",
+          "aspect_role": "The activating force, 'what I want', motivational energy",
+          "shadow": "Anger, impulsiveness, aggression, selfishness",
+          "gift": "Courage, initiative, sexual energy, assertiveness"
+        },
+        "Jupiter": {
+          "core_meaning": "Expansion, growth, luck, philosophy, higher learning",
+          "aspect_role": "The expanding force, 'where I grow', opportunity creator",
+          "shadow": "Excess, over-optimism, exaggeration, irresponsibility",
+          "gift": "Optimism, wisdom, generosity, spiritual growth"
+        },
+        "Saturn": {
+          "core_meaning": "Limits, discipline, fear, structure, time, responsibility",
+          "aspect_role": "The restricting force, 'where I'm tested', reality principle",
+          "shadow": "Pessimism, control, inhibition, coldness",
+          "gift": "Discipline, maturity, responsibility, mastery"
+        },
+        "Uranus": {
+          "core_meaning": "Innovation, rebellion, awakening, freedom, sudden change",
+          "aspect_role": "The revolutionizing force, 'where I break free', awakening agent",
+          "shadow": "Eccentricity, rebellion without cause, unpredictability",
+          "gift": "Originality, independence, innovation, liberation"
+        },
+        "Neptune": {
+          "core_meaning": "Dreams, illusion, spirituality, compassion, dissolution",
+          "aspect_role": "The dissolving force, 'where I transcend', mystical connector",
+          "shadow": "Escapism, deception, confusion, victim mentality",
+          "gift": "Imagination, compassion, spiritual connection, artistic inspiration"
+        },
+        "Pluto": {
+          "core_meaning": "Transformation, power, death/rebirth, obsession, depth",
+          "aspect_role": "The transforming force, 'where I'm reborn', power dynamics",
+          "shadow": "Control, manipulation, obsession, destructiveness",
+          "gift": "Regeneration, depth perception, psychological insight, empowerment"
+        }
+      },
+
+      "aspect_dynamics": {
+        "Conjunction": {
+          "orb": 8,
+          "energy": "Fusion, amplification, identity merging",
+          "positive": "Intensity, focus, powerful expression",
+          "challenge": "Lack of perspective, overshadowing",
+          "formula": "[Planet A] and [Planet B] merge their energies"
+        },
+        "Opposition": {
+          "orb": 8,
+          "energy": "Polarity, mirroring, relationship tension",
+          "positive": "Balance, awareness through others, dynamic tension",
+          "challenge": "Projection, conflict, seesaw effect",
+          "formula": "[Planet A] sees its reflection in [Planet B]"
+        },
+        "Square": {
+          "orb": 8,
+          "energy": "Conflict, pressure, breakthrough potential",
+          "positive": "Motivation, growth through challenge, building character",
+          "challenge": "Frustration, internal conflict, repeated patterns",
+          "formula": "[Planet A] challenges [Planet B] to evolve"
+        },
+        "Trine": {
+          "orb": 8,
+          "energy": "Harmony, talent, ease of expression",
+          "positive": "Natural ability, flow, supportive energy",
+          "challenge": "Laziness, taking for granted, untapped potential",
+          "formula": "[Planet A] flows easily with [Planet B]"
+        },
+        "Sextile": {
+          "orb": 5,
+          "energy": "Opportunity, cooperation, creative potential",
+          "positive": "Productive relationships, skill development, beneficial connections",
+          "challenge": "Requires activation, missed opportunities",
+          "formula": "[Planet A] finds opportunity through [Planet B]"
+        },
+        "Quincunx": {
+          "orb": 2,
+          "energy": "Misalignment, adjustment, healing tension",
+          "positive": "Adaptability, fine-tuning, integration of disparate parts",
+          "challenge": "Annoyance, perpetual adjustment, feeling 'off'",
+          "formula": "[Planet A] must adjust to work with [Planet B]"
+        },
+        "Semi-Sextile": {
+          "orb": 2,
+          "energy": "Subtle connection, minor opportunity",
+          "positive": "Small helpful connections, gentle support",
+          "challenge": "Too subtle to notice, minor irritation",
+          "formula": "[Planet A] whispers to [Planet B]"
+        },
+        "Semi-Square": {
+          "orb": 2,
+          "energy": "Minor irritation, small challenges",
+          "positive": "Minor motivation, small adjustments",
+          "challenge": "Petty annoyances, low-grade frustration",
+          "formula": "[Planet A] mildly irritates [Planet B]"
+        },
+        "Sesquiquadrate": {
+          "orb": 2,
+          "energy": "Constant minor tension, repetitive friction",
+          "positive": "Persistent motivation, ongoing adjustment",
+          "challenge": "Nagging issues, perpetual minor conflict",
+          "formula": "[Planet A] repeatedly rubs against [Planet B]"
+        },
+        "Quintile": {
+          "orb": 1.5,
+          "energy": "Creativity, talent, innovation",
+          "positive": "Unique skills, creative expression, special talent",
+          "challenge": "Specialized to point of isolation",
+          "formula": "[Planet A] expresses creatively through [Planet B]"
+        },
+        "Bi-Quintile": {
+          "orb": 1.5,
+          "energy": "Creative tension, inspired problem-solving",
+          "positive": "Innovative solutions, artistic breakthroughs",
+          "challenge": "Unconventional to point of impracticality",
+          "formula": "[Planet A] finds creative solutions through tension with [Planet B]"
+        }
+      }
+    },
+
+    "natal_aspect_templates": {
+      "interpretation_formula": "[Planet A] + [Planet B] + [Aspect] = Story",
+      "template_structure": {
+        "core_meaning": "What does this combination fundamentally mean?",
+        "manifestation": "How does it show up in life/behavior?",
+        "positive_expression": "The evolved, conscious use of this energy",
+        "challenging_expression": "The unconscious, problematic expression",
+        "relationship_dynamic": "How it plays out between people (for synastry)",
+        "growth_path": "How to work with this aspect consciously",
+        "house_integration": "How house placement modifies expression"
+      },
+
+      "planet_pair_archetypes": {
+        "Sun-Moon": {
+          "theme": "Identity meets Emotions",
+          "core_dynamic": "Conscious will vs. unconscious needs",
+          "life_area": "Self-integration, emotional authenticity",
+          "parental_archetype": "Father-Mother dynamic within"
+        },
+        "Sun-Mercury": {
+          "theme": "Identity meets Mind",
+          "core_dynamic": "Will vs. intellect, self-expression vs. communication",
+          "life_area": "Self-expression, learning style, communication",
+          "note": "Mercury is never more than 28° from Sun"
+        },
+        "Sun-Venus": {
+          "theme": "Identity meets Values",
+          "core_dynamic": "Self vs. relationships, creativity vs. harmony",
+          "life_area": "Love nature, artistic expression, social self"
+        },
+        "Sun-Mars": {
+          "theme": "Identity meets Drive",
+          "core_dynamic": "Will vs. action, purpose vs. desire",
+          "life_area": "Initiative, courage, sexual expression"
+        },
+        "Sun-Jupiter": {
+          "theme": "Identity meets Expansion",
+          "core_dynamic": "Self vs. growth, purpose vs. meaning",
+          "life_area": "Philosophy, optimism, life purpose"
+        },
+        "Sun-Saturn": {
+          "theme": "Identity meets Limitation",
+          "core_dynamic": "Will vs. duty, freedom vs. responsibility",
+          "life_area": "Self-discipline, career, maturity"
+        },
+        "Sun-Uranus": {
+          "theme": "Identity meets Innovation",
+          "core_dynamic": "Self vs. freedom, tradition vs. individuality",
+          "life_area": "Originality, rebellion, awakening"
+        },
+        "Sun-Neptune": {
+          "theme": "Identity meets Transcendence",
+          "core_dynamic": "Self vs. soul, reality vs. dreams",
+          "life_area": "Spirituality, creativity, idealism"
+        },
+        "Sun-Pluto": {
+          "theme": "Identity meets Transformation",
+          "core_dynamic": "Self vs. power, creation vs. destruction",
+          "life_area": "Personal power, regeneration, obsession"
+        },
+        "Moon-Mercury": {
+          "theme": "Emotions meet Mind",
+          "core_dynamic": "Feelings vs. thoughts, intuition vs. logic",
+          "life_area": "Emotional intelligence, memory, communication style"
+        },
+        "Moon-Venus": {
+          "theme": "Emotions meet Love",
+          "core_dynamic": "Needs vs. values, security vs. harmony",
+          "life_area": "Relationship needs, affection style, emotional values"
+        },
+        "Moon-Mars": {
+          "theme": "Emotions meet Action",
+          "core_dynamic": "Feelings vs. desires, reactivity vs. initiative",
+          "life_area": "Emotional assertiveness, sexual emotions, anger expression"
+        },
+        "Moon-Jupiter": {
+          "theme": "Emotions meet Expansion",
+          "core_dynamic": "Security vs. growth, comfort vs. adventure",
+          "life_area": "Emotional optimism, nurturing philosophy"
+        },
+        "Moon-Saturn": {
+          "theme": "Emotions meet Restriction",
+          "core_dynamic": "Needs vs. duty, vulnerability vs. protection",
+          "life_area": "Emotional maturity, family responsibility"
+        },
+        "Moon-Uranus": {
+          "theme": "Emotions meets Freedom",
+          "core_dynamic": "Security vs. independence, tradition vs. innovation",
+          "life_area": "Emotional independence, intuitive breakthroughs"
+        },
+        "Moon-Neptune": {
+          "theme": "Emotions meet Dreams",
+          "core_dynamic": "Feelings vs. illusions, reality vs. fantasy",
+          "life_area": "Psychic sensitivity, emotional idealism"
+        },
+        "Moon-Pluto": {
+          "theme": "Emotions meet Depth",
+          "core_dynamic": "Security vs. transformation, surface vs. depth",
+          "life_area": "Emotional intensity, psychological depth, family patterns"
+        },
+        "Mercury-Venus": {
+          "theme": "Mind meets Values",
+          "core_dynamic": "Thoughts vs. tastes, communication vs. harmony",
+          "life_area": "Social communication, artistic expression"
+        },
+        "Mercury-Mars": {
+          "theme": "Mind meets Action",
+          "core_dynamic": "Thoughts vs. impulses, communication vs. assertion",
+          "life_area": "Mental initiative, debating skill, quick thinking"
+        },
+        "Mercury-Jupiter": {
+          "theme": "Mind meets Wisdom",
+          "core_dynamic": "Thoughts vs. beliefs, details vs. big picture",
+          "life_area": "Learning ability, teaching talent, broad-mindedness"
+        },
+        "Mercury-Saturn": {
+          "theme": "Mind meets Discipline",
+          "core_dynamic": "Thoughts vs. structure, flexibility vs. focus",
+          "life_area": "Concentration, serious thinking, practical communication"
+        },
+        "Mercury-Uranus": {
+          "theme": "Mind meets Innovation",
+          "core_dynamic": "Thoughts vs. insights, tradition vs. originality",
+          "life_area": "Inventive thinking, sudden insights, scientific mind"
+        },
+        "Mercury-Neptune": {
+          "theme": "Mind meets Inspiration",
+          "core_dynamic": "Logic vs. intuition, facts vs. dreams",
+          "life_area": "Creative imagination, psychic ability, poetic expression"
+        },
+        "Mercury-Pluto": {
+          "theme": "Mind meets Depth",
+          "core_dynamic": "Thoughts vs. truths, surface vs. investigation",
+          "life_area": "Research ability, psychological insight, penetrating mind"
+        },
+        "Venus-Mars": {
+          "theme": "Love meets Desire",
+          "core_dynamic": "Attraction vs. action, harmony vs. passion",
+          "life_area": "Sexual attraction, relationship initiative, artistic passion"
+        },
+        "Venus-Jupiter": {
+          "theme": "Love meets Expansion",
+          "core_dynamic": "Values vs. growth, pleasure vs. excess",
+          "life_area": "Social grace, artistic success, romantic optimism"
+        },
+        "Venus-Saturn": {
+          "theme": "Love meets Restriction",
+          "core_dynamic": "Desire vs. duty, pleasure vs. responsibility",
+          "life_area": "Serious relationships, artistic discipline, delayed gratification"
+        },
+        "Venus-Uranus": {
+          "theme": "Love meets Freedom",
+          "core_dynamic": "Attachment vs. independence, tradition vs. experimentation",
+          "life_area": "Unconventional relationships, sudden attractions, artistic innovation"
+        },
+        "Venus-Neptune": {
+          "theme": "Love meets Dreams",
+          "core_dynamic": "Reality vs. ideal, earthly vs. divine love",
+          "life_area": "Romantic idealism, artistic inspiration, spiritual love"
+        },
+        "Venus-Pluto": {
+          "theme": "Love meets Transformation",
+          "core_dynamic": "Harmony vs. intensity, attraction vs. obsession",
+          "life_area": "Passionate relationships, artistic depth, transformative beauty"
+        },
+        "Mars-Jupiter": {
+          "theme": "Action meets Expansion",
+          "core_dynamic": "Drive vs. growth, assertion vs. opportunity",
+          "life_area": "Adventurous spirit, competitive success, excessive energy"
+        },
+        "Mars-Saturn": {
+          "theme": "Action meets Restriction",
+          "core_dynamic": "Desire vs. discipline, impulse vs. control",
+          "life_area": "Strategic action, endurance, frustration/ambition"
+        },
+        "Mars-Uranus": {
+          "theme": "Action meets Innovation",
+          "core_dynamic": "Will vs. freedom, tradition vs. revolution",
+          "life_area": "Sudden action, mechanical ability, rebellious energy"
+        },
+        "Mars-Neptune": {
+          "theme": "Action meets Dreams",
+          "core_dynamic": "Will vs. illusion, assertion vs. confusion",
+          "life_area": "Creative action, spiritual warrior, deceptive energy"
+        },
+        "Mars-Pluto": {
+          "theme": "Action meets Transformation",
+          "core_dynamic": "Will vs. power, creation vs. destruction",
+          "life_area": "Intense drive, sexual power, transformative action"
+        },
+        "Jupiter-Saturn": {
+          "theme": "Expansion meets Restriction",
+          "core_dynamic": "Growth vs. limits, optimism vs. realism",
+          "life_area": "Life structure, career building, philosophical foundations"
+        },
+        "Jupiter-Uranus": {
+          "theme": "Expansion meets Innovation",
+          "core_dynamic": "Growth vs. freedom, tradition vs. revolution",
+          "life_area": "Sudden opportunities, scientific discovery, philosophical breakthroughs"
+        },
+        "Jupiter-Neptune": {
+          "theme": "Expansion meets Dreams",
+          "core_dynamic": "Faith vs. mysticism, growth vs. dissolution",
+          "life_area": "Spiritual growth, artistic vision, charitable work"
+        },
+        "Jupiter-Pluto": {
+          "theme": "Expansion meets Power",
+          "core_dynamic": "Growth vs. transformation, opportunity vs. intensity",
+          "life_area": "Political power, financial transformation, philosophical depth"
+        },
+        "Saturn-Uranus": {
+          "theme": "Restriction meets Freedom",
+          "core_dynamic": "Structure vs. change, tradition vs. innovation",
+          "life_area": "Revolution within structure, breaking old patterns"
+        },
+        "Saturn-Neptune": {
+          "theme": "Restriction meets Dreams",
+          "core_dynamic": "Reality vs. illusion, discipline vs. transcendence",
+          "life_area": "Spiritual discipline, artistic structure, practical idealism"
+        },
+        "Saturn-Pluto": {
+          "theme": "Restriction meets Transformation",
+          "core_dynamic": "Structure vs. power, control vs. destruction",
+          "life_area": "Power structures, karmic lessons, deep transformation"
+        },
+        "Uranus-Neptune": {
+          "theme": "Innovation meets Dreams",
+          "core_dynamic": "Revolution vs. vision, technology vs. spirituality",
+          "life_area": "Collective dreams, scientific spirituality, futuristic vision"
+        },
+        "Uranus-Pluto": {
+          "theme": "Innovation meets Power",
+          "core_dynamic": "Revolution vs. transformation, freedom vs. depth",
+          "life_area": "Social transformation, technological power, radical change"
+        },
+        "Neptune-Pluto": {
+          "theme": "Dreams meets Transformation",
+          "core_dynamic": "Vision vs. power, spirituality vs. depth",
+          "life_area": "Spiritual transformation, collective unconscious, artistic depth"
+        }
+      }
+    },
+
+    "predictive_systems": {
+      "transits": {
+        "description": "Current planetary positions aspecting natal chart",
+        "interpretation_formula": "Transiting Planet [Aspect] Natal Planet = External Trigger + Internal Response",
+        "time_scale": "Hours to years (depending on planet speed)",
+        "focus": "External events, timing, life changes",
+        
+        "transiting_planet_roles": {
+          "Sun": "Vitality focus, identity themes, recognition",
+          "Moon": "Emotional cycles, monthly rhythms, domestic matters",
+          "Mercury": "Communication, thinking patterns, short trips",
+          "Venus": "Relationship, money, pleasure cycles",
+          "Mars": "Action, conflict, sexual energy cycles",
+          "Jupiter": "Opportunity, expansion, luck cycles",
+          "Saturn": "Tests, responsibilities, maturity cycles",
+          "Uranus": "Sudden changes, breakthroughs, awakening",
+          "Neptune": "Dreams, confusion, spiritual openings",
+          "Pluto": "Transformation, power struggles, rebirth"
+        },
+        
+        "transit_templates": {
+          "transit_description": "Transit [Planet] [Aspect] Natal [Planet]",
+          "sections": {
+            "overall_theme": "Core meaning of this transit",
+            "external_events": "Possible manifest events",
+            "internal_experience": "Psychological/emotional impact",
+            "house_activation": "Which life area is highlighted (natal house of natal planet + transit house)",
+            "duration": "How long effects are felt",
+            "action_required": "What to do during this transit",
+            "potential_outcome": "Possible results if worked with consciously"
+          }
+        },
+        
+        "major_transit_examples": {
+          "Saturn_return": {
+            "description": "Transiting Saturn conjunct natal Saturn",
+            "age": "28-30, 58-60, 88-90 years",
+            "theme": "Life restructuring, maturity test, responsibility claiming",
+            "process": "Deconstruction of immature structures, building adult life",
+            "duration": "2-3 years (including approach and integration)",
+            "outcome": "Greater maturity, clarified life direction, earned authority"
+          },
+          "Uranus_opposition": {
+            "description": "Transiting Uranus opposite natal Uranus",
+            "age": "38-42 years",
+            "theme": "Midlife awakening, freedom crisis, identity revolution",
+            "process": "Breaking free from constraints, seeking authentic self",
+            "duration": "1-2 years",
+            "outcome": "Liberation from false self, authentic expression"
+          },
+          "Chiron_return": {
+            "description": "Transiting Chiron conjunct natal Chiron",
+            "age": "49-51 years",
+            "theme": "Wound integration, healing mastery, teaching from pain",
+            "process": "Revisiting core wounds with wisdom of age",
+            "duration": "1-2 years",
+            "outcome": "Becoming a wounded healer, finding meaning in suffering"
+          }
+        }
+      },
+      
+      "progressions": {
+        "description": "Symbolic movement of planets (1 day = 1 year)",
+        "interpretation_formula": "Progressed Planet [Aspect] Natal Planet = Internal Evolution + Life Theme",
+        "time_scale": "Years to decades",
+        "focus": "Psychological development, inner growth, life themes",
+        
+        "key_progressions": {
+          "progressed_moon": {
+            "cycle": "2.5 years per sign",
+            "meaning": "Emotional development cycles, changing needs",
+            "sign_change": "Major emotional shift, new emotional focus"
+          },
+          "progressed_sun": {
+            "cycle": "30 years per sign",
+            "meaning": "Identity evolution, life purpose development",
+            "sign_change": "Major life chapter, new self-expression"
+          },
+          "progressed_ascendant": {
+            "cycle": "30 years per sign",
+            "meaning": "Changing personality expression, how world sees you",
+            "sign_change": "New persona, different approach to life"
+          },
+          "progressed_mercury": {
+            "cycle": "Varies, approximately 30 years per sign",
+            "meaning": "Mental development, communication style evolution",
+            "sign_change": "New thinking patterns, different learning style"
+          },
+          "progressed_venus": {
+            "cycle": "Approximately 30 years per sign",
+            "meaning": "Relationship values evolution, artistic development",
+            "sign_change": "New approach to love, different artistic expression"
+          },
+          "progressed_mars": {
+            "cycle": "Approximately 30 years per sign",
+            "meaning": "Drive evolution, assertiveness development",
+            "sign_change": "New way of taking action, different sexual energy"
+          }
+        },
+        
+        "progression_templates": {
+          "progression_description": "Progressed [Planet] [Aspect] Natal [Planet]",
+          "sections": {
+            "inner_theme": "Psychological/spiritual development theme",
+            "life_manifestation": "How this shows in outer life",
+            "time_period": "Approximate duration of influence",
+            "developmental_task": "What needs to be learned or integrated",
+            "potential_growth": "Possible evolution if embraced"
+          }
+        },
+        
+        "significant_progression_cycles": {
+          "first_saturn_square": {
+            "age": "7 years",
+            "progressed_aspect": "Progressed Saturn square natal Saturn",
+            "theme": "Early discipline, school structure, learning rules"
+          },
+          "progressed_moon_return": {
+            "age": "27-30 years",
+            "description": "Progressed Moon returns to natal Moon position",
+            "theme": "Emotional maturity, adult emotional patterns established"
+          },
+          "progressed_sun_semi_square": {
+            "age": "15 years",
+            "description": "Progressed Sun semi-square natal Sun",
+            "theme": "Identity crisis, adolescent awakening"
+          }
+        }
+      },
+      
+      "solar_arcs": {
+        "description": "All planets moved forward by same arc as Sun's progression",
+        "calculation": "1 degree = 1 year of life",
+        "interpretation_formula": "Solar Arc Planet [Aspect] Natal Planet = Destiny Activation + Life Event",
+        "time_scale": "Years (specific timing)",
+        "focus": "Major life events, turning points, destiny markers",
+        
+        "solar_arc_templates": {
+          "arc_description": "Solar Arc [Planet] [Aspect] Natal [Planet]",
+          "sections": {
+            "event_theme": "Type of life event likely",
+            "timing": "Specific year(s) of activation",
+            "destiny_quality": "Fated or destined feeling",
+            "free_will_element": "How choice influences manifestation",
+            "integration_period": "How long to integrate the change"
+          }
+        },
+        
+        "major_solar_arc_aspects": {
+          "sa_mc_conjunct_sun": {
+            "theme": "Career breakthrough, public recognition",
+            "timing": "When MC advances to conjunct natal Sun",
+            "example": "Solar Arc MC conjunct natal Sun at 32 = career peak at 32"
+          },
+          "sa_ascendant_conjunct_venus": {
+            "theme": "Relationship beginning, marriage, artistic success",
+            "timing": "When Ascendant advances to conjunct natal Venus",
+            "example": "Solar Arc Ascendant conjunct natal Venus at 28 = marriage at 28"
+          },
+          "sa_moon_conjunct_descendant": {
+            "theme": "Significant partnership, emotional union",
+            "timing": "When Moon advances to conjunct natal Descendant",
+            "example": "Solar Arc Moon conjunct Descendant at 35 = significant relationship at 35"
+          },
+          "sa_saturn_conjunct_ic": {
+            "theme": "Family responsibility, home changes, roots deepening",
+            "timing": "When Saturn advances to conjunct natal IC",
+            "example": "Solar Arc Saturn conjunct IC at 42 = buying home or caring for parents at 42"
+          }
+        },
+        
+        "solar_arc_progressions_comparison": {
+          "solar_arcs": {
+            "focus": "External events, destiny, major life changes",
+            "timing": "Exact (1° = 1 year)",
+            "feeling": "Fated, inevitable, turning points",
+            "best_for": "Predicting specific years for major events"
+          },
+          "progressions": {
+            "focus": "Internal growth, psychological development",
+            "timing": "Symbolic (1 day = 1 year)",
+            "feeling": "Evolutionary, developmental, gradual",
+            "best_for": "Understanding life themes and personal growth"
+          },
+          "transits": {
+            "focus": "Current influences, timing, immediate cycles",
+            "timing": "Actual planetary movement",
+            "feeling": "Cyclical, temporary, weather-like",
+            "best_for": "Daily/monthly planning, current opportunities"
+          }
+        }
+      },
+      
+      "predictive_integration": {
+        "three_layer_system": {
+          "layer_1": {
+            "name": "Solar Arcs",
+            "purpose": "Major life events, destiny markers",
+            "timeframe": "Specific years",
+            "question": "WHAT major event happens WHEN?"
+          },
+          "layer_2": {
+            "name": "Progressions",
+            "purpose": "Psychological readiness, inner development",
+            "timeframe": "Multi-year themes",
+            "question": "HOW am I growing internally to meet this event?"
+          },
+          "layer_3": {
+            "name": "Transits",
+            "purpose": "Timing, opportunities, immediate influences",
+            "timeframe": "Days to months",
+            "question": "WHAT opportunities/challenges appear NOW to facilitate this?"
+          }
+        },
+        
+        "event_prediction_formula": "Solar Arc sets the stage + Progressions prepare the person + Transits provide the trigger",
+        
+        "example_integration": {
+          "scenario": "Career change at age 38",
+          "solar_arc": "SA MC conjunct natal Uranus (sudden career change)",
+          "progressions": "Progressed Sun entering new sign (new identity chapter)",
+          "transits": "Transiting Jupiter trine natal MC (opportunity for advancement)",
+          "interpretation": "Destined career shift (SA) as person enters new identity phase (progressions) with lucky opportunity (transit)"
+        }
+      }
+    },
+    
+    "aspect_interpretation_generator": {
+      "input_parameters": ["planet_a", "planet_b", "aspect", "house_a", "house_b", "orb"],
+      "output_structure": {
+        "core_meaning": "Fundamental energy combination",
+        "psychological_expression": "How it manifests internally",
+        "behavioral_expression": "How it shows in actions",
+        "relationship_dynamic": "How it plays with others (synastry)",
+        "growth_challenge": "What needs to be integrated",
+        "evolutionary_gift": "Potential if worked consciously",
+        "house_modification": "How house placement modifies expression",
+        "aspect_nuance": "How exact orb modifies intensity"
+      },
+      
+      "example_generation": {
+        "input": {
+          "planet_a": "Sun",
+          "planet_b": "Saturn",
+          "aspect": "Square",
+          "house_a": 10,
+          "house_b": 7,
+          "orb": 3.5
+        },
+        "output": {
+          "core_meaning": "Identity tension with responsibility, will versus duty",
+          "psychological_expression": "Inner conflict between personal ambitions and responsibilities to others, self-doubt mixed with determination",
+          "behavioral_expression": "Hard-working but prone to frustration, takes on too much responsibility then feels restricted",
+          "relationship_dynamic": "Seeks authority figures or becomes one, struggles with balancing career and relationships",
+          "growth_challenge": "Learning that discipline supports rather than restricts self-expression",
+          "evolutionary_gift": "Incredible resilience, ability to achieve through perseverance, earned authority",
+          "house_modification": "Career (10th) ambitions conflict with partnership (7th) obligations - may choose career over relationships or vice versa",
+          "aspect_nuance": "3.5° orb makes this a strong but not overwhelming influence, manageable with awareness"
+        }
+      }
+    },
+    
+    "integration_with_asteroids": {
+      "method": "Treat asteroids as additional points with specific thematic focus",
+      "aspect_orb_suggestion": 1-2 degrees (tighter than planets)",
+      "asteroid_aspect_interpretation": "Adds nuance and specificity to planetary themes",
+      
+      "examples": {
+        "natal_aspect": "Sun conjunct Juno",
+          "interpretation": "Identity infused with commitment themes, marriage/partnership central to self-concept, may attract or seek powerful partners"
+        },
+        {
+          "predictive_aspect": "Transit Chiron square natal Juno",
+          "interpretation": "Healing wound around commitment, revisiting past relationship trauma, opportunity to heal partnership patterns"
+        }
+      }
+    }
+  }
+}

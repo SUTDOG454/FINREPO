@@ -1,0 +1,602 @@
+{
+  "scoring_rubric": {
+    "components": [
+      {
+        "component_category": "Essential Dignity",
+        "description": "Domicile (5), Exaltation (4), Triplicity (3), Term (2), Face (1), Peregrine (0)",
+        "scoring_range": "0 to 5 per planet",
+        "weight_factor": 4,
+        "notes": "Core intrinsic planetary strength"
+      },
+      {
+        "component_category": "House Placement",
+        "description": "Angular (4), Succedent (2), Cadent (1)",
+        "scoring_range": "1 to 4 per planet",
+        "weight_factor": 4,
+        "notes": "Amplifies dignity based on positional power"
+      },
+      {
+        "component_category": "Aspect Quality & Tightness",
+        "description": "Major aspects scored 0-10 based on type and orb",
+        "scoring_range": "0 to 10 per aspect",
+        "weight_factor": 3,
+        "notes": "Trines/sextiles positive, squares/oppositions challenging"
+      },
+      {
+        "component_category": "Harmonic & Minor Aspects",
+        "description": "Quintiles, biquintiles, septiles, etc.",
+        "scoring_range": "0 to 3 per aspect",
+        "weight_factor": 2,
+        "notes": "Adds creative/spiritual depth"
+      },
+      {
+        "component_category": "Magi Astrology Linkages Enhancement",
+        "description": "Count of Magical, Romantic, Soulmate, Cinderella, Sexual indicators",
+        "scoring_range": "0 to 10+ total",
+        "weight_factor": 5,
+        "notes": "Key karmic and soulmate connections"
+      },
+      {
+        "component_category": "Karmic/Destiny Points",
+        "description": "Nodes, Vertex, Lilith, Chiron aspects, fixed star contacts",
+        "scoring_range": "0 to 5 per influence",
+        "weight_factor": 4,
+        "notes": "Represents fated, transformational potential"
+      },
+      {
+        "component_category": "Midpoints & Sensitive Points",
+        "description": "Midpoints and parts of fortune, spirit, etc.",
+        "scoring_range": "0 to 3 per significant contact",
+        "weight_factor": 3,
+        "notes": "Highlights focal energies integrating planets"
+      },
+      {
+        "component_category": "Planetary Motion",
+        "description": "Retrograde (+1 or -1), combustion/cazimi ± 1 per planet",
+        "scoring_range": "± 1 per planet",
+        "weight_factor": 2,
+        "notes": "Motion modifies expression"
+      },
+      {
+        "component_category": "Progressed/Composite Components",
+        "description": "Integration of evolved planetary positions",
+        "scoring_range": "0 to 10",
+        "weight_factor": 4,
+        "notes": "Reflects current relational dynamics"
+      },
+      {
+        "component_category": "Challenging Factor Penalties",
+        "description": "Nuclear clashes, heartbreak squares weighted",
+        "scoring_range": "-3 to -10",
+        "weight_factor": 5,
+        "notes": "Significant relationship challenges"
+      },
+      {
+        "component_category": "Element & Mode Balance",
+        "description": "Weighted score reflecting harmony or imbalance",
+        "scoring_range": "0 to 5",
+        "weight_factor": 2,
+        "notes": "Indicates psychological integration"
+      },
+      {
+        "component_category": "Hemisphere & Quadrant Focus",
+        "description": "Scoring concentration across hemispheres/quadrants",
+        "scoring_range": "0 to 3",
+        "weight_factor": 1,
+        "notes": "Reveals personality and life focus direction"
+      }
+    ],
+    "scoring_calculation_procedure": [
+      "Assign raw scores per component for each planet, aspect, or chart feature using traditional astrological criteria.",
+      "Normalize scores across the chart (e.g., min-max normalization) for comparability.",
+      "Multiply normalized scores by their respective weight factors reflecting component importance.",
+      "Sum weighted scores across all components and elements to a grand total score.",
+      "Apply penalties for challenging aspects and configurations.",
+      "Interpret overall score according to rubric thresholds."
+    ],
+    "scoring_thresholds": [
+      {
+        "threshold": "40+",
+        "interpretation": "Exceptional / soulmate level"
+      },
+      {
+        "threshold": "30-39",
+        "interpretation": "Strong compatibility and karmic connection"
+      },
+      {
+        "threshold": "20-29",
+        "interpretation": "Moderate strength with growth potential"
+      },
+      {
+        "threshold": "<20",
+        "interpretation": "Weaker connection or developmental relationship"
+      }
+    ],
+    "interpretive_notes": [
+      "Emphasis on dignities and Magi linkages reflects their critical role in astrological compatibility and strength.",
+      "House weighting contextualizes planetary power in the native environment of the chart.",
+      "Dynamic aspects and karmic indicators provide evolution and soul contract perspectives.",
+      "Penalties ensure realistic depiction including challenges to be worked through.",
+      "Normalization and weighting enable balanced, objective integration of multifaceted data."
+    ]
+  },
+  "symbolic_system": {
+    "planets": {
+      "sun": {
+        "function": "identity, purpose, vitality, conscious self",
+        "archetype": "the hero, the sovereign, the creator",
+        "shadow": "ego inflation, narcissism, self-centeredness",
+        "healing": "self-expression, authenticity, creativity",
+        "timing": {
+          "transits": "illumination, clarity, identity shifts",
+          "progressions": "evolution of purpose and selfhood",
+          "solar_return": "annual identity themes"
+        }
+      },
+      "moon": {
+        "function": "emotion, instinct, memory, inner child",
+        "archetype": "the child, the mother, the nurturer",
+        "shadow": "emotional reactivity, insecurity, regression",
+        "healing": "nurturing, emotional regulation, safety",
+        "timing": {
+          "transits": "daily emotional weather",
+          "progressions": "deep emotional maturation",
+          "lunar_return": "monthly emotional themes"
+        }
+      },
+      "mercury": {
+        "function": "mind, communication, perception, learning",
+        "archetype": "the messenger, the trickster, the analyst",
+        "shadow": "overthinking, deception, anxiety",
+        "healing": "clarity, truth-telling, cognitive reframing",
+        "timing": {
+          "transits": "mental shifts, communication events",
+          "retrograde": "review, revision, rethinking",
+          "progressions": "evolution of thinking and voice"
+        }
+      },
+      "venus": {
+        "function": "love, beauty, attraction, values",
+        "archetype": "the lover, the artist, the harmonizer",
+        "shadow": "people-pleasing, vanity, avoidance",
+        "healing": "self-worth, connection, aesthetic expression",
+        "timing": {
+          "transits": "relationship themes, pleasure cycles",
+          "retrograde": "relationship review, value reset",
+          "progressions": "evolution of love and desire"
+        }
+      },
+      "mars": {
+        "function": "action, desire, aggression, boundaries",
+        "archetype": "the warrior, the hunter, the protector",
+        "shadow": "anger, impulsivity, conflict addiction",
+        "healing": "assertiveness, courage, embodied action",
+        "timing": {
+          "transits": "activation, conflict, motivation",
+          "retrograde": "anger review, boundary reset",
+          "progressions": "evolution of will and drive"
+        }
+      },
+      "jupiter": {
+        "function": "expansion, growth, meaning, optimism",
+        "archetype": "the sage, the explorer, the teacher",
+        "shadow": "excess, overconfidence, escapism",
+        "healing": "wisdom, gratitude, perspective",
+        "timing": {
+          "transits": "opportunity, expansion, blessings",
+          "return": "12-year growth cycle",
+          "progressions": "evolution of beliefs and worldview"
+        }
+      },
+      "saturn": {
+        "function": "structure, discipline, responsibility, fear",
+        "archetype": "the judge, the elder, the architect",
+        "shadow": "restriction, shame, rigidity",
+        "healing": "mastery, boundaries, maturity",
+        "timing": {
+          "transits": "tests, lessons, commitments",
+          "return": "major life restructuring",
+          "progressions": "evolution of responsibility"
+        }
+      },
+      "uranus": {
+        "function": "awakening, rebellion, innovation, disruption",
+        "archetype": "the rebel, the genius, the liberator",
+        "shadow": "chaos, detachment, instability",
+        "healing": "authenticity, freedom, originality",
+        "timing": {
+          "transits": "sudden change, breakthroughs",
+          "opposition": "midlife awakening",
+          "progressions": "evolution of individuality"
+        }
+      },
+      "neptune": {
+        "function": "dreams, intuition, spirituality, illusion",
+        "archetype": "the mystic, the poet, the visionary",
+        "shadow": "confusion, escapism, delusion",
+        "healing": "surrender, imagination, compassion",
+        "timing": {
+          "transits": "dissolution, spiritual openings",
+          "progressions": "evolution of intuition and imagination"
+        }
+      },
+      "pluto": {
+        "function": "power, shadow, transformation, rebirth",
+        "archetype": "the alchemist, the destroyer, the phoenix",
+        "shadow": "control, obsession, fear, trauma",
+        "healing": "shadow integration, empowerment",
+        "timing": {
+          "transits": "deep transformation, endings, rebirth",
+          "square": "midlife shadow confrontation",
+          "progressions": "evolution of power and depth"
+        }
+      },
+      "chiron": {
+        "function": "wound, vulnerability, healing, wisdom",
+        "archetype": "the wounded healer, the mentor",
+        "shadow": "self-pity, avoidance, overcompensation",
+        "healing": "compassion, integration, teaching",
+        "timing": {
+          "transits": "wound activation, healing opportunities",
+          "return": "major healing cycle",
+          "progressions": "evolution of vulnerability"
+        }
+      },
+      "nodes": {
+        "north_node": {
+          "function": "destiny, growth, future self",
+          "archetype": "the seeker, the pilgrim",
+          "shadow": "fear of change",
+          "healing": "purpose alignment"
+        },
+        "south_node": {
+          "function": "karma, past patterns, comfort zone",
+          "archetype": "the ancestor, the memory",
+          "shadow": "repetition, stagnation",
+          "healing": "release, integration"
+        }
+      }
+    },
+    "signs": {
+      "aries": {
+        "element": "fire",
+        "modality": "cardinal",
+        "archetype": "the warrior",
+        "shadow": "impulsiveness, aggression",
+        "gift": "courage, initiation"
+      },
+      "taurus": {
+        "element": "earth",
+        "modality": "fixed",
+        "archetype": "the stabilizer",
+        "shadow": "stubbornness, material attachment",
+        "gift": "grounding, sensuality"
+      },
+      "gemini": {
+        "element": "air",
+        "modality": "mutable",
+        "archetype": "the messenger",
+        "shadow": "scattering, inconsistency",
+        "gift": "curiosity, communication"
+      },
+      "cancer": {
+        "element": "water",
+        "modality": "cardinal",
+        "archetype": "the nurturer",
+        "shadow": "clinginess, emotional volatility",
+        "gift": "care, intuition"
+      },
+      "leo": {
+        "element": "fire",
+        "modality": "fixed",
+        "archetype": "the creator",
+        "shadow": "ego, drama",
+        "gift": "radiance, leadership"
+      },
+      "virgo": {
+        "element": "earth",
+        "modality": "mutable",
+        "archetype": "the healer",
+        "shadow": "perfectionism, criticism",
+        "gift": "service, refinement"
+      },
+      "libra": {
+        "element": "air",
+        "modality": "cardinal",
+        "archetype": "the diplomat",
+        "shadow": "people-pleasing, indecision",
+        "gift": "harmony, beauty"
+      },
+      "scorpio": {
+        "element": "water",
+        "modality": "fixed",
+        "archetype": "the alchemist",
+        "shadow": "obsession, secrecy",
+        "gift": "depth, transformation"
+      },
+      "sagittarius": {
+        "element": "fire",
+        "modality": "mutable",
+        "archetype": "the seeker",
+        "shadow": "dogmatism, escapism",
+        "gift": "truth, exploration"
+      },
+      "capricorn": {
+        "element": "earth",
+        "modality": "cardinal",
+        "archetype": "the strategist",
+        "shadow": "rigidity, pessimism",
+        "gift": "mastery, ambition"
+      },
+      "aquarius": {
+        "element": "air",
+        "modality": "fixed",
+        "archetype": "the visionary",
+        "shadow": "detachment, rebellion",
+        "gift": "innovation, originality"
+      },
+      "pisces": {
+        "element": "water",
+        "modality": "mutable",
+        "archetype": "the mystic",
+        "shadow": "escapism, confusion",
+        "gift": "compassion, imagination"
+      }
+    },
+    "houses": {
+      "1st": "identity, self, embodiment",
+      "2nd": "values, money, self-worth",
+      "3rd": "communication, learning, siblings",
+      "4th": "home, roots, emotional foundation",
+      "5th": "creativity, romance, children",
+      "6th": "work, health, service",
+      "7th": "relationships, contracts, partnership",
+      "8th": "intimacy, shadow, transformation",
+      "9th": "beliefs, travel, higher learning",
+      "10th": "career, reputation, destiny",
+      "11th": "community, friends, future",
+      "12th": "spirit, unconscious, dissolution"
+    },
+    "aspects": {
+      "conjunction": {
+        "dynamic": "fusion",
+        "meaning": "intensity, merging, amplification"
+      },
+      "trine": {
+        "dynamic": "flow",
+        "meaning": "ease, talent, harmony"
+      },
+      "sextile": {
+        "dynamic": "opportunity",
+        "meaning": "potential, cooperation"
+      },
+      "square": {
+        "dynamic": "tension",
+        "meaning": "challenge, friction, growth"
+      },
+      "opposition": {
+        "dynamic": "polarity",
+        "meaning": "mirroring, integration"
+      }
+    }
+  },
+  "timing_system": {
+    "transits": {
+      "sun_transits": {
+        "meaning": "illumination, clarity, identity activation",
+        "themes": ["self-expression", "confidence", "purpose"],
+        "duration": "1 day exact, 3–5 days influence"
+      },
+      "moon_transits": {
+        "meaning": "emotional weather, instinctual responses",
+        "themes": ["mood shifts", "intuition", "needs"],
+        "duration": "2–3 hours exact, 1 day influence"
+      },
+      "mercury_transits": {
+        "meaning": "mental shifts, communication events",
+        "themes": ["thinking", "learning", "messages"],
+        "duration": "1–2 days exact"
+      },
+      "venus_transits": {
+        "meaning": "relationship themes, pleasure cycles",
+        "themes": ["love", "beauty", "connection"],
+        "duration": "3–5 days exact"
+      },
+      "mars_transits": {
+        "meaning": "activation, conflict, motivation",
+        "themes": ["action", "boundaries", "desire"],
+        "duration": "1–2 weeks exact"
+      },
+      "jupiter_transits": {
+        "meaning": "expansion, opportunity, blessings",
+        "themes": ["growth", "optimism", "abundance"],
+        "duration": "1–2 months exact"
+      },
+      "saturn_transits": {
+        "meaning": "tests, lessons, commitments",
+        "themes": ["responsibility", "boundaries", "fear"],
+        "duration": "6–12 months exact"
+      },
+      "uranus_transits": {
+        "meaning": "awakening, disruption, liberation",
+        "themes": ["change", "innovation", "freedom"],
+        "duration": "1–2 years exact"
+      },
+      "neptune_transits": {
+        "meaning": "dissolution, spiritual openings",
+        "themes": ["intuition", "dreams", "confusion"],
+        "duration": "2–3 years exact"
+      },
+      "pluto_transits": {
+        "meaning": "deep transformation, endings, rebirth",
+        "themes": ["shadow", "power", "trauma"],
+        "duration": "2–5 years exact"
+      },
+      "chiron_transits": {
+        "meaning": "wound activation, healing opportunities",
+        "themes": ["vulnerability", "integration"],
+        "duration": "6–12 months exact"
+      },
+      "eclipse_transits": {
+        "solar_eclipse": {
+          "meaning": "new beginnings, destiny activation",
+          "themes": ["purpose", "identity shifts"],
+          "duration": "6 months influence"
+        },
+        "lunar_eclipse": {
+          "meaning": "endings, release, emotional culmination",
+          "themes": ["closure", "shadow work"],
+          "duration": "6 months influence"
+        }
+      }
+    },
+    "progressions": {
+      "progressed_sun": {
+        "meaning": "evolution of identity and purpose",
+        "cycle": "1 degree per year",
+        "themes": ["maturity", "self-development"]
+      },
+      "progressed_moon": {
+        "meaning": "emotional maturation, inner cycles",
+        "cycle": "2.5 years per sign",
+        "themes": ["needs", "intuition", "inner life"]
+      },
+      "progressed_mercury": {
+        "meaning": "evolution of thinking and communication",
+        "themes": ["voice", "perception", "learning"]
+      },
+      "progressed_venus": {
+        "meaning": "evolution of love, values, relationships",
+        "themes": ["self-worth", "connection", "desire"]
+      },
+      "progressed_mars": {
+        "meaning": "evolution of will, drive, boundaries",
+        "themes": ["assertiveness", "motivation"]
+      },
+      "progressed_lunation_cycle": {
+        "meaning": "29-year emotional and spiritual cycle",
+        "phases": {
+          "new_moon": "new beginnings, identity rebirth",
+          "crescent": "growth, exploration",
+          "first_quarter": "challenge, action",
+          "gibbous": "refinement, preparation",
+          "full_moon": "culmination, revelation",
+          "disseminating": "sharing, teaching",
+          "last_quarter": "release, restructuring",
+          "balsamic": "closure, surrender"
+        }
+      }
+    },
+    "solar_arcs": {
+      "meaning": "symbolic timing technique using 1 degree per year",
+      "themes": ["fate", "activation", "life milestones"],
+      "applications": {
+        "arc_to_sun": "identity activation",
+        "arc_to_moon": "emotional turning point",
+        "arc_to_venus": "relationship milestone",
+        "arc_to_mars": "action or conflict",
+        "arc_to_saturn": "responsibility or limitation",
+        "arc_to_pluto": "deep transformation"
+      }
+    },
+    "planetary_cycles": {
+      "saturn_return": {
+        "age": [29, 58, 87],
+        "meaning": "maturity, responsibility, life restructuring",
+        "themes": ["commitment", "boundaries", "purpose"]
+      },
+      "uranus_opposition": {
+        "age": 42,
+        "meaning": "midlife awakening",
+        "themes": ["freedom", "authenticity", "rebellion"]
+      },
+      "neptune_square": {
+        "age": 41,
+        "meaning": "spiritual crisis, dissolution of illusions",
+        "themes": ["confusion", "intuition", "surrender"]
+      },
+      "pluto_square": {
+        "age": 36,
+        "meaning": "shadow confrontation",
+        "themes": ["power", "fear", "rebirth"]
+      },
+      "chiron_return": {
+        "age": 50,
+        "meaning": "deep healing and integration",
+        "themes": ["wisdom", "acceptance"]
+      },
+      "nodal_return": {
+        "age": [18, 37, 56, 75],
+        "meaning": "destiny alignment",
+        "themes": ["purpose", "karmic cycles"]
+      },
+      "timing_triggers": {
+        "exact_aspects": "peak activation",
+        "ingress": "new chapter begins",
+        "retrograde": "review and revision",
+        "stations": "intensification of themes",
+        "eclipses": "fated events and turning points"
+      }
+    },
+    "synastry": {
+      "core_connections": {
+        "sun_moon": "core compatibility and emotional resonance",
+        "venus_mars": "chemistry and attraction",
+        "moon_moon": "emotional compatibility",
+        "saturn_overlays": "commitment, karma, lessons",
+        "chiron_overlays": "wounds and healing",
+        "node_overlays": "karmic ties and destiny"
+      },
+      "difficult_aspects": {
+        "mars_square_moon": "emotional conflict",
+        "venus_square_saturn": "fear of intimacy",
+        "sun_opposite_pluto": "power struggles",
+        "moon_square_neptune": "confusion and projection"
+      },
+      "harmonious_aspects": {
+        "sun_trine_moon": "natural harmony",
+        "venus_trine_mars": "balanced desire",
+        "moon_trine_jupiter": "emotional support",
+        "mercury_trine_uranus": "mental excitement"
+      }
+    },
+    "composite_chart": {
+      "meaning": "the chart of the relationship itself",
+      "components": {
+        "composite_sun": "relationship identity",
+        "composite_moon": "emotional tone",
+        "composite_venus": "love style",
+        "composite_mars": "conflict and passion",
+        "composite_saturn": "commitment structure",
+        "composite_pluto": "power dynamics"
+      }
+    },
+    "karmic_timing": {
+      "south_node_transits": "past-life themes resurfacing",
+      "north_node_transits": "destiny activation",
+      "eclipse_axis": "karmic turning points",
+      "pluto_transits": "ancestral patterns emerging"
+    },
+    "mythic_timing": {
+      "hero_phase": "sun transits and progressions",
+      "shadow_phase": "pluto transits",
+      "wound_phase": "chiron transits",
+      "trial_phase": "saturn transits",
+      "awakening_phase": "uranus transits",
+      "vision_phase": "neptune transits",
+      "rebirth_phase": "pluto culmination"
+    },
+    "life_phases": {
+      "0_7": "moon phase — emotional imprinting",
+      "7_14": "mercury phase — learning and perception",
+      "14_21": "venus phase — relationships and self-worth",
+      "21_28": "mars phase — action and identity",
+      "28_35": "jupiter phase — expansion and exploration",
+      "35_42": "saturn phase — responsibility and mastery",
+      "42_49": "uranus phase — awakening and liberation",
+      "49_56": "neptune phase — spiritual deepening",
+      "56_63": "pluto phase — transformation and power",
+      "63_plus": "chiron phase — wisdom and integration"
+    }
+  }
+}

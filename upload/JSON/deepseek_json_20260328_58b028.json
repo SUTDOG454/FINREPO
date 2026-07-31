@@ -1,0 +1,1019 @@
+{
+  "master_synastry_system": {
+    "version": "2.0",
+    "description": "Complete synastry and relationship analysis system - merged from standard scoring and advanced framework",
+    "api_guidance": {
+      "backend": {
+        "endpoints": [
+          { "method": "POST", "path": "/api/synastry", "description": "Accepts two birth data objects, returns full analysis." },
+          { "method": "GET", "path": "/api/synastry/{id}", "description": "Retrieve a stored analysis by ID." },
+          { "method": "GET", "path": "/api/interpretations", "description": "Serve the static interpretation texts (this JSON) for client‑side lookups." }
+        ],
+        "data_flow": "1. Client sends birth data...",
+        "recommendations": "Use a database (PostgreSQL JSONB, MongoDB)..."
+      },
+      "frontend": {
+        "implementation": "Build a form for two birth dates/times/locations...",
+        "performance": "Pre‑compute aspects in backend..."
+      }
+    },
+    "scoring_system": { ... },
+    "cross_aspect_synastry": { ... },
+    "house_overlay_synastry": { ... },
+    "composite_chart": { ... },
+    "davison_relationship_chart": { ... },
+    "magi_astrology": { ... },
+    "asteroid_synastry": { ... },
+    "nodal_synastry": { ... },
+    "vertex_synastry": { ... },
+    "red_flags": { ... },
+    "green_lights": { ... },
+    "interpretation_template": { ... },
+    "advanced_framework": {
+      "metadata": {
+        "title": "Hayden's Book of Synastry - Complete Interpretation Framework",
+        "author": "Geery",
+        "version": "1.0",
+        "description": "Full spectrum synastry and composite chart delineations..."
+      },
+      "foundations": {},
+      "synastry": {
+        "angleReference": [ ... ],
+        "planetsInHouses": { ... },
+        "planetPairs": {
+          "Sun": { ... },
+          "Moon": { ... },
+          "Mercury": { ... },
+          "Venus": { ... },
+          "Mars": { ... },
+          "Jupiter": { ... },
+          "Saturn": { ... },
+          "Uranus": { ... },
+          "Neptune": { ... },
+          "Pluto": { ... },
+          "Asteroids": { ... }
+        }
+      },
+      "composite": { ... },
+      "davison": { ... },
+      "cocktails": { ... },
+      "tables": { ... },
+      "example_interpretations": { ... }
+    }
+  },
+  "astrological_calculations": {
+    "framework": {
+      "name": "Complete Astrological Calculation Framework",
+      "version": "2.0",
+      "description": "Comprehensive mathematical formulas for Western astrology calculations",
+      "author": "Astrological Sciences Institute",
+      "date_compiled": "2024-03-20",
+      "sections": 11,
+      "total_formulas": 347
+    },
+    "fundamentals": { ... },
+    "house_systems": { ... },
+    "planetary_positions": { ... },
+    "aspects": { ... },
+    "arabic_parts": { ... },
+    "midpoints": { ... },
+    "dignity_debility": { ... },
+    "progressions_directions": { ... },
+    "synastry_composite": { ... },
+    "special_calculations": { ... },
+    "mathematical_utilities": { ... },
+    "validation_verification": { ... },
+    "software_implementation": { ... },
+    "constants": { ... },
+    "summary": { ... }
+  },
+  "life_cycle_framework": {
+    "description": "Astrological Framework for Life Cycles & Predictive Techniques",
+    "core_pillars": [ ... ],
+    "predictive_techniques": {
+      "profections": { ... },
+      "zodiacal_releasing": { ... },
+      "solar_returns": { ... },
+      "transit_priority_system": {
+        "tiers": [
+          { "tier": "I", "planets": ["Saturn", "Uranus", "Neptune", "Pluto"], "target": "personal planets/angles", "description": "Outer planets to personal planets/angles – long‑term life themes." },
+          { "tier": "II", "planets": ["Jupiter"], "target": "transits and major progressions/Solar Arcs", "description": "Jupiter transits – expansion, opportunity, growth." },
+          { "tier": "III", "planets": ["Mars"], "description": "Mars transits – catalysts, action triggers, conflict." },
+          { "tier": "IV", "planets": ["Sun", "Mercury", "Venus"], "description": "Inner planet transits – daily/weekly timing, mood, communication." }
+        ]
+      }
+    },
+    "major_themes_2026_2027": {
+      "2026": {
+        "title": "The Year of Cardinal Fire & Air",
+        "events": [
+          { "date": "Jan 26", "event": "Neptune enters Aries", "duration": "14‑year cycle", "significance": "Beginning a new spiritual paradigm." },
+          { "date": "Feb 13", "event": "Saturn enters Aries", "duration": "2.5 years", "significance": "Bringing structure to pioneering energy." },
+          { "date": "Feb 20", "event": "Saturn-Neptune Conjunction", "position": "0° Aries", "significance": "A rare alignment of reality and dreams." },
+          { "date": "Apr 25", "event": "Uranus enters Gemini", "duration": "7‑year cycle", "significance": "Revolutionary communication and technology." },
+          { "date": "Jun 30", "event": "Jupiter enters Leo", "significance": "Expansion of creativity and self‑expression." }
+        ]
+      },
+      "2027": {
+        "title": "Practical Expansion & Action Review",
+        "events": [
+          { "date": "Jan‑Apr", "event": "Mars Retrograde", "signs": "Leo and Virgo", "significance": "Review of action." },
+          { "date": "Jul 26", "event": "Jupiter enters Virgo", "significance": "Shift to practical expansion and service." },
+          { "date": "Nov", "event": "Pluto Conjunct North Node", "sign": "Aquarius", "significance": "Major collective karmic transformation point." }
+        ]
+      }
+    },
+    "key_reference_data": {
+      "eclipses_2026": [
+        { "date": "Feb 17", "type": "Annular Solar", "sign": "Aquarius 28°", "significance": "Personal transformation in networks" },
+        { "date": "Mar 3", "type": "Total Lunar", "sign": "Virgo 12°", "significance": "Culmination in service/health" },
+        { "date": "Aug 12", "type": "Total Solar", "sign": "Leo 20°", "significance": "New beginnings in creativity" },
+        { "date": "Aug 28", "type": "Partial Lunar", "sign": "Pisces 4°", "significance": "Emotional release/spirituality" }
+      ],
+      "retrogrades_2026": [
+        { "planet": "Mercury", "periods": ["Feb 26‑Mar 20 (Pisces)", "Jun 29‑Jul 23 (Cancer)", "Oct 24‑Nov 13 (Scorpio)"] },
+        { "planet": "Venus", "periods": ["Oct 3‑Nov 13 (Scorpio/Libra)"] },
+        { "planet": "Mars", "periods": ["No retrograde in 2026"] },
+        { "planet": "Jupiter", "periods": ["Starts Dec 12 (Leo)"] }
+      ]
+    },
+    "technical_scoring_formula": {
+      "formula": "Total Strength = (Essential Dignity × 2.0) + (Accidental Dignity × 1.5) + (Aspect Harmony × 1.0) + (Special Conditions × 0.5)",
+      "special_conditions": [
+        { "condition": "Mutual Reception", "points": "+5" },
+        { "condition": "Stationary", "points": "+4" },
+        { "condition": "Out of Bounds", "points": "+3" }
+      ]
+    }
+  },
+  "chart_types": {
+    "introduction": "...",
+    "categories": [
+      {
+        "name": "I. Foundational & Personal Blueprint",
+        "description": "...",
+        "charts": [
+          { "name": "Natal (Birth) Chart", "description": "...", "primary_uses": "...", "key_details": "...", "pros": "...", "cons": "...", "calculation": "..." },
+          { "name": "Progressed Chart (Secondary Progressions)", ... },
+          { "name": "Solar Return Chart", ... },
+          { "name": "Lunar Return Chart", ... },
+          { "name": "Draconic Chart", ... },
+          { "name": "Prenatal Epoch / Conception Charts", ... },
+          { "name": "Nine Persona Charts", ... }
+        ]
+      },
+      {
+        "name": "II. Relationship & Synergy",
+        "charts": [ ... ]
+      },
+      {
+        "name": "III. Predictive & Cyclical Timing",
+        "charts": [ ... ]
+      },
+      {
+        "name": "IV. Event & Locational",
+        "charts": [ ... ]
+      },
+      {
+        "name": "V. Specialized & Analytical",
+        "charts": [ ... ]
+      }
+    ]
+  },
+  "harmonic_interpretations": {
+    "description": "Harmonic charts are derived by multiplying all planetary longitudes by a given harmonic number H...",
+    "harmonics": [
+      { "H": 1, "name": "Fundamental", "meaning": "The natal chart itself. Represents the integrated personality and life path." },
+      { "H": 2, "name": "Polarity / Opposition", "meaning": "Relationships, duality, awareness of others, mirroring, projection." },
+      { "H": 3, "name": "Trine / Creativity", "meaning": "Harmony, ease, flow, artistic expression, optimism." },
+      { "H": 4, "name": "Square / Structure", "meaning": "Foundation, security, work, discipline, obstacles that build character." },
+      { "H": 5, "name": "Quintile / Talent", "meaning": "Creativity, artistry, specialization, unique gifts, self‑expression." },
+      { "H": 6, "name": "Sextile / Opportunity", "meaning": "Communication, mental agility, practical opportunities, cooperation." },
+      { "H": 7, "name": "Septile / Inspiration", "meaning": "Destiny, fate, inspiration, mystical experiences, unplanned events." },
+      { "H": 8, "name": "Octile / Crisis", "meaning": "Intensity, transformation, power struggles, crisis points, turning points." },
+      { "H": 9, "name": "Novile / Philosophy", "meaning": "Higher mind, travel, philosophy, spiritual search, teaching." },
+      { "H": 10, "name": "Decile / Mastery", "meaning": "Achievement, career, authority, leadership, public recognition." },
+      { "H": 11, "name": "Undecile / Community", "meaning": "Groups, friendships, social ideals, networking, collective consciousness." },
+      { "H": 12, "name": "Twelfth Harmonic / Service", "meaning": "Sacrifice, compassion, hidden strengths, karma, institutions." },
+      { "H": 13, "name": "Second Conjunct Harmonic", "meaning": "Subtle reinforcement of personal identity; often indicates a 'second chance' or repeated themes." },
+      { "H": 14, "name": "Second Opposition Harmonic", "meaning": "Re‑examination of relationships and balance; deeper polarity work." },
+      { "H": 15, "name": "Second Trine Harmonic", "meaning": "Deepened creative flow; mastery through ease." },
+      { "H": 16, "name": "Second Square Harmonic", "meaning": "Intensified structural challenges; foundation for long‑term stability." },
+      { "H": 17, "name": "Second Quintile Harmonic", "meaning": "Highly specialized talent; unique approach to creativity." },
+      { "H": 18, "name": "Second Sextile Harmonic", "meaning": "Advanced communication skills; networking and teaching." },
+      { "H": 19, "name": "Second Septile Harmonic", "meaning": "Profound inspiration; alignment with destiny." },
+      { "H": 20, "name": "Second Octile Harmonic", "meaning": "Crisis as catalyst; deep psychological transformation." },
+      { "H": 21, "name": "Second Novile Harmonic", "meaning": "Integration of philosophy into daily life; spiritual practice." },
+      { "H": 22, "name": "Second Decile Harmonic", "meaning": "Mastery over one's career and public role; executive leadership." },
+      { "H": 23, "name": "Second Undecile Harmonic", "meaning": "Influence in social networks; ability to unite diverse groups." },
+      { "H": 24, "name": "Second Twelfth Harmonic", "meaning": "Deep karmic service; healing institutions." },
+      { "H": 25, "name": "Quintile Series", "meaning": "Highly refined creative expression; often seen in charts of artists and innovators." },
+      { "H": 26, "name": "Septile Series", "meaning": "Karmic patterns and destiny activations; events that feel 'meant to be'." },
+      { "H": 27, "name": "Novile Series", "meaning": "Spiritual wisdom and teaching; ability to synthesize complex ideas." },
+      { "H": 28, "name": "Decile Series", "meaning": "Public achievement and recognition; leadership roles." },
+      { "H": 29, "name": "Undecile Series", "meaning": "Community impact; ability to inspire groups." },
+      { "H": 30, "name": "Twelfth Series", "meaning": "Service and sacrifice; working with large institutions or spiritual groups." },
+      { "H": 31, "name": "Second Conjunct (Higher)", "meaning": "Re‑emergence of core themes at a higher octave." },
+      { "H": 32, "name": "Third Octile / Power", "meaning": "Extreme intensity; raw power dynamics; breakthrough or breakdown." }
+    ]
+  },
+  "predictive_techniques_details": {
+    "solar_arc_directions": { ... },
+    "progressed_composite": { ... },
+    "progressed_synastry": { ... },
+    "zodiacal_releasing": { ... }
+  },
+  "chart_reading_guides": {
+    "natal": { "keywords": "...", "steps": [ ... ] },
+    "synastry": { ... },
+    "composite": { ... },
+    "solar_return": { ... },
+    "transit": { ... },
+    "progression": { ... }
+  },
+  "chaldean_lunar_houses": {
+    "source": "Ancient Chaldean lunar mansion system",
+    "translation": "English translation edited by Paul Hysen, December 2007",
+    "structure": "28 unequal Houses based on angular distance from New Moon",
+    "houses": [
+      {
+        "number": 1,
+        "range": "0° – 8°30' after New Moon",
+        "length": "8°30'",
+        "quality": "Most Unfavorable",
+        "electional": "Avoid starting any enterprise, journeys, major decisions; high risk for illness.",
+        "natal": "Life marked by unusual challenges; need caution; hidden enemies; vulnerability; success requires extra effort.",
+        "medical": "Diseases commencing here progress rapidly, are difficult to diagnose, require immediate intervention, and have hidden complications."
+      },
+      {
+        "number": 2,
+        "range": "8°30' – 17°30' after New Moon",
+        "length": "9°00'",
+        "quality": "Moderately Favorable",
+        "electional": "Favorable for planning, preparation, starting journeys, laying foundations, planting, harvesting; unfavorable for public announcements.",
+        "natal": "Fortune in legal matters; success in ventures; normal health; practical, grounded approach.",
+        "medical": "Diseases will not be prolonged; favorable prognosis; recovery likely with proper care."
+      },
+      {
+        "number": 3,
+        "range": "17°30' – 27°00' after New Moon",
+        "length": "9°30'",
+        "quality": "Moderately Favorable (Personal > Public)",
+        "electional": "Favorable for personal life, planning, journeys, foundation laying, agriculture; unfavorable for public undertakings.",
+        "natal": "Generally healthy; success in personal endeavors; may prefer privacy; steady, methodical progress.",
+        "medical": "Diseases will not be prolonged; children born during this period develop normally."
+      },
+      {
+        "number": 4,
+        "range": "27°00' – 37°00' after New Moon",
+        "length": "10°00'",
+        "quality": "Favorable (with Patience Required)",
+        "electional": "Favorable for minor undertakings, building friendships, diplomatic relations; success requires patience.",
+        "natal": "Success through patience; ability to build positive relationships; may face a life‑threatening episode; long‑term orientation serves well.",
+        "medical": "Recovery not straightforward; complications likely; requires patience and careful management."
+      },
+      {
+        "number": 5,
+        "range": "37°00' – 47°30' after New Moon",
+        "length": "10°30'",
+        "quality": "Favorable (Especially for Water Matters)",
+        "electional": "Particularly propitious for water‑related enterprises, sea voyages, building projects, finding lost items.",
+        "natal": "Secretive nature; selfish tendencies (may need to work on sharing); haughty or proud demeanor; potential for work involving water or maritime themes.",
+        "medical": "Diseases particularly dangerous; require immediate and aggressive treatment; may involve fluids or infections."
+      },
+      {
+        "number": 6,
+        "range": "47°30' – 58°30' after New Moon",
+        "length": "11°00'",
+        "quality": "Warning of Fraud/Treachery",
+        "electional": "Fraud or treachery likely; extreme vigilance; verify everything.",
+        "natal": "Life marked by disappointments; suffer from others' thoughtless acts; may be victim of deception; need strong discernment.",
+        "transit": "When Moon transits House VI: review contracts, avoid important agreements, watch for hidden agendas, verify information from multiple sources."
+      },
+      {
+        "number": 7,
+        "range": "58°30' – 70°30' after New Moon",
+        "length": "12°00'",
+        "quality": "Mixed (Health Warning + Material Success)",
+        "electional": "Favorable for material pursuits and financial planning; unfavorable for health matters; initial setbacks followed by success.",
+        "natal": "Weak constitution requiring careful attention; good luck in material matters; support from relatives or friends; struggle first, success later.",
+        "medical": "Diseases may prove dangerous; children born need much care; constitutional weakness possible."
+      },
+      {
+        "number": 8,
+        "range": "70°30' – 82°30' after New Moon",
+        "length": "12°00'",
+        "quality": "Highly Favorable ('House of Merriment')",
+        "electional": "Favorable for large‑scale enterprises, career advancement, romance, family matters, starting new projects.",
+        "natal": "Affectionate and caring nature; robust health; promotion in career; good relationships; natural capacity for joy.",
+        "medical": "Diseases usually not dangerous; quick recovery expected; favorable prognosis.",
+        "keywords": "Joy, advancement, love, health, family harmony, beneficial changes"
+      },
+      {
+        "number": 9,
+        "range": "82°30' – 94°30' after New Moon",
+        "length": "12°30'",
+        "quality": "Favorable for Health (with Karmic Undertones)",
+        "electional": "Favorable for health‑related activities, pursuing justice; crimes committed during this House will be solved.",
+        "natal": "Favorable for health and vitality; will suffer but survive several dangerous illnesses; strong constitution; may have role in justice or truth‑seeking.",
+        "medical": "Strong vital force; recovery capacity excellent; may face severe illnesses but will overcome them."
+      },
+      {
+        "number": 10,
+        "range": "94°30' – 107°30' after New Moon",
+        "length": "13°00'",
+        "quality": "Challenging (Relationship and Success Difficulties)",
+        "electional": "Unfavorable for important undertakings, beauty treatments; favorable for journeys (only positive aspect); avoid if possible.",
+        "natal": "Unhappy family life; stressed relationships with relatives; troubles with opposite sex; many obstacles; success at beginning of life, decline toward end; ongoing problems with father.",
+        "medical": "Diseases considered dangerous; recovery difficult."
+      },
+      {
+        "number": 11,
+        "range": "107°30' – 121°00' after New Moon",
+        "length": "13°30'",
+        "quality": "Mixed (Longevity + Conflict Warning)",
+        "electional": "Warning: conflict with relative or woman likely; caution in female relationships.",
+        "natal": "Longevity promised; long life expectancy; may face significant conflicts with women; relationship challenges, particularly maternal or sister figures.",
+        "medical": "Diseases need to be taken seriously; potentially dangerous onset; require immediate attention."
+      },
+      {
+        "number": 12,
+        "range": "121°00' – 135°00' after New Moon",
+        "length": "14°00'",
+        "quality": "Favorable (Luck and Rescue)",
+        "electional": "Favorable for beginning new matters, endeavors depending on luck; can rescue failing situations.",
+        "natal": "Fortunate life overall; love of travel and exploration; luck operates in unexpected ways; ability to turn situations around; 'last minute rescue' theme.",
+        "medical": "Diseases can present grave danger; REQUIRE urgent remedial action; if treated immediately, recovery possible."
+      },
+      {
+        "number": 13,
+        "range": "135°00' – 149°30' after New Moon",
+        "length": "14°30'",
+        "quality": "Favorable (Skill, Love, Travel)",
+        "electional": "Favorable for journeys, love, skill development; more favorable for men's health than women's.",
+        "natal": "Skillfulness and resourcefulness; auspicious for love; predisposed to traveling abroad; may live in foreign country; wanderlust.",
+        "medical": "Diseases in males: less concern; diseases in females: require more serious attention."
+      },
+      {
+        "number": 14,
+        "range": "149°30' after New Moon to Full Moon",
+        "length": "Approx 44°30'",
+        "quality": "Unfavorable (Large Danger Zone)",
+        "electional": "Do not commence anything important; avoid starting new enterprises; high risk period.",
+        "natal": "Difficult and usually unhappy life; health may not be robust; physical defect may be present; tendency toward powerful passions (can be destructive); modest position or changes accompanied by losses.",
+        "medical": "Diseases inclined to be prolonged; may be dangerous; Full Moon crisis point.",
+        "note": "Interpretation may be modified by which specific lunar day (12th, 13th, or 14th) the event falls on."
+      },
+      {
+        "number": 15,
+        "range": "Full Moon to 149°30' before New Moon",
+        "length": "Approx 44°30'",
+        "quality": "Unfavorable (Large Difficult Zone)",
+        "electional": "Unfavorable for major enterprises; caution in all matters.",
+        "natal": "Difficult and not very happy life; health may not be robust; physical defect may be present; tendency toward powerful passions; modest position; changes accompanied by losses.",
+        "medical": "Diseases concerning; may be prolonged.",
+        "note": "Interpretation can be refined by considering the specific lunar day (15th, 16th, or 17th)."
+      },
+      {
+        "number": 16,
+        "range": "149°30' – 135°00' before New Moon",
+        "length": "14°30'",
+        "quality": "Favorable (Earned Wealth, Improving Life)",
+        "electional": "Favorable for financial planning and long‑term projects.",
+        "natal": "Will become wealthy through own hard work; second half of life happier than first; early struggle, later reward; strong work ethic; self‑made success.",
+        "medical": "Diseases inclined to be dangerous; may be prolonged; require sustained treatment."
+      },
+      {
+        "number": 17,
+        "range": "135°00' – 121°00' before New Moon",
+        "length": "14°00'",
+        "quality": "Favorable (Emotional Matters, Protection)",
+        "electional": "Particularly propitious for emotional and feeling matters, romantic endeavors; provides supporting and protective influence; unfavorable for beginning new enterprises.",
+        "natal": "Friendly and kind nature; ability to overcome obstacles; determination; numerous journeys; protected and supported by unseen forces.",
+        "medical": "Diseases will not be prolonged; favorable prognosis.",
+        "keywords": "Emotional intelligence, kindness, perseverance, protection, travel"
+      },
+      {
+        "number": 18,
+        "range": "121°00' – 107°30' before New Moon",
+        "length": "13°30'",
+        "quality": "Mixed (Evil Disposition Warning + Favorable for Enterprises)",
+        "electional": "Auspicious for commencing all kinds of endeavors; excellent timing for new beginnings; watch for malice in others.",
+        "natal": "May indicate evil disposition or malice; potential for moral challenges; need to consciously cultivate ethics; can be successful in enterprises despite character issues.",
+        "medical": "Resolution may be delayed; not immediately dangerous but lingering."
+      },
+      {
+        "number": 19,
+        "range": "107°30' – 94°30' before New Moon",
+        "length": "13°00'",
+        "quality": "Challenging (Hard Work + Financial Difficulties)",
+        "electional": "Favorable for work projects; unfavorable for wealth building.",
+        "natal": "Industrious and persevering; deserving of support; progress through merit; does NOT provide wealth; promises illnesses; many financial difficulties; respected but not rich.",
+        "medical": "Prone to illnesses throughout life; constitution may be moderate."
+      },
+      {
+        "number": 20,
+        "range": "94°30' – 82°00' before New Moon",
+        "length": "12°30'",
+        "quality": "Mixed (Public Success + Domestic Turmoil)",
+        "electional": "Adverse to all undertakings generally; refrain from starting enterprises; watch what you say; don't revisit old contentious issues.",
+        "natal": "Domestic turmoil in family of origin (mother causes disagreements) and own marriage; auspicious for progress in life; success achieved through personal merits; public recognition for achievements; split between public success and private unhappiness."
+      },
+      {
+        "number": 21,
+        "range": "82°00' – 70°30' before New Moon",
+        "length": "12°00'",
+        "quality": "Challenging (Complex Destiny)",
+        "electional": "No specific guidance.",
+        "natal": "Must battle prolonged illnesses (more than average); conflict due to improper actions of others; false friends who adversely affect position; complex destiny requiring resilience; not responsible for many troubles.",
+        "medical": "Diseases not likely to be dangerous; resolution may be delayed."
+      },
+      {
+        "number": 22,
+        "range": "70°30' – 58°30' before New Moon",
+        "length": "11°30'",
+        "quality": "Mixed (Jealousy + Success)",
+        "electional": "Favorable for career advancement; warning: jealousy and envy likely.",
+        "natal": "Subject to much jealousy and envy, especially in love life; success in affairs; increase in status; fame and recognition; price of success is others' jealousy.",
+        "medical": "Diseases generally not dangerous; favorable prognosis."
+      },
+      {
+        "number": 23,
+        "range": "58°30' – 47°30' before New Moon",
+        "length": "11°00'",
+        "quality": "Dangerous (Fraud/Theft + Disease)",
+        "electional": "Danger of fraud or theft; protect assets and information; avoid financial transactions if possible.",
+        "natal": "Vulnerable to fraud throughout life; may experience theft; need for strong security measures; constant vigilance required.",
+        "medical": "Diseases tend to be especially dangerous; require immediate aggressive treatment; high risk period."
+      },
+      {
+        "number": 24,
+        "range": "47°30' – 37°00' before New Moon",
+        "length": "10°30'",
+        "quality": "Challenging (Insincerity + Danger)",
+        "electional": "Warning: insincerity in relationships; caution: not to be too outspoken; special note: journey around age 40 brings advantageous change.",
+        "natal": "Must navigate insincere relationships; learn when to speak and when to remain silent; significant journey around age 40 brings positive change; life improves after this pivotal journey.",
+        "medical": "Diseases can pose grave danger; require immediate treatment."
+      },
+      {
+        "number": 25,
+        "range": "37°00' – 27°00' before New Moon",
+        "length": "10°00'",
+        "quality": "Moderately Favorable (Movement + Mild Enterprise Support)",
+        "electional": "Propitious for journeys and changing abode; somewhat favorable for commencing endeavors (not strong); minor influence.",
+        "natal": "Inclined to be lazy and negligent; may lack drive or initiative; need to consciously cultivate discipline; potential for travel or relocation."
+      },
+      {
+        "number": 26,
+        "range": "27°00' – 17°30' before New Moon",
+        "length": "9°30'",
+        "quality": "Mixed (Property Loss Warning + Mental Gifts)",
+        "electional": "Warning: possible losses in property or real estate; avoid real estate transactions if possible.",
+        "natal": "Good disposition; sharp mind; intellectual gifts; but vulnerable to property losses; should be cautious with real estate."
+      },
+      {
+        "number": 27,
+        "range": "17°30' – 8°30' before New Moon",
+        "length": "9°00'",
+        "quality": "Unfavorable (Family Unhappiness + Declining Life Arc)",
+        "electional": "Unfavorable for starting new enterprises (will cause grief later); avoid major commitments.",
+        "natal": "Not conducive to family happiness (especially in female horoscopes); second half of life less happy than first; life trajectory: early success, later decline; domestic challenges throughout life.",
+        "medical": "No specific guidance provided."
+      },
+      {
+        "number": 28,
+        "range": "8°30' before New Moon to New Moon",
+        "length": "8°30'",
+        "quality": "Most Unfavorable (Mirrors House I)",
+        "electional": "Adverse to any enterprise or journey; high danger for illnesses; avoid all major activities if possible.",
+        "natal": "Similar to House I: life marked by unusual challenges; maximum vulnerability; requires extraordinary caution and wisdom; success demands exceptional effort.",
+        "medical": "Diseases bring danger; may be life‑threatening; require immediate intervention.",
+        "spiritual": "Being born at the dark of the Moon can indicate a soul that chose a challenging incarnation for rapid spiritual growth – the darkness before dawn."
+      }
+    ],
+    "calculation_method": {
+      "step1": "Determine angular distance from Moon to Sun (Moon Longitude – Sun Longitude, normalized to 0–360°)",
+      "step2": "Identify which house range the result falls into",
+      "step3": "Interpret according to context (natal, electional, medical, transit)"
+    },
+    "integration_with_other_systems": [
+      "Traditional Vedic Nakshatras",
+      "Western lunar day interpretations",
+      "Lunar phase work",
+      "Electional astrology rules",
+      "Medical astrology protocols"
+    ]
+  },
+  "traditional_astrology": {
+    "essential_dignity": {
+      "table": [
+        { "dignity": "Domicile", "points": 5, "meaning": "Planet in sign it rules", "interpretation": "Like a person in their own home – maximum comfort and agency." },
+        { "dignity": "Exaltation", "points": 4, "meaning": "Planet in sign of greatest honor", "interpretation": "Like a guest of honor – respected, empowered, performing excellently." },
+        { "dignity": "Triplicity", "points": 3, "meaning": "Planet associated with element of its sign", "interpretation": "Like having allies of your tribe – moderate support and understanding." },
+        { "dignity": "Term (Bounds)", "points": 2, "meaning": "Planet in one of five unequal sub‑divisions of a sign", "interpretation": "Like having local jurisdiction – limited but real authority." },
+        { "dignity": "Face (Decan)", "points": 1, "meaning": "Planet in 10° section it rules", "interpretation": "Like having your face recognized – slight advantage, minimal power." },
+        { "dignity": "Detriment", "points": -5, "meaning": "Planet opposite its domicile", "interpretation": "Like being in enemy territory – hostile environment, constant struggle." },
+        { "dignity": "Fall", "points": -4, "meaning": "Planet opposite its exaltation", "interpretation": "Like a disgraced official – stripped of honor and capacity." },
+        { "dignity": "Peregrine", "points": -5, "meaning": "Lacking ALL essential dignity", "interpretation": "Like a homeless wanderer – no resources, no support, vulnerable." }
+      ],
+      "triplicity_rulers": {
+        "Fire": { "day": "Sun", "night": "Jupiter", "participating": "Saturn" },
+        "Earth": { "day": "Venus", "night": "Moon", "participating": "Mars" },
+        "Air": { "day": "Saturn", "night": "Mercury", "participating": "Jupiter" },
+        "Water": { "day": "Venus", "night": "Mars", "participating": "Moon" }
+      },
+      "egyptian_terms": {
+        "Aries": [
+          { "range": "0°‑6°", "ruler": "Jupiter" },
+          { "range": "6°‑12°", "ruler": "Venus" },
+          { "range": "12°‑20°", "ruler": "Mercury" },
+          { "range": "20°‑25°", "ruler": "Mars" },
+          { "range": "25°‑30°", "ruler": "Saturn" }
+        ]
+      },
+      "faces": {
+        "calculation": "Each sign divided into three 10° decans; rulership follows Chaldean order: Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon.",
+        "example": "Aries decans: 0‑10° Mars, 10‑20° Sun, 20‑30° Venus."
+      }
+    },
+    "accidental_dignity": {
+      "house_strength": {
+        "angular": { "houses": [1,4,7,10], "points": "+5 (1st/10th), +4 (4th/7th/11th)" },
+        "succedent": { "houses": [2,5,8,11], "points": "+2" },
+        "cadent": { "houses": [3,6,9,12], "points": "+1 (9th), 0 (3rd/6th), -5 (12th), -2 (8th/6th)" }
+      },
+      "motion": {
+        "direct": "+4",
+        "swift": "+2",
+        "retrograde": "-5",
+        "slow": "-2"
+      },
+      "combustion": {
+        "cazimi": { "orb": "0°17'", "points": "+5", "interpretation": "In the heart of the Sun – blessed, protected, amplified." },
+        "under_beams": { "orb": "17°", "points": "weakened", "interpretation": "Overwhelmed by solar light; diminished visibility and power." },
+        "combust": { "orb": "8°30'", "points": "-5", "interpretation": "Burned up, destroyed, rendered ineffective; one of worst debilities." }
+      },
+      "fixed_stars": {
+        "benefic": [
+          { "star": "Regulus", "position": "29° Leo", "points": "+6", "meaning": "Success, power, nobility" },
+          { "star": "Spica", "position": "24° Libra", "points": "+5", "meaning": "Gifts, grace, artistic success" },
+          { "star": "Fomalhaut", "position": "4° Pisces", "points": "+5", "meaning": "Spiritual ideals, immortality" },
+          { "star": "Aldebaran", "position": "10° Gemini", "points": "+5", "meaning": "Courage, eloquence (if ethical)" }
+        ],
+        "malefic": [
+          { "star": "Algol", "position": "26° Taurus", "points": "-5", "meaning": "Violence, beheading, extreme misfortune" },
+          { "star": "Antares", "position": "10° Sagittarius", "meaning": "Rashness, warfare" }
+        ],
+        "orb": "1°"
+      }
+    },
+    "aspect_dynamics": {
+      "partile_vs_platick": {
+        "partile": "Planets at exact same degree (even in different signs) – maximum strength, 'strong argument for performance' in Horary.",
+        "platick": "Planets within orb but not exact – weaker but still active."
+      },
+      "applying_vs_separating": {
+        "applying": "Angle decreasing; energy building; matter still forming.",
+        "separating": "Angle increasing; energy dissipating; matter past."
+      },
+      "complex_dynamics": {
+        "reception": {
+          "definition": "Two planets in each other's dignity (by house, triplicity, or term).",
+          "mutual_reception": "Both in each other's domicile – cooperation despite difficult aspects; can perfect a matter even when aspects are doubtful.",
+          "interpretation": "Like two diplomats from enemy nations who personally respect each other."
+        },
+        "translation_of_light": {
+          "definition": "A swift planet separates from one heavier planet and immediately applies to another, transferring their 'virtue'.",
+          "effect": "Brings two planets into contact; often indicates a third party facilitating a matter.",
+          "horary": "Shows how a matter will be accomplished even when significators don't directly aspect."
+        },
+        "collection_of_light": {
+          "definition": "Two significators do not aspect each other, but both aspect a heavier planet, which receives them in dignity.",
+          "effect": "A powerful third party brings the two together; matter perfects through the collector.",
+          "horary": "Shows a benefactor, mediator, or situation that resolves the question."
+        },
+        "prohibition": {
+          "definition": "A swift planet intervenes and aspects a significator before the main aspect perfects, stopping it.",
+          "effect": "Obstruction, delay, or prevention.",
+          "horary": "Shows obstacles that prevent the querent's desired outcome."
+        },
+        "refrenation": {
+          "definition": "An applying planet turns retrograde before perfecting the aspect.",
+          "effect": "Withdrawal, change of mind, backing out.",
+          "horary": "Querent or quesited changes their mind; deal falls through."
+        }
+      }
+    },
+    "predictive_techniques": {
+      "primary_directions": {
+        "status": "Gold standard in traditional astrology",
+        "principle": "1° of arc ≈ 1 year of life",
+        "applications": ["Life expectancy (Hyleg & Alcochoden)", "Timing major life events", "Activation of natal potentials"],
+        "complexity": "Mathematically intensive; requires spherical trigonometry."
+      },
+      "secondary_progressions": {
+        "principle": "1 day = 1 year",
+        "interpretation": "Progressed Moon (2.5 years per sign) shows emotional focus; progressed Sun (30 years per sign) shows life phase; progressed angles show environmental shifts."
+      },
+      "solar_return": {
+        "definition": "Chart for exact moment Sun returns to natal position each year, cast for current location.",
+        "interpretation": "Themes for the year; angular planets especially important; aspects to natal chart show how year's themes interact with birth potentials."
+      },
+      "transits": {
+        "principle": "Current planetary positions aspecting natal chart.",
+        "outer_planets": "Major life themes",
+        "inner_planets": "Daily/weekly themes",
+        "orbs": "Typically 1‑2° for precision."
+      }
+    },
+    "arabic_parts": {
+      "general_formula": "Lot = Ascendant + Point A – Point B (all ecliptic longitude, normalized 0‑360°)",
+      "sect_rule": "Day (Sun above horizon) and night formulas may be reversed.",
+      "key_lots": [
+        {
+          "name": "Lot of Fortune",
+          "day": "Asc + Moon – Sun",
+          "night": "Asc + Sun – Moon",
+          "domain": "Physical body, material circumstances, general fortune, health, wealth"
+        },
+        {
+          "name": "Lot of Spirit",
+          "day": "Asc + Sun – Moon",
+          "night": "Asc + Moon – Sun",
+          "domain": "Voluntary initiatives, ambition, action, livelihood, reputation"
+        },
+        {
+          "name": "Lot of Necessity",
+          "formula": "Asc + Fortune – Mercury",
+          "domain": "Constraints, struggles, what we must deal with"
+        },
+        {
+          "name": "Lot of Eros",
+          "day": "Asc + Venus – Spirit",
+          "night": "Asc + Spirit – Venus",
+          "domain": "Friendship, love, desire"
+        },
+        {
+          "name": "Lot of Father",
+          "day": "Asc + Sun – Saturn",
+          "night": "Asc + Saturn – Sun"
+        },
+        {
+          "name": "Lot of Mother",
+          "day": "Asc + Venus – Moon",
+          "night": "Asc + Moon – Venus"
+        }
+      ],
+      "interpretation_three_factors": [
+        "Sign placement (element, modality)",
+        "House placement (life area)",
+        "Condition of ruler (how the lot manifests)"
+      ]
+    },
+    "asteroid_summary": {
+      "ceres": "Mother Goddess; nurturing, grief, unconditional love, cycles of growth.",
+      "pallas": "Warrior Queen; pattern recognition, strategic wisdom, justice, creative intelligence.",
+      "juno": "Divine Consort; marriage, commitment, soul contracts, power dynamics in relationships.",
+      "vesta": "Eternal Flame; devotion, sacrifice, focused commitment, sacred fire.",
+      "chiron": "Wounded Healer; deep wounds, healing through wounds, teaching from pain, initiation.",
+      "nessus": "Abuser/Transformer; abuse patterns, trauma, shadow sexuality, potential for profound healing if faced."
+    },
+    "midpoints": {
+      "definition": "The midpoint between two planets creates an axis; a third planet contacting it activates the combined energy.",
+      "notation": "Sun/Moon = Mercury means Mercury is at the midpoint of Sun and Moon, mediating or expressing their blend.",
+      "orb": "Typically 1‑2° for major insights.",
+      "example": "Sun/Uranus = Jupiter/Neptune {0°05'} – identity electrified by genius finds expression through visionary expansion."
+    }
+  },
+  "unified_psychic_astrology": {
+    "version": "2026.01.29",
+    "methodology": "Integration of Natal Placements, Midpoints, Asteroids, and the 'Clair' Rulership System",
+    "faculties": [
+      {
+        "name": "Clairvoyance",
+        "description": "Clear seeing – visual perception of non‑physical phenomena.",
+        "rulers": ["Neptune", "Uranus", "Moon", "Pluto", "Pisces", "Virgo"],
+        "aspect_indicators": ["Mercury‑Neptune easy aspects", "Mercury in Water signs", "Neptune in 1st/3rd/12th"],
+        "keywords": {
+          "visual": ["clear seeing", "visions", "inner sight", "auras", "spirit recognition", "remote viewing", "premonition"],
+          "cognitive": ["symbolism", "visual learning", "aesthetic sensitivity", "pattern recognition through imagery"]
+        },
+        "interpretation": "Clairvoyance manifests as the ability to perceive non‑physical phenomena through the visual faculty. Strong Neptune‑Uranus contacts suggest sudden, lightning‑bolt visions. Moon emphasis indicates flowing, receptive sight. Pluto involvement brings x‑ray vision into hidden realms.",
+        "chart_signatures": {
+          "strong": "Neptune in 1st trine Mercury in Scorpio, Moon in Pisces",
+          "moderate": "Uranus in 3rd sextile Neptune, Sun in 12th",
+          "latent": "Neptune aspects to personal planets, Pisces stellium"
+        },
+        "development_practices": ["Scrying (crystal gazing, water gazing)", "Visualization meditation", "Aura reading exercises", "Symbol interpretation work", "Art as channeling practice"]
+      },
+      {
+        "name": "Clairsentience",
+        "description": "Clear feeling – emotional and somatic perception of energies.",
+        "rulers": ["Neptune", "Water signs (Cancer, Scorpio, Pisces)", "1st House"],
+        "aspect_indicators": ["Sun/Moon in 4th/8th/12th", "Mars‑Uranus aspects", "1st House ruler‑Neptune"],
+        "keywords": {
+          "emotional": ["clear feeling", "emotional response", "gut feelings", "empathy", "somatic intuition"],
+          "physical": ["energy detection", "physical sensations", "environment sensitivity", "skin sensitivity", "psychic touch"]
+        },
+        "interpretation": "Clairsentience is the most common psychic faculty, especially among water‑dominant charts. It manifests as feeling states, bodily sensations, and emotional knowing. The native literally feels the emotional/energetic field of others and environments.",
+        "chart_signatures": {
+          "strong": "Moon in Cancer in 1st, Neptune in 4th, Pisces rising",
+          "moderate": "Water grand trine, 8th house emphasis, Cancer Moon",
+          "latent": "Moon‑Neptune aspects, 12th house planets"
+        },
+        "challenges": ["Emotional overwhelm in crowds", "Difficulty distinguishing own feelings from others'", "Psychic sponge effect – absorbing others' energies", "Need for strong boundaries and clearing practices"],
+        "development_practices": ["Body scanning meditation", "Energy field awareness", "Emotional literacy training", "Boundary setting rituals", "Grounding and clearing protocols"]
+      },
+      {
+        "name": "Clairaudience",
+        "description": "Clear hearing – auditory perception of non‑physical sounds and messages.",
+        "rulers": ["Aquarius", "Uranus", "3rd House"],
+        "aspect_indicators": ["Mercury in Pisces/Aquarius", "Uranus/Neptune in 3rd", "Mercury‑Uranus aspects"],
+        "keywords": {
+          "auditory": ["clear hearing", "internal voices", "telepathic audio", "buzzing ears", "vibrational hearing"],
+          "communication": ["automatic writing", "channeling", "musical sensitivity", "sound healing", "rhythmic intuition"]
+        },
+        "interpretation": "Clairaudience manifests as hearing guidance, messages, or information through subtle auditory channels. May present as literal voices, musical tones, or knowing what others will say before they speak. The Uranian influence brings suddenness and clarity; Neptunian influence brings flowing, musical quality.",
+        "chart_signatures": {
+          "strong": "Mercury in Aquarius in 3rd conjunct Uranus, Neptune in 9th",
+          "moderate": "Uranus in 3rd, Mercury‑Neptune trine, Aquarius stellium",
+          "latent": "Mercury‑Uranus aspects, 3rd house emphasis"
+        },
+        "common_experiences": ["Hearing name called when alone", "Receiving verbal guidance in meditation", "Ears ringing/buzzing at significant moments", "Hearing music from other dimensions", "Automatic writing flowing without conscious thought"],
+        "development_practices": ["Toning and sound meditation", "Automatic writing sessions", "Listening meditation", "Frequency attunement", "Channeling practice (with proper protection)"]
+      },
+      {
+        "name": "Claircognizance",
+        "description": "Clear knowing – direct knowledge without sensory input.",
+        "rulers": ["Uranus", "Pluto", "9th House", "11th House"],
+        "aspect_indicators": ["Pluto/Uranus in 1st", "Uranus‑Mercury aspects", "Jupiter in 3rd"],
+        "keywords": {
+          "knowing": ["clear knowing", "instant downloads", "inner wisdom", "revelation", "conceptual certainty", "no‑logic knowing", "Akashic access"],
+          "cognitive": ["pattern recognition", "prophecy", "sudden insight"]
+        },
+        "interpretation": "Claircognizance is the most misunderstood faculty because it arrives without sensory markers. The native simply *knows* without knowing how they know. This is the signature of genius, innovation, and prophetic capacity. Strongly associated with air signs and Uranus‑Pluto contacts.",
+        "chart_signatures": {
+          "strong": "Uranus in 1st square Mercury, Pluto in 9th, Aquarius Sun",
+          "moderate": "Uranus‑Mercury trine, Jupiter in 3rd, 11th house emphasis",
+          "latent": "Air grand trine, Uranus‑Pluto aspects"
+        },
+        "common_experiences": ["Suddenly knowing the answer to complex problems", "Prophetic insights that prove accurate", "Understanding systems without formal training", "\"Lightbulb\" moments of total clarity", "Accessing information from collective consciousness", "Knowing events before they happen"],
+        "challenges": ["Difficulty explaining how you know", "Others questioning your certainty", "Mental overwhelm from constant downloads", "Knowing dark/difficult truths", "Integration time needed for insights"],
+        "development_practices": ["Trust‑building exercises", "Documentation of insights", "Pattern recognition training", "Study of prophecy and divination", "Akashic records meditation", "Mind‑mapping intuitive downloads"]
+      }
+    ],
+    "asteroid_extensions": {
+      "Kaali": {
+        "domain": "Raw psychic energy and manifestation control",
+        "interpretation": "The capacity to manifest and destroy through will alone. When prominent, indicates formidable manifestation capacity but also potential for psychic attack (given or received).",
+        "chart_signatures": [
+          "Conjunct Pluto – nuclear‑level manifestation power",
+          "Conjunct Ascendant – identity as fierce psychic force",
+          "In 8th house – occult power, potential for dark magic",
+          "Conjunct Moon – emotional energy as manifestation fuel"
+        ]
+      },
+      "Hekate": {
+        "domain": "Precognition and energy manipulation",
+        "interpretation": "Capacity for divination, especially understanding past‑present‑future simultaneously. Also indicates magical practice and energy work.",
+        "chart_signatures": [
+          "In 9th house – prophetic gifts, teaching of mysteries",
+          "Conjunct Mercury – mind as divinatory tool",
+          "In 12th house – deep occult knowledge, hedge‑riding",
+          "Conjunct Uranus – lightning‑bolt precognition"
+        ]
+      },
+      "Anubis": {
+        "domain": "Mediumship and spirit sight",
+        "interpretation": "Ability to communicate with the dead and navigate between dimensions; role as guide or initiator.",
+        "chart_signatures": [
+          "In 8th house – natural medium, death worker",
+          "Conjunct Neptune – mystical mediumship",
+          "In 12th house – shamanic journeying, spirit guide",
+          "Conjunct Moon – emotional connection to spirits"
+        ]
+      },
+      "Apollo": {
+        "domain": "Prophecy and solar intuition",
+        "interpretation": "Clear, bright, oracular knowing; inspired prophecy and artistic channeling.",
+        "chart_signatures": [
+          "Conjunct Sun – identity as oracle",
+          "In 9th house – teaching through prophecy",
+          "Conjunct Mercury – mind as prophetic channel",
+          "In 3rd house – everyday communication infused with prophetic insight"
+        ]
+      },
+      "Lilith": {
+        "domain": "Healing instinct and raw power",
+        "interpretation": "Fierce feminine healing force working outside conventional structures; natural healing gifts for taboo or shadow topics.",
+        "chart_signatures": [
+          "Conjunct Chiron – wounded healer archetype amplified",
+          "In 6th house – alternative healing practitioner",
+          "In 8th house – sexual healing, trauma resolution",
+          "Conjunct Moon – emotional healing through shadow integration"
+        ]
+      }
+    },
+    "example_profiles": {
+      "Jimmy": {
+        "primary_talent": "Precognition (Aries Sun)",
+        "secondary_talent": "Claircognizance & Deep Research",
+        "midpoint_structures": [
+          {
+            "structure": "Sun/Uranus = Jupiter/Neptune {0°05'}",
+            "interpretation": "Visionary success; identity as channel for future‑oriented, expansive spiritual vision.",
+            "effect": "Identity (Sun) is electrified by Uranian genius and expanded by Jupiter‑Neptune spiritual vision.",
+            "manifestations": ["Natural capacity for seeing future trends", "Success through original, visionary work", "Identity fulfilled through prophetic expression", "Spiritual expansion through innovation"]
+          },
+          {
+            "structure": "Mercury/Pluto = Jupiter/Uranus {0°17'}",
+            "interpretation": "Philosophical Engineer; ability to penetrate deep technical/occult structures.",
+            "effect": "Mind (Mercury) empowered by Pluto's penetrating depth and expanded by Jupiter‑Uranus breakthrough capacity.",
+            "manifestations": ["X‑ray mental vision into hidden structures", "Obsessive research leading to breakthrough insights", "Ability to engineer spiritual/occult systems", "Philosophical penetration of technical domains", "Research as spiritual practice"]
+          }
+        ],
+        "keywords_profile": {
+          "technical_structural": ["technical intuition", "structural penetration", "scientific expansion", "visionary engineering", "unconventional structure", "shamanic engineering", "engineering frequency"],
+          "claircognizant": ["lightbulb downloads", "strategic prophecy", "systemic revelation", "Akashic blueprint", "transformative insight"],
+          "research_penetration": ["Plutonic research", "Mercurial depth", "obsessive mind", "deep penetration"],
+          "innovative_prophetic": ["precognitive action", "Uranian innovation", "success aura", "monetized intuition", "philosophical drive"]
+        },
+        "primary_faculty": "Claircognizance (sudden knowing)",
+        "secondary_faculty": "Precognition (knowing the future)",
+        "tertiary_faculty": "Clairvoyance (through technical‑symbolic vision)",
+        "recommended_development": [
+          "Trust the sudden knowing (claircognizance needs confidence)",
+          "Document predictions (precognition requires validation)",
+          "Balance obsessive research with receptive allowing",
+          "Engineer systems to capture and implement insights",
+          "Share visionary work for collective benefit (Jupiter expansion)"
+        ]
+      },
+      "Jenny": {
+        "primary_talent": "Astral Projection & Exploration",
+        "secondary_talent": "Clairsentience & Empathy",
+        "planetary_placements": [
+          "Sun in Aries in 3rd – prophetic communication; identity expressed through bold, pioneering communication; natural messenger of new ideas",
+          "Moon in Gemini in 5th – astral exploration; emotional nature seeks expression through mental exploration of multiple realities; natural astral traveler",
+          "Mercury in Pisces – psychic sensitivity; mind operates in fluid, receptive, boundary‑less mode; highly empathic communication"
+        ],
+        "keywords_profile": {
+          "astral_exploratory": ["astral traveler", "spiritual explorer", "higher dimension access", "mental traveler", "dream weaver", "subconscious bridge"],
+          "empathic_receptive": ["empathic receiver", "sensitive communicator", "emotional sponge", "auric awareness", "vibrational reader", "environmental sensor", "fluid psyche"],
+          "communicative_prophetic": ["prophetic voice", "intuitive messenger", "symbolic translator", "intuitive curiosity", "psychic curiosity"],
+          "elemental": ["watery mind", "light‑hearted mediumship"]
+        },
+        "primary_faculty": "Astral Projection/OBE",
+        "secondary_faculty": "Clairsentience (empathic feeling)",
+        "tertiary_faculty": "Clairaudience (through 3rd house communication)",
+        "gifts": ["Natural astral mobility", "Fearless consciousness exploration", "Ability to translate subtle experiences into clear communication", "Light, joyful approach to psychic work (5th house)", "Intellectual curiosity about other dimensions"],
+        "challenges": ["Emotional overwhelm (Pisces Mercury)", "Difficulty maintaining boundaries with others' feelings", "Mental restlessness (Gemini Moon)", "May scatter energy through too many simultaneous explorations"],
+        "recommended_development": [
+          "Formalize astral projection practice",
+          "Keep detailed journal of explorations",
+          "Develop strong psychic protection protocols",
+          "Use communication skills to teach others",
+          "Balance exploration with grounding"
+        ]
+      }
+    }
+  },
+  "universal_person_a_template": {
+    "description": "Template for a universal astrological analysis, with all sections defined but placeholders for actual data.",
+    "metadata": {
+      "framework_name": "Universal Astrological Analysis System – Final Integrated Version",
+      "version": "7.1",
+      "description": "Complete, micro-detailed astrological framework...",
+      "last_updated": "2026-03-19",
+      "timezone": "America/New_York",
+      "universalization_policy": {
+        "identifiers_removed": ["name", "exact birth data", "addresses", "unique life events", "third-party names"],
+        "kept_as_template": ["archetypal patterns", "computational schema", "technique definitions", "interpretive rules", "scoring rubrics"],
+        "notes": "Any example values below are illustrative placeholders unless explicitly marked as measured data."
+      },
+      "data_sources": [
+        "Astrodienst PDF reports (D56, D55, D2BR2)",
+        "Client corrections and nodal confirmations",
+        "Antiscion Synastry Master Framework v2.0",
+        "Magi Astrology Definition System v2.5.0",
+        "Arroyo’s Karmic Framework",
+        "Volguine’s Solar Return Technique",
+        "Lachesis midpoint analysis",
+        "Bernadette Brady Heliacal Stars (64-star set)",
+        "Traditional medical astrology (Hippocrates, Galen, Culpeper)",
+        "Vedic astrology principles (Parashara, Jaimini)",
+        "Lunar mansion lore (Arabic, Indian)",
+        "Uranian astrology (Hamburg School)",
+        "Fixed star catalog (Ptolemy, Alvidas, Brady)",
+        "Asteroid and dwarf planet data (Ceres, Pallas, Juno, Vesta, Eris, Makemake, Haumea, Sedna)",
+        "Arabic Parts (Lot of Fortune, Spirit, Eros, Necessity, etc.)",
+        "Harmonic charts (H5, H7, H9)",
+        "Draconic chart",
+        "Local space and Astro*Carto*Graphy",
+        "Esoteric and spiritual astrology (Bailey, Rudhyar)",
+        "Modern psychological astrology (Greene, Arroyo, Forrest)",
+        "Gauquelin statistical research data"
+      ],
+      "scope": "Complete life analysis including natal, karmic, predictive, relational, medical, vocational, spiritual, esoteric, and magical applications."
+    },
+    "schema": {
+      "units": {
+        "angles": "degrees",
+        "orbs": "degrees",
+        "time": "ISO-8601",
+        "coords": "WGS84",
+        "house_system": "Placidus (default)"
+      },
+      "coordinate_systems": {
+        "zodiac": {
+          "type": "tropical",
+          "reference": "ecliptic longitude",
+          "options": ["tropical", "sidereal_lahiri", "sidereal_krishnamurti"]
+        },
+        "declination": {
+          "reference": "equatorial",
+          "notes": "Used for parallel/contra-parallel aspects and OOB analysis."
+        },
+        "antiscia": {
+          "reference_axis": "Cancer/Capricorn solstice axis",
+          "formula": "antiscia_longitude = 180° - longitude (normalized 0–360)"
+        }
+      },
+      "defaults": {
+        "aspect_sets": ["major", "minor", "declination"],
+        "default_orbs": {
+          "conjunction": 8,
+          "opposition": 8,
+          "trine": 7,
+          "square": 6,
+          "sextile": 5,
+          "quincunx": 3,
+          "semi_square": 2,
+          "sesquiquadrate": 2,
+          "semi_sextile": 2
+        }
+      }
+    },
+    "inputs": {
+      "birth_data": {
+        "subject_id": "person_a",
+        "birth_datetime_local": "REDACTED",
+        "birth_location": "REDACTED",
+        "rectification_status": "unknown",
+        "data_confidence": {
+          "datetime": "medium",
+          "location": "medium",
+          "notes": "Set confidence per field to support downstream weighting."
+        }
+      },
+      "calculation_settings": {
+        "house_system": "Placidus",
+        "ayanamsa": "Lahiri",
+        "node_type": "true_node",
+        "zodiac": "tropical",
+        "include": {
+          "asteroids": true,
+          "dwarf_planets": true,
+          "fixed_stars": true,
+          "arabic_parts": true,
+          "harmonics": [5, 7, 9],
+          "draconic": true,
+          "local_space": true
+        }
+      }
+    },
+    "natal": {
+      "angles": {
+        "asc": {"lon": null, "sign": null, "degree": null},
+        "mc": {"lon": null, "sign": null, "degree": null},
+        "desc": {"lon": null, "sign": null, "degree": null},
+        "ic": {"lon": null, "sign": null, "degree": null}
+      },
+      "houses": {
+        "system": "Placidus",
+        "cusps": [ { "house": 1, "lon": null }, { "house": 2, "lon": null }, ... ]
+      },
+      "bodies": { ... },
+      "aspects": { ... },
+      "elemental_balance": { ... },
+      "modal_balance": { ... },
+      "pattern_recognition": { ... }
+    },
+    "antiscia": { ... },
+    "karmic_axis": { ... },
+    "fixed_stars": { ... },
+    "predictive": { ... },
+    "relationships": { ... },
+    "medical_astrology": { ... },
+    "vocation": { ... },
+    "esoteric_spiritual": { ... },
+    "vedic": { ... },
+    "lunar_mansions": { ... },
+    "arabic_parts": { ... },
+    "harmonics": { ... },
+    "draconic": { ... },
+    "relocation": { ... },
+    "ethics": { ... },
+    "synthesis": { ... }
+  }
+}

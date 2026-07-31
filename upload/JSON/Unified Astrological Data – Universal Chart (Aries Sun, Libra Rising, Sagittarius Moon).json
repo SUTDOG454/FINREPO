@@ -1,0 +1,569 @@
+{
+  "metadata": {
+    "title": "Unified Astrological Data – Universal Chart (Aries Sun, Libra Rising, Sagittarius Moon)",
+    "version": "1.0",
+    "description": "All hard-coded data from Part I, Part II, Part III, and Methodology Compendium combined into one structured JSON.",
+    "sources": [
+      "NatalChartReading (Part I)",
+      "NatalPart2 (Part II)",
+      "SynastryEngine (Part III)",
+      "MethodologyCompendium (11‑tab reference)"
+    ],
+    "date_compiled": "2026-03-18"
+  },
+  "natal_chart": {
+    "planets": [
+      { "name": "Sun", "sign": "Aries", "deg": 20, "min": 41, "sec": 22, "long": 20.6894, "house": 7, "rx": false, "dec": "8°04′N", "speed": "fast", "dig": "Exaltation" },
+      { "name": "Moon", "sign": "Sagittarius", "deg": 10, "min": 13, "sec": 49, "long": 250.2303, "house": 3, "rx": false, "dec": "22°56′S", "speed": "fast", "dig": "Peregrine" },
+      { "name": "Mercury", "sign": "Pisces", "deg": 28, "min": 55, "sec": 11, "long": 358.9197, "house": 6, "rx": false, "dec": "2°44′S", "speed": "fast", "dig": "Fall/Detriment" },
+      { "name": "Venus", "sign": "Pisces", "deg": 4, "min": 24, "sec": 45, "long": 334.4125, "house": 5, "rx": false, "dec": "9°25′S", "speed": "fast", "dig": "Exaltation" },
+      { "name": "Mars", "sign": "Gemini", "deg": 24, "min": 26, "sec": 9, "long": 84.4358, "house": 9, "rx": false, "dec": "24°52′N", "speed": "normal", "dig": "Peregrine" },
+      { "name": "Jupiter", "sign": "Pisces", "deg": 7, "min": 26, "sec": 40, "long": 337.4444, "house": 5, "rx": false, "dec": "9°35′S", "speed": "slow", "dig": "Domicile" },
+      { "name": "Saturn", "sign": "Gemini", "deg": 29, "min": 22, "sec": 37, "long": 89.3769, "house": 9, "rx": false, "dec": "22°41′N", "speed": "slow", "dig": "Peregrine" },
+      { "name": "Uranus", "sign": "Libra", "deg": 25, "min": 58, "sec": 25, "long": 205.9736, "house": 1, "rx": true, "dec": "9°27′S", "speed": "slow", "dig": "Peregrine" },
+      { "name": "Neptune", "sign": "Sagittarius", "deg": 9, "min": 22, "sec": 45, "long": 249.3792, "house": 3, "rx": true, "dec": "20°15′S", "speed": "slow", "dig": "Peregrine" },
+      { "name": "Pluto", "sign": "Libra", "deg": 5, "min": 3, "sec": 6, "long": 185.0517, "house": 12, "rx": true, "dec": "13°43′N", "speed": "slow", "dig": "Peregrine" },
+      { "name": "Chiron", "sign": "Aries", "deg": 20, "min": 22, "sec": 21, "long": 20.3725, "house": 7, "rx": false, "dec": "8°53′N", "speed": "slow", "dig": "Peregrine" },
+      { "name": "TrueNode", "sign": "Sagittarius", "deg": 21, "min": 6, "sec": 31, "long": 261.1086, "house": 3, "rx": true, "dec": "23°08′S", "speed": "slow", "dig": "—" },
+      { "name": "POF", "sign": "Cancer", "deg": 0, "min": 21, "sec": 8, "long": 90.3522, "house": 8, "rx": false, "dec": "20°13′N", "speed": "—", "dig": "—" },
+      { "name": "Lilith", "sign": "Capricorn", "deg": 26, "min": 26, "sec": 33, "long": 296.4425, "house": 4, "rx": false, "dec": "18°03′S", "speed": "fast", "dig": "—" },
+      { "name": "Vertex", "sign": "Aries", "deg": 29, "min": 14, "sec": 43, "long": 29.2453, "house": 7, "rx": false, "dec": "—", "speed": "—", "dig": "—" }
+    ],
+    "angles": [
+      { "name": "Ascendant", "sign": "Libra", "deg": 10, "min": 48, "long": 190.8000 },
+      { "name": "MC", "sign": "Cancer", "deg": 19, "min": 0, "long": 109.0000 },
+      { "name": "Descendant", "sign": "Aries", "deg": 10, "min": 48, "long": 10.8000 },
+      { "name": "IC", "sign": "Capricorn", "deg": 19, "min": 0, "long": 289.0000 }
+    ],
+    "extended": [
+      { "name": "Ceres", "sign": "Aquarius", "deg": 27, "min": 23, "long": 327.391, "house": 5 },
+      { "name": "Pallas", "sign": "Aquarius", "deg": 5, "min": 18, "long": 305.312, "house": 4 },
+      { "name": "Juno", "sign": "Aquarius", "deg": 24, "min": 55, "long": 324.921, "house": 5 },
+      { "name": "Vesta", "sign": "Libra", "deg": 8, "min": 15, "long": 188.255, "house": 12, "rx": true },
+      { "name": "Eros", "sign": "Pisces", "deg": 7, "min": 18, "long": 337.303, "house": 5 },
+      { "name": "Pholus", "sign": "Pisces", "deg": 9, "min": 13, "long": 339.219, "house": 5 },
+      { "name": "Sedna", "sign": "Taurus", "deg": 3, "min": 5, "long": 33.083, "house": 7 },
+      { "name": "Isis", "sign": "Scorpio", "deg": 2, "min": 55, "long": 212.930, "house": 1, "rx": true },
+      { "name": "Quaoar", "sign": "Scorpio", "deg": 5, "min": 36, "long": 215.616, "house": 1, "rx": true },
+      { "name": "Ixion", "sign": "Scorpio", "deg": 8, "min": 8, "long": 218.139, "house": 2, "rx": true },
+      { "name": "Osiris", "sign": "Scorpio", "deg": 27, "min": 44, "long": 237.747, "house": 2, "rx": true },
+      { "name": "Haumea", "sign": "Virgo", "deg": 11, "min": 45, "long": 161.766, "house": 11, "rx": true },
+      { "name": "Makemake", "sign": "Leo", "deg": 16, "min": 33, "long": 136.561, "house": 11, "rx": true },
+      { "name": "Orcus", "sign": "Cancer", "deg": 22, "min": 34, "long": 112.570, "house": 10 },
+      { "name": "Psyche", "sign": "Aquarius", "deg": 5, "min": 27, "long": 305.464, "house": 4 }
+    ],
+    "house_cusps": [
+      { "h": 1, "sign": "Libra", "deg": 10, "min": 48 },
+      { "h": 2, "sign": "Scorpio", "deg": 7, "min": 0 },
+      { "h": 3, "sign": "Sagittarius", "deg": 7, "min": 0 },
+      { "h": 4, "sign": "Capricorn", "deg": 19, "min": 0 },
+      { "h": 5, "sign": "Aquarius", "deg": 26, "min": 0 },
+      { "h": 6, "sign": "Pisces", "deg": 27, "min": 0 },
+      { "h": 7, "sign": "Aries", "deg": 10, "min": 48 },
+      { "h": 8, "sign": "Taurus", "deg": 7, "min": 0 },
+      { "h": 9, "sign": "Gemini", "deg": 7, "min": 0 },
+      { "h": 10, "sign": "Cancer", "deg": 19, "min": 0 },
+      { "h": 11, "sign": "Leo", "deg": 26, "min": 0 },
+      { "h": 12, "sign": "Virgo", "deg": 27, "min": 0 }
+    ],
+    "corrections": [
+      { "orig": "Moon ⚺ Venus (semi-sextile)", "corrected": "Moon □ Venus (square, 5°49′)", "severity": "Major", "impact": "Love/relationship wiring is square, not mild — creates desire tension" },
+      { "orig": "Moon ⚹ Neptune (sextile)", "corrected": "Moon ☌ Neptune (conjunction, 0°51′)", "severity": "Critical", "impact": "Moon-Neptune FUSION at < 1° — one of the chart's defining placements" },
+      { "orig": "Mars ⚹ Uranus (sextile)", "corrected": "Mars △ Uranus (trine, 1°32′)", "severity": "Major", "impact": "Air Grand Trine confirmed: Mars/Uranus/Juno — Aries Point direction" },
+      { "orig": "Venus ⚹ Neptune (sextile)", "corrected": "Venus □ Neptune (square, 4°57′)", "severity": "Major", "impact": "Romantic idealization operates as challenge tension, not ease" },
+      { "orig": "Mercury ⚹ Pluto (sextile)", "corrected": "Mercury ☍ Pluto (opposition, 6°08′)", "severity": "Major", "impact": "Mind under transformative pressure — obsessive/depth thinking" },
+      { "orig": "Pluto □ ASC (square)", "corrected": "Pluto ☌ ASC (conjunction, 5°45′)", "severity": "Critical", "impact": "Pluto IS on the Libra Ascendant — Scorpionic presentation, not square tension" },
+      { "orig": "Moon □ Mars (square)", "corrected": "No clean aspect (165.8° — wide opp, outside orb)", "severity": "Moderate", "impact": "Moon-Mars energy link is absent in standard systems; remove from scoring" },
+      { "orig": "Moon □ Sun (square)", "corrected": "Wide trine territory (130.5° — exceeds 10° orb)", "severity": "Moderate", "impact": "Sun-Moon apply orbs per system; use 130° note, not square" },
+      { "orig": "Chart Sect: Night", "corrected": "Day Chart (Sun H7 = above horizon)", "severity": "Critical", "impact": "Changes POF formula, sect benefic/malefic assignments, and triplicity rulerships" },
+      { "orig": "POF: Cancer 0°21′ (astro.com)", "corrected": "Day formula → Gemini 0°20′ (1° discrepancy)", "severity": "Note", "impact": "Astro.com likely uses house cusp data; provided Cancer figure accepted from source" }
+    ],
+    "aspects": [
+      { "a": "Sun", "b": "Chiron", "asp": "Conjunction", "sym": "☌", "angle": 0, "orb": "0°19′", "tier": 1, "type": "major", "qual": "Merging", "note": "Wounds and identity fused — The Wounded Healer archetype is the Sun itself" },
+      { "a": "Sun", "b": "TrueNode", "asp": "Trine", "sym": "△", "angle": 120, "orb": "0°25′", "tier": 1, "type": "major", "qual": "Harmonious", "note": "Solar purpose exactly aligned with karmic North Node path" },
+      { "a": "Mercury", "b": "Saturn", "asp": "Square", "sym": "□", "angle": 90, "orb": "0°27′", "tier": 1, "type": "major", "qual": "Challenging", "note": "Mercury at 29° Pisces □ Saturn at 29° Gemini — almost exact; structured vs boundless thought" },
+      { "a": "Moon", "b": "Ascendant", "asp": "Sextile", "sym": "⚹", "angle": 60, "orb": "0°34′", "tier": 1, "type": "major", "qual": "Harmonious", "note": "Emotional nature flows naturally into the outward persona" },
+      { "a": "Venus", "b": "Pluto", "asp": "Quincunx", "sym": "⚻", "angle": 150, "orb": "0°38′", "tier": 1, "type": "minor", "qual": "Karmic", "note": "Love and transformation in fated, uneasy tension — love demands complete surrender" },
+      { "a": "Chiron", "b": "TrueNode", "asp": "Trine", "sym": "△", "angle": 120, "orb": "0°44′", "tier": 1, "type": "major", "qual": "Harmonious", "note": "Wound-healing IS the soul's evolutionary direction — tightly fated" },
+      { "a": "Moon", "b": "Uranus", "asp": "Semisquare", "sym": "∠", "angle": 45, "orb": "0°44′", "tier": 1, "type": "minor", "qual": "Tense", "note": "Emotional disruption and innovation — sudden feeling-state shifts" },
+      { "a": "Moon", "b": "Neptune", "asp": "Conjunction", "sym": "☌", "angle": 0, "orb": "0°51′", "tier": 1, "type": "major", "qual": "Merging", "note": "CRITICAL: Moon fused with Neptune at < 1° — psychic emotional sensitivity, boundlessness" },
+      { "a": "Venus", "b": "Chiron", "asp": "Semisquare", "sym": "∠", "angle": 45, "orb": "0°57′", "tier": 1, "type": "minor", "qual": "Tense", "note": "Love pattern linked to wound-site; romantic encounters trigger healing process" },
+      { "a": "Saturn", "b": "POF", "asp": "Conjunction", "sym": "☌", "angle": 0, "orb": "0°58′", "tier": 1, "type": "major", "qual": "Merging", "note": "CRITICAL: Saturn exactly on Part of Fortune — fortune requires discipline; joy = mastery" },
+      { "a": "Neptune", "b": "Ascendant", "asp": "Sextile", "sym": "⚹", "angle": 60, "orb": "1°25′", "tier": 2, "type": "major", "qual": "Harmonious", "note": "Persona has Neptunian quality — mystical, artistic, idealistic outer manner" },
+      { "a": "Mercury", "b": "POF", "asp": "Square", "sym": "□", "angle": 90, "orb": "1°26′", "tier": 2, "type": "major", "qual": "Challenging", "note": "Mind operates in tension with Fortune path — over-thinking blocks abundance flow" },
+      { "a": "Mars", "b": "Uranus", "asp": "Trine", "sym": "△", "angle": 120, "orb": "1°32′", "tier": 2, "type": "major", "qual": "Harmonious", "note": "Part of Air Grand Trine — inventive action, brilliant innovation, freedom-seeking drive" },
+      { "a": "Jupiter", "b": "Neptune", "asp": "Square", "sym": "□", "angle": 90, "orb": "1°56′", "tier": 2, "type": "major", "qual": "Challenging", "note": "Philosophical idealism vs spiritual dissolution — grandiose visions needing discernment" },
+      { "a": "Moon", "b": "Jupiter", "asp": "Square", "sym": "□", "angle": 90, "orb": "2°47′", "tier": 2, "type": "major", "qual": "Challenging", "note": "Emotional excess, philosophical restlessness; hunger for meaning without structure" },
+      { "a": "Jupiter", "b": "Pluto", "asp": "Quincunx", "sym": "⚻", "angle": 150, "orb": "2°23′", "tier": 2, "type": "minor", "qual": "Karmic", "note": "Transformative power and expansive faith operate at cross-purposes" },
+      { "a": "Mercury", "b": "Uranus", "asp": "Quincunx", "sym": "⚻", "angle": 150, "orb": "2°57′", "tier": 2, "type": "minor", "qual": "Karmic", "note": "Genius-level mind but erratic — insight arrives in lightning flashes, not linear logic" },
+      { "a": "Venus", "b": "Jupiter", "asp": "Conjunction", "sym": "☌", "angle": 0, "orb": "3°02′", "tier": 2, "type": "major", "qual": "Merging", "note": "Great Benefic pair in Pisces — supreme creative generosity; artistic and romantic abundance" },
+      { "a": "Mars", "b": "TrueNode", "asp": "Opposition", "sym": "☍", "angle": 180, "orb": "3°20′", "tier": 2, "type": "major", "qual": "Challenging", "note": "Action/drive in tension with karmic purpose — must align willpower with soul direction" },
+      { "a": "Saturn", "b": "Uranus", "asp": "Trine", "sym": "△", "angle": 120, "orb": "3°24′", "tier": 2, "type": "major", "qual": "Harmonious", "note": "Structure and innovation flow together — architect of unusual systems; reform through discipline" },
+      { "a": "Sun", "b": "Mars", "asp": "Sextile", "sym": "⚹", "angle": 60, "orb": "3°45′", "tier": 2, "type": "major", "qual": "Harmonious", "note": "Solar vitality flows into Mars action — confident, bold, self-directed leadership" },
+      { "a": "Venus", "b": "POF", "asp": "Trine", "sym": "△", "angle": 120, "orb": "4°03′", "tier": 2, "type": "major", "qual": "Harmonious", "note": "Venus (chart ruler) trines Fortune — joy comes through love, beauty, and creative abundance" },
+      { "a": "Mars", "b": "Chiron", "asp": "Sextile", "sym": "⚹", "angle": 60, "orb": "4°03′", "tier": 2, "type": "major", "qual": "Harmonious", "note": "Healing power flows through direct, courageous action" },
+      { "a": "Uranus", "b": "POF", "asp": "Trine", "sym": "△", "angle": 120, "orb": "4°23′", "tier": 2, "type": "major", "qual": "Harmonious", "note": "Fortune arrives through innovation, originality, and unexpected turns" },
+      { "a": "Mercury", "b": "Mars", "asp": "Square", "sym": "□", "angle": 90, "orb": "4°29′", "tier": 3, "type": "major", "qual": "Challenging", "note": "Mental aggression, argumentative brilliance; sharp mind can cut too deep" },
+      { "a": "Moon", "b": "Pluto", "asp": "Sextile", "sym": "⚹", "angle": 60, "orb": "5°11′", "tier": 3, "type": "major", "qual": "Harmonious", "note": "Deep emotional perception — psychological insight flows naturally" },
+      { "a": "Sun", "b": "Uranus", "asp": "Opposition", "sym": "☍", "angle": 180, "orb": "5°17′", "tier": 3, "type": "major", "qual": "Challenging", "note": "Identity (Aries H7) vs Freedom (Libra H1) — partnership-versus-autonomy defining tension" },
+      { "a": "Uranus", "b": "Chiron", "asp": "Opposition", "sym": "☍", "angle": 180, "orb": "5°36′", "tier": 3, "type": "major", "qual": "Challenging", "note": "Wounded rebel archetype — freedom drive linked to core wound site" },
+      { "a": "Saturn", "b": "Pluto", "asp": "Square", "sym": "□", "angle": 90, "orb": "5°40′", "tier": 3, "type": "major", "qual": "Challenging", "note": "Generational challenge: dismantling old structures; karma requires total overhaul" },
+      { "a": "Moon", "b": "Venus", "asp": "Square", "sym": "□", "angle": 90, "orb": "5°49′", "tier": 3, "type": "major", "qual": "Challenging", "note": "Emotional needs conflict with love style — mother wound intersects relationship patterns" },
+      { "a": "Mars", "b": "POF", "asp": "Conjunction", "sym": "☌", "angle": 0, "orb": "5°55′", "tier": 3, "type": "major", "qual": "Merging", "note": "Mars activates Fortune zone — vitality and drive are vehicles for prosperity" },
+      { "a": "Mercury", "b": "Pluto", "asp": "Opposition", "sym": "☍", "angle": 180, "orb": "6°08′", "tier": 3, "type": "major", "qual": "Challenging", "note": "Mind penetrates hidden realms — psychological depth, obsessive thinking potential" },
+      { "a": "Pluto", "b": "Ascendant", "asp": "Conjunction", "sym": "☌", "angle": 0, "orb": "5°45′", "tier": 3, "type": "major", "qual": "Merging", "note": "CORRECTED from square: Pluto on Libra Ascendant — persona is Scorpionic intensity in Libra clothing" },
+      { "a": "Venus", "b": "Neptune", "asp": "Square", "sym": "□", "angle": 90, "orb": "4°57′", "tier": 3, "type": "major", "qual": "Challenging", "note": "CORRECTED from sextile: Romantic idealization operates as challenge — love triggers dissolution" }
+    ],
+    "midpoint_pictures": [
+      { "pair": "♃/⚷ → ☿", "label": "Jupiter/Chiron → Mercury", "orb": "0°01′ EXACT", "significance": "★★★★★", "reading": "Mercury stands at the exact midpoint of Jupiter and Chiron. The wounded teacher's wisdom IS the voice of this mind. Communication is the instrument of healing philosophy. Writing, speaking, counseling all carry the healer-teacher archetype." },
+      { "pair": "♃/♇ → ☊", "label": "Jupiter/Pluto → North Node", "orb": "0°08′ EXACT", "significance": "★★★★★", "reading": "The soul's North Node purpose (evolutionary direction) is activated by the Jupiter/Pluto midpoint. Destiny involves transformative power and philosophical expansion — the soul's path is through influence, depth wisdom, and abundance mastery." },
+      { "pair": "♀/♂ → Vx", "label": "Venus/Mars → Vertex", "orb": "0°11′ EXACT", "significance": "★★★★★", "reading": "The Vertex (fated encounter point) sits exactly on the Venus/Mars midpoint. Fated relationships carry intense erotic and romantic charges. Life-changing partnerships are written into the chart as a core fate signature." },
+      { "pair": "Su/Mo → Sa/⊕", "label": "Sun/Moon → Saturn & POF (135°)", "orb": "~1°", "significance": "★★★★☆", "reading": "The Sun/Moon midpoint (core self-integration) is triggered at 135° by both Saturn and the Part of Fortune simultaneously. Personal integration requires discipline (Saturn) and is linked to the fortune path. Tension between emotional and solar drives resolves through structured effort." },
+      { "pair": "♀/♃ → ☉±45°", "label": "Venus/Jupiter → Sun (semisquare)", "orb": "0°24′", "significance": "★★★★☆", "reading": "The Sun activates the Venus/Jupiter abundance midpoint. Solar identity and creative wealth flow are tightly linked — being oneself IS the source of creative abundance." },
+      { "pair": "Su/♃ → 0° Pis", "label": "Sun/Jupiter midpoint → ASC (180°)", "orb": "~1°", "significance": "★★★☆☆", "reading": "The Ascendant activates the Sun/Jupiter midpoint. The outward persona amplifies the solar/Jupiterian themes — a naturally expansive, optimistic, 'bigger than life' presentation." },
+      { "pair": "Su/☊ → Aq", "label": "Sun/Node midpoint → Aquarius", "orb": "—", "significance": "★★★☆☆", "reading": "Aquarius 20°54′ — the Sun/Node midpoint zone. Innovations and group-oriented ideas carry karmic weight. The soul's direction involves Aquarian themes: originality, collective awareness, future-visioning." },
+      { "pair": "♀/♇ → ☊±0°", "label": "Venus/Pluto → North Node (direct)", "orb": "1°38′", "significance": "★★★★☆", "reading": "The North Node activates the Venus/Pluto midpoint. Evolutionary path runs through deep, transformative love — the soul's growth catalyst is love that changes everything." }
+    ],
+    "configurations": [
+      {
+        "type": "AIR GRAND TRINE",
+        "glyph": "△△△",
+        "bodies": ["Mars ♊ H9", "Uranus ♎ H1", "Juno ♒ H5"],
+        "orbs": ["1°32′", "0°48′", "1°05′"],
+        "element": "Air",
+        "color": "#70a8c8",
+        "reading": "One of the most technically precise configurations in this chart. Three Air-sign placements form a nearly perfect Grand Trine with all orbs under 2°. Mars in late Gemini (the intellectual soldier), Uranus in Libra Rx (the brilliant individualist in the 1st house), and Juno in Aquarius (the archetype of the soulmate/partner) create a self-sustaining circuit of intellectual electricity. This native thinks in webs, not lines — connecting ideas across domains with natural brilliance. The Uranian influence on the Ascendant feeds revolutionary insight directly into the persona, while Mars channels it through communication, teaching, and 9th-house philosophy. Juno's presence links this intellectual current to the partner bond — relationships that work best are those built on mental kinship. The danger of Grand Trines is complacency: the circuit runs so smoothly it can bypass growth. This trine must be consciously activated through challenge."
+      },
+      {
+        "type": "T-SQUARE (MUTABLE-FIXED HYBRID)",
+        "glyph": "□□☍",
+        "bodies": ["Mercury ♓ H6 (apex axis)", "Saturn ♊ H9 (apex)", "Pluto ♎ H12 (base)", "POF ♋ H8 (conj Saturn)"],
+        "orbs": ["Me □ Sa: 0°27′ EXACT", "Me ☍ Pl: 6°08′", "Sa □ Pl: 5°40′"],
+        "element": "Mutable-Fixed",
+        "color": "var(--crimson, #c2415a)",
+        "reading": "Mercury at 29° Pisces squares Saturn at 29° Gemini with only 0°27′ orb — one of the tightest aspects in the entire chart. The 29th degree (anaretic/critical degree) in BOTH planets intensifies this square enormously. Mercury in Pisces falls (in traditional dignity), already struggling with precise linear thinking, and Saturn in Gemini demands rigor, structure, and clear communication. The square creates lifelong tension between boundless imaginative perception (Mercury Pisces) and the need for disciplined intellectual frameworks (Saturn Gemini). Pluto in Libra H12 opposes Mercury from the hidden-sector — the unconscious runs a transformative undercurrent through all thought processes. The missing leg of this T-Square would be at approximately 29° Virgo: integrating body, health discipline, and practical discernment would complete the circuit. The Part of Fortune conjunct Saturn amplifies the Saturn apex — fortune is tied to mastering this mental tension, turning Piscean imagination into disciplined craft."
+      },
+      {
+        "type": "YOD — FINGER OF GOD",
+        "glyph": "⚻⚻⚹",
+        "bodies": ["Venus ♓ H5 (base)", "Sedna ♉ H7 (base)", "Pluto ♎ H12 (apex)"],
+        "orbs": ["Ve ⚹ Se: ~1°3′", "Ve ⚻ Pl: 0°38′", "Se ⚻ Pl: ~2°"],
+        "element": "Mutable/Fixed/Cardinal",
+        "color": "var(--violet, #8b5cf6)",
+        "reading": "Venus and Sedna (the deep-space dwarf planet of spiritual exile, the ultra-long cycle feminine archetype) form a sextile with both bodies simultaneously quincunxing Pluto at the apex. The Yod is the \"Finger of God\" — it points at the apex planet as a fated life direction the individual cannot ignore and cannot reach through normal means. Pluto in H12 is already a deeply hidden, psychological-underworld placement. The Yod directs both Venusian love-power and Sedna's primordial feminine depth directly into that Pluto/12th house zone. This describes a life trajectory involving transformation through hidden, unconscious, or even karmic romantic dynamics. Crisis around love and intimacy is not random — it is fated as the exact mechanism through which Plutonian evolution occurs. Sedna's mythological resonance (the great goddess betrayed) adds a layer of ancestral feminine wound to the Venus/Pluto axis."
+      }
+    ],
+    "stellia": [
+      { "sign": "Pisces", "house": 5, "count": 5, "planets": ["Venus 4°24′ (exalt)", "Eros 7°18′", "Jupiter 7°26′ (domicile)", "Pholus 9°13′", "Mercury 28°55′ (fall)"], "note": "Core Creative-Romantic Stellium. Venus/Eros/Jupiter within 5° — extraordinary romantic and artistic concentration. Chart ruler (Venus) fused with the Great Benefic (Jupiter) in their shared domicile/exaltation sign. This house stellium describes a person whose 5th house (creativity, love, joy, children, self-expression) IS the dominant life arena." },
+      { "sign": "Aries", "house": 7, "count": 5, "planets": ["Chiron 20°22′ (exact ☌ Sun)", "Sun 20°41′ (exalted)", "Kaali 16°45′", "Cupido 26°38′", "Vertex 29°14′"], "note": "The Wounded Solar 7th House. Exalted Sun conjunct Chiron in the house of partnership. Identity and wounds operate in the partnership zone. Fated relationships (Vertex) carry charged desire (Cupido). The native heals through relationship — and the partner zone is the primary stage for the Sun's exaltation." },
+      { "sign": "Sagittarius", "house": 3, "count": 3, "planets": ["Neptune 9°22′ Rx", "Moon 10°13′", "TrueNode 21°06′ Rx"], "note": "Mystical Communication Stellium. Moon fused with Neptune at < 1° in the house of mind, communication, and local environment. The thinking process is visionary, permeable, and psychically receptive. North Node here adds: the soul's evolutionary direction flows THROUGH this Moon-Neptune mystical mind. Writing, speaking, or communicating from a dreamlike, intuitive, or spiritual register is the karmic task." },
+      { "sign": "Gemini", "house": 9, "count": 3, "planets": ["Mars 24°26′", "Saturn 29°22′ (anaretic)", "Pandora 17°38′"], "note": "Philosophical Discipline Stellium. Mars-Saturn conjunction in Gemini's 9th house: disciplined intellectual warrior seeking truth. Saturn at 29° (anaretic) adds urgency and intensity to the Gemini energy. The life force (Mars) and structure (Saturn) are fused in the domain of higher learning, philosophy, travel, and world-view building." }
+    ],
+    "dignities": [
+      { "planet": "Sun", "sign": "Aries", "status": "Exaltation", "score": "+4", "impl": "Solar identity operates at its most honored and elevated. Natural leadership confidence. Can tend toward idealization of the self; the fall challenge is overreach." },
+      { "planet": "Venus", "sign": "Pisces", "status": "Exaltation", "score": "+4", "impl": "Chart ruler exalted — love, beauty, creativity operate at maximum elevation. Idealized romanticism, artistic transcendence, spiritual generosity in relating." },
+      { "planet": "Jupiter", "sign": "Pisces", "status": "Domicile", "score": "+5", "impl": "Final dispositor at home. Pisces Jupiter is the engine of the whole chart. Spiritual abundance, mystical expansion, boundless generosity. All chains terminate here." },
+      { "planet": "Mercury", "sign": "Pisces", "status": "Fall", "score": "-4", "impl": "Mercury is in its fall in Pisces AND at 29° (anaretic degree). Communication struggles with precision; the mind operates through metaphor, image, and feeling rather than logic. The Mercury □ Saturn confirms the structural tension." },
+      { "planet": "Moon", "sign": "Sagittarius", "status": "Peregrine", "score": "0", "impl": "No essential dignity; expressed entirely through house (3rd) and aspects (Neptune conjunction dominant). The Moon's color comes entirely from its fusion with Neptune." },
+      { "planet": "Mars", "sign": "Gemini", "status": "Peregrine", "score": "0", "impl": "Mars without essential dignity — operates entirely through sign and house energy. Gemini Mars: restless, multi-directional, intellectually aggressive. 9th house: philosophical crusader." },
+      { "planet": "Saturn", "sign": "Gemini", "status": "Peregrine", "score": "0", "impl": "Saturn at 29° Gemini (anaretic) — critical degree adds urgency to Saturnian themes of communication discipline. Peregrine means the square to Mercury (0.5° exact) defines this Saturn completely." },
+      { "planet": "Uranus", "sign": "Libra", "status": "Peregrine", "score": "0", "impl": "Uranus in H1 Rx — accidents from Rx in house of self: the rebel archetype is internalized, operates as a hidden revolutionary streak that erupts outwardly. Part of Air Grand Trine." },
+      { "planet": "Pluto", "sign": "Libra", "status": "Peregrine", "score": "0", "impl": "Pluto conjunct ASC (5°45′) — the Libra Ascendant presents as balanced and diplomatic but Pluto's conjunction gives a Scorpionic undercurrent of intensity, transformation, and power beneath the surface." }
+    ],
+    "dispositor_chain": [
+      { "planet": "Sun (Aries)", "chain": "→ Mars (Gemini) → Mercury (Pisces) → Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Moon (Sag)", "chain": "→ Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Mercury (Pisces)", "chain": "→ Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Venus (Pisces)", "chain": "→ Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Mars (Gemini)", "chain": "→ Mercury (Pisces) → Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Saturn (Gemini)", "chain": "→ Mercury (Pisces) → Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Jupiter (Pisces)", "chain": "Rules self — FINAL DISPOSITOR ★★", "final": "Jupiter" },
+      { "planet": "Uranus (Libra)", "chain": "→ Venus (Pisces) → Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Neptune (Sag)", "chain": "→ Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Pluto (Libra)", "chain": "→ Venus (Pisces) → Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "TrueNode (Sag)", "chain": "→ Jupiter (Pisces) ★", "final": "Jupiter" },
+      { "planet": "Chiron (Aries)", "chain": "→ Mars → Mercury → Jupiter (Pisces) ★", "final": "Jupiter" }
+    ],
+    "full_reading": [
+      { "title": "I. Chart Overview — The Jupiterian-Venusian Mystic", "icon": "◎", "body": "Every single planet in this chart has a dispositor chain terminating at Jupiter in Pisces in the 5th house. Jupiter is the chart's final dispositor — the ultimate authority over all planetary energy. Combined with Venus exalted in Pisces (the chart ruler), this creates a Jupiter-Venus dominant signature that is among the most creative, romantic, and spiritually generative in the entire zodiac. The dominant themes — romantic idealism, artistic expression, spiritual abundance, mystical perception — are not incidental to this personality; they ARE the personality. Fire and Water elements dominate, with Air providing the communication architecture and Earth conspicuously absent. The absent Earth element is not a wound but an invitation: all practical, material, and structural concerns must be consciously cultivated rather than arising naturally. The Sun is exalted in Aries (7th house), Venus is exalted in Pisces (5th house), and Jupiter rules its own sign in Pisces (5th house). Three major planets operate at their highest essential strength. This is an extraordinarily dignified chart for romantic creativity, spiritual generosity, and artistic inspiration." },
+      { "title": "II. Core Identity — Exalted Sun Conjunct Chiron at 0°19′", "icon": "☉", "body": "The Sun sits at Aries 20°41′, the sign of its exaltation — and is fused with Chiron at 20°22′ with only 19 arc-minutes of separation. This conjunction is, effectively, the chart's central archetype. The Wounded Healer is not a peripheral figure in this life — the Wounded Healer IS the Sun, IS the identity. The native does not simply have Chironic themes; the Chironic theme is the organizing principle of the entire ego structure. Exalted Sun gives tremendous drive, confidence, and initiative (classic Aries solar qualities), but the Chiron fusion means every act of self-expression, every assertion of identity, every solar moment simultaneously touches the wound-site. The wound heals by being expressed rather than hidden. This person discovers their deepest purpose — and deepest healing — precisely when being most authentically, vividly themselves. The Sun-Node trine (0°25′ orb) confirms: this Chiron-Sun dynamic IS the evolutionary mission." },
+      { "title": "III. Moon Conjunct Neptune at 0°51′ — The Mystical Emotional Field", "icon": "☽", "body": "Moon at Sagittarius 10°13′ conjunct Neptune at Sagittarius 9°22′ with less than 1° of separation — this is one of the most emotionally and psychically significant placements in the chart. The Moon IS Neptune here; the emotional field has no clear boundary. Feelings arrive as imagery, vision, music, and spiritual experience rather than discrete emotions. There is natural psychic permeability — the native absorbs the emotional atmosphere of any room, any relationship, any encounter at a depth most people never experience. This is the source of tremendous empathy, creative inspiration, and spiritual sensitivity. The challenge is boundaries: whose feelings are being felt? Where does the native's emotional experience end and another person's begin? In Sagittarius (the philosopher, the truth-seeker), this conjunction becomes the philosopher-mystic: the mind searches for transcendent truth and finds it in the felt experience of connection with something greater. The 3rd house placement means this mystical-emotional field expresses itself through communication — speaking, writing, listening, teaching. The North Node at 21° Sagittarius in the same house confirms: evolutionary growth runs through this mystical communicative channel." },
+      { "title": "IV. Venus Conjunct Jupiter — The Great Benefic Pair in Pisces, 5th House", "icon": "♀", "body": "Venus at Pisces 4°24′ conjunct Jupiter at Pisces 7°26′ in the 5th house of creativity, romance, joy, and self-expression — both in the sign where Venus is exalted and Jupiter is domicile. This is among the most potent placements for creative, romantic, and artistic abundance in the zodiac. The 5th house is the house of the Sun's joy; Venus (chart ruler) and Jupiter (final dispositor) meet here as the chart's most elevated pair. Creative output flows abundantly and naturally. Romantic generosity is extreme — this native gives lavishly in love, sees the divine in their beloved, and experiences love as a spiritual path. The creative archetype operates through compassion, beauty, spirituality, and transcendence. Eros at Pisces 7°18′ sits virtually conjunct this pair, intensifying the erotic-romantic-creative charge. The Venus/Mars midpoint activates the Vertex at Aries 29° (0°11′ orb) — fated romantic encounters carry unmistakable life-changing weight." },
+      { "title": "V. Mars Conjunct Saturn in Gemini — The Disciplined Intellectual Driver", "icon": "♂", "body": "Mars at Gemini 24°26′ conjunct Saturn at Gemini 29°22′ (4°56′ orb) in the 9th house of philosophy, higher learning, and world-view. This is the chart's engine of discipline and structured effort. Mars provides the drive; Saturn provides the architecture; Gemini provides the intellectual domain. The result is a relentlessly driven, strategically focused mind in the pursuit of truth, knowledge, and meaning. The 9th house amplifies the philosophical dimension: this person builds elaborate frameworks for understanding life and fights (Mars) to defend and transmit them (Gemini). Saturn at 29° (anaretic degree) adds urgency — there is always a sense that there's more to learn, more to master, more to transmit before time runs out. The Mars/Saturn conjunction participates in the Air Grand Trine through Mars's trine to Uranus (1°32′) and Juno, giving the disciplined intellectual drive access to brilliant innovation. Saturn's exact conjunction with the Part of Fortune (0°58′) means this discipline IS the fortune path — mastery, rigor, and structured intellectual output are the vehicles through which material and purposeful abundance flows." },
+      { "title": "VI. Sun Opposite Uranus — The Partnership-Autonomy Axis", "icon": "☍", "body": "Sun at Aries 20° in the 7th house (partnerships) opposes Uranus at Libra 26° in the 1st house (self/persona) with 5°17′ orb. This opposition defines a fundamental life tension between the desire for partnership and the need for radical individuality. The Sun in the 7th house means the native experiences their fullest self through relationship — yet Uranus in the 1st demands complete freedom, individuation, and the right to break conventional forms. Partners activate the native's solar identity; simultaneously, the native's Uranian nature disrupts, surprises, and refuses to be contained. Relationships that offer genuine freedom and intellectual electric charge satisfy both ends of the axis. Relationships that demand conformity or suffocate individuality trigger the Uranus end with sudden, disruptive force. Pluto's conjunction to the Ascendant (5°45′) adds another layer: the Libra persona carries Plutonian depth and intensity beneath its harmonious surface. The native IS more intense than they first appear." },
+      { "title": "VII. Mercury Square Saturn at 0°27′ — Critical Degree Tension", "icon": "☿", "body": "Mercury at 29° Pisces (fall, anaretic degree) squares Saturn at 29° Gemini (anaretic degree) with only 27 arc-minutes — essentially exact. The 29th degree (the \"degree of fate\" or \"critical degree\") in BOTH planets of a tight square creates extreme intensity. Mercury in its fall in Pisces already struggles with clear, logical, linear thinking — it perceives through feeling, imagery, and intuition. Saturn demands exactness, structure, and disciplined communication. The square is a lifetime tension: the boundless imaginative mind (Mercury Pisces) vs. the demand for precise, rigorous thought (Saturn Gemini). When resolved, this produces someone who can translate mystical vision into concrete language — the poet who also writes with precision, the healer who also understands the scientific mechanism. Mercury's opposition to Pluto H12 (6°08′) adds the dimension of psychological depth and hidden mental processes. The Jupiter/Chiron midpoint exactly on Mercury (0°01′) means all of this mental struggle is simultaneously the domain of the wounded healer's wisdom: the very tension between vision and precision IS the teaching." },
+      { "title": "VIII. Air Grand Trine — Mars △ Uranus △ Juno", "icon": "△", "body": "Mars ♊, Uranus ♎ Rx, and Juno ♒ form a Grand Trine in Air signs with all three orbs under 2°. This is the chart's gift circuit — the energy that flows most naturally and brilliantly without friction. Air Grand Trines represent intellectual mastery, communicative ease, and the ability to hold multiple mental realities simultaneously. Mars in Gemini contributes dynamic intellectual drive and quick-thinking action. Uranus in Libra (1st house Rx) contributes revolutionary insight, original perspective, and a brilliant outsider view. Juno in Aquarius contributes the archetype of the ideal intellectual partner — the one who feeds the mind and matches its electric frequency. The Grand Trine's flow means this native thinks differently than others — sees connections that are invisible to the conventionally-minded. The danger (all Grand Trines carry it) is that the circuit is so self-sufficient it can bypass growth; the native may rely on natural brilliance instead of pushing into genuinely challenging territory." },
+      { "title": "IX. T-Square — Mercury □ Saturn ☍ Pluto", "icon": "□", "body": "The chart's primary tension axis: Mercury □ Saturn (0°27′ EXACT) and Mercury ☍ Pluto (6°08′) with Saturn □ Pluto (5°40′). Apex at Saturn in Gemini H9. This T-Square drives the chart's evolutionary pressure. The opposition of Mercury (Pisces, H6) to Pluto (Libra, H12) spans the axis of service-to-hidden-depths — unconscious processes (H12 Pluto) exert powerful pressure on the mind and communication function (Mercury H6). Saturn as apex in H9 demands that all this mental-psychological tension be resolved through disciplined higher learning, philosophy, and teaching. The Part of Fortune conjunct Saturn at the apex means that RESOLVING this T-Square (developing disciplined, structured, precise expression of mystical perception) is literally the fortune path. The empty leg at approximately Virgo 29° (opposite Mercury, square both Saturn and Pluto) would be activated by transiting planets through late Virgo — those periods are times of maximum resolution potential." },
+      { "title": "X. Part of Fortune — Saturn-Exact Conjunction at Cancer 0°21′, House 8", "icon": "⊕", "body": "The Part of Fortune in Cancer (0°21′) in the 8th house is conjunct Saturn (Gemini 29°22′) with less than 1° of orb — one of the tightest contacts in the chart. This is a profound statement about where and how fortune flows: through the 8th house of transformation, shared resources, depth-psychology, and regeneration; and activated by Saturn (discipline, mastery, long-term effort). Fortune does not flow easily here — it requires depth of commitment, willingness to face the hidden, and persistent disciplined effort over time. Cancer at the cusp of the 8th: the fortune path involves emotional depth, nurturing others through transformation, and working with the hidden emotional world (psychotherapy, healing work, crisis support). Saturn's exact conjunction confirms: the greater the discipline and mastery applied to 8th house domains, the greater the flow of abundance and purpose. Venus △ POF (4°06′), Jupiter △ POF (7°09′), Uranus △ POF (4°23′) and Mars ☌ POF (5°55′) — the chart's most elevated planets all aspect the Fortune in harmonious or merging configurations." },
+      { "title": "XI. Dominant Energy — Fire + Water; Earth Absent", "icon": "◈", "body": "Fire (Sun Aries, Moon Sagittarius, Neptune Sagittarius) and Water (Mercury Pisces, Venus Pisces, Jupiter Pisces) dominate, with Air providing structure (Mars Gemini, Saturn Gemini, Uranus Libra, Ascendant Libra) and Earth completely absent among the traditional planets. Fire brings initiative, enthusiasm, vision, and natural leadership — the native starts fires (metaphorically), inspires, and drives toward meaning. Water (especially Pisces stellium) brings empathy, permeability, mystical depth, and creative boundlessness. The absence of Earth is not a deficiency but a clarity: practical, material, structural matters do not arise naturally and must be deliberately cultivated. The Saturn-at-apex T-Square and the Air Grand Trine provide some stabilizing architecture, but grounding requires conscious effort. Partnerships and collaborations that supply Earthy practicality complement this chart beautifully." },
+      { "title": "XII. Synthesis — The Wounded Healer-Artist-Teacher", "icon": "★", "body": "This is a chart of enormous creative and spiritual potential organized around a clear central archetype: the Wounded Healer whose wounds are simultaneously their wisdom, whose creativity is simultaneously their medicine, and whose relationships are simultaneously their deepest challenge and their greatest catalysts for becoming. Jupiter in Pisces as final dispositor and Venus as exalted chart ruler point toward abundance through creative, romantic, and spiritual expression. The Sun-Chiron exact fusion places healing at the center of identity — this person heals by being seen, by creating, by teaching, by loving. The Moon-Neptune fusion in Sagittarius H3 gives the vehicle: mystical communication, visionary speech, and writing through which the emotional-spiritual field is transmitted to others. The Air Grand Trine provides the intellectual architecture: this person thinks with electric brilliance and connects ideas in ways that are genuinely original. The Mercury-Saturn T-Square provides the friction that makes growth inevitable — the tension between Piscean mystical perception and Gemini structural discipline, when resolved, produces the unique voice: mystical precision, poetic philosophy, intuitive logic. The missing Earth and the 8th house Fortune placement both point to the same lesson: depth of commitment, willingness to engage with what is hidden and difficult, and patient disciplined mastery of craft are the specific vehicles through which this chart's extraordinary gifts reach their fullest expression." }
+    ]
+  },
+  "extended_analysis": {
+    "house_data": [
+      {
+        "h": 1, "sign": "Libra", "cusp": "10°48′",
+        "trad_ruler": "Venus", "mod_ruler": "Venus",
+        "ruler_pos": "Pisces 4°24′ H5 (Exalted)",
+        "planets": ["Uranus Rx 25°58′", "Isis Rx 2°55′", "Quaoar Rx 5°37′", "Circe Rx 6°22′"],
+        "theme": "Self, Identity, Physical Body, Persona, First Impressions",
+        "reading": "The Libra Ascendant presents an outer persona of grace, diplomacy, aesthetic sensitivity, and natural charm. The first impression is of someone balanced, harmonious, and relationally skilled — a person who reads the room instinctively and moves through social space with Venus-ruled elegance. Uranus at 25°58′ Libra in the 1st house (retrograde) adds an unmistakable current of originality, electric individuality, and subtle rebellion beneath the Libra surface. Visitors to this persona encounter beauty and courtesy first, and the revolutionary undercurrent only reveals itself over time. Pluto's conjunction to the Ascendant (5°45′, Libra H12/ASC cusp zone) gives the persona a Scorpionic depth and transformative intensity. The Libra mask is genuine, but there is always more — and that more is Plutonian. Isis (Scorpio H1) and Quaoar (Scorpio H1) reinforce the hidden mystery beneath the presented self. Venus as chart ruler in Pisces H5 (exalted) means the persona is ultimately driven by creative love, beauty, and artistic expression — these are not hobbies but the primary organizing principle of identity."
+      },
+      {
+        "h": 2, "sign": "Scorpio", "cusp": "7°00′",
+        "trad_ruler": "Mars", "mod_ruler": "Pluto",
+        "ruler_pos": "Mars: Gemini H9 / Pluto: Libra H12 Rx",
+        "planets": ["Osiris Rx 27°44′", "Ixion Rx 8°08′"],
+        "theme": "Material Resources, Values, Self-Worth, Financial Instincts",
+        "reading": "Scorpio on the 2nd house cusp brings depth, intensity, and transformative quality to all financial and material matters. Resources do not flow casually — they accumulate through deep engagement, strategic withholding, and willingness to engage with what others avoid. The traditional ruler Mars in Gemini H9 suggests income and value creation come through intellectual work, communication, and philosophical pursuits. The modern ruler Pluto in H12 (hidden sector) indicates that the relationship with money and self-worth carries unconscious dimensions — early programming around scarcity, power, and worthiness shapes financial patterns from below the threshold of awareness. Ixion (accountability, compulsive patterns) in Scorpio H2 suggests that financial karma may involve themes of integrity and the consequences of misusing resources. Osiris (resurrection, transformation) in Scorpio H2 points to cyclical patterns of loss-and-renewal in financial life — material resources may die and be reborn multiple times."
+      },
+      {
+        "h": 3, "sign": "Sagittarius", "cusp": "7°00′",
+        "trad_ruler": "Jupiter", "mod_ruler": "Jupiter",
+        "ruler_pos": "Jupiter: Pisces H5 (Domicile)",
+        "planets": ["Moon 10°13′", "Neptune Rx 9°22′", "True Node Rx 21°06′"],
+        "theme": "Mind, Communication, Local Environment, Siblings, Short Travel",
+        "reading": "The 3rd house stellium — Moon, Neptune, and True Node — is one of the most distinctive architectural features of this chart. The Moon's fusion with Neptune (0°51′) in the house of mind and communication describes a thinking process that is fundamentally mystical, permeable, and visionary. This is not a mind that processes information in linear, logical steps — it receives impressions, images, feelings, and intuitive flashes, and communicates from that domain. The True Node here confirms: the soul's evolutionary mission (what this person is here to develop and transmit) flows directly through the medium of mystical communication. Writing, speaking, teaching, or any form of transmitting inner experience to others is the karmic vehicle. The house ruler Jupiter in Pisces H5 (domicile) amplifies the creative and spiritual dimensions: the mind is abundant, expansive, and philosophically generous. The challenge (Moon □ Venus, Moon □ Jupiter) is that emotional weather can disrupt the communication channel — when feelings flood the Neptunian field, clarity of expression suffers."
+      },
+      {
+        "h": 4, "sign": "Capricorn", "cusp": "19°00′",
+        "trad_ruler": "Saturn", "mod_ruler": "Saturn",
+        "ruler_pos": "Saturn: Gemini H9 (Peregrine, anaretic 29°)",
+        "planets": ["Lilith 26°26′", "Pallas 5°18′ Aq", "Psyche 5°27′ Aq", "Ptah 26°57′ Cap"],
+        "theme": "Home, Roots, Family of Origin, Private Self, Psychological Foundation",
+        "reading": "Capricorn on the 4th house cusp gives the home and family foundation a Saturnian quality — structure, discipline, authority, and the weight of responsibility characterize the domestic environment. The ruler Saturn in Gemini H9 (anaretic 29°, in square with Mercury) indicates that the psychological foundation was shaped by intellectual pressure, communication challenges, or an environment where ideas and their precise expression carried great importance. The anaretic degree of Saturn suggests urgency or unfinished business in the ancestral/family lineage around these themes. Lilith in Capricorn 26°26′ at the IC zone suggests a powerful, unacknowledged feminine energy in the ancestral line — a dark or suppressed maternal archetype that operates as an undercurrent in the foundational psyche. Pallas and Psyche in Aquarius H4 point to intellectual pattern-recognition and deep psychological work as the foundation for the private self — the inner world is structured around systems of thought and the ongoing work of psychological integration."
+      },
+      {
+        "h": 5, "sign": "Aquarius", "cusp": "26°00′",
+        "trad_ruler": "Saturn", "mod_ruler": "Uranus",
+        "ruler_pos": "Saturn: Gemini H9 / Uranus: Libra H1 Rx",
+        "planets": ["Venus 4°24′ Pis (Exalt)", "Jupiter 7°26′ Pis (Dom)", "Ceres 27°23′ Aq", "Juno 24°55′ Aq", "Eros 7°18′ Pis", "Pholus 9°13′ Pis"],
+        "theme": "Creativity, Romance, Children, Self-Expression, Joy, Play",
+        "reading": "The 5th house is the most loaded house in the entire chart — containing the chart ruler (Venus exalted), the final dispositor (Jupiter domicile), Eros, Pholus, and with Juno and Ceres just inside the Aquarius cusp zone. This is the house of the Sun's joy, and its extraordinary density of elevated planets creates an almost irresistible gravitational pull: the native's life force is most alive, most authentic, and most generative in the domain of creative self-expression and romantic love. Venus and Jupiter in Pisces describe creative abundance of the most transcendent kind — art, music, poetry, spiritual creativity, romantic idealism. Eros in Pisces (7°18′, essentially conjunct Jupiter) fuses the erotic with the spiritual: love and desire are vehicles for mystical connection. Pholus in Pisces (9°13′) in this context suggests a potentially uncapping quality — when the creative and romantic channels open fully, transformative forces are unleashed that may surprise even the native. Juno in Aquarius at the 5th house cusp describes the ideal romantic partner archetype as intellectually electric, freedom-loving, and Aquarian in nature. The creative output has a humanitarian, collective, or visionary dimension."
+      },
+      {
+        "h": 6, "sign": "Pisces", "cusp": "27°00′",
+        "trad_ruler": "Jupiter", "mod_ruler": "Neptune",
+        "ruler_pos": "Jupiter: Pisces H5 (Dom) / Neptune: Sagittarius H3 Rx",
+        "planets": ["Mercury 28°55′ Pisces (Fall)", "Parthenope 24°11′ Pis"],
+        "theme": "Health, Daily Work, Service, Craft, Routine, Employees",
+        "reading": "Pisces on the 6th house and Mercury (Fall) here in service-related work creates a distinctive pattern: the daily work environment operates best when Piscean qualities are honored — fluidity, compassion, artistic or spiritual context, and freedom from overly rigid routine. Mercury in its fall in Pisces in the 6th house describes a mind that can struggle with the organizational demands of conventional work — filing, scheduling, linear task management, and precise detail work require conscious effort. The gift is that the native brings extraordinary empathy, creativity, and healing sensitivity to service contexts: any work involving care, art, counseling, spiritual practice, or imaginative output can flourish here. The ruler Jupiter in H5 suggests work and creativity are not separate domains — the most fulfilling 'daily work' IS creative or romantic expression. Health themes (6th house) may involve the nervous system (Mercury), boundaries (Pisces), and the feet/lymphatic system (Pisces body rulership). The Moon-Neptune conjunction in H3 (ruling the communication of inner states) feeds into the 6th house dynamic: work flows best when inner vision can be expressed outwardly through the craft."
+      },
+      {
+        "h": 7, "sign": "Aries", "cusp": "10°48′",
+        "trad_ruler": "Mars", "mod_ruler": "Mars",
+        "ruler_pos": "Mars: Gemini H9",
+        "planets": ["Sun 20°41′ (Exalt)", "Chiron 20°22′", "Cupido 26°38′", "Vertex 29°14′", "Kaali 16°45′", "Sedna 3°05′ Tau"],
+        "theme": "Partnerships, Marriage, Open Enemies, Significant Others",
+        "reading": "The 7th house concentration is extraordinary and deeply significant. The exalted Sun, Chiron at exact conjunction (0°19′), the fated Vertex, the charged Cupido, and the deep-space feminine Sedna all occupy the partnership house. The Sun in the 7th means the native finds their fullest self-expression THROUGH relationship — the partner is the mirror in which solar identity becomes visible. This is not dependency but a genuine structural feature: identity crystallizes in relational contact. Chiron here means the wound-site is activated by every significant partnership — the partner somehow touches the core wound, and the relationship becomes the healing arena. The Vertex at 29° Aries is the fated encounter point — relationships that cross this threshold carry an unmistakable quality of destiny. Cupido (the asteroid of romantic desire and idealized love) amplifies the charged quality of 7th house encounters. The Mars ruler in Gemini H9 describes the ideal partner as intellectually driven, philosophically alive, communicatively brilliant, and freedom-oriented (Gemini/9th house themes). Sedna at Taurus 3° in the 7th participates in the Yod configuration (with Venus and Pluto) — the partner carries something of the Sedna archetype: depth, exile, primordial feminine power, or the experience of betrayal-and-transformation."
+      },
+      {
+        "h": 8, "sign": "Taurus", "cusp": "7°00′",
+        "trad_ruler": "Venus", "mod_ruler": "Pluto",
+        "ruler_pos": "Venus: Pisces H5 (Exalt) / Pluto: Libra H12 Rx",
+        "planets": ["POF Cancer 0°21′", "Pan 8°09′ Tau", "Parvati 21°04′ Tau", "Pythia 18°53′ Tau"],
+        "theme": "Transformation, Shared Resources, Death & Rebirth, Hidden Depths, Sexuality",
+        "reading": "The Part of Fortune at Cancer 0°21′ in the 8th house — conjunct Saturn (0°58′) — is among the most decisive placements in the entire chart. Fortune is located in the domain of transformation, shared resources, depth psychology, and regeneration. This is not a chart where abundance flows through easy, superficial channels. Fortune requires depth of engagement: willingness to go where others won't, to work with what is hidden, to sit with what is difficult. The Cancer ingress (0°21′ = fresh into Cancer) gives the 8th house POF a nurturing, protective, emotionally resonant quality — fortune flows when the native provides safety and depth of care in transformative contexts. Venus rules the 8th house (Taurus cusp) and Venus is exalted in H5 — linking creative love directly to the depth domains. Parvati (the devoted goddess, the practice of devotion) and Pythia (the oracle, prophetic channel) in Taurus H8 suggest that oracular, devotional, and healing practices have a genuine place in how the depth dimension of this chart expresses. Pan in Taurus H8 (the wild nature force, panic, and earthy vitality) adds an embodied, sometimes overwhelming physical energy to the 8th house domain."
+      },
+      {
+        "h": 9, "sign": "Gemini", "cusp": "7°00′",
+        "trad_ruler": "Mercury", "mod_ruler": "Mercury",
+        "ruler_pos": "Mercury: Pisces H6 (Fall) — 28°55′, anaretic degree",
+        "planets": ["Mars 24°26′", "Saturn 29°22′ (anaretic)", "Pandora 17°38′"],
+        "theme": "Higher Learning, Philosophy, World-View, Travel, Publishing, Spirituality",
+        "reading": "The 9th house stellium — Mars, Saturn (anaretic), and Pandora — in Gemini describes the intellectual-philosophical arena as a primary battlefield and life theater. This is where the native fights most intensely: Mars brings combative energy and relentless drive to the domain of ideas, beliefs, and truth-seeking. Saturn at 29° Gemini (the anaretic degree of critical, urgent completion) suggests a lifetime of philosophical pressure — there is always more to learn, more frameworks to test, more mental structures to build and dismantle. The tension between these two (Mars wants to move fast and fight for ideas; Saturn demands rigor and structural integrity) creates a productive creative friction that drives genuine intellectual depth. Pandora in Gemini H9 suggests that once the philosophical curiosity opens (and it always does), it cannot be closed again — the 'box' of ideas once opened releases a cascade of questions that define the entire worldview search. The ruler Mercury in Fall at 29° Pisces (H6) creates an ironic feedback loop: the ruler of the philosophy/world-view house is itself at its most challenged in the chart, in the sign of its fall, at the most critical degree. The philosophical search is always somewhat haunted by the difficulty of putting the ineffable into precise words."
+      },
+      {
+        "h": 10, "sign": "Cancer", "cusp": "19°00′",
+        "trad_ruler": "Moon", "mod_ruler": "Moon",
+        "ruler_pos": "Moon: Sagittarius H3 (conjunct Neptune)",
+        "planets": ["Orcus 22°34′"],
+        "theme": "Career, Public Reputation, Life Mission, Authority, Social Standing",
+        "reading": "Cancer on the MC (Midheaven) describes a public calling oriented around nurturing, protection, emotional care, and the creation of safety. The native's most authentic career expression involves caring for others in some way — psychologically, creatively, or spiritually. The ruler Moon in Sagittarius H3 (fused with Neptune) gives the career dimension a mystical, communicative, and philosophically expansive quality. The work that fulfills the MC requires both the nurturing quality of Cancer and the visionary, truth-seeking spirit of Sagittarius/Neptune: thus, caring communication, spiritual teaching, therapeutic creativity, mystical counsel, or artistic nurturing describes the most authentic vocational expression. Orcus in Cancer H10 (the dwarf planet associated with oath-keeping, accountability to one's word, and underworld leadership) suggests that the public reputation is built — or lost — around integrity, depth of commitment, and the willingness to honor promises made. The public figure carries the Cancerian archetype of protector/nurturer and is held accountable by Orcus to the actual lived reality of that role."
+      },
+      {
+        "h": 11, "sign": "Leo", "cusp": "26°00′",
+        "trad_ruler": "Sun", "mod_ruler": "Sun",
+        "ruler_pos": "Sun: Aries H7 (Exalted) — 20°41′",
+        "planets": ["Haumea Rx 11°45′ Vir", "Makemake Rx 16°33′ Leo"],
+        "theme": "Friendships, Groups, Community, Social Vision, Long-Term Goals",
+        "reading": "Leo on the 11th house cusp gives the social sphere a solar, dramatic, and creative quality. Friends and communities that orbit this native tend to be vibrant, expressive, and organized around a creative or visionary center. The ruler Sun in Aries H7 (exalted) means the social circle and long-term vision are most fully realized through partnership — the community is built through and around significant relationships. Makemake in Leo H11 (the dwarf planet of fertility, creativity, and the instinct to generate new life/new forms) amplifies the creative-communal dimension: this person contributes something genuinely novel and generative to the groups they inhabit. Haumea in Virgo H11 (the goddess of fertility and rebirth through natural cycles) suggests that the community dimension also involves a healing, renewing, and practical service orientation. Long-term goals tend to manifest through sustained relationships with groups that share a philosophical and creative vision."
+      },
+      {
+        "h": 12, "sign": "Virgo", "cusp": "27°00′",
+        "trad_ruler": "Mercury", "mod_ruler": "Mercury",
+        "ruler_pos": "Mercury: Pisces H6 (Fall) — 28°55′ anaretic",
+        "planets": ["Pluto Rx 5°03′ Lib", "Vesta Rx 8°15′ Lib"],
+        "theme": "Hidden Realms, Unconscious, Self-Undoing, Isolation, Spiritual Depth, Karma",
+        "reading": "Pluto retrograde in Libra in the 12th house is one of the most psychologically complex placements in the chart. Pluto's retrograde in the hidden house suggests that transformative power operates largely outside conscious awareness — the deep psychological patterns that drive behavior are Plutonian in intensity but Libran in expression, meaning they operate through relationship dynamics, aesthetic sensibilities, and the search for balance. The conjunction to the Ascendant (5°45′) is crucial: Pluto's 12th-house/ASC liminal position means that what is hidden in the 12th periodically erupts into the Libra persona — Scorpionic intensity, depth, and transformative pressure periodically take over the graceful Libra mask. Vesta retrograde in Libra H12 (Vesta = sacred devotion, the eternal flame, the hermit priestess) confirms a deeply private, inward orientation of spiritual practice. The sacred fire burns in the hidden house — spiritual life is interior, personal, and resistant to external structure. The ruler Mercury in Fall (Pisces H6) links the 12th house's unconscious domains to the mind's dissolution tendency: the unconscious speaks through imagination, dreams, and permeable mental states rather than through rational processes."
+      }
+    ],
+    "fixed_stars": [
+      {
+        "star": "Antares", "constellation": "Scorpio", "nature": "Mars/Jupiter", "magnitude": 1.06,
+        "position": "Sagittarius 9°47′ (1974)", "linked_body": "Moon",
+        "contact": "Conjunction (< 1°)",
+        "nature_desc": "The Heart of the Scorpion — warrior passion, intensity, obsession, spiritual fire",
+        "interpretation": "Antares conjunct the Moon is one of the most charged fixed star contacts possible. Antares (the rival of Mars) brings its entire warrior-passion archetype directly into the emotional field. The Moon here is not passive, gentle, or easily regulated — it burns with the Antares quality: fierce loyalty, deep intensity, occasional obsession, and a nature that goes all-in or not at all. Traditional astrology flags this contact for intensity that can tip into excess — the emotional world is a battlefield as much as a sanctuary. The gift is extraordinary passion, unforgettable presence in intimate settings, and the ability to feel and transmit profound emotional truth. Antares with the Moon also correlates to strong protective instincts, the capacity for sacrificial love, and a tendency to experience emotional experiences at crisis-level depth even when the circumstances appear ordinary."
+      },
+      {
+        "star": "Spica", "constellation": "Virgo", "nature": "Venus/Mars", "magnitude": 0.98,
+        "position": "Libra 23°50′ (1974)", "linked_body": "Uranus (conj) + Sun (opp)",
+        "contact": "Conjunction with Uranus (2°08′) / Paran Rising with Uranus",
+        "nature_desc": "The Spike of Wheat — supreme benefic, artistry, gifts, rare talent, fortune",
+        "interpretation": "Spica is one of the most fortunate fixed stars in the tradition — associated with exceptional gifts, artistic brilliance, and rare talent that seems to arrive as a divine endowment rather than earned through ordinary effort. Spica's conjunction with Uranus in H1 (the persona planet) gives the outward presentation an unmistakable quality of genius — people perceive this native as gifted, original, and touched by something special. The paran rising of Spica with Uranus (they rise together on the horizon at birth) amplifies this: the Spica-Uranus gift is built into the birth moment itself. The Sun's opposition to Uranus/Spica zone means solar identity is also shaped by this rare-talent signature: the self knows it has something unusual to offer, and the life challenge is learning to trust and deploy that gift rather than second-guessing or hiding it. Spica's Venus-Mars nature combines beauty (Venusian) with active drive (Martian) — the talent is not merely aesthetic but energized, purposeful, and productive."
+      },
+      {
+        "star": "Fomalhaut", "constellation": "Piscis Austrinus", "nature": "Venus/Mercury", "magnitude": 1.16,
+        "position": "Pisces 3°52′ (1974)", "linked_body": "Sun (heliacal rising Apr 12)",
+        "contact": "Heliacal Rising — 2 days after birth",
+        "nature_desc": "One of the Four Royal Stars (Watcher of the South) — mystical idealism, spiritual charisma, inspired creativity",
+        "interpretation": "Fomalhaut's heliacal rising just 2 days after birth makes it a parans star of the first importance — it rises for the first time before sunrise just after birth, making it one of the year's prominent sky-stars for this native. Fomalhaut (the Solitary One, Watcher of the South) is associated with idealism, spirituality, poetic genius, and the capacity for inspired vision. Among the Four Royal Stars (with Regulus, Aldebaran, and Antares), Fomalhaut is the most mystical — it resonates with Pisces themes: compassion, transcendence, idealism, and artistic rapture. The Venus/Mercury nature combined with Fomalhaut's spiritual charisma links beautifully to the chart's dominant Venus-Jupiter-Pisces stellium. The challenge traditionally associated with Fomalhaut is that its gifts can be undermined by idealism — the vision must eventually meet the material world."
+      },
+      {
+        "star": "Vindemiatrix", "constellation": "Virgo", "nature": "Saturn/Mercury", "magnitude": 2.83,
+        "position": "Libra 9°56′ (1974)", "linked_body": "Pluto (conj)",
+        "contact": "Conjunction with Pluto (< 5°)",
+        "nature_desc": "The Grape-Gatherer — widowhood, sorrow, loss, but also harvest from what has been cultivated",
+        "interpretation": "Vindemiatrix conjunct Pluto in the 12th house is a somber, depth-charging contact. This fixed star (Saturn/Mercury in nature) carries themes of loss, endings, and the harvesting of what has been accumulated through effort and time. Combined with Pluto in H12 (the house of karma, hidden matters, and what must be released), this creates a signature of deep processing of grief, loss, and transformation in the hidden domain. Traditionally, Vindemiatrix was associated with widowhood and bereavement — in a modern reading, this translates to profound experiences of loss and ending that catalyze the deepest Plutonian regeneration. The H12 placement means these experiences operate largely in the unconscious and in the private inner world. The paran: Pluto rising with Vindemiatrix — this quality is built into the rising-moment of birth and into the Plutonian dimension of the persona."
+      },
+      {
+        "star": "Capella", "constellation": "Auriga", "nature": "Mercury/Mars", "magnitude": 0.08,
+        "position": "Gemini 21°51′ (1974)", "linked_body": "Morning first Apr 21",
+        "contact": "Heliacal rising (11 days after birth) — seasonal star",
+        "nature_desc": "The She-Goat — curiosity, versatility, intellectual hunger, communicative brilliance",
+        "interpretation": "Capella's heliacal morning-first rising 11 days after birth marks it as a seasonal sky-companion. Capella (Mercury/Mars) in Gemini zone resonates powerfully with the Mars-Saturn Gemini 9th house conjunction — bringing the qualities of intellectual agility, curiosity, versatility, and the hunger to understand diverse subjects. Capella's goat archetype is the restless, climbing, always-curious mind that cannot stop at any single peak but must ascend to the next. This reinforces the 9th house stellium's philosophical restlessness and the intellectual warrior quality."
+      }
+    ],
+    "solar_arcs": [
+      {
+        "age": 25, "year": "~1999",
+        "sa_sun": "Taurus 15°42′", "sa_mc": "Leo 14°00′", "sa_asc": "Scorpio 5°48′",
+        "key_events": [
+          "SA Sun enters Taurus — solar identity shifts from Aries initiation mode to Taurus consolidation; first major encounter with the 'fixed' energy the chart lacks",
+          "SA MC in Leo — public/career identity takes on Leo solar quality; leadership, visibility, and creative authority in the professional sphere",
+          "SA ASC in Scorpio — Scorpionic intensity now marks the persona; a period of profound self-transformation visible to the outside world"
+        ],
+        "theme": "First major identity consolidation period"
+      },
+      {
+        "age": 40, "year": "~2014",
+        "sa_sun": "Gemini 0°41′", "sa_mc": "Leo 29°00′ (anaretic)", "sa_asc": "Scorpio 20°48′",
+        "key_events": [
+          "SA Sun enters Gemini (0°) — Solar identity crosses into Gemini; the Aries force begins expressing through intellectual multiplicity and communicative range",
+          "SA MC reaches 29° Leo (anaretic) — Critical, urgent completion point in career/public identity; Leo themes hit their culmination",
+          "SA ASC at 20° Scorpio — The persona moves deeper into Scorpionic territory; mid-life transformation is written into the Solar Arc picture"
+        ],
+        "theme": "Mid-life creative and career crystallization"
+      },
+      {
+        "age": 45, "year": "~2019",
+        "sa_sun": "Gemini 5°41′", "sa_mc": "Virgo 4°00′", "sa_asc": "Scorpio 25°48′",
+        "key_events": [
+          "SA MC enters Virgo — Career direction shifts toward craft, analysis, health/healing, and precision service",
+          "SA ASC nears 29° Scorpio — final degree of Scorpio Ascendant; intensification before crossing into Sagittarius",
+          "SA Sun in Gemini — communicative and intellectual mode of solar expression is now active; writing, teaching, speaking all amplified"
+        ],
+        "theme": "Craft mastery and precision refinement"
+      },
+      {
+        "age": 50, "year": "~2024",
+        "sa_sun": "Gemini 10°41′", "sa_mc": "Virgo 9°00′", "sa_asc": "Sagittarius 0°48′",
+        "key_events": [
+          "SA ASC enters Sagittarius (0°) — The persona itself crosses a threshold into philosophical, expansive, truth-seeking quality; visionary identity comes forward",
+          "SA Sun conjunct natal Mars-Saturn axis zone (Gemini 24°–29°) is still 14–19° away; preparing",
+          "SA MC in Virgo — healing-craft-service career themes continue; precision and discernment in public work",
+          "Profection to H3 (age 50) — Time Lord Jupiter activated; a year of expanded communication, teaching, philosophy"
+        ],
+        "theme": "The Sagittarian persona emerging; wisdom-teacher period"
+      }
+    ],
+    "profections": [
+      { "age": 48, "year": "Apr 2022–Apr 2023", "house": 1, "sign": "Libra", "ruler": "Venus", "theme": "Personal identity, chart ruler activated — Venus year. Self-definition, relationships, aesthetics, and the chart ruler's full activation. The Pisces Venus themes dominate life themes." },
+      { "age": 49, "year": "Apr 2023–Apr 2024", "house": 2, "sign": "Scorpio", "ruler": "Mars/Pluto", "theme": "Resources, values, self-worth. Scorpio 2nd house activated — depth, transformation, financial intensity. Mars and Pluto as time lords." },
+      { "age": 50, "year": "Apr 2024–Apr 2025", "house": 3, "sign": "Sagittarius", "ruler": "Jupiter", "theme": "Communication, mind, writing, local environment — Jupiter year. All Moon-Neptune-Node themes amplified. Peak year for writing, teaching, philosophical expression. HIGHLY SIGNIFICANT: Jupiter rules the mystical communication stellium." },
+      { "age": 51, "year": "Apr 2025–Apr 2026", "house": 4, "sign": "Capricorn", "ruler": "Saturn", "theme": "Home, roots, family, psychological foundation. Saturn year. The 4th house Capricorn-Saturn ruler activated; work on foundations, ancestry, and inner security structures." },
+      { "age": 52, "year": "Apr 2026–Apr 2027", "house": 5, "sign": "Aquarius", "ruler": "Saturn/Uranus", "theme": "5th house of creative abundance activated — Venus, Jupiter, Eros all in play. Creative and romantic life strongly accented. Potentially a peak creative year." }
+    ],
+    "oob_planets": [
+      {
+        "planet": "Mars", "dec": "24°52′N", "limit": "23°27′", "excess": "1°25′",
+        "interpretation": "Mars at 24°52′ North declination is Out of Bounds — beyond the Sun's maximum declination at the obliquity of the ecliptic (23°27′ in 1974). An OOB Mars operates outside normal rules: its energy is unconstrained, unusually powerful, and potentially extreme in expression. Mars in Gemini is already intellectually intense and multi-directional; OOB status amplifies this to an almost superhuman level of mental drive and communicative force. The OOB quality means this Mars cannot easily be contained by conventional social codes — when the intellectual or physical drive activates, it operates at a volume that exceeds normal parameters. The positive expression is extraordinary energy, unusual courage in intellectual combat, and the capacity for exceptional effort. The shadow is that the OOB Mars can overwhelm more sensitive energies in the chart, particularly the Piscean stellium's boundless empathy."
+      },
+      {
+        "planet": "Makemake", "dec": "39°59′N", "limit": "23°27′", "excess": "16°32′",
+        "interpretation": "Makemake at an extreme 39°59′ North — the most out-of-bounds body in the chart by a massive margin. Makemake is a dwarf planet associated with fertility, creation, and the instinct to generate new forms. At this extreme declination, the creative-generative force operates in a truly unconstrained domain. Makemake in Leo H11 (community, vision, friendship) already carries a solar-creative signature; OOB by 16°+ means the creative contribution to the community/collective is extraordinary, unusual, and operating beyond conventional artistic frameworks. This body's influence may not be immediately apparent in everyday life but becomes clear in retrospect — the creative legacy or contribution to collective culture carries this extraordinary quality."
+      }
+    ],
+    "vocational_analysis": {
+      "primary_indicators": [
+        { "factor": "Venus (chart ruler) exalted Pisces H5", "weight": "★★★★★", "vocation": "Creative arts, music, poetry, therapeutic beauty, spiritual creativity" },
+        { "factor": "Jupiter (final dispositor) domicile Pisces H5", "weight": "★★★★★", "vocation": "Teaching, philosophy, spiritual guidance, publishing, healing abundance" },
+        { "factor": "Moon ☌ Neptune H3 (< 1°)", "weight": "★★★★★", "vocation": "Mystical communication, channeled writing, music, psychic counsel, spiritual teaching" },
+        { "factor": "Sun ☌ Chiron H7 (0°19′)", "weight": "★★★★★", "vocation": "Healing through authentic self-expression; the wounded healer who teaches by being" },
+        { "factor": "MC Cancer / Ruler Moon-Neptune H3", "weight": "★★★★☆", "vocation": "Nurturing public role; caring communicator; emotional-spiritual public presence" },
+        { "factor": "Mars OOB ☌ Saturn H9 (Gemini)", "weight": "★★★★☆", "vocation": "Rigorous intellectual work; philosophical combat; publishing, academia, debate" },
+        { "factor": "Saturn ☌ POF exact (H8)", "weight": "★★★★☆", "vocation": "Fortune through mastery of depth work; psychological, financial, or healing disciplines" },
+        { "factor": "Mercury Fall 29° Pisces (H6/9 axis)", "weight": "★★★☆☆", "vocation": "Challenge in conventional administrative work; strength in imaginative writing/counsel" },
+        { "factor": "T-Square apex Saturn H9", "weight": "★★★☆☆", "vocation": "Resolution through disciplined teaching, structured philosophical work, mastered craft" },
+        { "factor": "Jupiter/Chiron midpoint = Mercury exact", "weight": "★★★★★", "vocation": "The wounded healer-teacher IS the voice — counseling, writing, or teaching from personal transformation" }
+      ],
+      "calling_synthesis": "This chart's vocational signature converges on a single archetype with remarkable consistency: the Wounded Healer-Teacher-Artist who communicates transcendent wisdom through authentic creative expression. Every layer of the chart points here. The Venus/Jupiter stellium in Pisces H5 describes a person whose life force is creative and spiritually generous. The Moon-Neptune fusion in H3 gives the vehicle: communication that carries mystical-emotional depth. The Sun-Chiron conjunction in the 7th gives the context: this healing and creativity happens primarily through relationship and encounter. The Jupiter/Chiron midpoint exactly on Mercury (0°01′) makes it explicit: the mind IS the instrument of the wounded healer's wisdom. The Saturn-POF exact conjunction in H8 says: fortune flows through the willingness to engage with depth, darkness, and transformation with disciplined commitment. The careers that would express this most fully are: psychotherapy or depth counseling; spiritual teaching or wisdom transmission; music, poetry, or literary arts with depth and spiritual dimension; creative healing work (art therapy, music therapy); writing from personal transformative experience; philosophical or esoteric education."
+    },
+    "psychological": [
+      {
+        "dimension": "Core Ego Structure (Sun + Chiron in Aries H7)",
+        "shadow": "Identity is structurally linked to the wound-site; every act of self-assertion simultaneously touches the pain point. There is a subtle but real risk of either over-asserting identity to overcome the wound (compensatory Aries force) or shrinking from full self-expression to avoid re-triggering the wound.",
+        "gift": "The wound IS the gift — the exact placement of the wound at the Sun's position means that authentic self-expression is simultaneously healing. The native heals others by being fully themselves, and heals themselves by being fully expressed.",
+        "integration": "The Sun-Chiron conjunction resolves when the native stops trying to heal the wound and starts expressing through it — when the vulnerability itself becomes the creative and relational contribution."
+      },
+      {
+        "dimension": "Emotional Architecture (Moon ☌ Neptune H3)",
+        "shadow": "The Moon-Neptune fusion creates extreme emotional permeability — the native absorbs others' feelings, atmospheres, and emotional states without necessarily realizing it. Boundaries between self and other in the emotional field are genuinely difficult to maintain. Fantasy and reality in emotional life can blur. The risk is losing oneself in another's emotional world or mistaking absorption for empathy.",
+        "gift": "Psychic receptivity, extraordinary empathy, the ability to feel what others cannot articulate, creative inspiration that arrives through an almost mediumistic openness to the unconscious, the capacity to access archetypal emotional truth and transmit it through art or speech.",
+        "integration": "The Moon-Neptune challenge resolves through the development of clear relational boundaries (Libra ASC provides the framework) and through channeling the psychic emotional field into creative or communicative expression — giving it a form that honors the vision without losing the self in it."
+      },
+      {
+        "dimension": "Relational Dynamics (Venus sq Neptune, Sun ☍ Uranus, Moon □ Venus)",
+        "shadow": "Three separate relational tensions operate simultaneously: Venus square Neptune creates romantic idealization — seeing the beloved as they could be rather than as they are. Sun opposite Uranus creates the push-pull between the need for deep partnership and the need for radical freedom. Moon square Venus creates a background friction between emotional needs (Moon: depth, intimacy, security) and love style (Venus: transcendent, boundless, spiritualized romance) — the heart and the capacity for love speak slightly different languages.",
+        "gift": "These tensions, when integrated, produce a relational sophistication and depth that is rare — the ability to hold both deep intimacy and genuine freedom, to love without losing the self, and to maintain the mystical-romantic dimension of relating while also being present to the real person.",
+        "integration": "The Sun-Uranus opposition is resolved by finding partners who are genuinely emancipatory — who want the native to be fully free as much as fully partnered. The Venus-Neptune square resolves through developing the capacity to love what IS rather than what could be, while keeping the visionary quality alive as inspiration rather than illusion."
+      },
+      {
+        "dimension": "The Mental Architecture (Mercury Fall 29°, sq Saturn exact, ☍ Pluto)",
+        "shadow": "The mind is simultaneously extraordinary and tormented. Mercury in its fall in Pisces thinks in images, symbols, and feelings — not in the linear logical sequences that conventional communication demands. The exact square to Saturn creates a constant internal critic: every thought is simultaneously subject to a rigorous Saturnian demand for precision that the Piscean mind cannot naturally produce. The opposition to Pluto adds obsessive, probing, shadow-chasing qualities — the mind goes into dark places and cannot easily leave.",
+        "gift": "The combination of Piscean imaginative depth, Saturnian structural demand, and Plutonian psychological penetration creates — when integrated — a genuinely unusual intelligence: the capacity to perceive the deepest psychological and spiritual realities and then, through disciplined effort, translate them into communicable form. Poets, psychological writers, and depth therapists often carry variations of this signature.",
+        "integration": "The Mercury-Saturn square resolves through the conscious development of craft: not trying to force Piscean thinking into Gemini structures, but learning to build Piscean structures (narrative, metaphor, image, symbol) that satisfy the Saturnian demand for integrity and precision."
+      }
+    ],
+    "lunar_phase_data": {
+      "prenatal_lunation": "Full Moon approximately April 7, 1974 — 3 days before birth",
+      "birth_phase": "Disseminating Moon (post-Full, 225°–270° past New Moon)",
+      "phase_reading": "The Disseminating Moon phase (also called the Gibbous-Waning phase) describes someone born after the moment of maximum fullness, now in the phase of distribution — the harvest that must be shared. The Disseminating Moon archetype is the teacher, the communicator, the one who has received a wisdom or insight (full moon illumination) and now carries the imperative to distribute it to others. This phase resonates with powerful exactness to the Moon-Neptune conjunction in the 3rd house (communication of mystical insight) and the Jupiter-Chiron midpoint exactly on Mercury (the wounded healer's wisdom as the voice). The Disseminating phase person often feels a genuine inner compulsion to share what they know — not from ego, but from a sense that the knowledge was received to be transmitted. The pre-natal Full Moon in Libra/Aries (across the same axis as the natal Sun-Uranus opposition and ASC-DESC axis) makes this birth a particularly potent moment: the chart literally arrives at the Full Moon's illumination of the exact identity/relationship axis."
+    }
+  },
+  "synastry_engine": {
+    "person_a": {
+      "Sun": 20.6894, "Moon": 250.2303, "Mercury": 358.9197, "Venus": 334.4125, "Mars": 84.4358,
+      "Jupiter": 337.4444, "Saturn": 89.3769, "Uranus": 205.9736, "Neptune": 249.3792, "Pluto": 185.0517,
+      "Chiron": 20.3725, "TrueNode": 261.1086, "Ascendant": 190.8000, "MC": 109.0000,
+      "Vertex": 29.2453, "POF": 90.3522, "Juno": 324.9206, "Eros": 337.3025, "Vesta": 188.2553, "Ceres": 327.3911
+    },
+    "house_cusps_pa": [190.80, 217.00, 247.00, 289.00, 326.00, 357.00, 10.80, 37.00, 67.00, 109.00, 146.00, 177.00],
+    "this_chart_in_synastry": {
+      "what_A_offers": [
+        { "planet": "Venus (exalted Pisces H5)", "offers": "Unconditional, transcendent, spiritualized love. Partner feels adored at a soul level. Creative beauty flows into the relationship. Romantic generosity that can feel overwhelming.", "watch": "May love the ideal of the partner rather than the actual person." },
+        { "planet": "Jupiter (domicile Pisces H5)", "offers": "Expansive warmth, philosophical generosity, humor, and an uplifting effect on the partner. Brings abundance of feeling, optimism, and a sense that life is richer together.", "watch": "Can over-extend emotionally and spiritually, then need withdrawal to replenish." },
+        { "planet": "Sun ☌ Chiron (Aries H7)", "offers": "Authentic vulnerability as strength. Heals through genuine presence. The partner feels genuinely seen — often for the first time. The 7th house placement means this is offered most fully in partnership contexts.", "watch": "Every relationship carries the wound-site; the partner may inadvertently touch pain in unexpected moments." },
+        { "planet": "Moon ☌ Neptune (Sag H3)", "offers": "Psychic attunement to the partner's emotional reality. Communicates with rare emotional intelligence. Dreams together with the partner. The relationship gains an almost mystical, transcendent quality.", "watch": "Absorbs partner's feelings as own. Needs to maintain own emotional center; can lose self in the partner's emotional weather." },
+        { "planet": "Mars ☌ Saturn OOB (Gem H9)", "offers": "Intellectual intensity, philosophical discussion, disciplined pursuit of ideas together. The relationship becomes a school — both partners grow their worldviews through contact.", "watch": "OOB Mars can feel overwhelming; intellectual combativeness may intimidate sensitive partners." },
+        { "planet": "Uranus H1 (Air Grand Trine)", "offers": "Originality, brilliance, and the electric charge of genuine individuality. The partner never feels bored. Life with this person is surprising, innovative, and intellectually alive.", "watch": "The Uranian need for freedom must be honored — possessive partners will trigger the opposition's Uranian disruptive force." }
+      ],
+      "what_A_needs": [
+        { "need": "Intellectual equality and electric mind-connection", "why": "Air Grand Trine + Mars/Saturn Gemini H9 + Mercury sq Saturn — the mind must be fed, challenged, and matched in depth" },
+        { "need": "Genuine freedom within the relationship", "why": "Sun H7 ☍ Uranus H1 — partnership is essential but freedom is non-negotiable; the partner must want the native to be fully autonomous" },
+        { "need": "Spiritual and creative resonance", "why": "Venus/Jupiter/Eros Pisces H5 + Moon-Neptune H3 — mundane relationships that lack spiritual or creative dimension do not nourish" },
+        { "need": "Emotional depth and vulnerability", "why": "Moon-Neptune ☌ + Pluto H12 — surface-level emotional exchanges leave this chart starving; depth of feeling is the food" },
+        { "need": "Partner who activates the 7th house wound-healing", "why": "Sun-Chiron H7 — relationships are healing arenas; the right partner holds space for the wound and the exaltation simultaneously" },
+        { "need": "Patience with emotional permeability and boundaries", "why": "Moon-Neptune fusion — the native's emotional field is porous; partners who understand this rather than exploiting it are essential" },
+        { "need": "Stability and groundedness as counterbalance", "why": "Absent Earth element — earthy, practical partners provide what the chart genuinely lacks and craves as complement" }
+      ],
+      "ideal_partner_signatures": [
+        { "sig": "Sun, Moon, or Venus in Sagittarius, Pisces, or Cancer", "why": "Activates the Moon-Neptune-Node H3 stellium and the Pisces creative zone; emotional resonance" },
+        { "sig": "Venus or Mars in Aries 15°–25°", "why": "Directly activates the Sun-Chiron conjunction — the healing-romantic wound-activation contact" },
+        { "sig": "Planets in Gemini 20°–29°", "why": "Trines natal Moon/Neptune in Sagittarius; sextiles natal Venus/Jupiter in Pisces; activates the intellectual 9th house Mars-Saturn" },
+        { "sig": "Planets in Libra 5°–15°", "why": "Conjuncts the Ascendant/Pluto zone — triggers depth, transformation, and persona activation in the connection" },
+        { "sig": "Sun or Moon in Cancer/Scorpio", "why": "Trines Venus/Jupiter in Pisces; activates 8th house Fortune zone; deep emotional and transformative resonance" },
+        { "sig": "Saturn in Earth signs (Cap/Taurus/Virgo)", "why": "Provides the grounding, structure, and material stability the chart's absent Earth element needs" },
+        { "sig": "Chiron in Aries, Libra, Taurus, or Scorpio", "why": "Forms Magi linkages to natal Venus, Jupiter, or Juno — triggering the super-linkage and marriage-linkage patterns" }
+      ],
+      "red_flags": [
+        { "flag": "Partner's Saturn square or opposing natal Moon-Neptune (Sag/Gem)", "impact": "The mystical emotional field meets rigid suppression — one of the most damaging contacts for this chart's emotional core" },
+        { "flag": "Partner's Pluto square natal Sun or Venus", "impact": "Power and control dynamics invade the creative-romantic core; the exalted Venus threatened by Plutonian domination attempts" },
+        { "flag": "Partner's Mars square natal Venus-Jupiter (Pisces)", "impact": "Aggression or self-interested drive invading the sacred creative-romantic Pisces stellium" },
+        { "flag": "Partner entirely devoid of Fire or Water", "impact": "No elemental resonance with the dominant Fire/Water nature; the connection can feel fundamentally alien" },
+        { "flag": "Partner's multiple planets in Virgo H12 zone (Virgo 15°–27°)", "impact": "Fall into the 12th house — partners who bring energy to the hidden sector can trigger the Pluto/Vesta isolation dynamics" },
+        { "flag": "Partner's Sun or Moon square natal Uranus (Libra)", "impact": "Clashes with the Uranian freedom imperative — the partner may feel the native is never fully present or committed" }
+      ]
+    },
+    "overlay_interps": {
+      "1": { "title": "Partner's Planet in Your 1st House", "short": "Mirror and persona", "reading": "Partner's energy directly shapes and activates Person A's Libra persona. The planet here becomes part of how Person A is perceived and presents. Liberating or confining depending on the planet — Venus and Sun here feel enlivening; Saturn here can feel identity-constraining." },
+      "2": { "title": "Partner's Planet in Your 2nd House", "short": "Values & self-worth activation", "reading": "Partner's energy connects to Person A's sense of material and emotional self-worth. Beneficial planets here (Venus, Jupiter, Sun) can amplify confidence and abundance. Challenging planets (Saturn, Pluto) may trigger insecurity about worth or create financial entanglement." },
+      "3": { "title": "Partner's Planet in Your 3rd House", "short": "The mystical mind activated", "reading": "Partner's energy lands directly on the Moon-Neptune-Node stellium zone. THIS IS THE MOST RESONANT OVERLAY for this chart. A partner whose planet falls here (especially in Sagittarius 8°–22°) activates the mystical communication center — the deepest intellectual-emotional bond possible with this chart." },
+      "4": { "title": "Partner's Planet in Your 4th House", "short": "Psychological roots touched", "reading": "Partner's energy enters the most private psychological domain — the Capricorn 4th house of foundations, ancestry, and inner sanctuary. Powerful for creating a sense of home together. Saturn-ruled 4th means a partner's planet here either builds or destabilizes the foundational security structure." },
+      "5": { "title": "Partner's Planet in Your 5th House", "short": "The creative-romantic CORE", "reading": "Partner's energy enters the Venus-Jupiter-Eros Pisces stellium zone — the heart of the creative and romantic life. A partner with planets in Pisces 0°–15° (or Aquarius 26°–Pisces 0°) landing here activates the chart's highest frequency. This overlay produces the deepest creative-romantic resonance possible with this chart." },
+      "6": { "title": "Partner's Planet in Your 6th House", "short": "Daily service and craft resonance", "reading": "Partner's energy activates the Mercury/service 6th house. Practical, day-to-day collaboration and shared work patterns are shaped by this overlay. The Pisces 6th house means the daily work connection has spiritual and artistic dimensions." },
+      "7": { "title": "Partner's Planet in Your 7th House", "short": "Direct partnership activation — wound and exaltation", "reading": "Partner's energy lands in the Sun-Chiron-Vertex H7 zone — the partnership domain itself. THIS ACTIVATES THE CORE WOUND-HEALING DYNAMIC. Harmonious planets (Venus, Jupiter, Sun) in Aries H7 produce profound recognition and solar activation. Any planet within 5° of natal Sun (Aries 20°) or Chiron (Aries 20°) forms a direct contact with the chart's central archetype." },
+      "8": { "title": "Partner's Planet in Your 8th House", "short": "Depth, transformation, shared fortune", "reading": "Partner's energy activates the 8th house where Saturn and Part of Fortune reside. Deep intimacy, shared resources, and transformative encounter are the themes. The POF here means that this overlay has literal fortune implications — the connection can be materially generative. Pluto rules the 8th (modern), linking this overlay to the H12 Pluto dimension." },
+      "9": { "title": "Partner's Planet in Your 9th House", "short": "Philosophical and spiritual alignment", "reading": "Partner's energy activates the Mars-Saturn Gemini 9th house — the philosophical warrior zone. Intellectual and world-view alignment is created by this overlay. A partner whose planets land in Gemini H9 forms a direct intellectual bond with the chart's most disciplined mental domain." },
+      "10": { "title": "Partner's Planet in Your 10th House", "short": "Career and public life activated", "reading": "Partner's energy activates the Cancer 10th house / MC zone. The relationship has public, career, or social-status dimensions. The nurturing Cancer MC means a partner who brings supportive, emotionally grounding energy to this house can be profoundly stabilizing for the professional life." },
+      "11": { "title": "Partner's Planet in Your 11th House", "short": "Friendship and vision alignment", "reading": "Partner's energy enters the Leo 11th house — the domain of creative community, vision, and friendship. The relationship carries a quality of inspired co-creation or shared purpose beyond the personal." },
+      "12": { "title": "Partner's Planet in Your 12th House", "short": "Hidden depths and karmic undercurrent", "reading": "Partner's energy enters the Pluto-Vesta Virgo-Libra 12th house — the most hidden and psychologically complex sector. This overlay can produce both profound spiritual resonance AND hidden undercurrents that operate below conscious awareness. The Pluto conjunction to the ASC makes this a delicate zone." }
+    },
+    "magi_linkages": [
+      { "name": "Super Romance Linkage", "definition": "Partner's Venus conjunct (within 3°) Person A's Chiron, OR Partner's Chiron conjunct Person A's Venus. The most powerful romantic attachment in Magi Astrology — creates the sense that you've always known this person.", "pa_point": "A's Venus: Pisces 4°24′ (334.41°) / A's Chiron: Aries 20°22′ (20.37°)" },
+      { "name": "Cinderella Linkage", "definition": "Partner's Jupiter conjunct Person A's Chiron, OR Partner's Chiron conjunct Person A's Jupiter. Brings luck, expansion, and life-changing uplift to the native. The 'prince/princess' dynamic.", "pa_point": "A's Jupiter: Pisces 7°26′ (337.44°) / A's Chiron: Aries 20°22′ (20.37°)" },
+      { "name": "Sexual Linkage", "definition": "Partner's Mars conjunct Person A's Chiron (or vice versa). Intense physical attraction with a healing undercurrent. Can feel compulsive.", "pa_point": "A's Chiron: Aries 20°22′ (20.37°) / A's Mars: Gemini 24°26′ (84.44°)" },
+      { "name": "Marriage Linkage (Traditional)", "definition": "Partner's Chiron conjunct Person A's Juno, OR Partner's Juno conjunct Person A's Chiron. Magi astrology's primary marriage indicator.", "pa_point": "A's Juno: Aquarius 24°55′ (324.92°) / A's Chiron: Aries 20°22′ (20.37°)" },
+      { "name": "Romantic Soulmate Linkage", "definition": "Partner's Venus forms a trine, sextile, or conjunction to Person A's Venus. Both hearts resonate in the same key — shared aesthetic and romantic sensibility.", "pa_point": "A's Venus: Pisces 4°24′ — harmonious from Cancer 4°, Scorpio 4°, Taurus 4°, Virgo 4°" },
+      { "name": "Spiritual/Neptune Linkage", "definition": "Partner's Neptune forms a harmonious aspect (≤3°) to Person A's Sun, Moon, or Venus. Transcendent spiritual dimension in the bond — the 'other-worldly' connection.", "pa_point": "A's Moon: Sag 10°13′ (already fused with Neptune natally) — extreme sensitivity here" },
+      { "name": "Jupiter Enhancement Linkage", "definition": "Partner's Jupiter conjunct, trine, or sextile Person A's Sun, Moon, or Venus. The partner expands, uplifts, and makes life feel larger.", "pa_point": "A's Venus/Jupiter zone: Pisces 4°–7° — harmonious from Cancer or Scorpio" }
+    ],
+    "composite_guide": [
+      { "planet": "Composite Sun", "reading": "The relationship's core purpose and identity. When the composite Sun falls in Person A's 5th house zone (late Aquarius/early Pisces) — the relationship's core IS creative-romantic abundance. In H7 Aries zone — the relationship is about mutual solar activation and healing." },
+      { "planet": "Composite Moon", "reading": "The relationship's emotional home base. A composite Moon in Pisces or Cancer (trining natal Venus/Jupiter) creates an emotionally nurturing, spiritually resonant bond. Moon in Gemini H9 — the emotional home is in ideas and philosophical exploration together." },
+      { "planet": "Composite Venus", "reading": "The relationship's love style and aesthetic. Composite Venus in Pisces, Cancer, or Scorpio resonates most fully with Person A's natal Pisces stellium and water-trine receptivity. These bring the highest creative-romantic frequency." },
+      { "planet": "Composite Ascendant", "reading": "The relationship's outward face and how it presents to the world. Libra ASC for the composite supports the natal Libra Rising — the relationship presents as harmonious, aesthetic, and relationally sophisticated." },
+      { "planet": "Composite Chiron", "reading": "The relationship's healing and wound dimension. When composite Chiron falls in Aries (near natal Sun-Chiron zone), the relationship is fundamentally organized around the healing of wounds. This can be profound — or exhausting, depending on both parties' willingness to engage consciously." },
+      { "planet": "Composite Saturn", "reading": "The relationship's structure and longevity architecture. Composite Saturn in an Earth sign (Taurus/Virgo/Capricorn) provides the grounding the natal chart lacks. In a harmonious aspect to composite Venus, it describes an enduring, committed love." },
+      { "planet": "Composite Jupiter", "reading": "Where the relationship expands and grows. Composite Jupiter in Pisces or Sagittarius resonates most powerfully with the natal chart's dominant Jupiterian themes — the relationship feels abundant, philosophically alive, and spiritually generative." },
+      { "planet": "Composite Neptune", "reading": "The relationship's spiritual dimension and illusion potential. Composite Neptune in Pisces or Sagittarius (resonating with natal Moon-Neptune H3) can produce a transcendent spiritual bond — or profound mutual projection and idealization. Consciousness is key." }
+    ],
+    "aspects_def": [
+      { "name": "Conjunction", "sym": "☌", "angle": 0, "orb": 8, "type": "major", "quality": "Merging", "color": "var(--gold)" },
+      { "name": "Opposition", "sym": "☍", "angle": 180, "orb": 8, "type": "major", "quality": "Challenging", "color": "var(--crimson)" },
+      { "name": "Trine", "sym": "△", "angle": 120, "orb": 8, "type": "major", "quality": "Harmonious", "color": "var(--teal)" },
+      { "name": "Square", "sym": "□", "angle": 90, "orb": 7, "type": "major", "quality": "Challenging", "color": "var(--crimson)" },
+      { "name": "Sextile", "sym": "⚹", "angle": 60, "orb": 6, "type": "major", "quality": "Harmonious", "color": "var(--teal)" },
+      { "name": "Quincunx", "sym": "⚻", "angle": 150, "orb": 3, "type": "minor", "quality": "Karmic", "color": "var(--violet)" },
+      { "name": "Semisquare", "sym": "∠", "angle": 45, "orb": 2, "type": "minor", "quality": "Tense", "color": "var(--gold-d)" },
+      { "name": "Sesquisquare", "sym": "⊾", "angle": 135, "orb": 2, "type": "minor", "quality": "Tense", "color": "var(--gold-d)" },
+      { "name": "Semisextile", "sym": "⚺", "angle": 30, "orb": 2, "type": "minor", "quality": "Mild", "color": "var(--silver)" }
+    ],
+    "synastry_weights": {
+      "Sun-Moon-Conjunction": { "score": 9, "cat": "Bonding", "label": "Classic soul-mate marker" },
+      "Sun-Moon-Opposition": { "score": 8, "cat": "Bonding", "label": "Magnetic complementarity" },
+      "Sun-Moon-Trine": { "score": 7, "cat": "Bonding", "label": "Easy emotional flow" },
+      "Sun-Moon-Sextile": { "score": 6, "cat": "Bonding", "label": "Natural compatibility" },
+      "Venus-Mars-Conjunction": { "score": 9, "cat": "Romantic", "label": "Peak erotic-romantic chemistry" },
+      "Venus-Mars-Opposition": { "score": 8, "cat": "Romantic", "label": "Magnetic sexual tension" },
+      "Venus-Mars-Trine": { "score": 7, "cat": "Romantic", "label": "Flowing romantic chemistry" },
+      "Venus-Mars-Sextile": { "score": 6, "cat": "Romantic", "label": "Compatible desire energies" },
+      "Sun-Venus-Conjunction": { "score": 8, "cat": "Romantic", "label": "Love and identity merge" },
+      "Sun-Venus-Trine": { "score": 6, "cat": "Romantic", "label": "Affection and esteem" },
+      "Moon-Venus-Conjunction": { "score": 7, "cat": "Bonding", "label": "Emotional warmth and care" },
+      "Moon-Venus-Trine": { "score": 6, "cat": "Bonding", "label": "Nurturing affection" },
+      "Venus-Chiron-Conjunction": { "score": 10, "cat": "Magi", "label": "Super Romance Linkage (Magi)" },
+      "Jupiter-Chiron-Conjunction": { "score": 10, "cat": "Magi", "label": "Cinderella Linkage (Magi)" },
+      "Chiron-Jupiter-Conjunction": { "score": 10, "cat": "Magi", "label": "Cinderella Linkage (Magi)" },
+      "Chiron-Venus-Conjunction": { "score": 10, "cat": "Magi", "label": "Super Romance Linkage (Magi)" },
+      "Chiron-Mars-Conjunction": { "score": 7, "cat": "Magi", "label": "Sexual/activation linkage (Magi)" },
+      "Juno-Chiron-Conjunction": { "score": 9, "cat": "Magi", "label": "Marriage Linkage (Magi)" },
+      "Chiron-Juno-Conjunction": { "score": 9, "cat": "Magi", "label": "Marriage Linkage (Magi)" },
+      "Saturn-Sun-Conjunction": { "score": 6, "cat": "Stability", "label": "Karmic commitment; longevity" },
+      "Saturn-Moon-Conjunction": { "score": 5, "cat": "Stability", "label": "Structural emotional bond; heavy" },
+      "Saturn-Venus-Trine": { "score": 7, "cat": "Stability", "label": "Lasting devotion through discipline" },
+      "Saturn-Venus-Sextile": { "score": 6, "cat": "Stability", "label": "Reliable, enduring affection" },
+      "Sun-TrueNode-Conjunction": { "score": 8, "cat": "Karmic", "label": "Soul-path activation" },
+      "Moon-TrueNode-Conjunction": { "score": 8, "cat": "Karmic", "label": "Evolutionary emotional bond" },
+      "Venus-TrueNode-Conjunction": { "score": 8, "cat": "Karmic", "label": "Love aligned with destiny" },
+      "Saturn-Sun-Square": { "score": -4, "cat": "Challenge", "label": "Authority / restriction clash" },
+      "Saturn-Moon-Square": { "score": -4, "cat": "Challenge", "label": "Emotional suppression risk" },
+      "Pluto-Sun-Square": { "score": -5, "cat": "Challenge", "label": "Power struggle / domination risk" },
+      "Pluto-Moon-Square": { "score": -4, "cat": "Challenge", "label": "Emotional control / obsession" },
+      "Mars-Mars-Square": { "score": -3, "cat": "Challenge", "label": "Will conflict / frustration" },
+      "Mars-Saturn-Conjunction": { "score": -3, "cat": "Challenge", "label": "Drive blocked by structure" }
+    },
+    "extract_prompt": "You are an expert astrological data scientist. Extract ALL chart data from the provided input.\n\nReturn ONLY valid JSON — no markdown, no explanation, no extra text:\n\n{\n  \"chart_info\": { \"name\":null,\"date\":null,\"time\":null,\"location\":null,\"house_system\":null },\n  \"planets\": [\n    { \"name\":\"Sun\",\"sign\":\"Aries\",\"degree\":15,\"minutes\":32,\"seconds\":0,\"longitude\":15.53,\"house\":1,\"retrograde\":false,\"declination\":null }\n  ],\n  \"angles\": {\n    \"Ascendant\":{\"sign\":\"Aries\",\"degree\":5,\"minutes\":20,\"longitude\":5.33},\n    \"MC\":{\"sign\":\"Capricorn\",\"degree\":15,\"minutes\":10,\"longitude\":285.17}\n  },\n  \"house_cusps\": [{\"house\":1,\"sign\":\"Aries\",\"degree\":5,\"minutes\":20,\"longitude\":5.33}]\n}\n\nRules:\n1. longitude = SIGN_BASE + degree + minutes/60. Bases: Ar=0 Ta=30 Ge=60 Ca=90 Le=120 Vi=150 Li=180 Sc=210 Sg=240 Cp=270 Aq=300 Pi=330\n2. Full sign names only. retrograde:true if R/Rx present. Include ALL planets and asteroids listed.\n3. Return ONLY the JSON object."
+  }
+}

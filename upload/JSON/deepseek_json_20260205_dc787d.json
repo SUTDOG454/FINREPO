@@ -1,0 +1,245 @@
+{
+  "astrological_aspect_framework": {
+    "metadata": {
+      "version": "2.0",
+      "description": "A comprehensive master framework synthesizing aspect definitions, Huber orbs, aspect patterns, and interpretation methodologies from Astrology King and other authoritative sources.",
+      "primary_source": "Astrology King (https://astrologyking.com/aspects/)",
+      "supporting_sources": [
+        "Huber, Bruno and Louise. 'Aspect Pattern Astrology', 2005.",
+        "Various Astrology King aspect pattern articles (Cradle, Eye, Grand Cross, etc.)"
+      ],
+      "synthesis_date": "2026-01-19"
+    },
+    "core_definitions": {
+      "aspect_definition": "An astrological aspect is an angle between two planets that connects them, forcing an interaction. Aspects act as a communication network, transferring information and influencing planetary function by nurturing, diminishing, modifying, or increasing it depending on the aspect's quality and angle[citation:2][citation:5].",
+      "interpretation_principle": "Individual aspects should not be considered in isolation as they can provide disconnected or contradictory information. A holistic view, especially through Aspect Patterns, is critical for accurate chart reading[citation:5]."
+    },
+    "aspects": {
+      "major_aspects": [
+        {
+          "name": "Conjunction",
+          "glyph": "☌",
+          "angle": 0,
+          "quality": "Sun/Moon",
+          "color": "Orange",
+          "keywords": ["consolidation", "connection", "germination", "latent talent"],
+          "description": "Planets lie together in a combined, embryonic state. The quality depends on the planets involved, often creating latent talent that requires external help or development to activate. If unaspected, this energy can remain dormant[citation:5]."
+        },
+        {
+          "name": "Semi-Sextile",
+          "glyph": "⚺",
+          "angle": 30,
+          "quality": "Mercury",
+          "color": "Green",
+          "keywords": ["cognition", "communication", "informing", "small thinking step"],
+          "description": "Represents a need to experience, learn, and gather information. It functions by providing data, communicating, and reacting to stimuli, often changing opinions. It is a neutral, experimental stage for testing situations[citation:5]."
+        },
+        {
+          "name": "Sextile",
+          "glyph": "⚹",
+          "angle": 60,
+          "quality": "Venus",
+          "color": "Blue",
+          "keywords": ["striving for harmony", "growth", "assimilation", "willingness to compromise"],
+          "description": "Corresponds to Venusian qualities: harmony-seeking, adaptable, and receptive. It involves a passive defense against losing harmony and a subtle fear of conflict. Problems are often subtle and not easily detected[citation:5]."
+        },
+        {
+          "name": "Square",
+          "glyph": "□",
+          "angle": 90,
+          "quality": "Mars",
+          "color": "Red",
+          "keywords": ["friction", "stress", "deployment of energy", "achievement"],
+          "description": "Energetic, fiery, and dynamic. It generates readiness for action, motivation, and strength for assertion, but also conflict, friction, and crises. It is an achievement aspect that transforms energy into results, preparing one for effort[citation:5]."
+        },
+        {
+          "name": "Trine",
+          "glyph": "△",
+          "angle": 120,
+          "quality": "Jupiter",
+          "color": "Blue",
+          "keywords": ["perfection", "abundance", "fruition", "talent", "sensual pleasure"],
+          "description": "Has a relaxed, harmonious effect tending toward abundance and enjoyment. It represents talent but can lead to perfectionism, over-saturation, or laziness. It does not guarantee good luck and can result in mental weakness if over-indulged[citation:5]."
+        },
+        {
+          "name": "Quincunx",
+          "glyph": "⚻",
+          "angle": 150,
+          "quality": "Saturn",
+          "color": "Green",
+          "keywords": ["longing", "decision", "development of informed opinion", "karmic imbalance"],
+          "description": "An aspect of karmic imbalance that can affect health. It causes insecurity and an urge to achieve a future goal, involving prolonged deliberation, crises of indecision, and a 'Faustian struggle' with the truth. Also known as the 'longing aspect'[citation:5]."
+        },
+        {
+          "name": "Opposition",
+          "glyph": "☍",
+          "angle": 180,
+          "quality": "Saturn",
+          "color": "Red",
+          "keywords": ["pressure", "tension", "repression", "endurance", "crystallization"],
+          "description": "Forms when planets lie opposite each other, often creating inner tension, contradiction, or energy blockage. It represents hardship, coldness, and standstill but also offers a form of protection and is a stage of preparing for a new cycle[citation:5]."
+        }
+      ]
+    },
+    "orbs": {
+      "framework": "Huber Orb Table",
+      "source": "Developed by Bruno Huber and tested over 30 years at the Astrological Psychology Institute[citation:5].",
+      "calculation_rule": "For an aspect between two planets, use the average of their individual maximum orbs for that aspect type[citation:2][citation:5].",
+      "table": [
+        {
+          "planet_group": "☉ ☽ AC (Sun, Moon, Ascendant)",
+          "orbs": {
+            "semi-sextile ⚺": 3,
+            "quincunx ⚻ / sextile ⚹": 5,
+            "square □": 6,
+            "trine △": 8,
+            "conjunction ☌ / opposition ☍": 9
+          }
+        },
+        {
+          "planet_group": "☿ ♀ ♃ MC (Mercury, Venus, Jupiter, Midheaven)",
+          "orbs": {
+            "semi-sextile ⚺": 2,
+            "quincunx ⚻ / sextile ⚹": 4,
+            "square □": 5,
+            "trine △": 6,
+            "conjunction ☌ / opposition ☍": 7
+          }
+        },
+        {
+          "planet_group": "♂ ♄ (Mars, Saturn)",
+          "orbs": {
+            "semi-sextile ⚺": 1.5,
+            "quincunx ⚻ / sextile ⚹": 3,
+            "square □": 4,
+            "trine △": 5,
+            "conjunction ☌ / opposition ☍": 6
+          }
+        },
+        {
+          "planet_group": "♅ ♆ ♇ (Uranus, Neptune, Pluto)",
+          "orbs": {
+            "semi-sextile ⚺": 1,
+            "quincunx ⚻ / sextile ⚹": 2,
+            "square □": 3,
+            "trine △": 4,
+            "conjunction ☌ / opposition ☍": 5
+          }
+        }
+      ],
+      "calculation_examples": [
+        {
+          "example": "Sun opposite Pluto",
+          "calculation": "Sun's orb (9°) + Pluto's orb (5°) = 14° / 2 = 7° average orb"
+        },
+        {
+          "example": "Sun square Mars",
+          "calculation": "Sun's orb (6°) + Mars's orb (4°) = 10° / 2 = 5° average orb"
+        }
+      ]
+    },
+    "aspect_patterns": {
+      "definition": "Aspect patterns, or planetary configurations, show a combination of planetary influences for a more holistic understanding. They provide information about strengths, weaknesses, and how to work with them, going beyond individual aspects[citation:1].",
+      "general_rule": "Patterns should ideally use only planets (not points like Ascendant) and stay within suggested maximum orbs for individual aspects[citation:1].",
+      "pattern_archetypes": [
+        {
+          "name": "Cradle",
+          "shape": "Quadrilateral",
+          "structure": "Two Small Talent Triangles (minor grand trines) connected by an opposition. Includes five blue aspects (2 trines, 3 sextiles) and one red aspect (1 opposition)[citation:3].",
+          "core_theme": "Security, protection, harmony, and the developmental task of leaving security to become independent[citation:3].",
+          "key_qualities": [
+            "Ability to imitate/reflect others' moods",
+            "Talent for harmonizing and healing from the soul's depth",
+            "Provoking others to push against a 'glass wall' for energy discharge and resolution",
+            "Repressing inner pain activated by the unoccupied half of the horoscope"
+          ],
+          "placement_interpretation": {
+            "left_i_ascendant": "Introversion, self-sufficiency, protection of intimate sphere[citation:3].",
+            "bottom_collective_ic": "Feels most secure; practical, effortless, creates harmonious environment; fears the space above the barrier[citation:3].",
+            "right_you_descendant": "Fear of being alone, seeks stronger partner for stability, can lose identity[citation:3].",
+            "top_individual_mc": "Like a parachute—ungrounded, ambitious with unattainable goals, struggles with independence and responsibility[citation:3]."
+          }
+        },
+        {
+          "name": "Eye (Information Triangle)",
+          "shape": "Small Triangle",
+          "structure": "Two green semisextiles (Mercury) and one blue sextile (Venus)[citation:4].",
+          "core_theme": "Perception, sensitive communication, and information gathering without dynamic action[citation:4].",
+          "key_qualities": [
+            "Concentrated attention, assimilates more than other patterns",
+            "Works like a radar screen, scanning surroundings",
+            "Can lead to psychic abilities (clairvoyance) if spiritual planets involved",
+            "Risk of over-stimulation, inability to separate essential information"
+          ],
+          "apex_planet": "Where the two semisextiles meet is the point of greatest perception and information absorption[citation:4]."
+        },
+        {
+          "name": "Grand Cross (Achievement/Efficiency Square)",
+          "shape": "Grand Cross",
+          "structure": "Two oppositions and four squares (all red aspects)[citation:9].",
+          "core_theme": "Achievement, energy tension, endurance, and karmic lessons[citation:9].",
+          "key_qualities": [
+            "Stores energy in oppositions like a battery, discharges through squares",
+            "Great potential for hard, consistent work and goal achievement",
+            "Calm, balanced, unflappable due to perfect symmetry",
+            "Can become disappointed/embittered if potential unrecognized",
+            "Tendency for fixed ideas and putting pressure on others"
+          ],
+          "interpretation_note": "The absence of blue (relaxation) and green (thinking) aspects means a tendency to 'act first, think later'[citation:9]."
+        },
+        {
+          "name": "Small Learning Triangle",
+          "shape": "Triangle",
+          "structure": "One red square, one blue sextile, one green semisextile[citation:7].",
+          "core_theme": "Development through a crisis mechanism: Conflict (red) → Seeking Solution (green) → Harmonization (blue)[citation:7].",
+          "key_qualities": [
+            "Promotes growth through repeated crisis cycles",
+            "Inner tension produces dissatisfaction with external situation",
+            "Strongly oriented toward the environment and communication"
+          ],
+          "rotational_direction": {
+            "clockwise_retrograde": "Requires many experiences for learning; adaptation is harder and longer[citation:7].",
+            "anticlockwise_cognition": "Rapid discoveries and insights; intelligence used to find solutions[citation:7]."
+          }
+        },
+        {
+          "name": "Dominant Triangle",
+          "shape": "Triangle",
+          "structure": "One red square, one blue trine, one green quincunx[citation:10].",
+          "core_theme": "Learning and development through crisis mechanism with a pronounced creative quality[citation:10].",
+          "key_qualities": [
+            "Focuses on form/content of self-expression and personality formation",
+            "Quincunx encourages psychological thinking and understanding of connections ('as above, so below')",
+            "Successful problem-solving produces a dominant, influential personality"
+          ],
+          "rotational_direction": {
+            "clockwise_retrograde": "Retrograde Experience Triangle[citation:10].",
+            "anticlockwise_cognition": "Cognition Triangle[citation:10]."
+          }
+        }
+      ]
+    },
+    "interpretation_methodology": {
+      "holistic_approach": {
+        "principle": "Avoid judging aspects in isolation. Synthesize them into Aspect Patterns and consider the entire chart context[citation:5].",
+        "color_synthesis": "Aspect colors (Red/Blue/Green) indicate energy types. Patterns show how these energies interact[citation:3][citation:7][citation:10]."
+      },
+      "sign_based_aspects": {
+        "concept": "An alternative (Hellenistic) approach considers planets in aspect if their signs are in aspect (e.g., planets 4 signs apart are square), regardless of exact degree separation[citation:8].",
+        "rationale": "Signs represent needs and compensatory functions, acting as a go-between the inner psyche and outer world. The sign's need drives the action of its ruling planet[citation:8]."
+      },
+      "relationship_charts": {
+        "composite_chart_note": "The Composite Chart represents the relationship's entity, not the individuals' feelings. Its transits and progressions can trigger events and activate individual natal patterns[citation:6].",
+        "key_components": {
+          "composite_sun": "The relationship's purpose, function, and highest potential[citation:6].",
+          "composite_ascendant": "How the relationship appears to outsiders[citation:6].",
+          "interaction_with_natal": "When composite planets/angles conjunct or oppose natal points, they create a sense of purpose and can activate natal aspects[citation:6]."
+        }
+      }
+    },
+    "application": {
+      "chart_types": ["Natal Charts", "Transits", "Progressions", "Composite Charts", "Synastry"],
+      "purpose": "Understand character, predict timing, analyze relationships, and identify life themes and growth opportunities."
+    }
+  }
+}

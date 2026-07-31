@@ -1,0 +1,1175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/package_index.json",
+  "title": "UnifiedAstroRelationshipEngine",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_name",
+    "version",
+    "overlay_entries",
+    "scoring_model",
+    "validation_rules"
+  ],
+  "properties": {
+    "schema_name": {
+      "type": "string",
+      "const": "UnifiedAstroRelationshipEngine"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "overlay_entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Sun"
+                  },
+                  "body_type": {
+                    "const": "luminary"
+                  },
+                  "shadow_mode": {
+                    "const": "binding"
+                  },
+                  "magi_class": {
+                    "const": "compatibility"
+                  },
+                  "house_tone": {
+                    "const": "identity"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Moon"
+                  },
+                  "body_type": {
+                    "const": "luminary"
+                  },
+                  "shadow_mode": {
+                    "const": "latent_familiarity"
+                  },
+                  "magi_class": {
+                    "const": "bonding"
+                  },
+                  "house_tone": {
+                    "const": "family"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Mercury"
+                  },
+                  "body_type": {
+                    "const": "personal"
+                  },
+                  "shadow_mode": {
+                    "const": "covert_resonance"
+                  },
+                  "magi_class": {
+                    "const": "teaching"
+                  },
+                  "house_tone": {
+                    "const": "communication"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Venus"
+                  },
+                  "body_type": {
+                    "const": "personal"
+                  },
+                  "shadow_mode": {
+                    "const": "hidden_harmony"
+                  },
+                  "magi_class": {
+                    "const": "romance"
+                  },
+                  "house_tone": {
+                    "const": "pleasure"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Mars"
+                  },
+                  "body_type": {
+                    "const": "personal"
+                  },
+                  "shadow_mode": {
+                    "const": "hidden_tension"
+                  },
+                  "magi_class": {
+                    "const": "power"
+                  },
+                  "house_tone": {
+                    "const": "work"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Jupiter"
+                  },
+                  "body_type": {
+                    "const": "social"
+                  },
+                  "shadow_mode": {
+                    "const": "transformative"
+                  },
+                  "magi_class": {
+                    "const": "teaching"
+                  },
+                  "house_tone": {
+                    "const": "meaning"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Saturn"
+                  },
+                  "body_type": {
+                    "const": "social"
+                  },
+                  "shadow_mode": {
+                    "const": "binding"
+                  },
+                  "magi_class": {
+                    "const": "karmic"
+                  },
+                  "house_tone": {
+                    "const": "status"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Uranus"
+                  },
+                  "body_type": {
+                    "const": "outer"
+                  },
+                  "shadow_mode": {
+                    "const": "edge"
+                  },
+                  "magi_class": {
+                    "const": "utility"
+                  },
+                  "house_tone": {
+                    "const": "network"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Neptune"
+                  },
+                  "body_type": {
+                    "const": "outer"
+                  },
+                  "shadow_mode": {
+                    "const": "projection"
+                  },
+                  "magi_class": {
+                    "const": "bonding"
+                  },
+                  "house_tone": {
+                    "const": "unconscious"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Pluto"
+                  },
+                  "body_type": {
+                    "const": "outer"
+                  },
+                  "shadow_mode": {
+                    "const": "buried_friction"
+                  },
+                  "magi_class": {
+                    "const": "power"
+                  },
+                  "house_tone": {
+                    "const": "intimacy"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Node"
+                  },
+                  "body_type": {
+                    "const": "node"
+                  },
+                  "shadow_mode": {
+                    "const": "transformative"
+                  },
+                  "magi_class": {
+                    "const": "karmic"
+                  },
+                  "house_tone": {
+                    "const": "meaning"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Lilith"
+                  },
+                  "body_type": {
+                    "const": "lunar_point"
+                  },
+                  "shadow_mode": {
+                    "const": "edge"
+                  },
+                  "magi_class": {
+                    "const": "power"
+                  },
+                  "house_tone": {
+                    "const": "pleasure"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Vertex"
+                  },
+                  "body_type": {
+                    "const": "vertex"
+                  },
+                  "shadow_mode": {
+                    "const": "covert_resonance"
+                  },
+                  "magi_class": {
+                    "const": "karmic"
+                  },
+                  "house_tone": {
+                    "const": "meaning"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Ascendant"
+                  },
+                  "body_type": {
+                    "const": "angle"
+                  },
+                  "shadow_mode": {
+                    "const": "latent_familiarity"
+                  },
+                  "magi_class": {
+                    "const": "compatibility"
+                  },
+                  "house_tone": {
+                    "const": "identity"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Midheaven"
+                  },
+                  "body_type": {
+                    "const": "angle"
+                  },
+                  "shadow_mode": {
+                    "const": "binding"
+                  },
+                  "magi_class": {
+                    "const": "utility"
+                  },
+                  "house_tone": {
+                    "const": "status"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Eros"
+                  },
+                  "body_type": {
+                    "const": "asteroid"
+                  },
+                  "shadow_mode": {
+                    "const": "hidden_harmony"
+                  },
+                  "magi_class": {
+                    "const": "romance"
+                  },
+                  "house_tone": {
+                    "const": "pleasure"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Bacchus"
+                  },
+                  "body_type": {
+                    "const": "asteroid"
+                  },
+                  "shadow_mode": {
+                    "const": "edge"
+                  },
+                  "magi_class": {
+                    "const": "utility"
+                  },
+                  "house_tone": {
+                    "const": "pleasure"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Ceres"
+                  },
+                  "body_type": {
+                    "const": "asteroid"
+                  },
+                  "shadow_mode": {
+                    "const": "binding"
+                  },
+                  "magi_class": {
+                    "const": "bonding"
+                  },
+                  "house_tone": {
+                    "const": "family"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Vesta"
+                  },
+                  "body_type": {
+                    "const": "asteroid"
+                  },
+                  "shadow_mode": {
+                    "const": "hidden_tension"
+                  },
+                  "magi_class": {
+                    "const": "karmic"
+                  },
+                  "house_tone": {
+                    "const": "work"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Pallas"
+                  },
+                  "body_type": {
+                    "const": "asteroid"
+                  },
+                  "shadow_mode": {
+                    "const": "covert_resonance"
+                  },
+                  "magi_class": {
+                    "const": "teaching"
+                  },
+                  "house_tone": {
+                    "const": "network"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Hera"
+                  },
+                  "body_type": {
+                    "const": "persona_or_symbol"
+                  },
+                  "shadow_mode": {
+                    "const": "latent_familiarity"
+                  },
+                  "magi_class": {
+                    "const": "bonding"
+                  },
+                  "house_tone": {
+                    "const": "partnership"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Selene"
+                  },
+                  "body_type": {
+                    "const": "lunar_point"
+                  },
+                  "shadow_mode": {
+                    "const": "talent_shadow"
+                  },
+                  "magi_class": {
+                    "const": "compatibility"
+                  },
+                  "house_tone": {
+                    "const": "identity"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Fortune"
+                  },
+                  "body_type": {
+                    "const": "lot"
+                  },
+                  "shadow_mode": {
+                    "const": "hidden_harmony"
+                  },
+                  "magi_class": {
+                    "const": "utility"
+                  },
+                  "house_tone": {
+                    "const": "value"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/$defs/BaseOverlay"
+              },
+              {
+                "properties": {
+                  "body": {
+                    "const": "Chiron"
+                  },
+                  "body_type": {
+                    "const": "centaur"
+                  },
+                  "shadow_mode": {
+                    "const": "transformative"
+                  },
+                  "magi_class": {
+                    "const": "teaching"
+                  },
+                  "house_tone": {
+                    "const": "work"
+                  }
+                },
+                "required": [
+                  "body",
+                  "body_type",
+                  "shadow_mode",
+                  "magi_class",
+                  "house_tone"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "scoring_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "domain_weights",
+        "layer_modifiers",
+        "confidence_scale"
+      ],
+      "properties": {
+        "domain_weights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "synastry_aspect_score",
+            "house_overlay_score",
+            "composite_score",
+            "davison_score",
+            "antiscia_score",
+            "harmonic_score",
+            "magi_cac_score"
+          ],
+          "properties": {
+            "synastry_aspect_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "house_overlay_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "composite_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "davison_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "antiscia_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "harmonic_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "magi_cac_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        },
+        "layer_modifiers": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "luminary",
+            "angle",
+            "personal",
+            "outer",
+            "asteroid",
+            "lunar_point",
+            "lot",
+            "node"
+          ],
+          "properties": {
+            "luminary": {
+              "type": "number",
+              "minimum": 0
+            },
+            "angle": {
+              "type": "number",
+              "minimum": 0
+            },
+            "personal": {
+              "type": "number",
+              "minimum": 0
+            },
+            "outer": {
+              "type": "number",
+              "minimum": 0
+            },
+            "asteroid": {
+              "type": "number",
+              "minimum": 0
+            },
+            "lunar_point": {
+              "type": "number",
+              "minimum": 0
+            },
+            "lot": {
+              "type": "number",
+              "minimum": 0
+            },
+            "node": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "confidence_scale": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "exact",
+            "tight",
+            "moderate",
+            "wide"
+          ],
+          "properties": {
+            "exact": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "tight": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "moderate": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "wide": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        }
+      }
+    },
+    "validation_rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "weight_range",
+        "required_overlay_fields",
+        "house_range",
+        "tags_min_items",
+        "direction_enum",
+        "polarity_enum"
+      ],
+      "properties": {
+        "weight_range": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "min",
+            "max"
+          ],
+          "properties": {
+            "min": {
+              "type": "number",
+              "minimum": 0
+            },
+            "max": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "required_overlay_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 6
+        },
+        "house_range": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "min",
+            "max"
+          ],
+          "properties": {
+            "min": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "max": {
+              "type": "integer",
+              "maximum": 12
+            }
+          }
+        },
+        "tags_min_items": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "direction_enum": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "you_to_their_house",
+              "their_to_your_house"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "polarity_enum": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "positive",
+              "negative",
+              "mixed"
+            ]
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        }
+      }
+    }
+  },
+  "$defs": {
+    "BaseOverlay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "body",
+        "direction",
+        "house",
+        "weight",
+        "tags",
+        "polarity",
+        "body_type"
+      ],
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "body_type": {
+          "type": "string",
+          "enum": [
+            "luminary",
+            "personal",
+            "social",
+            "outer",
+            "node",
+            "lunar_point",
+            "vertex",
+            "angle",
+            "asteroid",
+            "persona_or_symbol",
+            "lot",
+            "centaur"
+          ]
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "you_to_their_house",
+            "their_to_your_house"
+          ]
+        },
+        "house": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "weight": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.5
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "polarity": {
+          "type": "string",
+          "enum": [
+            "positive",
+            "negative",
+            "mixed"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "shadow_mode": {
+          "type": "string",
+          "enum": [
+            "hidden_harmony",
+            "hidden_tension",
+            "latent_familiarity",
+            "projection",
+            "covert_resonance",
+            "buried_friction",
+            "edge",
+            "talent_shadow",
+            "binding",
+            "transformative"
+          ]
+        },
+        "magi_class": {
+          "type": "string",
+          "enum": [
+            "romance",
+            "bonding",
+            "karmic",
+            "compatibility",
+            "power",
+            "teaching",
+            "utility"
+          ]
+        },
+        "house_tone": {
+          "type": "string",
+          "enum": [
+            "identity",
+            "value",
+            "communication",
+            "family",
+            "pleasure",
+            "work",
+            "partnership",
+            "intimacy",
+            "meaning",
+            "status",
+            "network",
+            "unconscious"
+          ]
+        },
+        "exact_orb": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

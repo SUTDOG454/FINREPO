@@ -1,0 +1,810 @@
+{
+  "dataset_metadata": {
+    "creation_date": "2024-01-15",
+    "last_updated": "2024-01-15",
+    "sources_processed": [
+      "chat_history_astrology_discussion",
+      "12_houses_Astrology.pdf_by_Sue_Ward_2002",
+      "Anyara-Dwads.pdf_by_Anyara_2001_2004"
+    ],
+    "astrological_traditions_included": [
+      "Traditional_Western",
+      "Modern_Psychological"
+    ],
+    "primary_language": "English",
+    "confidence_scoring_system": "high_for_traditional_core_concepts_medium_for_modern_extensions",
+    "extraction_method": "manual_review_and_structured_analysis",
+    "version": "1.0.0"
+  },
+  "core_concepts": {
+    "planets": [
+      {
+        "name": "Saturn",
+        "astronomical_type": "classical_planet",
+        "traditional_rulerships": ["Capricorn", "Aquarius"],
+        "modern_rulerships": ["Capricorn"],
+        "chaldean_order_position": 1,
+        "chaldean_house_associations": [
+          {"house": 1, "sign": "Aries"},
+          {"house": 8, "sign": "Scorpio"}
+        ],
+        "essential_nature": "cold_and_dry",
+        "elemental_association": "earth",
+        "temperament": "melancholic",
+        "keywords": [
+          "structure",
+          "limitation",
+          "time",
+          "discipline",
+          "restriction",
+          "karma",
+          "aging",
+          "tradition"
+        ],
+        "house_joys": [
+          {
+            "house": 12,
+            "reason": "where it can do most mischief",
+            "source": "12 houses Astrology.pdf",
+            "page_reference": 4
+          }
+        ],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Lessons, responsibilities, limitations, structure",
+            "positive_expression": "Discipline, wisdom through experience, mastery",
+            "challenging_expression": "Fear, restriction, depression, isolation",
+            "developmental_advice": "Embrace discipline as path to mastery"
+          },
+          "horary": {
+            "significations": ["delay", "obstacles", "aging things", "structures", "authority figures"],
+            "time_ruler": "Significator for chronic or long-term matters"
+          },
+          "electional": {
+            "favorable_for": ["Long-term projects", "Establishing structures", "Discipline-related activities"],
+            "unfavorable_for": ["New beginnings", "Quick results", "Social activities"]
+          },
+          "mundane": {
+            "significations": ["Government structures", "Old buildings", "Tradition", "Time-related events"]
+          }
+        },
+        "mythological_associations": ["Chronos", "Father Time"],
+        "source_references": [
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 4,
+            "extract": "Saturn is associated with the 1st house in Chaldean order",
+            "confidence": "high",
+            "tradition": "traditional"
+          },
+          {
+            "source": "chat_history",
+            "extract": "Traditional system excludes modern planets from Chaldean order",
+            "timestamp": "previous_discussion",
+            "confidence": "high"
+          }
+        ],
+        "contradictions_notes": [
+          {
+            "issue": "Aquarius rulership",
+            "traditional_view": "Saturn rules Aquarius",
+            "modern_view": "Uranus co-rules or exclusively rules Aquarius",
+            "resolution_note": "Traditional system maintains Saturn rulership; modern adds Uranus"
+          }
+        ]
+      },
+      {
+        "name": "Jupiter",
+        "astronomical_type": "classical_planet",
+        "traditional_rulerships": ["Sagittarius", "Pisces"],
+        "modern_rulerships": ["Sagittarius"],
+        "chaldean_order_position": 2,
+        "chaldean_house_associations": [
+          {"house": 2, "sign": "Taurus"},
+          {"house": 9, "sign": "Sagittarius"}
+        ],
+        "essential_nature": "hot_and_moist",
+        "elemental_association": "fire",
+        "temperament": "sanguine",
+        "keywords": [
+          "expansion",
+          "luck",
+          "philosophy",
+          "higher_education",
+          "travel",
+          "optimism",
+          "faith",
+          "abundance"
+        ],
+        "house_joys": [
+          {
+            "house": 11,
+            "reason": "house of hopes, friends, and assistance",
+            "source": "12 houses Astrology.pdf",
+            "page_reference": 4
+          }
+        ],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Growth, expansion, opportunity, belief systems",
+            "positive_expression": "Optimism, generosity, wisdom, good fortune",
+            "challenging_expression": "Excess, over-optimism, dogma, wastefulness",
+            "developmental_advice": "Seek wisdom through experience and education"
+          },
+          "horary": {
+            "significations": ["expansion", "opportunity", "legal matters", "long-distance travel"],
+            "time_ruler": "Significator for beneficial developments"
+          },
+          "electional": {
+            "favorable_for": ["Starting educational pursuits", "Travel plans", "Legal matters", "Religious ceremonies"],
+            "unfavorable_for": ["Restrictive activities", "Budgeting"]
+          }
+        },
+        "mythological_associations": ["Zeus", "Jupiter", "Thor"],
+        "source_references": [
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 4,
+            "extract": "Jupiter associated with 2nd house in Chaldean order",
+            "confidence": "high"
+          }
+        ],
+        "contradictions_notes": [
+          {
+            "issue": "Pisces rulership",
+            "traditional_view": "Jupiter rules Pisces",
+            "modern_view": "Neptune co-rules or exclusively rules Pisces",
+            "resolution_note": "Traditional maintains Jupiter; modern adds Neptune"
+          }
+        ]
+      },
+      {
+        "name": "Mars",
+        "astronomical_type": "classical_planet",
+        "traditional_rulerships": ["Aries", "Scorpio"],
+        "modern_rulerships": ["Aries"],
+        "chaldean_order_position": 3,
+        "chaldean_house_associations": [
+          {"house": 3, "sign": "Gemini"},
+          {"house": 10, "sign": "Capricorn"}
+        ],
+        "essential_nature": "hot_and_dry",
+        "elemental_association": "fire",
+        "temperament": "choleric",
+        "keywords": [
+          "action",
+          "energy",
+          "assertion",
+          "conflict",
+          "desire",
+          "courage",
+          "aggression",
+          "initiative"
+        ],
+        "house_joys": [
+          {
+            "house": 6,
+            "reason": "unfortunate house of servitude and toil",
+            "source": "12 houses Astrology.pdf",
+            "page_reference": 4
+          }
+        ],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Energy, assertion, desire, conflict",
+            "positive_expression": "Courage, initiative, protective energy, passion",
+            "challenging_expression": "Anger, aggression, conflict, impulsiveness",
+            "developmental_advice": "Channel energy constructively"
+          },
+          "horary": {
+            "significations": ["conflict", "surgery", "accidents", "competition", "men"],
+            "time_ruler": "Significator for fast-developing or violent events"
+          },
+          "electional": {
+            "favorable_for": ["Starting competitive activities", "Surgery", "Mechanical work"],
+            "unfavorable_for": ["Peace negotiations", "Relationship beginnings"]
+          }
+        },
+        "mythological_associations": ["Ares", "Mars"],
+        "source_references": [
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 4,
+            "extract": "Mars associated with 3rd house in Chaldean order",
+            "confidence": "high"
+          },
+          {
+            "source": "chat_history",
+            "extract": "Critique of Mars as natural ruler of 1st house in modern system",
+            "timestamp": "previous_discussion",
+            "confidence": "high"
+          }
+        ],
+        "contradictions_notes": [
+          {
+            "issue": "Scorpio rulership",
+            "traditional_view": "Mars rules Scorpio",
+            "modern_view": "Pluto co-rules or exclusively rules Scorpio",
+            "resolution_note": "Traditional maintains Mars; modern adds Pluto"
+          },
+          {
+            "issue": "1st house association",
+            "traditional_view": "Saturn rules 1st house in Chaldean order",
+            "modern_view": "Mars rules 1st house (from Aries association)",
+            "source_critique": "12 houses Astrology.pdf criticizes this as consignification error"
+          }
+        ]
+      },
+      {
+        "name": "Sun",
+        "astronomical_type": "luminary",
+        "traditional_rulerships": ["Leo"],
+        "modern_rulerships": ["Leo"],
+        "chaldean_order_position": 4,
+        "chaldean_house_associations": [
+          {"house": 4, "sign": "Cancer"},
+          {"house": 11, "sign": "Aquarius"}
+        ],
+        "essential_nature": {
+          "fundamental": "hot_and_dry",
+          "seasonal_variations": {
+            "spring": "hot_and_moist",
+            "summer": "hot_and_dry",
+            "autumn": "cold_and_dry",
+            "winter": "cold_and_moist"
+          }
+        },
+        "elemental_association": "fire",
+        "temperament": "choleric",
+        "keywords": [
+          "identity",
+          "vitality",
+          "consciousness",
+          "father",
+          "authority",
+          "creativity",
+          "life_force",
+          "purpose"
+        ],
+        "house_joys": [
+          {
+            "house": 9,
+            "reason": "House of the Sun God; religion, knowledge",
+            "source": "12 houses Astrology.pdf",
+            "page_reference": 4
+          }
+        ],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Core identity, vitality, conscious purpose, father",
+            "positive_expression": "Vitality, confidence, leadership, creativity",
+            "challenging_expression": "Egoism, arrogance, dominance, lack of vitality",
+            "developmental_advice": "Develop authentic self-expression"
+          },
+          "horary": {
+            "significations": ["men", "authority figures", "vitality matters", "fame"],
+            "time_ruler": "Significator for matters of identity or vitality"
+          },
+          "electional": {
+            "favorable_for": ["Public appearances", "Creative projects", "Leadership activities"],
+            "unfavorable_for": ["Activities requiring submission or anonymity"]
+          }
+        },
+        "mythological_associations": ["Helios", "Apollo", "Ra"],
+        "source_references": [
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 5,
+            "extract": "The Sun is representative of God, created houses and tropical zodiac",
+            "confidence": "high"
+          },
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 3,
+            "extract": "Sun's nature changes seasonally: hot/moist in spring, hot/dry in summer, etc.",
+            "confidence": "high"
+          }
+        ],
+        "special_notes": [
+          "Central to all structure, signification and rulerships in traditional system",
+          "Houses derive from Sun's apparent orbit around Earth"
+        ]
+      },
+      {
+        "name": "Venus",
+        "astronomical_type": "classical_planet",
+        "traditional_rulerships": ["Taurus", "Libra"],
+        "modern_rulerships": ["Taurus", "Libra"],
+        "chaldean_order_position": 5,
+        "chaldean_house_associations": [
+          {"house": 5, "sign": "Leo"},
+          {"house": 12, "sign": "Pisces"}
+        ],
+        "essential_nature": "cold_and_moist",
+        "elemental_association": "earth_and_air",
+        "temperament": "phlegmatic_and_sanguine",
+        "keywords": [
+          "love",
+          "beauty",
+          "harmony",
+          "values",
+          "relationships",
+          "art",
+          "pleasure",
+          "attraction"
+        ],
+        "house_joys": [
+          {
+            "house": 5,
+            "reason": "pleasure, children, creativity",
+            "source": "12 houses Astrology.pdf",
+            "page_reference": 4
+          }
+        ],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Relationships, values, beauty, harmony, pleasure",
+            "positive_expression": "Love, harmony, artistic expression, social grace",
+            "challenging_expression": "Vanity, indulgence, dependency, superficiality",
+            "developmental_advice": "Cultivate harmony and appreciation of beauty"
+          },
+          "horary": {
+            "significations": ["women", "relationships", "money (sometimes)", "artistic matters"],
+            "time_ruler": "Significator for relationship or aesthetic matters"
+          },
+          "electional": {
+            "favorable_for": ["Social events", "Artistic endeavors", "Romantic beginnings", "Purchases"],
+            "unfavorable_for": ["Confrontations", "Ascetic practices"]
+          }
+        },
+        "mythological_associations": ["Aphrodite", "Venus"],
+        "source_references": [
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 4,
+            "extract": "Venus associated with 5th house in Chaldean order",
+            "confidence": "high"
+          },
+          {
+            "source": "chat_history",
+            "extract": "Critique of using Venus for money matters (2nd house error)",
+            "timestamp": "previous_discussion",
+            "confidence": "high"
+          }
+        ],
+        "contradictions_notes": [
+          {
+            "issue": "2nd house association",
+            "traditional_view": "Jupiter rules 2nd house in Chaldean order",
+            "modern_view": "Venus rules 2nd house (from Taurus association)",
+            "source_critique": "12 houses Astrology.pdf cites this as example of incorrect signification"
+          }
+        ]
+      },
+      {
+        "name": "Mercury",
+        "astronomical_type": "classical_planet",
+        "traditional_rulerships": ["Gemini", "Virgo"],
+        "modern_rulerships": ["Gemini", "Virgo"],
+        "chaldean_order_position": 6,
+        "chaldean_house_associations": [
+          {"house": 6, "sign": "Virgo"}
+        ],
+        "essential_nature": "variable",
+        "elemental_association": "air_and_earth",
+        "temperament": "sanguine_and_melancholic",
+        "keywords": [
+          "communication",
+          "intellect",
+          "reason",
+          "learning",
+          "commerce",
+          "adaptability",
+          "technology",
+          "transportation"
+        ],
+        "house_joys": [
+          {
+            "house": 1,
+            "reason": "association with head, brain, and tongue",
+            "source": "12 houses Astrology.pdf",
+            "page_reference": 4
+          }
+        ],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Communication, intellect, learning, commerce",
+            "positive_expression": "Clear thinking, adaptability, learning capacity, wit",
+            "challenging_expression": "Nervousness, deceit, superficiality, inconsistency",
+            "developmental_advice": "Cultivate clear thinking and effective communication"
+          },
+          "horary": {
+            "significations": ["messages", "communication", "commerce", "students", "travel"],
+            "time_ruler": "Significator for matters involving communication or short trips"
+          },
+          "electional": {
+            "favorable_for": ["Writing", "Studying", "Negotiations", "Short trips"],
+            "unfavorable_for": ["Activities requiring deep emotional commitment"]
+          }
+        },
+        "mythological_associations": ["Hermes", "Mercury"],
+        "source_references": [
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 4,
+            "extract": "Mercury associated with 6th house in Chaldean order",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "name": "Moon",
+        "astronomical_type": "luminary",
+        "traditional_rulerships": ["Cancer"],
+        "modern_rulerships": ["Cancer"],
+        "chaldean_order_position": 7,
+        "chaldean_house_associations": [
+          {"house": 7, "sign": "Libra"}
+        ],
+        "essential_nature": "cold_and_moist",
+        "elemental_association": "water",
+        "temperament": "phlegmatic",
+        "keywords": [
+          "emotions",
+          "instincts",
+          "mother",
+          "home",
+          "nurturing",
+          "habits",
+          "fluctuation",
+          "unconscious"
+        ],
+        "house_joys": [
+          {
+            "house": 3,
+            "reason": "House of the Goddess; moveability",
+            "source": "12 houses Astrology.pdf",
+            "page_reference": 4
+          }
+        ],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Emotions, instincts, mother, home, habits",
+            "positive_expression": "Nurturing, intuition, adaptability, emotional connection",
+            "challenging_expression": "Moodiness, insecurity, dependency, changeability",
+            "developmental_advice": "Develop emotional intelligence and healthy habits"
+          },
+          "horary": {
+            "significations": ["women", "the public", "emotions", "fluctuating matters"],
+            "time_ruler": "Significator for changeable or emotional matters"
+          },
+          "electional": {
+            "favorable_for": ["Domestic activities", "Gardening", "Emotional work", "Beginning of cyclical activities"],
+            "unfavorable_for": ["Activities requiring stability or long-term commitment"]
+          }
+        ],
+        "mythological_associations": ["Selene", "Luna", "Artemis"],
+        "source_references": [
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 3,
+            "extract": "Moon has its own 'seasonal' nature through four phases",
+            "confidence": "high"
+          },
+          {
+            "source": "chat_history",
+            "extract": "Moon has no 'natural' connection with 4th house (contra modern mother-house association)",
+            "timestamp": "previous_discussion",
+            "confidence": "high"
+          }
+        ],
+        "special_notes": [
+          "Expresses similar temperature changes to Sun through its four phases",
+          "Central to structure with Sun in traditional system"
+        ]
+      },
+      {
+        "name": "Uranus",
+        "astronomical_type": "modern_planet",
+        "traditional_rulerships": [],
+        "modern_rulerships": ["Aquarius"],
+        "chaldean_order_position": null,
+        "chaldean_house_associations": [],
+        "essential_nature": "hot_and_dry",
+        "elemental_association": "air",
+        "temperament": "variable",
+        "keywords": [
+          "innovation",
+          "rebellion",
+          "awakening",
+          "sudden_change",
+          "technology",
+          "individuality",
+          "revolution",
+          "liberation"
+        ],
+        "house_joys": [],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Awakening, innovation, rebellion, sudden change",
+            "positive_expression": "Originality, independence, progressiveness, insight",
+            "challenging_expression": "Rebelliousness, disruption, unpredictability, alienation",
+            "developmental_advice": "Embrace authentic individuality while considering community"
+          }
+        },
+        "mythological_associations": ["Ouranos", "Heaven"],
+        "source_references": [
+          {
+            "source": "chat_history",
+            "extract": "Modern assignment to Aquarius and 11th house through consignification (critiqued in traditional source)",
+            "timestamp": "previous_discussion",
+            "confidence": "medium"
+          }
+        ],
+        "contradictions_notes": [
+          {
+            "issue": "Traditional exclusion",
+            "traditional_view": "Not part of classical system",
+            "modern_view": "Rules Aquarius, associated with 11th house",
+            "source_critique": "12 houses Astrology.pdf critiques this as consignification error"
+          }
+        ]
+      },
+      {
+        "name": "Neptune",
+        "astronomical_type": "modern_planet",
+        "traditional_rulerships": [],
+        "modern_rulerships": ["Pisces"],
+        "chaldean_order_position": null,
+        "chaldean_house_associations": [],
+        "essential_nature": "cold_and_moist",
+        "elemental_association": "water",
+        "temperament": "phlegmatic",
+        "keywords": [
+          "illusion",
+          "spirituality",
+          "dreams",
+          "compassion",
+          "dissolution",
+          "artistic_inspiration",
+          "mysticism",
+          "transcendence"
+        ],
+        "house_joys": [],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Spirituality, illusion, dreams, compassion, dissolution",
+            "positive_expression": "Inspiration, compassion, spiritual connection, artistic vision",
+            "challenging_expression": "Confusion, deception, escapism, victimization",
+            "developmental_advice": "Cultivate discernment while embracing spiritual connection"
+          }
+        },
+        "mythological_associations": ["Poseidon", "Neptune"],
+        "source_references": [
+          {
+            "source": "chat_history",
+            "extract": "Modern assignment to Pisces and 12th house through consignification (critiqued in traditional source)",
+            "timestamp": "previous_discussion",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "name": "Pluto",
+        "astronomical_type": "modern_planet",
+        "traditional_rulerships": [],
+        "modern_rulerships": ["Scorpio"],
+        "chaldean_order_position": null,
+        "chaldean_house_associations": [],
+        "essential_nature": "hot_and_dry",
+        "elemental_association": "water",
+        "temperament": "phlegmatic_and_choleric",
+        "keywords": [
+          "transformation",
+          "power",
+          "rebirth",
+          "subconscious",
+          "obsession",
+          "regeneration",
+          "taboo",
+          "elimination"
+        ],
+        "house_joys": [],
+        "interpretations_by_context": {
+          "natal": {
+            "general_signification": "Transformation, power, rebirth, subconscious forces",
+            "positive_expression": "Regeneration, empowerment, profound transformation, truth-seeking",
+            "challenging_expression": "Obsession, control issues, destruction, manipulation",
+            "developmental_advice": "Embrace necessary endings for rebirth"
+          }
+        },
+        "mythological_associations": ["Hades", "Pluto"],
+        "source_references": [
+          {
+            "source": "12 houses Astrology.pdf",
+            "page": 2,
+            "extract": "Pluto gaining rulership of 8th house through consignification error",
+            "confidence": "high",
+            "tradition": "traditional_critique"
+          },
+          {
+            "source": "chat_history",
+            "extract": "Critique of 8th house sexual association through Scorpio-Pluto connection",
+            "timestamp": "previous_discussion",
+            "confidence": "high"
+          }
+        ],
+        "contradictions_notes": [
+          {
+            "issue": "8th house association",
+            "traditional_view": "Saturn rules 8th house in Chaldean order",
+            "modern_view": "Pluto rules 8th house (from Scorpio association)",
+            "source_critique": "12 houses Astrology.pdf: 'Pluto gaining rulership of 8th house... is an error'"
+          },
+          {
+            "issue": "Sexual signification",
+            "traditional_view": "8th house associated with sexual organs but not sexual activity",
+            "modern_view": "8th house rules sexuality (from Scorpio association)",
+            "source_critique": "12 houses Astrology.pdf footnote: '8th house is associated with sexual organs, but that does not mean it rules sexual activity'"
+          }
+        ]
+      }
+    ],
+    "signs": [],
+    "houses": [],
+    "aspects": [],
+    "special_points": [],
+    "asteroids": [],
+    "fixed_stars": []
+  },
+  "technique_frameworks": {
+    "house_systems": [],
+    "dignities_debilities": [],
+    "aspect_patterns": [],
+    "special_divisions": [
+      {
+        "type": "dwadasamsa",
+        "alternate_names": ["dwad", "dwads"],
+        "description": "12-fold division of each zodiac sign into 2.5° segments representing inner psychological qualities and developmental potentials",
+        "calculation_method": {
+          "standard": "Multiply radix degree by 12, convert result back to degrees and minutes within 0-30 range",
+          "simplified": "5 minutes of arc in radix = 1 degree in dwad chart",
+          "table_based": "Use dwad table to find sign, then calculate degree within that sign"
+        },
+        "interpretation_principles": [
+          "Represents unconscious motivations and inner desires",
+          "Shows qualities being developed in present lifetime",
+          "Indicates what person is growing toward (evolutionary process/dharma)",
+          "Often becomes stronger and more evident in adulthood",
+          "Can influence physical appearance and first impressions",
+          "Useful for chart rectification"
+        ],
+        "example_applications": [
+          "Psychological profiling and inner motivation analysis",
+          "Relationship synastry (deep inner connections)",
+          "Chart rectification (first impressions often reflect Ascendant dwad)",
+          "Creative potential identification",
+          "Projection dynamics in relationships"
+        ],
+        "source": "Anyara-Dwads.pdf",
+        "source_references": [
+          {
+            "source": "Anyara-Dwads.pdf",
+            "extract": "The dwadasamsa sign tells us what the person wants, what he is growing towards in the present lifetime",
+            "page_reference": 1
+          },
+          {
+            "source": "Anyara-Dwads.pdf",
+            "extract": "First impression we have of someone may be more influenced by her or his Ascendant's dwad than by anything else",
+            "page_reference": 2
+          }
+        ],
+        "special_notes": [
+          "Can be divided further into 'super-dwads' for deeper analysis",
+          "Dwad charts can be cast as separate charts or as auxiliary positions in radix",
+          "Particularly useful for inner-oriented and creative personality types"
+        ]
+      }
+    ]
+  },
+  "interpretation_templates": {
+    "factor_combinations": [],
+    "chart_synthesis_patterns": []
+  },
+  "case_studies": [],
+  "philosophical_foundations": {
+    "traditions": {
+      "traditional": {
+        "core_principles": [
+          "divine_order",
+          "solar_centricity",
+          "chaldean_order_based_on_geocentric_distance",
+          "houses_derive_from_suns_apparent_orbit",
+          "astrology_as_sacred_language_of_divination"
+        ],
+        "key_sources": ["12 houses Astrology.pdf by Sue Ward"],
+        "critiques_of_modern": [
+          "sign-house_consignification_errors",
+          "incorrect_assignment_of_outer_planets_to_houses",
+          "parental_house_confusion",
+          "misapplication_of_planetary_rulerships"
+        ],
+        "hermetic_influence": "Strong connection to Hermetic philosophy",
+        "purpose": "Understand Divine Mind and Divine Plan"
+      },
+      "modern": {
+        "core_principles": [
+          "integration_of_modern_planetary_discoveries",
+          "psychological_interpretation_focus",
+          "evolutionary_development_emphasis",
+          "personal_empowerment_orientation"
+        ],
+        "key_sources": ["Various 20th-21st century authors"],
+        "adaptations": [
+          "Assignment of Uranus to Aquarius",
+          "Assignment of Neptune to Pisces",
+          "Assignment of Pluto to Scorpio",
+          "Consignification of signs and houses"
+        ]
+      }
+    }
+  },
+  "relationship_mappings": {
+    "planet_to_house_chaldean": {
+      "mapping_type": "chaldean_order",
+      "description": "Traditional assignment based on geocentric distance, repeating every 7 houses",
+      "sequence": ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"],
+      "house_assignments": [
+        {"house": 1, "planet": "Saturn", "sign": "Aries"},
+        {"house": 2, "planet": "Jupiter", "sign": "Taurus"},
+        {"house": 3, "planet": "Mars", "sign": "Gemini"},
+        {"house": 4, "planet": "Sun", "sign": "Cancer"},
+        {"house": 5, "planet": "Venus", "sign": "Leo"},
+        {"house": 6, "planet": "Mercury", "sign": "Virgo"},
+        {"house": 7, "planet": "Moon", "sign": "Libra"},
+        {"house": 8, "planet": "Saturn", "sign": "Scorpio"},
+        {"house": 9, "planet": "Jupiter", "sign": "Sagittarius"},
+        {"house": 10, "planet": "Mars", "sign": "Capricorn"},
+        {"house": 11, "planet": "Sun", "sign": "Aquarius"},
+        {"house": 12, "planet": "Venus", "sign": "Pisces"}
+      ],
+      "source": "12 houses Astrology.pdf page 4"
+    },
+    "planetary_joys": {
+      "description": "Houses where planets function most comfortably or expressively",
+      "assignments": [
+        {"planet": "Mercury", "house": 1, "reason": "association with head, brain, tongue"},
+        {"planet": "Moon", "house": 3, "reason": "House of the Goddess; moveability"},
+        {"planet": "Venus", "house": 5, "reason": "pleasure, children, creativity"},
+        {"planet": "Mars", "house": 6, "reason": "unfortunate house; servitude and toil"},
+        {"planet": "Sun", "house": 9, "reason": "House of the Sun God; religion, knowledge"},
+        {"planet": "Jupiter", "house": 11, "reason": "fortunate house; hope, friends, assistance"},
+        {"planet": "Saturn", "house": 12, "reason": "where it can do most mischief"}
+      ],
+      "source": "12 houses Astrology.pdf page 4"
+    }
+  },
+  "contradictions_registry": [
+    {
+      "concept": "8th_house_signification",
+      "traditional_view": "Death, partner's money, danger, fear, inheritance",
+      "modern_view": "Sexuality, transformation, psychology, shared resources",
+      "traditional_critique": "8th house association with sexual activity comes from incorrect Scorpio consignification",
+      "source": "12 houses Astrology.pdf page 2 footnote"
+    },
+    {
+      "concept": "parental_houses",
+      "traditional_view": "4th house = father, 10th house = mother",
+      "modern_view": "4th house = mother (Cancer), 10th house = father (Capricorn)",
+      "traditional_critique": "Moon has no 'natural' connection with 4th house, Saturn none with 10th",
+      "source": "12 houses Astrology.pdf page 5"
+    },
+    {
+      "concept": "house_rulership_derivation",
+      "traditional_view": "Houses obtain signification from Sun's apparent orbit around Earth",
+      "modern_view": "Houses derive rulership from corresponding signs (1st=Aries/Mars, etc.)",
+      "traditional_critique": "This consignification causes incorrect significator choices",
+      "source": "12 houses Astrology.pdf pages 1-2, 5"
+    }
+  ]
+}

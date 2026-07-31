@@ -1,0 +1,2324 @@
+{
+  "metadata": {
+    "title": "Comprehensive Astrological Delineation Master Dataset",
+    "version": "1.0",
+    "description": "Complete synthesis of traditional and modern astrological delineation methodologies, strength calculations, and interpretation frameworks",
+    "created": "2026-01-06",
+    "sources": "Traditional (Hellenistic, Medieval, Renaissance) and Modern (Psychological, Evolutionary) methods"
+  },
+  
+  "delineation_methodology": {
+    "framework": {
+      "principle": "Synergistic composite analysis - no single placement determines outcome; the result emerges from the combined action of all chart elements",
+      "approach": "Two-stage process: microsynthesis (analysis per sector/house) and macrosynthesis (integration of entire chart)",
+      "foundation": "Principled delineation using systematic conjunction of multiple techniques rather than cherry-picking or over-simplifying"
+    },
+    
+    "delineation_stages": {
+      "stage_1_microsynthesis": {
+        "description": "Analysis relative to a specific house or sector",
+        "method": "Examine each house individually with all relevant planetary, dignity, and aspect considerations"
+      },
+      "stage_2_macrosynthesis": {
+        "description": "Integration of all twelve microsyntheses relative to the entire schema",
+        "method": "Synthesize contradictions and patterns across the whole chart to create configurational sequencing"
+      }
+    },
+    
+    "systematic_chart_approach": {
+      "step_1_determine_sect": {
+        "description": "Establish if chart is diurnal (day) or nocturnal (night)",
+        "method": "Sun above horizon = day chart; Sun below horizon = night chart",
+        "significance": "Fundamentally alters qualitative strength of all traditional planets",
+        "day_chart": {
+          "sect_light": "Sun",
+          "team": ["Sun", "Jupiter", "Saturn"],
+          "benefic_of_sect": "Jupiter",
+          "malefic_of_sect": "Saturn",
+          "out_of_sect_benefic": "Venus",
+          "out_of_sect_malefic": "Mars (greater malefic influence)"
+        },
+        "night_chart": {
+          "sect_light": "Moon",
+          "team": ["Moon", "Venus", "Mars"],
+          "benefic_of_sect": "Venus",
+          "malefic_of_sect": "Mars",
+          "out_of_sect_benefic": "Jupiter",
+          "out_of_sect_malefic": "Saturn (greater malefic influence)"
+        },
+        "mercury_sect": {
+          "rule": "Mercury is neutral/ambivalent",
+          "determination": "Oriental (rises before Sun) = diurnal; Occidental (sets after Sun) = nocturnal"
+        }
+      },
+      
+      "step_2_sect_light_analysis": {
+        "description": "Examine the luminary that leads the sect",
+        "components": [
+          "Position by house and sign",
+          "Essential dignity status",
+          "Aspects to benefics and malefics",
+          "Condition and strength"
+        ],
+        "triplicity_lords": {
+          "method": "Examine three trigon lords of sect light",
+          "purpose": "Traditionally used to evaluate overall good or bad fortune of native's life"
+        }
+      },
+      
+      "step_3_planetary_evaluation": {
+        "description": "Go through each planet individually",
+        "factors_to_assess": [
+          "Essential dignity (zodiacal strength)",
+          "Accidental dignity (circumstantial strength)",
+          "House placement and angularity",
+          "Aspects to other planets",
+          "Speed and direction (direct/retrograde)",
+          "Relationship to sect",
+          "Quality of action",
+          "Scope of action in chart"
+        ]
+      },
+      
+      "step_4_house_analysis": {
+        "description": "Evaluate each house for life themes",
+        "method": "Examine planets in houses, house rulers, aspects to house cusps",
+        "house_types": {
+          "angular": {
+            "houses": [1, 4, 7, 10],
+            "strength": "Maximum strength and visibility",
+            "dignity_points": "+5 (1st, 10th), +4 (7th, 4th)"
+          },
+          "succedent": {
+            "houses": [2, 5, 8, 11],
+            "strength": "Moderate strength and stability",
+            "dignity_points": "+4 (11th), +3 (5th, 2nd)"
+          },
+          "cadent": {
+            "houses": [3, 6, 9, 12],
+            "strength": "Weakest houses, preparation zones",
+            "dignity_points": "+2 (9th), +1 (3rd), -5 (12th), -2 (8th, 6th)"
+          }
+        }
+      },
+      
+      "step_5_aspect_patterns": {
+        "description": "Identify major aspect configurations",
+        "patterns": [
+          "Grand Trine",
+          "T-Square",
+          "Grand Cross",
+          "Yod (Finger of God)",
+          "Kite",
+          "Mystic Rectangle",
+          "Stellium",
+          "Grand Sextile"
+        ]
+      },
+      
+      "step_6_synthesis": {
+        "description": "Integrate all factors into coherent interpretation",
+        "method": "Blend contradictions, identify dominant themes, note mitigating factors",
+        "categories": [
+          "Personality & Character",
+          "Relationships & Love",
+          "Career & Vocation",
+          "Health & Vitality",
+          "Family & Home",
+          "Creativity & Children",
+          "Work & Service"
+        ]
+      }
+    }
+  },
+  
+  "strength_calculation": {
+    "essential_dignities": {
+      "description": "Zodiacal position strength - the planet's inherent effectiveness",
+      "hierarchy_post_classical": [
+        "Domicile (Rulership)",
+        "Exaltation",
+        "Triplicity",
+        "Term/Bound",
+        "Face/Decan"
+      ],
+      
+      "domicile_rulership": {
+        "points": "+5",
+        "description": "Planet in sign it rules - maximum essential dignity",
+        "rulerships": {
+          "Sun": "Leo",
+          "Moon": "Cancer",
+          "Mercury": ["Gemini", "Virgo"],
+          "Venus": ["Taurus", "Libra"],
+          "Mars": ["Aries", "Scorpio"],
+          "Jupiter": ["Sagittarius", "Pisces"],
+          "Saturn": ["Capricorn", "Aquarius"]
+        }
+      },
+      
+      "exaltation": {
+        "points": "+4",
+        "description": "Planet in sign of exaltation - nearly as strong as domicile",
+        "exaltations": {
+          "Sun": {"sign": "Aries", "degree": 19},
+          "Moon": {"sign": "Taurus", "degree": 3},
+          "Mercury": {"sign": "Virgo", "degree": 15},
+          "Venus": {"sign": "Pisces", "degree": 27},
+          "Mars": {"sign": "Capricorn", "degree": 28},
+          "Jupiter": {"sign": "Cancer", "degree": 15},
+          "Saturn": {"sign": "Libra", "degree": 21}
+        }
+      },
+      
+      "triplicity": {
+        "points": "+3",
+        "description": "Planet in sign of same element it rules",
+        "method": "Day ruler, night ruler, and participating ruler for each element",
+        "fire_triplicity": {
+          "day_ruler": "Sun",
+          "night_ruler": "Jupiter",
+          "participating": "Saturn"
+        },
+        "earth_triplicity": {
+          "day_ruler": "Venus",
+          "night_ruler": "Moon",
+          "participating": "Mars"
+        },
+        "air_triplicity": {
+          "day_ruler": "Saturn",
+          "night_ruler": "Mercury",
+          "participating": "Jupiter"
+        },
+        "water_triplicity": {
+          "day_ruler": "Venus",
+          "night_ruler": "Mars",
+          "participating": "Moon"
+        }
+      },
+      
+      "term_bound": {
+        "points": "+2",
+        "description": "Specific degree ranges within signs ruled by planets",
+        "note": "Egyptian and Chaldean term systems exist; varies by tradition"
+      },
+      
+      "face_decan": {
+        "points": "+1",
+        "description": "10-degree divisions of signs (three per sign)",
+        "method": "Each decan ruled by a planet in Chaldean order",
+        "note": "Considered comfortable but not as significant as higher dignities"
+      },
+      
+      "detriment": {
+        "points": "-5",
+        "description": "Planet in sign opposite its rulership - considerably weakened",
+        "detriments": {
+          "Sun": "Aquarius",
+          "Moon": "Capricorn",
+          "Mercury": ["Sagittarius", "Pisces"],
+          "Venus": ["Scorpio", "Aries"],
+          "Mars": ["Libra", "Taurus"],
+          "Jupiter": ["Gemini", "Virgo"],
+          "Saturn": ["Cancer", "Leo"]
+        }
+      },
+      
+      "fall": "Virgo"
+    },
+    "mars": {
+      "essential_nature": "Action, desire, aggression, energy, courage",
+      "represents": "Will, conflict, passion, drive, anger",
+      "rules": ["Aries", "Scorpio"],
+      "exalted": "Capricorn",
+      "detriment": ["Libra", "Taurus"],
+      "fall": "Cancer"
+    },
+    "jupiter": {
+      "essential_nature": "Growth, expansion, wisdom, luck, optimism",
+      "represents": "Philosophy, religion, higher learning, travel, abundance",
+      "rules": ["Sagittarius", "Pisces"],
+      "exalted": "Cancer",
+      "detriment": ["Gemini", "Virgo"],
+      "fall": "Capricorn"
+    },
+    "saturn": {
+      "essential_nature": "Limitation, structure, discipline, time, responsibility",
+      "represents": "Karma, obstacles, maturity, authority, restriction",
+      "rules": ["Capricorn", "Aquarius"],
+      "exalted": "Libra",
+      "detriment": ["Cancer", "Leo"],
+      "fall": "Aries"
+    },
+    "uranus": {
+      "essential_nature": "Revolution, innovation, awakening, freedom, change",
+      "represents": "Technology, rebellion, eccentricity, sudden events",
+      "rules": "Aquarius (modern)",
+      "exalted": "Scorpio (some systems)",
+      "note": "Modern planet; not used in traditional dignity system"
+    },
+    "neptune": {
+      "essential_nature": "Dissolution, spirituality, illusion, transcendence",
+      "represents": "Dreams, mysticism, confusion, compassion, imagination",
+      "rules": "Pisces (modern)",
+      "note": "Modern planet; not used in traditional dignity system"
+    },
+    "pluto": {
+      "essential_nature": "Transformation, power, death/rebirth, intensity",
+      "represents": "Subconscious, obsession, elimination, regeneration",
+      "rules": "Scorpio (modern)",
+      "exalted": "Leo or Aries (some systems)",
+      "note": "Modern planet; not used in traditional dignity system"
+    }
+  },
+  
+  "sign_qualities": {
+    "modalities": {
+      "cardinal": {
+        "signs": ["Aries", "Cancer", "Libra", "Capricorn"],
+        "nature": "Initiating, active, leadership",
+        "keyword": "Action"
+      },
+      "fixed": {
+        "signs": ["Taurus", "Leo", "Scorpio", "Aquarius"],
+        "nature": "Stable, persistent, resistant to change",
+        "keyword": "Stability"
+      },
+      "mutable": {
+        "signs": ["Gemini", "Virgo", "Sagittarius", "Pisces"],
+        "nature": "Adaptable, flexible, changeable",
+        "keyword": "Flexibility"
+      }
+    },
+    
+    "elements": {
+      "fire": {
+        "signs": ["Aries", "Leo", "Sagittarius"],
+        "nature": "Hot, dry, masculine, energetic, spirited",
+        "keywords": "Enthusiasm, inspiration, action"
+      },
+      "earth": {
+        "signs": ["Taurus", "Virgo", "Capricorn"],
+        "nature": "Cold, dry, feminine, material, practical",
+        "keywords": "Stability, practicality, tangibility"
+      },
+      "air": {
+        "signs": ["Gemini", "Libra", "Aquarius"],
+        "nature": "Hot, moist, masculine, mental, social",
+        "keywords": "Communication, ideas, relationships"
+      },
+      "water": {
+        "signs": ["Cancer", "Scorpio", "Pisces"],
+        "nature": "Cold, moist, feminine, emotional, intuitive",
+        "keywords": "Emotion, intuition, depth"
+      }
+    },
+    
+    "gender_polarity": {
+      "masculine_positive": ["Aries", "Gemini", "Leo", "Libra", "Sagittarius", "Aquarius"],
+      "feminine_negative": ["Taurus", "Cancer", "Virgo", "Scorpio", "Capricorn", "Pisces"],
+      "note": "Used for hayz and other traditional techniques; describes energy expression"
+    }
+  },
+  
+  "house_significations": {
+    "1st_house": {
+      "traditional_name": "House of Self/Ascendant",
+      "significations": "Physical body, appearance, personality, vitality, life approach",
+      "natural_ruler": "Aries",
+      "angular": true,
+      "quality": "Most powerful for visibility and action"
+    },
+    "2nd_house": {
+      "traditional_name": "House of Possessions/Gate of Hades",
+      "significations": "Money, resources, values, self-worth, material security",
+      "natural_ruler": "Taurus",
+      "succedent": true,
+      "quality": "Building and stabilizing"
+    },
+    "3rd_house": {
+      "traditional_name": "House of Siblings/Goddess",
+      "significations": "Communication, siblings, neighbors, short trips, early education, mind",
+      "natural_ruler": "Gemini",
+      "cadent": true,
+      "joy": "Moon",
+      "quality": "Connecting and learning"
+    },
+    "4th_house": {
+      "traditional_name": "House of Home/Subterranean Angle (IC)",
+      "significations": "Home, family, roots, mother, private life, endings, foundations",
+      "natural_ruler": "Cancer",
+      "angular": true,
+      "quality": "Foundation and innermost self"
+    },
+    "5th_house": {
+      "traditional_name": "House of Pleasure/Good Fortune",
+      "significations": "Creativity, children, romance, recreation, speculation, self-expression",
+      "natural_ruler": "Leo",
+      "succedent": true,
+      "joy": "Venus",
+      "quality": "Creative expression and joy"
+    },
+    "6th_house": {
+      "traditional_name": "House of Service/Bad Fortune",
+      "significations": "Work, health, service, daily routine, pets, illness, employees",
+      "natural_ruler": "Virgo",
+      "cadent": true,
+      "joy": "Mars",
+      "quality": "Challenging; hardship and service",
+      "note": "Malefic house; planets here face difficulties"
+    },
+    "7th_house": {
+      "traditional_name": "House of Partnership/Descendant/Setting",
+      "significations": "Marriage, partnerships, contracts, open enemies, others, projection",
+      "natural_ruler": "Libra",
+      "angular": true,
+      "quality": "Relationships and balance with others"
+    },
+    "8th_house": {
+      "traditional_name": "House of Death/Idle",
+      "significations": "Transformation, death, inheritance, shared resources, occult, crisis",
+      "natural_ruler": "Scorpio",
+      "succedent": true,
+      "quality": "Challenging; averse to Ascendant",
+      "note": "Traditionally difficult; planet cannot 'see' Ascendant"
+    },
+    "9th_house": {
+      "traditional_name": "House of God/Religion",
+      "significations": "Higher education, philosophy, religion, long journeys, law, meaning",
+      "natural_ruler": "Sagittarius",
+      "cadent": true,
+      "joy": "Sun",
+      "quality": "Expansion and seeking"
+    },
+    "10th_house": {
+      "traditional_name": "House of Career/Midheaven (MC)",
+      "significations": "Career, public status, reputation, authority, father, achievements",
+      "natural_ruler": "Capricorn",
+      "angular": true,
+      "quality": "Most public and visible house"
+    },
+    "11th_house": {
+      "traditional_name": "House of Friends/Good Spirit",
+      "significations": "Friends, groups, hopes, wishes, benefactors, social causes, community",
+      "natural_ruler": "Aquarius",
+      "succedent": true,
+      "joy": "Jupiter",
+      "quality": "Benefic house; good fortune"
+    },
+    "12th_house": {
+      "traditional_name": "House of Sorrow/Bad Spirit",
+      "significations": "Hidden enemies, self-undoing, institutions, karma, spirituality, isolation",
+      "natural_ruler": "Pisces",
+      "cadent": true,
+      "joy": "Saturn",
+      "quality": "Most difficult house; hidden and isolating",
+      "note": "Planets here weakened; difficult to access consciously"
+    }
+  },
+  
+  "reception_types": {
+    "description": "How planets relate through dignity/sign placement",
+    
+    "mutual_reception_by_domicile": {
+      "description": "Two planets each in the other's domicile",
+      "example": "Venus in Aries, Mars in Taurus",
+      "effect": "Strongest reception; planets can help each other significantly",
+      "interpretation": "Mitigates debilities; creates cooperation"
+    },
+    
+    "mixed_reception": {
+      "description": "Reception by different dignity levels",
+      "example": "Planet A in Planet B's domicile while Planet B is in Planet A's exaltation",
+      "effect": "Moderate cooperation; unequal exchange"
+    },
+    
+    "single_sided_reception": {
+      "description": "One planet receives the other but not vice versa",
+      "example": "Moon in Aries (Mars rules), but Mars in Gemini (Mercury rules)",
+      "effect": "One-way flow of support",
+      "interpretation": "Receiving planet helps but doesn't get help back"
+    },
+    
+    "antiscia": {
+      "description": "Mirror points across 0° Cancer-Capricorn axis",
+      "effect": "Hidden connection between planets or points",
+      "calculation": "30° sign - planet degree = antiscion degree in opposite sign"
+    },
+    
+    "contra_antiscia": {
+      "description": "Mirror points across 0° Aries-Libra axis",
+      "effect": "Secondary hidden connection",
+      "note": "Less emphasized than antiscia but still significant"
+    }
+  },
+  
+  "chart_patterns_comprehensive": {
+    "bowl": {
+      "description": "All planets within 180° hemisphere",
+      "interpretation": "Self-containment; focus on hemisphere matters; may compensate for empty half"
+    },
+    
+    "bucket": {
+      "description": "Nine planets in 180° with one 'handle' planet opposite",
+      "interpretation": "Handle planet becomes outlet; unique focus and mission"
+    },
+    
+    "bundle": {
+      "description": "All planets within 120° (one trine)",
+      "interpretation": "Intense specialization; narrow focus; concentrated energy"
+    },
+    
+    "locomotive": {
+      "description": "Planets span 240° leaving 120° empty",
+      "interpretation": "Drive toward empty area; perpetual motion; leading planet important"
+    },
+    
+    "seesaw": {
+      "description": "Two groups of planets opposite each other with gaps",
+      "interpretation": "Polarity consciousness; swinging between extremes; integration needed"
+    },
+    
+    "splash": {
+      "description": "Planets scattered evenly around chart",
+      "interpretation": "Universal interests; scattered energy; renaissance person"
+    },
+    
+    "splay": {
+      "description": "Uneven distribution with irregular clusters",
+      "interpretation": "Individual approach; non-conformity; unique patterning"
+    }
+  },
+  
+  "advanced_techniques": {
+    "lots_arabic_parts": {
+      "description": "Calculated points based on planetary positions",
+      
+      "lot_of_fortune": {
+        "day_formula": "Ascendant + Moon - Sun",
+        "night_formula": "Ascendant + Sun - Moon",
+        "signifies": "Material fortune, body, health, prosperity"
+      },
+      
+      "lot_of_spirit": {
+        "day_formula": "Ascendant + Sun - Moon",
+        "night_formula": "Ascendant + Moon - Sun",
+        "signifies": "Mental/spiritual matters, reputation, action"
+      },
+      
+      "lot_of_eros": {
+        "formula": "Ascendant + Venus - Spirit",
+        "signifies": "Desire, passion, romantic inclinations"
+      },
+      
+      "lot_of_necessity": {
+        "formula": "Ascendant + Fortune - Mercury",
+        "signifies": "Constraints, necessities, what must be dealt with"
+      },
+      
+      "note": "100+ lots in traditional astrology; these are most important"
+    },
+    
+    "fixed_stars_major": {
+      "regulus": {
+        "position": "Approximately 0° Virgo",
+        "nature": "Mars-Jupiter (royal, success, arrogance)",
+        "interpretation": "Success, fame, potential for fall if ethics compromised",
+        "magnitude": "1st magnitude (very bright)"
+      },
+      
+      "spica": {
+        "position": "Approximately 24° Libra",
+        "nature": "Venus-Mars (benefic)",
+        "interpretation": "Protection, gifts, talent, success",
+        "magnitude": "1st magnitude"
+      },
+      
+      "algol": {
+        "position": "Approximately 26° Taurus",
+        "nature": "Saturn-Mars (malefic)",
+        "interpretation": "Danger, violence, beheading, extreme events",
+        "magnitude": "Variable (demon star)"
+      },
+      
+      "antares": {
+        "position": "Approximately 10° Sagittarius",
+        "nature": "Mars (malefic but powerful)",
+        "interpretation": "Courage, war, rashness, success through conflict"
+      },
+      
+      "aldebaran": {
+        "position": "Approximately 10° Gemini",
+        "nature": "Mars (royal star)",
+        "interpretation": "Honor, intelligence, eloquence, integrity needed"
+      },
+      
+      "sirius": {
+        "position": "Approximately 14° Cancer",
+        "nature": "Jupiter-Mars",
+        "interpretation": "Ambition, pride, devotion, passion"
+      },
+      
+      "note": "Only consider conjunctions within 1-2°; effects strongest on angles"
+    },
+    
+    "nodes": {
+      "north_node_true": {
+        "description": "Point where Moon crosses ecliptic northward",
+        "interpretation": "Soul growth direction, future development, comfort zone exit",
+        "by_house": "Area of life purpose and evolution"
+      },
+      
+      "south_node_true": {
+        "description": "Point opposite North Node",
+        "interpretation": "Past life skills/patterns, comfort zone, what needs release",
+        "by_house": "Karmic baggage or natural talents to transcend"
+      },
+      
+      "mean_vs_true": {
+        "mean_nodes": "Averaged position; smoother motion",
+        "true_nodes": "Actual astronomical position; can retrograde",
+        "preference": "Most use True nodes; some traditional use Mean"
+      }
+    },
+    
+    "vertex": {
+      "description": "Sensitive point on western horizon; 'electric ascendant'",
+      "calculation": "Mathematical point based on latitude and MC",
+      "interpretation": "Fated encounters, karmic connections, destined events",
+      "note": "More important in synastry/relationship charts"
+    },
+    
+    "solar_arc_directions": {
+      "method": "Advance all planets by Sun's daily motion (≈1° per year)",
+      "interpretation": "Major life timing; when directed planet aspects natal planet",
+      "note": "One of most reliable predictive techniques"
+    },
+    
+    "profections": {
+      "method": "Advance Ascendant 30° per year through houses",
+      "interpretation": "Annual theme by house topics; lord of profected house = time lord",
+      "example": "Age 24 = 1st house profection (Ascendant sign); focus on self",
+      "cycles": "Repeats every 12 years"
+    },
+    
+    "zodiacal_releasing": {
+      "description": "Hellenistic timing technique using Lot of Fortune/Spirit",
+      "method": "Planetary periods based on bounds/terms; activates in sequence",
+      "interpretation": "Major life chapters and peak periods",
+      "note": "Complex but extremely accurate for major events"
+    }
+  },
+  
+  "synthesis_guidelines": {
+    "step_by_step_delineation": {
+      "1_basic_chart_data": [
+        "Birth date, time, location",
+        "Ascendant sign and degree",
+        "MC sign and degree",
+        "Chart ruler (ruler of Ascendant)",
+        "Sect (day or night)"
+      ],
+      
+      "2_planetary_positions": [
+        "List each planet's sign, house, degree",
+        "Note retrograde planets",
+        "Identify angular planets (most important)",
+        "Note any stelliums or house emphases"
+      ],
+      
+      "3_dignity_assessment": [
+        "Calculate essential dignity for each planet",
+        "Calculate accidental dignity for each planet",
+        "Identify strongest planets (almutens)",
+        "Identify weakest/most challenged planets",
+        "Note planets in sect vs out of sect"
+      ],
+      
+      "4_aspect_analysis": [
+        "List all major aspects (applying vs separating)",
+        "Identify aspect patterns (T-square, grand trine, etc.)",
+        "Note closest/tightest aspects (partile)",
+        "Assess aspect quality (harmonious vs challenging)"
+      ],
+      
+      "5_house_rulers": [
+        "Note ruler of each house cusp",
+        "Track where each house ruler is located",
+        "Assess condition of house rulers",
+        "Note any mutual receptions"
+      ],
+      
+      "6_synthesis": [
+        "Combine all factors for each life area",
+        "Note contradictions and how they resolve",
+        "Identify dominant themes and patterns",
+        "Assess overall chart emphasis (element, modality, hemisphere)",
+        "Formulate coherent narrative"
+      ]
+    },
+    
+    "interpretation_weighting": {
+      "highest_priority": [
+        "Sect light condition",
+        "Angular planets",
+        "Planets in domicile or exaltation",
+        "Exact aspects (partile)",
+        "Chart ruler condition"
+      ],
+      
+      "medium_priority": [
+        "Succedent planets",
+        "Planets in triplicity",
+        "Major aspect patterns",
+        "House rulers",
+        "Planetary joys"
+      ],
+      
+      "lower_priority": [
+        "Cadent planets (unless dignified)",
+        "Minor aspects",
+        "Arabic parts (except Fortune/Spirit)",
+        "Fixed stars (except major ones on angles)",
+        "Asteroids"
+      ]
+    },
+    
+    "contradiction_resolution": {
+      "principle": "Chart is holistic; contradictions reveal complexity",
+      "method": [
+        "Both indications exist simultaneously",
+        "Stronger factor takes precedence in manifestation",
+        "Contradictions often resolve through timing (one period vs another)",
+        "Context determines which factor dominates",
+        "Integration creates unique individual expression"
+      ],
+      "example": "Saturn in 7th (delay in marriage) but Venus exalted (strong partnerships) = late but excellent marriage after maturity"
+    },
+    
+    "timing_integration": {
+      "natal_chart": "Potential and predisposition",
+      "transits": "Current activation of natal potential",
+      "progressions": "Inner psychological development",
+      "profections": "Annual themes and focus areas",
+      "solar_returns": "Specific year's expression of natal chart",
+      "synthesis": "All techniques together reveal when/how natal potential manifests"
+    }
+  },
+  
+  "practical_application": {
+    "question_types": {
+      "natal_reading": "Use full comprehensive delineation; all techniques",
+      "specific_question": "Focus on relevant houses and planets only",
+      "timing_question": "Emphasize profections, transits, progressions",
+      "relationship": "Focus on 7th house, Venus, Mars, synastry",
+      "career": "Focus on 10th house, MC ruler, 6th house, Saturn",
+      "health": "Focus on 1st, 6th houses, planets in these areas"
+    },
+    
+    "ethical_guidelines": [
+      "Avoid fatalistic or deterministic interpretations",
+      "Empower client with understanding and choices",
+      "Don't predict death or severe illness definitively",
+      "Present challenges as opportunities for growth",
+      "Respect free will and psychological complexity",
+      "Maintain appropriate boundaries and referrals",
+      "Use astrology as tool for insight, not absolute truth"
+    ],
+    
+    "common_mistakes": {
+      "oversimplification": "Don't reduce person to Sun sign or single factor",
+      "cookbook_astrology": "Don't just read isolated planet/sign meanings from books",
+      "ignoring_context": "Same placement differs vastly in different charts",
+      "forgetting_strength": "Strong planet in challenge > weak planet in ease",
+      "missing_sect": "Ignoring sect creates major interpretation errors",
+      "aspect_obsession": "Aspects matter but dignity/house placement often more important"
+    }
+  },
+  
+  "modern_integration": {
+    "psychological_approach": {
+      "description": "20th century innovation emphasizing inner life and growth",
+      "key_figures": "Dane Rudhyar, Liz Greene, Steven Forrest",
+      "focus": "Archetypes, complexes, individuation, consciousness evolution",
+      "techniques": "Emphasis on outer planets, psychological dynamics, choice"
+    },
+    
+    "evolutionary_astrology": {
+      "description": "Soul-centered approach with past life/karmic emphasis",
+      "key_figures": "Jeffrey Wolf Green, Steven Forrest",
+      "focus": "Pluto, nodes, soul intention, evolutionary journey",
+      "techniques": "Pluto polarity point, nodal axis, skipped steps"
+    },
+    
+    "traditional_modern_synthesis": {
+      "recommended_approach": "Combine traditional strength calculations with modern psychological insight",
+      "strength_from_traditional": "Dignity, sect, aspects, timing",
+      "depth_from_modern": "Psychological interpretation, growth orientation, outer planets",
+      "result": "Most complete and useful interpretation"
+    }
+  },
+  
+  "persona_chart_methodology": {
+    "description": "Advanced psychological technique for analyzing different facets of personality through planetary persona charts",
+    "origin": "Modern psychological astrology integrating Jungian persona theory",
+    "purpose": "Examine how each planet functions as a sub-personality or psychological complex within the individual",
+    
+    "persona_chart_types": {
+      "solar_persona": {
+        "based_on": "Sun's return/position",
+        "archetype": "Hero, Leader, Authority Figure",
+        "represents": "Conscious identity, will, vitality, life direction",
+        "weight_distribution": {
+          "structural": "40%",
+          "expressive": "40%",
+          "functional": "20%"
+        }
+      },
+      
+      "lunar_persona": {
+        "based_on": "Moon's cycle",
+        "archetype": "Nurturer, Intuitive, Caretaker",
+        "represents": "Emotional nature, needs, instincts, mother complex",
+        "weight_distribution": {
+          "structural": "35%",
+          "expressive": "40%",
+          "functional": "25%"
+        }
+      },
+      
+      "mercurial_persona": {
+        "based_on": "Mercury timing",
+        "archetype": "Messenger, Analyst, Communicator",
+        "represents": "Mental processes, communication style, thinking patterns",
+        "weight_distribution": {
+          "structural": "30%",
+          "expressive": "35%",
+          "functional": "35%"
+        }
+      },
+      
+      "venusian_persona": {
+        "based_on": "Venus cycle",
+        "archetype": "Artist, Lover, Diplomat",
+        "represents": "Love nature, values, aesthetic sense, relating style",
+        "weight_distribution": {
+          "structural": "35%",
+          "expressive": "40%",
+          "functional": "25%"
+        }
+      },
+      
+      "martian_persona": {
+        "based_on": "Mars return timing",
+        "archetype": "Warrior, Pioneer, Competitor",
+        "represents": "Drive, assertion, sexuality, anger, courage",
+        "weight_distribution": {
+          "structural": "40%",
+          "expressive": "35%",
+          "functional": "25%"
+        }
+      },
+      
+      "jupiterian_persona": {
+        "based_on": "Jupiter cycle",
+        "archetype": "Teacher, Explorer, Philosopher",
+        "represents": "Beliefs, expansion, optimism, meaning-making",
+        "weight_distribution": {
+          "structural": "35%",
+          "expressive": "40%",
+          "functional": "25%"
+        }
+      },
+      
+      "saturnian_persona": {
+        "based_on": "Saturn cycle",
+        "archetype": "Authority, Disciplinarian, Wise Elder",
+        "represents": "Structure, discipline, responsibility, father complex",
+        "weight_distribution": {
+          "structural": "45%",
+          "expressive": "35%",
+          "functional": "20%"
+        }
+      },
+      
+      "outer_planet_personas": {
+        "uranian": "Rebel, Innovator, Revolutionary",
+        "neptunian": "Mystic, Dreamer, Artist",
+        "plutonian": "Transformer, Shaman, Power Broker"
+      }
+    },
+    
+    "persona_chart_construction": {
+      "method": "Cast chart with selected planet as Ascendant",
+      "calculation_requirements": {
+        "chart_type_identification": "Correctly identify which planetary persona (3 pts)",
+        "astronomical_accuracy": "Precise calculation of positions (3 pts)",
+        "house_system": "Apply consistent house system (2 pts)",
+        "planetary_placements": "Accurate placement of all planets (3 pts)",
+        "aspect_orbs": "Use appropriate tight orbs 3-5° (2 pts)",
+        "arabic_parts": "Include relevant lots for context (2 pts)"
+      },
+      "total_construction_points": 15
+    },
+    
+    "delineation_framework": {
+      "stage_1_chart_construction_validation": {
+        "maximum_points": 15,
+        "components": [
+          "Correct chart type identification",
+          "Accurate astronomical calculation",
+          "Proper house system application",
+          "Correct planetary placements",
+          "Appropriate aspect orbs (3-5° recommended)",
+          "Inclusion of relevant Arabic Parts"
+        ]
+      },
+      
+      "stage_2_planetary_relationships": {
+        "maximum_points": 25,
+        "essential_dignities": {
+          "points": 8,
+          "domicile": "+2 per planet",
+          "exaltation": "+2 per planet",
+          "detriment": "-1 per planet",
+          "fall": "-1 per planet",
+          "mutual_reception": "+3 per pair"
+        },
+        "house_strength": {
+          "points": 7,
+          "angular_1_4_7_10": "+2 per planet",
+          "succedent_2_5_8_11": "+1 per planet",
+          "cadent_3_6_9_12": "+0.5 per planet"
+        },
+        "aspect_patterns": {
+          "points": 10,
+          "grand_trine": "+3",
+          "t_square": "+2",
+          "grand_cross": "+3",
+          "mystic_rectangle": "+2",
+          "stellium_3_plus": "+2",
+          "yod": "+2"
+        }
+      },
+      
+      "stage_3_chart_structure_analysis": {
+        "maximum_points": 20,
+        "elemental_balance": {
+          "points": 6,
+          "balanced_within_20_percent": "+6",
+          "one_element_emphasized_30_percent_plus": "+3",
+          "one_element_deficient_under_10_percent": "-2"
+        },
+        "modality_distribution": {
+          "points": 6,
+          "balanced_within_25_percent": "+6",
+          "one_dominant_35_percent_plus": "+3",
+          "one_weak_under_15_percent": "-1"
+        },
+        "hemisphere_emphasis": {
+          "points": 4,
+          "eastern_self_initiated": "+1",
+          "western_other_oriented": "+1",
+          "northern_subjective": "+1",
+          "southern_objective": "+1"
+        },
+        "quadrant_activity": {
+          "points": 4,
+          "first_quadrant": "+1",
+          "second_quadrant": "+1",
+          "third_quadrant": "+1",
+          "fourth_quadrant": "+1"
+        }
+      }
+    },
+    
+    "interpretation_methodology": {
+      "stage_1_persona_theme_development": {
+        "maximum_points": 30,
+        "persona_type_recognition": {
+          "points": 10,
+          "scale": {
+            "1_to_3": "Weak or confused persona expression",
+            "4_to_6": "Moderately developed persona",
+            "7_to_8": "Clear persona expression",
+            "9_to_10": "Highly developed, integrated persona"
+          }
+        },
+        "integration_with_natal": {
+          "points": 10,
+          "strong_supportive_aspects": "8-10 pts",
+          "mixed_aspects": "4-7 pts",
+          "contradictory_aspects": "1-3 pts"
+        },
+        "consistency_across_time": {
+          "points": 10,
+          "stable_expression": "8-10 pts",
+          "evolving_developing": "4-7 pts",
+          "inconsistent_expression": "1-3 pts"
+        }
+      },
+      
+      "stage_2_dynamic_expression_analysis": {
+        "maximum_points": 25,
+        "sun_moon_ascendant_integration": {
+          "points": 8,
+          "harmonious_relationship": "6-8 pts",
+          "challenging_but_workable": "3-5 pts",
+          "contradictory_expressions": "1-2 pts"
+        },
+        "dominant_planetary_complexes": {
+          "points": 7,
+          "clear_dominant_planets": "5-7 pts",
+          "balanced_expression": "3-4 pts",
+          "diffuse_or_conflicting": "1-2 pts"
+        },
+        "relationship_patterns": {
+          "points": 5,
+          "healthy_projection_attraction": "4-5 pts",
+          "mixed_patterns": "2-3 pts",
+          "dysfunctional_patterns": "0-1 pts"
+        },
+        "shadow_integration": {
+          "points": 5,
+          "conscious_awareness": "4-5 pts",
+          "partial_awareness": "2-3 pts",
+          "repressed_projected": "0-1 pts"
+        }
+      },
+      
+      "stage_3_developmental_assessment": {
+        "maximum_points": 25,
+        "developmental_stage": {
+          "points": 8,
+          "formative_stage": "1-2 pts (early development)",
+          "crystallized_stage": "3-5 pts (established but rigid)",
+          "integrated_stage": "6-8 pts (flexible, authentic)"
+        },
+        "adaptability": {
+          "points": 6,
+          "highly_adaptable": "5-6 pts",
+          "moderate_adaptability": "3-4 pts",
+          "rigid_expression": "1-2 pts"
+        },
+        "purpose_alignment": {
+          "points": 6,
+          "strong_alignment": "5-6 pts",
+          "moderate_alignment": "3-4 pts",
+          "misaligned_conflicting": "1-2 pts"
+        },
+        "authenticity_index": {
+          "points": 5,
+          "authentic_self_expression": "4-5 pts",
+          "mixed_authenticity": "2-3 pts",
+          "inauthentic_masked": "0-1 pts"
+        }
+      }
+    },
+    
+    "strength_calculation_system": {
+      "total_score_formula": "(Structural × 0.4) + (Expressive × 0.35) + (Functional × 0.25)",
+      
+      "structural_integrity": {
+        "maximum_points": 40,
+        "chart_validity": {
+          "points": 10,
+          "accurate_construction": "8-10 pts",
+          "minor_errors": "5-7 pts",
+          "major_errors": "0-4 pts"
+        },
+        "planetary_strength": {
+          "points": 12,
+          "angular_planets": "2 pts each (max 6)",
+          "essential_dignity": "1 pt each (max 4)",
+          "well_aspected_personals": "1 pt each (max 4)"
+        },
+        "aspect_pattern_coherence": {
+          "points": 8,
+          "clear_integrated": "6-8 pts",
+          "some_development": "3-5 pts",
+          "chaotic_contradictory": "0-2 pts"
+        },
+        "elemental_modal_support": {
+          "points": 6,
+          "supportive_balance": "5-6 pts",
+          "neutral_balance": "3-4 pts",
+          "contradictory_balance": "0-2 pts"
+        },
+        "chart_ruler_condition": {
+          "points": 4,
+          "well_placed_aspected": "3-4 pts",
+          "moderately_placed": "2 pts",
+          "challenged": "0-1 pts"
+        }
+      },
+      
+      "expressive_potency": {
+        "maximum_points": 35,
+        "persona_clarity": {
+          "points": 10,
+          "clear_unmistakable": "8-10 pts",
+          "moderately_clear": "5-7 pts",
+          "confused_weak": "0-4 pts"
+        },
+        "consistency_with_natal": {
+          "points": 8,
+          "strongly_supportive": "6-8 pts",
+          "moderately_supportive": "3-5 pts",
+          "contradictory": "0-2 pts"
+        },
+        "developmental_stage_score": {
+          "points": 7,
+          "integrated": "6-7 pts",
+          "crystallized": "3-5 pts",
+          "formative": "1-2 pts"
+        },
+        "adaptability_score": {
+          "points": 5,
+          "highly_adaptable": "4-5 pts",
+          "moderately_adaptable": "2-3 pts",
+          "rigid": "0-1 pts"
+        },
+        "shadow_integration_score": {
+          "points": 5,
+          "conscious_integration": "4-5 pts",
+          "partial_integration": "2-3 pts",
+          "repressed_denied": "0-1 pts"
+        }
+      },
+      
+      "functional_effectiveness": {
+        "maximum_points": 25,
+        "social_functioning": {
+          "points": 6,
+          "effective_navigation": "5-6 pts",
+          "adequate_functioning": "3-4 pts",
+          "dysfunctional_patterns": "0-2 pts"
+        },
+        "purpose_alignment_score": {
+          "points": 5,
+          "strong_alignment": "4-5 pts",
+          "moderate_alignment": "2-3 pts",
+          "poor_alignment": "0-1 pts"
+        },
+        "authenticity_score": {
+          "points": 5,
+          "high_authenticity": "4-5 pts",
+          "moderate_authenticity": "2-3 pts",
+          "low_authenticity": "0-1 pts"
+        },
+        "psychological_integration": {
+          "points": 5,
+          "well_integrated": "4-5 pts",
+          "partially_integrated": "2-3 pts",
+          "poorly_integrated": "0-1 pts"
+        },
+        "evolutionary_potential": {
+          "points": 4,
+          "high_growth_potential": "3-4 pts",
+          "moderate_potential": "2 pts",
+          "limited_potential": "0-1 pts"
+        }
+      }
+    },
+    
+    "interpretation_scales": {
+      "90_to_100_master_persona": {
+        "description": "Exceptionally well-developed and integrated",
+        "characteristics": [
+          "Highly effective in multiple contexts",
+          "Authentic expression with conscious shadow integration",
+          "Significant personal power and influence"
+        ]
+      },
+      "80_to_89_strong_persona": {
+        "description": "Clear, well-developed persona expression",
+        "characteristics": [
+          "Generally effective and adaptable",
+          "Good integration with core self",
+          "Moderate shadow awareness"
+        ]
+      },
+      "70_to_79_developed_persona": {
+        "description": "Functional persona with clear expression",
+        "characteristics": [
+          "Some rigidity or areas for development",
+          "Generally authentic but with blind spots",
+          "Effective in familiar contexts"
+        ]
+      },
+      "60_to_69_emerging_persona": {
+        "description": "Developing but not fully formed",
+        "characteristics": [
+          "Inconsistent expression",
+          "Significant growth areas",
+          "May feel inauthentic in some situations"
+        ]
+      },
+      "50_to_59_conflicted_persona": {
+        "description": "Internal conflicts in expression",
+        "characteristics": [
+          "Poor integration with authentic self",
+          "Significant shadow projection",
+          "Functional difficulties in relationships"
+        ]
+      },
+      "below_50_fragmented_persona": {
+        "description": "Poorly developed or contradictory",
+        "characteristics": [
+          "High inauthenticity",
+          "Major developmental challenges",
+          "Often feels false or exhausting to maintain"
+        ]
+      }
+    },
+    
+    "application_protocol": {
+      "step_1_chart_construction": [
+        "Identify persona type and calculate correctly",
+        "Verify all planetary positions",
+        "Calculate aspects with tight orbs (3-5°)"
+      ],
+      "step_2_initial_analysis": [
+        "Note dominant planets and patterns",
+        "Assess house emphasis",
+        "Identify any chart signatures"
+      ],
+      "step_3_interpretation_development": [
+        "Connect to persona archetype",
+        "Assess developmental stage",
+        "Evaluate integration with natal chart"
+      ],
+      "step_4_scoring_synthesis": [
+        "Calculate structural integrity",
+        "Assess expressive potency",
+        "Evaluate functional effectiveness",
+        "Apply persona-specific weights",
+        "Generate final score and interpretation"
+      ],
+      "step_5_practical_recommendations": [
+        "Identify strengths to leverage",
+        "Note areas for development",
+        "Suggest integration strategies",
+        "Consider timing for persona work"
+      ]
+    },
+    
+    "contextual_adjustments": {
+      "age_development_stage": {
+        "youth": "Higher tolerance for formative personas",
+        "midlife": "Expect greater integration",
+        "maturity": "Higher authenticity expectations"
+      },
+      "cultural_context": {
+        "note": "Persona effectiveness varies by cultural norms",
+        "adjustment": "Adjust scoring for cultural appropriateness"
+      },
+      "multiple_personas": {
+        "approach": "Assess each separately, then evaluate integration across all personas",
+        "note": "Individuals may have several developed personas"
+      }
+    },
+    
+    "ethical_guidelines": {
+      "principles": [
+        "Persona analysis should be empowering, not limiting",
+        "All personas have value in appropriate contexts",
+        "The goal is integration, not elimination",
+        "Respect individual developmental timing",
+        "Avoid labeling or pathologizing"
+      ],
+      "therapeutic_applications": [
+        "Use for insight, not diagnosis",
+        "Support, don't prescribe persona changes",
+        "Honor resistance as meaningful",
+        "Work with shadow material carefully"
+      ],
+      "philosophical_foundation": "A persona is neither good nor bad—it is a psychological structure that serves specific functions. The healthiest individuals have flexible access to multiple personas while maintaining connection to their authentic core."
+    }
+  },
+  
+  "harmonic_chart_methodology": {
+    "description": "Advanced technique examining specific life domains through mathematical harmonics of natal positions",
+    "origin": "Modern astrological innovation based on harmonic theory and wave frequencies",
+    "purpose": "Reveal specialized potentials and subtle layers of personality through mathematical division of natal chart",
+    
+    "foundational_concepts": {
+      "harmonic_number": "The specific frequency being examined (H5 = 5th harmonic)",
+      "calculation_method": "Divide all natal positions by harmonic number, reduce to 0-360° range",
+      "aspect_formula": "Planets in aspect in harmonic chart are separated by 360°/H in natal chart",
+      "orb_sensitivity": "Critical - use tighter orbs (1-2°) for accurate interpretation",
+      "principle": "Each harmonic emphasizes specific life domains and potentials"
+    },
+    
+    "harmonic_meanings": {
+      "H1_natal": {
+        "theme": "Base reality, actual manifestation",
+        "domain": "Conscious personality as expressed in daily life",
+        "interpretation": "The natal chart itself; foundation for all harmonics"
+      },
+      "H2_values_security": {
+        "theme": "Material orientation, self-worth, resources",
+        "domain": "Values, possessions, security needs",
+        "emphasis": "Venus, 2nd and 8th houses, conjunctions",
+        "planet_weight": "Venus 2×",
+        "house_weight": "2nd, 8th houses 2×",
+        "aspect_weight": "Conjunctions 2×"
+      },
+      "H3_communication": {
+        "theme": "Learning style, siblings, local environment",
+        "domain": "Mental processes, communication, short journeys",
+        "emphasis": "Mercury, 3rd and 9th houses, all aspects",
+        "planet_weight": "Mercury 2×",
+        "house_weight": "3rd, 9th houses 2×",
+        "aspect_weight": "All aspects 1.5×"
+      },
+      "H4_foundation": {
+        "theme": "Roots, emotional security, private life",
+        "domain": "Home, family, foundations, inner world",
+        "emphasis": "Moon, 4th house/IC, trines",
+        "planet_weight": "Moon 2×",
+        "house_weight": "4th, IC 2×",
+        "aspect_weight": "Trines 2×"
+      },
+      "H5_creativity": {
+        "theme": "Romance, children, artistic expression",
+        "domain": "Creative self-expression, pleasure, speculation",
+        "emphasis": "Sun, Venus, 5th house, quintiles",
+        "planet_weight": "Sun, Venus 2×",
+        "house_weight": "5th house 2×",
+        "aspect_weight": "Quintiles 3×"
+      },
+      "H6_service": {
+        "theme": "Health, work, daily routines",
+        "domain": "Service, analysis, refinement, pets",
+        "emphasis": "Mercury, Mars, 6th house"
+      },
+      "H7_relationships": {
+        "theme": "Partnership style, projection, others",
+        "domain": "One-on-one relationships, marriage, open enemies",
+        "emphasis": "Venus, 7th house/DSC, oppositions",
+        "planet_weight": "Venus 2×",
+        "house_weight": "7th, DSC 2×",
+        "aspect_weight": "Oppositions 2×"
+      },
+      "H8_transformation": {
+        "theme": "Shared resources, psychology, regeneration",
+        "domain": "Death/rebirth, sexuality, occult, crisis",
+        "emphasis": "Pluto, Mars, 8th house, squares",
+        "planet_weight": "Pluto, Mars 2×",
+        "house_weight": "8th house 2×",
+        "aspect_weight": "Squares 2×"
+      },
+      "H9_philosophy": {
+        "theme": "Belief systems, travel, higher learning",
+        "domain": "Religion, philosophy, foreign lands, meaning",
+        "emphasis": "Jupiter, 9th house, trines",
+        "planet_weight": "Jupiter 2×",
+        "house_weight": "9th house 2×",
+        "aspect_weight": "Trines 2×"
+      },
+      "H10_career": {
+        "theme": "Ambition, reputation, achievement",
+        "domain": "Career, public life, authority, father",
+        "emphasis": "Saturn, Sun, 10th house/MC"
+      },
+      "H11_community": {
+        "theme": "Friendships, groups, ideals",
+        "domain": "Social consciousness, hopes, wishes",
+        "emphasis": "Uranus, 11th house, sextiles",
+        "planet_weight": "Uranus 2×",
+        "house_weight": "11th house 2×",
+        "aspect_weight": "Sextiles 2×"
+      },
+      "H12_transcendence": {
+        "theme": "Spirituality, unconscious, service",
+        "domain": "Hidden matters, self-undoing, institutions",
+        "emphasis": "Neptune, 12th house, inconjuncts",
+        "planet_weight": "Neptune 2×",
+        "house_weight": "12th house 2×",
+        "aspect_weight": "Inconjuncts 2×"
+      }
+    },
+    
+    "delineation_framework": {
+      "aspect_patterns_scoring": {
+        "maximum_points": 25,
+        "multiplicity_score": {
+          "stellium_3_plus": "+10 points",
+          "grand_trine": "+8 points",
+          "yod": "+7 points",
+          "t_square": "+6 points",
+          "mystic_rectangle": "+5 points",
+          "grand_cross": "+5 points"
+        },
+        "aspect_density": {
+          "conjunction_exact_under_1_degree": "3 pts each",
+          "conjunction_close_under_3_degrees": "2 pts each",
+          "other_aspects_in_harmonic": "1 pt each (max 10 pts)"
+        },
+        "planetary_involvement": {
+          "personal_planets": "2 pts each",
+          "outer_planets": "1 pt each",
+          "angular_planets": "2 pts each"
+        }
+      },
+      
+      "planetary_strength_scoring": {
+        "maximum_points": 20,
+        "essential_dignity_in_harmonic": {
+          "domicile_or_exaltation": "+4 per planet",
+          "triplicity_or_term": "+2 per planet",
+          "detriment_or_fall": "-2 per planet",
+          "mutual_reception": "+3 per pair"
+        },
+        "house_position_strength": {
+          "angular_1_4_7_10": "+3 per planet",
+          "succedent_2_5_8_11": "+2 per planet",
+          "cadent_3_6_9_12": "+1 per planet"
+        },
+        "chart_ruler_condition": {
+          "well_aspected": "+5",
+          "moderately_aspected": "+2",
+          "challengingly_aspected": "-1"
+        }
+      },
+      
+      "elemental_modal_balance": {
+        "maximum_points": 15,
+        "element_distribution": {
+          "balanced_all_4_within_20_percent": "+8",
+          "one_dominant_35_percent_plus": "+4",
+          "one_deficient_10_percent_minus": "-2"
+        },
+        "modality_distribution": {
+          "balanced_all_3_within_25_percent": "+7",
+          "one_dominant_40_percent_plus": "+3",
+          "one_deficient_15_percent_minus": "-1"
+        }
+      }
+    },
+    
+    "interpretation_framework": {
+      "harmonic_theme_integration": {
+        "scale_1_to_10": {
+          "1_to_3": "Theme weakly expressed or contradictory",
+          "4_to_6": "Theme present with some development",
+          "7_to_8": "Theme clearly developed and accessible",
+          "9_to_10": "Theme powerfully expressed and integrated"
+        }
+      },
+      
+      "planetary_expression_in_harmonic": {
+        "maximum_points": 20,
+        "sun_in_harmonic": "Core identity expression (0-4 pts)",
+        "moon_in_harmonic": "Emotional response pattern (0-4 pts)",
+        "mercury_in_harmonic": "Mental processing style (0-3 pts)",
+        "venus_in_harmonic": "Values/relating style (0-3 pts)",
+        "mars_in_harmonic": "Action/desire expression (0-3 pts)",
+        "dominant_planet": "Most aspected planet's influence (0-3 pts)"
+      },
+      
+      "developmental_implications": {
+        "maximum_points": 15,
+        "ease_of_expression": {
+          "natural_expression": "5 pts",
+          "conscious_development_needed": "3 pts",
+          "resistance_challenge": "1 pt"
+        },
+        "consistency_with_natal": {
+          "strongly_supportive": "5 pts",
+          "neutral_mixed": "3 pts",
+          "contradictory": "1 pt"
+        },
+        "evolutionary_potential": {
+          "high_growth_potential": "5 pts",
+          "moderate_potential": "3 pts",
+          "fixed_patterns": "1 pt"
+        }
+      }
+    },
+    
+    "strength_calculation": {
+      "formula": "(Delineation × 0.4) + (Interpretation × 0.6)",
+      "interpretation_scale": {
+        "90_to_100_mastery": {
+          "description": "Exceptionally strong harmonic expression",
+          "characteristics": [
+            "Clear, accessible energy with minimal conflict",
+            "Significant life theme or talent area"
+          ]
+        },
+        "80_to_89_strong_development": {
+          "description": "Well-developed harmonic theme",
+          "characteristics": [
+            "Consistent expression with some integration",
+            "Noticeable strength in this life area"
+          ]
+        },
+        "70_to_79_moderate_expression": {
+          "description": "Present but requires conscious development",
+          "characteristics": [
+            "Some internal conflict or inconsistency",
+            "Developable with attention and practice"
+          ]
+        },
+        "60_to_69_challenging_expression": {
+          "description": "Contradictory or difficult to access",
+          "characteristics": [
+            "Significant obstacles to expression",
+            "May manifest as life lessons or challenges"
+          ]
+        },
+        "below_60_weak_or_blocked": {
+          "description": "Minimal harmonic expression",
+          "characteristics": [
+            "Energy mostly unconscious or projected",
+            "Not a primary life focus"
+          ]
+        }
+      }
+    },
+    
+    "advanced_applications": {
+      "synastric_harmonics": {
+        "bonus_points": "0-10",
+        "harmonic_connections_between_charts": "+5-10 pts",
+        "composite_harmonic_analysis": "+3-7 pts"
+      },
+      "progression_timing": {
+        "bonus_points": "0-8",
+        "current_transits_activating": "+4-8 pts",
+        "progressed_planets_in_harmonic": "+3-6 pts"
+      },
+      "integrative_factors": {
+        "consistency_across_related_harmonics": "+5 pts (e.g., H4 and H10)",
+        "harmonic_resonances": "+3 pts (e.g., H5 with H10)",
+        "missing_harmonic_development": "-5 pts"
+      },
+      "specialized_techniques": [
+        "Harmonic Dial: Comparative harmonic analysis",
+        "Harmonic Returns: Timing significant periods",
+        "Harmonic Midpoints: Additional refinement",
+        "Multi-harmonic synthesis: Combined analysis"
+      ]
+    },
+    
+    "application_protocol": {
+      "step_1_calculate": "Divide all natal positions by harmonic number; reduce to 0-360°",
+      "step_2_initial_assessment": [
+        "Identify all conjunctions (most important)",
+        "Note any stelliums or patterns",
+        "Determine strongest planet(s)"
+      ],
+      "step_3_thematic_analysis": [
+        "Apply harmonic-specific meanings",
+        "Consider house placements",
+        "Evaluate planetary expressions"
+      ],
+      "step_4_scoring_synthesis": [
+        "Calculate delineation score",
+        "Calculate interpretation score",
+        "Apply harmonic-specific weights",
+        "Add bonus considerations"
+      ],
+      "step_5_contextualization": [
+        "Compare with natal chart strengths",
+        "Consider life stage appropriateness",
+        "Evaluate developmental readiness"
+      ]
+    },
+    
+    "critical_considerations": {
+      "orb_sensitivity": "Harmonics require tighter orbs (1-2° optimal)",
+      "multiple_harmonics": "Always examine related harmonics together",
+      "cultural_variance": "Some harmonics emphasized in different traditions",
+      "psychological_depth": "Higher harmonics reveal subtle layers",
+      "common_pitfalls": [
+        "Over-interpreting minor aspects",
+        "Ignoring harmonic context",
+        "Missing negative expressions",
+        "Forgetting to return to natal chart"
+      ]
+    },
+    
+    "philosophical_foundation": "A strong harmonic represents a developed potential, not deterministic fate. High scores indicate accessible energy, while low scores suggest minimal development or significant challenges. Most meaningful insights come from synthesizing multiple harmonics rather than analyzing in isolation."
+  },
+  
+  "composite_chart_methodology": {
+    "description": "Relationship chart created by mathematical midpoints between two natal charts",
+    "origin": "Modern technique popularized by Robert Hand",
+    "purpose": "Analyze the relationship entity itself as distinct from either individual",
+    "calculation": "Midpoint between corresponding planets/points in two natal charts",
+    
+    "foundational_concepts": {
+      "composite_vs_synastry": "Composite shows relationship itself; synastry shows how individuals interact",
+      "midpoint_calculation": "Take shortest arc between two positions and find middle point",
+      "relationship_entity": "Composite represents the 'third entity' created by the union",
+      "house_system": "Use consistent system; Placidus or Whole Sign recommended"
+    },
+    
+    "delineation_framework": {
+      "aspect_categories_scoring": {
+        "conjunctions": "0-3 pts (exact <1° higher, close <5° lower)",
+        "harmonious_aspects": "0-3 pts (trines 120°, sextiles 60°)",
+        "challenging_aspects": "0-3 pts (squares 90°, oppositions 180°)",
+        "minor_aspects": "0-2 pts (quintiles, septiles, semi-sextiles)",
+        "unaspected_planets": "0-2 pts (planets with no major aspects)"
+      },
+      
+      "house_emphasis": {
+        "angular_1_4_7_10": "2 pts per planet",
+        "succedent_2_5_8_11": "1 pt per planet",
+        "cadent_3_6_9_12": "0.5 pts per planet"
+      },
+      
+      "planetary_patterns": {
+        "stelliums_3_plus": "3 pts",
+        "t_squares_grand_cross": "2 pts",
+        "grand_trines_kites": "2 pts",
+        "mystic_rectangle": "1 pt",
+        "yod_finger_of_god": "2 pts"
+      },
+      
+      "element_modality_balance": {
+        "element_distribution": "0-2 pts for balance",
+        "modality_distribution": "0-2 pts for balance"
+      }
+    },
+    
+    "interpretation_framework": {
+      "relationship_dynamics_scoring": {
+        "relationship_purpose_themes": {
+          "scale_1_to_5": {
+            "1": "Contradictory purposes, conflicting life directions",
+            "3": "Complementary but separate goals",
+            "5": "Shared vision and mutual life direction"
+          }
+        },
+        "energy_exchange_quality": {
+          "scale_1_to_5": {
+            "1": "Depleting, competitive, or parasitic dynamics",
+            "2_to_3": "Mixed support and challenge",
+            "4_to_5": "Consistently nurturing and empowering"
+          }
+        },
+        "conflict_resolution_style": {
+          "scale_1_to_5": {
+            "1": "Avoidance or destructive patterns",
+            "2_to_3": "Functional but inconsistent",
+            "4_to_5": "Constructive, growth-oriented patterns"
+          }
+        },
+        "synastry_overlay_integration": {
+          "scale_1_to_5": "How composite aspects interact with individual natal charts"
+        },
+        "evolutionary_potential": {
+          "scale_1_to_5": "Capacity for mutual growth and transformation"
+        }
+      }
+    },
+    
+    "strength_calculation_system": {
+      "total_possible_points": 100,
+      
+      "structural_foundation": {
+        "maximum_points": 40,
+        "sun_moon_relationship": {
+          "points": 10,
+          "conjunction": "8-10",
+          "harmonious_aspect": "6-8",
+          "challenging_aspect": "3-5",
+          "no_major_aspect": "1-2"
+        },
+        "composite_ascendant_ruler": {
+          "points": 8,
+          "well_aspected": "6-8",
+          "moderately_aspected": "3-5",
+          "challengingly_aspected": "1-2"
+        },
+        "venus_mars_relationship": {
+          "points": 8,
+          "harmonious": "6-8",
+          "mixed": "3-5",
+          "challenging": "1-2"
+        },
+        "saturn_aspects": {
+          "points": 7,
+          "supportive_to_personals": "5-7",
+          "neutral": "2-4",
+          "multiple_hard_aspects": "0-1"
+        },
+        "jupiter_placement": {
+          "points": 7,
+          "angular_well_aspected": "6-7",
+          "succedent_moderate": "3-5",
+          "cadent_challenged": "1-2"
+        }
+      },
+      
+      "dynamical_flow": {
+        "maximum_points": 35,
+        "aspect_pattern_coherence": {
+          "points": 10,
+          "clear_integrated": "8-10",
+          "some_patterns_loose_ends": "4-7",
+          "chaotic_contradictory": "0-3"
+        },
+        "house_activity_balance": {
+          "points": 8,
+          "even_distribution": "6-8",
+          "moderate_imbalance": "3-5",
+          "extreme_clustering": "0-2"
+        },
+        "elemental_moderation": {
+          "points": 8,
+          "balanced_elements": "6-8",
+          "one_element_strong": "3-5",
+          "deficiency_excess": "0-2"
+        },
+        "retrograde_planets": {
+          "points": 4,
+          "0_to_1_retrograde": "4",
+          "2_to_3_retrograde": "2-3",
+          "4_plus_retrograde": "0-1"
+        },
+        "outer_planet_integration": {
+          "points": 5,
+          "well_integrated": "4-5",
+          "moderately_integrated": "2-3",
+          "poorly_integrated": "0-1"
+        }
+      },
+      
+      "relational_viability": {
+        "maximum_points": 25,
+        "composite_saturn_aspects": {
+          "points": 6,
+          "supportive_aspects": "5-6",
+          "challenging_but_workable": "3-4",
+          "multiple_hard_aspects": "0-2"
+        },
+        "north_node_integration": {
+          "points": 5,
+          "connected_to_personals": "4-5",
+          "unaspected": "2-3",
+          "square_opposition_heavy": "0-1"
+        },
+        "chiron_aspects": {
+          "points": 5,
+          "healing_potential": "4-5",
+          "neutral": "2-3",
+          "wounding_emphasized": "0-1"
+        },
+        "vertex_involvement": {
+          "points": 4,
+          "aspect_to_sun_moon_venus": "3-4",
+          "minor_aspects": "1-2",
+          "unaspected": "0"
+        },
+        "part_of_fortune": {
+          "points": 5,
+          "harmoniously_aspected": "4-5",
+          "neutral": "2-3",
+          "challengingly_aspected": "0-1"
+        }
+      }
+    },
+    
+    "strength_rating_scale": {
+      "90_to_100_exceptional_foundation": {
+        "description": "Rare, highly integrated chart",
+        "characteristics": [
+          "Multiple harmonious patterns with minimal conflict",
+          "Strong potential for long-term success",
+          "Significant relationship purpose"
+        ]
+      },
+      "80_to_89_strong_connection": {
+        "description": "Clear supportive patterns outweigh challenges",
+        "characteristics": [
+          "Good balance of excitement and stability",
+          "High likelihood of successful partnership"
+        ]
+      },
+      "70_to_79_good_potential": {
+        "description": "More strengths than weaknesses",
+        "characteristics": [
+          "Workable challenges that promote growth",
+          "Requires conscious effort but rewards it"
+        ]
+      },
+      "60_to_69_moderate_compatibility": {
+        "description": "Mixed picture with notable challenges",
+        "characteristics": [
+          "Requires significant compromise and work",
+          "Possible with strong commitment"
+        ]
+      },
+      "50_to_59_challenging": {
+        "description": "Significant obstacles to harmony",
+        "characteristics": [
+          "Possible but demanding relationship",
+          "May serve karmic or temporary purposes"
+        ]
+      },
+      "below_50_difficult": {
+        "description": "Fundamental incompatibilities",
+        "characteristics": [
+          "Primarily karmic or growth-oriented",
+          "Unlikely to sustain without transformation"
+        ]
+      }
+    },
+    
+    "application_guidelines": {
+      "weighting_adjustments": "Adjust weights based on relationship type (romantic, business, familial)",
+      "orb_considerations": "Tight orbs (<3°) score higher than wide orbs (>7°)",
+      "house_systems": "Use consistent house system for accurate assessment",
+      "chart_ruler": "Consider condition of Ascendant ruler for additional insight",
+      "timing": "Compare with transit/progression charts for developmental timing"
+    },
+    
+    "deliberation_principles": {
+      "synthesis_over_addition": "Always synthesize rather than simply add scores",
+      "whole_chart_pattern": "Consider entire chart beyond individual components",
+      "growth_potential": "Challenging aspects can indicate growth opportunities",
+      "consciousness_level": "Factor in maturity and awareness of individuals",
+      "diagnostic_not_deterministic": "Use as diagnostic tool, not absolute judgment"
+    },
+    
+    "relationship_type_considerations": {
+      "romantic_partnerships": {
+        "emphasis": "Venus-Mars, 5th and 7th houses, Moon placement",
+        "critical_factors": "Sun-Moon aspect, composite Ascendant, Saturn position"
+      },
+      "business_partnerships": {
+        "emphasis": "2nd, 6th, 10th houses, Saturn-Jupiter aspects",
+        "critical_factors": "Mercury position, Mars drive, mutual goals"
+      },
+      "family_relationships": {
+        "emphasis": "4th and 10th houses, Moon-Saturn aspects, IC/MC",
+        "critical_factors": "Karmic indicators, longevity factors"
+      },
+      "friendships": {
+        "emphasis": "11th house, Mercury-Uranus, Venus aspects",
+        "critical_factors": "Shared values, intellectual compatibility"
+      }
+    }
+  }
+} {
+        "points": "-4",
+        "description": "Planet in sign opposite its exaltation - greatly debilitated",
+        "falls": {
+          "Sun": "Libra",
+          "Moon": "Scorpio",
+          "Mercury": "Pisces",
+          "Venus": "Virgo",
+          "Mars": "Cancer",
+          "Jupiter": "Capricorn",
+          "Saturn": "Aries"
+        }
+      },
+      
+      "peregrine": {
+        "points": "0 or -5 (varies by system)",
+        "description": "Planet with no essential dignity - neutral or weak",
+        "condition": "Not in domicile, exaltation, triplicity, term, or face of its rulership"
+      }
+    },
+    
+    "accidental_dignities": {
+      "description": "Circumstantial strength from chart position and aspects",
+      "house_placement": {
+        "1st_house": "+5 (angular, most visible)",
+        "10th_house": "+5 (angular, most public)",
+        "7th_house": "+4 (angular)",
+        "4th_house": "+4 (angular)",
+        "11th_house": "+4 (succedent, house of joy for Jupiter)",
+        "5th_house": "+3 (succedent, house of joy for Venus)",
+        "9th_house": "+2 (cadent, house of joy for Sun)",
+        "2nd_house": "+3 (succedent)",
+        "3rd_house": "+1 (cadent, house of joy for Moon)",
+        "8th_house": "-2 (averse to ascendant)",
+        "6th_house": "-2 (house of bad fortune, malefic house)",
+        "12th_house": "-5 (most debilitated, hidden, isolated)"
+      },
+      
+      "planetary_joys": {
+        "description": "Natural house placement where planet is most comfortable",
+        "Mercury": "1st house",
+        "Moon": "3rd house",
+        "Venus": "5th house",
+        "Mars": "6th house",
+        "Sun": "9th house",
+        "Jupiter": "11th house",
+        "Saturn": "12th house"
+      },
+      
+      "motion_speed": {
+        "swift_in_motion": "+2 (moving faster than average daily motion)",
+        "average_motion": "0",
+        "slow_in_motion": "-2 (moving slower than average)",
+        "stationary": "+4 (powerful, about to station)",
+        "retrograde": "-5 (contrary to natural motion, internalized)",
+        "average_daily_motion": {
+          "Moon": "13°10'35\"",
+          "Sun": "0°59'08\"",
+          "Mercury": "1°23'00\"",
+          "Venus": "1°12'00\"",
+          "Mars": "0°31'27\"",
+          "Jupiter": "0°04'59\"",
+          "Saturn": "0°02'01\""
+        }
+      },
+      
+      "aspects_to_planets": {
+        "conjunct_jupiter": "+5 (great fortune)",
+        "conjunct_venus": "+5 (lesser fortune)",
+        "conjunct_north_node": "+4",
+        "trine_jupiter": "+4",
+        "trine_venus": "+4",
+        "sextile_jupiter": "+3",
+        "sextile_venus": "+3",
+        "conjunct_saturn": "-5 (great malefic)",
+        "conjunct_mars": "-5 (lesser malefic)",
+        "conjunct_south_node": "-2",
+        "square_saturn": "-4",
+        "square_mars": "-3",
+        "opposition_saturn": "-4",
+        "opposition_mars": "-3"
+      },
+      
+      "fixed_stars": {
+        "regulus_conjunction": "+6 (0° Virgo, royal star)",
+        "spica_conjunction": "+5 (24° Libra, benefic)",
+        "algol_conjunction": "-5 (26° Taurus, malefic)",
+        "note": "Major fixed stars add significant accidental dignity/debility"
+      },
+      
+      "sect_alignment": {
+        "in_sect": "+3 to +5 (planet matches chart sect, enhanced beneficence)",
+        "out_of_sect": "-2 to -3 (planet contrary to chart sect, reduced effectiveness)",
+        "note": "Benefics in sect more benefic; malefics out of sect more malefic"
+      },
+      
+      "relationship_to_luminaries": {
+        "cazimi": "+5 (within 17' of Sun's center, heart of the Sun)",
+        "under_sunbeams": "-5 (within 17' to 3° of Sun)",
+        "combust": "-5 (within 3° to 8°30' of Sun, burned up)",
+        "oriental_to_sun": "+2 (rising before Sun for Mercury, Venus, superior planets)",
+        "occidental_to_sun": "-2 or +2 depending on planet type"
+      },
+      
+      "hayz": {
+        "description": "Triple sect condition: planet in sect, in appropriate sign gender, in appropriate hemisphere",
+        "points": "+2 to +5 (varies by tradition)",
+        "conditions": [
+          "Diurnal planet in day chart, masculine sign, above horizon",
+          "Nocturnal planet in night chart, feminine sign, below horizon"
+        ]
+      },
+      
+      "phasis": {
+        "description": "Planet's appearance relative to Sun (heliacal rising/setting)",
+        "points": "+2 to +5",
+        "note": "Planet emerging from combustion or becoming visible"
+      }
+    },
+    
+    "total_strength_calculation": {
+      "method": "Sum all essential and accidental dignity points",
+      "interpretation_scale": {
+        "extremely_strong": "+15 or higher",
+        "very_strong": "+10 to +14",
+        "moderately_strong": "+5 to +9",
+        "neutral": "-4 to +4",
+        "moderately_weak": "-5 to -9",
+        "very_weak": "-10 to -14",
+        "extremely_weak": "-15 or lower"
+      },
+      "note": "Strong planets have more power to act; weak planets struggle to manifest significations"
+    },
+    
+    "almuten": {
+      "description": "The most dignified planet considering all essential dignities",
+      "types": {
+        "almuten_figuris": "Most dignified planet of entire chart",
+        "almuten_of_house": "Most dignified planet for specific house"
+      },
+      "calculation": "Sum essential dignity points only (not accidental)",
+      "significance": "Indicates planet with most authority in chart or house matters"
+    },
+    
+    "mutual_reception": {
+      "description": "Two planets in each other's dignities",
+      "types": [
+        "By domicile (strongest)",
+        "By exaltation",
+        "By triplicity",
+        "By term",
+        "By face",
+        "Mixed receptions"
+      ],
+      "effect": "Planets can assist each other; mitigates debilities",
+      "example": "Mars in Libra (detriment) and Venus in Aries (detriment) receive each other by domicile"
+    }
+  },
+  
+  "aspect_interpretation": {
+    "major_aspects": {
+      "conjunction": {
+        "angle": "0°",
+        "orb": "8-10°",
+        "nature": "Blending, fusion, intensification",
+        "interpretation": "Planets merge energies; nature depends on planets involved"
+      },
+      "opposition": {
+        "angle": "180°",
+        "orb": "8-10°",
+        "nature": "Tension, awareness, polarization",
+        "interpretation": "Requires balance and integration of opposing forces"
+      },
+      "trine": {
+        "angle": "120°",
+        "orb": "8°",
+        "nature": "Harmony, ease, flow",
+        "interpretation": "Effortless expression; may lead to complacency"
+      },
+      "square": {
+        "angle": "90°",
+        "orb": "8°",
+        "nature": "Friction, motivation, dynamic tension",
+        "interpretation": "Challenges that drive growth and action"
+      },
+      "sextile": {
+        "angle": "60°",
+        "orb": "6°",
+        "nature": "Opportunity, cooperation, communication",
+        "interpretation": "Requires conscious effort to activate potential"
+      }
+    },
+    
+    "minor_aspects": {
+      "quincunx_inconjunct": {
+        "angle": "150°",
+        "orb": "2-3°",
+        "nature": "Adjustment, service, health",
+        "interpretation": "Requires adaptation; mix of square and trine energy"
+      },
+      "semi_sextile": {
+        "angle": "30°",
+        "orb": "2°",
+        "nature": "Mild opportunity",
+        "interpretation": "Subtle connection requiring attention"
+      },
+      "semi_square": {
+        "angle": "45°",
+        "orb": "2°",
+        "nature": "Minor friction",
+        "interpretation": "Small irritation or motivation"
+      },
+      "sesquiquadrate": {
+        "angle": "135°",
+        "orb": "2°",
+        "nature": "Minor tension",
+        "interpretation": "Subtle challenge requiring adjustment"
+      },
+      "quintile": {
+        "angle": "72°",
+        "orb": "1-2°",
+        "nature": "Creativity, talent",
+        "interpretation": "Special gifts or creative expression"
+      },
+      "bi_quintile": {
+        "angle": "144°",
+        "orb": "1-2°",
+        "nature": "Creative talent",
+        "interpretation": "Refined creative ability"
+      }
+    },
+    
+    "aspect_application": {
+      "applying": {
+        "description": "Faster planet moving toward exact aspect with slower planet",
+        "strength": "Growing stronger; future influence",
+        "significance": "Indicates developing situation"
+      },
+      "separating": {
+        "description": "Faster planet moving away from exact aspect",
+        "strength": "Waning influence; past events",
+        "significance": "Indicates situation that has peaked"
+      },
+      "partile": {
+        "description": "Aspect within 1° exact",
+        "strength": "Maximum power and clarity",
+        "significance": "Dominant influence in chart"
+      }
+    },
+    
+    "aspect_patterns_detailed": {
+      "grand_trine": {
+        "configuration": "Three planets 120° apart forming triangle",
+        "element": "All same element (fire, earth, air, water)",
+        "interpretation": {
+          "positive": "Natural talent, ease, flow, protection",
+          "challenge": "Complacency, lack of motivation, unrealized potential",
+          "advice": "Requires conscious effort to manifest gifts"
+        },
+        "element_expressions": {
+          "fire": "Creative inspiration, leadership, confidence",
+          "earth": "Material stability, practical skills, grounding",
+          "air": "Mental acuity, communication, ideas",
+          "water": "Emotional intelligence, intuition, empathy"
+        }
+      },
+      
+      "t_square": {
+        "configuration": "Two planets opposition with third planet square to both",
+        "modality": "All same modality (cardinal, fixed, mutable)",
+        "interpretation": {
+          "nature": "Dynamic tension, pressure, drive",
+          "apex_planet": "Focal point requiring conscious work and integration",
+          "missing_leg": "Area of potential growth to balance the pattern"
+        },
+        "modality_expressions": {
+          "cardinal": "Initiates action quickly, even in danger; interferes with others",
+          "fixed": "Operates slowly but resolutely; thorough planning",
+          "mutable": "Indecision and wavering; scattered energy"
+        },
+        "advice": "Channel tension through apex planet; develop missing leg area"
+      },
+      
+      "grand_cross": {
+        "configuration": "Four planets forming two oppositions and four squares",
+        "modality": "All same modality",
+        "interpretation": {
+          "nature": "Maximum tension and challenge; continuous stress",
+          "positive": "Enormous energy, internal dynamism, force",
+          "challenge": "Severe constraints, inflexibility, overwhelming pressure"
+        },
+        "advice": "Transform fixed patterns; use dynamic energy constructively"
+      },
+      
+      "yod_finger_of_god": {
+        "configuration": "Two planets sextile pointing to third via two quincunxes",
+        "interpretation": {
+          "nature": "Fate, destiny, special calling",
+          "apex_planet": "Critical focus requiring conscious integration",
+          "base_sextile": "Skills and resources channeled toward apex",
+          "challenge": "Feeling driven by forces beyond control; frustration"
+        },
+        "advice": "Consciously work with apex planet; integrate opposing forces"
+      },
+      
+      "kite": {
+        "configuration": "Grand trine with fourth planet opposite one trine point",
+        "interpretation": {
+          "nature": "Grand trine with outlet for expression",
+          "opposition_planet": "Key to manifesting trine's potential",
+          "positive": "Combines ease with motivation to act"
+        }
+      },
+      
+      "mystic_rectangle": {
+        "configuration": "Two oppositions connected by trines and sextiles",
+        "interpretation": {
+          "nature": "Balanced tension with harmonious release points",
+          "positive": "Talents put to good use; important causes",
+          "oppositions": "Create awareness and tension",
+          "trines_sextiles": "Provide resolution and opportunity"
+        }
+      },
+      
+      "stellium": {
+        "configuration": "Three or more planets in same sign or house",
+        "orb": "Usually within 8-10° for tight stellium",
+        "interpretation": {
+          "nature": "Concentrated energy and focus",
+          "positive": "Intensity, specialization, power in area",
+          "challenge": "Imbalance, over-emphasis, tunnel vision"
+        },
+        "note": "Consider both sign AND house stelliums separately"
+      },
+      
+      "star_of_david_seal_of_solomon": {
+        "configuration": "Two grand trines interlaced forming six-pointed star",
+        "interpretation": {
+          "nature": "Extremely rare; double grand trine",
+          "positive": "Multiple areas of ease and talent",
+          "significance": "Aesthetically and energetically powerful"
+        }
+      }
+    }
+  },
+  
+  "house_systems": {
+    "description": "Different mathematical methods for dividing chart into houses",
+    
+    "whole_sign": {
+      "method": "Each sign = one house; 0-29° per house",
+      "start": "Entire sign containing Ascendant becomes 1st house",
+      "angles": "MC/IC can float to any degree within 10th/4th house",
+      "origin": "Ancient Hellenistic (2000+ years old)",
+      "advantages": [
+        "Simplicity and clarity",
+        "Works with uncertain birth times",
+        "Integrates well with traditional techniques (profections, triplicity, sect)",
+        "No intercepted signs",
+        "Equal 30° houses"
+      ],
+      "used_by": "Traditional astrologers, Hellenistic practitioners, modern traditionalists"
+    },
+    
+    "placidus": {
+      "method": "Divides diurnal arc based on time; MC = 10th cusp exactly",
+      "origin": "17th century (Placidus de Titis), but method older",
+      "advantages": [
+        "Most popular modern system",
+        "Astronomically based on Earth's rotation",
+        "MC always on 10th house cusp",
+        "Detailed timing for transits/progressions"
+      ],
+      "limitations": [
+        "Breaks down at extreme latitudes (polar regions)",
+        "Can create very unequal house sizes",
+        "Intercepted signs possible"
+      ],
+      "used_by": "Most modern Western astrologers, psychological astrologers"
+    },
+    
+    "koch": {
+      "method": "Based on MC movement; similar to Placidus but different math",
+      "origin": "1970s (very modern)",
+      "advantages": [
+        "Similar results to Placidus",
+        "MC particularly emphasized",
+        "Good for career analysis",
+        "Simpler math than Placidus"
+      ],
+      "limitations": [
+        "Also fails at extreme latitudes",
+        "Less time-tested than other systems"
+      ],
+      "used_by": "Astrologers emphasizing timing and career; European practitioners"
+    },
+    
+    "equal_house": {
+      "method": "Ascendant = 1st cusp; each house exactly 30° from Ascendant",
+      "angles": "MC floats to wherever it falls",
+      "origin": "Ancient",
+      "advantages": [
+        "Equal house sizes",
+        "Simple calculation",
+        "Works at all latitudes"
+      ],
+      "limitations": [
+        "MC not on 10th house cusp (floats)"
+      ],
+      "used_by": "Some modern Western astrologers"
+    },
+    
+    "porphyry": {
+      "method": "Divides space between angles into three equal parts",
+      "origin": "Ancient (Porphyry of Tyre, Neoplatonic philosopher)",
+      "advantages": [
+        "Simple quadrant division",
+        "Intermediate between Whole Sign and Placidus"
+      ],
+      "used_by": "Some traditional astrologers"
+    },
+    
+    "regiomontanus": {
+      "method": "Projects celestial equator divisions onto ecliptic",
+      "origin": "Medieval (Regiomontanus, 15th century, but based on Ibn Ezra)",
+      "used_by": "Some traditional and horary astrologers"
+    },
+    
+    "campanus": {
+      "method": "Divides prime vertical into 12 equal parts",
+      "origin": "Medieval (Giovanni Campano, 13th century)",
+      "used_by": "Some European astrologers, horary practitioners"
+    },
+    
+    "selection_guidance": {
+      "for_traditional_astrology": "Whole Sign (best for profections, sect, traditional techniques)",
+      "for_psychological_modern": "Placidus (most resources and interpretations)",
+      "for_extreme_latitudes": "Whole Sign or Equal House (don't break down)",
+      "for_timing_emphasis": "Koch or Placidus",
+      "for_uncertain_birth_time": "Whole Sign (planets less likely to change houses)",
+      "for_beginner": "Whole Sign (simplest) or Placidus (most common)",
+      "multi_system_approach": "Use Whole Sign for natal, Placidus for transits/progressions"
+    }
+  },
+  
+  "interpretation_principles": {
+    "avoid_pitfalls": {
+      "cherry_picking": "Don't selectively use only favorable indications; examine all factors",
+      "over_simplifying": "Don't reduce complex chart to single technique (e.g., only Sun sign)",
+      "displacive_summaries": "Don't repeat article structures verbatim; synthesize in own words",
+      "confirmation_bias": "Test interpretations against reality; be willing to revise"
+    },
+    
+    "best_practices": {
+      "holistic_synthesis": "No single placement determines outcome; combine all factors",
+      "context_dependent": "Same placement manifests differently in different charts",
+      "scale_analysis": "Adjust depth to question complexity (1 technique to 10+ techniques)",
+      "principled_approach": "Follow systematic method; be able to explain reasoning",
+      "test_interpretations": "Verify against lived experience; extreme charts test methods best"
+    },
+    
+    "hierarchical_priorities": {
+      "1_sect": "Establishes benefic/malefic framework and most helpful/challenging planets",
+      "2_essential_dignity": "Reveals inherent planetary strength and effectiveness",
+      "3_house_placement": "Shows life areas of planetary manifestation",
+      "4_aspects": "Reveals how planets interact and modify each other",
+      "5_accidental_dignity": "Indicates power to act in specific circumstances",
+      "6_aspect_patterns": "Identifies major themes and dynamics",
+      "7_planetary_rulers": "Connects houses and reveals chart flow",
+      "8_special_factors": "Fixed stars, Arabic parts, nodes, etc."
+    },
+    
+    "timing_techniques": {
+      "transits": "Current planetary positions activating natal chart",
+      "progressions": "Symbolic advancement of natal positions",
+      "solar_returns": "Annual chart for Sun return to natal position",
+      "profections": "Traditional annual technique advancing houses by sign",
+      "zodiacal_releasing": "Hellenistic technique using lots and bounds",
+      "primary_directions": "Traditional projection of significators through time",
+      "firdaria": "Persian system of planetary periods"
+    }
+  },
+  
+  "planet_significations": {
+    "sun": {
+      "essential_nature": "Vitality, identity, consciousness, will",
+      "represents": "Self, ego, father, authority figures, life force",
+      "rules": "Leo",
+      "exalted": "Aries",
+      "detriment": "Aquarius",
+      "fall": "Libra"
+    },
+    "moon": {
+      "essential_nature": "Emotions, instinct, memory, nurturing",
+      "represents": "Mother, public, body, home, needs",
+      "rules": "Cancer",
+      "exalted": "Taurus",
+      "detriment": "Capricorn",
+      "fall": "Scorpio"
+    },
+    "mercury": {
+      "essential_nature": "Communication, intellect, reason, exchange",
+      "represents": "Mind, siblings, commerce, travel, learning",
+      "rules": ["Gemini", "Virgo"],
+      "exalted": "Virgo",
+      "detriment": ["Sagittarius", "Pisces"],
+      "fall": "Pisces"
+    },
+    "venus": {
+      "essential_nature": "Love, beauty, harmony, values, pleasure",
+      "represents": "Relationships, art, money, attraction",
+      "rules": ["Taurus", "Libra"],
+      "exalted": "Pisces",
+      "detriment": ["Scorpio", "Aries"],
+      "fall":

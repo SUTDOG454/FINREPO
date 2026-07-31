@@ -1,0 +1,91 @@
+{
+	"type": "object",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "JSON schema generated with JSONBuddy https://www.json-buddy.com",
+	"properties": {
+		"delineation_framework": {
+			"type": "object",
+			"properties": {
+				"interaction_logic": {
+					"type": "object",
+					"properties": {
+						"NE_PO_meets_PL_HA": {
+							"type": "string"
+						},
+						"weighting": {
+							"type": "string"
+						}
+					}
+				},
+				"spiritual_clarity_tree_NE_PO": {
+					"type": "object",
+					"properties": {
+						"archetype": {
+							"type": "string"
+						},
+						"synthesis": {
+							"type": "object",
+							"properties": {
+								"formula": {
+									"type": "string"
+								},
+								"key_points": {
+									"type": "array",
+									"items": {
+										"oneOf": [
+											{
+												"type": "object",
+												"properties": {
+													"desc": {
+														"type": "string"
+													},
+													"point": {
+														"type": "string"
+													}
+												}
+											}
+										]
+									}
+								}
+							}
+						}
+					}
+				},
+				"transformation_crisis_tree_PL_HA": {
+					"type": "object",
+					"properties": {
+						"archetype": {
+							"type": "string"
+						},
+						"synthesis": {
+							"type": "object",
+							"properties": {
+								"formula": {
+									"type": "string"
+								},
+								"key_points": {
+									"type": "array",
+									"items": {
+										"oneOf": [
+											{
+												"type": "object",
+												"properties": {
+													"desc": {
+														"type": "string"
+													},
+													"point": {
+														"type": "string"
+													}
+												}
+											}
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

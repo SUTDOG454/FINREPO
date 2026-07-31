@@ -1,0 +1,688 @@
+{
+  "astrological_signs_delineation_framework": {
+    "metadata": {
+      "version": "v6_complete_2026-03-20",
+      "primary_sources": [
+        "Liz Greene, First Steps in Astrology (astro.com)",
+        "Vivian E. Robson, Astrology and Sex (1931)",
+        "Bailey-based esoteric rulers & rays",
+        "Traditional elemental/modality frameworks"
+      ],
+      "framework_purpose": "Comprehensive sign delineation including psychological, esoteric, and sexual dimensions with synastry engine stubs"
+    },
+    "core_structure": {
+      "elements": {
+        "fire": {
+          "classical_qualities": ["hot", "dry"],
+          "triplicity_signs": ["Aries", "Leo", "Sagittarius"],
+          "expression_band": {
+            "personal": "Aries",
+            "interpersonal": "Leo",
+            "transpersonal": "Sagittarius"
+          },
+          "baseline_weight": 1.0,
+          "process_keywords": ["energizing", "separating", "igniting"]
+        },
+        "earth": {
+          "classical_qualities": ["cold", "dry"],
+          "triplicity_signs": ["Taurus", "Virgo", "Capricorn"],
+          "expression_band": {
+            "personal": "Taurus",
+            "interpersonal": "Virgo",
+            "transpersonal": "Capricorn"
+          },
+          "baseline_weight": 1.0,
+          "process_keywords": ["consolidating", "structuring", "manifesting"]
+        },
+        "air": {
+          "classical_qualities": ["hot", "moist"],
+          "triplicity_signs": ["Gemini", "Libra", "Aquarius"],
+          "expression_band": {
+            "personal": "Gemini",
+            "interpersonal": "Libra",
+            "transpersonal": "Aquarius"
+          },
+          "baseline_weight": 1.0,
+          "process_keywords": ["connecting", "circulating", "conceptualizing"]
+        },
+        "water": {
+          "classical_qualities": ["cold", "moist"],
+          "triplicity_signs": ["Cancer", "Scorpio", "Pisces"],
+          "expression_band": {
+            "personal": "Cancer",
+            "interpersonal": "Scorpio",
+            "transpersonal": "Pisces"
+          },
+          "baseline_weight": 1.0,
+          "process_keywords": ["feeling", "merging", "containing"]
+        }
+      },
+      "modalities": {
+        "cardinal": {
+          "baseline_weight": 1.2,
+          "expression_keywords": ["initiating", "projecting", "leading"]
+        },
+        "fixed": {
+          "baseline_weight": 1.0,
+          "expression_keywords": ["sustaining", "holding", "resisting_change"]
+        },
+        "mutable": {
+          "baseline_weight": 0.9,
+          "expression_keywords": ["adapting", "bridging", "dispersing"]
+        }
+      },
+      "polarity": {
+        "masculine": {
+          "signs": ["Aries", "Gemini", "Leo", "Libra", "Sagittarius", "Aquarius"],
+          "keywords": ["yang", "active", "projective"]
+        },
+        "feminine": {
+          "signs": ["Taurus", "Cancer", "Virgo", "Scorpio", "Capricorn", "Pisces"],
+          "keywords": ["yin", "receptive", "introjecting"]
+        }
+      },
+      "sex_polarity_schema": {
+        "masculine_signs": ["Aries", "Gemini", "Leo", "Libra", "Sagittarius", "Aquarius"],
+        "feminine_signs": ["Taurus", "Cancer", "Virgo", "Scorpio", "Capricorn", "Pisces"],
+        "hermaphrodite": "Mercury (adapts to strongest aspect/sign ruler)",
+        "masculine_planets": ["Sun", "Mars", "Jupiter", "Saturn", "Uranus", "Pluto"],
+        "feminine_planets": ["Moon", "Venus", "Neptune"],
+        "robson_classifications": {
+          "positive_hot_dry": "masculine fire/earth initiating",
+          "negative_moist_cold": "feminine water/air receptive"
+        }
+      },
+      "trait_weighting_rules": {
+        "trait_strength_formula": "base(1.0) + element_bonus(0.15-0.25) + modality_bonus(0.1-0.2) + polarity_bias(±0.05) + esoteric_ruler_bias(±0.05) + shadow_modifier(-0.4 to +0.2)",
+        "sign_strength_formula": "mean(trait_strengths) + dignity_modifier(planetary) + ray_resonance_modifier",
+        "sexual_trait_formula": "robson_boost(0.1-0.2) + polarity_match_factor + perversion_risk_modifier"
+      }
+    },
+    "signs": [
+      {
+        "name": "Aries",
+        "symbol": "Ram",
+        "element": "fire",
+        "modality": "cardinal",
+        "polarity": "masculine",
+        "sex_polarity": "masculine",
+        "classical_qualities": ["hot", "dry"],
+        "zodiac_band": "personal",
+        "degree_span": "0-30",
+        "rulership": {
+          "exoteric": "Mars",
+          "traditional": "Mars",
+          "modern": "Mars",
+          "esoteric": "Mercury",
+          "hierarchical": "Uranus"
+        },
+        "bailey_rays": [1, 7],
+        "core_keywords": {
+          "raw_from_source": ["willpower", "impulsive", "initiative", "courage", "energy", "activity"],
+          "normalized_positive": ["initiative", "courage", "vitality", "leadership", "decisiveness"],
+          "normalized_shadow": ["impulsiveness", "impatience", "combative", "self-centered"]
+        },
+        "behavioral_notes": [
+          "often rushes headlong into things",
+          "does not like being told what to do",
+          "forgives easily; anger is quick but not lasting"
+        ],
+        "robson_sex_outlook": "rash, impetuous, headstrong, passionate but idealistic; seeks weaker partner to protect/dominate; prone to sudden violence/jealousy under affliction",
+        "sexual_delineation": {
+          "psychological": "Direct pioneering fire; impulsive sexual starts but quick forgiveness; Mars orthodox fuels conquest, Mercury esoteric strategizes pursuit",
+          "cross_crisis": "Cardinal Cross: Initiates sexual cycles through raw will → illumined mental direction → group liberation (Uranus hierarchical)",
+          "sexual_stability": "low (impulsive starts/finish); needs submissive partner",
+          "sexual_perversion_risk": ["sadism (Mars/Uranus square)", "promiscuity via vanity"],
+          "seventh_house_sex": "seeks beauty+helplessness; marriage friction if partner resists leadership"
+        },
+        "trait_weights": {
+          "initiative": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.2, "polarity_bias": 0.05, "esoteric_bias": 0.05, "total": 1.52},
+          "courage": {"base": 1.0, "element_bonus": 0.2, "modality_bonus": 0.15, "polarity_bias": 0.05, "total": 1.4},
+          "impulsiveness": {"base": 1.0, "element_bonus": 0.15, "modality_bonus": 0.15, "shadow_modifier": -0.25, "total": 1.05},
+          "sexual_initiative": {"base": 1.65, "robson_boost": 0.15, "total": 1.8},
+          "jealousy_risk": 1.25
+        },
+        "sign_strength": 1.36,
+        "delineation": {
+          "psychological": "Aries expresses as a direct, self-initiating will that moves toward experience before reflection, emphasizing immediate action and personal autonomy.",
+          "karmic": "Lessons center on learning strategic patience and cooperation so that pioneering impulses serve collective rather than purely personal goals.",
+          "esoteric": "At higher turn of the spiral, the warrior becomes a disciple whose mental clarity (Mercury) directs Martian force toward spiritual objectives."
+        }
+      },
+      {
+        "name": "Taurus",
+        "symbol": "Bull",
+        "element": "earth",
+        "modality": "fixed",
+        "polarity": "feminine",
+        "sex_polarity": "feminine",
+        "classical_qualities": ["cold", "dry"],
+        "zodiac_band": "personal",
+        "degree_span": "30-60",
+        "rulership": {
+          "exoteric": "Venus",
+          "traditional": "Venus",
+          "esoteric": "Vulcan",
+          "hierarchical": "Vulcan"
+        },
+        "bailey_rays": [4],
+        "core_keywords": {
+          "raw_from_source": ["persistent", "patient", "reliable", "sensuous", "stubborn"],
+          "normalized_positive": ["persistence", "patience", "reliability", "sensuality", "stability"],
+          "normalized_shadow": ["stubbornness", "inertia", "possessiveness"]
+        },
+        "behavioral_notes": [
+          "sees red when provoked for a long time",
+          "brings peace and stability into other people's lives",
+          "resists change until security is assured"
+        ],
+        "robson_sex_outlook": "strong physical sex nature, lustful but faithful; possessive, stubborn; financial focus; healing presence for nervous partners",
+        "sexual_delineation": {
+          "psychological": "Steady physical sensuality; patient builder of sexual security; Venus orthodox pleasures, Vulcan esoteric forges desire into values",
+          "cross_crisis": "Fixed Cross: Holds sexual possession → Vulcan spiritual will → enlightened values",
+          "sexual_stability": "high (loyal once committed); resists sexual change",
+          "sexual_perversion_risk": ["over-indulgence → excess (Venus detriment)"],
+          "seventh_house_sex": "soothing partner; money+sex intertwined"
+        },
+        "trait_weights": {
+          "persistence": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.18, "polarity_bias": 0.05, "total": 1.45},
+          "reliability": {"base": 1.0, "element_bonus": 0.2, "modality_bonus": 0.15, "polarity_bias": 0.05, "total": 1.4},
+          "sensuality": {"base": 1.0, "element_bonus": 0.18, "venus_bonus": 0.1, "total": 1.28},
+          "stubbornness": {"base": 1.0, "element_bonus": 0.2, "modality_bonus": 0.2, "shadow_modifier": -0.3, "total": 1.1}
+        },
+        "sign_strength": 1.31,
+        "delineation": {
+          "psychological": "Taurus organizes experience around stability and continuity, preferring steady rhythms, tangible results, and familiar environments, with a strong resistance to abrupt change.",
+          "karmic": "Central themes involve learning non-attachment and flexibility so that the urge to protect resources does not calcify into fear-based hoarding.",
+          "esoteric": "Through the Vulcan-forged fire, concrete desire is gradually transmuted into enduring values and a quiet but powerful will aligned with soul purpose."
+        }
+      },
+      {
+        "name": "Gemini",
+        "symbol": "Twins",
+        "element": "air",
+        "modality": "mutable",
+        "polarity": "masculine",
+        "sex_polarity": "masculine",
+        "classical_qualities": ["hot", "moist"],
+        "zodiac_band": "personal",
+        "degree_span": "60-90",
+        "rulership": {
+          "exoteric": "Mercury",
+          "traditional": "Mercury",
+          "esoteric": "Venus",
+          "hierarchical": "Earth"
+        },
+        "bailey_rays": [2],
+        "core_keywords": {
+          "raw_from_source": ["versatile", "curious", "communicative", "witty", "restless"],
+          "normalized_positive": ["versatility", "curiosity", "communication", "wit", "mental_agility"],
+          "normalized_shadow": ["restlessness", "superficiality", "inconsistency"]
+        },
+        "behavioral_notes": [
+          "switches rapidly between interests",
+          "thrives on variety and interaction",
+          "may skate over emotional depth"
+        ],
+        "robson_sex_outlook": "purely mental sex outlook; cold-blooded, experimental, selfish; duality=double affairs; sadism risk via mental cruelty",
+        "sexual_delineation": {
+          "psychological": "Mental experimentation over passion; duality seeks variety; Mercury orthodox quick wits, Venus esoteric seeks love-wisdom synthesis",
+          "cross_crisis": "Mutable Cross: Diffuses sexual information → love bridges duality → grounded service",
+          "sexual_stability": "very low (fickle, dual establishments)",
+          "sexual_perversion_risk": ["sadism (mental cruelty)", "bigamy"],
+          "seventh_house_sex": "flirtatious, unreliable partner"
+        },
+        "trait_weights": {
+          "communication": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.12, "polarity_bias": 0.05, "total": 1.39},
+          "versatility": {"base": 1.0, "element_bonus": 0.2, "modality_bonus": 0.15, "total": 1.35},
+          "restlessness": {"base": 1.0, "element_bonus": 0.18, "shadow_modifier": -0.3, "total": 0.88}
+        },
+        "sign_strength": 1.27,
+        "delineation": {
+          "psychological": "Gemini operates through rapid perception and verbalization, preferring breadth of experience over depth and constantly seeking new stimuli and information.",
+          "karmic": "Key learning involves developing focus, discernment, and the capacity to listen deeply rather than scattering attention across too many surfaces.",
+          "esoteric": "When raised, Gemini becomes a bridge-builder of consciousness, using love-infused intelligence to unify apparent opposites into a coherent understanding."
+        }
+      },
+      {
+        "name": "Cancer",
+        "symbol": "Crab",
+        "element": "water",
+        "modality": "cardinal",
+        "polarity": "feminine",
+        "sex_polarity": "feminine",
+        "classical_qualities": ["cold", "moist"],
+        "zodiac_band": "personal",
+        "degree_span": "90-120",
+        "rulership": {
+          "exoteric": "Moon",
+          "traditional": "Moon",
+          "esoteric": "Neptune",
+          "hierarchical": "Neptune"
+        },
+        "bailey_rays": [3, 7],
+        "core_keywords": {
+          "raw_from_source": ["nurturing", "intuitive", "protective", "emotional", "clinging"],
+          "normalized_positive": ["nurturing", "intuition", "protectiveness", "empathy", "memory"],
+          "normalized_shadow": ["over-sensitivity", "clinging", "moodiness"]
+        },
+        "behavioral_notes": [
+          "retreats into shell when threatened",
+          "strong attachment to family and origins",
+          "defensive when feeling unappreciated"
+        ],
+        "robson_sex_outlook": "romantic, sentimental, maternal/protective; changeable moods; hates criticism; nagging risk",
+        "sexual_delineation": {
+          "psychological": "Emotional nurturing bonds; protective containment; Moon orthodox mass feeling, Neptune esoteric universal compassion",
+          "sexual_stability": "high loyalty, low via mood swings",
+          "sexual_perversion_risk": ["clinging → emotional blackmail"],
+          "seventh_house_sex": "seeks safety via indirect emotional control"
+        },
+        "trait_weights": {
+          "nurturing": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.18, "polarity_bias": 0.05, "ray_resonance": 0.05, "total": 1.5},
+          "intuition": {"base": 1.0, "element_bonus": 0.2, "esoteric_bias": 0.07, "total": 1.27},
+          "clinging": {"base": 1.0, "element_bonus": 0.18, "shadow_modifier": -0.35, "total": 0.83}
+        },
+        "sign_strength": 1.32,
+        "delineation": {
+          "psychological": "Cancer perceives life through an emotional lens, organizing choices around safety, belonging, and the needs of the people it feels bonded to.",
+          "karmic": "Evolution asks for balancing care for others with self-care and releasing the compulsion to hold on to the past at the expense of present growth.",
+          "esoteric": "As consciousness refines, Cancer becomes a womb for group life, nurturing forms that serve the evolution of the larger human family."
+        }
+      },
+      {
+        "name": "Leo",
+        "symbol": "Lion",
+        "element": "fire",
+        "modality": "fixed",
+        "polarity": "masculine",
+        "sex_polarity": "masculine",
+        "classical_qualities": ["hot", "dry"],
+        "zodiac_band": "interpersonal",
+        "degree_span": "120-150",
+        "rulership": {
+          "exoteric": "Sun",
+          "traditional": "Sun",
+          "esoteric": "Sun",
+          "hierarchical": "Sun"
+        },
+        "bailey_rays": [1, 5],
+        "core_keywords": {
+          "raw_from_source": ["dramatic", "generous", "creative", "proud", "domineering"],
+          "normalized_positive": ["creativity", "generosity", "confidence", "loyalty", "warmth"],
+          "normalized_shadow": ["pride", "need for applause", "domineering_tendencies"]
+        },
+        "behavioral_notes": [
+          "needs recognition for its efforts",
+          "expresses through performance and display",
+          "deep loyalty once heart is engaged"
+        ],
+        "robson_sex_outlook": "loyal, generous; protective/dominating; seeks admiration; child-related sorrows; early lady-killer",
+        "sexual_delineation": {
+          "psychological": "Heart-centered dramatic courtship; Sun triple rulership=ego→soul radiance",
+          "sexual_stability": "high once committed",
+          "seventh_house_sex": "needs audience for sexual performance"
+        },
+        "trait_weights": {
+          "creativity": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.15, "solar_bonus": 0.1, "total": 1.47},
+          "generosity": {"base": 1.0, "element_bonus": 0.18, "polarity_bias": 0.05, "total": 1.23},
+          "pride": {"base": 1.0, "element_bonus": 0.2, "shadow_modifier": -0.25, "total": 0.95}
+        },
+        "sign_strength": 1.31,
+        "delineation": {
+          "psychological": "Leo seeks to live from the heart, dramatizing experience to feel vividly alive and to earn love and admiration through personal expression.",
+          "karmic": "Growth involves moving from egoic display to authentic service, using creative gifts in ways that honor others rather than dominating them.",
+          "esoteric": "On the path, Leo’s radiant self-awareness becomes a focal point of will and love, leading groups by example rather than demand."
+        }
+      },
+      {
+        "name": "Virgo",
+        "symbol": "Virgin",
+        "element": "earth",
+        "modality": "mutable",
+        "polarity": "feminine",
+        "sex_polarity": "feminine",
+        "classical_qualities": ["cold", "dry"],
+        "zodiac_band": "interpersonal",
+        "degree_span": "150-180",
+        "rulership": {
+          "exoteric": "Mercury",
+          "traditional": "Mercury",
+          "esoteric": "Moon",
+          "hierarchical": "Jupiter"
+        },
+        "bailey_rays": [2, 6],
+        "core_keywords": {
+          "raw_from_source": ["analytical", "service-oriented", "precise", "critical"],
+          "normalized_positive": ["analysis", "discernment", "service", "craftsmanship", "health_consciousness"],
+          "normalized_shadow": ["over-critical", "perfectionism", "worry"]
+        },
+        "behavioral_notes": [
+          "notices flaws and details others miss",
+          "seeks to be useful and improve systems",
+          "tends toward worry when lacking clear tasks"
+        ],
+        "robson_sex_outlook": "virginity sign; discriminating, fastidious, fears infection; dutiful but shy affection; masochism/homosexuality (women)",
+        "sexual_delineation": {
+          "psychological": "Analytical service=refined chastity; Mercury orthodox discernment, Moon esoteric soul gestation",
+          "sexual_stability": "high celibacy risk",
+          "sexual_perversion_risk": ["masochism", "female homosexuality"]
+        },
+        "trait_weights": {
+          "analysis": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.12, "polarity_bias": 0.05, "total": 1.39},
+          "service": {"base": 1.0, "ray_resonance": 0.1, "modality_bonus": 0.1, "total": 1.2},
+          "criticism": {"base": 1.0, "element_bonus": 0.18, "shadow_modifier": -0.35, "total": 0.83}
+        },
+        "sign_strength": 1.24,
+        "delineation": {
+          "psychological": "Virgo organizes life around improvement and utility, analyzing details and seeking to purify methods, bodies, and environments.",
+          "karmic": "Lesson is to transform criticism into constructive discernment and to value oneself not only for doing but for being.",
+          "esoteric": "At higher expression, Virgo offers a meticulous vessel for spiritual work, where matter willingly supports the unfolding of love-wisdom in practical forms."
+        }
+      },
+      {
+        "name": "Libra",
+        "symbol": "Scales",
+        "element": "air",
+        "modality": "cardinal",
+        "polarity": "masculine",
+        "sex_polarity": "masculine",
+        "classical_qualities": ["hot", "moist"],
+        "zodiac_band": "interpersonal",
+        "degree_span": "180-210",
+        "rulership": {
+          "exoteric": "Venus",
+          "traditional": "Venus",
+          "esoteric": "Uranus",
+          "hierarchical": "Saturn"
+        },
+        "bailey_rays": [3],
+        "core_keywords": {
+          "raw_from_source": ["sense_of_beauty", "proportion", "tactful", "seeks_balance", "seeks_harmony", "hovers_between_scales"],
+          "normalized_positive": ["aesthetic_sense", "diplomacy", "fairness", "relationship_orientation", "social_grace"],
+          "normalized_shadow": ["indecision", "people-pleasing", "conflict_avoidance"]
+        },
+        "behavioral_notes": [
+          "actively initiates connections and dialogues",
+          "strives to weigh both sides before acting",
+          "may stall decisions to keep peace"
+        ],
+        "robson_sex_outlook": "idealistic, seeks sympathy+companionship; little interest in men/sex; flirty but marriage of convenience",
+        "sexual_delineation": {
+          "psychological": "Harmonising beauty-seeking; Venus orthodox charm, Uranus esoteric awakens group equilibrium",
+          "sexual_stability": "low (idealistic dissatisfaction)"
+        },
+        "trait_weights": {
+          "diplomacy": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.18, "venus_bonus": 0.08, "total": 1.48},
+          "aesthetic_sense": {"base": 1.0, "venus_bonus": 0.1, "element_bonus": 0.18, "total": 1.28},
+          "indecision": {"base": 1.0, "element_bonus": 0.15, "shadow_modifier": -0.35, "total": 0.8}
+        },
+        "sign_strength": 1.29,
+        "delineation": {
+          "psychological": "Libra experiences life as a continual process of weighing options and harmonizing with others, seeking fairness and aesthetic balance in relationships and environments.",
+          "karmic": "Growth requires developing authentic preference and boundaries, choosing based on truth rather than purely on keeping the peace.",
+          "esoteric": "On the path, Libra becomes a keeper of right human relations, aligning personal choices with the larger equilibrium of the group and karmic law."
+        }
+      },
+      {
+        "name": "Scorpio",
+        "symbol": "Scorpion/Eagle",
+        "element": "water",
+        "modality": "fixed",
+        "polarity": "feminine",
+        "sex_polarity": "feminine",
+        "classical_qualities": ["cold", "moist"],
+        "zodiac_band": "interpersonal",
+        "degree_span": "210-240",
+        "rulership": {
+          "exoteric": "Mars",
+          "traditional": "Mars",
+          "modern": "Pluto",
+          "esoteric": "Mars",
+          "hierarchical": "Mercury"
+        },
+        "bailey_rays": [4, 6],
+        "core_keywords": {
+          "raw_from_source": ["intense", "transformative", "secretive", "powerful"],
+          "normalized_positive": ["emotional_intensity", "psychological_depth", "transformative_power", "loyalty", "magnetism"],
+          "normalized_shadow": ["possessiveness", "vengefulness", "obsession", "secrecy"]
+        },
+        "behavioral_notes": [
+          "seeks to understand hidden motives",
+          "tests others for trustworthiness",
+          "may hold onto hurts until transformed"
+        ],
+        "robson_sex_outlook": "extreme strong sex nature; marriage for advantage; jealous, proud, dominating; tragedy/crime risk",
+        "sexual_delineation": {
+          "psychological": "Intense transformative penetration; Mars/Pluto orthodox crisis, Mercury hierarchical illuminates",
+          "sexual_stability": "high intensity bonds",
+          "sexual_perversion_risk": ["homosexuality ruler (sex organs)"]
+        },
+        "trait_weights": {
+          "intensity": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.18, "pluto_bonus": 0.1, "total": 1.5},
+          "transformative_power": {"base": 1.0, "ray_resonance": 0.1, "element_bonus": 0.18, "total": 1.28},
+          "secrecy": {"base": 1.0, "element_bonus": 0.18, "shadow_modifier": -0.3, "total": 0.88}
+        },
+        "sign_strength": 1.32,
+        "delineation": {
+          "psychological": "Scorpio perceives through X-ray emotional vision, drawn to taboo, crisis, and intense bonds where transformation is unavoidable.",
+          "karmic": "Its path involves transmuting control, jealousy, and fear into courage, surrender, and regenerative healing capacities.",
+          "esoteric": "As it matures, Scorpio becomes a spiritual warrior, using insight into shadow to guide others through their own death–rebirth processes."
+        }
+      },
+      {
+        "name": "Sagittarius",
+        "symbol": "Archer",
+        "element": "fire",
+        "modality": "mutable",
+        "polarity": "masculine",
+        "sex_polarity": "masculine",
+        "classical_qualities": ["hot", "dry"],
+        "zodiac_band": "transpersonal",
+        "degree_span": "240-270",
+        "rulership": {
+          "exoteric": "Jupiter",
+          "traditional": "Jupiter",
+          "esoteric": "Earth",
+          "hierarchical": "Mars"
+        },
+        "bailey_rays": [4, 5, 6],
+        "core_keywords": {
+          "raw_from_source": ["optimistic", "philosophical", "adventurous", "dogmatic"],
+          "normalized_positive": ["optimism", "questing_spirit", "philosophical_mind", "love_of_freedom", "faith"],
+          "normalized_shadow": ["dogmatism", "restless_escaping", "tactlessness"]
+        },
+        "behavioral_notes": [
+          "seeks horizons geographically or intellectually",
+          "needs a sense of purpose and meaning",
+          "may overlook details in pursuit of big-picture truth"
+        ],
+        "robson_sex_outlook": "friendly, freedom-loving; flirtatious but conventional; friendly>affectionate",
+        "sexual_delineation": {
+          "psychological": "Questing philosophical horizons; Jupiter orthodox expansion, Earth esoteric grounds",
+          "sexual_stability": "low commitment"
+        },
+        "trait_weights": {
+          "optimism": {"base": 1.0, "element_bonus": 0.22, "jupiter_bonus": 0.1, "total": 1.32},
+          "questing_spirit": {"base": 1.0, "element_bonus": 0.2, "modality_bonus": 0.12, "total": 1.32},
+          "dogmatism": {"base": 1.0, "element_bonus": 0.18, "shadow_modifier": -0.35, "total": 0.83}
+        },
+        "sign_strength": 1.26,
+        "delineation": {
+          "psychological": "Sagittarius organizes life as an adventure in meaning, seeking experiences that broaden understanding and confirm or challenge beliefs.",
+          "karmic": "The task is to unite freedom with responsibility, transforming blunt or preachy tendencies into wise, inclusive teaching.",
+          "esoteric": "At higher expression, Sagittarius becomes a disciplined disciple whose directed aspiration serves as a guiding flame for collective evolution."
+        }
+      },
+      {
+        "name": "Capricorn",
+        "symbol": "Sea-Goat",
+        "element": "earth",
+        "modality": "cardinal",
+        "polarity": "feminine",
+        "sex_polarity": "feminine",
+        "classical_qualities": ["cold", "dry"],
+        "zodiac_band": "transpersonal",
+        "degree_span": "270-300",
+        "rulership": {
+          "exoteric": "Saturn",
+          "traditional": "Saturn",
+          "esoteric": "Saturn",
+          "hierarchical": "Venus"
+        },
+        "bailey_rays": [1, 3, 7],
+        "core_keywords": {
+          "raw_from_source": ["ambitious", "disciplined", "pragmatic", "pessimistic"],
+          "normalized_positive": ["ambition", "discipline", "responsibility", "endurance", "realism"],
+          "normalized_shadow": ["pessimism", "rigidity", "over_control"]
+        },
+        "behavioral_notes": [
+          "seeks tangible achievement and status",
+          "accepts hardship as part of the climb",
+          "may prioritize duty over emotional expression"
+        ],
+        "robson_sex_outlook": "cold lust; ambitious marriage; sadism/homosexuality risk; dutiful>affectionate",
+        "sexual_delineation": {
+          "psychological": "Structured mastery; Saturn orthodox limits, Venus hierarchical love motive",
+          "sexual_perversion_risk": ["sadism", "homosexuality"]
+        },
+        "trait_weights": {
+          "ambition": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.18, "saturn_bonus": 0.1, "total": 1.5},
+          "discipline": {"base": 1.0, "element_bonus": 0.2, "ray_resonance": 0.1, "total": 1.3},
+          "pessimism": {"base": 1.0, "element_bonus": 0.18, "shadow_modifier": -0.35, "total": 0.83}
+        },
+        "sign_strength": 1.33,
+        "delineation": {
+          "psychological": "Capricorn sees life as a structured ascent, valuing achievement, mastery, and the respect that comes from taking on and fulfilling responsibilities.",
+          "karmic": "Growth entails balancing worldly success with inner fulfillment and softening fear-driven control into wise stewardship.",
+          "esoteric": "At higher turn, Capricorn uses its mastery to serve the Plan, building forms and institutions that embody spiritual principles."
+        }
+      },
+      {
+        "name": "Aquarius",
+        "symbol": "Water Bearer",
+        "element": "air",
+        "modality": "fixed",
+        "polarity": "masculine",
+        "sex_polarity": "masculine",
+        "classical_qualities": ["hot", "moist"],
+        "zodiac_band": "transpersonal",
+        "degree_span": "300-330",
+        "rulership": {
+          "exoteric": "Uranus",
+          "traditional": "Saturn",
+          "esoteric": "Jupiter",
+          "hierarchical": "Moon"
+        },
+        "bailey_rays": [5],
+        "core_keywords": {
+          "raw_from_source": ["innovative", "humanitarian", "detached", "rebellious"],
+          "normalized_positive": ["innovation", "objectivity", "group_orientation", "idealism", "originality"],
+          "normalized_shadow": ["detachment", "aloofness", "contrarianism"]
+        },
+        "behavioral_notes": [
+          "identifies with groups, causes, or ideals",
+          "thinks ahead of current norms",
+          "prefers equal friendships over hierarchical ties"
+        ],
+        "robson_sex_outlook": "idealistic, friendship>sexuality; Victorian morals; post-marriage affairs",
+        "sexual_delineation": {
+          "psychological": "Group humanitarian innovation; Uranus/Saturn orthodox, Jupiter esoteric brotherhood"
+        },
+        "trait_weights": {
+          "innovation": {"base": 1.0, "element_bonus": 0.22, "modality_bonus": 0.15, "uranus_bonus": 0.1, "total": 1.47},
+          "group_orientation": {"base": 1.0, "ray_resonance": 0.1, "element_bonus": 0.18, "total": 1.28},
+          "detachment": {"base": 1.0, "element_bonus": 0.18, "shadow_modifier": -0.25, "total": 0.93}
+        },
+        "sign_strength": 1.31,
+        "delineation": {
+          "psychological": "Aquarius perceives through a wide-angle lens, prioritizing principles, systems, and group welfare over purely personal or emotional considerations.",
+          "karmic": "Lesson is to balance individuality and freedom with genuine intimacy and to express rebellion as creative reform, not alienation.",
+          "esoteric": "At higher levels, Aquarius becomes a channel for freeing knowledge and innovative structures that uplift collective consciousness."
+        }
+      },
+      {
+        "name": "Pisces",
+        "symbol": "Fishes",
+        "element": "water",
+        "modality": "mutable",
+        "polarity": "feminine",
+        "sex_polarity": "feminine",
+        "classical_qualities": ["cold", "moist"],
+        "zodiac_band": "transpersonal",
+        "degree_span": "330-360",
+        "rulership": {
+          "exoteric": "Jupiter",
+          "modern": "Neptune",
+          "esoteric": "Pluto",
+          "hierarchical": "Pluto"
+        },
+        "bailey_rays": [2, 6],
+        "core_keywords": {
+          "raw_from_source": ["compassionate", "imaginative", "mystical", "escapist"],
+          "normalized_positive": ["compassion", "imagination", "spiritual_sensitivity", "empathy", "sacrifice"],
+          "normalized_shadow": ["escapism", "confusion", "boundary_diffusion"]
+        },
+        "behavioral_notes": [
+          "absorbs atmospheres and emotions easily",
+          "seeks fusion with ideals, people, or spiritual realities",
+          "may avoid harsh realities through fantasy or substance use"
+        ],
+        "robson_sex_outlook": "sympathetic, emotional, promiscuous; weakness-based vices; victim/martyr",
+        "sexual_delineation": {
+          "psychological": "Compassionate dissolution; Jupiter/Neptune orthodox glamour, Pluto esoteric redeemer",
+          "sexual_stability": "low boundaries",
+          "sexual_perversion_risk": ["promiscuity", "escapism"]
+        },
+        "trait_weights": {
+          "compassion": {"base": 1.0, "element_bonus": 0.22, "ray_resonance": 0.1, "total": 1.32},
+          "imagination": {"base": 1.0, "element_bonus": 0.2, "neptune_bonus": 0.1, "total": 1.3},
+          "escapism": {"base": 1.0, "element_bonus": 0.18, "shadow_modifier": -0.4, "total": 0.78}
+        },
+        "sign_strength": 1.29,
+        "delineation": {
+          "psychological": "Pisces experiences porous boundaries and deep feeling, often relating more to imaginal, symbolic, or spiritual realities than to purely concrete ones.",
+          "karmic": "Evolution asks for developing discernment and healthy boundaries so that compassion does not slide into martyrdom or addiction to escape.",
+          "esoteric": "At higher expression, Pisces channels universal love and redemptive energy, becoming an agent of healing and completion for collective cycles."
+        }
+      }
+    ],
+    "seventh_house_sexual_rulerships": {
+      "Sun_7th": "proud/ambitious partner; social advancement",
+      "Moon_7th": "moody/domesticated; multiple unions risk",
+      "Venus_7th": "affectionate/artistic; early death risk if afflicted",
+      "Mars_7th": "forceful/quarrelsome; violence/separation",
+      "Saturn_7th": "reserved/duty-bound; elderly partner",
+      "Uranus_7th": "eccentric/unreliable; sudden divorce",
+      "Neptune_7th": "glamorous/dissatisfying; perversion risk"
+    },
+    "synastry_sex_engine": {
+      "sexual_compatibility_formula": "sign_polarity_match × ruler_sex_harmony × seventh_house_sex × cross_sex_boost",
+      "polarity_rules": {
+        "masculine_feminine": "ideal (complementary polarity)",
+        "masculine_masculine": "clash (competitive, power struggles)",
+        "feminine_feminine": "ineffective (passive, low initiation)"
+      },
+      "perversion_indicators": {
+        "homosexuality": "Uranus/Neptune dominant + same-sex polarity intensification",
+        "sadism": "Mars/Uranus + weak Venus",
+        "masochism": "Neptune dominant + strong Venus",
+        "promiscuity": "Gemini/Sagittarius emphasis + Jupiter/Mercury aspects",
+        "obsession": "Scorpio/Pluto emphasis + hard aspects to personal planets"
+      },
+      "compatibility_boosters": {
+        "trine_aspects": 1.3,
+        "sextile_aspects": 1.2,
+        "conjunction": 1.4,
+        "opposition": 0.9,
+        "square_aspects": 0.7
+      },
+      "house_overlay_rules": {
+        "5th_house_overlay": "+0.2 romantic/creative sexual expression",
+        "8th_house_overlay": "+0.3 intense transformative bonding",
+        "7th_house_overlay": "+0.15 committed partnership focus",
+        "12th_house_overlay": "-0.1 hidden or sacrificial patterns"
+      }
+    }
+  }
+}

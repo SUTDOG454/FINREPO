@@ -1,0 +1,666 @@
+{
+  "unified_astrological_framework": {
+    "metadata": {
+      "title": "Unified Astrological Analysis Framework (UAAF)",
+      "version": "1.0",
+      "created": "2026-03-21",
+      "purpose": "Complete end-to-end system for chart extraction, delineation, weighting, synthesis, analysis, interpretation, and reporting",
+      "design_principles": [
+        "Progressive layering from objective to subjective",
+        "Multi-factor weighting with cross-validation",
+        "Explicit confidence scoring",
+        "Contradiction resolution protocols",
+        "Hierarchical synthesis from planets to patterns to narrative"
+      ]
+    },
+
+    "phase_1_extraction": {
+      "description": "Data collection, validation, and preliminary chart calculation",
+      
+      "input_requirements": {
+        "minimum_required": [
+          "birth_date: YYYY-MM-DD",
+          "birth_time: HH:MM (24-hour)",
+          "birth_location: city, country, timezone",
+          "coordinates: latitude, longitude"
+        ],
+        "optional_but_recommended": [
+          "data_quality_rating (AA, A, B, C, DD)",
+          "source_documentation",
+          "rectification_notes_if_applicable"
+        ],
+        "data_quality_ratings": {
+          "AA": {"weight_multiplier": 1.0, "description": "Birth certificate or official record"},
+          "A": {"weight_multiplier": 0.95, "description": "Family memory or diary"},
+          "B": {"weight_multiplier": 0.85, "description": "Biography or interview"},
+          "C": {"weight_multiplier": 0.70, "description": "Rectified or approximated"},
+          "DD": {"weight_multiplier": 0.50, "description": "Dirty data, requires validation"}
+        }
+      },
+
+      "calculation_pipeline": {
+        "step_1_chart_calculation": {
+          "ephemeris": "Swiss Ephemeris",
+          "precision": "0.01 degree for planets, 0.001 degree for angles",
+          "house_system": "Placidus (with cross-check to Whole Sign for validation)",
+          "output": {
+            "planets": ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto", "Chiron"],
+            "angles": ["Ascendant", "Midheaven", "Descendant", "Imum_Coeli"],
+            "points": ["North_Node", "South_Node", "Part_of_Fortune", "Vertex"],
+            "asteroids_optional": ["Ceres", "Pallas", "Juno", "Vesta", "Eros", "Psyche"]
+          }
+        },
+
+        "step_2_validation": {
+          "orb_calculations": "Verify all aspects within standard orbs",
+          "house_assignment": "Flag planets within 3° of cusp for cross-system verification",
+          "data_integrity_checks": [
+            "ASC + DSC = 180° ± 0.1°",
+            "MC + IC = 180° ± 0.1°",
+            "All planets within 0-360° range"
+          ]
+        }
+      }
+    },
+
+    "phase_2_delineation": {
+      "description": "Interpretation of individual components before weighting and synthesis",
+      
+      "planetary_delineation": {
+        "methodology": "Each planet interpreted in sign, house, aspect context",
+        "template": {
+          "planet": "string",
+          "sign": "string",
+          "house": "integer",
+          "aspects": [],
+          "essential_dignity": {
+            "ruler": "boolean",
+            "exaltation": "boolean",
+            "triplicity": "boolean",
+            "term": "boolean",
+            "face": "boolean",
+            "detriment": "boolean",
+            "fall": "boolean"
+          },
+          "accidental_dignity": {
+            "angular_house": "boolean",
+            "conjunct_angle": "boolean",
+            "direct_motion": "boolean",
+            "swift_motion": "boolean",
+            "oriental_occidental": "string",
+            "combust": "boolean",
+            "cazimi": "boolean",
+            "under_sun_beams": "boolean"
+          },
+          "interpretive_layers": [
+            "core_archetype",
+            "expression_style",
+            "challenge_pattern",
+            "gift_potential"
+          ]
+        },
+        "example_sun_in_aries_10th": {
+          "core_archetype": "The Pioneer Leader",
+          "expression_style": "Assertive, initiating, visible public persona",
+          "challenge_pattern": "Impulsiveness in career, ego-driven ambition",
+          "gift_potential": "Visionary leadership, courage to break new ground"
+        }
+      },
+
+      "sign_delineation": {
+        "elements": {
+          "fire": {"keywords": ["initiative", "inspiration", "enthusiasm", "action"], "weight": 1.0},
+          "earth": {"keywords": ["practicality", "stability", "materiality", "persistence"], "weight": 1.0},
+          "air": {"keywords": ["intellect", "communication", "social", "ideation"], "weight": 1.0},
+          "water": {"keywords": ["emotion", "intuition", "depth", "sensitivity"], "weight": 1.0}
+        },
+        "modalities": {
+          "cardinal": {"keywords": ["initiation", "leadership", "change", "action"], "weight": 1.0},
+          "fixed": {"keywords": ["stability", "persistence", "resistance", "focus"], "weight": 1.0},
+          "mutable": {"keywords": ["adaptability", "flexibility", "versatility", "transition"], "weight": 1.0}
+        },
+        "polarities": {
+          "masculine": {"keywords": ["active", "assertive", "external", "expressive"], "weight": 1.0},
+          "feminine": {"keywords": ["receptive", "internal", "nurturing", "intuitive"], "weight": 1.0}
+        }
+      },
+
+      "house_delineation": {
+        "angle_houses": {
+          "1st": "Self, identity, physical body, first impression",
+          "4th": "Home, roots, family, emotional foundation",
+          "7th": "Partnerships, marriage, open enemies, contracts",
+          "10th": "Career, reputation, public standing, authority"
+        },
+        "succeedent_houses": {
+          "2nd": "Values, resources, self-worth, finances",
+          "5th": "Creativity, children, romance, self-expression",
+          "8th": "Transformation, shared resources, intimacy, death/rebirth",
+          "11th": "Friendships, hopes, networks, social ideals"
+        },
+        "cadent_houses": {
+          "3rd": "Communication, siblings, learning, local travel",
+          "6th": "Health, daily work, service, routines",
+          "9th": "Higher learning, travel, philosophy, expansion",
+          "12th": "Subconscious, solitude, karma, hidden matters"
+        }
+      }
+    },
+
+    "phase_3_weighting_calculation": {
+      "description": "Quantitative assessment of planetary strength and influence",
+      
+      "weighting_formula": "Total Weight = Essential Dignity + Accidental Dignity + Aspect Weight + House Weight + Special Conditions",
+      
+      "essential_dignity_points": {
+        "domicile_ruler": 5,
+        "exaltation": 4,
+        "triplicity": 3,
+        "term": 2,
+        "face_decan": 1,
+        "detriment": -5,
+        "fall": -4,
+        "peregrine": 0
+      },
+
+      "accidental_dignity_points": {
+        "conjunct_ascendant": {"within_3deg": 8, "within_5deg": 6, "within_8deg": 4},
+        "conjunct_midheaven": {"within_3deg": 8, "within_5deg": 6, "within_8deg": 4},
+        "in_1st_10th_house": 5,
+        "in_4th_7th_house": 4,
+        "in_2nd_5th_11th": 3,
+        "in_9th_house": 2,
+        "in_3rd_house": 1,
+        "in_6th_8th_12th": 0,
+        "direct_motion": 4,
+        "swift_motion": 2,
+        "oriental": 2,
+        "occidental": 1,
+        "rising_before_sun": 2,
+        "setting_after_sun": 1,
+        "free_from_combustion": 5,
+        "cazimi": 8,
+        "under_sun_beams": -4,
+        "retrograde": -5,
+        "slow_motion": -2
+      },
+
+      "aspect_weighting": {
+        "conjunction": {"weight": 4, "nature": "variable"},
+        "opposition": {"weight": 3, "nature": "challenging"},
+        "square": {"weight": 3, "nature": "challenging"},
+        "trine": {"weight": 3, "nature": "harmonious"},
+        "sextile": {"weight": 2, "nature": "harmonious"},
+        "quincunx": {"weight": 1, "nature": "adjusting"},
+        "semisextile": {"weight": 1, "nature": "neutral"},
+        "semisquare": {"weight": 1, "nature": "challenging"},
+        "sesquiquadrate": {"weight": 1, "nature": "challenging"},
+        "quintile": {"weight": 1, "nature": "creative"},
+        "biquintile": {"weight": 1, "nature": "creative"}
+      },
+
+      "final_calculation": {
+        "formula": "Final Weight = (Essential + Accidental) × Aspect Modifier × House Modifier × Data Quality",
+        "strength_categories": {
+          "dominant": "> 25 points",
+          "strong": "15-25 points",
+          "moderate": "8-15 points",
+          "weak": "3-8 points",
+          "debilitated": "< 3 points"
+        }
+      }
+    },
+
+    "phase_4_synthesis": {
+      "description": "Integration of weighted components into coherent themes",
+      
+      "planetary_hierarchy": {
+        "determine_chart_ruler": {
+          "method": "Planet with highest total weight that rules Ascendant sign",
+          "tie_breaker": "Closest to angle, then most aspects, then essential dignity"
+        },
+        "final_dispositor_trees": {
+          "method": "Trace dispositorship chains to find planets that ultimately rule others",
+          "weighted_significance": "Final dispositor carries synthesized energy of all planets in its chain"
+        },
+        "stellium_identification": {
+          "definition": "3+ planets in same sign or house within 10°",
+          "weight_multiplier": 1.5,
+          "significance": "Concentrated energy in one area of life"
+        }
+      },
+
+      "elemental_modality_balance": {
+        "calculation": {
+          "fire_count": "Planets in fire signs × weight",
+          "earth_count": "Planets in earth signs × weight",
+          "air_count": "Planets in air signs × weight",
+          "water_count": "Planets in water signs × weight",
+          "cardinal_count": "Planets in cardinal signs × weight",
+          "fixed_count": "Planets in fixed signs × weight",
+          "mutable_count": "Planets in mutable signs × weight"
+        },
+        "interpretation_matrix": {
+          "dominant_element": "Primary mode of operating in the world",
+          "missing_element": "Area of challenge or projection",
+          "balanced_elemental": "Well-integrated, adaptable personality",
+          "dominant_modality": "Primary approach to life situations"
+        }
+      },
+
+      "aspect_pattern_recognition": {
+        "major_patterns": {
+          "grand_trine": {"planets": 3, "aspects": "trines", "weight": 2.0, "interpretation": "Natural talent, flow, ease"},
+          "t_square": {"planets": 3, "aspects": "squares and opposition", "weight": 2.5, "interpretation": "Core tension, growth driver"},
+          "grand_cross": {"planets": 4, "aspects": "squares and oppositions", "weight": 3.0, "interpretation": "Life-defining challenges, mastery"},
+          "stellium": {"planets": "3+", "weight": 1.5, "interpretation": "Focused intensity in one area"},
+          "kite": {"planets": 4, "aspects": "grand trine + sextile", "weight": 2.0, "interpretation": "Gifted with release mechanism"},
+          "yod": {"planets": 3, "aspects": "quincunx", "weight": 2.5, "interpretation": "Fated adjustment, spiritual pointer"},
+          "cradle": {"planets": 4, "aspects": "sextiles and trines", "weight": 1.8, "interpretation": "Supportive structure, ease"}
+        }
+      },
+
+      "theme_clustering": {
+        "methodology": "Group related factors into thematic clusters",
+        "cluster_templates": {
+          "career_public": {
+            "factors": ["10th_house", "MC", "Saturn", "Jupiter", "Capricorn", "Aries_10th", "Sun_10th"],
+            "weight": "sum of factor weights",
+            "interpretation": "Professional identity and public contribution"
+          },
+          "relationships_partnership": {
+            "factors": ["7th_house", "DSC", "Venus", "Mars", "Libra", "Taurus", "Moon_7th", "Juno"],
+            "weight": "sum of factor weights",
+            "interpretation": "Approach to committed partnership"
+          },
+          "inner_self": {
+            "factors": ["1st_house", "ASC", "Sun", "Moon", "chart_ruler", "Aries", "Leo"],
+            "weight": "sum of factor weights",
+            "interpretation": "Core identity and self-expression"
+          },
+          "finances_resources": {
+            "factors": ["2nd_house", "8th_house", "Taurus", "Scorpio", "Venus", "Pluto", "Jupiter_2nd"],
+            "weight": "sum of factor weights",
+            "interpretation": "Money, values, and resource management"
+          },
+          "spiritual_growth": {
+            "factors": ["9th_house", "12th_house", "Sagittarius", "Pisces", "Jupiter", "Neptune", "North_Node", "South_Node"],
+            "weight": "sum of factor weights",
+            "interpretation": "Evolutionary path and spiritual orientation"
+          }
+        }
+      }
+    },
+
+    "phase_5_analysis": {
+      "description": "Deep analytical examination of synthesized patterns",
+      
+      "contradiction_resolution": {
+        "protocol": {
+          "step_1_identify": "Flag apparent contradictions between factors",
+          "step_2_compare_weights": "Higher weight factors take precedence",
+          "step_3_contextualize": "Consider house placement as context for contradictions",
+          "step_4_synthesize": "Describe as dynamic tension rather than contradiction",
+          "step_5_example": "Venus in Scorpio (intense, secretive) trine Mars in Cancer (protective, emotional) = deep loyalty expressed through protective action"
+        },
+        "common_contradictions": {
+          "air_venus_earth_mars": "Intellectual love with practical action",
+          "fire_sun_water_moon": "Outward confidence with inner sensitivity",
+          "cardinal_asc_fixed_sun": "Initiating persona with steadfast core"
+        }
+      },
+
+      "strength_weakness_matrix": {
+        "format": [
+          {
+            "category": "string",
+            "strengths": ["list of weighted factors producing ease"],
+            "challenges": ["list of weighted factors producing tension"],
+            "opportunities": ["unexpressed potential with moderate weight"],
+            "threats": ["debilitated factors requiring conscious attention"],
+            "confidence_score": "1-10 based on factor weights and consistency"
+          }
+        ],
+        "example": {
+          "category": "Communication",
+          "strengths": ["Mercury in Gemini (domicile, weight 12)", "3rd house stellium", "Air trine"],
+          "challenges": ["Saturn square Mercury (weight 8)", "12th house Moon affecting expression"],
+          "opportunities": ["Jupiter sextile Mercury in 2025 transit"],
+          "threats": ["Mercury retrograde periods affecting clarity"],
+          "confidence_score": 8.5
+        }
+      },
+
+      "evolutionary_analysis": {
+        "nodal_axis": {
+          "south_node": "Past life patterns, innate gifts, comfort zone, karma to release",
+          "north_node": "Soul's growth direction, unfamiliar territory, destiny to embrace",
+          "interpretation_weight": 8,
+          "house_sign_analysis": "Where and how the evolutionary journey unfolds"
+        },
+        "saturn_placement": {
+          "significance": "Area of life requiring mastery, discipline, and maturation",
+          "timeline": "First Saturn return (~29) tests foundations; second (~58) consolidates wisdom",
+          "interpretation_weight": 7
+        },
+        "chiron_placement": {
+          "significance": "Wounding that becomes wisdom; healing gift to self and others",
+          "interpretation_weight": 6
+        },
+        "outer_planets": {
+          "uranus": "Awakening, rebellion, uniqueness - emerges fully after 21",
+          "neptune": "Spiritual longing, illusion, transcendence - integration in 30s-40s",
+          "pluto": "Transformation, power, regeneration - conscious work in 40s-50s",
+          "interpretation_weight": 5
+        }
+      }
+    },
+
+    "phase_6_interpretation": {
+      "description": "Narrative construction from analytical findings",
+      
+      "interpretation_layers": {
+        "layer_1_foundation": {
+          "focus": "Core identity and basic nature",
+          "components": ["Ascendant", "Sun", "Moon", "Chart Ruler"],
+          "tone": "Essential, immutable, foundational",
+          "output_format": "You are fundamentally [integration of ASC, Sun, Moon] with a core drive toward [chart ruler expression]"
+        },
+        
+        "layer_2_structure": {
+          "focus": "Life architecture and organizing principles",
+          "components": ["Midheaven", "Saturn", "Jupiter", "House emphasis"],
+          "tone": "Structural, developmental, vocational",
+          "output_format": "Your life is structured around [MC expression], with growth through [Jupiter] and mastery through [Saturn]"
+        },
+        
+        "layer_3_expression": {
+          "focus": "How energy manifests in daily life",
+          "components": ["Mercury", "Venus", "Mars", "personal planets in houses"],
+          "tone": "Practical, behavioral, relational",
+          "output_format": "You express yourself through [Mercury] in communication, [Venus] in relationships, and [Mars] in action"
+        },
+        
+        "layer_4_challenges": {
+          "focus": "Growth edges and karmic lessons",
+          "components": ["South Node", "Saturn aspects", "debilitated planets", "T-squares", "12th house"],
+          "tone": "Transformative, confronting, healing",
+          "output_format": "Your growth path involves [north node], with particular challenges in [Saturn area] and healing through [Chiron]"
+        },
+        
+        "layer_5_potential": {
+          "focus": "Unexpressed gifts and future development",
+          "components": ["North Node", "Jupiter", "outer planets", "unaspected planets", "elevated planets"],
+          "tone": "Aspirational, developmental, evolutionary",
+          "output_format": "Your highest potential unfolds through [north node path], supported by [Jupiter expansion] and [outer planet awakening]"
+        }
+      },
+
+      "tone_modulation": {
+        "strength_thresholds": {
+          "very_strong": "weight > 20",
+          "strong": "weight 12-20",
+          "moderate": "weight 6-12",
+          "subtle": "weight < 6"
+        },
+        "language_adjustments": {
+          "strong": "Definitive, assertive language ('you are', 'this defines')",
+          "moderate": "Indicative language ('tends toward', 'often shows')",
+          "subtle": "Suggestive language ('may express', 'can manifest', 'potential for')"
+        }
+      },
+
+      "narrative_construction": {
+        "opening_statement": "Synthesize ASC, Sun, Moon, Chart Ruler into core identity paragraph",
+        "structural_section": "Career, relationships, resources as integrated systems",
+        "dynamic_section": "How the person moves through life (Mars, Mercury, Venus)",
+        "challenge_section": "Growth edges with constructive framing",
+        "potential_section": "Unfolding path and highest expression",
+        "closing_statement": "Summary of key themes and invitation to deeper exploration"
+      }
+    },
+
+    "phase_7_reporting": {
+      "description": "Structured output formats for different audiences and purposes",
+      
+      "report_formats": {
+        "comprehensive": {
+          "audience": "Astrology professional, client with deep interest",
+          "length": "15-30 pages",
+          "sections": [
+            "Executive Summary (2-3 pages)",
+            "Core Identity Analysis",
+            "Life Structure & Purpose",
+            "Relationship Dynamics",
+            "Career & Public Life",
+            "Financial & Resource Patterns",
+            "Spiritual & Evolutionary Path",
+            "Health & Vitality Indicators",
+            "Timing & Developmental Phases",
+            "Summary & Recommendations"
+          ],
+          "includes": ["All charts", "Weighting tables", "Aspect grids", "Pattern diagrams"]
+        },
+        
+        "standard": {
+          "audience": "General client, moderate astrology knowledge",
+          "length": "8-12 pages",
+          "sections": [
+            "Overview (1 page)",
+            "Your Core Self",
+            "How You Love & Relate",
+            "Your Career Path",
+            "Growth & Challenges",
+            "Your Spiritual Direction",
+            "Key Themes"
+          ],
+          "includes": ["Natal chart image", "Key placements summary", "Aspect highlights"]
+        },
+        
+        "executive": {
+          "audience": "Busy client, first-time reading",
+          "length": "3-5 pages",
+          "sections": [
+            "At a Glance (key placements)",
+            "Your Greatest Strengths",
+            "Your Key Challenges",
+            "What You're Here to Learn",
+            "3-Month Focus"
+          ],
+          "includes": ["Placement summary table", "Top 5 strengths", "Top 5 growth areas"]
+        },
+        
+        "relationship": {
+          "audience": "Couples or relationship analysis",
+          "length": "10-20 pages",
+          "sections": [
+            "Individual Summaries",
+            "Synastry Dynamics",
+            "Composite/Davison Chart",
+            "Relationship Themes",
+            "Growth Areas Together",
+            "Timing for Relationship"
+          ],
+          "includes": ["Biwheel chart", "Composite chart", "Aspect comparison tables"]
+        },
+        
+        "timing": {
+          "audience": "Forecast-focused",
+          "length": "5-10 pages",
+          "sections": [
+            "Current Transits Overview",
+            "Major Upcoming Transits (6-12 months)",
+            "Progressions & Directions",
+            "Return Charts (Solar, Saturn, etc.)",
+            "Opportunity Windows",
+            "Challenge Periods"
+          ],
+          "includes": ["Transit calendar", "Aspect timelines", "Return charts"]
+        }
+      },
+
+      "visualization_components": {
+        "chart_images": [
+          "Natal wheel (standard)",
+          "Biwheel for synastry",
+          "Composite/Davison wheel",
+          "Transit overlay"
+        ],
+        "data_tables": [
+          "Planet placement table with dignities",
+          "Aspect grid with orb and nature",
+          "House cusp table",
+          "Weighting summary table"
+        ],
+        "infographics": [
+          "Elemental balance chart",
+          "Modality distribution",
+          "House emphasis visualization",
+          "Aspect pattern diagram"
+        ]
+      },
+
+      "confidence_indicators": {
+        "method": "Each interpretation includes confidence score based on factor weight and consistency",
+        "scale": {
+          "9-10": "Very high confidence - multiple weighted factors aligned",
+          "7-8": "High confidence - strong factors with some nuance",
+          "5-6": "Moderate confidence - clear pattern but variable expression",
+          "3-4": "Low confidence - limited evidence or contradictory factors",
+          "1-2": "Speculative - minimal evidence"
+        },
+        "display": "Visual indicator (color coding, icons) and textual note in interpretation"
+      }
+    },
+
+    "phase_8_quality_assurance": {
+      "description": "Validation and refinement of the analysis",
+      
+      "cross_validation_methods": [
+        {
+          "method": "Multi-system cross-check",
+          "description": "Compare Placidus house interpretations with Whole Sign to identify house cusp sensitivities"
+        },
+        {
+          "method": "Aspect redundancy check",
+          "description": "Confirm that major interpretations are supported by at least 2-3 independent factors"
+        },
+        {
+          "method": "Elemental consistency",
+          "description": "Verify that interpretations align with elemental balance findings"
+        },
+        {
+          "method": "Evolutionary coherence",
+          "description": "Ensure north node and Saturn interpretations align with other factors"
+        }
+      ],
+
+      "error_prevention": {
+        "common_pitfalls": [
+          {
+            "pitfall": "Over-emphasis on single aspect",
+            "solution": "Require minimum 2 weighted factors before highlighting"
+          },
+          {
+            "pitfall": "Ignoring house rulers",
+            "solution": "Always consider ruler of house containing planets"
+          },
+          {
+            "pitfall": "Separating Sun, Moon, ASC",
+            "solution": "Always synthesize these three before individual interpretation"
+          },
+          {
+            "pitfall": "Fatalistic language",
+            "solution": "Use possibility-oriented language; avoid 'never' and 'always'"
+          }
+        ]
+      },
+
+      "revision_process": {
+        "initial_analysis": "Generate all interpretations with weights and confidence scores",
+        "cross_validation": "Apply multi-system checks, note discrepancies",
+        "weighted_synthesis": "Integrate with priority to higher-weight factors",
+        "narrative_refinement": "Adjust language for tone, clarity, and coherence",
+        "final_review": "Check for contradictions, missing factors, over-emphasis"
+      }
+    },
+
+    "execution_workflow": {
+      "summary": "Complete processing pipeline from raw data to final report",
+      
+      "workflow_steps": [
+        {
+          "step": 1,
+          "name": "Extraction",
+          "action": "Validate input data, calculate chart, verify angles and aspects",
+          "output": "Validated chart data with all placements and aspects"
+        },
+        {
+          "step": 2,
+          "name": "Weighting",
+          "action": "Calculate essential, accidental, aspect, and house weights for all planets",
+          "output": "Weighted planet table with strength categories"
+        },
+        {
+          "step": 3,
+          "name": "Pattern Recognition",
+          "action": "Identify stelliums, aspect patterns, dispositor chains, elemental balance",
+          "output": "Pattern inventory with weights and significance scores"
+        },
+        {
+          "step": 4,
+          "name": "Theme Clustering",
+          "action": "Group related weighted factors into life area themes",
+          "output": "Theme clusters with aggregate weights and coherence scores"
+        },
+        {
+          "step": 5,
+          "name": "Analysis",
+          "action": "Apply contradiction resolution, strength/weakness matrix, evolutionary analysis",
+          "output": "Analytical findings organized by life area"
+        },
+        {
+          "step": 6,
+          "name": "Interpretation",
+          "action": "Construct narrative across 5 layers with modulated tone",
+          "output": "Draft interpretation text with confidence indicators"
+        },
+        {
+          "step": 7,
+          "name": "Reporting",
+          "action": "Format for target audience, add visuals and tables",
+          "output": "Final report in selected format"
+        },
+        {
+          "step": 8,
+          "name": "Quality Assurance",
+          "action": "Cross-validate, check for contradictions, refine language",
+          "output": "Validated, refined final output"
+        }
+      ],
+      
+      "time_estimates": {
+        "automated_system": "30-60 seconds for complete processing",
+        "manual_professional": "2-4 hours for comprehensive analysis",
+        "assisted_semi_automated": "20-30 minutes with system output and professional refinement"
+      }
+    },
+
+    "integration_notes": {
+      "this_framework_serves_as": "Complete end-to-end system for astrological analysis",
+      "can_be_implemented_as": [
+        "Software application with automated calculation and reporting",
+        "Professional astrologer's workflow template",
+        "Training curriculum for astrological synthesis",
+        "API specification for astrological services"
+      ],
+      "extends_beyond_previous_compendia_by": [
+        "Adding quantitative weighting methodology",
+        "Providing explicit contradiction resolution protocols",
+        "Structuring multi-layer narrative construction",
+        "Including quality assurance and validation steps",
+        "Defining multiple output formats for different audiences"
+      ]
+    }
+  }
+}

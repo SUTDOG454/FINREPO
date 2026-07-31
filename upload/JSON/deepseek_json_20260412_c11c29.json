@@ -1,0 +1,159 @@
+{
+  "microastrology_2n_harmonics": {
+    "version": "Extracted from Cemal Cicek, 'Micro Astrology : 2ⁿ Harmonics' (undated)",
+    "core_principles": {
+      "description": "A precise method using only harmonics that are powers of two (1,2,4,8,16,32,64,… up to 2ⁿ, with no upper limit). It links the Sun positions of related entities (family members, events, countries, etc.) with zero‑second orb, sidereal zodiac, and only midpoints (no classical aspects). Used for birth time rectification, verifying family relationships, timing events, and mundane astrology.",
+      "key_rules": [
+        "Only harmonics that divide the zodiac into 2ⁿ must be used (1,2,4,8,16,32,64,128,256,512,1024,2048,4096,8192,16384,32768,65536,131072,262144, etc.)",
+        "Orb is exactly zero seconds – the difference must be an exact sum of the base harmonic increments (see table below).",
+        "Sidereal zodiac must be used (author uses ayanamsa 23°45′56″ for year 2000, precession 50.2388475″ per year).",
+        "Only midpoints and planetary pictures are used; classical aspects (conjunction, trine, square, etc.) are ignored.",
+        "All relevant progressions (secondary, converse, tertiary, minor, solar, lunar, synodic lunation, planet returns) must show the same event midpoints activated in the same harmonic way.",
+        "The Sun position is the primary reference point for comparisons between charts (birth, death, family members, events)."
+      ],
+      "theoretical_basis": "All harmonics are equal; the 2ⁿ series is especially suited for micro‑timing because each step halves the orb. The Sun of a person at birth must be in exact harmonic (2ⁿ) with the Sun at death, with family members’ Suns, with the Sun of a country’s founding, and with the Sun of any important event (including the start and end of the same event)."
+    },
+    "harmonic_increment_table": {
+      "description": "Base increments that can be added or subtracted to achieve exact harmonic congruence. All values are in degrees and minutes (or decimal degrees).",
+      "increments": [
+        { "arc": "0°00′05″", "decimal": 0.0014, "harmonic_step": "2⁻¹⁶?" },
+        { "arc": "0°00′10″", "decimal": 0.0028 },
+        { "arc": "0°00′20″", "decimal": 0.0056 },
+        { "arc": "0°00′40″", "decimal": 0.0111 },
+        { "arc": "0°01′19″", "decimal": 0.0219 },
+        { "arc": "0°02′38″", "decimal": 0.0439 },
+        { "arc": "0°05′16″", "decimal": 0.0878 },
+        { "arc": "0°10′32″", "decimal": 0.1756 },
+        { "arc": "0°21′05″", "decimal": 0.3514 },
+        { "arc": "0°42′11″", "decimal": 0.7031 },
+        { "arc": "1°24′22″", "decimal": 1.4063 },
+        { "arc": "2°48′45″", "decimal": 2.8125 },
+        { "arc": "5°37′30″", "decimal": 5.6250 },
+        { "arc": "11°15′00″", "decimal": 11.2500 },
+        { "arc": "16°52′30″", "decimal": 16.8750 },
+        { "arc": "22°30′00″", "decimal": 22.5000 },
+        { "arc": "28°07′30″", "decimal": 28.1250 },
+        { "arc": "33°45′00″", "decimal": 33.7500 },
+        { "arc": "39°22′30″", "decimal": 39.3750 },
+        { "arc": "45°00′00″", "decimal": 45.0000 },
+        { "arc": "56°15′00″", "decimal": 56.2500 },
+        { "arc": "67°30′00″", "decimal": 67.5000 },
+        { "arc": "78°45′00″", "decimal": 78.7500 },
+        { "arc": "90°00′00″", "decimal": 90.0000 }
+      ],
+      "derivation": "All increments are derived from 360° / 2ⁿ. For example, 2⁴ = 16 → 360/16 = 22.5°; 2⁵ = 32 → 360/32 = 11.25°; etc. The table shows common sums that appear in actual harmonic differences."
+    },
+    "birth_time_rectification_protocol": {
+      "description": "The exact birth time is found when the Sun’s position (or other key points) is in exact 2ⁿ harmonic with the Sun of a precisely timed event (death, marriage, child’s birth, etc.) and when multiple progressions confirm the same harmonic activations.",
+      "steps": [
+        "Obtain an approximate birth time from a reliable source (birth certificate, memory).",
+        "For a known event with precise time (e.g., death recorded to the minute), compute the Sun difference between the candidate birth Sun and the event Sun.",
+        "Check if the difference can be expressed as an exact sum of the base increments (see table). If not, adjust birth time by small increments (seconds) until it matches.",
+        "Repeat for several independent events (marriage, children’s births, spouse’s death, etc.).",
+        "Verify that the same harmonic relationships also appear in secondary, converse, tertiary, minor, solar, lunar, and planet‑return progressions for each event.",
+        "Also verify that the corrected birth Sun is in exact harmonic with the Suns of close family members (parents, children, spouse) using the same 2ⁿ increments.",
+        "The corrected birth time is the one that satisfies all checks within zero‑second orb."
+      ],
+      "example_templates": {
+        "princess_diana": {
+          "candidate_times": ["1 July 1961 19:45", "1 July 1961 14:00"],
+          "tested_against": [
+            "death Sun (31 Aug 1997 01:50)",
+            "sons’ Suns (William, Harry)",
+            "husband Charles’ Sun",
+            "Dodi Fayed’s Sun",
+            "marriage Sun (12:41 Cancer)"
+          ],
+          "winner": "14:00 (closer to exact harmonic across all comparisons)",
+          "proof": "Progressions for death showed exact harmonic activations of AC, MC, and key midpoints only with the 14:00 birth time."
+        },
+        "hillary_clinton": {
+          "candidate_times": ["26 Oct 1947 08:00", "26 Oct 1947 20:00"],
+          "tested_against": [
+            "marriage Sun (11 Oct 1975)",
+            "daughter Chelsea’s Sun",
+            "father’s death Sun"
+          ],
+          "winner": "20:00 (secondary and secondary converse Jupiter matched natal Jupiter exactly)",
+          "proof": "Harmonic increments for the 20:00 time were within seconds; the 08:00 time had larger errors."
+        }
+      }
+    },
+    "family_linkage_rules": {
+      "description": "Family members’ Sun positions (and sometimes Moon, Venus for mother/sister, Mars for brother, Mercury for birth, etc.) must be in exact 2ⁿ harmonic with each other and with the family’s ‘root’ chart (often the parents’ marriage or the eldest child’s birth).",
+      "key_midpoint_formulas": {
+        "birth": "Mercury/Node, Mercury/Sun, Jupiter/Moon, MC/Moon, Mars/Moon, Jupiter/Mars, Jupiter/Sun; for a girl additionally Sun/Venus, Node/Venus; for a boy additionally Sun/Mars, Node/Mars.",
+        "marriage": "Venus/Node (or 7th house lord), AC lord / DC lord, Sun/Venus, Node/Jupiter (or 7th lord), Node/Sun, Node/Venus. In divorce: Saturn‑Uranus‑Neptune connections appear.",
+        "siblings": "Mercury/Node, Mercury/Sun, Node/Mars‑Sun (brothers), Node (or Jupiter or Sun)/Venus (sisters), Jupiter/Mars‑Sun, Jupiter/Venus.",
+        "death": "Node/Saturn (‑Mars‑Uranus‑Pluto), Node/Sun (‑Moon‑AC‑MC), MC/Saturn, MC/Mars, MC/Uranus (death of parents), Saturn (‑Uranus‑Mars‑Pluto)/Node, 2nd/7th/8th/12th house lord / Sun (‑Saturn‑Mars‑Node‑AC lord)."
+      },
+      "example_templates": {
+        "princess_diana_and_sons": "Diana’s Sun (14:00) differed from William’s Sun by 9°37′12″, which equals 9°37′27″ (9°50′37″ – 10′32″ – 2′38″) – exact harmonic. From Harry’s Sun: 16°48′32″, equals 16°48′33″ (16°52′30″ – 2′38″ – 1′19″).",
+        "clinton_family": "Hillary’s Sun (20:00) differed from Chelsea’s Sun by 35°31′15″, equals 35°30′27″ (33°45′ + 1°24′22″ + 21′05″); from marriage Sun: 15°31′07″, equals 15°30′45″ (11°15′ + 2°48′45″ + 1°24′22″ + 2′38″)."
+      }
+    },
+    "event_timing_rules": {
+      "description": "The Sun at the beginning of an event must be in exact 2ⁿ harmonic with the Sun at the end of the same event. Also, the Sun of an important event must be in exact harmonic with the Sun of the person’s birth (or a country’s founding).",
+      "examples": [
+        {
+          "event": "Space Shuttle Challenger disaster",
+          "start": "16:38:00 UTC (takeoff clearance)",
+          "end": "16:39:13 (disintegration)",
+          "duration": "73 seconds",
+          "harmonic_relation": "73 seconds is a 2ⁿ harmonic of a minute? The author shows that the times are exactly harmonic in H‑1048576 (2²⁰)."
+        },
+        {
+          "event": "Hiroshima bombing",
+          "start": "6 Aug 1945 08:15",
+          "end": "same moment (single event)",
+          "relation_to_ingress": "Transit Sun = transit Pluto = transit Moon = transit Node = Ingress Sun = Ingress AC = Ingress Venus (12th lord). Mercury (AC & MC lord of ingress) was stationary retrograde, exactly at AC/AC lord midpoint in H‑16."
+        }
+      ]
+    },
+    "mundane_astrology_rules": {
+      "description": "Countries have a ‘natal’ chart (e.g., independence proclamation). Important national events must show 2ⁿ harmonic Sun links with that chart. Also, the Suns of successive presidents/leaders must be in exact harmonic with each other and with the country’s Sun.",
+      "examples": [
+        {
+          "country": "Germany (proclamation 1871)",
+          "event": "Berlin Wall opened 9 Nov 1989",
+          "relation": "Secondary and secondary converse progressions of Germany’s chart showed exact harmonic activations."
+        },
+        {
+          "country": "Israel (declared 14 May 1948, rectified to 16:31:16)",
+          "event": "Munich massacre 5‑6 Sep 1972",
+          "relation": "Secondary and secondary converse of Israel’s chart showed AC, MC, VE, MA, etc., in exact harmonic."
+        }
+      ]
+    },
+    "harmonic_year_day_minute_theorem": {
+      "description": "Important events in a person’s life occur at time intervals (years, days, minutes) that are sums of the base harmonic increments (from the table).",
+      "harmonic_increments_for_time": [
+        "2.8 years/days/minutes",
+        "5.6",
+        "11.25",
+        "16.85",
+        "22.5",
+        "33.75",
+        "45",
+        "56.25",
+        "67.5",
+        "78.75",
+        "90"
+      ],
+      "example": "John F. Kennedy’s death (22 Nov 1963) – difference from birth (29 May 1917) = 177 days = 135 + 33.75 + 5.6 + 2.8 (all harmonic increments)."
+    },
+    "comparison_with_addey_harmonics": {
+      "similarities": "Both recognise that harmonics reveal hidden connections. Addey used all integer harmonics (1‑32 and beyond) with orbs of 1‑2°. Addey’s septile (51.428°) is not a 2ⁿ harmonic, so it is not part of Micro Astrology.",
+      "differences": [
+        "Micro Astrology uses only powers of two (2ⁿ), no other harmonics.",
+        "Zero‑second orb – no tolerance allowed; the difference must be an exact sum of the base increments.",
+        "Sidereal zodiac exclusively (Addey worked with tropical).",
+        "Only midpoints and ‘planetary pictures’ – no traditional aspects.",
+        "Primary application is birth time rectification and family linkage, not psychological interpretation."
+      ]
+    },
+    "software_requirements": {
+      "note": "The author used Zet 9 Geo with Swiss Ephemeris version 2.01 because other software could not handle the very high harmonics (e.g., H‑262144) with zero‑second orb. Modern software may now support such precision."
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "schema_version": "6.0",
+    "created": "2026-05-02",
+    "title": "Unified Astrological Master Framework – Complete Moirai Integration",
+    "description": "Full integration of Magi Astrology, Addey harmonics, Uranian TNPs, Siddhantika, Micro Astrology (2ⁿ), soul purpose harmonics, Chiron in Aries, spherical geometry, advanced harmonics, Jimmy's harmonic triangles, Skyline predictive techniques, and the complete Moirai (Clotho, Lachesis, Atropos) with synastry, composite, and ritual frameworks.",
+    "sources": {
+      "SRC_DASHA": { "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/dasha-systems-141", "title": "Dasha Systems" },
+      "SRC_PRED": { "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/predictive-techniques-150", "title": "Predictive Techniques" },
+      "SRC_TERT": { "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/tertiary-progressions-96", "title": "Tertiary Progressions" },
+      "SRC_LR": { "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/lunar-returns-69", "title": "Lunar Returns" },
+      "SRC_SR": { "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/solar-return-charts-what-they-mean-for-your-year-123", "title": "Solar Return Charts" },
+      "SRC_SEC": { "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/secondary-progressions-deep-dive-168", "title": "Secondary Progressions Deep Dive" },
+      "SRC_SARC": { "url": "https://www.skylinereadings.com/blog/advanced-astrology-8/solar-arc-directions-42", "title": "Solar Arc Directions" },
+      "SRC_ADDEY": { "title": "Harmonics in Astrology", "author": "John Addey", "year": 1976 },
+      "SRC_DRAC": { "title": "Draconic Astrology — established convention" },
+      "SRC_ANT": { "title": "Antiscia — Hellenistic and Renaissance convention" },
+      "SRC_VERTEX": { "url": "https://www.tumblr.com/curiosityhasitsperks/814115856800972800/", "title": "Vertex in Synastry" },
+      "SRC_LOT_FORTUNE": { "url": "https://www.tumblr.com/astrology-by-sita/812032647152975872/", "title": "Lot of Fortune in the Houses" },
+      "SRC_VENUS_HOUSES": { "url": "https://www.tumblr.com/itsaastrologyworld/813078691841294336/", "title": "Venus House Placements" },
+      "SRC_MOIRAI": { "note": "Asteroids 97 Clotho, 120 Lachesis, 273 Atropos. Mythological and astrological synthesis." }
+    }
+  },
+  "points": [
+    { "id": "cupido", "label": "Cupido", "system": "Uranian", "keywords": ["marriage", "family", "groups", "art"], "orbital_data": { "period_years": 262.5 } },
+    { "id": "hades", "label": "Hades", "system": "Uranian", "keywords": ["decay", "poverty", "secrets", "past lives"] },
+    { "id": "zeus", "label": "Zeus", "system": "Uranian", "keywords": ["directed energy", "leadership", "military"] },
+    { "id": "kronos", "label": "Kronos", "system": "Uranian", "keywords": ["authority", "superiority", "government"] },
+    { "id": "apollon", "label": "Apollon", "system": "Uranian", "keywords": ["expansion", "multiplicity", "science"] },
+    { "id": "admetos", "label": "Admetos", "system": "Uranian", "keywords": ["blockage", "focus", "depth"] },
+    { "id": "vulcanus", "label": "Vulcanus", "system": "Uranian", "keywords": ["power", "force", "explosive"] },
+    { "id": "poseidon", "label": "Poseidon", "system": "Uranian", "keywords": ["illumination", "enlightenment", "truth"] },
+    { "id": "aries_point", "label": "Aries Point", "system": "Uranian", "keywords": ["public", "world stage"] },
+    { "id": "transpluto", "label": "Transpluto", "system": "Hypothetical", "keywords": ["perfectionism", "self-sufficiency"] },
+    {
+      "number": 97,
+      "name": "Clotho",
+      "category": "Fate/Karma",
+      "keywords": ["spinner", "beginning", "initiation", "new threads", "soul contract initiation"],
+      "mythology": { "summary": "Spins the thread of life. Represents the moment of origin, the beginning of a cycle." },
+      "astrological_meaning": { "core": "Marks where something begins. Point of initiation, fated new cycle." },
+      "interpretation_by_house": { "1st": "Identity birth", "7th": "New relationships", "10th": "New career" },
+      "timing_logic": { "transits": "Triggers beginnings", "eclipses": "Fated beginnings within 5°" }
+    },
+    {
+      "number": 120,
+      "name": "Lachesis",
+      "category": "Fate/Karma",
+      "keywords": ["measurer", "duration", "timing", "assessment", "karmic audit"],
+      "mythology": { "summary": "Measures the thread of life. Determines duration and timing." },
+      "astrological_meaning": { "core": "Marks where duration is determined. Timing, milestones, karmic evaluation." },
+      "interpretation_by_house": { "1st": "Identity timing", "7th": "Relationship duration", "10th": "Career milestones" },
+      "timing_logic": { "transits": "Triggers assessments", "eclipses": "Fated milestones within 5°" }
+    },
+    {
+      "number": 273,
+      "name": "Atropos",
+      "category": "Fate/Karma",
+      "keywords": ["cutter", "inevitable end", "closure", "death", "cycle completion"],
+      "mythology": { "summary": "Cuts the thread of life. Moment of unavoidable ending." },
+      "astrological_meaning": { "core": "Marks where something must end. Finality, termination, release." },
+      "interpretation_by_house": { "1st": "Identity death", "7th": "Relationship endings", "10th": "Career closure" },
+      "timing_logic": { "transits": "Triggers endings", "eclipses": "Fated endings within 5°" }
+    }
+  ],
+  "chart_types": {
+    "natal": { "planets_in_signs_houses_aspects": { "jenny_universalized_template": "Sun 5° Aries, Moon 27° Taurus, etc." }, "aspects": { "aspect_pattern_synthesis": { "grand_trine": "talent loop", "t_square": "tension engine" } }, "zodiac_decans": { "libra_decan_1": { "title": "Sep 23–30", "ruling_planets": ["Moon","Venus"] } } },
+    "synastry": { "aspects": { "general_rules": "house overlays, Aries/Pisces love matches", "lilith_archetype_synastry": "obsession/rage" } },
+    "transits_and_progressions": { "aspects": { "venus_pisces_transit_2025": "exalted Venus themes" } },
+    "harmonic_charts": { "calculation": "H_position = (Natal_longitude × H) mod 360", "harmonic_series": { "H5": "quintiles creative talent", "H7": "septiles fate/karma", "H9": "noviles spiritual completion" } },
+    "draconic_chart": { "calculation": "Draconic = (Natal − True_Node + 360) mod 360", "core_principles": ["soul blueprint", "past-life purpose"] },
+    "antiscia_chart": { "antiscia_formula": "Antiscia = (180 − longitude) mod 360", "interpretation_principles": ["hidden conjunctions"] }
+  },
+  "harmonic_aspects": {
+    "5th_harmonic_series": { "aspects": [{ "id": "quintile", "angle": 72, "keywords": ["creative spark"] }] },
+    "7th_harmonic_series": { "aspects": [{ "id": "septile", "angle": 51.428571, "keywords": ["fated attraction"] }] },
+    "9th_harmonic_series": { "aspects": [{ "id": "novile", "angle": 40, "keywords": ["seed planting"] }, { "id": "quadnovile", "angle": 160, "keywords": ["karmic resolution"] }] }
+  },
+  "microastrology_2n_harmonics": { "core_principles": ["Only 2ⁿ harmonics", "zero orb", "sidereal zodiac"], "harmonic_increment_table": [{ "arc": "0°01′19″", "decimal": 0.0219 }] },
+  "harmonic_soul_purpose": { "prime_harmonic_meanings": { "1": "Oneness", "2": "Twoness", "5": "Fiveness – creativity", "7": "Sevenness – fate", "9": "Nine – completion" } },
+  "chiron_in_aries_healing": { "core_wound": "feeling that natural assertiveness is unacceptable", "healing_gift": "reclaiming authentic self‑expression" },
+  "spherical_geometry": { "spherical_distance": "d_S(P,Q) = arccos(P·Q)", "cosine_law_sides": "cos(c) = cos(a)cos(b) + sin(a)sin(b)cos(C)" },
+  "advanced_techniques": { "harmonic_analysis": { "title": "Harmonics – 'Aspects on Steroids'", "common_harmonics": { "H5": "creativity", "H7": "fate", "H9": "spiritual mission" } } },
+  "jimmy_natal_harmonics": { "sun_centric_triangles": [{ "planets": ["Sun","Mars","Moon"], "harmonic": 130, "factors": "13×5×2" }] },
+  "global_foundation": { "core_principle": "The natal chart is the fixed seed; predictive techniques map its unfolding.", "testimony_principle": { "minimum_testimonies_for_confidence": 3 } },
+  "techniques": {
+    "transits": { "planet_duration_tiers": { "outer_planets": { "planets": ["Saturn","Uranus","Neptune","Pluto"] } } },
+    "secondary_progressions": { "planet_movement_rates": { "progressed_moon": { "rate": "~1° per month" } }, "orbs": "1°00′ maximum" },
+    "tertiary_progressions": { "core_principle_verbatim": "one lunar month after birth equals one year of life" },
+    "solar_arc_directions": { "calculation": { "formula": "solar arc = progressed Sun − natal Sun" }, "orbs": { "standard": "1° orb = ~1 year window" } },
+    "solar_return": { "key_elements": ["Ascendant", "Sun placement", "Moon position"] },
+    "lunar_return": { "what_it_reveals": ["Emotional themes", "Relationship dynamics"] },
+    "eclipses": { "orb_verbatim": "within one degree of a natal planet or angle" },
+    "profections": { "house_of_year_by_age": { "1st_house": [0,12,24,36,48,60,72] } },
+    "vimshottari_dasha": { "mahadasha_periods": { "sun": 6, "moon": 10, "mars": 7, "rahu": 18 } },
+    "vertex_in_synastry": { "strength_metrics": { "base_score": 10 }, "sign_modality_delineation": { "water": { "modifier": "+1.4" } } },
+    "lot_of_fortune": { "calculation": { "day_chart": "Asc + Moon − Sun" }, "derived_system": "11th derived = Place of Acquisition" },
+    "venus_in_houses": { "house_delineations": { "7th": "Strongest house – balanced unions" } }
+  },
+  "weighting_framework": {
+    "technique_tiers": { "tier_1_foundational": { "weight": 1.0, "techniques": ["natal_chart","outer_planet_transits","solar_arc_directions"] } },
+    "aspect_weights": { "conjunction": 1.0, "opposition": 0.9, "square": 0.85, "trine": 0.75 },
+    "planet_weights": { "sun": 1.0, "moon": 0.95, "ascendant": 0.95 }
+  },
+  "synthesis_framework": {
+    "functional_role_map": { "internal_development_gradual": ["secondary_progressions"], "external_triggers": ["transits"], "definitive_turning_points": ["solar_arc_directions"] },
+    "testimony_convergence_protocol": { "minimum_testimonies_for_high_confidence": 3 },
+    "layer_reading_sequence": [
+      { "order": 1, "layer": "Natal chart" },
+      { "order": 2, "layer": "Draconic chart" },
+      { "order": 5, "layer": "Current Vimshottari Dasha" },
+      { "order": 7, "layer": "Solar arc directions" },
+      { "order": 12, "layer": "Current transits" }
+    ]
+  },
+  "reporting_framework": {
+    "report_structure": {
+      "section_01": { "title": "Natal Foundation Summary" },
+      "section_03": { "title": "Vedic Dasha Period Overview" },
+      "section_10": { "title": "Major Transit Windows" }
+    },
+    "output_confidence_matrix": { "3_to_4_testimonies": { "confidence": "high", "label": "Strong theme" } }
+  },
+  "synastry_interpretation_extended": {
+    "additional_sensitive_points": {
+      "a_atropos_conjunct_b_ascendant": "A ends B's persona. B sheds an inauthentic mask.",
+      "a_atropos_conjunct_b_vertex": "Fated, non-negotiable ending. The relationship exists to close a fated loop.",
+      "a_atropos_conjunct_b_part_of_fortune": "A ends B's sense of luck or false fortune cycle."
+    },
+    "clotho_synastry": {
+      "a_clotho_conjunct_b_sun": "A initiates B's identity cycle. B begins a new life chapter.",
+      "a_clotho_conjunct_b_vertex": "Fated beginning. The relationship exists to start a new karmic loop."
+    },
+    "lachesis_synastry": {
+      "a_lachesis_conjunct_b_sun": "A measures B's identity timing. B reaches a milestone.",
+      "a_lachesis_conjunct_b_vertex": "Fated measurement. The relationship exists to assess a karmic loop's duration."
+    },
+    "moirai_triad_synastry": {
+      "clotho_plus_atropos": "A begins and ends B's cycle. Complete karmic loop with fated shelf life.",
+      "all_three_moirai_contact": "A is a complete Moirai figure for B. B experiences full fated cycle: beginning, measurement, and ending through A. Rare and extremely karmic."
+    },
+    "composite_moirai": {
+      "composite_clotho": "The relationship exists to initiate a new cycle for both.",
+      "composite_lachesis": "The relationship has a built‑in duration and assessment point.",
+      "composite_atropos": "The relationship has a built‑in expiration date."
+    },
+    "moirai_ritual_approaches": {
+      "clotho_initiation_ritual": "Spinning or weaving ritual to honor new beginning.",
+      "lachesis_measurement_ritual": "Measuring ritual. Ask: 'How long is this cycle fated to last?'",
+      "atropos_ending_ritual": "Cutting rite.",
+      "complete_moirai_ritual": "Spin, measure, then cut. Acknowledge the relationship as a complete karmic container."
+    },
+    "summary_table_of_effects": {
+      "sun": "identity ends", "moon": "emotional home ends", "venus": "love/value ends", "ascendant": "persona ends", "vertex": "fated loop ends"
+    }
+  }
+}

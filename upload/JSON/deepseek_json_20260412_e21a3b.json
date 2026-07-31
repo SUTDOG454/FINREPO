@@ -1,0 +1,145 @@
+{
+  "microastrology_2n_harmonics": {
+    "... (previous content remains unchanged, see above) ...",
+
+    "shortcuts_planetary_symbols": {
+      "description": "Standard abbreviations used in midpoint formulas and harmonic comparisons. All positions are in the sidereal zodiac with ayanamsa 23°45′56″ (year 2000) and precession 50.2388475″/year.",
+      "symbols": [
+        { "abbr": "SU", "name": "Sun" },
+        { "abbr": "MO", "name": "Moon" },
+        { "abbr": "ME", "name": "Mercury" },
+        { "abbr": "VE", "name": "Venus" },
+        { "abbr": "MA", "name": "Mars" },
+        { "abbr": "JU", "name": "Jupiter" },
+        { "abbr": "SA", "name": "Saturn" },
+        { "abbr": "UR", "name": "Uranus" },
+        { "abbr": "NE", "name": "Neptune" },
+        { "abbr": "PL", "name": "Pluto" },
+        { "abbr": "MN", "name": "Mean Node (also SN axis)" },
+        { "abbr": "AC", "name": "Ascendant / Descendant axis" },
+        { "abbr": "MC", "name": "Medium Coeli / Imum Coeli axis" }
+      ],
+      "note": "These are the only points used. No classical aspects (trine, square, etc.) are considered – only midpoints and planetary pictures (e.g., A = B/C)."
+    },
+
+    "life_event_midpoint_pictures": {
+      "description": "Midpoint formulas that must be activated (by progressions or transits) for each type of life event. Activation means the event’s chart (or progression) shows the exact 2ⁿ harmonic relationship with the natal chart.",
+      "birth": {
+        "midpoints": [
+          "Mercury / Node",
+          "Mercury / Sun",
+          "Jupiter / Moon",
+          "MC / Moon",
+          "Mars / Moon",
+          "Jupiter / Mars",
+          "Jupiter / Sun"
+        ],
+        "for_girl": [
+          "Sun / Venus",
+          "Node / Venus"
+        ],
+        "for_boy": [
+          "Sun / Mars",
+          "Node / Mars"
+        ]
+      },
+      "marriage": {
+        "midpoints": [
+          "Venus / Node (or 7th house lord)",
+          "AC lord / DC lord",
+          "Sun / Venus",
+          "Node / Jupiter (or 7th house lord)",
+          "Node / Sun",
+          "Node / Venus"
+        ],
+        "divorce_indicators": "Saturn – Uranus – Neptune connections appear (midpoints involving these planets)."
+      },
+      "siblings": {
+        "brothers": [
+          "Mercury / Node",
+          "Mercury / Sun",
+          "Node / Mars – Sun",
+          "Jupiter / Mars – Sun"
+        ],
+        "sisters": [
+          "Mercury / Node",
+          "Mercury / Sun",
+          "Node (or Jupiter or Sun) / Venus",
+          "Jupiter / Venus"
+        ]
+      },
+      "death": {
+        "midpoints": [
+          "Node / Saturn (and possibly Mars, Uranus, Pluto)",
+          "Node / Sun (and possibly Moon, AC, MC)",
+          "MC / Saturn",
+          "MC / Mars",
+          "MC / Uranus (especially for death of parents)",
+          "Saturn (and Uranus, Mars, Pluto) / Node",
+          "2nd / 7th / 8th / 12th house lord / Sun (and Saturn, Mars, Node, AC lord)"
+        ]
+      },
+      "parents": {
+        "mother": "Moon, Venus, and the MC/IC axis (4th/10th) are key; e.g., MC = Moon/Venus, or AC = Moon/IC lord.",
+        "father": "MC/IC axis, MC lord (Mercury), IC lord (Jupiter) – e.g., MC = MC/UR = ME/MN; MA (12th lord) = AC; JU = SU; SA = ME(MC lord)/JU(IC lord)."
+      }
+    },
+
+    "harmonic_year_day_minute_theorem_extended": {
+      "description": "Any important event’s time difference from birth (or from another event) must be a sum of the base harmonic increments (see table). These increments apply to years, days, minutes, and even seconds.",
+      "base_harmonic_intervals": [
+        2.8, 5.6, 11.25, 16.85, 22.5, 33.75, 45, 56.25, 67.5, 78.75, 90
+      ],
+      "examples": [
+        {
+          "person": "John F. Kennedy",
+          "event": "Death (22 Nov 1963)",
+          "days_from_birth": "177 days",
+          "harmonic_breakdown": "135 + 33.75 + 5.6 + 2.8 = 177.15 (within rounding)"
+        },
+        {
+          "person": "John F. Kennedy Jr.",
+          "event": "Death (16 July 1999)",
+          "days_from_birth": "48 days",
+          "harmonic_breakdown": "45 + 2.8 = 47.8 ≈ 48"
+        },
+        {
+          "person": "Rose Kennedy (mother)",
+          "event": "Death (22 Jan 1995)",
+          "days_from_birth": "127 days (from 22 July 1890)",
+          "harmonic_breakdown": "90 + 33.75 + 2.8 = 126.55 ≈ 127"
+        },
+        {
+          "person": "Hillary Clinton",
+          "event": "Marriage (11 Oct 1975)",
+          "days_from_birth": "53 days (from 26 Oct 1947)",
+          "harmonic_breakdown": "45 + 5.6 + 2.8 = 53.4"
+        }
+      ],
+      "minutes_example": "In the Challenger disaster, the 73 seconds between takeoff clearance and disintegration is a 2ⁿ harmonic (73 = 45 + 22.5 + 5.6)."
+    },
+
+    "integration_with_existing_framework": {
+      "notes": [
+        "The 2ⁿ harmonics (1,2,4,8,16,32,64,…) are already partly covered in the earlier `harmonic_aspects` section (e.g., 32nd harmonic). However, the Micro Astrology method uses them exclusively for rectification and linkage, with zero orb and sidereal zodiac.",
+        "The midpoint pictures (e.g., A = B/C) are fundamental to Uranian astrology and are already present in the Uranian TNPs section. This method adds specific life‑event formulas.",
+        "The harmonic year/day/minute theorem is unique to this system and can be added as a predictive timing tool alongside progressions.",
+        "For psychological interpretation, the earlier Addey and Magi systems are more appropriate; Micro Astrology is primarily for precise timing and relationship verification."
+      ],
+      "recommended_use": "Use this method to verify or rectify birth times, confirm family connections, and time major events to the second. Do not mix orbs (zero orb is required). For interpretive work, rely on the harmonic_aspects (Addey) and Magi/Uranian frameworks."
+    },
+
+    "references_to_original_pdf": {
+      "ayanamsa": "23°45′56″ for year 2000, with precession 50.2388475″ per year. Author uses sidereal zodiac throughout.",
+      "software": "Zet 9 Geo with Swiss Ephemeris version 2.01 (required for very high harmonics like H‑262144).",
+      "important_pages": [
+        "Page 3: Shortcuts and used progressions",
+        "Page 4: Harmonics and rule that all harmonics must show the same event",
+        "Page 184: Exact harmonics table (increments)",
+        "Page 186: Example of harmonic difference calculation",
+        "Page 213-225: Princess Diana and Hillary Clinton rectification details",
+        "Page 418: Harmonic year/day/minute theorem"
+      ]
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "unified_astrology_methodology": {
+    "description": "Complete unified methodology integrating astro.com Swiss Ephemeris pipeline, multi-tradition synthesis, vocational/esoteric/Vedic layers, transit‑midpoint interpretations, professional consultation templates, expanded relationship scoring rubric, structural strength modifiers, dominant planet methods, angularity weighting guide, and comprehensive chart strength scoring algorithm.",
+    "version": "3.0-Final",
+    "date": "2026-03-25",
+    "methodology": { ... },
+    "sample_birth_chart_generation": { ... },
+    "vocational_indicators": { ... },
+    "esoteric_astrology": { ... },
+    "vedic_astrology": { ... },
+    "transit_midpoint_interpretations": [ ... ],
+    "consultation_templates": { ... },
+    "relationship_scoring_rubric": {
+      ... (as previously defined, includes core synastry categories and structural_strength_modifiers)
+    },
+    "dominant_planet_methods": { ... },
+    "angularity_weighting_guide": { ... },
+    "chart_strength_scoring": {
+      "description": "Comprehensive quantitative framework to compute an overall chart strength score by combining essential dignity, house weight, aspect strength, angularity, karmic indicators, and other dimensions into a single metric using weighted normalization and scoring.",
+      "dimensions": [
+        {
+          "name": "Essential Dignity",
+          "description": "Intrinsic planetary strength based on sign placement.",
+          "scoring_table": {
+            "domicile": 5,
+            "exaltation": 4,
+            "triplicity": 3,
+            "term": 2,
+            "face": 1,
+            "peregrine": 0,
+            "detriment": -3,
+            "fall": -2
+          },
+          "weight": 0.20
+        },
+        {
+          "name": "House Weight (Angularity)",
+          "description": "Power derived from house placement; angular houses strongest.",
+          "scoring_table": {
+            "angular (1,4,7,10)": 4,
+            "succedent (2,5,8,11)": 2,
+            "cadent (3,6,9,12)": 1
+          },
+          "weight": 0.20
+        },
+        {
+          "name": "Proximity to Angles",
+          "description": "Additional boost for planets within 3° of Ascendant, MC, Descendant, IC.",
+          "scoring": "+2 if within 3°, +1 if within 5°",
+          "weight": 0.10
+        },
+        {
+          "name": "Aspect Strength",
+          "description": "Quality and tightness of aspects formed by the planet.",
+          "scoring_method": "Sum of (base_weight * orb_factor) for all aspects, where base_weight: conjunction=1.0, opposition=0.9, square=0.8, trine=0.7, sextile=0.6, minor=0.4; orb_factor = (max_orb - orb)/max_orb; normalized to 0-5 scale.",
+          "weight": 0.15
+        },
+        {
+          "name": "Retrograde / Motion",
+          "description": "Effect of apparent motion on expression.",
+          "scoring": "retrograde = -1, stationary = +1, direct = 0, fast = +1, slow = -1",
+          "weight": 0.05
+        },
+        {
+          "name": "Combustion / Cazimi",
+          "description": "Proximity to Sun.",
+          "scoring": "cazimi (≤0.5°) = +3, under beams (8-17°) = -1, combust (0.5-8°) = -2",
+          "weight": 0.05
+        },
+        {
+          "name": "Sect / Hayz",
+          "description": "Alignment with day/night sect and hayz conditions.",
+          "scoring": "benefic of sect well‑placed = +2, malefic of sect in hayz = +1, out‑of‑sect malefic afflicting = -1",
+          "weight": 0.05
+        },
+        {
+          "name": "Karmic Indicators (Nodes, Vertex, Fixed Stars)",
+          "description": "Conjunctions to Lunar Nodes, Vertex, or major fixed stars.",
+          "scoring": "conjunction (≤3°) to North Node = +2, South Node = +1, Vertex = +1.5, Regulus/Antares/Aldebaran/Fomalhaut = +2 each, other bright fixed stars = +1",
+          "weight": 0.10
+        },
+        {
+          "name": "Midpoint Activation",
+          "description": "Planet forming tight aspects to key midpoints (Sun/Moon, Venus/Mars, etc.).",
+          "scoring": "+1 for each midpoint within 1°, max +3",
+          "weight": 0.05
+        },
+        {
+          "name": "Harmonic Patterns",
+          "description": "Participation in significant aspect patterns.",
+          "scoring": "stellium = +2, T‑square = +1, Grand Trine = +2, Yod = +1, Kite = +2, Mystic Rectangle = +2",
+          "weight": 0.05
+        }
+      ],
+      "normalization_method": {
+        "description": "Min‑max normalization applied to each dimension’s raw score to bring all dimensions to a 0‑1 scale before weighting.",
+        "formula": "normalized_score = (raw_score - min_raw) / (max_raw - min_raw)",
+        "notes": "For each dimension, min and max are derived from the scoring tables (e.g., essential dignity range -3 to 5). For dimensions without fixed bounds (e.g., aspect strength), the observed min/max across the chart are used."
+      },
+      "aggregation_formula": {
+        "description": "Overall chart strength score is the weighted sum of all normalized dimension scores.",
+        "formula": "overall_score = Σ (normalized_dimension_score × dimension_weight)",
+        "range": "0‑1 (higher = stronger chart)"
+      },
+      "final_adjustments": {
+        "description": "Modifiers applied after aggregation to account for global balance and conflicts.",
+        "modifiers": [
+          {
+            "condition": "All planets in cadent houses",
+            "adjustment": "-0.10"
+          },
+          {
+            "condition": "No planets in angular houses",
+            "adjustment": "-0.05"
+          },
+          {
+            "condition": "Dominant malefic (Saturn/Mars/Pluto) and it is afflicted",
+            "adjustment": "-0.05"
+          },
+          {
+            "condition": "Two or more planets in exaltation or domicile",
+            "adjustment": "+0.05"
+          },
+          {
+            "condition": "Three or more planets in angular houses",
+            "adjustment": "+0.05"
+          }
+        ]
+      },
+      "algorithm_steps": [
+        {
+          "step": 1,
+          "action": "For each planet, collect raw scores for all dimensions using the scoring tables."
+        },
+        {
+          "step": 2,
+          "action": "Normalize each dimension’s raw scores across all planets using min‑max normalization."
+        },
+        {
+          "step": 3,
+          "action": "Multiply each normalized dimension score by its weight and sum to get a per‑planet weighted score."
+        },
+        {
+          "step": 4,
+          "action": "Optionally average per‑planet scores to get a chart‑level base score, or sum them (depending on whether you want a total power score or average strength)."
+        },
+        {
+          "step": 5,
+          "action": "Apply final adjustments based on global chart characteristics."
+        },
+        {
+          "step": 6,
+          "action": "Output final overall chart strength score between 0 and 1."
+        }
+      ],
+      "example_calculation": {
+        "description": "Hypothetical planet Mars in Aries (domicile), 7th house (angular), conjunct Ascendant (within 3°), forming a tight square to Saturn, direct motion, not combust, diurnal sect, no karmic points.",
+        "dimension_scores": {
+          "essential_dignity": 5,
+          "house_weight": 4,
+          "proximity_to_angles": 2,
+          "aspect_strength": "4 (example raw score)",
+          "retrograde": 0,
+          "combustion": 0,
+          "sect": 2,
+          "karmic_indicators": 0,
+          "midpoint_activation": 0,
+          "harmonic_patterns": 0
+        },
+        "normalized_scores": "Assume min/max from chart set such that each normalized value is between 0 and 1.",
+        "weighted_sum": "e.g., 0.8 × 0.20 + 0.9 × 0.20 + ... = 0.72",
+        "final_adjustment": "+0.05 (since two or more planets in exaltation or domicile)",
+        "final_score": "0.77"
+      }
+    }
+  }
+}

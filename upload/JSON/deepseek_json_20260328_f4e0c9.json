@@ -1,0 +1,462 @@
+{
+  "dataset_metadata": {
+    "creation_date": "2024-01-15",
+    "last_updated": "2024-01-15",
+    "sources_processed": [
+      "chat_history_astrology_discussion",
+      "12_houses_Astrology.pdf_by_Sue_Ward_2002",
+      "Anyara-Dwads.pdf_by_Anyara_2001_2004",
+      "standard_astrological_knowledge",
+      "GOOD_ASTEROIDS_1_Lindaland",
+      "Asteroid_433_Eros.pdf",
+      "ASTEROID_ASTROLOGY_BY_JESSICA_ADAMS_COMPRESS.pdf",
+      "Book_1972_Esther_Leinbach_Planets_&_Asteroids_Relationships_in_Conjunction.pdf",
+      "ASTEROIDS-SYNASTRY.pdf",
+      "Asteroid443EROS_god_of_love.pdf",
+      "Asteroid_is_in_signs_and_houses.pdf",
+      "chart_types.pdf",
+      "Fixed_Stars_in_Natal_Chart_Astrology_Online_Calculator.pdf",
+      "StarNamesAndTheirMeanings.pdf_by_Richard_Hinckley_Allen",
+      "Antiscia.docx_by_Tania_Daniels",
+      "Arabic_Parts.docx_by_Alice_Portman"
+    ],
+    "astrological_traditions_included": [
+      "Traditional_Western",
+      "Modern_Psychological",
+      "Hellenistic",
+      "Arabic/Medieval"
+    ],
+    "primary_language": "English",
+    "confidence_scoring_system": "high_for_traditional_core_concepts_medium_for_modern_extensions",
+    "extraction_method": "manual_review_and_structured_analysis",
+    "version": "2.0.0"
+  },
+  "core_concepts": {
+    "planets": [ ... ], // (existing, unchanged)
+    "signs": [ ... ],   // (existing, unchanged)
+    "houses": [ ... ],  // (existing, unchanged)
+    "aspects": [ ... ], // (existing, unchanged)
+    "special_points": [
+      // existing entries (North Node, South Node, Black Moon Lilith, Vertex, Part of Fortune)
+      // ... (unchanged)
+    ],
+    "asteroids": [ ... ], // (existing, including all previously added asteroids)
+    "fixed_stars": [
+      // Expanded from Allen's book; includes major stars with their lore and meanings.
+      {
+        "name": "Sirius",
+        "bayer_designation": "Alpha Canis Majoris",
+        "constellation": "Canis Major",
+        "magnitude": -1.46,
+        "color": "white-blue",
+        "nature": "Mars-like",
+        "mythology": "The Dog Star; associated with the goddess Isis in Egypt; the hottest star of summer.",
+        "keywords": ["fame", "wealth", "passion", "protection", "spiritual guidance"],
+        "interpretation": "Sirius brings fame, honor, and wealth, but also danger from heat and fever. In natal charts, it indicates a passionate, ambitious nature and potential for leadership.",
+        "source_references": [
+          {
+            "source": "StarNamesAndTheirMeanings.pdf",
+            "author": "Richard Hinckley Allen",
+            "year": 1899,
+            "extract": "Sirius was the most important star in Egyptian astronomy, marking the New Year and the flooding of the Nile."
+          }
+        ]
+      },
+      {
+        "name": "Canopus",
+        "bayer_designation": "Alpha Carinae",
+        "constellation": "Carina",
+        "magnitude": -0.72,
+        "color": "white",
+        "nature": "Saturn-Jupiter",
+        "mythology": "Named after the pilot of Menelaus; associated with navigation and voyages.",
+        "keywords": ["travel", "exploration", "wisdom", "spiritual seeking"],
+        "interpretation": "Canopus grants a love of travel and exploration, both physical and spiritual. It can indicate a wise counselor or a life guided by destiny.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Alpha Centauri",
+        "bayer_designation": "Alpha Centauri",
+        "constellation": "Centaurus",
+        "magnitude": -0.27,
+        "color": "yellow",
+        "nature": "Venus-Jupiter",
+        "mythology": "The closest star system to Earth; part of the Centaur constellation.",
+        "keywords": ["healing", "teaching", "guidance", "brotherhood"],
+        "interpretation": "Alpha Centauri represents wisdom, teaching, and healing. It often appears in charts of healers, guides, and those who bridge cultures.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Arcturus",
+        "bayer_designation": "Alpha Bootis",
+        "constellation": "Bootes",
+        "magnitude": -0.04,
+        "color": "orange",
+        "nature": "Mars-Jupiter",
+        "mythology": "The Bear Guard; associated with agriculture and navigation.",
+        "keywords": ["prosperity", "fame", "adventure", "restlessness"],
+        "interpretation": "Arcturus brings fame, prosperity, and a restless spirit. It often indicates a pioneer or explorer.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Vega",
+        "bayer_designation": "Alpha Lyrae",
+        "constellation": "Lyra",
+        "magnitude": 0.03,
+        "color": "blue-white",
+        "nature": "Venus-Mercury",
+        "mythology": "The Harp Star; associated with music and the lyre of Orpheus.",
+        "keywords": ["art", "music", "inspiration", "idealism"],
+        "interpretation": "Vega bestows artistic talent, especially in music and poetry. It also indicates idealism and a love of beauty.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Capella",
+        "bayer_designation": "Alpha Aurigae",
+        "constellation": "Auriga",
+        "magnitude": 0.08,
+        "color": "yellow",
+        "nature": "Mars-Mercury",
+        "mythology": "The She-Goat; associated with nurturing and the mother of Zeus.",
+        "keywords": ["wealth", "honor", "nurturing", "public favor"],
+        "interpretation": "Capella brings wealth, honor, and public favor. It often indicates a leader or someone who is looked up to.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Rigel",
+        "bayer_designation": "Beta Orionis",
+        "constellation": "Orion",
+        "magnitude": 0.12,
+        "color": "blue-white",
+        "nature": "Jupiter-Saturn",
+        "mythology": "The foot of Orion; associated with glory and honor.",
+        "keywords": ["success", "glory", "invention", "technical skill"],
+        "interpretation": "Rigel gives success, especially in technical fields, engineering, and military endeavors. It also brings honor and recognition.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Procyon",
+        "bayer_designation": "Alpha Canis Minoris",
+        "constellation": "Canis Minor",
+        "magnitude": 0.34,
+        "color": "yellow-white",
+        "nature": "Mercury-Mars",
+        "mythology": "The Little Dog Star; forerunner of Sirius.",
+        "keywords": ["speed", "alertness", "opportunity", "sudden change"],
+        "interpretation": "Procyon grants quick wit, alertness, and the ability to seize opportunities. It can also indicate sudden changes or events.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Betelgeuse",
+        "bayer_designation": "Alpha Orionis",
+        "constellation": "Orion",
+        "magnitude": 0.45,
+        "color": "red",
+        "nature": "Mars-Mercury",
+        "mythology": "The shoulder of Orion; associated with military honor.",
+        "keywords": ["courage", "ambition", "martial success", "risk"],
+        "interpretation": "Betelgeuse gives courage, ambition, and success in military or competitive endeavors. It also warns of risk and danger.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Aldebaran",
+        "bayer_designation": "Alpha Tauri",
+        "constellation": "Taurus",
+        "magnitude": 0.85,
+        "color": "orange",
+        "nature": "Mars",
+        "mythology": "The Follower (of the Pleiades); one of the four Royal Stars of Persia.",
+        "keywords": ["integrity", "honor", "energy", "leadership"],
+        "interpretation": "Aldebaran bestows integrity, honor, and leadership. It is a royal star, indicating high achievement but also potential for violence if afflicted.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Spica",
+        "bayer_designation": "Alpha Virginis",
+        "constellation": "Virgo",
+        "magnitude": 0.98,
+        "color": "blue-white",
+        "nature": "Venus-Mercury",
+        "mythology": "The Ear of Wheat; associated with the harvest goddess.",
+        "keywords": ["wealth", "success", "artistic talent", "healing"],
+        "interpretation": "Spica brings wealth, success, and artistic ability. It is one of the most fortunate stars, often indicating fame and prosperity.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Antares",
+        "bayer_designation": "Alpha Scorpii",
+        "constellation": "Scorpio",
+        "magnitude": 0.96,
+        "color": "red",
+        "nature": "Mars-Jupiter",
+        "mythology": "Rival of Mars; the Heart of the Scorpion; one of the four Royal Stars.",
+        "keywords": ["courage", "rashness", "defense", "military honor"],
+        "interpretation": "Antares gives courage, martial success, and a protective nature. It can also indicate rashness and danger if afflicted.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Fomalhaut",
+        "bayer_designation": "Alpha Piscis Austrini",
+        "constellation": "Piscis Austrinus",
+        "magnitude": 1.16,
+        "color": "white",
+        "nature": "Venus-Mercury",
+        "mythology": "The Mouth of the Southern Fish; one of the four Royal Stars.",
+        "keywords": ["spirituality", "idealism", "art", "occult"],
+        "interpretation": "Fomalhaut bestows spiritual insight, idealism, and artistic ability. It often indicates a connection to the divine or the occult.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Regulus",
+        "bayer_designation": "Alpha Leonis",
+        "constellation": "Leo",
+        "magnitude": 1.35,
+        "color": "blue-white",
+        "nature": "Mars-Jupiter",
+        "mythology": "The Little King; the Heart of the Lion; one of the four Royal Stars.",
+        "keywords": ["power", "ambition", "nobility", "leadership"],
+        "interpretation": "Regulus grants power, ambition, and leadership. It is a royal star indicating high status, but if afflicted, can bring downfall.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Algol",
+        "bayer_designation": "Beta Persei",
+        "constellation": "Perseus",
+        "magnitude": 2.09,
+        "color": "white (variable)",
+        "nature": "Saturn-Jupiter",
+        "mythology": "The Demon Star; the head of Medusa.",
+        "keywords": ["violence", "beheading", "misfortune", "protection from evil"],
+        "interpretation": "Algol has a malefic reputation, associated with violence and misfortune. However, it can also protect against evil when positively aspected.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Pleiades",
+        "bayer_designation": "M45",
+        "constellation": "Taurus",
+        "magnitude": "cluster (various)",
+        "color": "blue-white",
+        "nature": "Moon-Mars",
+        "mythology": "The Seven Sisters; daughters of Atlas.",
+        "keywords": ["sorrow", "events", "vision", "spiritual insight"],
+        "interpretation": "The Pleiades are associated with emotional events, vision, and spiritual insight. They can indicate prophetic dreams or sudden events.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Hyades",
+        "bayer_designation": "V-shaped cluster",
+        "constellation": "Taurus",
+        "magnitude": "cluster",
+        "color": "orange (Aldebaran is brightest)",
+        "nature": "Saturn-Mercury",
+        "mythology": "The Rainy Ones; sisters of the Pleiades.",
+        "keywords": ["rain", "tears", "emotion", "fertility"],
+        "interpretation": "The Hyades are associated with rain, tears, and emotional release. They can indicate fertility and abundance after hardship.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Vindemiatrix",
+        "bayer_designation": "Epsilon Virginis",
+        "constellation": "Virgo",
+        "magnitude": 2.83,
+        "color": "yellow",
+        "nature": "Saturn-Mercury",
+        "mythology": "The Grape Gatherer; associated with the vintage.",
+        "keywords": ["harvest", "reaping", "endings", "widowhood"],
+        "interpretation": "Vindemiatrix indicates reaping what one has sown, often in a karmic sense. It can also signify widowhood or separation.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Alpheratz",
+        "bayer_designation": "Alpha Andromedae",
+        "constellation": "Andromeda",
+        "magnitude": 2.07,
+        "color": "white",
+        "nature": "Venus",
+        "mythology": "The horse's navel; part of Pegasus and Andromeda.",
+        "keywords": ["independence", "honor", "artistic talent"],
+        "interpretation": "Alpheratz bestows independence, honor, and artistic talent. It often indicates a free spirit.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      },
+      {
+        "name": "Deneb",
+        "bayer_designation": "Alpha Cygni",
+        "constellation": "Cygnus",
+        "magnitude": 1.25,
+        "color": "white",
+        "nature": "Venus-Mercury",
+        "mythology": "The Tail of the Swan; associated with transformation.",
+        "keywords": ["intellect", "writing", "spiritual ascent"],
+        "interpretation": "Deneb grants intellect, writing ability, and spiritual ascent. It often indicates a seeker of truth.",
+        "source_references": [ { "source": "StarNamesAndTheirMeanings.pdf" } ]
+      }
+    ]
+  },
+  "technique_frameworks": {
+    "house_systems": [ ... ], // (existing, unchanged)
+    "dignities_debilities": [ ... ], // (existing, unchanged)
+    "aspect_patterns": [ ... ], // (existing, unchanged)
+    "special_divisions": [ ... ], // (existing, includes dwads)
+    "antiscia": {
+      "name": "Antiscia (and Contra-antiscia)",
+      "description": "Mirror points along the solstice axis (0° Cancer / 0° Capricorn). Planets at equal distance from the solstices are connected by antiscia, creating a relationship akin to a reflection.",
+      "history": "Known since Hellenistic times; mentioned by Marcus Manilius, Dorotheus of Sidon, and Firmicus Maternus. Used by Ptolemy and later Arabic astrologers. The calculation originally used 15° Cancer/Capricorn (Manilius) but later shifted to 0° with precession (Firmicus).",
+      "calculation_method": {
+        "antiscion": "For a planet at X° of a sign, its antiscion is at (30° - X°) of the opposite sign measured from the solstice axis. The sign pairs are: Cancer-Gemini, Leo-Taurus, Virgo-Aries, Libra-Pisces, Scorpio-Aquarius, Sagittarius-Capricorn.",
+        "contra-antiscion": "The opposite point (180° from the antiscion). If the antiscion is at Y° of a sign, the contra-antiscion is at Y° of the opposite sign (the sign directly across the zodiac).",
+        "example": "Planet at 12° Taurus -> antiscion at 18° Leo; contra-antiscion at 18° Aquarius."
+      },
+      "interpretation_principles": {
+        "general": "Antiscia create a hidden connection between planets, similar to a conjunction but often more subtle. They indicate shared purpose, secret alliances, or fated bonds. Contra-antiscia act like oppositions, indicating tension or polarization.",
+        "natal": "Planets in mutual antiscia work together even without a major aspect; they complement each other. Antiscia to angles or sensitive points can manifest as destiny.",
+        "synastry": "Antiscia contacts between charts indicate karmic or fated connections, often hidden from conscious awareness.",
+        "horary": "William Lilly used antiscia to confirm outcomes; if a significator's antiscia falls on an angle or another planet, it strengthens the answer.",
+        "orb": "Traditional authors like Lilly allowed no orb (partile only). Modern use often allows up to 3°."
+      },
+      "source_references": [
+        {
+          "source": "Antiscia.docx by Tania Daniels",
+          "extract": "Antiscia are mirror points from the solstice line: the two points on the ecliptic on which the Sun reaches its maximum declination."
+        },
+        {
+          "source": "Firmicus Maternus, Matheseos Libri VIII",
+          "extract": "The antiscia of the Greeks have been handed down by tradition."
+        }
+      ]
+    },
+    "arabic_parts": {
+      "name": "Arabic Parts (Lots)",
+      "description": "Mathematical points derived from the combination of planetary and angle positions. They represent a synthesis of energies, often indicating specific life themes or outcomes.",
+      "history": "Compiled by Al-Biruni in 'The Elements of Astrology' (1029 AD), but origins are much older (Hellenistic, possibly Egyptian). Also known as 'Lots'.",
+      "general_principles": [
+        "Parts are not planets and do not aspect actively, but they receive aspects from planets, transits, and progressions.",
+        "Conjunctions and oppositions are strongest; other aspects also work if fitting the nature of the Part.",
+        "If the ruler of the sign of the Part aspects the Part, its strength increases.",
+        "A Part conjunct an angle or a planet is very powerful."
+      ],
+      "calculation_method": {
+        "general_formula": "Ascendant + Planet A - Planet B (day/night variations may apply).",
+        "common_parts": [
+          {
+            "name": "Part of Fortune (Fortuna)",
+            "day_formula": "Ascendant + Moon - Sun",
+            "night_formula": "Ascendant + Sun - Moon",
+            "description": "Indicates worldly success, prosperity, and where one finds happiness and fulfillment.",
+            "interpretation_by_sign": "Fire: gain through action; Earth: gain through material; Air: gain through intellect; Water: gain through emotions.",
+            "house_position": "The house shows the area of life where gain and fortune manifest."
+          },
+          {
+            "name": "Part of Spirit (Daemon)",
+            "day_formula": "Ascendant + Sun - Moon",
+            "night_formula": "Ascendant + Moon - Sun",
+            "description": "Represents the soul's purpose, spiritual path, and inner calling.",
+            "interpretation": "The sign, decan, and dwad describe the soul's purpose; the house indicates the area of evolution."
+          },
+          {
+            "name": "Part of Marriage",
+            "formula": "Ascendant + Descendant - Venus (for women? varies by tradition)",
+            "description": "Indicates the nature of marriage and partnerships.",
+            "notes": "Multiple formulas exist; common is Asc + Venus - Saturn for men, Asc + Saturn - Venus for women."
+          },
+          {
+            "name": "Part of Children",
+            "formula": "Ascendant + Jupiter - Saturn",
+            "description": "Relates to children, creativity, and legacy."
+          },
+          {
+            "name": "Part of Death",
+            "formula": "Ascendant + 8th house cusp - Moon",
+            "description": "Indicates circumstances surrounding death."
+          }
+        ]
+      },
+      "usage_notes": "Parts can be created for any theme (e.g., Part of Theft, Part of Victory). The formula is: Ascendant + (ruler of the theme's house) - (ruler of the opposite house).",
+      "source_references": [
+        {
+          "source": "Arabic Parts.docx by Alice Portman",
+          "extract": "Arabic Parts are not Arabic, they were originally called 'The Fortunes'. Arabic astrologer Al-Biruni compiled them in 1029 AD."
+        },
+        {
+          "source": "Al-Biruni, The Elements of Astrology"
+        }
+      ]
+    }
+  },
+  "interpretation_templates": {
+    "factor_combinations": [ ... ], // (existing, unchanged)
+    "chart_synthesis_patterns": [] // (existing, unchanged)
+  },
+  "case_studies": [
+    // Existing case studies (if any) remain; new ones can be added from the new sources
+    {
+      "name": "Ceonius Albinus (from Firmicus Maternus)",
+      "source": "Antiscia.docx",
+      "description": "Example chart used by Firmicus to illustrate antiscia. The father's exile is shown by antiscia of Sun and Jupiter in 12th house, etc."
+    },
+    {
+      "name": "Adolf Hitler",
+      "source": "Antiscia.docx",
+      "description": "Mercury in Aries 7th, Mars antiscium in 12th Virgo shows hidden enemies and paranoid rhetoric. Venus conjunct Mars square Saturn's antiscium indicates mass murder."
+    },
+    {
+      "name": "Johannes Trithemius",
+      "source": "Antiscia.docx",
+      "description": "Inventor of steganography; AC ruler Venus conjunct Moon, both antiscia in 12th (secrets/encryption). Venus in 11th shows sharing with like-minded."
+    },
+    {
+      "name": "Ted Bundy",
+      "source": "Antiscia.docx",
+      "description": "Venus peregrine moving toward Jupiter L8; Mars in 5th conjunct SN. Venus opposes Saturn's antiscion; Venus in 4th conjunct Mercury L8 from 7th: necrophilia."
+    },
+    {
+      "name": "Ship at sea (Lilly's horary)",
+      "source": "Antiscia.docx",
+      "description": "Mars (ruler of 11th, rescuers) sends antiscium to Ascendant; Jupiter's antiscium in 2nd house indicates merchandise safe."
+    }
+  ],
+  "philosophical_foundations": {
+    "traditions": {
+      "traditional": { ... }, // (existing, unchanged)
+      "modern": { ... }, // (existing, unchanged)
+      "hellenistic": {
+        "core_principles": ["commanding_and_obeying_signs", "antiscia", "lots", "term_and_decans"],
+        "key_sources": ["Dorotheus of Sidon", "Ptolemy", "Vettius Valens", "Firmicus Maternus"]
+      },
+      "arabic_medieval": {
+        "core_principles": ["arabic_parts", "persian_and_indian_influences"],
+        "key_sources": ["Al-Biruni", "Al-Kindi", "Albumasar"]
+      }
+    }
+  },
+  "relationship_mappings": {
+    "planet_to_house_chaldean": { ... }, // (existing, unchanged)
+    "planetary_joys": { ... }, // (existing, unchanged)
+    "antiscia_pairs": {
+      "description": "Signs connected by antiscia (Firmicus system)",
+      "pairs": [
+        { "sign1": "Cancer", "sign2": "Gemini" },
+        { "sign1": "Leo", "sign2": "Taurus" },
+        { "sign1": "Virgo", "sign2": "Aries" },
+        { "sign1": "Libra", "sign2": "Pisces" },
+        { "sign1": "Scorpio", "sign2": "Aquarius" },
+        { "sign1": "Sagittarius", "sign2": "Capricorn" }
+      ]
+    },
+    "commanding_and_obeying_signs": {
+      "description": "Based on straight/oblique rising; straight (summer) signs command, oblique (winter) signs obey.",
+      "commanding": ["Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius"],
+      "obeying": ["Capricorn", "Aquarius", "Pisces", "Aries", "Taurus", "Gemini"]
+    }
+  },
+  "contradictions_registry": [
+    // Existing entries plus new notes on historical shifts in antiscia calculation
+    {
+      "concept": "antiscia_calculation",
+      "note": "Early astrologers (Manilius) used 15° Cancer/Capricorn as solstice points; later (Firmicus) used 0°. Both are valid for their epochs due to precession. Modern practice follows the 0° system."
+    },
+    {
+      "concept": "commanding_and_obeying_signs",
+      "note": "Ptolemy associates these with equinoxes, while others (Dorotheus, Al-Biruni) associate with solstices and straight/oblique rising. The latter is more consistent with physical astronomy."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "unified_astrology_methodology": {
+    "version": "6.0",
+    "date": "2026-03-25",
+    "description": "Complete unified astrological system integrating Western, Vedic, Esoteric, Magi, Uranian, Karmic, Jungian, and archetypal frameworks. Includes multi‑system extraction, normalization, synthesis, scoring, timing, relationship destiny engines, symbolic physics, and meta‑interpretive layers.",
+    "meta": {
+      "core_objective": "High‑precision delineation via multi‑dimensional extraction, normalization, synthesis, weighting, strength calculation, and interpretive reporting across all traditions and chart types.",
+      "supported_chart_types": [
+        "natal", "synastry", "composite", "Davison", "transits", "progressions",
+        "solar_return", "lunar_return", "harmonic", "persona", "karmic",
+        "esoteric", "forecasting", "antiscion", "draconic", "heliocentric"
+      ],
+      "data_sources": {
+        "primary": "Astro.com (Astrodienst Swiss Ephemeris v2.10, AstroDatabank Rodden Ratings AA–DD)",
+        "enrichments": [
+          "Vedic (sidereal, dashas)",
+          "Magi (golden linkages, Romantic Super Linkages, clashes)",
+          "Esoteric (Bailey rays, soul rulers)",
+          "Uranian (midpoints, 90° dial)",
+          "Karmic (nodes, Vertex, Lilith)"
+        ],
+        "precision_factors": {
+          "ephemeris_accuracy_degrees": 0.001,
+          "house_systems": ["Placidus", "Koch", "Regiomontanus", "Campanus", "Equal", "Whole Sign", "Morinus"],
+          "orb_normalization_rule": "Tightest orb wins; weighted by aspect type and dignity."
+        }
+      }
+    },
+    "extraction_pipeline": {
+      "step_1_ingestion": {
+        "inputs": ["birth data (date/time/location UTC)", "images/PDFs/charts", "text/tables", "pseudo‑code"],
+        "parsers": {
+          "planetary_positions": "Extract lon/lat/decl/velocity for all planets and points.",
+          "house_cusps": "12‑cusp array [0–360°].",
+          "aspects": "Parse aspects with orb < max, type, applying/separating.",
+          "points": ["Chiron", "Lilith (mean/true)", "Vertex", "Part of Fortune", "Nodes", "Eclipses", "Harmonics"]
+        }
+      },
+      "step_2_normalization": {
+        "zodiac_modes": { "tropical_default": true, "sidereal_options": ["Lahiri", "Raman"] },
+        "orb_tables": {
+          "major_aspects": { "conjunction": 10, "opposition": 8, "square": 7, "trine": 5, "sextile": 4 },
+          "minor_aspects": { "quincunx": 3, "semi_sextile": 3, "quintile": 3, "biquintile": 3 },
+          "weighted_strength_formula": "strength = (max_orb − actual_orb)/max_orb × aspect_weight × dignity_multiplier"
+        },
+        "house_assignment": "Cusp‑based with intercepted sign enrichment; Vedic bhava 15° rule optional.",
+        "deduplication_rules": ["Merge mean/true node if requested.", "Normalize multiple Lilith definitions."]
+      },
+      "step_3_synthesis": {
+        "hierarchical_weighting": {
+          "tiers": {
+            "core": { "weight": 0.40, "members": ["Sun", "Moon", "Ascendant", "Midheaven"] },
+            "personal": { "weight": 0.30, "members": ["Mercury", "Venus", "Mars"] },
+            "generational": { "weight": 0.20, "members": ["Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"] },
+            "points": { "weight": 0.10, "members": ["Nodes", "Vertex", "Lilith", "Chiron", "Fortune"] }
+          },
+          "chart_type_multipliers": {
+            "natal": 1.0, "synastry": 1.2, "composite": 1.1, "Davison": 1.15,
+            "transit": 0.9, "progression": 1.3, "solar_return": 1.1, "harmonic": 1.4,
+            "esoteric": 1.5, "karmic": 1.6
+          }
+        },
+        "integration_layers": {
+          "psychological": "Jungian archetypes, shadow work, ego‑Self dynamics.",
+          "karmic": "Nodes, Vertex, 12th house, Saturn aspects, past‑life indicators.",
+          "magi": "Planetary geometry, linkages, clashes, Romantic Super Linkages, Cinderella transits.",
+          "uranian": "Midpoints, 90° dial, sensitive points.",
+          "vedic": "Dashas, yogas, divisional charts, functional benefics/malefics.",
+          "esoteric": "Soul rays, esoteric rulers, monadic/soul/personality triads.",
+          "forecasting": "Transits, progressions, directions, profections, returns."
+        }
+      },
+      "step_4_delineation": {
+        "interpretation_engine": {
+          "strength_thresholds": { "dominant": ">7", "moderate": "5–7", "weak": "<5" },
+          "rule_examples": [
+            "If Mars square Saturn with high strength → frustration, blocked will, Manglik‑type signature.",
+            "If Sun conjunct Moon with high strength → core identity–feeling fusion, powerful new/full moon imprint."
+          ],
+          "output_format": "Structured JSON plus optional markdown narrative."
+        },
+        "reporting": {
+          "tables": "Planet | Sign | House | Dignity | Aspects | Strength | Notes",
+          "visuals": ["aspect grids", "strength heatmaps", "harmonic charts"]
+        }
+      },
+      "validation": {
+        "rodden_rating_adjustments": { "AA": 1.0, "A": 0.95, "B": 0.9, "C": 0.8, "DD": 0.5, "X": 0.4 },
+        "cross_check": "Compare Swiss Ephemeris output with secondary sources; flag delta > 0.5°.",
+        "accuracy_score_formula": "0–100 composite of ephemeris precision, data reliability, and interpretive coherence."
+      },
+      "weighting_formulas": {
+        "global_strength": "sum(planetary × 0.4 + aspects × 0.3 + houses × 0.2 + points × 0.1) × chart_type_multiplier",
+        "aspect_orb_formula": "strength = (1 − orb/max_orb) × aspect_weight × applying_or_separating_factor",
+        "dignity_table": {
+          "rulership": 4, "exaltation": 3, "triplicity": 2, "term": 1,
+          "peregrine": 0, "detriment": -3, "fall": -2
+        }
+      }
+    },
+    "chart_strength_scoring_algorithm": {
+      "dimensions": [
+        { "name": "Essential Dignity", "weight": 0.20, "scoring": { "domicile":5, "exaltation":4, "triplicity":3, "term":2, "face":1, "peregrine":0, "detriment":-3, "fall":-2 } },
+        { "name": "House Weight", "weight": 0.20, "scoring": { "angular":4, "succedent":2, "cadent":1 } },
+        { "name": "Proximity to Angles", "weight": 0.10, "scoring": "Add +2 if ≤3°, +1 if ≤5° from an angle." },
+        { "name": "Aspect Strength", "weight": 0.15, "scoring": "Sum of (aspect_weight × orb_factor), normalized to 0–5." },
+        { "name": "Retrograde / Motion", "weight": 0.05, "scoring": "retrograde=-1, stationary=+1, direct=0, fast=+1, slow=-1." },
+        { "name": "Combustion / Cazimi", "weight": 0.05, "scoring": "cazimi=+3, under beams=-1, combust=-2." },
+        { "name": "Sect / Hayz", "weight": 0.05, "scoring": "benefic of sect well‑placed=+2, malefic of sect in hayz=+1, out‑of‑sect malefic afflicting=-1." },
+        { "name": "Karmic Indicators", "weight": 0.10, "scoring": "conj North Node=+2, South Node=+1, Vertex=+1.5, Royal stars=+2, other bright stars=+1." },
+        { "name": "Midpoint Activation", "weight": 0.05, "scoring": "+1 per key midpoint ≤1°, max +3." },
+        { "name": "Harmonic Patterns", "weight": 0.05, "scoring": "stellium=+2, T‑square=+1, Grand Trine=+2, Yod=+1, Kite=+2, Mystic Rectangle=+2." }
+      ],
+      "steps": [
+        "For each planet, compute raw scores for all dimensions.",
+        "Normalize each dimension’s raw scores across planets using min–max scaling to 0–1.",
+        "Multiply each normalized dimension score by its weight and sum per planet.",
+        "Aggregate per‑planet scores to obtain a chart‑level base score.",
+        "Apply global adjustments for overall chart patterns (e.g., all planets cadent: −0.10).",
+        "Output final chart strength score between 0 and 1."
+      ]
+    },
+    "relationship_scoring_rubric": {
+      "core_categories": [
+        { "name": "Core Luminary & Angle Contacts", "range": "0–20", "notes": "Sun/Moon/Asc/MC interaspects, especially conjunctions, trines, strong composites." },
+        { "name": "Venus–Mars & Sexual Chemistry", "range": "0–15", "notes": "Venus–Mars, Mars–Mars, Venus–Pluto, Mars–Pluto, plus Magi sexual linkages." },
+        { "name": "Magi Romantic & Cinderella Linkages", "range": "0–20", "notes": "Chiron linkages, Romantic Super Linkages, Cinderella linkages." },
+        { "name": "Emotional & Mental Compatibility", "range": "0–15", "notes": "Moon–Moon, Moon–Venus, Mercury–Mercury, Mercury–Moon, Mercury–Venus." },
+        { "name": "Karmic & Destiny Indicators", "range": "0–15", "notes": "Nodes, Vertex, Saturn, Chiron, fixed stars, Magi heartbreak/nuclear clashes." }
+      ],
+      "structural_strength_modifiers": {
+        "description": "Structural components supporting or challenging the relationship foundation. Added as a separate modifier (±10 max).",
+        "max_total": 10,
+        "categories": [
+          { "name": "Rulership, Dispositors, Chart Ruler", "score_range": "-4 to +4", "calculation": "Evaluate mutual receptions, dispositors, and strength of each chart ruler." },
+          { "name": "Essential & Accidental Dignity, Sect, Joy", "score_range": "-4 to +4", "calculation": "Assess dignity, sect, and planetary joys for key relationship planets." },
+          { "name": "House Overlays & Rulers in Houses", "score_range": "-5 to +5", "calculation": "Score how partner’s planets fall in each other’s houses and how house rulers interact." },
+          { "name": "Modes, Elements, Triplicity, Temperament", "score_range": "-3 to +3", "calculation": "Evaluate elemental and modal balance between charts." },
+          { "name": "Motion, Aspect Direction, Retrogrades, Combustion/Cazimi", "score_range": "-3 to +3", "calculation": "Retrogrades, combustion, cazimi, and applying vs separating aspects." },
+          { "name": "Orbs, Patterns, Shapes, Quadrant & Hemisphere", "score_range": "-5 to +5", "calculation": "Chart shapes, stellia, T‑squares, grand trines, hemispheric emphasis." },
+          { "name": "Dominants, Mode of Expression, Overall Weight", "score_range": "-3 to +3", "calculation": "Dominant planets and their expression in the relationship context." }
+        ]
+      },
+      "scoring_interpretation": {
+        "bands": [
+          { "range": "40+", "label": "Exceptional / Soulmate", "description": "High density of linkages, strong structural support, and minimal destructive clashes." },
+          { "range": "30–39", "label": "Strong", "description": "Solid compatibility with some challenges; good long‑term potential." },
+          { "range": "20–29", "label": "Moderate", "description": "Mixed indicators; workable with awareness and effort." },
+          { "range": "<20", "label": "Weaker", "description": "Limited compatibility or heavy structural challenges." }
+        ]
+      }
+    },
+    "magi_astrology_module": {
+      "description": "Embedded Magi Astrology framework: planetary geometry, six dimensions, linkages, clashes, Romantic Super Linkages, Cinderella transits.",
+      "dimensions": [
+        "Geocentric longitudes (Zodiac 12)",
+        "Geocentric declinations",
+        "Heliocentric longitudes (Zodiac 12)",
+        "Heliocentric latitudes",
+        "Geocentric longitudes (Magi Zodiac 7)",
+        "Heliocentric longitudes (Magi Zodiac 7)"
+      ],
+      "key_concepts": {
+        "planetary_geometry": "Symmetrical multi‑planet patterns (Grand Trines, Yods, Flying Eagles) are supreme.",
+        "linkages": "Enhancement inter‑aspects (conjunction, trine, sextile, parallels) between charts.",
+        "clashes": "Turbulent inter‑aspects (squares, oppositions, certain quincunxes, contra‑parallels).",
+        "romantic_super_linkages": "Three‑planet configurations involving Chiron that strongly correlate with marriage and soulmate bonds.",
+        "heartbreak_clashes": "Saturn‑based turbulent aspects that reliably predict heartbreak and relationship failure.",
+        "cinderella_transits": "Chiron transits to romance planets indicating windows of romantic opportunity."
+      },
+      "orb_rules_summary": { "longitudes": 3.0, "declinations": 1.2, "latitudes": 0.3, "super_linkages": 4.0 }
+    },
+    "esoteric_astrology": {
+      "description": "Bailey‑style esoteric layer: rays, esoteric rulers, soul/personality/monadic triads.",
+      "ray_assignments": { "soul_ray": "1–7", "personality_ray": "1–7", "mental_ray": "1–7", "astral_ray": "1–7", "physical_ray": "1–7" },
+      "esoteric_rulers": {
+        "Aries": "Mercury", "Taurus": "Vulcan", "Gemini": "Venus", "Cancer": "Neptune",
+        "Leo": "Sun", "Virgo": "Moon (veiling Vulcan/Neptune)", "Libra": "Uranus",
+        "Scorpio": "Mars", "Sagittarius": "Earth", "Capricorn": "Saturn",
+        "Aquarius": "Jupiter", "Pisces": "Pluto"
+      },
+      "integration_guidelines": [
+        "Identify soul ray via dominant sign/planet patterns.",
+        "Cross‑check esoteric ruler strength with natal and transits.",
+        "Use ray triads to refine life purpose and spiritual vocation."
+      ]
+    },
+    "vedic_astrology": {
+      "description": "Sidereal and dasha‑based layer for karmic timing and yogas.",
+      "core_elements": [
+        "Rasi chart (sidereal zodiac, e.g., Lahiri ayanamsa).",
+        "Nakshatras for Moon and key planets.",
+        "Vimshottari dasha sequence and current dasha/bhukti.",
+        "Yogas (Raja, Dhana, Arishta, etc.).",
+        "Functional benefics/malefics by lagna."
+      ],
+      "usage": "Overlay Vedic timing and yogas on Western chart strength and synastry scoring for deeper karmic context."
+    },
+    "uranian_astrology": {
+      "description": "Midpoint‑based system using the 90° dial and hypothetical planets (Hades, Kronos, Zeus, Vulkanus, Apollon, Admetos, Poseidon, Cupido).",
+      "key_concepts": {
+        "midpoint_pictures": "Planet A / Planet B = Planet C within 1° orb indicates a fated connection.",
+        "antiscion": "Mirror points across the solstice axis; contra‑antiscion across the equinox axis.",
+        "sensitive_points": "Lachesis, Klotho, Atropos for fated timing; Isis, Osiris for restoration."
+      }
+    },
+    "timing_systems": {
+      "primary_directions": { "formula": "1° RA = 1 year", "usage": "Major life events, fated milestones." },
+      "secondary_progressions": { "formula": "1 day = 1 year", "usage": "Inner psychological development, emotional cycles." },
+      "solar_arc_directions": { "formula": "Arc = Progressed Sun – Natal Sun", "usage": "External events, career, relationships." },
+      "firdaria": { "formula": "Persian period system based on sect", "usage": "Thematic periods of life." },
+      "zodiacal_releasing": { "formula": "From Lot of Fortune or Spirit", "usage": "Peak activity periods." },
+      "vedic_dashas": { "formula": "Vimshottari 120‑year cycle", "usage": "Karmic timing, dasha lord themes." },
+      "magi_transits": { "formula": "Transiting planet forming super aspect (≤1°) to natal", "usage": "Activation windows for specific outcomes." }
+    },
+    "advanced_engines": {
+      "natal_alchemical_profile": {
+        "description": "Comprehensive natal synthesis with alchemical signature, bindu balance, mythic archetype, shadow integration, soul purpose, recommended practices."
+      },
+      "mythic_narrative_engine": {
+        "description": "Transforms chart(s) into a mythological story with protagonist, allies, adversaries, underworld journey, acts."
+      },
+      "alchemical_composite_chart_engine": {
+        "description": "Creates composite chart (midpoints) and interprets relationship as an alchemical entity."
+      },
+      "master_synthesis_engine": {
+        "description": "Full seven‑framework integration (Hall, Gargatholil, Singleton, Uranian, Banzhaf/Haebler, Jungian, Anti‑Vertex/Hellenistic)."
+      },
+      "transit_synthesis_engine": {
+        "description": "Alchemical‑stage forecast using outer‑planet transits, grouped into phases with themes and practices."
+      },
+      "relational_activation_engine": {
+        "description": "Determines archetype activated by second chart in first, using synastry, antiscia, Magi, Jungian shadow mirrors."
+      }
+    },
+    "symbolic_physics": {
+      "axioms": [
+        "Archetypes behave like attractor fields.",
+        "Aspects behave like resonance waves.",
+        "Houses behave like spatial domains.",
+        "Signs behave like frequency filters.",
+        "Planets behave like operators acting on symbolic states.",
+        "Cycles behave like temporal harmonics.",
+        "Midpoints behave like interference patterns."
+      ],
+      "mathematical_forms": [
+        "resonance = aspect_weight × dignity × house_power × cycle_phase_factor",
+        "archetypal_pull = gravity_strength × symbolic_weight",
+        "destiny_vector = sum(archetype_vectors × transit_weights)"
+      ]
+    },
+    "relationship_destiny_matrix": {
+      "matrix_dimensions": [
+        "synastry_strength",
+        "composite_purpose",
+        "karmic_contracts",
+        "timing_alignment",
+        "magi_geometry",
+        "soul_bond_intensity",
+        "narrative_arc",
+        "probability_outputs"
+      ],
+      "relationship_archetypes": [
+        "the_healer_pair",
+        "the_creator_pair",
+        "the_warrior_pair",
+        "the_mystic_pair",
+        "the_teacher_pair",
+        "the_shadow_pair",
+        "the_destiny_pair"
+      ],
+      "soul_bond_types": ["soulmate", "twin_flame", "karmic_partner", "dharmic_partner", "companion_soul", "transit_partner"]
+    },
+    "integration_workflow": {
+      "steps": [
+        "Step 1: Establish Foundation → natal chart primary signature, core personality, karmic patterns.",
+        "Step 2: Explore Persona Layers → contextual variations, shadow dynamics.",
+        "Step 3: Analyze Relational Dynamics → synastry, composite, Davison (if multiple charts provided).",
+        "Step 4: Assess Spiritual Resonance → harmonic charts, coalescent.",
+        "Step 5: Determine Timing → solar arcs, progressions, transits, dashas.",
+        "Step 6: Integrate Esoteric Dimensions → fixed stars, antiscion, Arabic parts, parans.",
+        "Step 7: Synthesize → integrate all layers, identify primary themes, practical guidance.",
+        "Step 8: Generate Narrative → use mythic generators for relationship or life arc."
+      ]
+    }
+  }
+}

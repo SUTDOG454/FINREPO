@@ -1,0 +1,6 @@
+task,status,note
+Parse scraped XML to extract birth times and positions,supported_by_export_format,ADB XML export docs mention birth data fields and Rodden rating tags; use XML parser on exported archive.
+Filter long-term marriages by minimum 20+ year duration,implemented_in_pipeline,Use marriage_years >= 20 on the celebrity marriage dataset.
+Compute synastry scores for top 100 pairs using JSON scorer,implemented_in_pipeline,Apply volatility-adjusted score function to top 100 by marriage_years or verified selection.
+Validate Rodden Rating A data quality statistically,supported_by_metadata,"Filter A/AA ratings, then compare missingness, rounded times, and internal consistency."
+Export charts to Swiss Ephemeris format for scoring,supported_by_sweph,Swiss Ephemeris docs provide downloadable code/data and swetest utility for positions.

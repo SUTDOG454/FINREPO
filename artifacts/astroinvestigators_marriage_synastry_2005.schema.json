@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/astroinvestigators_marriage_synastry_2005.schema.json",
+  "title": "AstroInvestigators Marriage Synastry Methodology",
+  "type": "object",
+  "required": ["methodology_id","study_name","study_year","sample_design","control_generation","aspect_system","statistical_engine","replication_rules","output_labels"],
+  "properties": {
+    "methodology_id": {"type": "string"},
+    "methodology_name": {"type": "string"},
+    "methodology_aliases": {"type": "array","items": {"type": "string"}},
+    "study_date": {"type": "string","format": "date"},
+    "study_year": {"type": "integer","const": 2005},
+    "research_group": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string"},
+        "nickname": {"type": "string"},
+        "lead_researcher": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "study_purpose": {
+      "type": "object",
+      "properties": {
+        "primary_objective": {"type": "string"},
+        "secondary_objective": {"type": "string"},
+        "tertiary_objective": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "study_hypothesis": {
+      "type": "object",
+      "properties": {
+        "core_claim": {"type": "string"},
+        "rejected_simplification": {"type": "array","items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "population_definition": {
+      "type": "object",
+      "required": ["case_type","marriage_definition"],
+      "properties": {
+        "case_type": {"type": "string","const": "legally_married_couples"},
+        "marriage_definition": {"type": "string"},
+        "data_structure": {"type": "string"},
+        "individual_reuse_allowed": {"type": "boolean"},
+        "notes": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "chart_setup": {
+      "type": "object",
+      "properties": {
+        "reference_chart": {"type": "string"},
+        "outer_chart": {"type": "string"},
+        "visual_model": {"type": "string"},
+        "angle_handling": {"type": "string"},
+        "house_system": {"type": "string","const": "Placidus"},
+        "zodiac_type": {"type": "string","const": "tropical"}
+      },
+      "additionalProperties": false
+    },
+    "control_generation": {
+      "type": "object",
+      "required": ["control_strategy","control_group_runs"],
+      "properties": {
+        "control_strategy": {"type": "string"},
+        "null_model": {"type": "string"},
+        "matching_dimensions": {"type": "array","items": {"type": "string"}},
+        "control_group_runs": {"type": "array","items": {"type": "integer","enum": [15,20]}},
+        "control_pool_size_estimate": {"type": ["integer","string"]},
+        "comparison_basis": {"type": "string"},
+        "randomization_description": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "aspect_system": {
+      "type": "object",
+      "required": ["total_aspects_tested","aspect_types","orb_degrees","include_points"],
+      "properties": {
+        "total_aspects_tested": {"type": "integer","minimum": 1},
+        "aspect_types": {"type": "array","items": {"type": "string","enum": ["conjunction","sextile","square","trine","opposition"]}},
+        "orb_degrees": {"type": "number","minimum": 0},
+        "orb_policy": {"type": "string"},
+        "include_points": {"type": "array","items": {"type": "string"}},
+        "directionality": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "statistical_engine": {
+      "type": "object",
+      "required": ["primary_statistic","minimum_significance_threshold","minimum_occurrences_required"],
+      "properties": {
+        "primary_statistic": {"type": "string","const": "chi_square"},
+        "chi_square_formula_intent": {"type": "string"},
+        "minimum_significance_threshold": {"type": "number","const": 2.0},
+        "minimum_occurrences_required": {"type": "integer","const": 20},
+        "interpretive_scale": {
+          "type": "object",
+          "additionalProperties": {"type": "string"}
+        },
+        "percent_greater_than_chance": {"type": "boolean"},
+        "labeling_scheme": {
+          "type": "object",
+          "properties": {
+            "Often": {"type": "string"},
+            "Seldom": {"type": "string"},
+            "No_Influence": {"type": "string"}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "replication_rules": {
+      "type": "object",
+      "required": ["replication_passes","stability_criterion"],
+      "properties": {
+        "purpose": {"type": "string"},
+        "replication_passes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["pass_name","control_groups"],
+            "properties": {
+              "pass_name": {"type": "string"},
+              "control_groups": {"type": "integer","enum": [15,20]}
+            },
+            "additionalProperties": false
+          }
+        },
+        "stability_criterion": {"type": "string"},
+        "reported_stability_pattern": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "output_labels": {
+      "type": "object",
+      "required": ["classification_values","ranking_label","percentile_output"],
+      "properties": {
+        "ranking_label": {"type": "string"},
+        "classification_values": {"type": "array","items": {"type": "string","enum": ["Often","Seldom","No_Influence"]}},
+        "percentile_output": {"type": "string"},
+        "rank_output": {"type": "string"},
+        "tie_breaking_rule": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "weighting_engine": {
+      "type": "object",
+      "properties": {
+        "base_score_source": {"type": "string"},
+        "stability_multiplier": {"type": "string"},
+        "percentile_multiplier": {"type": "string"},
+        "category_bonus": {
+          "type": "object",
+          "properties": {
+            "vertex_node": {"type": "number"},
+            "asteroid_asteroid": {"type": "number"},
+            "node_node": {"type": "number"},
+            "angle_node": {"type": "number"},
+            "saturn_node": {"type": "number"}
+          },
+          "additionalProperties": false
+        },
+        "final_score_formula": {"type": "string"},
+        "score_floor": {"type": "number"},
+        "threshold_gate": {"type": "number"}
+      },
+      "additionalProperties": false
+    },
+    "pipeline_stages": {"type": "array","items": {"type": "string"}},
+    "event_templates": {"type": "object"},
+    "interpretive_protocol": {"type": "object"},
+    "provenance": {"type": "object"},
+    "audit": {
+      "type": "object",
+      "properties": {
+        "schema_version": {"type": "string"},
+        "created_at": {"type": "string","format": "date-time"},
+        "updated_at": {"type": "string","format": "date-time"},
+        "authoring_mode": {"type": "string"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

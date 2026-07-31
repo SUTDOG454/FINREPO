@@ -1,0 +1,30 @@
+{
+  "scoring_model": {
+    "model_name": "three_feature_marriage_strength",
+    "version": "1.0.0",
+    "features": [
+      "promise_score",
+      "timing_score",
+      "mean_weight"
+    ],
+    "weights": {
+      "promise_score": 0.4,
+      "timing_score": 0.35,
+      "mean_weight": 0.25
+    },
+    "formula": "0.40*promise_score + 0.35*timing_score + 0.25*mean_weight",
+    "thresholds": {
+      "extreme": 85,
+      "very_strong": 70,
+      "strong": 55,
+      "moderate": 40,
+      "weak": 0
+    },
+    "derived_fields": [
+      "rule_score",
+      "rule_classification",
+      "rule_pred"
+    ],
+    "training_notes": "Use pair-level aggregates only; standardize inputs before coefficient interpretation if comparing across samples."
+  }
+}

@@ -1,0 +1,1343 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://example.org/schemas/master_synastry_engine_v2.schema.json
+title: Master Synastry Engine v2
+type: object
+required:
+- engine_id
+- engine_name
+- chart_context
+- calculation_rules
+- synastry_nodes
+- scoring_rules
+- output_rules
+properties:
+  engine_id:
+    type: string
+  engine_name:
+    type: string
+  engine_version:
+    type: string
+  chart_context:
+    type: object
+    required:
+    - zodiac_type
+    - house_system
+    - reference_frame
+    properties:
+      zodiac_type:
+        type: string
+        enum:
+        - tropical
+        - sidereal
+      house_system:
+        type: string
+        enum:
+        - Placidus
+        - Equal
+        - WholeSign
+        - Koch
+        - Regiomontanus
+        - Campanus
+        - Topocentric
+      reference_frame:
+        type: string
+        enum:
+        - natal
+        - synastry
+        - composite
+        - davison
+        - harmonic
+        - magi
+        - uranian
+      ayanamsa:
+        type: string
+      orb_standard:
+        type: string
+    additionalProperties: false
+  calculation_rules:
+    type: object
+    required:
+    - core_aspects
+    - orb_rules
+    - harmonic_rules
+    - magi_rules
+    - uranian_rules
+    properties:
+      core_aspects:
+        type: object
+        properties:
+          include_conjunction:
+            type: boolean
+            default: true
+          include_sextile:
+            type: boolean
+            default: true
+          include_square:
+            type: boolean
+            default: true
+          include_trine:
+            type: boolean
+            default: true
+          include_opposition:
+            type: boolean
+            default: true
+        additionalProperties: false
+      orb_rules:
+        type: object
+        properties:
+          default_orb:
+            type: number
+            minimum: 0
+          angle_orb:
+            type: number
+            minimum: 0
+          planet_orb:
+            type: number
+            minimum: 0
+          midpoint_orb:
+            type: number
+            minimum: 0
+          vertex_orb:
+            type: number
+            minimum: 0
+        additionalProperties: false
+      harmonic_rules:
+        type: object
+        properties:
+          enabled:
+            type: boolean
+          harmonics_to_compute:
+            type: array
+            items:
+              type: integer
+              minimum: 1
+              maximum: 72
+          harmonic_match_policy:
+            type: string
+            enum:
+            - exact
+            - nearby_with_orb
+            - midpoint_sensitive
+          harmonic_weights:
+            type: object
+            properties:
+              7th:
+                type: number
+                minimum: 0.85
+                maximum: 1.4
+              9th:
+                type: number
+                minimum: 0.9
+                maximum: 1.45
+              11th:
+                type: number
+                minimum: 0.8
+                maximum: 1.3
+              13th:
+                type: number
+                minimum: 0.8
+                maximum: 1.25
+              5th:
+                type: number
+                minimum: 0.85
+                maximum: 1.35
+              24th:
+                type: number
+                minimum: 0.75
+                maximum: 1.2
+              32th:
+                type: number
+                minimum: 0.7
+                maximum: 1.15
+            additionalProperties: true
+          harmonic_relationship_semantics:
+            type: object
+            properties:
+              5th:
+                type: string
+                const: romantic creativity, attraction, stylish affinity, quintile-like
+                  talent resonance
+              7th:
+                type: string
+                const: spiritual focus, inspired compatibility, fate-like patterning,
+                  skilled intimacy
+              9th:
+                type: string
+                const: marriage, trust, soul-purpose resonance, novile-like bonding
+              11th:
+                type: string
+                const: instability, yearning, idealism, restless change, unconventional
+                  rapport
+              13th:
+                type: string
+                const: specialized transformational patterning, refinement through
+                  pressure
+              24th:
+                type: string
+                const: subtle integration, layered confirmation, fine-grain relational
+                  modulation
+              32th:
+                type: string
+                const: micro-pattern confirmation, precision resonance, subtle repetition
+            additionalProperties: false
+        additionalProperties: false
+      magi_rules:
+        type: object
+        properties:
+          enabled:
+            type: boolean
+          allowed_points:
+            type: array
+            items:
+              type: string
+              enum:
+              - Sun
+              - Moon
+              - Mercury
+              - Venus
+              - Mars
+              - Jupiter
+              - Saturn
+              - Pluto
+              - Chiron
+              - Juno
+              - Ceres
+              - Pallas
+              - Vesta
+          aspect_policy:
+            type: object
+            additionalProperties:
+              type: boolean
+        additionalProperties: false
+      uranian_rules:
+        type: object
+        properties:
+          enabled:
+            type: boolean
+          midpoints:
+            type: array
+            items:
+              type: string
+          planetary_pictures:
+            type: array
+            items:
+              type: string
+          midpoint_orb:
+            type: number
+            minimum: 0
+        additionalProperties: false
+    additionalProperties: false
+  synastry_nodes:
+    type: object
+    required:
+    - sun_moon_midpoint
+    - moon_vertex
+    - north_node_vertex
+    properties:
+      sun_moon_midpoint:
+        type: object
+        required:
+        - enabled
+        - category
+        - priority_rank
+        - base_weight
+        - aspect_weights
+        - orb_rules
+        properties:
+          enabled:
+            type: boolean
+            const: true
+          category:
+            type: string
+            enum:
+            - core_bonding
+          priority_rank:
+            type: integer
+            minimum: 1
+            maximum: 10
+          base_weight:
+            type: number
+            minimum: 1.1
+            maximum: 1.6
+          aspect_weights:
+            type: object
+            properties:
+              conjunction:
+                type: number
+                minimum: 1.0
+                maximum: 1.6
+              opposition:
+                type: number
+                minimum: 0.9
+                maximum: 1.3
+              trine:
+                type: number
+                minimum: 0.7
+                maximum: 1.2
+              sextile:
+                type: number
+                minimum: 0.6
+                maximum: 1.1
+              square:
+                type: number
+                minimum: 0.7
+                maximum: 1.1
+            additionalProperties: false
+          orb_rules:
+            type: object
+            required:
+            - best_orb_max
+            - strong_orb_max
+            - preferred_orb_max
+            - secondary_orb_max
+            properties:
+              best_orb_max:
+                type: number
+                minimum: 0
+                maximum: 1.0
+              strong_orb_max:
+                type: number
+                minimum: 0
+                maximum: 1.5
+              preferred_orb_max:
+                type: number
+                minimum: 0
+                maximum: 2.0
+              secondary_orb_max:
+                type: number
+                minimum: 0
+                maximum: 2.5
+            additionalProperties: false
+          synastry_role:
+            type: string
+            enum:
+            - core_relationship_resonance
+            - emotional_synthesis
+            - bonding_anchor
+          supporting_layers:
+            type: object
+            properties:
+              vertex_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              venus_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              saturn_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              juno_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic7_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic9_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic5_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic11_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.4
+              harmonic13_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.4
+              harmonic24_boost:
+                type: number
+                minimum: 0.75
+                maximum: 1.25
+              harmonic32_boost:
+                type: number
+                minimum: 0.7
+                maximum: 1.2
+            additionalProperties: false
+        additionalProperties: false
+      moon_vertex:
+        type: object
+        required:
+        - enabled
+        - category
+        - priority_rank
+        - base_weight
+        - aspect_weights
+        - orb_rules
+        properties:
+          enabled:
+            type: boolean
+            const: true
+          category:
+            type: string
+            enum:
+            - trigger_bonding
+          priority_rank:
+            type: integer
+            minimum: 1
+            maximum: 10
+          base_weight:
+            type: number
+            minimum: 1.0
+            maximum: 1.5
+          aspect_weights:
+            type: object
+            properties:
+              conjunction:
+                type: number
+                minimum: 0
+                maximum: 2
+              opposition:
+                type: number
+                minimum: 0
+                maximum: 2
+              trine:
+                type: number
+                minimum: 0
+                maximum: 2
+              sextile:
+                type: number
+                minimum: 0
+                maximum: 2
+              square:
+                type: number
+                minimum: 0
+                maximum: 2
+            additionalProperties: false
+          orb_rules:
+            type: object
+            required:
+            - best_orb_max
+            - strong_orb_max
+            - preferred_orb_max
+            - secondary_orb_max
+            properties:
+              best_orb_max:
+                type: number
+                minimum: 0
+                maximum: 1.0
+              strong_orb_max:
+                type: number
+                minimum: 0
+                maximum: 1.5
+              preferred_orb_max:
+                type: number
+                minimum: 0
+                maximum: 2.0
+              secondary_orb_max:
+                type: number
+                minimum: 0
+                maximum: 2.5
+            additionalProperties: false
+          synastry_role:
+            type: string
+            enum:
+            - fated_contact
+            - emotional_recognition
+            - long_term_supportive
+            - intense_compulsive
+            - bonding
+          supporting_layers:
+            type: object
+            properties:
+              classical_synastry_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              sun_moon_midpoint_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              venus_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              saturn_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              juno_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic7_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic9_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic5_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic11_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.4
+              harmonic13_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.4
+              harmonic24_boost:
+                type: number
+                minimum: 0.75
+                maximum: 1.25
+              harmonic32_boost:
+                type: number
+                minimum: 0.7
+                maximum: 1.2
+            additionalProperties: false
+          penalty_layers:
+            type: object
+            properties:
+              malefic_without_support:
+                type: number
+                minimum: 0.5
+                maximum: 1.0
+              wide_orb_penalty:
+                type: number
+                minimum: 0.5
+                maximum: 1.0
+              isolated_without_classical_support:
+                type: number
+                minimum: 0.5
+                maximum: 1.0
+            additionalProperties: false
+        additionalProperties: false
+      north_node_vertex:
+        type: object
+        required:
+        - enabled
+        - category
+        - priority_rank
+        - base_weight
+        - orb_rules
+        properties:
+          enabled:
+            type: boolean
+            const: true
+          category:
+            type: string
+            enum:
+            - karmic_trigger
+          priority_rank:
+            type: integer
+            minimum: 1
+            maximum: 10
+          base_weight:
+            type: number
+            minimum: 0.9
+            maximum: 1.2
+          aspect_weights:
+            type: object
+            properties:
+              conjunction:
+                type: number
+                minimum: 0
+                maximum: 2
+              opposition:
+                type: number
+                minimum: 0
+                maximum: 2
+              trine:
+                type: number
+                minimum: 0
+                maximum: 2
+              sextile:
+                type: number
+                minimum: 0
+                maximum: 2
+              square:
+                type: number
+                minimum: 0
+                maximum: 2
+            additionalProperties: false
+          orb_rules:
+            type: object
+            required:
+            - best_orb_max
+            - strong_orb_max
+            - preferred_orb_max
+            - secondary_orb_max
+            properties:
+              best_orb_max:
+                type: number
+                minimum: 0
+                maximum: 1.5
+              strong_orb_max:
+                type: number
+                minimum: 0
+                maximum: 2.0
+              preferred_orb_max:
+                type: number
+                minimum: 0
+                maximum: 2.5
+              secondary_orb_max:
+                type: number
+                minimum: 0
+                maximum: 3.5
+            additionalProperties: false
+          synastry_role:
+            type: string
+            enum:
+            - karmic_reinforcement
+            - destiny_marker
+            - secondary_trigger
+          supporting_layers:
+            type: object
+            properties:
+              vertex_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              sun_moon_midpoint_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic7_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic9_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic5_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.5
+              harmonic11_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.4
+              harmonic13_boost:
+                type: number
+                minimum: 0.8
+                maximum: 1.4
+              harmonic24_boost:
+                type: number
+                minimum: 0.75
+                maximum: 1.25
+              harmonic32_boost:
+                type: number
+                minimum: 0.7
+                maximum: 1.2
+            additionalProperties: false
+        additionalProperties: false
+      relationship_marriage_tree:
+        type: object
+        required:
+        - core_archetype
+        - primary_axis
+        - primary_node
+        - modifier_nodes
+        - interpretation_nodes
+        properties:
+          core_archetype:
+            type: string
+            const: Social Synthesis and Partnership
+          primary_axis:
+            type: string
+            const: VE/CU
+          formula_logic:
+            type: string
+            const: VE + CU - AR = Focal Point
+          primary_node:
+            type: object
+            required:
+            - name
+            - role
+            - base_weight
+            - orb_rules
+            properties:
+              name:
+                type: string
+                const: VE/CU
+              role:
+                type: string
+                const: Domestic Soul / Core Marriage Bond
+              base_weight:
+                type: number
+                minimum: 1.1
+                maximum: 1.6
+              orb_rules:
+                type: object
+                properties:
+                  best_orb_max:
+                    type: number
+                    const: 1.0
+                  strong_orb_max:
+                    type: number
+                    minimum: 1.0
+                    maximum: 1.5
+                  preferred_orb_max:
+                    type: number
+                    minimum: 1.5
+                    maximum: 2.0
+                  secondary_orb_max:
+                    type: number
+                    minimum: 2.0
+                    maximum: 2.5
+                required:
+                - best_orb_max
+                - strong_orb_max
+                - preferred_orb_max
+                - secondary_orb_max
+                additionalProperties: false
+            additionalProperties: false
+          modifier_nodes:
+            type: array
+            items:
+              type: object
+              required:
+              - name
+              - role
+              - weight_modifier
+              properties:
+                name:
+                  type: string
+                  enum:
+                  - MO/VE/CU
+                  - SA/VE/CU
+                  - UR/VE/CU
+                  - HA/VE/CU
+                  - JU/VE/CU
+                  - AR/VE/CU
+                role:
+                  type: string
+                weight_modifier:
+                  type: number
+                  minimum: 0.7
+                  maximum: 1.4
+                orb_profile:
+                  type: string
+                  enum:
+                  - tight
+                  - standard
+                  - broad
+                  - public_amplifier
+              additionalProperties: false
+          interpretation_nodes:
+            type: object
+            properties:
+              MO/VE/CU:
+                type: string
+                const: Emotional nesting; deep emotional identity with partnership
+                  and family
+              SA/VE/CU:
+                type: string
+                const: Traditional bond; duty-heavy, restrictive, enduring relationship
+                  structure
+              UR/VE/CU:
+                type: string
+                const: Electric connection; sudden, unconventional, unstable attraction/bonding
+              HA/VE/CU:
+                type: string
+                const: Karmic burden; caregiving, debt, or heavy relational obligations
+              JU/VE/CU:
+                type: string
+                const: Golden union; happiness, abundance, social uplift, and relational
+                  growth
+              AR/VE/CU:
+                type: string
+                const: Public marriage; the relationship becomes visible, defining,
+                  or socially prominent
+            additionalProperties: false
+          scoring_behavior:
+            type: object
+            properties:
+              public_visibility_multiplier:
+                type: number
+                default: 1.15
+              happiness_multiplier:
+                type: number
+                default: 1.12
+              duty_multiplier:
+                type: number
+                default: 1.06
+              instability_penalty:
+                type: number
+                default: 0.92
+            additionalProperties: false
+        additionalProperties: false
+      leadership_tree_ZE_KR:
+        type: object
+        required:
+        - core_archetype
+        - primary_axis
+        - primary_node
+        - modifier_nodes
+        - interpretation_nodes
+        properties:
+          core_archetype:
+            type: string
+            const: Creative Mastery and Executive Power
+          primary_axis:
+            type: string
+            const: ZE/KR
+          formula_logic:
+            type: string
+            const: ZE + KR - AR = Focal Point
+          primary_node:
+            type: object
+            required:
+            - name
+            - role
+            - base_weight
+            properties:
+              name:
+                type: string
+                const: ZE/KR
+              role:
+                type: string
+                const: Leadership / Mastery Core
+              base_weight:
+                type: number
+                minimum: 1.0
+                maximum: 1.45
+            additionalProperties: false
+          modifier_nodes:
+            type: array
+            items:
+              type: object
+              required:
+              - name
+              - role
+              - weight_modifier
+              properties:
+                name:
+                  type: string
+                  enum:
+                  - MC/ZE/KR
+                  - MA/ZE/KR
+                  - ME/ZE/KR
+                  - JU/ZE/KR
+                  - VU/ZE/KR
+                  - AR/ZE/KR
+                role:
+                  type: string
+                weight_modifier:
+                  type: number
+                  minimum: 0.7
+                  maximum: 1.4
+              additionalProperties: false
+          interpretation_nodes:
+            type: object
+            properties:
+              MC/ZE/KR:
+                type: string
+              MA/ZE/KR:
+                type: string
+              ME/ZE/KR:
+                type: string
+              JU/ZE/KR:
+                type: string
+              VU/ZE/KR:
+                type: string
+              AR/ZE/KR:
+                type: string
+            additionalProperties: false
+        additionalProperties: false
+      intellect_tree_ME_AP:
+        type: object
+        required:
+        - core_archetype
+        - primary_axis
+        - primary_node
+        - modifier_nodes
+        - interpretation_nodes
+        properties:
+          core_archetype:
+            type: string
+            const: Communication and Intellect Expansion
+          primary_axis:
+            type: string
+            const: ME/AP
+          formula_logic:
+            type: string
+            const: ME + AP - AR = Focal Point
+          primary_node:
+            type: object
+            required:
+            - name
+            - role
+            - base_weight
+            properties:
+              name:
+                type: string
+                const: ME/AP
+              role:
+                type: string
+                const: Intellect / Research Core
+              base_weight:
+                type: number
+                minimum: 0.95
+                maximum: 1.35
+            additionalProperties: false
+          modifier_nodes:
+            type: array
+            items:
+              type: object
+              required:
+              - name
+              - role
+              - weight_modifier
+              properties:
+                name:
+                  type: string
+                  enum:
+                  - MC/ME/AP
+                  - JU/ME/AP
+                  - SA/ME/AP
+                  - UR/ME/AP
+                  - KR/ME/AP
+                  - AR/ME/AP
+                role:
+                  type: string
+                weight_modifier:
+                  type: number
+                  minimum: 0.7
+                  maximum: 1.35
+              additionalProperties: false
+          interpretation_nodes:
+            type: object
+            properties:
+              MC/ME/AP:
+                type: string
+              JU/ME/AP:
+                type: string
+              SA/ME/AP:
+                type: string
+              UR/ME/AP:
+                type: string
+              KR/ME/AP:
+                type: string
+              AR/ME/AP:
+                type: string
+            additionalProperties: false
+        additionalProperties: false
+      creative_obstacle_tree_MA_AD:
+        type: object
+        required:
+        - core_archetype
+        - primary_axis
+        - primary_node
+        - modifier_nodes
+        - interpretation_nodes
+        properties:
+          core_archetype:
+            type: string
+            const: Concentrated Effort and Productive Resistance
+          primary_axis:
+            type: string
+            const: MA/AD
+          formula_logic:
+            type: string
+            const: MA + AD - AR = Focal Point
+          primary_node:
+            type: object
+            required:
+            - name
+            - role
+            - base_weight
+            properties:
+              name:
+                type: string
+                const: MA/AD
+              role:
+                type: string
+                const: Action Under Constraint
+              base_weight:
+                type: number
+                minimum: 0.95
+                maximum: 1.35
+            additionalProperties: false
+          modifier_nodes:
+            type: array
+            items:
+              type: object
+              required:
+              - name
+              - role
+              - weight_modifier
+              properties:
+                name:
+                  type: string
+                  enum:
+                  - MC/MA/AD
+                  - SA/MA/AD
+                  - ME/MA/AD
+                  - JU/MA/AD
+                  - UR/MA/AD
+                  - AR/MA/AD
+                role:
+                  type: string
+                weight_modifier:
+                  type: number
+                  minimum: 0.7
+                  maximum: 1.35
+              additionalProperties: false
+          interpretation_nodes:
+            type: object
+            properties:
+              MC/MA/AD:
+                type: string
+              SA/MA/AD:
+                type: string
+              ME/MA/AD:
+                type: string
+              JU/MA/AD:
+                type: string
+              UR/MA/AD:
+                type: string
+              AR/MA/AD:
+                type: string
+            additionalProperties: false
+        additionalProperties: false
+      wealth_tree_JU_PL:
+        type: object
+        required:
+        - core_archetype
+        - primary_axis
+        - primary_node
+        - modifier_nodes
+        - interpretation_nodes
+        properties:
+          core_archetype:
+            type: string
+            const: Transformative Wealth and Power
+          primary_axis:
+            type: string
+            const: JU/PL
+          formula_logic:
+            type: string
+            const: JU + PL - AR = Focal Point
+          primary_node:
+            type: object
+            required:
+            - name
+            - role
+            - base_weight
+            properties:
+              name:
+                type: string
+                const: JU/PL
+              role:
+                type: string
+                const: Wealth / Power Core
+              base_weight:
+                type: number
+                minimum: 1.0
+                maximum: 1.5
+            additionalProperties: false
+          modifier_nodes:
+            type: array
+            items:
+              type: object
+              required:
+              - name
+              - role
+              - weight_modifier
+              properties:
+                name:
+                  type: string
+                  enum:
+                  - MC/JU/PL
+                  - AS/JU/PL
+                  - ME/JU/PL
+                  - KU/JU/PL
+                  - VU/JU/PL
+                  - AR/JU/PL
+                role:
+                  type: string
+                weight_modifier:
+                  type: number
+                  minimum: 0.7
+                  maximum: 1.4
+              additionalProperties: false
+          interpretation_nodes:
+            type: object
+            properties:
+              MC/JU/PL:
+                type: string
+              AS/JU/PL:
+                type: string
+              ME/JU/PL:
+                type: string
+              KR/JU/PL:
+                type: string
+              VU/JU/PL:
+                type: string
+              AR/JU/PL:
+                type: string
+            additionalProperties: false
+        additionalProperties: false
+    additionalProperties: false
+  scoring_rules:
+    type: object
+    required:
+    - chi_square_to_score
+    - significance_gate
+    - strength_tiers
+    - category_weights
+    properties:
+      chi_square_to_score:
+        type: object
+        properties:
+          transform:
+            type: string
+            enum:
+            - linear
+            - logistic
+            - sqrt
+            - piecewise
+          floor:
+            type: number
+            default: 0
+          ceiling:
+            type: number
+            default: 100
+          significance_floor:
+            type: number
+            const: 2.0
+          occurrence_floor:
+            type: integer
+            const: 20
+        additionalProperties: false
+      significance_gate:
+        type: object
+        properties:
+          min_chi_square:
+            type: number
+            const: 2.0
+          min_occurrences:
+            type: integer
+            const: 20
+          require_replication:
+            type: boolean
+            default: true
+        additionalProperties: false
+      strength_tiers:
+        type: object
+        properties:
+          'null':
+            type: number
+            maximum: 0
+          weak:
+            type: number
+          moderate:
+            type: number
+          strong:
+            type: number
+          very_strong:
+            type: number
+          extreme:
+            type: number
+        additionalProperties: false
+      category_weights:
+        type: object
+        properties:
+          classical_synastry:
+            type: number
+            default: 1.0
+          harmonic7:
+            type: number
+            default: 1.0
+          harmonic9:
+            type: number
+            default: 1.0
+          magi:
+            type: number
+            default: 1.0
+          uranian:
+            type: number
+            default: 1.0
+          composite:
+            type: number
+            default: 1.0
+          davison:
+            type: number
+            default: 1.0
+          harmonic5:
+            type: number
+            default: 1.0
+          harmonic11:
+            type: number
+            default: 1.0
+          harmonic13:
+            type: number
+            default: 1.0
+          harmonic24:
+            type: number
+            default: 1.0
+          harmonic32:
+            type: number
+            default: 1.0
+        additionalProperties: false
+      point_weights:
+        type: object
+        additionalProperties:
+          type: number
+      aspect_weights:
+        type: object
+        additionalProperties:
+          type: number
+      replication_multiplier:
+        type: object
+        properties:
+          single_pass:
+            type: number
+            default: 1.0
+          two_pass_confirmed:
+            type: number
+            default: 1.15
+          cross_system_confirmed:
+            type: number
+            default: 1.25
+          top_rank_stable:
+            type: number
+            default: 1.35
+        additionalProperties: false
+      node_domain_weights:
+        type: object
+        properties:
+          relationship_marriage_tree:
+            type: number
+            default: 1.25
+          leadership_tree_ZE_KR:
+            type: number
+            default: 1.05
+          intellect_tree_ME_AP:
+            type: number
+            default: 1.0
+          creative_obstacle_tree_MA_AD:
+            type: number
+            default: 0.98
+          wealth_tree_JU_PL:
+            type: number
+            default: 1.1
+        additionalProperties: false
+      harmonic_layer_weights:
+        type: object
+        properties:
+          5th:
+            type: number
+            default: 1.05
+          7th:
+            type: number
+            default: 1.08
+          9th:
+            type: number
+            default: 1.12
+          11th:
+            type: number
+            default: 0.98
+          13th:
+            type: number
+            default: 0.96
+          24th:
+            type: number
+            default: 0.94
+          32th:
+            type: number
+            default: 0.92
+        additionalProperties: false
+    additionalProperties: false
+  output_rules:
+    type: object
+    required:
+    - score_label_set
+    - report_fields
+    properties:
+      score_label_set:
+        type: array
+        items:
+          type: string
+          enum:
+          - Often
+          - Seldom
+          - No_Influence
+          - Bonding
+          - Clash
+          - Neutral
+      report_fields:
+        type: array
+        items:
+          type: string
+        default:
+        - relationship_tree
+        - leadership_tree
+        - wealth_tree
+        - intellect_tree
+        - creative_obstacle_tree
+        - harmonic_layer
+        - overall_score
+      include_confidence:
+        type: boolean
+        default: true
+      include_replication_summary:
+        type: boolean
+        default: true
+      include_method_origin:
+        type: boolean
+        default: true
+    additionalProperties: false
+  validation_rules:
+    type: object
+    properties:
+      vertex_angle_orb_max:
+        type: number
+        minimum: 0
+        maximum: 2.0
+      moon_vertex_houses:
+        type: array
+        items:
+          type: integer
+          enum:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+      harmonic_vertex_allowed:
+        type: boolean
+      house_overlay_enum:
+        type: array
+        items:
+          type: string
+          enum:
+          - 1st
+          - 2nd
+          - 3rd
+          - 4th
+          - 5th
+          - 6th
+          - 7th
+          - 8th
+          - 9th
+          - 10th
+          - 11th
+          - 12th
+      relationship_tree_required:
+        type: boolean
+        const: true
+    additionalProperties: false
+additionalProperties: false
+engine_version: 3.0.0

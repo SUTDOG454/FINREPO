@@ -1,0 +1,74 @@
+{
+  "methodology": {
+    "stat_thresholds": {
+      "minimum_significance_threshold": 2.0,
+      "chi_square_5_0": "strong_effect",
+      "chi_square_7_10": "very_strong_effect",
+      "chi_square_above_10": "top_tier_extreme"
+    },
+    "replication_rules": {
+      "run_1_controls": 15,
+      "run_2_controls": 20,
+      "stability_criterion": "top_effects_persist_across_runs"
+    },
+    "weighting_integration": {
+      "category_bonus": {
+        "vertex_node": 1.3,
+        "asteroid_asteroid": 1.2,
+        "node_node": 1.2,
+        "angle_node": 1.1,
+        "saturn_node": 1.1
+      }
+    }
+  },
+  "examples": [
+    {
+      "aspect": "Vertex-Node conj",
+      "chi_square": 14.1,
+      "percentile": 100.0,
+      "stability_factor": 1.0,
+      "category_bonus": 1.3,
+      "normalized_weight": 18.330000000000002
+    },
+    {
+      "aspect": "Ceres-Ceres",
+      "chi_square": 12.1,
+      "percentile": 99.9,
+      "stability_factor": 1.0,
+      "category_bonus": 1.2,
+      "normalized_weight": 14.50548
+    },
+    {
+      "aspect": "PoF-Pluto",
+      "chi_square": 11.6,
+      "percentile": 99.9,
+      "stability_factor": 1.0,
+      "category_bonus": 1.0,
+      "normalized_weight": 11.588400000000002
+    },
+    {
+      "aspect": "Saturn-Node sextile",
+      "chi_square": 9.5,
+      "percentile": 99.5,
+      "stability_factor": 1.0,
+      "category_bonus": 1.1,
+      "normalized_weight": 10.397750000000002
+    },
+    {
+      "aspect": "Venus-Mars sextile",
+      "chi_square": 5.0,
+      "percentile": 97.5,
+      "stability_factor": 1.0,
+      "category_bonus": 1.0,
+      "normalized_weight": 4.875
+    },
+    {
+      "aspect": "Below threshold",
+      "chi_square": 1.8,
+      "percentile": 90.0,
+      "stability_factor": 1.0,
+      "category_bonus": 1.0,
+      "normalized_weight": 0.0
+    }
+  ]
+}

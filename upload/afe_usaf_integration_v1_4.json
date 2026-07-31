@@ -1,0 +1,259 @@
+{
+  "document_id": "afe_usaf_integration_v1",
+  "version": "1.0",
+  "created": "2026-06-25",
+  "title": "AFE \u00d7 USAF Integration Framework \u2014 Financial Confirmation Layer for the Astrological Financial Engine",
+  "purpose": "Maps the Universal Security Analysis Framework's 11 layers and ~500-600 financial indicators onto AFE's existing astrological confluence engine, producing a dual-engine (astro + financial) signal architecture that feeds the same compute_features.py -> locked_charts -> run_analysis.R (brms) -> results DB -> FastAPI/Plumber pipeline.",
+  "design_principle": "USAF indicators are NOT individually mapped 1:1 to planetary bodies (500+ indicators would dilute signal and explode the hypothesis space). Instead, USAF's 11 layers are collapsed into 22 financial signal categories at the same granularity as your existing AFE sector/asteroid confluence logic. Each category gets astrological correlate(s), a confluence rule, and a hypothesis ID consistent with your AFE-v1 numbering and skeptical Cauchy(0,0.3) prior convention.",
+  "note_on_asteroid_sector_mapping": "This file references your existing 18 asteroid/centaur -> S&P 500 sector ETF mapping (from your AFE sector-asteroid framework JSON) via lookup_key only \u2014 it does NOT redefine those assignments. The 'astrological_correlates' below use planetary bodies (Sun through Pluto + Chiron) as the primary layer since these generalize across sectors; cross-reference your asteroid file for sector-specific overlays (e.g. swap in Vesta for Energy, Pallas for Tech, Ceres for Consumer Staples, etc.) at runtime via the lookup_key field.",
+  "draft_asteroid_sector_lookup_table_UNVERIFIED": {
+    "status": "PLACEHOLDER \u2014 NOT YOUR ACTUAL FILE. Could not locate your real 18-body sector-asteroid mapping in Google Drive (searched by name and full-text for 'AFE', 'asteroid', 'sector', 'Boolean confluence', 'walk-forward validation', 'hypothesis_id', 'sector-asteroid', 'Financial Astrology Engine' \u2014 no match). This table uses commonly-cited financial-astrology asteroid/sector associations as a scaffold only. Replace entirely once you supply your actual framework.",
+    "lookup_table": [
+      {"lookup_key": "ceres_consumer_staples", "body": "Ceres", "body_type": "dwarf planet/asteroid", "sector_GICS": "Consumer Staples", "rationale_draft": "agriculture, sustenance, basic needs"},
+      {"lookup_key": "pallas_technology", "body": "Pallas", "body_type": "asteroid", "sector_GICS": "Information Technology", "rationale_draft": "strategic intelligence, pattern recognition, craft"},
+      {"lookup_key": "juno_real_estate", "body": "Juno", "body_type": "asteroid", "sector_GICS": "Real Estate", "rationale_draft": "contracts, partnerships, binding agreements"},
+      {"lookup_key": "vesta_energy", "body": "Vesta", "body_type": "asteroid", "sector_GICS": "Energy", "rationale_draft": "resource stewardship, sustained flame/output"},
+      {"lookup_key": "astraea_financials", "body": "Astraea", "body_type": "asteroid", "sector_GICS": "Financials", "rationale_draft": "justice, balance, regulatory equilibrium"},
+      {"lookup_key": "hygiea_healthcare", "body": "Hygiea", "body_type": "asteroid", "sector_GICS": "Health Care", "rationale_draft": "public health, hygiene, preventive systems"},
+      {"lookup_key": "panacea_pharma", "body": "Panacea", "body_type": "asteroid", "sector_GICS": "Health Care (Pharma sub-industry)", "rationale_draft": "remedy, cure-seeking, drug development"},
+      {"lookup_key": "eros_consumer_discretionary", "body": "Eros", "body_type": "asteroid", "sector_GICS": "Consumer Discretionary", "rationale_draft": "desire-driven spending, luxury, attraction"},
+      {"lookup_key": "psyche_communication", "body": "Psyche", "body_type": "asteroid", "sector_GICS": "Communication Services", "rationale_draft": "connection, media, psychic/soul transmission"},
+      {"lookup_key": "fortuna_financials_speculative", "body": "Fortuna", "body_type": "asteroid", "sector_GICS": "Financials (speculative/broad-market timing)", "rationale_draft": "luck, fortune, market timing windows"},
+      {"lookup_key": "chiron_biotech", "body": "Chiron", "body_type": "centaur", "sector_GICS": "Health Care (Biotech sub-industry)", "rationale_draft": "wounded healer, breakthrough-via-affliction"},
+      {"lookup_key": "pholus_energy_transformation", "body": "Pholus", "body_type": "centaur", "sector_GICS": "Energy (transition/alternative sub-industry)", "rationale_draft": "small cause/large consequence, catalytic transformation"},
+      {"lookup_key": "nessus_financials_distress", "body": "Nessus", "body_type": "centaur", "sector_GICS": "Financials (credit/distress overlay)", "rationale_draft": "toxic legacy, hidden debt, karmic leverage"},
+      {"lookup_key": "chariklo_real_estate_boundaries", "body": "Chariklo", "body_type": "centaur", "sector_GICS": "Real Estate (land/boundary overlay)", "rationale_draft": "terrain, boundaries, civility of structure"},
+      {"lookup_key": "hylonome_materials", "body": "Hylonome", "body_type": "centaur", "sector_GICS": "Materials", "rationale_draft": "grief, environmental/resource depletion"},
+      {"lookup_key": "asbolus_industrials", "body": "Asbolus", "body_type": "centaur", "sector_GICS": "Industrials", "rationale_draft": "omen-reading, foresight in production cycles"},
+      {"lookup_key": "lilith_short_overlay", "body": "Lilith (Dark Moon)", "body_type": "lunar node/hypothetical point", "sector_GICS": "Cross-sector (speculative/short-side overlay)", "rationale_draft": "shadow positioning, contrarian/short-bias signal"},
+      {"lookup_key": "demeter_utilities", "body": "Demeter (alt. Ceres dispositor)", "body_type": "asteroid", "sector_GICS": "Utilities", "rationale_draft": "provision, cyclical harvest/output reliability"}
+    ],
+    "usage_note": "Each financial_signal_categories entry with sector_lookup_key='use_asteroid_sector_map' should resolve against THIS table only until your real file is supplied \u2014 treat all 18 rows above as low-confidence/draft."
+  },
+
+  "source_documents": [
+    "Investment theory extraction Parts 95-115 (Separation Theorem through Comprehensive Meta-Framework)",
+    "Investment theory extraction Parts 116-130 (Performance Persistence through Integrated Research Pipeline)",
+    "Universal Security Analysis Framework (USAF) - 11 layers, composite scoring system",
+    "Universal Security Analysis Testing Methodology (USATM) - 14-phase testing architecture, folded in as validation_testing_framework"
+  ],
+
+  "usaf_layer_index": [
+    {"layer": 1, "name": "Data Collection Engine", "subdomains": ["Market Data", "Fundamental Data", "Economic Data", "Alternative Data"]},
+    {"layer": 2, "name": "Fundamental Analysis Engine", "subdomains": ["Profitability", "Liquidity", "Solvency", "Efficiency", "Growth"]},
+    {"layer": 3, "name": "Economic and Industry Analysis", "subdomains": ["Macro", "Industry"]},
+    {"layer": 4, "name": "Competitive Advantage Analysis", "subdomains": ["Economic Moat"]},
+    {"layer": 5, "name": "Valuation Engine", "subdomains": ["Relative Valuation", "DCF", "Dividend Models", "Residual Income"]},
+    {"layer": 6, "name": "Technical Analysis Engine", "subdomains": ["Trend", "Momentum", "Volatility", "Volume"]},
+    {"layer": 7, "name": "Sentiment Engine", "subdomains": ["Positioning", "Options Skew", "Fund Flows"]},
+    {"layer": 8, "name": "Quantitative Analysis Engine", "subdomains": ["Statistical", "Risk Metrics", "Factor Exposures"]},
+    {"layer": 9, "name": "Financial Distress Engine", "subdomains": ["Altman Z-Score", "Cash Burn", "Covenant Risk"]},
+    {"layer": 10, "name": "Portfolio Integration Engine", "subdomains": ["Expected Return", "Risk Estimation", "Position Sizing"]},
+    {"layer": 11, "name": "Composite Scoring System", "subdomains": ["7-component weighted score", "Decision Rules"]},
+    {"layer": "extended", "name": "Performance/Forecast/Microstructure/ML/Alt-Data (Parts 116-130)", "subdomains": ["Performance Persistence", "Forecast Revisions", "Price Discovery", "Liquidity", "Downside Protection", "Process Control", "ML Investment", "Alternative Data", "Dynamic Allocation", "Stress", "Extreme Events", "Risk Budgeting", "Capacity", "Manager Evaluation"]}
+  ],
+
+  "financial_signal_categories": [
+    {"category_id": "FSC-01", "name": "Profitability & Margin Trend", "usaf_source": "Layer 2", "key_indicators": ["Gross/Operating/Net Margin", "ROA", "ROE", "ROIC"], "bullish": "Margins expanding, ROIC > WACC, ROE rising", "bearish": "Margin compression, ROIC < cost of capital", "astrological_correlates": [{"body": "Jupiter", "rationale": "expansion, growth, abundance"}, {"body": "Venus", "rationale": "valuation of resources, return generation"}], "sector_lookup_key": "use_asteroid_sector_map"},
+    {"category_id": "FSC-02", "name": "Liquidity & Working Capital", "usaf_source": "Layer 2", "key_indicators": ["Current/Quick/Cash Ratio", "Operating Cash Flow"], "bullish": "Ratios > thresholds, positive working capital", "bearish": "Liquidity deterioration, external financing dependence", "astrological_correlates": [{"body": "Moon", "rationale": "fluidity, short-term flow, reflexive sentiment"}, {"body": "Mercury", "rationale": "circulation, exchange, quick movement"}]},
+    {"category_id": "FSC-03", "name": "Solvency & Leverage", "usaf_source": "Layer 2", "key_indicators": ["Debt/Equity", "Debt/EBITDA", "Interest Coverage"], "bullish": "Low leverage, strong coverage", "bearish": "Debt accumulation, refinancing risk", "astrological_correlates": [{"body": "Saturn", "rationale": "structure, obligation, restriction, debt/contraction"}]},
+    {"category_id": "FSC-04", "name": "Operating Efficiency", "usaf_source": "Layer 2", "key_indicators": ["Asset/Inventory/Receivable Turnover", "Cash Conversion Cycle"], "bullish": "Improving turnover, shorter cash cycle", "bearish": "Inventory build-up, receivable deterioration", "astrological_correlates": [{"body": "Mercury", "rationale": "throughput, processing speed"}, {"body": "Virgo (sign overlay)", "rationale": "optimization, refinement of process"}]},
+    {"category_id": "FSC-05", "name": "Growth Trajectory", "usaf_source": "Layer 2", "key_indicators": ["Revenue/EPS/FCF Growth", "Asset Growth"], "bullish": "Acceleration, expanding share", "bearish": "Deceleration, negative revisions", "astrological_correlates": [{"body": "Jupiter", "rationale": "expansion"}, {"body": "Mars", "rationale": "initiating force, acceleration"}]},
+    {"category_id": "FSC-06", "name": "Macro Regime", "usaf_source": "Layer 3 / Part 124", "key_indicators": ["GDP", "Inflation", "Rates", "Credit Growth", "Yield Curve"], "bullish": "GDP up, credit expanding, rates stable", "bearish": "Yield inversion, credit tightening", "astrological_correlates": [{"body": "Jupiter-Saturn cycle", "rationale": "classical macro/business-cycle timing pair (~20yr conjunction cycle)"}, {"body": "Saturn-Neptune", "rationale": "contraction vs. speculative excess \u2014 your current natal-relevant transit"}]},
+    {"category_id": "FSC-07", "name": "Industry Positioning", "usaf_source": "Layer 3", "key_indicators": ["Industry Growth", "Pricing Power", "Barriers to Entry"], "bullish": "Growing industry, strong competitive position", "bearish": "Decline, disruption risk", "astrological_correlates": [{"body": "Uranus", "rationale": "disruption, technological displacement"}], "sector_lookup_key": "use_asteroid_sector_map"},
+    {"category_id": "FSC-08", "name": "Economic Moat / Competitive Advantage", "usaf_source": "Layer 4", "key_indicators": ["ROIC persistence", "Brand Strength", "Switching Costs", "Network Effects"], "bullish": "ROIC > WACC persistently, share gains", "bearish": "Commoditization, competitive erosion", "astrological_correlates": [{"body": "Pallas", "rationale": "strategic intelligence, sustained competitive craft"}, {"body": "Venus", "rationale": "brand/desirability moat"}]},
+    {"category_id": "FSC-09", "name": "Relative Valuation", "usaf_source": "Layer 5", "key_indicators": ["P/E", "PEG", "P/B", "EV/EBITDA", "FCF Yield"], "bullish": "Multiples below peers, high FCF yield", "bearish": "Excessive multiples, negative margin of safety", "astrological_correlates": [{"body": "Venus", "rationale": "valuation, worth, attractiveness"}]},
+    {"category_id": "FSC-10", "name": "Absolute / Intrinsic Valuation", "usaf_source": "Layer 5", "key_indicators": ["DCF Enterprise Value", "Gordon Growth", "Residual Income/EVA"], "bullish": "Intrinsic value > market price", "bearish": "Intrinsic value < market price", "astrological_correlates": [{"body": "Venus", "rationale": "intrinsic worth"}, {"body": "Neptune", "rationale": "gap between perceived/illusory price and underlying value"}]},
+    {"category_id": "FSC-11", "name": "Trend / Momentum (Technical)", "usaf_source": "Layer 6", "key_indicators": ["SMA/EMA crossovers", "MACD", "RSI", "ADX"], "bullish": "Golden cross, MACD crossover up, RSI recovery", "bearish": "Death cross, negative divergence", "astrological_correlates": [{"body": "Mars", "rationale": "directional thrust, momentum"}, {"body": "Lunar phase cycle", "rationale": "short-cycle rhythm matching technical oscillators"}]},
+    {"category_id": "FSC-12", "name": "Volatility (Technical/Quant)", "usaf_source": "Layers 6 & 8", "key_indicators": ["ATR", "Bollinger Bands", "Beta", "VaR/CVaR"], "bullish": "Contracting volatility into breakout", "bearish": "Volatility expansion, tail risk", "astrological_correlates": [{"body": "Uranus", "rationale": "sudden shock, volatility spikes"}, {"body": "Mars-Uranus aspects", "rationale": "explosive, erratic price action"}]},
+    {"category_id": "FSC-13", "name": "Sentiment & Positioning", "usaf_source": "Layer 7", "key_indicators": ["Put-Call Ratio", "VIX", "Short Interest", "Fund Flows"], "bullish": "Extreme pessimism / capitulation (contrarian)", "bearish": "Extreme optimism / speculative mania (contrarian)", "astrological_correlates": [{"body": "Moon", "rationale": "crowd mood, reflexivity"}, {"body": "Neptune", "rationale": "mania, illusion, speculative excess"}]},
+    {"category_id": "FSC-14", "name": "Factor Exposures (Quant)", "usaf_source": "Layer 8", "key_indicators": ["Value", "Size", "Momentum", "Quality", "Low Vol"], "bullish": "Positive factor momentum, strong risk-adjusted returns", "bearish": "Negative alpha, factor crowding", "astrological_correlates": [{"body": "Multiple (factor-dependent)", "rationale": "Venus=Value, Mars=Momentum, Saturn=Quality/Low-Vol, Jupiter=Size/Growth \u2014 see hypothesis library for per-factor pairing"}]},
+    {"category_id": "FSC-15", "name": "Financial Distress / Tail Risk", "usaf_source": "Layer 9 & Part 126", "key_indicators": ["Altman Z-Score", "Cash Burn", "Covenant Violations", "Tail Dependence"], "bullish": "n/a (defensive category)", "bearish": "Negative FCF, liquidity shortages, credit downgrades", "astrological_correlates": [{"body": "Pluto", "rationale": "structural collapse, systemic transformation"}, {"body": "Chiron", "rationale": "exposed vulnerability, wound made visible"}, {"body": "Saturn-Pluto hard aspects", "rationale": "classical crisis/contraction signature"}]},
+    {"category_id": "FSC-16", "name": "Portfolio Risk Integration", "usaf_source": "Layer 10", "key_indicators": ["Expected Return decomposition", "Total Risk decomposition", "Position Sizing"], "bullish": "n/a (structural)", "bearish": "n/a (structural)", "astrological_correlates": [{"body": "Saturn", "rationale": "risk budgeting, structural limits"}, {"body": "Jupiter/Saturn ratio", "rationale": "expansion-vs-constraint balance, maps to your CAL slope concept"}]},
+    {"category_id": "FSC-17", "name": "Performance Persistence", "usaf_source": "Part 116", "key_indicators": ["Rolling Alpha", "Rolling Sharpe", "Hit Ratio"], "bullish": "Persistent positive rolling alpha", "bearish": "Declining alpha, benchmark underperformance", "astrological_correlates": [{"body": "Saturn return cycles", "rationale": "long-run consistency/discipline signature"}]},
+    {"category_id": "FSC-18", "name": "Forecast Revisions", "usaf_source": "Part 117", "key_indicators": ["Earnings/Revenue Revisions", "Estimate Dispersion"], "bullish": "Positive revisions, narrowing dispersion", "bearish": "Negative revisions, widening dispersion", "astrological_correlates": [{"body": "Mercury", "rationale": "information flow, revision of communicated estimates"}, {"body": "Mercury retrograde stations", "rationale": "hypothesis: elevated estimate dispersion/reversal risk near stations"}]},
+    {"category_id": "FSC-19", "name": "Price Discovery & Microstructure Liquidity", "usaf_source": "Parts 118-119", "key_indicators": ["Bid-Ask Spread", "Order Imbalance", "Amihud Illiquidity"], "bullish": "Narrow spreads, deep books, rapid info incorporation", "bearish": "Wide spreads, funding stress, impaired discovery", "astrological_correlates": [{"body": "Mercury", "rationale": "information transmission speed"}, {"body": "Moon (void-of-course periods)", "rationale": "hypothesis: VOC windows correlate with thin/erratic liquidity \u2014 testable against your existing VOC calendar sync"}]},
+    {"category_id": "FSC-20", "name": "Alternative Data / Sentiment Signals", "usaf_source": "Part 123", "key_indicators": ["Credit-card spend", "Search trends", "News/Social sentiment"], "bullish": "Accelerating activity, improving sentiment", "bearish": "Weakening activity, declining sentiment", "astrological_correlates": [{"body": "Neptune", "rationale": "diffuse collective mood, mediated/digital sentiment"}, {"body": "Moon", "rationale": "fast-moving crowd behavior"}]},
+    {"category_id": "FSC-21", "name": "Machine Learning Predictive Features", "usaf_source": "Part 122", "key_indicators": ["Momentum/Value/Quality factors as ML features", "Out-of-sample R\u00b2"], "bullish": "n/a (model-quality category)", "bearish": "n/a (model-quality category)", "astrological_correlates": [{"body": "N/A \u2014 treat as orthogonal validation layer", "rationale": "ML feature importance can itself be used to empirically test which astrological correlates above actually carry incremental information, consistent with your walk-forward validation approach"}]},
+    {"category_id": "FSC-22", "name": "Composite Investment Score (USAF Layer 11)", "usaf_source": "Layer 11", "key_indicators": ["7-component weighted score: Fundamental 30%, Moat 15%, Valuation 20%, Technical 10%, Sentiment 5%, Risk 10%, Macro 10%"], "bullish": "Score \u2265 80 (Buy/Strong Buy)", "bearish": "Score \u2264 49 (Sell/Strong Sell)", "astrological_correlates": [{"body": "Composite confluence score (your existing AFE five-bucket system)", "rationale": "this is the integration point \u2014 see dual_engine_confluence_logic below"}]}
+  ],
+
+  "confluence_hypothesis_library": [
+    {"id": "AFE-USAF-001", "category": "FSC-01", "trigger": "Jupiter transiting natal/composite chart's 2nd or 10th house, or forming trine/conjunction to sector ruler", "prediction": "Positive association with margin expansion phase", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "walk-forward, out-of-sample"},
+    {"id": "AFE-USAF-002", "category": "FSC-03", "trigger": "Saturn hard aspect (square/opposition) to natal Sun/Venus of issuing entity's incorporation chart", "prediction": "Positive association with leverage/solvency stress", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "walk-forward"},
+    {"id": "AFE-USAF-006", "category": "FSC-06", "trigger": "Saturn-Neptune contra-parallel or hard aspect (your currently tracked transit)", "prediction": "Macro regime ambiguity: contraction signal (Saturn) vs. speculative/credit excess signal (Neptune) \u2014 test as a divergence indicator rather than single-direction signal", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "regime-switching backtest"},
+    {"id": "AFE-USAF-011", "category": "FSC-11", "trigger": "Mars stationing direct/retrograde, or Mars-Sun aspects", "prediction": "Positive association with momentum signal inflection points", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "rolling-window persistence test"},
+    {"id": "AFE-USAF-012", "category": "FSC-12", "trigger": "Uranus ingress or hard aspect to Mars (your currently tracked Uranus->Gemini ingress)", "prediction": "Positive association with realized-volatility regime shift / ATR expansion", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "event-study around exact ingress date"},
+    {"id": "AFE-USAF-013", "category": "FSC-13", "trigger": "Neptune hard aspects to Venus or to collective indices (e.g. natal/mundane chart of index)", "prediction": "Positive association with sentiment extremes (mania or capitulation, direction TBD empirically)", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "decile-sort against VIX/Put-Call extremes"},
+    {"id": "AFE-USAF-015", "category": "FSC-15", "trigger": "Pluto or Chiron hard aspect to entity's natal Saturn/Sun; Saturn-Pluto cycle phase", "prediction": "Positive association with elevated Altman Z-Score distress flag frequency", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "walk-forward, survival analysis"},
+    {"id": "AFE-USAF-018", "category": "FSC-18", "trigger": "Mercury retrograde station (within +/- 3 days)", "prediction": "Positive association with estimate dispersion widening / forecast revision reversals", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "event-study, station-date alignment"},
+    {"id": "AFE-USAF-019", "category": "FSC-19", "trigger": "Moon void-of-course windows (per your existing VOC calendar sync)", "prediction": "Positive association with thin order-book depth / wider effective spreads", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "intraday microstructure event-study"},
+    {"id": "AFE-USAF-022", "category": "FSC-22", "trigger": "N/A \u2014 structural integration hypothesis, not a single transit trigger", "prediction": "A blended composite score (astro confluence \u00d7 USAF composite) will out-predict either engine alone on hit-ratio and information ratio", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "primary walk-forward target metric for this integration"},
+    {"id": "AFE-USAF-002b", "category": "FSC-02", "trigger": "Moon-Mercury conjunction/trine, or Mercury direct and at high daily motion (fast)", "prediction": "Positive association with liquidity-ratio improvement and operating cash flow fluidity", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "walk-forward, lagged correlation vs. quarterly current/quick ratio changes"},
+    {"id": "AFE-USAF-004", "category": "FSC-04", "trigger": "Mercury transiting Virgo, or Mercury-Saturn conjunction/trine", "prediction": "Positive association with turnover-ratio improvement and shortening of cash conversion cycle", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "walk-forward, sign-transit window comparison"},
+    {"id": "AFE-USAF-005", "category": "FSC-05", "trigger": "Jupiter-Mars conjunction/trine, or Jupiter ingress into a fire sign", "prediction": "Positive association with revenue/EPS growth acceleration", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "event-study around exact aspect/ingress dates, decile-sort on growth surprise"},
+    {"id": "AFE-USAF-007", "category": "FSC-07", "trigger": "Uranus transiting the sign traditionally associated with the sector (sign-sector overlay), or Uranus-Saturn hard aspect", "prediction": "Hard aspect -> bearish (incumbent disruption risk); soft aspect/sign transit alone -> bullish (adaptive innovation within the sector)", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "regime-conditional backtest, split by aspect type"},
+    {"id": "AFE-USAF-008", "category": "FSC-08", "trigger": "Pallas-Venus aspect (conjunction/trine), or Pallas stationary-direct period", "prediction": "Positive association with ROIC persistence above WACC (sustained strategic execution)", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "walk-forward, persistence testing vs. moat-erosion control group"},
+    {"id": "AFE-USAF-009", "category": "FSC-09", "trigger": "Venus retrograde period (full cycle, not just stations)", "prediction": "Elevated likelihood of valuation re-rating (multiple expansion or compression) \u2014 direction not assumed a priori, tested empirically as a volatility-of-multiples effect rather than directional", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "event-study, variance comparison retrograde vs. direct periods"},
+    {"id": "AFE-USAF-010", "category": "FSC-10", "trigger": "Venus-Neptune hard aspect (square/opposition) vs. soft aspect (trine/sextile)", "prediction": "Hard aspect -> widening gap between DCF intrinsic value and market price (illusion/mispricing); soft aspect -> convergence", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "walk-forward, margin-of-safety realization tracking"},
+    {"id": "AFE-USAF-014", "category": "FSC-14", "trigger": "Per-factor dignity state: Venus in domicile/exaltation (Value factor), Mars in domicile/exaltation (Momentum), Saturn in domicile/exaltation (Quality/Low-Vol), Jupiter in domicile/exaltation (Size/Growth)", "prediction": "Each factor's realized premium will be elevated when its ruling planet is in dignity, and depressed/reversed when in detriment/fall", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "walk-forward, four parallel sub-hypotheses tested independently then jointly via bridgesampling model comparison"},
+    {"id": "AFE-USAF-016", "category": "FSC-16", "trigger": "Jupiter/Saturn cycle phase (waxing = post-conjunction expansion half, waning = pre-conjunction contraction half)", "prediction": "Position-sizing and risk-budget allocation perform better when risk appetite is calibrated to current Jupiter/Saturn phase (looser in waxing, tighter in waning)", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "regime-aware allocation backtest, ~20yr cycle phase bucketing"},
+    {"id": "AFE-USAF-017", "category": "FSC-17", "trigger": "Saturn transiting natal Saturn of strategy/fund inception chart (Saturn return), or Saturn trine/sextile to inception Sun", "prediction": "Positive association with persistence of rolling alpha (Saturn = discipline, structural consistency over the cycle)", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "rolling-window persistence test anchored to inception-chart Saturn cycle"},
+    {"id": "AFE-USAF-020", "category": "FSC-20", "trigger": "Moon-Neptune aspect, or Moon transiting Pisces", "prediction": "Positive association with amplitude (not direction) of social/news sentiment signals \u2014 i.e. louder signal, not necessarily more accurate", "prior_odds": "1:9", "prior_distribution": "Cauchy(0,0.3)", "validation": "event-study on sentiment-volume spikes vs. transit windows"},
+    {"id": "AFE-USAF-021", "category": "FSC-21", "trigger": "N/A \u2014 methodological category, not a transit-trigger hypothesis", "prediction": "ML feature-importance rankings (out-of-sample) will be used as an independent empirical filter: any astrological correlate above with persistently near-zero feature importance across walk-forward folds should be deprioritized or retired from the hypothesis library", "prior_odds": "n/a", "prior_distribution": "n/a", "validation": "this IS the validation layer for AFE-USAF-001 through AFE-USAF-020"}
+  ],
+
+  "dual_engine_confluence_logic": {
+    "description": "Extends your existing Boolean confluence engine with a second, independent financial-signal gate. A signal only reaches 'high conviction' tier if both engines agree.",
+    "engine_A_astrological": "existing AFE confluence output: bullish / neutral / bearish per sector, from your 18-asteroid sector mapping",
+    "engine_B_financial": "USAF Layer 11 composite score, bucketed: Strong Buy/Buy (>=80), Accumulate/Hold (50-79), Reduce/Sell/Strong Sell (<50)",
+    "combined_rule": {
+      "high_conviction_bullish": "engine_A == bullish AND engine_B >= 80",
+      "high_conviction_bearish": "engine_A == bearish AND engine_B <= 49",
+      "divergence_flag": "engine_A and engine_B disagree by more than one tier -> flag for manual review, do NOT auto-trade; log as a distinct hypothesis-testing case (these divergences are themselves valuable out-of-sample data for which engine leads/lags)",
+      "moderate_conviction": "engines partially agree (one neutral, one directional)"
+    }
+  },
+
+  "weight_matrix": {
+    "astro_buckets_existing": "your existing AFE 5-bucket weight matrix (unchanged)",
+    "usaf_buckets": {"fundamental": 0.30, "competitive_advantage": 0.15, "valuation": 0.20, "technical": 0.10, "sentiment": 0.05, "risk": 0.10, "macro_industry": 0.10},
+    "blended_composite_formula": "Blended_Score = (alpha * Astro_Confluence_Score) + ((1 - alpha) * USAF_Composite_Score)",
+    "alpha_note": "alpha is a free hyperparameter (suggest starting at 0.5, then let brms/bridgesampling estimate posterior weight on alpha itself via model averaging across house-system-equivalent specifications, same way you model-average across house systems today)"
+  },
+
+  "pipeline_integration": {
+    "existing_9_step_pipeline": "unchanged steps 1-9 of your Financial Astrology Engine v1",
+    "new_step_inserted": {
+      "position": "between feature computation and brms model fit",
+      "step_name": "USAF Feature Ingestion",
+      "description": "compute_features.py pulls USAF Layer 1-11 indicators (via your existing market/fundamental data sources) and computes the 22 FSC category scores per ticker/sector per period, then joins to the locked_charts table on (date, sector_lookup_key) before passing to run_analysis.R"
+    }
+  },
+
+  "compute_features_extension_stub": "# --- USAF integration stub for compute_features.py ---\n# Wrap any new data-source imports per your existing convention\ntry:\n    import pandas_datareader as pdr\nexcept ImportError:\n    pdr = None\n\ntry:\n    import yfinance as yf\nexcept ImportError:\n    yf = None\n\ndef compute_usaf_category_scores(ticker_df, fundamentals_df, macro_df):\n    \"\"\"\n    Returns a DataFrame with columns FSC-01 .. FSC-22 per (date, ticker/sector).\n    Each column is normalized 0-100 to match USAF composite scoring convention.\n    Placeholder logic shown for FSC-01 (Profitability) and FSC-11 (Trend/Momentum);\n    extend per category using the indicator lists in financial_signal_categories above.\n    \"\"\"\n    out = ticker_df[['date', 'ticker']].copy()\n    # FSC-01: Profitability & Margin Trend\n    out['FSC_01'] = (\n        fundamentals_df['gross_margin'].rank(pct=True) * 100\n    )\n    # FSC-11: Trend / Momentum\n    out['FSC_11'] = (\n        (ticker_df['close'] > ticker_df['sma_50']).astype(int) * 50\n        + (ticker_df['macd'] > ticker_df['macd_signal']).astype(int) * 50\n    )\n    # ... remaining FSC-02 through FSC-22 follow same normalize-then-join pattern\n    return out\n\ndef join_usaf_to_locked_charts(usaf_scores_df, locked_charts_df, sector_lookup_key='sector_lookup_key'):\n    \"\"\"Join USAF feature scores to your existing locked_charts table on date + sector lookup key.\"\"\"\n    return locked_charts_df.merge(\n        usaf_scores_df, on=['date'], how='left', suffixes=('', '_usaf')\n    )\n",
+
+  "database_schema_additions": "-- PostgreSQL additions for AFE-USAF integration\n\nCREATE TABLE IF NOT EXISTS usaf_indicator_categories (\n    category_id        VARCHAR(10) PRIMARY KEY,\n    category_name       TEXT NOT NULL,\n    usaf_source_layer   TEXT,\n    bullish_definition   TEXT,\n    bearish_definition   TEXT\n);\n\nCREATE TABLE IF NOT EXISTS usaf_category_scores (\n    id              SERIAL PRIMARY KEY,\n    score_date       DATE NOT NULL,\n    ticker_or_sector  VARCHAR(20) NOT NULL,\n    category_id      VARCHAR(10) REFERENCES usaf_indicator_categories(category_id),\n    score_value      NUMERIC(5,2),\n    UNIQUE(score_date, ticker_or_sector, category_id)\n);\n\nCREATE TABLE IF NOT EXISTS afe_usaf_confluence_results (\n    id                  SERIAL PRIMARY KEY,\n    result_date          DATE NOT NULL,\n    sector_lookup_key     VARCHAR(20) NOT NULL,\n    engine_a_astro_signal  VARCHAR(10),\n    engine_b_usaf_score    NUMERIC(5,2),\n    engine_b_tier          VARCHAR(20),\n    combined_tier          VARCHAR(20),\n    divergence_flag        BOOLEAN DEFAULT FALSE,\n    hypothesis_id          VARCHAR(20) REFERENCES confluence_hypothesis_library(id)\n);\n\nCREATE TABLE IF NOT EXISTS confluence_hypothesis_library (\n    id              VARCHAR(20) PRIMARY KEY,\n    category_id      VARCHAR(10) REFERENCES usaf_indicator_categories(category_id),\n    trigger_description TEXT,\n    prediction        TEXT,\n    prior_odds        VARCHAR(10),\n    prior_distribution  VARCHAR(30),\n    validation_method   TEXT,\n    status            VARCHAR(20) DEFAULT 'untested'\n);\n",
+
+  "validation_testing_framework": {
+    "source": "Adapted from Universal Security Analysis Testing Methodology (USATM)",
+    "purpose": "Applies USATM's 14-phase testing architecture to the confluence_hypothesis_library above, treating each AFE-USAF-### hypothesis as a testable unit. Generic finance-only tests (e.g. pure factor-construction mechanics) are kept brief; phases that bear directly on astrological-signal validity are expanded with AFE-specific adaptation notes.",
+    "testing_architecture_pipeline": ["Data Validation", "Hypothesis/Indicator Testing", "Signal Testing", "Fundamental/Technical/Sentiment Testing", "Factor Testing", "Forecast Testing", "Risk Model Testing", "Portfolio Testing", "Backtesting Methodology", "Robustness Testing", "Regime Testing", "Monitoring Testing"],
+    "phases": [
+      {
+        "phase": "I", "name": "Data Testing",
+        "tests": ["Completeness (missing ephemeris/market observations)", "Accuracy (ephemeris cross-source reconciliation)", "Consistency (timezone/unit standardization)"],
+        "pass_criteria": "Coverage >95%, missing values <5%, error rate approaching zero",
+        "afe_adaptation": "Reuses your existing \u22653-source ephemeris consensus check (within 0.5\u00b0) as the Accuracy Testing step; financial data reconciled separately against the same date index before joining."
+      },
+      {
+        "phase": "II", "name": "Indicator/Hypothesis Testing",
+        "tests": ["Distribution tests on each FSC category score (mean, variance, skew, kurtosis)", "Stability tests (rolling mean/variance, structural breaks via Chow test)"],
+        "pass_criteria": "No undocumented structural breaks in FSC score distributions across regimes",
+        "afe_adaptation": "Each of the 22 confluence_hypothesis_library entries gets its own distribution + stability test BEFORE signal testing \u2014 a hypothesis whose trigger frequency is too rare (e.g. exact Saturn return) or too common (e.g. any Mercury aspect) fails this phase and should be re-scoped."
+      },
+      {
+        "phase": "III", "name": "Signal Testing",
+        "tests": ["Hit Ratio = winning signals / total signals", "Precision = TP / predicted positives", "Recall = TP / actual positives", "Profit Factor = gross profits / gross losses", "Frequency, persistence, decay, turnover"],
+        "pass_criteria": "No fixed numeric threshold \u2014 compare against engine_B (USAF) signal quality and against a random-transit null model (see Robustness Testing)",
+        "afe_adaptation": "CRITICAL: every astrological signal must be benchmarked against a randomized-date null (same aspect type/orb, random dates) to separate genuine transit effects from data-mining artifacts. This null-model comparison is the single most important addition USATM doesn't need for conventional finance signals but is mandatory here."
+      },
+      {
+        "phase": "IV", "name": "Fundamental/Technical/Sentiment Testing",
+        "tests": ["Predict future returns/earnings growth/distress probability (fundamental)", "Event studies, holding-period returns (technical)", "Information ratio, alpha generation (sentiment/volume)"],
+        "pass_criteria": "Per USATM defaults",
+        "afe_adaptation": "Applied to FSC-01 through FSC-13, FSC-15, FSC-19, FSC-20 \u2014 standard USAF methodology, unchanged. The astrological trigger is the conditioning variable (test FSC behavior IN vs. OUT of the transit window)."
+      },
+      {
+        "phase": "V", "name": "Valuation Testing",
+        "tests": ["Decile sorting on P/E, P/B, EV/EBITDA conditioned on Venus/Neptune aspect windows (FSC-09, FSC-10)", "DCF sensitivity/scenario/Monte Carlo on terminal & discount assumptions"],
+        "pass_criteria": "Decile spread (top vs. bottom) should be wider conditioned on the astrological trigger than unconditioned, if the hypothesis has merit",
+        "afe_adaptation": "Direct test of AFE-USAF-009 and AFE-USAF-010."
+      },
+      {
+        "phase": "VI", "name": "Technical Signal Testing",
+        "tests": ["Event studies around Mars/Uranus aspect dates vs. golden cross / MACD cross dates (FSC-11, FSC-12)"],
+        "pass_criteria": "Statistically significant holding-period return difference, conditioned vs. unconditioned",
+        "afe_adaptation": "Direct test of AFE-USAF-011, AFE-USAF-012."
+      },
+      {
+        "phase": "VII", "name": "Factor Testing",
+        "tests": ["Long top quantile / short bottom quantile per factor (Value, Momentum, Quality, Size)", "Regression: Return = Alpha + Factor Exposures, conditioned on planetary dignity state"],
+        "pass_criteria": "t-stat / p-value on the dignity-conditioning interaction term, not just the factor return itself",
+        "afe_adaptation": "Direct test of AFE-USAF-014; this is the most statistically demanding hypothesis in the library since it requires 4 independent sub-tests (one per factor-planet pairing) plus a joint test."
+      },
+      {
+        "phase": "VIII", "name": "Forecast Testing",
+        "tests": ["MAE, RMSE, MAPE, forecast bias on FSC-18 (forecast revisions) conditioned on Mercury retrograde windows"],
+        "pass_criteria": "Lower error / less bias outside Mercury retrograde windows than inside, if hypothesis holds",
+        "afe_adaptation": "Direct test of AFE-USAF-018."
+      },
+      {
+        "phase": "IX", "name": "Risk Model Testing",
+        "tests": ["Historical/EWMA/GARCH volatility forecast error", "VaR backtesting: Kupiec test (violation rate), Christoffersen test (independence of violations)", "Tail risk: CVaR, drawdown, tail dependence in crisis windows"],
+        "pass_criteria": "VaR violation rate consistent with confidence level; no clustering of violations (Christoffersen)",
+        "afe_adaptation": "Run separately for periods inside vs. outside FSC-15/AFE-USAF-015 distress-trigger windows (Pluto/Chiron/Saturn-Pluto aspects) to test whether the astrological trigger improves tail-risk forecasting specifically."
+      },
+      {
+        "phase": "X", "name": "Portfolio Testing",
+        "tests": ["CAGR, Alpha, Sharpe, Sortino, Information Ratio on the Blended_Score portfolio vs. Astro-only vs. USAF-only", "Brinson/factor attribution", "Rebalancing turnover and cost sensitivity"],
+        "pass_criteria": "Blended_Score portfolio should dominate both single-engine portfolios on risk-adjusted return \u2014 this is the primary test of AFE-USAF-022",
+        "afe_adaptation": "This phase is the master comparison: three parallel backtests (Engine A only, Engine B only, Blended) run on identical data/cost assumptions."
+      },
+      {
+        "phase": "XI", "name": "Backtesting Methodology & Bias Controls",
+        "tests": ["Standard: commissions, slippage, market impact, taxes, delistings, corporate actions", "Standard bias controls: look-ahead, survivorship, data-snooping, selection, overfitting"],
+        "pass_criteria": "All standard bias controls satisfied, PLUS the astro-specific control below",
+        "afe_adaptation": "ADDITIONAL CRITICAL CONTROL \u2014 'Astrological Hindsight Bias': because ephemeris positions are deterministic and fully known for any date (past or future), there is zero look-ahead risk in the transit data itself, but HIGH risk of post-hoc rationalization (selecting orbs/aspects/bodies after seeing which ones 'worked' on the test period). Mitigate by: (1) freezing all hypothesis definitions (trigger, orb, aspect type) in confluence_hypothesis_library BEFORE running any backtest, (2) walk-forward only, never full-sample optimization of orb width or aspect set, (3) treat any post-backtest hypothesis edit as a new hypothesis ID, not a revision of the original."
+      },
+      {
+        "phase": "XII", "name": "Robustness Testing",
+        "tests": ["Sensitivity analysis on orb width and aspect-type inclusion", "Scenario analysis (expansion/recession/inflation shock/crisis)", "Monte Carlo on returns/volatility/correlations", "Out-of-sample (train/validation/test split)", "Walk-forward (train/test/retrain/test)", "Random-transit null model (see Phase III)"],
+        "pass_criteria": "Hypothesis effect size should not collapse under \u00b11\u00b0 orb perturbation; should beat the random-transit null at conventional significance",
+        "afe_adaptation": "The random-transit null model is the load-bearing test for the entire hypothesis library \u2014 every surviving hypothesis must clear it before being trusted in the Blended_Score formula."
+      },
+      {
+        "phase": "XIII", "name": "Regime Testing",
+        "tests": ["Test each hypothesis separately within Expansion / Slowdown / Recession / Crisis macro regimes"],
+        "pass_criteria": "Document regime-dependence explicitly rather than reporting a single pooled effect size",
+        "afe_adaptation": "Particularly relevant to AFE-USAF-006 (Saturn-Neptune) and AFE-USAF-016 (Jupiter/Saturn cycle phase), which are macro-regime hypotheses by construction."
+      },
+      {
+        "phase": "XIV", "name": "Monitoring Testing",
+        "tests": ["Signal decay", "Alpha persistence", "Forecast deterioration", "Parameter drift", "Factor crowding", "Correlation spikes"],
+        "pass_criteria": "Ongoing \u2014 no static pass/fail, feeds back into hypothesis status field",
+        "afe_adaptation": "Maps directly to AFE-USAF-021 (ML feature-importance as ongoing filter) and AFE-USAF-017 (performance persistence)."
+      }
+    ],
+    "master_evaluation_scorecard": {
+      "data_quality": 0.15,
+      "hypothesis_and_indicator_quality": 0.15,
+      "signal_quality_vs_null_model": 0.15,
+      "forecast_accuracy": 0.15,
+      "risk_model_quality": 0.10,
+      "portfolio_performance_blended_vs_single_engine": 0.15,
+      "robustness_incl_random_transit_null": 0.10,
+      "monitoring_stability": 0.05,
+      "note": "Weights mirror USATM defaults; 'signal_quality' explicitly requires beating the random-transit null (Phase III/XII), and 'portfolio_performance' explicitly requires the Blended_Score to beat both single-engine portfolios (Phase X), not just beat a passive benchmark."
+    },
+    "final_system_grades": {
+      "95-100": "Institutional Grade", "90-94": "Production Ready", "80-89": "Robust",
+      "70-79": "Acceptable", "60-69": "Experimental", "<60": "Reject \u2014 do not feed into live Blended_Score"
+    },
+    "per_hypothesis_status_field_note": "Recommend adding a 'status' field (untested / in-validation / passed / failed-vs-null / retired) to each entry in confluence_hypothesis_library and to the confluence_hypothesis_library DB table already defined in database_schema_additions \u2014 the schema already has a status column with default 'untested', so this requires no DDL change, just population."
+  },
+
+  "cross_reference_index": {
+    "links_to_existing_afe_files": [
+      "AFE sector-asteroid mapping JSON (18 bodies -> S&P 500 sectors) \u2014 supplies sector_lookup_key values used throughout this file",
+      "Financial Astrology Engine v1 9-step pipeline \u2014 extended above with USAF Feature Ingestion step",
+      "Existing 5-bucket astro weight matrix \u2014 referenced in weight_matrix.astro_buckets_existing",
+      "brms/bridgesampling model-averaging stack \u2014 proposed home for estimating the alpha blend hyperparameter"
+    ],
+    "next_steps_suggested": [
+      "Plug in your actual 18-asteroid sector mapping file to replace the generic planetary correlates in financial_signal_categories where sector_lookup_key is flagged",
+      "Decide whether ML feature-importance (FSC-21) should run as a pre-registered validation check on the hypothesis library before or after brms fitting",
+      "Backfill FSC-02 through FSC-10, FSC-14, FSC-16, FSC-17, FSC-20 in compute_features_extension_stub (only FSC-01 and FSC-11 shown as worked examples)"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Wealth Forecaster</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        .score { font-size: 2em; }
+        .advice { background: #f0f0f0; padding: 20px; border-radius: 10px; }
+        .positive { color: green; }
+        .negative { color: red; }
+    </style>
+</head>
+<body>
+    <h1>🔮 Personal Wealth Forecaster</h1>
+    <form id="wealthForm">
+        Birth Date: <input type="date" id="birthDate" value="1990-01-01"><br>
+        Birth Time: <input type="time" id="birthTime" value="12:00"><br>
+        Latitude: <input type="number" id="lat" step="0.0001" value="40.7128"><br>
+        Longitude: <input type="number" id="lon" step="0.0001" value="-74.0060"><br>
+        Forecast Days: <input type="number" id="days" value="90"><br>
+        <button type="button" onclick="getForecast()">Get Forecast</button>
+    </form>
+    <div id="result"></div>
+    <script>
+        async function getForecast() {
+            const data = {
+                birth_date: document.getElementById('birthDate').value,
+                birth_time: document.getElementById('birthTime').value,
+                latitude: parseFloat(document.getElementById('lat').value),
+                longitude: parseFloat(document.getElementById('lon').value),
+                forecast_days: parseInt(document.getElementById('days').value)
+            };
+            const response = await fetch('/wealth/forecast', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            });
+            const result = await response.json();
+            displayResult(result);
+        }
+        function displayResult(r) {
+            const html = `
+                <h2>Wealth Score: <span class="score">${(r.final_wealth_score*100).toFixed(0)}%</span></h2>
+                <p><strong>Natal Wealth:</strong> ${(r.natal_wealth_score*100).toFixed(0)}%</p>
+                <p><strong>Economic Adjustment:</strong> ${(r.economic_adjustment*100).toFixed(0)}%</p>
+                <p><strong>Transit Boost:</strong> ${(r.transit_boost*100).toFixed(0)}%</p>
+                <div class="advice">${r.practitioner_advice}</div>
+                <h3>Economic Forecast</h3>
+                <ul>
+                    <li>GDP Growth: ${(r.economic_forecast.gdp_growth*100).toFixed(1)}%</li>
+                    <li>Inflation: ${(r.economic_forecast.inflation*100).toFixed(1)}%</li>
+                    <li>Recession Probability: ${(r.economic_forecast.recession_probability*100).toFixed(0)}%</li>
+                    <li>S&P 500 Forecast: ${(r.economic_forecast.sp500_forecast*100).toFixed(1)}%</li>
+                </ul>
+            `;
+            document.getElementById('result').innerHTML = html;
+        }
+    </script>
+</body>
+</html>

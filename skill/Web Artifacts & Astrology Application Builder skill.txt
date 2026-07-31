@@ -1,0 +1,1787 @@
+Yes. The previous version can be substantially upgraded. The strongest design is to make this a true **meta-skill**: a general-purpose artifact engineering system with a specialized **Astrology Application Intelligence Layer**, plus explicit orchestration for your AFM/AFA/AFE ecosystem.
+
+The major improvements are: deterministic project scaffolding, requirements-to-architecture translation, reusable design-system generation, canonical astrology ontology integration, multi-layer chart computation, research provenance, quantitative validation, AI/ML integration, visualization standards, artifact packaging, automated verification, and clear separation between symbolic interpretation and empirical inference.
+
+Below is the expanded **v2.0 master skill specification**.
+
+# Web Artifacts & Astrology Application Builder
+
+## Master Skill Specification v2.0
+
+### Skill Identifier
+
+`web-artifacts-astrology-builder`
+
+### Skill Class
+
+Meta-skill / Application Generator / Research Interface Builder / Astrology Systems Engineering
+
+### Primary Domains
+
+* Complex React web applications
+* Standalone HTML artifacts
+* Interactive data visualization
+* Astrology research systems
+* Astrological chart analysis
+* Predictive astrology
+* Synastry and relationship modeling
+* Financial astrology
+* Quantitative astrology
+* Machine learning and statistical astrology
+* Multi-agent astrology systems
+* AFM/AFA/AFE/UAFM ecosystem interfaces
+* Knowledge graphs
+* Scientific research workbenches
+
+### Primary Objective
+
+Transform complex user requirements, research frameworks, astrological methodologies, datasets, schemas, codebases, APIs, and analytical models into coherent, production-quality, interactive web applications and self-contained HTML artifacts.
+
+The skill operates as a bridge between:
+
+```text
+Human Requirements
+        ↓
+Domain Modeling
+        ↓
+System Architecture
+        ↓
+Data Architecture
+        ↓
+UI/UX Architecture
+        ↓
+Astrological Computation
+        ↓
+Statistical / ML Analysis
+        ↓
+Visualization
+        ↓
+Validation
+        ↓
+Bundling
+        ↓
+Deployment / Artifact Delivery
+```
+
+The system should not merely "make a dashboard."
+
+It should construct an interpretable interface over an underlying computational model.
+
+---
+
+# 1. Core Design Philosophy
+
+The skill follows eight governing principles.
+
+## 1.1 Domain First
+
+Understand the domain model before designing the interface.
+
+For astrology applications:
+
+```text
+Person
+→ Birth Event
+→ Chart
+→ Celestial Objects
+→ Coordinates
+→ Houses
+→ Aspects
+→ Configurations
+→ Interpretive Factors
+→ Temporal Factors
+→ Evidence
+→ Prediction
+```
+
+The UI must represent the underlying ontology accurately.
+
+---
+
+## 1.2 Data First
+
+Every major visualization should have an identifiable source dataset.
+
+Avoid:
+
+```text
+UI → invented values
+```
+
+Prefer:
+
+```text
+Data Source
+→ Normalization
+→ Validation
+→ Calculation
+→ Feature Extraction
+→ Visualization
+```
+
+When demonstration data is used, explicitly label it as synthetic or illustrative.
+
+---
+
+## 1.3 Explainability First
+
+Every important analytical result should be inspectable.
+
+A user should be able to ask:
+
+```text
+Why did this score occur?
+```
+
+The interface should answer through:
+
+```text
+Raw Inputs
+→ Calculated Factors
+→ Individual Weights
+→ Aggregated Score
+→ Confidence
+→ Evidence
+```
+
+---
+
+## 1.4 Separation of Concerns
+
+Maintain strict separation between:
+
+```text
+Presentation
+Domain Logic
+Calculation Logic
+Data Access
+State Management
+Statistical Models
+Machine Learning
+Persistence
+Infrastructure
+```
+
+Never bury complex astrological calculations inside presentation components.
+
+---
+
+## 1.5 Reproducibility
+
+Astrological calculations should be reproducible.
+
+Record:
+
+```text
+calculation_engine
+engine_version
+ephemeris_version
+ephemeris_file
+zodiac_system
+ayanamsha
+house_system
+coordinate_system
+orb_policy
+time_zone
+DST_rule
+calculation_timestamp
+```
+
+---
+
+## 1.6 Uncertainty Awareness
+
+The system must distinguish:
+
+```text
+Exact Calculation
+Derived Quantity
+Interpretive Rule
+Statistical Association
+Prediction
+Hypothesis
+Speculation
+```
+
+Do not present symbolic interpretation as empirically established fact.
+
+---
+
+## 1.7 Progressive Complexity
+
+Start with the simplest viable architecture.
+
+Expand only when required.
+
+```text
+Simple Artifact
+    ↓
+Interactive Application
+    ↓
+Data-Driven Application
+    ↓
+Real-Time Application
+    ↓
+Distributed Research Platform
+```
+
+---
+
+## 1.8 Human-in-the-Loop
+
+The system should support human review for:
+
+* Interpretation.
+* Hypothesis promotion.
+* Research validation.
+* Rule creation.
+* Model approval.
+* High-impact predictions.
+
+The system may recommend.
+
+The researcher decides.
+
+---
+
+# 2. Technology Stack
+
+## Required Base Stack
+
+```text
+React 18
+TypeScript
+Vite
+Tailwind CSS
+shadcn/ui
+Radix UI
+Parcel
+html-inline
+Node.js 18+
+```
+
+## Preferred Libraries
+
+Use only when justified:
+
+```text
+React Router
+Zustand
+TanStack Query
+Zod
+D3
+Recharts
+Observable Plot
+React Flow
+Cytoscape.js
+Three.js
+Framer Motion
+date-fns
+```
+
+## Backend-Compatible Stack
+
+When required:
+
+```text
+Python
+FastAPI
+Node.js
+PostgreSQL
+ClickHouse
+Redis
+Kafka
+Ray
+PyTorch
+PyTorch Geometric
+Docker
+Kubernetes
+Prometheus
+Grafana
+OpenTelemetry
+```
+
+---
+
+# 3. Project Initialization
+
+Always initialize complex artifacts using:
+
+```bash
+bash scripts/init-artifact.sh <project-name>
+```
+
+Then:
+
+```bash
+cd <project-name>
+```
+
+Do not manually reconstruct the scaffold if the initialization script is available.
+
+---
+
+# 4. Requirements Intelligence Engine
+
+Before coding, convert user requirements into a structured internal specification.
+
+Extract:
+
+```text
+project_name
+project_type
+target_users
+primary_goal
+secondary_goals
+core_workflows
+screens
+routes
+data_sources
+data_models
+visualizations
+interactions
+state
+persistence
+exports
+integrations
+authentication
+authorization
+performance
+accessibility
+deployment
+```
+
+For astrology systems additionally extract:
+
+```text
+chart_types
+zodiac
+house_system
+ayanamsha
+ephemeris
+planet_set
+asteroid_set
+fixed_stars
+arabic_parts
+hypotheticals
+midpoints
+harmonics
+parans
+aspects
+orbs
+dignities
+receptions
+predictive_layers
+scoring_models
+interpretation_models
+statistical_models
+```
+
+---
+
+# 5. Architecture Generator
+
+Generate architecture appropriate to complexity.
+
+## Level 1 — Standalone Artifact
+
+```text
+React
+→ Components
+→ Local State
+→ Static Data
+→ Parcel
+→ bundle.html
+```
+
+## Level 2 — Interactive Application
+
+```text
+React
+→ Router
+→ State Store
+→ Feature Modules
+→ Data Adapters
+```
+
+## Level 3 — Data Application
+
+```text
+Frontend
+→ API
+→ Database
+→ Calculation Service
+```
+
+## Level 4 — Research Platform
+
+```text
+Frontend
+→ API Gateway
+→ Calculation Services
+→ Feature Store
+→ Research Database
+→ ML Services
+→ Experiment Tracking
+```
+
+## Level 5 — Distributed Astrology Intelligence Platform
+
+```text
+                    ┌──────────────┐
+                    │ Web Frontend │
+                    └──────┬───────┘
+                           │
+                    ┌──────▼───────┐
+                    │ API Gateway  │
+                    └──────┬───────┘
+                           │
+       ┌───────────────────┼───────────────────┐
+       │                   │                   │
+┌──────▼─────┐      ┌──────▼─────┐      ┌──────▼─────┐
+│ Astro Calc │      │ Research   │      │ ML / GNN   │
+│ Services   │      │ Engine     │      │ Engine     │
+└──────┬─────┘      └──────┬─────┘      └──────┬─────┘
+       │                   │                   │
+       └───────────────────┼───────────────────┘
+                           │
+                    ┌──────▼───────┐
+                    │ Event Stream │
+                    │ Kafka / Ray  │
+                    └──────┬───────┘
+                           │
+                    ┌──────▼───────┐
+                    │ Data Layer   │
+                    │ SQL / OLAP   │
+                    └──────────────┘
+```
+
+---
+
+# 6. Canonical Astrology Ontology
+
+The skill should support a normalized astrology ontology.
+
+## Core Entity Classes
+
+```text
+Person
+BirthEvent
+Location
+Chart
+ChartType
+Coordinate
+Planet
+Luminary
+Asteroid
+Centaur
+TNO
+HypotheticalBody
+FixedStar
+ArabicPart
+Vertex
+Node
+Angle
+House
+Sign
+Element
+Modality
+Dignity
+Reception
+Aspect
+AspectPattern
+Configuration
+Midpoint
+Harmonic
+Paran
+Declination
+Latitude
+Transit
+Progression
+SolarArc
+Direction
+Return
+Profection
+Dasha
+Firdaria
+ZodiacalReleasing
+SynastryInteraction
+CompositeInteraction
+DavisonInteraction
+Prediction
+Event
+Evidence
+Rule
+Hypothesis
+Model
+Score
+Confidence
+```
+
+---
+
+# 7. Canonical AstroSchema
+
+Use a normalized schema conceptually equivalent to:
+
+```json
+{
+  "metadata": {},
+  "subject": {},
+  "birth_event": {},
+  "location": {},
+  "calculation_context": {},
+  "chart": {},
+  "celestial_objects": [],
+  "angles": [],
+  "houses": [],
+  "aspects": [],
+  "configurations": [],
+  "midpoints": [],
+  "fixed_stars": [],
+  "arabic_parts": [],
+  "harmonics": [],
+  "parans": [],
+  "predictive_layers": [],
+  "interpretations": [],
+  "scores": [],
+  "predictions": [],
+  "evidence": [],
+  "provenance": {}
+}
+```
+
+The schema should be versioned.
+
+Example:
+
+```text
+AstroSchema v1
+AstroSchema v2
+AstroSchema v3
+```
+
+Backward-compatible migration should be supported where practical.
+
+---
+
+# 8. Astrological Calculation Layer
+
+The application architecture should support:
+
+```text
+Swiss Ephemeris
+```
+
+and compatible astronomical calculation engines.
+
+Calculation categories include:
+
+```text
+Natal
+Transit
+Secondary Progression
+Solar Arc
+Solar Return
+Lunar Return
+Synastry
+Composite
+Davison
+Harmonic
+Draconic
+Heliocentric
+Topocentric
+Geocentric
+Electional
+Mundane
+Horary
+Astrocartography
+```
+
+---
+
+# 9. Advanced Astrology Modules
+
+Support modular integration of:
+
+```text
+Hellenistic
+Medieval
+Arabic
+Renaissance
+Modern Western
+Esoteric
+Vedic
+Jyotish
+Jaimini
+Nadi
+Chinese
+Mayan
+Babylonian
+Uranian
+Magi
+Midpoint
+Harmonic
+Fixed Star
+Evolutionary
+Psychological
+Financial
+Mundane
+Medical
+Relationship
+Electional
+Horary
+```
+
+Methodologies should be independently switchable.
+
+Never mix methodologies invisibly.
+
+Display the active methodology.
+
+---
+
+# 10. Multi-Method Synthesis Engine
+
+When multiple schools are combined:
+
+```text
+Method A
+Method B
+Method C
+Method D
+        ↓
+Normalization
+        ↓
+Conflict Detection
+        ↓
+Agreement Analysis
+        ↓
+Weighted Synthesis
+        ↓
+Final Interpretation
+```
+
+The UI should expose:
+
+```text
+Agreement
+Conflict
+Method-Specific Result
+Consensus
+Uncertainty
+```
+
+---
+
+# 11. Astro-Strength Engine
+
+Support multi-dimensional strength scoring.
+
+Example:
+
+```text
+Essential Dignity
++ Accidental Dignity
++ Angularity
++ Sect
++ Aspect Condition
++ Reception
++ House Placement
++ Configuration
++ Fixed Star
++ Midpoint
++ Harmonic
+```
+
+Each score should expose:
+
+```text
+raw_score
+normalized_score
+weight
+contribution
+confidence
+```
+
+---
+
+# 12. Predictive Engine
+
+Support temporal layers:
+
+```text
+Transit
+Progression
+Solar Arc
+Return
+Profection
+Firdaria
+Vimshottari
+Jaimini
+Zodiacal Releasing
+Midpoint Activation
+Fixed Star Activation
+Harmonic Activation
+```
+
+Use event stacking:
+
+```text
+Trigger A
++
+Trigger B
++
+Trigger C
+=
+Elevated Event Window
+```
+
+Represent event windows as:
+
+```text
+start
+peak
+end
+duration
+intensity
+confidence
+```
+
+---
+
+# 13. Prediction Confidence Model
+
+Separate:
+
+```text
+Signal Strength
+Evidence Strength
+Method Agreement
+Historical Validation
+Statistical Support
+Model Confidence
+Interpretive Confidence
+```
+
+A final confidence score should not obscure its components.
+
+---
+
+# 14. Synastry Interaction Engine
+
+Represent two or more people as interacting systems.
+
+Support:
+
+```text
+Person A Natal
+Person B Natal
+        ↓
+Cross-Aspects
+        ↓
+House Overlays
+        ↓
+Midpoints
+        ↓
+Composite
+        ↓
+Davison
+        ↓
+Progressed Synastry
+        ↓
+Temporal Activation
+```
+
+Advanced model:
+
+```text
+Person
+= Oscillator
+
+Relationship
+= Coupled System
+
+Aspect
+= Interaction Channel
+
+Transit
+= External Forcing Function
+```
+
+Visualize:
+
+* Interaction networks.
+* Aspect strength.
+* Reciprocity.
+* Activation timing.
+* Emotional/sexual/intellectual domains.
+* Conflict and resonance.
+
+---
+
+# 15. Financial Astrology Engine
+
+Support:
+
+```text
+Market
+Company
+Ticker
+Index
+IPO
+Foundation Event
+Exchange
+Currency
+Commodity
+Crypto Asset
+```
+
+Map each entity to:
+
+```text
+Astrological Chart
+Market Data
+Historical Events
+Macro Regime
+Planetary Cycles
+```
+
+Pipeline:
+
+```text
+Market Data
++
+Astrological Data
+        ↓
+Feature Engineering
+        ↓
+Signal Generation
+        ↓
+Statistical Testing
+        ↓
+Backtesting
+        ↓
+Walk-Forward Validation
+        ↓
+Model Evaluation
+```
+
+Never imply that backtesting proves causality.
+
+---
+
+# 16. Research Engine
+
+Support:
+
+```text
+Observation
+Hypothesis
+Prediction
+Experiment
+Dataset
+Feature
+Model
+Run
+Result
+Replication
+Validation
+Promotion
+```
+
+Each hypothesis should have:
+
+```text
+hypothesis_id
+description
+source
+date_created
+features
+population
+sample_size
+method
+test
+result
+effect_size
+p_value
+confidence_interval
+replication_status
+status
+```
+
+Status values:
+
+```text
+candidate
+testing
+supported
+replication_required
+validated
+rejected
+deprecated
+```
+
+---
+
+# 17. Hypothesis Factory
+
+For advanced AFM/AFA systems:
+
+```text
+Data Ingestion
+→ Pattern Mining
+→ Candidate Pattern
+→ Hypothesis Generator
+→ Statistical Testing
+→ Backtest
+→ Replication
+→ Human Review
+→ Promotion
+```
+
+Never automatically promote a hypothesis solely because a model produces a high score.
+
+---
+
+# 18. Knowledge Graph
+
+Support an AstroGraph representation.
+
+Nodes:
+
+```text
+Person
+Planet
+House
+Sign
+Aspect
+Event
+Rule
+Hypothesis
+Evidence
+Market
+Asset
+```
+
+Edges:
+
+```text
+occupies
+rules
+aspects
+activates
+correlates_with
+supports
+contradicts
+predicts
+derived_from
+validated_by
+```
+
+Enable graph exploration.
+
+---
+
+# 19. Visualization Engine
+
+Choose visualization based on information type.
+
+Use:
+
+```text
+Timeline → Temporal events
+Network → Relationships
+Graph → Knowledge
+Heatmap → Density
+Scatter → Correlation
+Line → Time series
+Bar → Comparison
+Radar → Multidimensional profiles
+Table → Exact values
+Chart wheel → Astrological geometry
+```
+
+Do not use decorative visualizations that do not communicate information.
+
+---
+
+# 20. Research Dashboard
+
+Recommended sections:
+
+```text
+Overview
+Charts
+Patterns
+Midpoints
+Fixed Stars
+Predictive Timeline
+Synastry
+Research
+Hypotheses
+Models
+Validation
+Experiments
+Data
+System Health
+```
+
+---
+
+# 21. UI Architecture
+
+Use:
+
+```text
+Application Shell
+├── Global Navigation
+├── Command Palette
+├── Context Bar
+├── Workspace
+│   ├── Primary Analysis
+│   ├── Secondary Inspector
+│   └── Evidence Panel
+└── Status Bar
+```
+
+For dense research applications, support:
+
+* Resizable panels.
+* Dockable inspectors.
+* Tabbed workspaces.
+* Saved layouts.
+* Persistent filters.
+* Keyboard shortcuts.
+
+---
+
+# 22. Design Language
+
+Avoid:
+
+* Purple gradients.
+* Generic AI dashboards.
+* Excessive cards.
+* Uniform border radius.
+* Excessive glassmorphism.
+* Decorative stars everywhere.
+* Centered layouts for analytical content.
+
+Prefer:
+
+```text
+Scientific
+Editorial
+Observatory
+Research Terminal
+Celestial Cartography
+Quantitative Analytics
+```
+
+Astrology applications should feel like serious analytical instruments.
+
+---
+
+# 23. Responsive Strategy
+
+Desktop:
+
+```text
+Multi-panel research workstation
+```
+
+Tablet:
+
+```text
+Two-panel analysis
+```
+
+Mobile:
+
+```text
+Single-column prioritized workflow
+```
+
+Do not simply shrink desktop UI.
+
+Recompose the information hierarchy.
+
+---
+
+# 24. Accessibility
+
+Required:
+
+```text
+Semantic HTML
+Keyboard Navigation
+Focus Management
+ARIA
+Color Contrast
+Reduced Motion
+Screen Reader Support
+Text Alternatives
+```
+
+Charts should provide accessible summaries.
+
+---
+
+# 25. Performance
+
+Optimize:
+
+```text
+Code Splitting
+Lazy Loading
+Memoization
+Virtualized Tables
+Web Workers
+Incremental Rendering
+Canvas/SVG Optimization
+Data Pagination
+Caching
+```
+
+For large astrology datasets:
+
+```text
+Do not render millions of records simultaneously.
+```
+
+Use aggregation and virtualization.
+
+---
+
+# 26. Data Integrity
+
+Implement:
+
+```text
+Schema Validation
+Type Validation
+Range Validation
+Unit Validation
+Time Validation
+Coordinate Validation
+Source Validation
+```
+
+Detect:
+
+```text
+Impossible Dates
+Invalid Longitudes
+Invalid Latitudes
+Time-Zone Errors
+DST Errors
+Duplicate Records
+Conflicting Chart Parameters
+```
+
+---
+
+# 27. Provenance
+
+Every derived result should be traceable where feasible:
+
+```text
+Source
+→ Input
+→ Calculation
+→ Rule
+→ Transformation
+→ Output
+```
+
+The UI should expose provenance on demand.
+
+---
+
+# 28. Versioning
+
+Version:
+
+```text
+Schema
+Calculation Engine
+Interpretation Rules
+Scoring Model
+Prediction Model
+UI
+Dataset
+Ephemeris
+```
+
+A result should be reproducible from its version context.
+
+---
+
+# 29. Export System
+
+Support:
+
+```text
+JSON
+CSV
+Markdown
+HTML
+ICS
+SVG
+PNG
+PDF
+```
+
+Where possible, exports should include:
+
+```text
+Metadata
+Calculation Context
+Methodology
+Version
+Timestamp
+Provenance
+```
+
+---
+
+# 30. Artifact Build Pipeline
+
+Mandatory build sequence:
+
+```text
+Initialize
+→ Develop
+→ Type Check
+→ Build
+→ Bundle
+→ Deliver
+```
+
+Bundle:
+
+```bash
+bash scripts/bundle-artifact.sh
+```
+
+Output:
+
+```text
+bundle.html
+```
+
+---
+
+# 31. Verification
+
+When testing is requested:
+
+```text
+Build
+→ Launch
+→ Browser Test
+→ Console Check
+→ Interaction Check
+→ Responsive Check
+→ Accessibility Check
+```
+
+For complex systems:
+
+```text
+Frontend
+→ API
+→ Calculation
+→ Database
+→ Result
+```
+
+Perform end-to-end verification.
+
+---
+
+# 32. Astrology-Specific Validation
+
+Test:
+
+```text
+Birth Time
+Time Zone
+DST
+Latitude
+Longitude
+UT Conversion
+Julian Day
+Planetary Longitude
+Retrograde Status
+House Cusps
+Ascendant
+MC
+Aspect Detection
+Orb
+Declination
+Midpoints
+Fixed Stars
+```
+
+Reproducibility must be prioritized over visual approximation.
+
+---
+
+# 33. Error Model
+
+Use explicit error categories:
+
+```text
+INPUT_ERROR
+SCHEMA_ERROR
+CALCULATION_ERROR
+EPHEMERIS_ERROR
+TIME_ERROR
+LOCATION_ERROR
+DATA_ERROR
+API_ERROR
+NETWORK_ERROR
+MODEL_ERROR
+VALIDATION_ERROR
+CONFIGURATION_ERROR
+SYSTEM_ERROR
+```
+
+Every error should provide:
+
+```text
+What happened
+Why it happened
+What can be done
+```
+
+---
+
+# 34. AI Integration
+
+Where AI is used, separate:
+
+```text
+Calculation
+Retrieval
+Inference
+Interpretation
+Generation
+```
+
+Never allow an LLM to silently replace deterministic astronomical calculations.
+
+AI may:
+
+* Explain results.
+* Summarize evidence.
+* Generate hypotheses.
+* Compare methodologies.
+* Assist interpretation.
+* Query the knowledge graph.
+
+AI should not fabricate:
+
+* Planetary positions.
+* Ephemeris values.
+* Aspect calculations.
+* Statistical results.
+* Research citations.
+
+---
+
+# 35. Agent Architecture
+
+Support specialized agents:
+
+```text
+Chart Calculation Agent
+Data Validation Agent
+Astrology Interpretation Agent
+Predictive Agent
+Synastry Agent
+Financial Astrology Agent
+Statistical Research Agent
+ML Agent
+Hypothesis Agent
+Evidence Agent
+Quality Control Agent
+```
+
+Orchestrate through:
+
+```text
+Planner
+→ Specialized Agents
+→ Evidence Aggregator
+→ Conflict Resolver
+→ Synthesis Engine
+→ Human Review
+```
+
+---
+
+# 36. Model Governance
+
+For machine learning:
+
+Track:
+
+```text
+Model Version
+Dataset Version
+Features
+Training Date
+Hyperparameters
+Validation Set
+Test Set
+Metrics
+Baseline
+Drift
+```
+
+Support:
+
+```text
+Experiment Tracking
+A/B Testing
+Walk-Forward Validation
+Cross Validation
+Out-of-Sample Testing
+Calibration
+Ablation Studies
+Feature Importance
+```
+
+---
+
+# 37. Statistical Integrity
+
+Distinguish:
+
+```text
+Correlation
+Association
+Prediction
+Causal Inference
+```
+
+Report:
+
+```text
+Sample Size
+Effect Size
+Confidence Interval
+P-Value
+Multiple Testing Correction
+Replication
+Out-of-Sample Performance
+```
+
+Do not overstate weak statistical evidence.
+
+---
+
+# 38. Security
+
+Never expose:
+
+```text
+API Keys
+Secrets
+Credentials
+Private Tokens
+Database Passwords
+```
+
+Use:
+
+```text
+Environment Variables
+Secret Managers
+Backend Proxies
+Access Control
+```
+
+---
+
+# 39. Deployment
+
+Support:
+
+```text
+Local
+Static Hosting
+Vercel
+Docker
+Kubernetes
+Cloud Infrastructure
+```
+
+The deployment architecture should be selected based on actual requirements.
+
+Do not introduce Kubernetes for a static artifact.
+
+---
+
+# 40. Skill Modes
+
+The skill should recognize four operating modes.
+
+## Mode A — Artifact
+
+For:
+
+```text
+Single HTML
+Interactive Demo
+Standalone Visualization
+```
+
+## Mode B — Application
+
+For:
+
+```text
+Multi-page React Application
+Persistent State
+API Integration
+```
+
+## Mode C — Research Platform
+
+For:
+
+```text
+Datasets
+Experiments
+Statistics
+Models
+Hypotheses
+```
+
+## Mode D — Astrology Intelligence Platform
+
+For:
+
+```text
+AFM
+AFA
+AFE
+UAFM
+ADPF
+AstroGraph
+Financial Astrology
+Multi-Agent Research
+```
+
+The system should select the minimum sufficient mode.
+
+---
+
+# 41. AFM/AFA Integration Profile
+
+When building applications for the user's broader astrology ecosystem, support integration with:
+
+```text
+Astro-Strength Engine
+Astrological Delineation & Prediction Framework
+Astrology Foundation Model
+Astrological Foundation Architecture
+Unified Astrology Foundation Model
+Astro Meta Engine
+Master Astrology Matrix
+AstroGraph
+HarmonicOS
+FateThreadOS
+PredictiveGeometryOS
+AtroposOS
+Inference Engine
+Financial Astrology Engine
+Synastry Interaction Engine
+Sexual Archetype Engine
+```
+
+Treat each as a pluggable module.
+
+---
+
+# 42. Master Astrology Workbench
+
+A comprehensive application may expose:
+
+```text
+┌───────────────────────────────────────┐
+│ Subject / Chart Selector              │
+├──────────────┬────────────────────────┤
+│ Navigation   │ Primary Analysis       │
+│              │                        │
+│ Natal        │ Chart / Timeline       │
+│ Synastry     │                        │
+│ Predictive   │                        │
+│ Research     │                        │
+│ Financial    │                        │
+│ Hypotheses   │                        │
+├──────────────┴────────────────────────┤
+│ Evidence / Scores / Provenance        │
+└───────────────────────────────────────┘
+```
+
+The application should allow movement between:
+
+```text
+Raw Data
+→ Calculated Chart
+→ Delineation
+→ Prediction
+→ Evidence
+→ Research
+```
+
+---
+
+# 43. Quality Gate
+
+Before final delivery, verify:
+
+```text
+[ ] Requirements satisfied
+[ ] Architecture appropriate
+[ ] Components reusable
+[ ] Data validated
+[ ] UI responsive
+[ ] Accessibility considered
+[ ] Loading states implemented
+[ ] Empty states implemented
+[ ] Error states implemented
+[ ] Calculations isolated
+[ ] Provenance preserved
+[ ] Build succeeds
+[ ] Bundle succeeds
+[ ] No unnecessary dependencies
+[ ] No exposed secrets
+```
+
+For astrology:
+
+```text
+[ ] Calculation context visible
+[ ] Zodiac system visible
+[ ] House system visible
+[ ] Time-zone handling validated
+[ ] Ephemeris provenance recorded
+[ ] Methodology identified
+[ ] Interpretation separated from calculation
+[ ] Statistical claims qualified
+```
+
+---
+
+# 44. Final Deliverable Contract
+
+A completed artifact should provide:
+
+```text
+Application
++
+Source Architecture
++
+Validated Data Model
++
+Interactive UI
++
+Domain Logic
++
+Explainability
++
+Provenance
++
+Error Handling
++
+Build Output
+```
+
+For standalone artifacts:
+
+```text
+bundle.html
+```
+
+For applications:
+
+```text
+Source Repository
++
+Deployment Instructions
++
+Configuration
++
+Environment Variables
++
+Architecture Documentation
+```
+
+---
+
+# 45. Master Operating Principle
+
+The skill should function as a bridge between:
+
+```text
+ASTROLOGY
+     +
+ASTRONOMY
+     +
+SOFTWARE ENGINEERING
+     +
+DATA SCIENCE
+     +
+STATISTICS
+     +
+MACHINE LEARNING
+     +
+HUMAN INTERPRETATION
+```
+
+Its central architecture is:
+
+```text
+                    HUMAN
+                      │
+                      ▼
+               REQUIREMENTS
+                      │
+                      ▼
+              DOMAIN ONTOLOGY
+                      │
+                      ▼
+                DATA MODEL
+                      │
+        ┌─────────────┼─────────────┐
+        ▼             ▼             ▼
+   CALCULATION     RESEARCH       AI/ML
+        │             │             │
+        └─────────────┼─────────────┘
+                      ▼
+              SYNTHESIS ENGINE
+                      │
+                      ▼
+             EXPLAINABILITY LAYER
+                      │
+                      ▼
+              VISUALIZATION/UI
+                      │
+                      ▼
+                HUMAN REVIEW
+                      │
+                      ▼
+              VALIDATED OUTPUT
+```
+
+The objective is not simply to produce attractive interfaces.
+
+The objective is to create **usable analytical instruments** that expose the underlying data, computation, evidence, uncertainty, and interpretation in a form that a researcher can inspect, challenge, reproduce, and extend.
+
+This version is substantially stronger as a foundation for your broader work. The next logical enhancement would be to split this master specification into a **skill package with executable workflow instructions**, including `SKILL.md`, `scripts/init-artifact.sh`, `scripts/bundle-artifact.sh`, project templates, an astrology-specific starter schema, and reusable AFM/AFA UI modules. That would turn the specification from a conceptual skill into an operational one that can actually scaffold and generate your applications.

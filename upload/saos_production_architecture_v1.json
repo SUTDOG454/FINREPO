@@ -1,0 +1,152 @@
+{
+  "document_id": "saos_production_architecture_v1",
+  "version": "1.0",
+  "created": "2026-06-25",
+  "title": "Security Analysis Operating System (SAOS) \u2014 Production Architecture & System Blueprint",
+  "note": "Standalone technical specification. Deliberately contains NO astrological elements \u2014 kept separate from the AFE-USAF integration framework per instruction. This is the generic, sector-agnostic institutional security-analysis platform; the AFE work plugs into it (or a system like it) as a data source/overlay, not the other way around.",
+  "source_documents": [
+    "Universal Financial Intelligence Taxonomy (Expanded) - six-layer Data/Indicator/Signal/Model/Portfolio/Meta architecture",
+    "Universal Security Analysis Framework (USAF) - 11-layer analysis pipeline (duplicate of earlier USAF source, content-identical)",
+    "Production Architecture - Security Analysis Operating System (SAOS) - tech stack, monorepo, dashboard, schemas, API"
+  ],
+
+  "master_classification_scale": {
+    "indicators": "~700",
+    "signals": "~250",
+    "methods_and_models": "~150",
+    "frameworks": "~50",
+    "categories": ["Fundamental", "Economic", "Technical", "Statistical", "Behavioral", "Liquidity", "Alternative Data", "Execution"],
+    "note": "This is the scale target from the Universal Financial Intelligence Taxonomy doc; the AFE-USAF integration file deliberately collapses this down to 22 working categories (FSC-01..22) rather than implementing all ~700 indicators individually \u2014 SAOS below is where the full ~700/250/150 granularity actually belongs, in the Indicator Explorer / Signal Engine / Model registry."
+  },
+
+  "technology_stack": {
+    "frontend": ["Next.js 15 (App Router)", "React 19", "TypeScript", "TailwindCSS", "shadcn/ui", "Zustand", "TanStack Query", "React Hook Form", "Recharts + D3", "AG Grid Enterprise", "Framer Motion", "Monaco Editor", "TradingView Lightweight Charts"],
+    "backend": ["Next.js Route Handlers", "Node.js", "TypeScript", "GraphQL", "Apollo Server", "REST API", "BullMQ", "Redis"],
+    "database": ["PostgreSQL", "TimescaleDB", "Prisma ORM"],
+    "analytics_engine": ["Python Microservices", "Pandas", "NumPy", "SciPy", "Statsmodels", "Scikit-learn", "XGBoost", "PyTorch"],
+    "infrastructure": ["Docker", "Kubernetes", "NGINX", "GitHub Actions", "Sentry", "OpenTelemetry"]
+  },
+
+  "monorepo_structure": {
+    "apps": ["web", "api", "worker", "analytics"],
+    "packages": ["ui", "charts", "indicators", "signals", "models", "valuation", "backtesting", "portfolio", "risk", "schemas", "ai", "database", "shared"]
+  },
+
+  "app_router_structure": ["dashboard", "screener", "indicators", "signals", "valuation", "backtesting", "portfolio", "risk", "scenarios", "copilot", "settings", "api"],
+
+  "dashboard_layouts": {
+    "shell": "Header (top) + Sidebar (left, nav) + Workspace (right, widgets/charts/tables/heatmaps/analytics)",
+    "market_dashboard": {"widgets": ["Indices", "Watchlists", "Heatmaps", "Movers", "Breadth", "News", "Economic Calendar"]},
+    "security_dashboard": {"widgets": ["Price Chart", "Fundamentals", "Valuation", "Financial Statements", "Analyst Estimates", "Risk Metrics", "Signals", "Scenario Analysis"]},
+    "portfolio_dashboard": {"widgets": ["Holdings", "Allocation", "Performance", "Attribution", "Risk", "Rebalancing", "Correlations"]},
+    "research_dashboard": {"widgets": ["Models", "Factors", "Screeners", "Backtests", "Simulations"]},
+    "institutional_layout_ascii": "Header | Navigation(Watchlists/Portfolios/Screeners/Models/Risk/Backtests/AI Copilot) + Research Workspace(Price Charts/Financial Statements/Indicators/Signals/Valuation/Scenario Simulator/Reports)"
+  },
+
+  "navigation_schema_typescript": "type NavigationItem = {\n  id: string;\n  name: string;\n  icon: string;\n  path: string;\n  permissions: string[];\n};",
+
+  "stock_screener": {
+    "filter_groups": {
+      "market": ["Exchange", "Country", "Sector", "Industry", "Market Cap"],
+      "valuation": ["P/E", "P/B", "PEG", "EV/EBITDA", "FCF Yield"],
+      "profitability": ["ROE", "ROIC", "Margins", "Earnings Growth"],
+      "financial_health": ["Debt Ratios", "Liquidity Ratios", "Altman Z", "Piotroski F"],
+      "technical": ["Trend", "RSI", "MACD", "Momentum", "Relative Strength"],
+      "risk": ["Beta", "Volatility", "Drawdown", "VaR"],
+      "signals": ["Buy", "Sell", "Watchlist", "Momentum", "Breakout"]
+    },
+    "screener_rule_schema_typescript": "interface ScreenerRule {\n  id: string;\n  field: string;\n  operator: \">\" | \"<\" | \"=\" | \"between\" | \"contains\";\n  value: unknown;\n}"
+  },
+
+  "indicator_explorer": {
+    "schema_typescript": "interface Indicator {\n  id: string;\n  name: string;\n  category: string;\n  formula: string;\n  description: string;\n  inputs: string[];\n  outputs: string[];\n  signals: Signal[];\n  backtests: BacktestResult[];\n}",
+    "categories": ["Fundamental", "Technical", "Economic", "Statistical", "Sentiment", "Risk", "Alternative Data", "Factor Models"],
+    "json_schema_example": {"id": "roe", "name": "Return on Equity", "category": "fundamental", "formula": "netIncome/shareholderEquity", "inputs": ["netIncome", "shareholderEquity"], "outputs": ["roe"], "signals": ["highROE", "lowROE"]}
+  },
+
+  "signal_engine": {
+    "schema_typescript": "interface Signal {\n  id: string;\n  name: string;\n  conditions: Rule[];\n  strength: number;\n  confidence: number;\n  expiration?: Date;\n}",
+    "categories": {
+      "fundamental_signals": ["Margin Expansion", "Earnings Acceleration", "FCF Growth", "ROIC Expansion"],
+      "technical_signals": ["Golden Cross", "MACD Cross", "Breakouts", "Divergences"],
+      "macro_signals": ["Expansion", "Slowdown", "Recession", "Liquidity"],
+      "risk_signals": ["Volatility Spike", "Credit Stress", "Correlation Shock"],
+      "behavioral_signals": ["Fear", "Greed", "Capitulation", "Euphoria"]
+    },
+    "json_schema_example": {"id": "goldenCross", "category": "technical", "conditions": ["sma50 > sma200"], "strength": 0.85, "confidence": 0.78}
+  },
+
+  "dcf_engine": {
+    "schema_typescript": "interface DCFModel {\n  revenueForecasts: number[];\n  marginForecasts: number[];\n  capexForecasts: number[];\n  taxRate: number;\n  wacc: number;\n  terminalGrowth: number;\n}",
+    "outputs": ["Enterprise Value", "Equity Value", "Fair Value", "Margin of Safety", "Sensitivity Tables"],
+    "json_schema_example": {"id": "dcf", "category": "valuation", "inputs": ["revenueForecasts", "wacc", "terminalGrowth"], "outputs": ["enterpriseValue", "equityValue", "fairValue"]}
+  },
+
+  "valuation_engine": {"models": ["DCF", "FCFF", "FCFE", "Dividend Discount", "Residual Income", "Economic Value Added", "Sum-of-the-Parts", "Comparable Companies", "Precedent Transactions", "Asset Valuation"]},
+
+  "backtesting_studio": {
+    "pipeline": ["Dataset", "Indicators", "Signals", "Strategy", "Execution", "Performance", "Attribution"],
+    "config_schema_typescript": "interface BacktestConfig {\n  startDate: Date;\n  endDate: Date;\n  benchmark: string;\n  initialCapital: number;\n  commission: number;\n  slippage: number;\n  rebalanceFrequency: string;\n}",
+    "metrics": ["CAGR", "Alpha", "Beta", "Sharpe", "Sortino", "Information Ratio", "Max Drawdown", "VaR", "CVaR", "Win Rate", "Profit Factor"]
+  },
+
+  "portfolio_optimizer": {
+    "models": ["Mean Variance", "Black-Litterman", "Risk Parity", "Minimum Variance", "Maximum Diversification", "Equal Risk Contribution", "Hierarchical Risk Parity"],
+    "schema_typescript": "interface Portfolio {\n  positions: Position[];\n  constraints: Constraint[];\n  objectives: Objective[];\n}"
+  },
+
+  "risk_dashboard": {
+    "market_risk": ["VaR", "CVaR", "Drawdown"],
+    "credit_risk": ["Default Probability", "Ratings"],
+    "liquidity_risk": ["Turnover", "Capacity"],
+    "factor_risk": ["Market", "Value", "Momentum", "Quality"],
+    "concentration_risk": ["Sector", "Geography", "Position"]
+  },
+
+  "scenario_simulator": {
+    "scenarios": ["Expansion", "Slowdown", "Recession", "Inflation Shock", "Deflation", "Credit Crisis", "Stagflation", "Black Swan"],
+    "schema_typescript": "interface Scenario {\n  assumptions: Assumption[];\n  shocks: Shock[];\n  forecasts: Forecast[];\n}"
+  },
+
+  "ai_investment_copilot": {
+    "capabilities": ["Research Assistant", "Security Analysis", "Valuation Builder", "Portfolio Advisor", "Scenario Generator", "Code Generator", "Backtest Builder", "Report Writer"],
+    "context_schema_typescript": "interface CopilotContext {\n  company: Company;\n  portfolio: Portfolio;\n  indicators: Indicator[];\n  signals: Signal[];\n  scenarios: Scenario[];\n}"
+  },
+
+  "database_schema": {
+    "Company": ["id", "ticker", "name", "sector", "industry", "exchange", "currency", "country"],
+    "FinancialStatement": ["id", "companyId", "period", "incomeStatement", "balanceSheet", "cashFlow"],
+    "PriceBar": ["id", "companyId", "date", "open", "high", "low", "close", "adjustedClose", "volume"],
+    "Indicator": ["id", "name", "category", "formula", "metadata"],
+    "Signal": ["id", "name", "rules", "strength", "confidence"],
+    "Model": ["id", "name", "category", "parameters", "version"],
+    "Portfolio": ["id", "name", "settings"]
+  },
+
+  "api": {
+    "rest": {
+      "securities": ["GET /api/securities", "GET /api/securities/:ticker"],
+      "fundamentals": ["GET /api/fundamentals/:ticker"],
+      "indicators": ["GET /api/indicators", "POST /api/indicators/calculate"],
+      "signals": ["GET /api/signals", "POST /api/signals/evaluate"],
+      "valuation": ["POST /api/valuation/dcf", "POST /api/valuation/comps"],
+      "backtesting": ["POST /api/backtests", "GET /api/backtests/:id"],
+      "portfolio": ["GET /api/portfolio", "POST /api/portfolio/optimize"]
+    },
+    "graphql_schema": "type Company {\n  id: ID!\n  ticker: String!\n  name: String!\n}\n\ntype Query {\n  company(ticker: String!): Company\n  indicators: [Indicator]\n  signals: [Signal]\n  portfolios: [Portfolio]\n}\n\ntype Mutation {\n  runDCF(input: DCFInput!): DCFResult\n  runBacktest(input: BacktestInput!): BacktestResult\n  optimizePortfolio(input: PortfolioInput!): PortfolioResult\n}"
+  },
+
+  "theme_system": {
+    "dark": {"background": "#0B0E11", "surface": "#161B22", "border": "#2A2F36", "text": "#E6EDF3", "accent": "#3B82F6"},
+    "light": {"background": "#F8FAFC", "surface": "#FFFFFF", "border": "#CBD5E1", "text": "#0F172A", "accent": "#2563EB"}
+  },
+
+  "recommended_next_expansion": {
+    "from_16_engines_to_full_scale": ["Data Engine", "Fundamental Engine", "Macro Engine", "Industry Engine", "Moat Engine", "Valuation Engine", "Technical Engine", "Sentiment Engine", "Quant Engine", "Distress Engine", "Forecast Engine", "Portfolio Engine", "Execution Engine", "Monitoring Engine", "Learning Engine", "Testing Engine"],
+    "target_scale": {"indicators": "~700", "signals": "~250", "models": "~150"},
+    "additional_components": ["Screening Rules", "Scoring System", "Backtesting Framework", "Stress Testing Framework", "API Schema", "Dashboard Configuration"],
+    "next_build_step_options": ["Multi-tab dashboard", "Stock screener", "Indicator explorer", "Signal engine", "DCF and valuation models", "Backtesting studio", "Portfolio optimizer", "Risk dashboard", "Scenario simulator", "AI investment copilot", "Database schema", "REST/GraphQL API", "JSON schemas for every indicator/signal/model", "Dark/light institutional trading interface"]
+  },
+
+  "relationship_to_afe_usaf_file": "This SAOS spec and afe_usaf_integration_v1.json are intentionally decoupled. If/when you want them connected, the natural seam is: SAOS's 'Indicator'/'Signal'/'Model' database tables (above) become the data source that compute_usaf_category_scores() in afe_usaf_integration_v1.json's compute_features_extension_stub reads from, instead of ad hoc pandas DataFrames. No astrological fields belong in this file's schema."
+}

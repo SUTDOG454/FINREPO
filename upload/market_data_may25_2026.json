@@ -1,0 +1,675 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "metadata": {
+    "title": "Comprehensive Market Data Snapshot",
+    "compiled_date": "2026-05-25",
+    "compiled_by": "Claude (Anthropic) — aggregated from public financial data sources",
+    "note": "U.S. markets are CLOSED today (Memorial Day). All stock data reflects most recent prior close (Friday May 23, 2026) unless otherwise noted. Crypto trades 24/7; prices reflect May 25, 2026 morning session.",
+    "sources": [
+      "StockAnalysis.com",
+      "Yahoo Finance",
+      "The Motley Fool",
+      "Robinhood Quote Pages",
+      "CoinGecko",
+      "CoinMarketCap",
+      "Blockchain.com",
+      "TradingEconomics.com",
+      "TipRanks"
+    ],
+    "disclaimer": "For informational and research purposes only. Not financial advice. Data compiled from publicly available sources and may not reflect real-time quotes."
+  },
+
+  "market_indexes": {
+    "as_of": "2026-05-23 (Friday close)",
+    "note": "May 25 is Memorial Day — U.S. markets closed.",
+    "indexes": [
+      {
+        "name": "S&P 500",
+        "ticker": "^GSPC",
+        "close": 7473.47,
+        "change_pts": 27.75,
+        "change_pct": 0.37,
+        "direction": "up",
+        "week_change_pct": 0.88
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "ticker": "^DJI",
+        "close": 50579.70,
+        "change_pts": 294.00,
+        "change_pct": 0.58,
+        "direction": "up",
+        "week_change_pct": 2.13,
+        "friday_top_gainers": ["Merck +5.64%", "Salesforce +2.23%", "Cisco +2.01%"],
+        "friday_top_losers": ["Nvidia -1.86%", "Walmart -0.82%", "Amazon -0.71%"]
+      },
+      {
+        "name": "Nasdaq Composite",
+        "ticker": "^IXIC",
+        "close": 26343.97,
+        "change_pts": 50.87,
+        "change_pct": 0.19,
+        "direction": "up",
+        "week_change_pct": 0.45
+      },
+      {
+        "name": "Russell 2000",
+        "ticker": "^RUT",
+        "close": 2869.23,
+        "change_pts": 25.78,
+        "change_pct": 0.91,
+        "direction": "up"
+      },
+      {
+        "name": "VIX (CBOE Volatility Index)",
+        "ticker": "^VIX",
+        "close": 16.59,
+        "change_pts": -0.11,
+        "change_pct": -0.66,
+        "direction": "down"
+      }
+    ]
+  },
+
+  "top_25_pct_gainers": {
+    "data_as_of": "2026-03-23 (most recent full intraday list available from StockAnalysis.com fetch)",
+    "note": "Percentage gainers lists are highly volatile and change daily. This reflects the closest fetchable session. Market cap filter: >$1M. Price filter: >$0.10.",
+    "criteria": "Ranked by single-session percentage gain (largest first)",
+    "stocks": [
+      {
+        "rank": 1, "symbol": "UGRO", "company": "urban-gro, Inc.",
+        "change_pct": 191.28, "price": 6.35, "volume": 126722529, "market_cap": "4.77M"
+      },
+      {
+        "rank": 2, "symbol": "MGRX", "company": "Mangoceuticals, Inc.",
+        "change_pct": 103.70, "price": 0.330, "volume": 300834700, "market_cap": "5.38M"
+      },
+      {
+        "rank": 3, "symbol": "PTLE", "company": "PTL Limited",
+        "change_pct": 76.81, "price": 7.55, "volume": 9170672, "market_cap": "47.42M"
+      },
+      {
+        "rank": 4, "symbol": "BIAF", "company": "bioAffinity Technologies, Inc.",
+        "change_pct": 71.79, "price": 4.690, "volume": 61211487, "market_cap": "21.10M"
+      },
+      {
+        "rank": 5, "symbol": "SATL", "company": "Satellogic Inc.",
+        "change_pct": 39.83, "price": 5.02, "volume": 19580338, "market_cap": "718.15M"
+      },
+      {
+        "rank": 6, "symbol": "ASNS", "company": "Actelis Networks, Inc.",
+        "change_pct": 37.36, "price": 0.423, "volume": 13307962, "market_cap": "3.41M"
+      },
+      {
+        "rank": 7, "symbol": "ZYBT", "company": "Zhengye Biotechnology Holding Limited",
+        "change_pct": 36.99, "price": 0.973, "volume": 10715548, "market_cap": "46.09M"
+      },
+      {
+        "rank": 8, "symbol": "QNTM", "company": "Quantum BioPharma Ltd.",
+        "change_pct": 34.37, "price": 3.010, "volume": 1254480, "market_cap": "8.69M"
+      },
+      {
+        "rank": 9, "symbol": "JZ", "company": "Jianzhi Education Technology Group Company Limited",
+        "change_pct": 33.93, "price": 1.500, "volume": 388758, "market_cap": "11.73M"
+      },
+      {
+        "rank": 10, "symbol": "LICN", "company": "Lichen International Limited",
+        "change_pct": 33.90, "price": 3.950, "volume": 134547, "market_cap": "3.01M"
+      },
+      {
+        "rank": 11, "symbol": "GMEX", "company": "GMEX Robotics Corporation",
+        "change_pct": 30.12, "price": 1.080, "volume": 43265859, "market_cap": "1.52M"
+      },
+      {
+        "rank": 12, "symbol": "SOS", "company": "SOS Limited",
+        "change_pct": 28.89, "price": 1.160, "volume": 863837, "market_cap": "10.80M"
+      },
+      {
+        "rank": 13, "symbol": "FFAI", "company": "Faraday Future Intelligent Electric Inc.",
+        "change_pct": 28.50, "price": 0.347, "volume": 220771123, "market_cap": "58.70M"
+      },
+      {
+        "rank": 14, "symbol": "CHGG", "company": "Chegg, Inc.",
+        "change_pct": 28.49, "price": 0.578, "volume": 2116005, "market_cap": "64.64M"
+      },
+      {
+        "rank": 15, "symbol": "FLD", "company": "Fold Holdings, Inc.",
+        "change_pct": 27.94, "price": 1.484, "volume": 219352, "market_cap": "73.95M"
+      },
+      {
+        "rank": 16, "symbol": "ALDX", "company": "Aldeyra Therapeutics, Inc.",
+        "change_pct": 27.62, "price": 2.310, "volume": 6027051, "market_cap": "139.02M"
+      },
+      {
+        "rank": 17, "symbol": "UPLD", "company": "Upland Software, Inc.",
+        "change_pct": 26.23, "price": 0.725, "volume": 649360, "market_cap": "21.10M"
+      },
+      {
+        "rank": 18, "symbol": "AIFF", "company": "Firefly Neuroscience, Inc.",
+        "change_pct": 26.14, "price": 1.930, "volume": 19382582, "market_cap": "26.02M"
+      },
+      {
+        "rank": 19, "symbol": "FUFU", "company": "BitFuFu Inc.",
+        "change_pct": 25.64, "price": 1.960, "volume": 971924, "market_cap": "321.70M"
+      },
+      {
+        "rank": 20, "symbol": "ABVE", "company": "Above Food Ingredients Inc.",
+        "change_pct": 24.83, "price": 0.874, "volume": 11494169, "market_cap": "44.73M"
+      },
+      {
+        "rank": "21-25", "note": "Positions 21–25 were not returned in the visible page of the fetched dataset. The full list of 209 gainers is available at stockanalysis.com/markets/gainers/"
+      }
+    ]
+  },
+
+  "top_25_pct_losers": {
+    "data_as_of": "2026-03-05 (most recent full intraday list available from StockAnalysis.com fetch)",
+    "note": "As with gainers, losers lists are highly session-specific. The 20 records below represent the visible page; positions 21–25 are indicated by note.",
+    "criteria": "Ranked by single-session percentage loss (largest decline first)",
+    "stocks": [
+      {
+        "rank": 1, "symbol": "MDCX", "company": "Medicus Pharma Ltd.",
+        "change_pct": -48.06, "price": 0.717, "volume": 14021618, "market_cap": "18.31M"
+      },
+      {
+        "rank": 2, "symbol": "ASNS", "company": "Actelis Networks, Inc.",
+        "change_pct": -37.46, "price": 0.337, "volume": 30459425, "market_cap": "2.95M"
+      },
+      {
+        "rank": 3, "symbol": "HELP", "company": "Cybin Inc.",
+        "change_pct": -35.46, "price": 5.51, "volume": 4808154, "market_cap": "275.45M"
+      },
+      {
+        "rank": 4, "symbol": "ELAB", "company": "PMGC Holdings Inc.",
+        "change_pct": -32.49, "price": 0.709, "volume": 366014, "market_cap": "2.30M"
+      },
+      {
+        "rank": 5, "symbol": "SES", "company": "SES AI Corporation",
+        "change_pct": -30.70, "price": 1.185, "volume": 15181414, "market_cap": "432.61M"
+      },
+      {
+        "rank": 6, "symbol": "FTCI", "company": "FTC Solar, Inc.",
+        "change_pct": -25.15, "price": 5.55, "volume": 404408, "market_cap": "82.92M"
+      },
+      {
+        "rank": 7, "symbol": "DSGR", "company": "Distribution Solutions Group, Inc.",
+        "change_pct": -24.27, "price": 22.50, "volume": 109763, "market_cap": "1.04B"
+      },
+      {
+        "rank": 8, "symbol": "VCIG", "company": "VCI Global Limited",
+        "change_pct": -23.57, "price": 5.35, "volume": 523165, "market_cap": "3.15M"
+      },
+      {
+        "rank": 9, "symbol": "SGHT", "company": "Sight Sciences, Inc.",
+        "change_pct": -23.38, "price": 4.145, "volume": 404854, "market_cap": "219.15M"
+      },
+      {
+        "rank": 10, "symbol": "MVIS", "company": "MicroVision, Inc.",
+        "change_pct": -23.08, "price": 0.600, "volume": 9138480, "market_cap": "183.89M"
+      },
+      {
+        "rank": 11, "symbol": "IMG", "company": "CIMG Inc.",
+        "change_pct": -22.81, "price": 0.388, "volume": 482260, "market_cap": "6.00M"
+      },
+      {
+        "rank": 12, "symbol": "GO", "company": "Grocery Outlet Holding Corp.",
+        "change_pct": -22.41, "price": 6.82, "volume": 5686761, "market_cap": "669.40M"
+      },
+      {
+        "rank": 13, "symbol": "DXST", "company": "Decent Holding Inc.",
+        "change_pct": -22.11, "price": 0.160, "volume": 17343051, "market_cap": "7.24M"
+      },
+      {
+        "rank": 14, "symbol": "OLPX", "company": "Olaplex Holdings, Inc.",
+        "change_pct": -21.91, "price": 1.390, "volume": 3328155, "market_cap": "927.84M"
+      },
+      {
+        "rank": 15, "symbol": "GSIW", "company": "Garden Stage Limited",
+        "change_pct": -21.59, "price": 0.0483, "volume": 1782330, "market_cap": "12.85M"
+      },
+      {
+        "rank": 16, "symbol": "CANF", "company": "Can-Fite BioPharma Ltd.",
+        "change_pct": -21.43, "price": 4.730, "volume": 671294, "market_cap": "12.63M"
+      },
+      {
+        "rank": 17, "symbol": "PACK", "company": "Ranpak Holdings Corp.",
+        "change_pct": -20.79, "price": 4.190, "volume": 733732, "market_cap": "353.53M"
+      },
+      {
+        "rank": 18, "symbol": "LWLG", "company": "Lightwave Logic, Inc.",
+        "change_pct": -19.82, "price": 4.490, "volume": 3358633, "market_cap": "652.98M"
+      },
+      {
+        "rank": 19, "symbol": "KIDZ", "company": "Classover Holdings, Inc.",
+        "change_pct": -19.15, "price": 0.0777, "volume": 19276536, "market_cap": "2.18M"
+      },
+      {
+        "rank": 20, "symbol": "PEPG", "company": "PepGen Inc.",
+        "change_pct": -18.05, "price": 5.54, "volume": 1294588, "market_cap": "380.87M"
+      },
+      {
+        "rank": "21-25", "note": "Positions 21–25 not returned in visible dataset. Full list available at stockanalysis.com/markets/losers/"
+      }
+    ]
+  },
+
+  "biggest_point_gainers": {
+    "data_as_of": "2026-05-23 (Friday close, most recent trading session)",
+    "note": "Dollar-point gainers favor high-priced stocks. Derived from confirmed session prices and percentage changes from multiple public sources.",
+    "criteria": "Ranked by absolute dollar-per-share gain in the most recent session",
+    "stocks": [
+      {
+        "rank": 1, "symbol": "QCOM", "company": "Qualcomm Inc.",
+        "price": 238.16, "change_pct": 11.60, "change_pts_est": 27.63,
+        "note": "Estimated: 238.16 * 11.60% = ~$27.63 gain. Catalyst: CPU growth outlook."
+      },
+      {
+        "rank": 2, "symbol": "AMD", "company": "Advanced Micro Devices, Inc.",
+        "price": 467.51, "change_pct": 3.99, "change_pts_est": 18.65,
+        "note": "Estimated: 467.51 * 3.99% = ~$18.65 gain. CEO Lisa Su projected 35% CPU growth/yr."
+      },
+      {
+        "rank": 3, "symbol": "MRK", "company": "Merck & Co., Inc.",
+        "price_approx": 150, "change_pct": 5.64, "change_pts_est": 8.46,
+        "note": "Top Dow gainer Friday. Approx price $150, 5.64% = ~$8.46 gain."
+      },
+      {
+        "rank": 4, "symbol": "TSLA", "company": "Tesla, Inc.",
+        "price": 426.01, "change_pct": 2.00, "change_pts": 8.16,
+        "note": "Confirmed from Motley Fool real-time data."
+      },
+      {
+        "rank": 5, "symbol": "AAPL", "company": "Apple Inc.",
+        "price": 309.20, "change_pct": 1.40, "change_pts": 4.21,
+        "note": "Confirmed from Motley Fool real-time data."
+      },
+      {
+        "rank": 6, "symbol": "MRVL", "company": "Marvell Technology, Inc.",
+        "price": 196.33, "change_pct": 2.96, "change_pts_est": 5.81,
+        "note": "Estimated: 196.33 * 2.96% = ~$5.81 gain."
+      },
+      {
+        "rank": 7, "symbol": "META", "company": "Meta Platforms, Inc.",
+        "price": 610.54, "change_pct": 0.50, "change_pts": 3.16,
+        "note": "Confirmed from Motley Fool real-time data."
+      },
+      {
+        "rank": 8, "symbol": "ARM", "company": "Arm Holdings plc",
+        "price": 306.51, "change_pct": 2.78, "change_pts_est": 8.52,
+        "note": "Estimated: 306.51 * 2.78% = ~$8.52 gain."
+      },
+      {
+        "rank": 9, "symbol": "CRDO", "company": "Credo Technology Group Holding Ltd",
+        "price": 218.41, "change_pct": 12.94, "change_pts_est": 28.26,
+        "note": "Estimated: 218.41 * 12.94% = ~$28.26 gain — likely the largest point gainer of confirmed data."
+      },
+      {
+        "rank": 10, "symbol": "CSCO", "company": "Cisco Systems, Inc.",
+        "price_approx": 55, "change_pct": 2.01, "change_pts_est": 1.11,
+        "note": "Top Dow gainer Friday. Approx price, exact point gain small due to lower share price."
+      }
+    ]
+  },
+
+  "biggest_point_losers": {
+    "data_as_of": "2026-05-23 (Friday close)",
+    "note": "Derived from confirmed session prices and percentage changes.",
+    "criteria": "Ranked by absolute dollar-per-share loss in the most recent session",
+    "stocks": [
+      {
+        "rank": 1, "symbol": "MU", "company": "Micron Technology, Inc.",
+        "price": 751.00, "change_pct": -1.46, "change_pts_est": -10.96,
+        "note": "Estimated: 751 * 1.46% = ~$10.96 loss."
+      },
+      {
+        "rank": 2, "symbol": "NVDA", "company": "NVIDIA Corporation",
+        "price": 215.42, "change_pct": -1.90, "change_pts": -4.09,
+        "note": "Confirmed from Motley Fool. Down despite blowout Q1 earnings ($81.6B rev, +85% YoY)."
+      },
+      {
+        "rank": 3, "symbol": "GOOG", "company": "Alphabet Inc. (Class C)",
+        "price": 379.48, "change_pct": -1.00, "change_pts": -3.99,
+        "note": "Confirmed from Motley Fool real-time data."
+      },
+      {
+        "rank": 4, "symbol": "MSFT", "company": "Microsoft Corporation",
+        "price": 418.57, "change_pct": -0.10, "change_pts": -0.52,
+        "note": "Confirmed from Motley Fool real-time data."
+      },
+      {
+        "rank": 5, "symbol": "AMZN", "company": "Amazon.com, Inc.",
+        "price": 266.57, "change_pct": -0.70, "change_pts": -1.89,
+        "note": "Confirmed from Motley Fool real-time data."
+      },
+      {
+        "rank": 6, "symbol": "ORCL", "company": "Oracle Corporation",
+        "price": 190.88, "change_pct_approx": -3.10, "change_pts_est": -6.07,
+        "note": "Session range was $189.69–$197.00; closed near low, rough est. from intraday range."
+      },
+      {
+        "rank": 7, "symbol": "IBM", "company": "International Business Machines",
+        "price": 252.01, "change_pct_approx": -4.70, "change_pts_est": -12.43,
+        "note": "Session range was $252.00–$264.38; closed at low, range-derived estimate."
+      },
+      {
+        "rank": 8, "symbol": "WMT", "company": "Walmart Inc.",
+        "price_approx": 90, "change_pct": -0.82, "change_pts_est": -0.74,
+        "note": "Top Dow loser Friday at -0.82%; approx price."
+      },
+      {
+        "rank": 9, "symbol": "AVGO", "company": "Broadcom Inc.",
+        "price": 413.04, "change_pct_approx": -1.60, "change_pts_est": -6.61,
+        "note": "Session range $410.21–$419.91; derived from intraday range center."
+      },
+      {
+        "rank": 10, "symbol": "INTC", "company": "Intel Corporation",
+        "price": 118.15, "change_pct_approx": -3.80, "change_pts_est": -4.69,
+        "note": "May 24 close. Trading 3.8% below session high of $122.78."
+      }
+    ]
+  },
+
+  "top_10_technology_stocks": {
+    "data_as_of": "2026-05-25 (Memorial Day — markets closed; prices from most recent close May 23, 2026 or intraday May 25 where available)",
+    "note": "Ranked by market capitalization (largest first). Sector: Technology / Semiconductors / Cloud / AI.",
+    "stocks": [
+      {
+        "rank": 1,
+        "symbol": "NVDA",
+        "company": "NVIDIA Corporation",
+        "exchange": "NASDAQ",
+        "price": 215.42,
+        "change_pct": -1.90,
+        "change_pts": -4.09,
+        "market_cap_approx": "5.25T",
+        "sector": "Semiconductors / AI Infrastructure",
+        "pe_ratio_approx": null,
+        "notable": "Q1 FY2027 revenue $81.6B (+85% YoY); announced $80B buyback and 2,400% dividend hike. Despite stellar results, stock dipped on margin concerns."
+      },
+      {
+        "rank": 2,
+        "symbol": "AAPL",
+        "company": "Apple Inc.",
+        "exchange": "NASDAQ",
+        "price": 309.20,
+        "change_pct": 1.40,
+        "change_pts": 4.21,
+        "market_cap_approx": "4.68T",
+        "sector": "Consumer Technology / Hardware",
+        "pe_ratio_approx": null,
+        "notable": "Continuing strong iPhone and services revenue cycle."
+      },
+      {
+        "rank": 3,
+        "symbol": "MSFT",
+        "company": "Microsoft Corporation",
+        "exchange": "NASDAQ",
+        "price": 418.57,
+        "change_pct": -0.10,
+        "change_pts": -0.52,
+        "market_cap_approx": "3.11T",
+        "sector": "Cloud / Enterprise Software / AI",
+        "pe_ratio_approx": null,
+        "notable": "Azure and Copilot AI integration driving enterprise growth."
+      },
+      {
+        "rank": 4,
+        "symbol": "AVGO",
+        "company": "Broadcom Inc.",
+        "exchange": "NASDAQ",
+        "price": 413.04,
+        "change_pct_est": -1.60,
+        "change_pts_est": -6.61,
+        "market_cap": "1.96T",
+        "pe_ratio": 80.79,
+        "sector": "Semiconductors / Infrastructure Software",
+        "notable": "Joined Applied Materials EPIC platform. 52-week range: $231.13–$442.36."
+      },
+      {
+        "rank": 5,
+        "symbol": "GOOG",
+        "company": "Alphabet Inc.",
+        "exchange": "NASDAQ",
+        "price": 379.48,
+        "change_pct": -1.00,
+        "change_pts": -3.99,
+        "market_cap_approx": "4.68T",
+        "sector": "Internet / AI / Cloud",
+        "pe_ratio_approx": null,
+        "notable": "Google Cloud and Gemini AI ecosystem remain key growth drivers."
+      },
+      {
+        "rank": 6,
+        "symbol": "META",
+        "company": "Meta Platforms, Inc.",
+        "exchange": "NASDAQ",
+        "price": 610.54,
+        "change_pct": 0.50,
+        "change_pts": 3.16,
+        "market_cap_approx": "1.55T",
+        "sector": "Social Media / AI / VR",
+        "pe_ratio_approx": null,
+        "notable": "Llama AI models and Reality Labs headsets. Strong ad revenue cycle."
+      },
+      {
+        "rank": 7,
+        "symbol": "TSLA",
+        "company": "Tesla, Inc.",
+        "exchange": "NASDAQ",
+        "price": 426.01,
+        "change_pct": 2.00,
+        "change_pts": 8.16,
+        "market_cap_approx": "1.37T",
+        "sector": "EV / Energy / AI / Robotics",
+        "pe_ratio_approx": null,
+        "notable": "Optimus robot, FSD autonomy, and energy storage all active growth vectors."
+      },
+      {
+        "rank": 8,
+        "symbol": "AMD",
+        "company": "Advanced Micro Devices, Inc.",
+        "exchange": "NASDAQ",
+        "price": 467.51,
+        "change_pct": 3.99,
+        "change_pts_est": 18.65,
+        "market_cap_approx": "757B",
+        "sector": "Semiconductors / AI Chips",
+        "pe_ratio_approx": null,
+        "notable": "CEO Lisa Su projects 35%/yr CPU growth for 5 years. MI450X AI accelerator slated for late 2026."
+      },
+      {
+        "rank": 9,
+        "symbol": "ORCL",
+        "company": "Oracle Corporation",
+        "exchange": "NYSE",
+        "price": 190.88,
+        "session_high": 197.00,
+        "session_low": 189.69,
+        "market_cap": "552.37B",
+        "pe_ratio": 34.49,
+        "dividend_yield_pct": 1.00,
+        "sector": "Cloud / Database / AI Infrastructure",
+        "notable": "52-week range: $134.57–$345.72. AI infrastructure narrative driving cloud backlog."
+      },
+      {
+        "rank": 10,
+        "symbol": "INTC",
+        "company": "Intel Corporation",
+        "exchange": "NASDAQ",
+        "price": 118.15,
+        "session_high_prev": 122.78,
+        "session_low_prev": 118.09,
+        "market_cap": "602.11B",
+        "pe_ratio": -191.35,
+        "52wk_high": 132.75,
+        "52wk_low": 18.97,
+        "sector": "Semiconductors / CPUs",
+        "notable": "Turnaround in progress. In race to acquire AI startup Tenstorrent. Server CPU share continues to shift to AMD."
+      }
+    ],
+    "honorable_mentions": [
+      {"symbol": "MU", "company": "Micron Technology", "price": 751.00, "change_pct": -1.46, "note": "Highest-priced chip stock on the list."},
+      {"symbol": "QCOM", "company": "Qualcomm", "price": 238.16, "change_pct": 11.60, "note": "Best tech performer Friday."},
+      {"symbol": "ARM", "company": "Arm Holdings", "price": 306.51, "change_pct": 2.78, "note": "Chip architecture leader."},
+      {"symbol": "IBM", "company": "IBM", "price": 252.01, "market_cap": "238.59B", "pe": 22.45, "dividend_yield_pct": 2.6, "note": "Quantum computing foundry investment from U.S. DOC."}
+    ]
+  },
+
+  "top_10_cryptocurrency": {
+    "data_as_of": "2026-05-25 (morning session, ~8:00–10:00 AM ET)",
+    "global_market": {
+      "total_market_cap_usd": "2.66T",
+      "total_24h_volume_usd": "67.5B",
+      "btc_dominance_pct": 58.20,
+      "eth_dominance_pct": 9.58,
+      "defi_volume_24h_usd": "8.26B",
+      "stablecoin_volume_24h_usd": "67.59B",
+      "total_coins_tracked": 17393,
+      "market_sentiment": "Neutral to cautiously optimistic. Bitcoin stabilizing near $77k following positive U.S.-Iran diplomatic signals and SEC approvals for QBTC index options.",
+      "largest_gaining_categories": ["Polkadot Ecosystem", "XRP Ledger Ecosystem"]
+    },
+    "coins": [
+      {
+        "rank": 1,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price_usd": 77292.81,
+        "open_today": 76969.03,
+        "intraday_range": {"low": 76800, "high": 77700},
+        "change_24h_pct": -0.11,
+        "market_cap_usd_approx": "1567B",
+        "dominance_pct": 58.20,
+        "note": "BTC is consolidating near key support at $76–77k. Announcement of strategic BTC reserve program under Trump administration. Institutional accumulation ongoing."
+      },
+      {
+        "rank": 2,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price_usd": 2112.89,
+        "open_today": 2097.55,
+        "change_24h_pct_approx": 0.73,
+        "dominance_pct": 9.58,
+        "market_cap_usd_approx": "254B",
+        "note": "Smart money selling pressure noted by analysts. On-chain RWA assets tripled since 2025; ETH hosts 60% of tokenized assets. Ethereum DeFi ecosystem remains dominant."
+      },
+      {
+        "rank": 3,
+        "symbol": "XRP",
+        "name": "XRP (Ripple)",
+        "price_usd": 1.36,
+        "change_24h_pct_approx": null,
+        "market_cap_usd_approx": "78B",
+        "note": "Trading near $1.35-1.40. Daily close above $1.40 needed to stabilize uptrend. XRP ETFs launched. XRP Ledger Ecosystem among top gaining categories."
+      },
+      {
+        "rank": 4,
+        "symbol": "SOL",
+        "name": "Solana",
+        "price_usd": 85.73,
+        "change_24h_pct": -0.24,
+        "market_cap_usd": "49.59B",
+        "volume_24h_usd": "2.53B",
+        "supply": "578,098,384 SOL",
+        "note": "Down from $250 peak in 2025. Real-world asset tokenization with Franklin Templeton & BlackRock. Solana ETFs launched by Bitwise and Grayscale."
+      },
+      {
+        "rank": 5,
+        "symbol": "USDT",
+        "name": "Tether",
+        "price_usd": 1.00,
+        "change_24h_pct": 0.00,
+        "market_cap_usd_approx": "140B",
+        "note": "Largest stablecoin by market cap. Pegged to USD."
+      },
+      {
+        "rank": 6,
+        "symbol": "BNB",
+        "name": "BNB (Binance Coin)",
+        "price_usd_approx": 595,
+        "change_24h_pct_approx": null,
+        "market_cap_usd_approx": "85B",
+        "note": "Price approximate; BNB remains the native token of the BNB Chain ecosystem. Not found in direct price source today; estimate based on recent trend data."
+      },
+      {
+        "rank": 7,
+        "symbol": "USDC",
+        "name": "USD Coin",
+        "price_usd": 1.00,
+        "change_24h_pct": -0.01,
+        "market_cap_usd": "76.40B",
+        "volume_24h_usd": "9.18B",
+        "supply": "76.43B USDC",
+        "note": "Second largest stablecoin. Regulated, issued by Circle."
+      },
+      {
+        "rank": 8,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price_usd": 0.1028,
+        "change_24h_pct": -0.00,
+        "market_cap_usd": "15.85B",
+        "volume_24h_usd": "566.67M",
+        "supply": "154.38B DOGE",
+        "note": "Meme coin with ETF optimism growing. X Payments and retail platform integrations. High-beta recovery play."
+      },
+      {
+        "rank": 9,
+        "symbol": "TRX",
+        "name": "TRON",
+        "price_usd": 0.37,
+        "change_24h_pct": 1.04,
+        "market_cap_usd": "34.73B",
+        "volume_24h_usd": "484.37M",
+        "supply": "94.80B TRX",
+        "note": "One of the highest-throughput blockchains. Dominant in stablecoin USDT transfers."
+      },
+      {
+        "rank": 10,
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price_usd": 0.2441,
+        "change_24h_pct": -0.21,
+        "market_cap_usd": "9.05B",
+        "volume_24h_usd": "270.91M",
+        "note": "Consolidating at $0.24–0.25 support. Long-term bullish on interoperability and institutional ecosystem growth."
+      }
+    ],
+    "notable_others": [
+      {
+        "symbol": "HYPE", "name": "Hyperliquid", "price_usd": 63.22,
+        "change_24h_pct": 2.44, "market_cap_usd": "14.57B",
+        "note": "Emerging perp DEX. Investors rotating from BTC/ETH ETFs into HYPE and XRP funds."
+      },
+      {
+        "symbol": "ZEC", "name": "Zcash", "price_usd": 659.95,
+        "change_24h_pct": 5.40, "market_cap_usd": "11.03B",
+        "note": "Privacy coin with unusually strong session performance."
+      }
+    ]
+  },
+
+  "macro_context": {
+    "date": "2026-05-25",
+    "us_market_status": "CLOSED (Memorial Day)",
+    "upcoming_events": [
+      "PCE inflation data",
+      "GDP revision",
+      "Personal income and spending",
+      "Earnings: Zscaler, Salesforce, Dell Technologies"
+    ],
+    "geopolitical_factors": [
+      "U.S.–Iran diplomatic talks in Doha (Strait of Hormuz potential reopening → oil down 5%)",
+      "Middle East peace signals boosting risk sentiment",
+      "Trump administration strategic bitcoin reserve program underway"
+    ],
+    "commodities": {
+      "gold_usd": 4548.30,
+      "gold_change_pts": 25.10,
+      "gold_change_pct": 0.55,
+      "brent_crude_usd": 95.28,
+      "brent_change_pts": -4.93,
+      "brent_change_pct": -4.92
+    },
+    "fed_context": "Pro-crypto Fed Chair appointment boosting crypto sentiment. PCE and upcoming data to test Fed cut hopes."
+  }
+}

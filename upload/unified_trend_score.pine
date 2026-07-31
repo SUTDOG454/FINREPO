@@ -1,0 +1,62 @@
+// =============================================================================
+// Unified Trend Score (UTS) - AFE x USAF — Pine Script v5
+// =============================================================================
+// NOTE ON SCOPE: Pine Script has no ephemeris/astronomical calculation access.
+// The astro_score and magi_linkage_score components must be precomputed
+// externally (via unified_trend_score.py) and supplied here either:
+//   (a) manually per bar via input.float() for backtesting a single date, or
+//   (b) imported as an external data feed (TradingView "Import External Data
+//       Source" via a published indicator, or a CSV-backed table reference).
+// This script implements the USAF technical component natively (the only
+// component Pine can compute from price/volume alone) and exposes input
+// slots for the astro + Magi components so the full UTS formula matches
+// unified_trend_score.py exactly.
+// =============================================================================
+
+//@version=5
+indicator("Unified Trend Score (AFE x USAF)", shorttitle="UTS", overlay=false)
+
+// --- Weights (must sum to 1.0, matches Python default) ---
+w_astro   = input.float(0.4, "Astro Confluence Weight", minval=0.0, maxval=1.0, group="Weights")
+w_usaf    = input.float(0.4, "USAF Technical Weight",   minval=0.0, maxval=1.0, group="Weights")
+w_magi    = input.float(0.2, "Magi Linkage Weight",     minval=0.0, maxval=1.0, group="Weights")
+
+// --- External components (precomputed in Python, entered manually or via external feed) ---
+astro_score_input = input.float(0.0, "Astro Confluence Score (-100..100)", minval=-100.0, maxval=100.0, group="External AFE Inputs (from unified_trend_score.py)")
+magi_score_input  = input.float(0.0, "Magi Linkage Score (-100..100)",     minval=-100.0, maxval=100.0, group="External AFE Inputs (from unified_trend_score.py)")
+
+// --- USAF Technical params (FSC-11: Trend/Momentum, mirrors Python defaults) ---
+sma_fast_len   = input.int(50,  "SMA Fast", group="USAF Technical (FSC-11)")
+sma_slow_len   = input.int(200, "SMA Slow", group="USAF Technical (FSC-11)")
+macd_fast_len  = input.int(12,  "MACD Fast", group="USAF Technical (FSC-11)")
+macd_slow_len  = input.int(26,  "MACD Slow", group="USAF Technical (FSC-11)")
+macd_sig_len   = input.int(9,   "MACD Signal", group="USAF Technical (FSC-11)")
+
+// --- USAF technical score computation (golden/death cross + MACD crossover) ---
+sma_fast = ta.sma(close, sma_fast_len)
+sma_slow = ta.sma(close, sma_slow_len)
+[macd_line, signal_line, _] = ta.macd(close, macd_fast_len, macd_slow_len, macd_sig_len)
+
+cross_score = sma_fast > sma_slow ? 50.0 : -50.0
+macd_score  = macd_line > signal_line ? 50.0 : -50.0
+usaf_technical_score = math.max(-100.0, math.min(100.0, cross_score + macd_score))
+// note: cross_score+macd_score in [-100,100] already since each term is +/-50
+
+// --- Unified Trend Score ---
+uts = w_astro * astro_score_input + w_usaf * usaf_technical_score + w_magi * magi_score_input
+
+direction_color = uts > 15 ? color.new(color.green, 0) : uts < -15 ? color.new(color.red, 0) : color.new(color.gray, 0)
+
+plot(uts, title="Unified Trend Score", color=direction_color, linewidth=2)
+hline(15,  "Bullish Threshold", color=color.new(color.green, 60), linestyle=hline.style_dashed)
+hline(-15, "Bearish Threshold", color=color.new(color.red, 60),   linestyle=hline.style_dashed)
+hline(0,   "Neutral",            color=color.new(color.gray, 70))
+
+// Component sub-plots for diagnostics
+plot(usaf_technical_score, title="USAF Technical Component", color=color.new(color.blue, 40), display=display.data_window)
+plot(astro_score_input,    title="Astro Confluence Component (external)", color=color.new(color.purple, 40), display=display.data_window)
+plot(magi_score_input,     title="Magi Linkage Component (external)", color=color.new(color.orange, 40), display=display.data_window)
+
+// Alerts
+alertcondition(uts > 15, title="UTS Bullish Cross", message="Unified Trend Score crossed bullish threshold")
+alertcondition(uts < -15, title="UTS Bearish Cross", message="Unified Trend Score crossed bearish threshold")

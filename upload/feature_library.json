@@ -1,0 +1,101 @@
+{
+  "$schema": "afe.priorLibrary.v1",
+  "description": "Prior library of astro-financial hypothesis features for GA weight optimization across the combined asset universe.",
+  "features": [
+    {
+      "id": "saturn_neptune_defensive_rotation",
+      "category": "transit_sector",
+      "description": "Saturn-Neptune hard aspect correlates with rotation into defensive sectors and out of tech",
+      "type": "boolean",
+      "expected_direction": "bullish_defensive_bearish_tech",
+      "confidence_weight": 0.45,
+      "source": "AFE_backtest_v4",
+      "formula_ref": "transit.saturn_neptune_aspect",
+      "asset_loadings": {
+        "XLP": 1.0,
+        "XLK": -1.0
+      }
+    },
+    {
+      "id": "uranus_square_series_tech_volatility",
+      "category": "transit_sector",
+      "description": "Uranus square series (to Mercury/Venus/Sun) correlates with elevated tech-sector volatility and drawdowns",
+      "type": "boolean",
+      "expected_direction": "bearish",
+      "confidence_weight": 0.40,
+      "source": "AFE_backtest_v4",
+      "formula_ref": "transit.uranus_square_series",
+      "asset_loadings": {
+        "XLK": -1.0,
+        "AMD": -1.0,
+        "NVDA": -1.0
+      }
+    },
+    {
+      "id": "mars_uranus_energy_strength",
+      "category": "transit_sector",
+      "description": "Mars-Uranus hard aspect correlates with sharp energy-sector strength",
+      "type": "boolean",
+      "expected_direction": "bullish",
+      "confidence_weight": 0.35,
+      "source": "AFE_backtest_v4",
+      "formula_ref": "transit.mars_uranus_aspect",
+      "asset_loadings": {
+        "XLE": 1.0
+      }
+    },
+    {
+      "id": "mercury_venus_trine_jupiter_comms",
+      "category": "transit_sector",
+      "description": "Mercury/Venus trine Jupiter correlates with communications-sector strength",
+      "type": "boolean",
+      "expected_direction": "bullish",
+      "confidence_weight": 0.30,
+      "source": "AFE_backtest_v4",
+      "formula_ref": "transit.mercury_venus_trine_jupiter",
+      "asset_loadings": {
+        "XLC": 1.0,
+        "MOO": 0.5
+      }
+    },
+    {
+      "id": "jupiter_wealth_house",
+      "category": "natal_wealth",
+      "description": "Jupiter in 2H, 5H, 9H, or 11H \u2013 practitioner rule for wealth manifestation",
+      "type": "boolean",
+      "expected_direction": "bullish",
+      "confidence_weight": 0.35,
+      "source": "Astro_Panditji_",
+      "formula_ref": "natal.jupiter_wealth_house",
+      "asset_loadings": {
+        "XLP": 0.4,
+        "XLK": 0.4,
+        "XLE": 0.4,
+        "XLC": 0.4,
+        "AMD": 0.4,
+        "NVDA": 0.4,
+        "MOO": 0.4
+      }
+    },
+    {
+      "id": "wealth_house_score",
+      "category": "natal_wealth",
+      "description": "Composite wealth score from Jupiter, Venus, Mercury house placements",
+      "type": "float",
+      "range": [0, 1],
+      "expected_direction": "bullish",
+      "confidence_weight": 0.40,
+      "source": "Astro_Panditji_ + CARIF-AFE",
+      "formula_ref": "wealth.composite_wealth_score",
+      "asset_loadings": {
+        "XLP": 0.5,
+        "XLK": 0.5,
+        "XLE": 0.5,
+        "XLC": 0.5,
+        "AMD": 0.5,
+        "NVDA": 0.5,
+        "MOO": 0.5
+      }
+    }
+  ]
+}

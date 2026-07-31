@@ -1,0 +1,1261 @@
+Absolutely. The correct next step is to turn the specification into an actual **installable, executable skill package**, not merely another prose specification.
+
+I would structure the package as a dual-purpose framework: a general `web-artifacts-builder` core and an `astrology-application-builder` extension, with shared infrastructure. This gives you one unified skill while preserving clean separation between generic frontend engineering and the AFM/AFA domain layer.
+
+The package should look like this:
+
+```text
+web-artifacts-astrology-builder/
+│
+├── SKILL.md
+├── LICENSE.txt
+├── README.md
+├── CHANGELOG.md
+│
+├── scripts/
+│   ├── init-artifact.sh
+│   ├── bundle-artifact.sh
+│   ├── validate-project.sh
+│   ├── verify-build.sh
+│   ├── generate-astro-schema.sh
+│   └── generate-module.sh
+│
+├── templates/
+│   ├── base-react/
+│   ├── research-dashboard/
+│   ├── astrology-workbench/
+│   ├── afm-research-platform/
+│   ├── financial-astrology/
+│   └── synastry-engine/
+│
+├── schemas/
+│   ├── astro-schema.v3.json
+│   ├── chart-schema.json
+│   ├── synastry-schema.json
+│   ├── predictive-schema.json
+│   ├── financial-astrology-schema.json
+│   ├── research-schema.json
+│   └── hypothesis-schema.json
+│
+├── modules/
+│   ├── astro-core/
+│   ├── afm/
+│   ├── afa/
+│   ├── afe/
+│   ├── adpf/
+│   ├── astro-strength/
+│   ├── synastry/
+│   ├── predictive/
+│   ├── financial/
+│   ├── research/
+│   └── knowledge-graph/
+│
+├── ui/
+│   ├── chart-wheel/
+│   ├── aspect-grid/
+│   ├── midpoint-tree/
+│   ├── transit-timeline/
+│   ├── evidence-panel/
+│   ├── score-inspector/
+│   ├── hypothesis-board/
+│   ├── research-terminal/
+│   └── astro-workspace/
+│
+├── examples/
+│   ├── natal-dashboard/
+│   ├── synastry-dashboard/
+│   ├── predictive-timeline/
+│   └── financial-astrology-terminal/
+│
+└── docs/
+    ├── architecture.md
+    ├── astro-schema.md
+    ├── afm-integration.md
+    ├── afa-integration.md
+    ├── ui-system.md
+    └── development.md
+```
+
+Below is the operational design I recommend.
+
+---
+
+# 1. `SKILL.md`
+
+The skill should become the execution contract for the entire package.
+
+````markdown
+---
+name: web-artifacts-astrology-builder
+description: Build complex React/TypeScript web artifacts, interactive astrology research applications, AFM/AFA systems, predictive astrology workbenches, synastry engines, and financial astrology research interfaces using Vite, Tailwind, shadcn/ui, and Parcel.
+license: Complete terms in LICENSE.txt
+---
+
+# Web Artifacts & Astrology Application Builder
+
+## Purpose
+
+This skill builds production-quality interactive web applications and standalone HTML artifacts.
+
+It supports two operating domains:
+
+1. General-purpose complex web applications.
+2. Astrology research and intelligence applications.
+
+The astrology layer supports:
+
+- Natal astrology
+- Synastry
+- Composite
+- Davison
+- Transits
+- Progressions
+- Solar arcs
+- Returns
+- Harmonics
+- Midpoints
+- Fixed stars
+- Parans
+- Predictive astrology
+- Financial astrology
+- Statistical astrology
+- AFM
+- AFA
+- AFE
+- ADPF
+- Astro-Strength Engine
+- AstroGraph
+- Research hypothesis systems
+
+---
+
+# Execution Workflow
+
+## Step 1 — Determine Application Mode
+
+Classify the request as one of:
+
+- artifact
+- application
+- research-platform
+- astrology-intelligence-platform
+
+Use the minimum architecture necessary.
+
+---
+
+## Step 2 — Extract Requirements
+
+Determine:
+
+- project name
+- application purpose
+- users
+- workflows
+- screens
+- routes
+- data sources
+- calculations
+- visualizations
+- integrations
+- exports
+- persistence
+
+For astrology projects also determine:
+
+- zodiac system
+- house system
+- ayanamsha
+- ephemeris
+- planets
+- asteroids
+- fixed stars
+- aspects
+- orbs
+- predictive systems
+- scoring models
+
+Never silently invent astronomical parameters.
+
+---
+
+## Step 3 — Select Template
+
+Choose:
+
+```text
+base-react
+research-dashboard
+astrology-workbench
+afm-research-platform
+financial-astrology
+synastry-engine
+````
+
+---
+
+## Step 4 — Initialize
+
+Run:
+
+```bash
+bash scripts/init-artifact.sh <project-name> <template>
+```
+
+---
+
+## Step 5 — Generate Domain Modules
+
+If astrology functionality is required, initialize the appropriate modules.
+
+Examples:
+
+```bash
+bash scripts/generate-module.sh astro-core
+bash scripts/generate-module.sh afm
+bash scripts/generate-module.sh predictive
+bash scripts/generate-module.sh synastry
+```
+
+---
+
+## Step 6 — Implement
+
+Keep:
+
+* UI
+* state
+* domain logic
+* calculations
+* data access
+
+separate.
+
+Never place complex astronomical calculations inside React components.
+
+---
+
+## Step 7 — Validate
+
+Run:
+
+```bash
+bash scripts/validate-project.sh
+```
+
+---
+
+## Step 8 — Build
+
+Run:
+
+```bash
+bash scripts/verify-build.sh
+```
+
+---
+
+## Step 9 — Bundle
+
+Run:
+
+```bash
+bash scripts/bundle-artifact.sh
+```
+
+Output:
+
+```text
+bundle.html
+```
+
+---
+
+## Step 10 — Deliver
+
+Provide:
+
+* bundled artifact
+* source project
+* relevant documentation
+
+---
+
+# Astrology Calculation Rules
+
+All astrology calculations must record:
+
+* zodiac
+* house system
+* ephemeris
+* time zone
+* DST
+* calculation engine
+* engine version
+* precision
+
+All derived values should support provenance.
+
+---
+
+# Interpretation Rules
+
+Separate:
+
+Calculation
+→ Rule
+→ Interpretation
+→ Confidence
+
+Do not represent interpretive claims as astronomical facts.
+
+---
+
+# Research Rules
+
+Separate:
+
+Observation
+→ Hypothesis
+→ Statistical Test
+→ Validation
+→ Promotion
+
+Do not automatically promote unvalidated hypotheses.
+
+---
+
+# Design Rules
+
+Avoid:
+
+* purple gradients
+* excessive cards
+* excessive rounded corners
+* generic AI dashboard aesthetics
+* decorative astrology without analytical purpose
+
+Prefer:
+
+* research-terminal aesthetics
+* observatory aesthetics
+* editorial hierarchy
+* dense but readable analytical layouts
+
+---
+
+# Quality Gate
+
+Before completion verify:
+
+* requirements satisfied
+* application builds
+* data validated
+* errors handled
+* responsive behavior
+* accessibility
+* calculation provenance
+* astrology configuration visibility
+* bundle generation
+
+````
+
+---
+
+# 2. `scripts/init-artifact.sh`
+
+This should be the primary project generator.
+
+```bash
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+PROJECT_NAME="${1:-}"
+TEMPLATE="${2:-base-react}"
+
+if [[ -z "$PROJECT_NAME" ]]; then
+  echo "Usage: $0 <project-name> [template]"
+  exit 1
+fi
+
+echo "Initializing Web Artifacts & Astrology Application..."
+echo "Project: $PROJECT_NAME"
+echo "Template: $TEMPLATE"
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+TARGET="$(pwd)/$PROJECT_NAME"
+
+if [[ -e "$TARGET" ]]; then
+  echo "Error: target already exists: $TARGET"
+  exit 1
+fi
+
+mkdir -p "$TARGET"
+
+echo "Creating React + TypeScript application..."
+
+cd "$TARGET"
+
+npm create vite@latest . \
+  -- --template react-ts
+
+npm install
+
+npm install \
+  react-router-dom \
+  zustand \
+  @tanstack/react-query \
+  zod \
+  date-fns \
+  lucide-react
+
+npm install -D \
+  tailwindcss@3.4.1 \
+  postcss \
+  autoprefixer \
+  parcel \
+  @parcel/config-default \
+  parcel-resolver-tspaths \
+  html-inline
+
+echo "Installing shadcn dependencies..."
+
+npm install \
+  @radix-ui/react-dialog \
+  @radix-ui/react-dropdown-menu \
+  @radix-ui/react-tabs \
+  @radix-ui/react-tooltip \
+  @radix-ui/react-select \
+  @radix-ui/react-scroll-area \
+  @radix-ui/react-separator
+
+echo "Copying template..."
+
+TEMPLATE_DIR="$ROOT/templates/$TEMPLATE"
+
+if [[ ! -d "$TEMPLATE_DIR" ]]; then
+  echo "Error: unknown template: $TEMPLATE"
+  exit 1
+fi
+
+cp -R "$TEMPLATE_DIR/." "$TARGET/"
+
+mkdir -p \
+  src/components/ui \
+  src/components/layout \
+  src/components/visualization \
+  src/features \
+  src/astrology \
+  src/data \
+  src/hooks \
+  src/lib \
+  src/stores \
+  src/types \
+  src/schemas
+
+echo "Project initialized successfully."
+
+echo
+echo "Next steps:"
+echo "  cd $PROJECT_NAME"
+echo "  npm run dev"
+echo
+echo "Bundle:"
+echo "  bash $ROOT/scripts/bundle-artifact.sh"
+````
+
+This script should later be expanded to:
+
+* detect Node version
+* pin compatible Vite
+* install optional astrology dependencies
+* install D3
+* install charting modules
+* install React Flow
+* install Cytoscape
+* install Three.js
+
+only when requested.
+
+---
+
+# 3. `scripts/bundle-artifact.sh`
+
+```bash
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+PROJECT_ROOT="$(pwd)"
+
+echo "Building application..."
+
+npm run build
+
+echo "Bundling with Parcel..."
+
+npx parcel build index.html \
+  --dist-dir .parcel-dist \
+  --no-source-maps
+
+echo "Inlining assets..."
+
+npx html-inline \
+  .parcel-dist/index.html \
+  --output bundle.html
+
+echo
+echo "Bundle created:"
+echo "  $PROJECT_ROOT/bundle.html"
+```
+
+I recommend adding a robust version later that automatically:
+
+* resolves path aliases
+* verifies the output
+* checks that external assets are not required
+* reports bundle size
+* fails if JavaScript or CSS remains external
+
+---
+
+# 4. `scripts/validate-project.sh`
+
+```bash
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+echo "Running project validation..."
+
+echo "Checking TypeScript..."
+
+npx tsc --noEmit
+
+echo "Checking package configuration..."
+
+node -e "JSON.parse(require('fs').readFileSync('package.json'))"
+
+echo "Checking required files..."
+
+REQUIRED_FILES=(
+  "package.json"
+  "index.html"
+  "src"
+)
+
+for FILE in "${REQUIRED_FILES[@]}"; do
+  if [[ ! -e "$FILE" ]]; then
+    echo "Missing required file: $FILE"
+    exit 1
+  fi
+done
+
+echo "Validation successful."
+```
+
+---
+
+# 5. `scripts/verify-build.sh`
+
+```bash
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+echo "Running production build verification..."
+
+npm run build
+
+if [[ ! -d "dist" ]]; then
+  echo "Build failed: dist directory not found."
+  exit 1
+fi
+
+echo "Production build verified."
+```
+
+---
+
+# 6. Astrology Starter Schema
+
+The canonical starter schema should live at:
+
+```text
+schemas/astro-schema.v3.json
+```
+
+A compact initial version:
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astro-schema-v3",
+  "title": "Canonical Astrology Schema",
+  "type": "object",
+  "required": [
+    "metadata",
+    "subject",
+    "birth_event",
+    "calculation_context",
+    "chart"
+  ],
+  "properties": {
+    "metadata": {
+      "$ref": "#/$defs/metadata"
+    },
+    "subject": {
+      "$ref": "#/$defs/subject"
+    },
+    "birth_event": {
+      "$ref": "#/$defs/birthEvent"
+    },
+    "calculation_context": {
+      "$ref": "#/$defs/calculationContext"
+    },
+    "chart": {
+      "$ref": "#/$defs/chart"
+    },
+    "celestial_objects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/celestialObject"
+      }
+    },
+    "houses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/house"
+      }
+    },
+    "aspects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/aspect"
+      }
+    },
+    "midpoints": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/midpoint"
+      }
+    },
+    "fixed_stars": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fixedStar"
+      }
+    },
+    "predictions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/prediction"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    }
+  },
+  "$defs": {
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        }
+      }
+    },
+    "subject": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "birthEvent": {
+      "type": "object",
+      "required": [
+        "date",
+        "time",
+        "location"
+      ],
+      "properties": {
+        "date": {
+          "type": "string"
+        },
+        "time": {
+          "type": "string"
+        },
+        "timezone": {
+          "type": "string"
+        },
+        "dst": {
+          "type": "boolean"
+        },
+        "location": {
+          "$ref": "#/$defs/location"
+        }
+      }
+    },
+    "location": {
+      "type": "object",
+      "required": [
+        "latitude",
+        "longitude"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "latitude": {
+          "type": "number"
+        },
+        "longitude": {
+          "type": "number"
+        }
+      }
+    },
+    "calculationContext": {
+      "type": "object",
+      "properties": {
+        "zodiac": {
+          "type": "string"
+        },
+        "house_system": {
+          "type": "string"
+        },
+        "ayanamsha": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ephemeris": {
+          "type": "string"
+        },
+        "engine": {
+          "type": "string"
+        },
+        "engine_version": {
+          "type": "string"
+        }
+      }
+    },
+    "chart": {
+      "type": "object",
+      "properties": {
+        "chart_type": {
+          "type": "string"
+        },
+        "julian_day": {
+          "type": "number"
+        },
+        "ascendant": {
+          "type": "number"
+        },
+        "mc": {
+          "type": "number"
+        }
+      }
+    },
+    "celestialObject": {
+      "type": "object",
+      "required": [
+        "name",
+        "longitude"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "longitude": {
+          "type": "number"
+        },
+        "latitude": {
+          "type": "number"
+        },
+        "speed": {
+          "type": "number"
+        },
+        "retrograde": {
+          "type": "boolean"
+        },
+        "house": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "sign": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "house": {
+      "type": "object",
+      "properties": {
+        "number": {
+          "type": "integer"
+        },
+        "cusp": {
+          "type": "number"
+        },
+        "sign": {
+          "type": "string"
+        }
+      }
+    },
+    "aspect": {
+      "type": "object",
+      "required": [
+        "body_a",
+        "body_b",
+        "aspect",
+        "orb"
+      ],
+      "properties": {
+        "body_a": {
+          "type": "string"
+        },
+        "body_b": {
+          "type": "string"
+        },
+        "aspect": {
+          "type": "string"
+        },
+        "orb": {
+          "type": "number"
+        },
+        "applying": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "strength": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "midpoint": {
+      "type": "object",
+      "properties": {
+        "a": {
+          "type": "string"
+        },
+        "b": {
+          "type": "string"
+        },
+        "longitude": {
+          "type": "number"
+        }
+      }
+    },
+    "fixedStar": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "longitude": {
+          "type": "number"
+        },
+        "orb": {
+          "type": "number"
+        }
+      }
+    },
+    "prediction": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "event": {
+          "type": "string"
+        },
+        "start": {
+          "type": "string"
+        },
+        "peak": {
+          "type": "string"
+        },
+        "end": {
+          "type": "string"
+        },
+        "intensity": {
+          "type": "number"
+        },
+        "confidence": {
+          "type": "number"
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "strength": {
+          "type": "number"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "calculated_at": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
+```
+
+This should become the initial canonical schema, with subsequent expansion into the full ontology.
+
+---
+
+# 7. AFM/AFA UI Modules
+
+The reusable UI layer should include:
+
+```text
+ui/
+├── chart-wheel/
+│   ├── ChartWheel.tsx
+│   ├── AspectLines.tsx
+│   ├── HouseCusps.tsx
+│   └── PlanetMarkers.tsx
+│
+├── aspect-grid/
+│   ├── AspectGrid.tsx
+│   └── AspectCell.tsx
+│
+├── midpoint-tree/
+│   ├── MidpointTree.tsx
+│   └── MidpointRow.tsx
+│
+├── transit-timeline/
+│   ├── TransitTimeline.tsx
+│   ├── TransitEvent.tsx
+│   └── ActivationWindow.tsx
+│
+├── score-inspector/
+│   ├── ScoreInspector.tsx
+│   ├── ScoreBreakdown.tsx
+│   └── EvidenceContribution.tsx
+│
+├── evidence-panel/
+│   ├── EvidencePanel.tsx
+│   └── EvidenceChain.tsx
+│
+├── hypothesis-board/
+│   ├── HypothesisBoard.tsx
+│   ├── HypothesisCard.tsx
+│   └── HypothesisStatus.tsx
+│
+└── astro-workspace/
+    ├── AstroWorkspace.tsx
+    ├── ChartSelector.tsx
+    ├── AnalysisPanel.tsx
+    └── InspectorPanel.tsx
+```
+
+---
+
+# 8. AFM Dashboard
+
+The AFM module should provide:
+
+```text
+┌─────────────────────────────────────────────────────┐
+│ AFM Research Workbench                              │
+├───────────────┬─────────────────────────────────────┤
+│ Chart Context │ Primary Analysis                    │
+│               │                                     │
+│ Natal         │ Chart / Graph / Timeline            │
+│ Synastry      │                                     │
+│ Predictive    │                                     │
+│ Financial     │                                     │
+│ Research      │                                     │
+├───────────────┴──────────────────────┬──────────────┤
+│ Evidence / Scores / Confidence       │ Inspector    │
+└─────────────────────────────────────┴──────────────┘
+```
+
+Core components:
+
+```tsx
+<AstroWorkspace>
+  <ChartSelector />
+  <AnalysisPanel />
+  <ScoreInspector />
+  <EvidencePanel />
+</AstroWorkspace>
+```
+
+---
+
+# 9. AFA Research Interface
+
+The AFA layer should expose:
+
+```text
+Observation
+Hypothesis
+Rule
+Evidence
+Model
+Validation
+```
+
+Recommended visual workflow:
+
+```text
+DATA
+  ↓
+PATTERN
+  ↓
+HYPOTHESIS
+  ↓
+TEST
+  ↓
+VALIDATION
+  ↓
+PROMOTION
+```
+
+The UI should make it impossible to confuse a candidate hypothesis with a validated rule.
+
+---
+
+# 10. Reusable Module Registry
+
+Create:
+
+```text
+modules/registry.ts
+```
+
+Conceptually:
+
+```ts
+export const moduleRegistry = {
+  "astro-core": {
+    name: "Astrology Core",
+    version: "1.0.0"
+  },
+  afm: {
+    name: "Astrology Foundation Model",
+    version: "1.0.0"
+  },
+  afa: {
+    name: "Astrological Foundation Architecture",
+    version: "1.0.0"
+  },
+  predictive: {
+    name: "Predictive Astrology",
+    version: "1.0.0"
+  },
+  synastry: {
+    name: "Synastry Interaction Engine",
+    version: "1.0.0"
+  },
+  financial: {
+    name: "Financial Astrology",
+    version: "1.0.0"
+  }
+};
+```
+
+This allows the skill to construct applications from composable modules rather than duplicating entire applications.
+
+---
+
+# 11. Recommended Templates
+
+## `base-react`
+
+For general applications.
+
+## `research-dashboard`
+
+For data exploration and experiments.
+
+## `astrology-workbench`
+
+For natal, transit, synastry, and predictive analysis.
+
+## `afm-research-platform`
+
+For AFM/AFA hypothesis and research workflows.
+
+## `financial-astrology`
+
+For market and planetary-cycle research.
+
+## `synastry-engine`
+
+For people-as-oscillators and relationship modeling.
+
+---
+
+# 12. Module Generator
+
+`generate-module.sh` should support:
+
+```bash
+bash scripts/generate-module.sh astro-core
+bash scripts/generate-module.sh afm
+bash scripts/generate-module.sh afa
+bash scripts/generate-module.sh predictive
+bash scripts/generate-module.sh synastry
+bash scripts/generate-module.sh financial
+bash scripts/generate-module.sh research
+```
+
+It should copy:
+
+```text
+module source
+module types
+module schemas
+module UI
+module tests
+module documentation
+```
+
+into the target project.
+
+---
+
+# 13. Final Operational Workflow
+
+The finished skill should ultimately enable workflows such as:
+
+```bash
+bash scripts/init-artifact.sh my-afm-dashboard afm-research-platform
+
+cd my-afm-dashboard
+
+bash scripts/generate-module.sh astro-core
+bash scripts/generate-module.sh afm
+bash scripts/generate-module.sh predictive
+bash scripts/generate-module.sh research
+
+npm run dev
+
+bash scripts/validate-project.sh
+
+bash scripts/verify-build.sh
+
+bash scripts/bundle-artifact.sh
+```
+
+Result:
+
+```text
+my-afm-dashboard/
+├── src/
+├── schemas/
+├── modules/
+├── ui/
+├── public/
+├── dist/
+├── bundle.html
+├── package.json
+└── README.md
+```
+
+---
+
+# 14. Recommended Next Version
+
+The strongest production implementation should now be developed as:
+
+```text
+web-artifacts-astrology-builder/
+│
+├── Core Artifact Engine
+│
+├── Astrology Domain Engine
+│
+├── AFM/AFA Intelligence Layer
+│
+├── Research & Validation Layer
+│
+├── Visualization Layer
+│
+├── UI Component Library
+│
+├── Schema Registry
+│
+├── Template Registry
+│
+└── Build / Bundle / Verify Toolchain
+```
+
+The key architectural decision is that **AFM/AFA should not be embedded directly into the generic artifact builder**. Instead:
+
+```text
+Web Artifact Core
+       │
+       ├── General Web Applications
+       │
+       └── Astrology Domain Adapter
+                │
+                ├── Astro Core
+                ├── AFM
+                ├── AFA
+                ├── AFE
+                ├── ADPF
+                ├── Predictive
+                ├── Synastry
+                ├── Financial
+                └── Research
+```
+
+That gives you a reusable platform rather than a one-off astrology dashboard.
+
+The next implementation step is to generate the **actual complete repository**, including every file in this tree, with executable shell scripts, TypeScript source, React components, schemas, Tailwind configuration, shadcn-compatible primitives, starter templates, module registry, sample AFM/AFA data, tests, and a working `bundle.html` generation pipeline.

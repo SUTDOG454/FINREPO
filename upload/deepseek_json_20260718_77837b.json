@@ -1,0 +1,18 @@
+"wealth": {
+  "jupiter_wealth_house": {
+    "formula": "jupiter_in_2H or jupiter_in_5H or jupiter_in_9H or jupiter_in_11H",
+    "description": "Jupiter in wealth houses"
+  },
+  "venus_wealth_house": {
+    "formula": "venus_in_2H or venus_in_7H or venus_in_10H or venus_in_11H",
+    "description": "Venus in wealth houses"
+  },
+  "mercury_wealth_house": {
+    "formula": "mercury_in_2H or mercury_in_6H or mercury_in_10H",
+    "description": "Mercury in wealth/income houses"
+  },
+  "composite_wealth_score": {
+    "formula": "(jupiter_wealth_house * 0.5 + venus_wealth_house * 0.3 + mercury_wealth_house * 0.2)",
+    "description": "Weighted composite wealth score"
+  }
+}

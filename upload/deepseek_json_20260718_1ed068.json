@@ -1,0 +1,21 @@
+{
+  "id": "jupiter_wealth_house",
+  "category": "natal_wealth",
+  "description": "Jupiter in 2H, 5H, 9H, or 11H – practitioner rule for wealth manifestation",
+  "type": "boolean",
+  "expected_direction": "bullish",
+  "confidence_weight": 0.35,
+  "source": "Astro_Panditji_",
+  "formula_ref": "natal.jupiter_wealth_house"
+},
+{
+  "id": "wealth_house_score",
+  "category": "natal_wealth",
+  "description": "Composite wealth score from Jupiter, Venus, Mercury house placements",
+  "type": "float",
+  "range": [0, 1],
+  "expected_direction": "bullish",
+  "confidence_weight": 0.40,
+  "formula_ref": "wealth.composite_wealth_score",
+  "source": "Astro_Panditji_ + CARIF-AFE"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v4/activation",
+  "type": "object",
+  "required": [
+    "activation_id",
+    "domain",
+    "conditions"
+  ],
+  "properties": {
+    "activation_id": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "conditions": {
+      "type": "array"
+    }
+  }
+}

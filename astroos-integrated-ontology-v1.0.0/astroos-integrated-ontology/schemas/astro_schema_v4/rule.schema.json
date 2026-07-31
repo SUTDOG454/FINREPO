@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v4/rule",
+  "type": "object",
+  "required": [
+    "rule_id",
+    "domain",
+    "rule_type",
+    "status",
+    "activation",
+    "claim",
+    "evidence",
+    "confidence",
+    "provenance"
+  ],
+  "properties": {
+    "rule_id": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "rule_type": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "experimental",
+        "deprecated"
+      ]
+    },
+    "activation": {
+      "type": "object"
+    },
+    "claim": {
+      "type": "object"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "interpretive_layers": {
+      "type": "object"
+    },
+    "confidence": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

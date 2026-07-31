@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v4/confidence",
+  "type": "object",
+  "required": [
+    "score",
+    "method"
+  ],
+  "properties": {
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "method": {
+      "type": "string"
+    },
+    "modifiers": {
+      "type": "array"
+    }
+  }
+}

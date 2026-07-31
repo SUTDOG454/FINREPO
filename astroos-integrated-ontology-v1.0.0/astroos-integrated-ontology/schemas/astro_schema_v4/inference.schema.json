@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v4/inference",
+  "type": "object",
+  "required": [
+    "inference_id",
+    "domain",
+    "claim_id",
+    "confidence"
+  ],
+  "properties": {
+    "inference_id": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number"
+    },
+    "evidence_ids": {
+      "type": "array"
+    }
+  }
+}

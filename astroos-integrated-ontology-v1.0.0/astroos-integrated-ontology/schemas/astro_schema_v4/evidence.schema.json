@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v4/evidence",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "type"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "value": {
+      "type": "object"
+    }
+  }
+}

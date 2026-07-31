@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v3/canonical_chart",
+  "type": "object",
+  "required": [
+    "schema_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "AstroSchema.v3"
+    },
+    "subject": {
+      "type": "object"
+    },
+    "planets": {
+      "type": "array"
+    },
+    "houses": {
+      "type": "array"
+    },
+    "aspects": {
+      "type": "array"
+    },
+    "angles": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

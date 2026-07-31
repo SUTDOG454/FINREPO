@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v4/ontology_package",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "canonical_schema",
+    "ontology_package",
+    "ontology_version",
+    "modules"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "AstroSchema.v4"
+    },
+    "canonical_schema": {
+      "const": "AstroSchema.v3"
+    },
+    "ontology_package": {
+      "type": "string"
+    },
+    "ontology_version": {
+      "type": "string"
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v4/provenance",
+  "type": "object",
+  "required": [
+    "provenance_id",
+    "source",
+    "claim_class"
+  ],
+  "properties": {
+    "provenance_id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "claim_class": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

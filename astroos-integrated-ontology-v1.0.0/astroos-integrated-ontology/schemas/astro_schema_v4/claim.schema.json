@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astroos://schema/v4/claim",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "text",
+    "claim_class"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "claim_class": {
+      "enum": [
+        "traditional",
+        "modern_interpretive",
+        "psychological",
+        "mythological",
+        "symbolic",
+        "tantric_symbolic",
+        "vedic_traditional",
+        "empirical_candidate",
+        "learned"
+      ]
+    },
+    "polarity": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

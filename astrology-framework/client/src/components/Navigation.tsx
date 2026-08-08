@@ -34,7 +34,7 @@ export default function Navigation() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-1">
-            {navItems.slice(0, 6).map((item) => (
+            {navItems.slice(0, 6).map(item => (
               <button
                 key={item.path}
                 onClick={() => navigate(item.path)}
@@ -72,7 +72,7 @@ export default function Navigation() {
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
           <div className="md:hidden pb-4 space-y-2">
-            {navItems.map((item) => (
+            {navItems.map(item => (
               <button
                 key={item.path}
                 onClick={() => {

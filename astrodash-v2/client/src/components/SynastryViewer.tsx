@@ -16,14 +16,18 @@ export default function SynastryViewer() {
   }
 
   // Group by direction
-  const outerToInner = synastry?.filter((s) => s.direction === "outer_to_inner") || [];
-  const innerToOuter = synastry?.filter((s) => s.direction === "inner_to_outer") || [];
+  const outerToInner =
+    synastry?.filter(s => s.direction === "outer_to_inner") || [];
+  const innerToOuter =
+    synastry?.filter(s => s.direction === "inner_to_outer") || [];
 
   return (
     <Card className="bg-gradient-to-br from-slate-900/50 to-purple-900/20 border-purple-500/20 p-5 space-y-4">
       <div className="flex items-center gap-2 mb-4">
         <Heart className="w-5 h-5 text-cyan-400" />
-        <h3 className="text-lg font-semibold text-cyan-300">Synastry: Jenny & Jimmy</h3>
+        <h3 className="text-lg font-semibold text-cyan-300">
+          Synastry: Jenny & Jimmy
+        </h3>
       </div>
 
       {synastry && synastry.length > 0 ? (
@@ -35,8 +39,11 @@ export default function SynastryViewer() {
                 Jimmy's Planets in Jenny's Houses
               </p>
               <div className="space-y-2">
-                {outerToInner.map((overlay) => (
-                  <div key={overlay.id} className="bg-slate-800/50 rounded p-3 border border-slate-700/30 space-y-1">
+                {outerToInner.map(overlay => (
+                  <div
+                    key={overlay.id}
+                    className="bg-slate-800/50 rounded p-3 border border-slate-700/30 space-y-1"
+                  >
                     <div className="flex items-center gap-2">
                       <Badge className="bg-purple-600/30 text-purple-300 border border-purple-500/30 text-xs">
                         {overlay.planetName}
@@ -45,7 +52,9 @@ export default function SynastryViewer() {
                         in House {overlay.outerHouse}
                       </span>
                     </div>
-                    <p className="text-sm text-slate-300 leading-relaxed">{overlay.interpretation}</p>
+                    <p className="text-sm text-slate-300 leading-relaxed">
+                      {overlay.interpretation}
+                    </p>
                   </div>
                 ))}
               </div>
@@ -59,8 +68,11 @@ export default function SynastryViewer() {
                 Jenny's Planets in Jimmy's Houses
               </p>
               <div className="space-y-2">
-                {innerToOuter.map((overlay) => (
-                  <div key={overlay.id} className="bg-slate-800/50 rounded p-3 border border-slate-700/30 space-y-1">
+                {innerToOuter.map(overlay => (
+                  <div
+                    key={overlay.id}
+                    className="bg-slate-800/50 rounded p-3 border border-slate-700/30 space-y-1"
+                  >
                     <div className="flex items-center gap-2">
                       <Badge className="bg-purple-600/30 text-purple-300 border border-purple-500/30 text-xs">
                         {overlay.planetName}
@@ -69,7 +81,9 @@ export default function SynastryViewer() {
                         in House {overlay.innerHouse}
                       </span>
                     </div>
-                    <p className="text-sm text-slate-300 leading-relaxed">{overlay.interpretation}</p>
+                    <p className="text-sm text-slate-300 leading-relaxed">
+                      {overlay.interpretation}
+                    </p>
                   </div>
                 ))}
               </div>
@@ -77,7 +91,9 @@ export default function SynastryViewer() {
           )}
         </div>
       ) : (
-        <p className="text-slate-400 text-sm text-center py-4">No synastry data available</p>
+        <p className="text-slate-400 text-sm text-center py-4">
+          No synastry data available
+        </p>
       )}
     </Card>
   );

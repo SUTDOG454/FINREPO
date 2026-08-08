@@ -23,10 +23,16 @@ export default function DashboardStats() {
         <div className="space-y-2">
           <div className="flex items-center gap-2">
             <Moon className="w-5 h-5 text-cyan-400" />
-            <h3 className="text-sm font-semibold text-slate-300">Moon Aspect Events</h3>
+            <h3 className="text-sm font-semibold text-slate-300">
+              Moon Aspect Events
+            </h3>
           </div>
-          <p className="text-3xl font-bold text-cyan-300">{stats?.totalMoonEvents || 0}</p>
-          <p className="text-xs text-slate-500">Total lunar events in calendar</p>
+          <p className="text-3xl font-bold text-cyan-300">
+            {stats?.totalMoonEvents || 0}
+          </p>
+          <p className="text-xs text-slate-500">
+            Total lunar events in calendar
+          </p>
         </div>
       </Card>
 
@@ -35,9 +41,13 @@ export default function DashboardStats() {
         <div className="space-y-2">
           <div className="flex items-center gap-2">
             <BookOpen className="w-5 h-5 text-cyan-400" />
-            <h3 className="text-sm font-semibold text-slate-300">Framework Sections</h3>
+            <h3 className="text-sm font-semibold text-slate-300">
+              Framework Sections
+            </h3>
           </div>
-          <p className="text-3xl font-bold text-cyan-300">{stats?.frameworkSections || 0}</p>
+          <p className="text-3xl font-bold text-cyan-300">
+            {stats?.frameworkSections || 0}
+          </p>
           <p className="text-xs text-slate-500">Astrological categories</p>
         </div>
       </Card>
@@ -47,13 +57,19 @@ export default function DashboardStats() {
         <div className="space-y-2">
           <div className="flex items-center gap-2">
             <Clock className="w-5 h-5 text-cyan-400" />
-            <h3 className="text-sm font-semibold text-slate-300">Last Updated</h3>
+            <h3 className="text-sm font-semibold text-slate-300">
+              Last Updated
+            </h3>
           </div>
           <p className="text-lg font-bold text-cyan-300">
-            {stats?.lastUpdated ? new Date(stats.lastUpdated).toLocaleDateString() : "N/A"}
+            {stats?.lastUpdated
+              ? new Date(stats.lastUpdated).toLocaleDateString()
+              : "N/A"}
           </p>
           <p className="text-xs text-slate-500">
-            {stats?.lastUpdated ? new Date(stats.lastUpdated).toLocaleTimeString() : "Unknown"}
+            {stats?.lastUpdated
+              ? new Date(stats.lastUpdated).toLocaleTimeString()
+              : "Unknown"}
           </p>
         </div>
       </Card>

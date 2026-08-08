@@ -12,6 +12,7 @@ import Asteroids from "./pages/Asteroids";
 import ChartTypes from "./pages/ChartTypes";
 import Guides from "./pages/Guides";
 import ChartDelineation from "./pages/ChartDelineation";
+import { Analytics } from "@vercel/analytics/react";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
@@ -47,6 +48,7 @@ function App() {
           <Toaster />
           <Navigation />
           <Router />
+          <Analytics />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
